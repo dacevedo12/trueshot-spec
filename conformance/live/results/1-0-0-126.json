@@ -1,7 +1,7 @@
 {
   "build": "1.0.0.126",
   "layouts": "1.0.0.126",
-  "commit": "95765660245a1f02cef72a739517ddd3220d9c17",
+  "commit": "7ae541a423f2ef5dc875a94f7d816d71ab22c881",
   "modified": false,
   "runtime": "bun 1.4.2",
   "date": "2026-10-19",
@@ -60,7 +60,7 @@
     },
     {
       "check": "sweep > a client answers VoiceEvent with VoiceEventDone",
-      "outcome": "skipped"
+      "outcome": "passed"
     },
     {
       "check": "sweep > a client answers WaypointGroup with WaypointAck",
