@@ -1,10 +1,10 @@
 {
   "build": "4.12.0.356",
   "layouts": "4.12.0.356",
-  "commit": "d99aa6c7e2cd7808186f91a3bf0da49bf345e354",
+  "commit": "64b52e66cf41db055d1d5882c268dda2b8af0d7d",
   "modified": false,
   "runtime": "bun 1.4.2",
-  "date": "2026-10-19",
+  "date": "2026-10-22",
   "checks": [
     {
       "check": "communication > a client takes SystemMessage and stays in play",
@@ -39,14 +39,6 @@
       "outcome": "passed"
     },
     {
-      "check": "movement > (unnamed)",
-      "outcome": "skipped"
-    },
-    {
-      "check": "movement > (unnamed)",
-      "outcome": "skipped"
-    },
-    {
       "check": "movement > a champion brought into view is drawn and walks its path",
       "outcome": "skipped"
     },
@@ -75,12 +67,12 @@
     {
       "look": "sweep",
       "expect": "the client is in play, whatever the messages drew",
-      "outcome": "to review"
+      "outcome": "not captured"
     },
     {
       "look": "system-message",
       "expect": "the chat shows \"trueshot: a line of the server's own\"",
-      "outcome": "to review"
+      "outcome": "not captured"
     }
   ]
 }
