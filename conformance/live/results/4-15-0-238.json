@@ -1,10 +1,10 @@
 {
   "build": "4.15.0.238",
   "layouts": "4.15.0.238",
-  "commit": "d99aa6c7e2cd7808186f91a3bf0da49bf345e354",
+  "commit": "c819c72f4660946d75ac2ce8868c100f6764f519",
   "modified": false,
   "runtime": "bun 1.4.2",
-  "date": "2026-10-19",
+  "date": "2026-10-22",
   "checks": [
     {
       "check": "communication > a client takes SystemMessage and stays in play",
@@ -37,14 +37,6 @@
     {
       "check": "joining > a client stays in play for 30 seconds",
       "outcome": "passed"
-    },
-    {
-      "check": "movement > (unnamed)",
-      "outcome": "skipped"
-    },
-    {
-      "check": "movement > (unnamed)",
-      "outcome": "skipped"
     },
     {
       "check": "movement > a champion brought into view is drawn and walks its path",
