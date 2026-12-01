@@ -7,11 +7,65 @@ Casting, levelling spells, cooldowns, and the missiles casts send out.
 A client asks to cast from one of its champion's slots with `CastSpell`, at a
 point or at a unit. A server answers with `SpellCastAnswer`, which says the
 unit is casting and carries the whole casting: the spell, its level, its
-target, its timings and the missile it will send. `SpellCastAnswer` is what a
-cast is shown from; `CastSpell` alone shows nothing. A server then sets how
+target, its timings and the missile it will send. `SpellCastAnswer` answers a
+cast; `CastSpell` alone shows nothing. A server then sets how
 long until the slot is ready with `SpellCooldown`, and, for a spell with uses,
 how many are left with `SpellCharges`. A client reports a cooldown it sets by
 itself with `CooldownSet`.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
+
+> **In 0.8.13.26–1.0.0.60**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.133 -->
+
+> **In 1.0.0.86–1.0.0.132**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 1.0.0.140 up to 3.7.0.328 -->
+
+> **In 1.0.0.140–3.6**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A client shows the cast from `SpellCastAnswer`.
 
 Which slots a client lets its player cast from at all is a value of the
 champion's that [replication](replication.md) carries.
@@ -102,6 +156,66 @@ with `SpellUpgraded`, which carries the new level; `SpellLevel` sets a level
 outright. The spell points a champion has to spend are what `LevelUp` carries.
 A server can set how far each spell can be raised, and at which champion
 levels, with `SpellRankLimits`.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+
+> **In 1.0.0.132–1.0.0.140**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 0.8.13.26 up to 3.7.0.328 -->
 

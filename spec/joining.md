@@ -189,6 +189,27 @@ ready answer is enough, and a query it sends after that answer needs none.
 Until a ready answer arrives, a client stays on a black screen and goes no
 further.
 
+<!-- holds from 0.8.13.26 up to 3.14.0.700 -->
+
+> **In 0.8.13.26–3.13**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -206,6 +227,41 @@ further.
 `ClientVersion` carries the build a client runs. A server answers with
 `VersionSync`, and a client loads only where its `agreement` says the builds
 agree.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.133 -->
+
+> **In 0.8.13.26–1.0.0.132**
+>
+> Once an answer says the server is ready, a client sends `ClientVersion`
+> once.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> Once an answer says the server is ready, a client sends `ClientVersion`
+> once.
+
+<!-- holds from 1.0.0.150 up to 3.14.0.700 -->
+
+> **In 1.0.0.150–3.13**
+>
+> Once an answer says the server is ready, a client sends `ClientVersion`
+> once.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> Once an answer says the server is ready, a client sends `ClientVersion`
+> once.
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
+>
+> Once an answer says the server is ready, a client sends `ClientVersion`
+> once.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -298,6 +354,41 @@ each seat a player holds.
 `LoadingProgress` carries a client's report of how far loading has got. A
 server answers each report with `SeatLoadProgress`, carrying the report's
 figures under the seat that reported.
+
+<!-- holds from 0.9.25.24 up to 3.7.0.328 -->
+
+> **In 0.9.25.24–3.6**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
 
 <!-- holds from 0.9.22.14 up to 3.14.0.700 -->
 

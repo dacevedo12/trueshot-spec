@@ -93,6 +93,27 @@ for each batch it answers, in the order the batches came, including a batch
 that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says
 which batches a client takes, and what that requires of a server.
 
+<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
+
+> **In 0.9.25.24–1.0.0.126**
+>
+> A client answers a batch with `TransientAck` only where it holds every unit
+> the batch names, whether or not it took the values.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client answers a batch with `TransientAck` only where it holds every unit
+> the batch names, whether or not it took the values.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client answers a batch with `TransientAck` only where it holds every unit
+> the batch names, whether or not it took the values.
+
 <!-- holds from 0.9.25.24 up to 1.0.0.141 -->
 
 > **In 0.9.25.24–1.0.0.140**
