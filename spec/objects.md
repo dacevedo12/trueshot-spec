@@ -1026,6 +1026,12 @@ A server MUST name each object a map holds by the identifier its name gives.
 >
 > `CreateTurret` gives a net id to a turret the map already holds, matched by name.
 
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> Both ids name the turret.
+
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
@@ -1039,6 +1045,30 @@ A server MUST name each object a map holds by the identifier its name gives.
 >
 > `CreateTurret` gives a net id to a turret the map already holds, matched by name.
 
+<!-- holds from 1.0.0.72 up to 1.0.0.74 -->
+
+> **In 1.0.0.72–1.0.0.73**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.70 up to 1.0.0.72 -->
+
+> **In 1.0.0.70–1.0.0.71**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.63 up to 1.0.0.70 -->
+
+> **In 1.0.0.63–1.0.0.69**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.63 -->
+
+> **In 1.0.0.61–1.0.0.62**
+>
+> Both ids name the turret.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
@@ -1051,6 +1081,36 @@ A server MUST name each object a map holds by the identifier its name gives.
 > **In 1.0.0.75–1.0.0.85**
 >
 > A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn point, and creates nothing for one naming an inhibitor such as `Barracks_T1_C1`. `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
+
+> **In 1.0.0.83–1.0.0.85**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.82 up to 1.0.0.83 -->
+
+> **In 1.0.0.82**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.81 up to 1.0.0.82 -->
+
+> **In 1.0.0.81**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.79 up to 1.0.0.81 -->
+
+> **In 1.0.0.79–1.0.0.80**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.79 -->
+
+> **In 1.0.0.75–1.0.0.78**
+>
+> Both ids name the turret.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -1078,6 +1138,66 @@ A server MUST name each object a map holds by the identifier its name gives.
 >
 > `CreateTurret` gives a net id to a turret the map already holds, matched by name.
 
+<!-- holds from 1.0.0.99 up to 1.0.0.103 -->
+
+> **In 1.0.0.99–1.0.0.102**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.98 up to 1.0.0.99 -->
+
+> **In 1.0.0.98**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
+
+> **In 1.0.0.97**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.109 up to 1.0.0.110 -->
+
+> **In 1.0.0.109**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.108 up to 1.0.0.109 -->
+
+> **In 1.0.0.108**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.107 up to 1.0.0.108 -->
+
+> **In 1.0.0.107**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.106 up to 1.0.0.107 -->
+
+> **In 1.0.0.106**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.105 up to 1.0.0.106 -->
+
+> **In 1.0.0.105**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.104 up to 1.0.0.105 -->
+
+> **In 1.0.0.104**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.104 -->
+
+> **In 1.0.0.103**
+>
+> Both ids name the turret.
+
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
@@ -1090,6 +1210,66 @@ A server MUST name each object a map holds by the identifier its name gives.
 > **In 1.0.0.111–1.0.0.125**
 >
 > `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.125 up to 1.0.0.126 -->
+
+> **In 1.0.0.125**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.124 up to 1.0.0.125 -->
+
+> **In 1.0.0.124**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.123 up to 1.0.0.124 -->
+
+> **In 1.0.0.123**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.122 up to 1.0.0.123 -->
+
+> **In 1.0.0.122**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.120 up to 1.0.0.122 -->
+
+> **In 1.0.0.120–1.0.0.121**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.119 up to 1.0.0.120 -->
+
+> **In 1.0.0.119**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.117 up to 1.0.0.119 -->
+
+> **In 1.0.0.117–1.0.0.118**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.116 up to 1.0.0.117 -->
+
+> **In 1.0.0.116**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.113 up to 1.0.0.116 -->
+
+> **In 1.0.0.113–1.0.0.115**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.113 -->
+
+> **In 1.0.0.111–1.0.0.112**
+>
+> Both ids name the turret.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -1104,6 +1284,36 @@ A server MUST name each object a map holds by the identifier its name gives.
 >
 > `CreateTurret` gives a net id to a turret the map already holds, matched by name.
 
+<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
+
+> **In 1.0.0.131**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
+
+> **In 1.0.0.130**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
+
+> **In 1.0.0.129**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
+
+> **In 1.0.0.128**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
+
+> **In 1.0.0.127**
+>
+> Both ids name the turret.
+
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
@@ -1116,6 +1326,42 @@ A server MUST name each object a map holds by the identifier its name gives.
 > **In 1.0.0.133–1.0.0.139**
 >
 > `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.139 up to 1.0.0.140 -->
+
+> **In 1.0.0.139**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.138 up to 1.0.0.139 -->
+
+> **In 1.0.0.138**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.136 up to 1.0.0.138 -->
+
+> **In 1.0.0.136–1.0.0.137**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.135 up to 1.0.0.136 -->
+
+> **In 1.0.0.135**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.134 up to 1.0.0.135 -->
+
+> **In 1.0.0.134**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.134 -->
+
+> **In 1.0.0.133**
+>
+> Both ids name the turret.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1295,9 +1541,22 @@ A server MUST name each object a map holds by the identifier its name gives.
 > `CreateTurret` matches a turret's name without regard to case, and does
 > nothing where the map holds no turret of that name.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 1.0.0.86–1.0.0.96**
+> **In 1.0.0.86**
+>
+> `CreateTurret` matches a turret's name without regard to case, and does
+> nothing where the map holds no turret of that name.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > `CreateTurret` matches a turret's name without regard to case, and does
 > nothing where the map holds no turret of that name.
@@ -1309,9 +1568,45 @@ A server MUST name each object a map holds by the identifier its name gives.
 > `CreateTurret` matches a turret's name without regard to case, and does
 > nothing where the map holds no turret of that name.
 
-<!-- holds from 1.0.0.140 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.140–4.17**
+> **In 1.0.0.140**
+>
+> `CreateTurret` names a turret by its building's name with `_A` after it.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> Both ids name the turret. `CreateTurret` names a turret by its building's name with `_A` after it.
+
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 1.0.0.150–3.6**
+>
+> `CreateTurret` names a turret by its building's name with `_A` after it.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> Both ids name the turret. `CreateTurret` names a turret by its building's name with `_A` after it.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> `CreateTurret` names a turret by its building's name with `_A` after it.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> Both ids name the turret. `CreateTurret` names a turret by its building's name with `_A` after it.
+
+<!-- holds from 3.13.0.399 up to 4.18.0.271 -->
+
+> **In 3.13–4.17**
 >
 > `CreateTurret` names a turret by its building's name with `_A` after it.
 

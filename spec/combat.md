@@ -873,9 +873,117 @@ into its death.
 >
 > A death that credits no killer still stops the unit's cast and attack.
 
+<!-- holds from 1.0.0.72 up to 1.0.0.74 -->
+
+> **In 1.0.0.72–1.0.0.73**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.72 up to 1.0.0.74 -->
+
+> **In 1.0.0.72–1.0.0.73**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.70 up to 1.0.0.72 -->
+
+> **In 1.0.0.70–1.0.0.71**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.70 up to 1.0.0.72 -->
+
+> **In 1.0.0.70–1.0.0.71**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.63 up to 1.0.0.70 -->
+
+> **In 1.0.0.63–1.0.0.69**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.63 up to 1.0.0.70 -->
+
+> **In 1.0.0.63–1.0.0.69**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.63 -->
+
+> **In 1.0.0.61–1.0.0.62**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.63 -->
+
+> **In 1.0.0.61–1.0.0.62**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
+
+> **In 1.0.0.83–1.0.0.85**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
+
+> **In 1.0.0.83–1.0.0.85**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.82 up to 1.0.0.83 -->
+
+> **In 1.0.0.82**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.82 up to 1.0.0.83 -->
+
+> **In 1.0.0.82**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.81 up to 1.0.0.82 -->
+
+> **In 1.0.0.81**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.81 up to 1.0.0.82 -->
+
+> **In 1.0.0.81**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.79 up to 1.0.0.81 -->
+
+> **In 1.0.0.79–1.0.0.80**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.79 up to 1.0.0.81 -->
+
+> **In 1.0.0.79–1.0.0.80**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.79 -->
+
+> **In 1.0.0.75–1.0.0.78**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.79 -->
+
+> **In 1.0.0.75–1.0.0.78**
 >
 > A death that credits no killer still stops the unit's cast and attack.
 
@@ -885,9 +993,15 @@ into its death.
 >
 > A death that credits no killer still stops the unit's cast and attack.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
 
-> **In 1.0.0.96**
+> **In 1.0.0.87–1.0.0.95**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.97 -->
+
+> **In 1.0.0.87–1.0.0.96**
 >
 > A death that credits no killer still stops the unit's cast and attack.
 
@@ -974,7 +1088,19 @@ into its death.
 
 > **In 1.0.0.131**
 >
+> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
+
+> **In 1.0.0.131**
+>
 > Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
+
+> **In 1.0.0.130**
+>
+> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
 
 <!-- holds from 1.0.0.130 up to 1.0.0.131 -->
 
@@ -986,7 +1112,19 @@ into its death.
 
 > **In 1.0.0.129**
 >
+> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
+
+> **In 1.0.0.129**
+>
 > Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
+
+> **In 1.0.0.128**
+>
+> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
 
 <!-- holds from 1.0.0.128 up to 1.0.0.129 -->
 
@@ -998,7 +1136,19 @@ into its death.
 
 > **In 1.0.0.127**
 >
+> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
+
+> **In 1.0.0.127**
+>
 > Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
 
 <!-- holds from 1.0.0.132 up to 4.18.0.271 -->
 
