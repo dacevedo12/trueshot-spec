@@ -53,8 +53,7 @@
             },
             {
               "name": "summonerSpell",
-              "width": 1,
-              "note": "A unit with no summoner spells, such as any unit that is not a champion, stops nothing when this is set."
+              "width": 1
             },
             {
               "name": "destroyMissile",
@@ -133,11 +132,13 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the attack's animation play on after the stop."
             },
             {
               "name": "forceCast",
-              "width": 1
+              "width": 1,
+              "note": "Set to make the attack land first where it has not already."
             },
             {
               "name": "forceStop",
@@ -146,7 +147,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "A unit with no summoner spells, such as any unit that is not a champion, stops nothing when this is set."
+              "note": "Picks which spells the stop applies to: set, the summoner spells; clear, the unit's own."
             },
             {
               "name": "destroyMissile",
@@ -609,11 +610,13 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the attack's animation play on after the stop."
             },
             {
               "name": "forceCast",
-              "width": 1
+              "width": 1,
+              "note": "Set to make the attack land first where it has not already."
             },
             {
               "name": "forceStop",
@@ -700,11 +703,13 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the attack's animation play on after the stop."
             },
             {
               "name": "forceCast",
-              "width": 1
+              "width": 1,
+              "note": "Set to make the attack land first where it has not already."
             },
             {
               "name": "forceStop",
@@ -717,7 +722,8 @@
             },
             {
               "name": "destroyMissile",
-              "width": 1
+              "width": 1,
+              "note": "Set to destroy the attack's missile, where it has one."
             },
             {
               "name": "unused",
@@ -743,11 +749,13 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the attack's animation play on after the stop."
             },
             {
               "name": "forceCast",
-              "width": 1
+              "width": 1,
+              "note": "Set to make the attack land first where it has not already."
             },
             {
               "name": "forceStop",
@@ -760,7 +768,8 @@
             },
             {
               "name": "destroyMissile",
-              "width": 1
+              "width": 1,
+              "note": "Set to destroy the attack's missile, where it has one."
             },
             {
               "name": "unused",
@@ -807,7 +816,7 @@
             {
               "name": "destroyMissile",
               "width": 1,
-              "note": "Set to destroy the attack's missile, where it has one; where a client cannot see the unit, it destroys the missile whatever this says."
+              "note": "Set to destroy the attack's missile, where it has one. Where a client cannot see the unit, it destroys the missile whatever this says."
             },
             {
               "name": "unused",
@@ -834,11 +843,13 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the attack's animation play on after the stop."
             },
             {
               "name": "forceCast",
-              "width": 1
+              "width": 1,
+              "note": "Set to make the attack land first where it has not already."
             },
             {
               "name": "forceStop",
@@ -851,7 +862,8 @@
             },
             {
               "name": "destroyMissile",
-              "width": 1
+              "width": 1,
+              "note": "Set to destroy the attack's missile, where it has one."
             },
             {
               "name": "unused",
@@ -925,11 +937,13 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the attack's animation play on after the stop."
             },
             {
               "name": "forceCast",
-              "width": 1
+              "width": 1,
+              "note": "Set to make the attack land first where it has not already."
             },
             {
               "name": "forceStop",
@@ -973,11 +987,13 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the attack's animation play on after the stop."
             },
             {
               "name": "forceCast",
-              "width": 1
+              "width": 1,
+              "note": "Set to make the attack land first where it has not already."
             },
             {
               "name": "forceStop",

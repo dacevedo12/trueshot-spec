@@ -216,6 +216,36 @@ sends `ReconnectedInMatch`.
 > The first answer for a client id stands, and a later one for the same client
 > id changes nothing.
 
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+
+> **In 4.3**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+
+> **In 4.1**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -237,6 +267,78 @@ sends `ReconnectedInMatch`.
 > A client uses which client id stands for which player for names, sides and
 > loading cards. It takes an answer whenever it arrives, while loading or in
 > play, and one saying a client has dropped changes nothing it shows.
+
+<!-- holds from 4.9.0.239 up to 4.10.0.369 -->
+
+> **In 4.9**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.8.0.189 up to 4.9.0.239 -->
+
+> **In 4.8**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.7.0.296 up to 4.8.0.189 -->
+
+> **In 4.7**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.6.0.193 up to 4.7.0.296 -->
+
+> **In 4.6**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.5.0.260 up to 4.6.0.193 -->
+
+> **In 4.5**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.16.0.238 up to 4.17.0.233 -->
+
+> **In 4.16**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.15.0.238 up to 4.16.0.238 -->
+
+> **In 4.15**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.14.0.362 up to 4.15.0.238 -->
+
+> **In 4.14**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.13.0.265 up to 4.14.0.362 -->
+
+> **In 4.13**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.12.0.356 up to 4.13.0.265 -->
+
+> **In 4.12**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.11.0.386 up to 4.12.0.356 -->
+
+> **In 4.11**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.10.0.369 up to 4.11.0.386 -->
+
+> **In 4.10**
+>
+> The first answer for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -708,15 +810,9 @@ figures under the seat that reported.
 >
 > A client goes on reporting after its progress reaches 100, until play begins.
 
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.87 -->
 
-> **In 1.0.0.74**
->
-> A client goes on reporting after its progress reaches 100, until play begins.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
-
-> **In 1.0.0.86**
+> **In 1.0.0.74–1.0.0.86**
 >
 > A client goes on reporting after its progress reaches 100, until play begins.
 
@@ -750,15 +846,9 @@ figures under the seat that reported.
 >
 > A client goes on reporting after its progress reaches 100, until play begins.
 
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.150 up to 3.04.0.78 -->
 
-> **In 1.0.0.150**
->
-> A client goes on reporting after its progress reaches 100, until play begins.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
+> **In 1.0.0.150–3.03**
 >
 > A client goes on reporting after its progress reaches 100, until play begins.
 
@@ -804,21 +894,9 @@ what move a client on, and `StartGame` alone ends its loading. A server that
 means its players to begin together sends `StartGame` to none of them until
 every client has sent `ClientReady`.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.75 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
-> **In 0.9.25.24–1.0.0.74**
->
-> A client writes zero where its player id goes in `LoadingProgress`.
-
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
-
-> **In 1.0.0.75–1.0.0.85**
->
-> A client goes on reporting after its progress reaches 100, until play begins. A client writes zero where its player id goes in `LoadingProgress`.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
-
-> **In 1.0.0.86–1.0.0.126**
+> **In 0.9.25.24–1.0.0.126**
 >
 > A client writes zero where its player id goes in `LoadingProgress`.
 
@@ -862,6 +940,126 @@ every client has sent `ClientReady`.
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
 
+<!-- holds from 1.0.0.99 up to 1.0.0.103 -->
+
+> **In 1.0.0.99–1.0.0.102**
+>
+> A card shows the ping where its seat's `level` is below 120.
+
+<!-- holds from 1.0.0.99 up to 1.0.0.103 -->
+
+> **In 1.0.0.99–1.0.0.102**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.98 up to 1.0.0.99 -->
+
+> **In 1.0.0.98**
+>
+> A card shows the ping where its seat's `level` is below 120.
+
+<!-- holds from 1.0.0.98 up to 1.0.0.99 -->
+
+> **In 1.0.0.98**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
+
+> **In 1.0.0.97**
+>
+> A card shows the ping where its seat's `level` is below 120.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
+
+> **In 1.0.0.97**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.109 up to 1.0.0.110 -->
+
+> **In 1.0.0.109**
+>
+> A card shows the ping where its seat's `level` is below 120.
+
+<!-- holds from 1.0.0.109 up to 1.0.0.110 -->
+
+> **In 1.0.0.109**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.108 up to 1.0.0.109 -->
+
+> **In 1.0.0.108**
+>
+> A card shows the ping where its seat's `level` is below 120.
+
+<!-- holds from 1.0.0.108 up to 1.0.0.109 -->
+
+> **In 1.0.0.108**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.107 up to 1.0.0.108 -->
+
+> **In 1.0.0.107**
+>
+> A card shows the ping where its seat's `level` is below 120.
+
+<!-- holds from 1.0.0.107 up to 1.0.0.108 -->
+
+> **In 1.0.0.107**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.106 up to 1.0.0.107 -->
+
+> **In 1.0.0.106**
+>
+> A card shows the ping where its seat's `level` is below 120.
+
+<!-- holds from 1.0.0.106 up to 1.0.0.107 -->
+
+> **In 1.0.0.106**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.105 up to 1.0.0.106 -->
+
+> **In 1.0.0.105**
+>
+> A card shows the ping where its seat's `level` is below 120.
+
+<!-- holds from 1.0.0.105 up to 1.0.0.106 -->
+
+> **In 1.0.0.105**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.104 up to 1.0.0.105 -->
+
+> **In 1.0.0.104**
+>
+> A card shows the ping where its seat's `level` is below 120.
+
+<!-- holds from 1.0.0.104 up to 1.0.0.105 -->
+
+> **In 1.0.0.104**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.104 -->
+
+> **In 1.0.0.103**
+>
+> A card shows the ping where its seat's `level` is below 120.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.104 -->
+
+> **In 1.0.0.103**
+>
+> A later `SeatChampion` does not change a card already set up.
+
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
@@ -883,6 +1081,66 @@ every client has sent `ClientReady`.
 > **In 1.0.0.111–1.0.0.125**
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
+
+<!-- holds from 1.0.0.125 up to 1.0.0.126 -->
+
+> **In 1.0.0.125**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.124 up to 1.0.0.125 -->
+
+> **In 1.0.0.124**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.123 up to 1.0.0.124 -->
+
+> **In 1.0.0.123**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.122 up to 1.0.0.123 -->
+
+> **In 1.0.0.122**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.120 up to 1.0.0.122 -->
+
+> **In 1.0.0.120–1.0.0.121**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.119 up to 1.0.0.120 -->
+
+> **In 1.0.0.119**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.117 up to 1.0.0.119 -->
+
+> **In 1.0.0.117–1.0.0.118**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.116 up to 1.0.0.117 -->
+
+> **In 1.0.0.116**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.113 up to 1.0.0.116 -->
+
+> **In 1.0.0.113–1.0.0.115**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.113 -->
+
+> **In 1.0.0.111–1.0.0.112**
+>
+> A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -906,6 +1164,36 @@ every client has sent `ClientReady`.
 > **In 1.0.0.127–1.0.0.131**
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
+
+<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
+
+> **In 1.0.0.131**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
+
+> **In 1.0.0.130**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
+
+> **In 1.0.0.129**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
+
+> **In 1.0.0.128**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
+
+> **In 1.0.0.127**
+>
+> A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -938,6 +1226,42 @@ every client has sent `ClientReady`.
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
 
+<!-- holds from 1.0.0.139 up to 1.0.0.140 -->
+
+> **In 1.0.0.139**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.138 up to 1.0.0.139 -->
+
+> **In 1.0.0.138**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.136 up to 1.0.0.138 -->
+
+> **In 1.0.0.136–1.0.0.137**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.135 up to 1.0.0.136 -->
+
+> **In 1.0.0.135**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.134 up to 1.0.0.135 -->
+
+> **In 1.0.0.134**
+>
+> A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.134 -->
+
+> **In 1.0.0.133**
+>
+> A later `SeatChampion` does not change a card already set up.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
@@ -959,7 +1283,7 @@ every client has sent `ClientReady`.
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names.
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The registration answers (`Registered`) pair each player with a client id, and the latest `SeatLoadProgress` for that client gives the card its progress and, on the client's own card only, its ping. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -982,7 +1306,7 @@ every client has sent `ClientReady`.
 
 > **In 1.0.0.151–3.02**
 >
-> A client goes on reporting after its progress reaches 100, until play begins. A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names.
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The registration answers (`Registered`) pair each player with a client id, and the latest `SeatLoadProgress` for that client gives the card its progress and, on the client's own card only, its ping. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -1006,6 +1330,18 @@ every client has sent `ClientReady`.
 > **In 3.04–3.5**
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
+
+<!-- holds from 3.5.0.68 up to 3.6.0.388 -->
+
+> **In 3.5**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 3.04.0.78 up to 3.5.0.68 -->
+
+> **In 3.04**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1044,6 +1380,24 @@ every client has sent `ClientReady`.
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
 
+<!-- holds from 3.9.0.491 up to 3.10.0.237 -->
+
+> **In 3.9**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 3.8.0.226 up to 3.9.0.491 -->
+
+> **In 3.8**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 3.7.0.328 up to 3.8.0.226 -->
+
+> **In 3.7**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
@@ -1066,6 +1420,18 @@ every client has sent `ClientReady`.
 > **In 3.11–3.12**
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
+
+<!-- holds from 3.12.0.251 up to 3.13.0.399 -->
+
+> **In 3.12**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 3.11.0.306 up to 3.12.0.251 -->
+
+> **In 3.11**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 3.10.0.237 up to 3.14.0.700 -->
 
@@ -1112,6 +1478,36 @@ every client has sent `ClientReady`.
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
 
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+
+> **In 4.3**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+
+> **In 4.1**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -1133,7 +1529,7 @@ every client has sent `ClientReady`.
 
 > **In 4.5–4.16**
 >
-> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names.
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The registration answers (`Registered`) pair each player with a client id, and the latest `SeatLoadProgress` for that client gives the card its progress and, on the client's own card only, its ping. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 

@@ -265,7 +265,7 @@
         {
           "name": "flags",
           "type": "u16",
-          "note": "How each particle of the group behaves, one bit each:"
+          "note": "How each particle of the group behaves, one bit each."
         },
         {
           "name": "targetBone",
@@ -297,53 +297,6 @@
     },
     {
       "from": "1.0.0.146",
-      "until": "1.0.0.150",
-      "fields": [
-        {
-          "name": "package",
-          "type": "u32",
-          "note": "Which set of art and sound the client draws them with."
-        },
-        {
-          "name": "particle",
-          "type": "u32",
-          "note": "Which particle, by the number its name gives, as spec/objects.md works it out."
-        },
-        {
-          "name": "flags",
-          "type": "u16",
-          "note": "How each particle of the group behaves, one bit each:"
-        },
-        {
-          "name": "targetBone",
-          "type": "u32",
-          "note": "Where on the unit aimed at they hang, by the number the name of that place gives, as spec/objects.md works it out."
-        },
-        {
-          "name": "bone",
-          "type": "u32",
-          "note": "Where on the unit that made them they hang, by the same reading."
-        },
-        {
-          "name": "particleCount",
-          "type": "u8",
-          "note": "How many particles follow."
-        },
-        {
-          "name": "particles",
-          "type": "array",
-          "count": "particleCount",
-          "note": "The particles themselves.",
-          "items": {
-            "type": "struct",
-            "struct": "Particle",
-            "name": "drawn"
-          }
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.150",
       "until": "4.17.0.233",
       "fields": [
         {

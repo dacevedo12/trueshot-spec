@@ -787,7 +787,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to: an active prop takes it from the bits below whatever they hold, and scenery reads nothing here.",
+          "note": "The side the prop belongs to. An active prop takes it from the bits below whatever they hold, and scenery reads nothing here.",
           "size": 4,
           "bits": [
             {
@@ -919,7 +919,8 @@
               "width": 23,
               "note": "Unused; a server writes zero."
             }
-          ]
+          ],
+          "note": "The side the prop belongs to."
         },
         {
           "name": "skillLevel",
@@ -1162,7 +1163,8 @@
               "width": 23,
               "note": "Unused; a server writes zero."
             }
-          ]
+          ],
+          "note": "The side the prop belongs to."
         },
         {
           "name": "skillLevel",
@@ -1282,7 +1284,8 @@
               "width": 23,
               "note": "Unused; a server writes zero."
             }
-          ]
+          ],
+          "note": "The side the prop belongs to."
         },
         {
           "name": "skillLevel",
@@ -1402,7 +1405,8 @@
               "width": 23,
               "note": "Unused; a server writes zero."
             }
-          ]
+          ],
+          "note": "The side the prop belongs to."
         },
         {
           "name": "skillLevel",
@@ -1522,7 +1526,8 @@
               "width": 23,
               "note": "Unused; a server writes zero."
             }
-          ]
+          ],
+          "note": "The side the prop belongs to."
         },
         {
           "name": "skillLevel",
@@ -1642,7 +1647,8 @@
               "width": 23,
               "note": "Unused; a server writes zero."
             }
-          ]
+          ],
+          "note": "The side the prop belongs to."
         },
         {
           "name": "skillLevel",
@@ -1750,7 +1756,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to: an active prop takes it from the bits below whatever they hold, and scenery reads nothing here.",
+          "note": "The side the prop belongs to. An active prop takes it from the bits below whatever they hold, and scenery reads nothing here.",
           "size": 4,
           "bits": [
             {
@@ -1885,7 +1891,8 @@
               "width": 23,
               "note": "Unused; a server writes zero."
             }
-          ]
+          ],
+          "note": "The side the prop belongs to."
         },
         {
           "name": "skillLevel",
@@ -1906,7 +1913,8 @@
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery"
+              "name": "scenery",
+              "note": "Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -2005,7 +2013,8 @@
               "width": 23,
               "note": "Unused; a server writes zero."
             }
-          ]
+          ],
+          "note": "The side the prop belongs to."
         },
         {
           "name": "skillLevel",
@@ -2026,7 +2035,8 @@
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery"
+              "name": "scenery",
+              "note": "Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -2125,7 +2135,8 @@
               "width": 7,
               "note": "Unused; a server writes zero."
             }
-          ]
+          ],
+          "note": "The side the prop belongs to."
         },
         {
           "name": "skillLevel",
@@ -2146,7 +2157,8 @@
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery"
+              "name": "scenery",
+              "note": "Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -2356,7 +2368,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
+          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
           "size": 2,
           "bits": [
             {
@@ -2389,7 +2401,8 @@
               "name": "active"
             },
             "1": {
-              "name": "scenery"
+              "name": "scenery",
+              "note": "Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -2476,7 +2489,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
+          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
           "size": 2,
           "bits": [
             {
@@ -2509,7 +2522,8 @@
               "name": "active"
             },
             "1": {
-              "name": "scenery"
+              "name": "scenery",
+              "note": "Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -2729,7 +2743,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
+          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
           "size": 2,
           "bits": [
             {
@@ -2763,7 +2777,8 @@
               "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
             },
             "1": {
-              "name": "scenery"
+              "name": "scenery",
+              "note": "Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -2983,7 +2998,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
+          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
           "size": 2,
           "bits": [
             {
@@ -3236,7 +3251,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
+          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
           "size": 2,
           "bits": [
             {
@@ -3661,7 +3676,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
+          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
           "size": 2,
           "bits": [
             {
@@ -3696,7 +3711,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees), offset and scale; not side or rank."
+              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees), offset and scale; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -3803,7 +3818,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
+          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
           "size": 2,
           "bits": [
             {
@@ -3838,7 +3853,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees), offset and scale; not side or rank."
+              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees), offset and scale; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },

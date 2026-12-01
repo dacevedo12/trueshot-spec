@@ -330,7 +330,7 @@
         {
           "name": "to",
           "type": "u8",
-          "note": "The slot it goes to, never the one from names; a client sends only 0 to 5."
+          "note": "The slot it goes to, never the one from names. A client sends only 0 to 5."
         }
       ]
     },
@@ -392,44 +392,6 @@
     },
     {
       "from": "3.10.0.237",
-      "until": "3.11.0.306",
-      "channel": "requests",
-      "command": 32,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "from",
-          "type": "u8",
-          "note": "The slot the item leaves, which a client sends only from 0 to 5."
-        },
-        {
-          "name": "to",
-          "type": "u8",
-          "note": "The slot it goes to, never the one from names; a client sends only 0 to 5."
-        }
-      ]
-    },
-    {
-      "from": "3.11.0.306",
-      "until": "3.13.0.399",
-      "channel": "requests",
-      "command": 32,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "from",
-          "type": "u8"
-        },
-        {
-          "name": "to",
-          "type": "u8"
-        }
-      ]
-    },
-    {
-      "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "requests",
       "command": 32,
@@ -444,7 +406,7 @@
         {
           "name": "to",
           "type": "u8",
-          "note": "The slot it goes to, never the one from names; a client sends only 0 to 5."
+          "note": "The slot it goes to, never the one from names. A client sends only 0 to 5."
         }
       ]
     },
@@ -462,7 +424,8 @@
         },
         {
           "name": "to",
-          "type": "u8"
+          "type": "u8",
+          "note": "The slot it goes to, never the one from names."
         }
       ]
     },
@@ -482,7 +445,7 @@
         {
           "name": "to",
           "type": "u8",
-          "note": "The slot it goes to, never the one from names; a client sends only 0 to 6, and only where each item may stand in the other's slot."
+          "note": "The slot it goes to, never the one from names. A client sends only 0 to 6, and only where each item may stand in the other's slot."
         }
       ]
     },
@@ -496,11 +459,13 @@
       "fields": [
         {
           "name": "from",
-          "type": "u8"
+          "type": "u8",
+          "note": "The slot the item leaves, which a client sends only from 0 to 6."
         },
         {
           "name": "to",
-          "type": "u8"
+          "type": "u8",
+          "note": "The slot it goes to, never the one from names."
         }
       ]
     },
@@ -520,7 +485,7 @@
         {
           "name": "to",
           "type": "u8",
-          "note": "The slot it goes to, never the one from names; a client sends only 0 to 6."
+          "note": "The slot it goes to, never the one from names. A client sends only 0 to 6."
         }
       ]
     },
@@ -538,7 +503,8 @@
         },
         {
           "name": "to",
-          "type": "u8"
+          "type": "u8",
+          "note": "The slot it goes to, never the one from names."
         }
       ]
     },
@@ -558,7 +524,7 @@
         {
           "name": "to",
           "type": "u8",
-          "note": "The slot it goes to, never the one from names; a 4.20 client sends only 0 to 5."
+          "note": "The slot it goes to, never the one from names. A 4.20 client sends only 0 to 5."
         }
       ]
     }

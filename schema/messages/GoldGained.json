@@ -53,7 +53,8 @@
           "type": "f32",
           "note": "How much."
         }
-      ]
+      ],
+      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source."
     },
     {
       "from": "0.9.25.24",
@@ -104,7 +105,8 @@
           "type": "f32",
           "note": "How much."
         }
-      ]
+      ],
+      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source."
     },
     {
       "from": "1.0.0.25",
@@ -180,7 +182,8 @@
           "type": "f32",
           "note": "How much."
         }
-      ]
+      ],
+      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source."
     },
     {
       "from": "1.0.0.74",
@@ -230,7 +233,8 @@
           "type": "f32",
           "note": "How much."
         }
-      ]
+      ],
+      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source."
     },
     {
       "from": "1.0.0.86",
@@ -281,7 +285,8 @@
           "type": "f32",
           "note": "How much."
         }
-      ]
+      ],
+      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source."
     },
     {
       "from": "1.0.0.96",
@@ -332,7 +337,8 @@
           "type": "f32",
           "note": "How much."
         }
-      ]
+      ],
+      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source."
     },
     {
       "from": "1.0.0.110",
@@ -383,7 +389,8 @@
           "type": "f32",
           "note": "How much."
         }
-      ]
+      ],
+      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source."
     },
     {
       "from": "1.0.0.124",
@@ -408,7 +415,8 @@
           "type": "f32",
           "note": "How much."
         }
-      ]
+      ],
+      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source."
     },
     {
       "from": "1.0.0.126",
@@ -686,7 +694,8 @@
           "type": "f32",
           "note": "How much."
         }
-      ]
+      ],
+      "note": "It grants no gold."
     },
     {
       "from": "3.6.0.388",
@@ -716,32 +725,7 @@
     },
     {
       "from": "3.7.0.328",
-      "until": "3.10.0.237",
-      "channel": "events",
-      "command": 34,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The unit it is shown for."
-        },
-        {
-          "name": "source",
-          "type": "u32",
-          "note": "What it came from, or zero where nothing did."
-        },
-        {
-          "name": "amount",
-          "type": "f32",
-          "note": "How much."
-        }
-      ]
-    },
-    {
-      "from": "3.10.0.237",
-      "until": "3.11.0.306",
+      "until": "3.13.0.399",
       "channel": "events",
       "command": 34,
       "direction": "serverToClient",
@@ -764,31 +748,6 @@
         }
       ],
       "note": "It grants no gold."
-    },
-    {
-      "from": "3.11.0.306",
-      "until": "3.13.0.399",
-      "channel": "events",
-      "command": 34,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The unit it is shown for."
-        },
-        {
-          "name": "source",
-          "type": "u32",
-          "note": "What it came from, or zero where nothing did."
-        },
-        {
-          "name": "amount",
-          "type": "f32",
-          "note": "How much."
-        }
-      ]
     },
     {
       "from": "3.13.0.399",
@@ -818,82 +777,6 @@
     },
     {
       "from": "3.14.0.700",
-      "until": "4.4.0.1858",
-      "channel": "events",
-      "command": 34,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The unit it is shown for."
-        },
-        {
-          "name": "source",
-          "type": "u32",
-          "note": "What it came from, or zero where nothing did."
-        },
-        {
-          "name": "amount",
-          "type": "f32",
-          "note": "How much."
-        }
-      ]
-    },
-    {
-      "from": "4.4.0.1858",
-      "until": "4.5.0.260",
-      "channel": "events",
-      "command": 34,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The unit it is shown for."
-        },
-        {
-          "name": "source",
-          "type": "u32",
-          "note": "What it came from, or zero where nothing did."
-        },
-        {
-          "name": "amount",
-          "type": "f32",
-          "note": "How much."
-        }
-      ],
-      "note": "It grants no gold."
-    },
-    {
-      "from": "4.5.0.260",
-      "until": "4.17.0.233",
-      "channel": "events",
-      "command": 34,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The unit it is shown for."
-        },
-        {
-          "name": "source",
-          "type": "u32",
-          "note": "What it came from, or zero where nothing did."
-        },
-        {
-          "name": "amount",
-          "type": "f32",
-          "note": "How much."
-        }
-      ]
-    },
-    {
-      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "events",
       "command": 34,

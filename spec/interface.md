@@ -229,9 +229,63 @@ point for a player's view with `CameraBehaviour`.
 > A server that needs a client's view reports while its camera is locked frees
 > it with `CameraLockSet`.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.111 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
 
-> **In 0.9.25.24–1.0.0.110**
+> **In 0.9.25.24–1.0.0.86**
+>
+> `Camera` names one point, the one the view looks at.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `Camera` names one point, the one the view looks at. A client's view report, `Camera`, goes out as its view moves more than 200 units, at most every tenth of a second, and never while its view is locked; a report sent again until answered can come sooner.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> `Camera` names one point, the one the view looks at.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.103 -->
+
+> **In 1.0.0.97–1.0.0.102**
+>
+> `Camera` names one point, the one the view looks at. A client's view report, `Camera`, goes out as its view moves more than 200 units, at most every tenth of a second, and never while its view is locked; a report sent again until answered can come sooner.
+
+<!-- holds from 1.0.0.72 up to 1.0.0.74 -->
+
+> **In 1.0.0.72–1.0.0.73**
+>
+> A client's view report, `Camera`, goes out as its view moves more than 200 units, at most every tenth of a second, and never while its view is locked; a report sent again until answered can come sooner.
+
+<!-- holds from 1.0.0.70 up to 1.0.0.72 -->
+
+> **In 1.0.0.70–1.0.0.71**
+>
+> A client's view report, `Camera`, goes out as its view moves more than 200 units, at most every tenth of a second, and never while its view is locked; a report sent again until answered can come sooner.
+
+<!-- holds from 1.0.0.63 up to 1.0.0.70 -->
+
+> **In 1.0.0.63–1.0.0.69**
+>
+> A client's view report, `Camera`, goes out as its view moves more than 200 units, at most every tenth of a second, and never while its view is locked; a report sent again until answered can come sooner.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.63 -->
+
+> **In 1.0.0.61–1.0.0.62**
+>
+> A client's view report, `Camera`, goes out as its view moves more than 200 units, at most every tenth of a second, and never while its view is locked; a report sent again until answered can come sooner.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.110 -->
+
+> **In 1.0.0.103–1.0.0.109**
+>
+> `Camera` names one point, the one the view looks at. A client's view report, `Camera`, goes out as its view moves more than 200 units, at most every tenth of a second, and never while its view is locked; a report sent again until answered can come sooner.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
 >
 > `Camera` names one point, the one the view looks at.
 
@@ -394,6 +448,78 @@ point for a player's view with `CameraBehaviour`.
 > A client's view report, `Camera`, goes out as its view moves, and never while
 > its view is locked.
 
+<!-- holds from 4.9.0.239 up to 4.10.0.369 -->
+
+> **In 4.9**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.8.0.189 up to 4.9.0.239 -->
+
+> **In 4.8**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.7.0.296 up to 4.8.0.189 -->
+
+> **In 4.7**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.6.0.193 up to 4.7.0.296 -->
+
+> **In 4.6**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.5.0.260 up to 4.6.0.193 -->
+
+> **In 4.5**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.16.0.238 up to 4.17.0.233 -->
+
+> **In 4.16**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.15.0.238 up to 4.16.0.238 -->
+
+> **In 4.15**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.14.0.362 up to 4.15.0.238 -->
+
+> **In 4.14**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.13.0.265 up to 4.14.0.362 -->
+
+> **In 4.13**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.12.0.356 up to 4.13.0.265 -->
+
+> **In 4.12**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.11.0.386 up to 4.12.0.356 -->
+
+> **In 4.11**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
+<!-- holds from 4.10.0.369 up to 4.11.0.386 -->
+
+> **In 4.10**
+>
+> A client's view report, `Camera`, goes out as its view moves, and never while its view is locked.
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
@@ -537,6 +663,12 @@ alone closes the shop and turns off its key.
 >
 > A message that locks other input along with the shop stops the shop opening,
 > but leaves an open shop open and its key on.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A message that locks other input along with the shop stops the shop opening, but leaves an open shop open and its key on.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

@@ -370,7 +370,7 @@
     },
     {
       "from": "3.13.0.399",
-      "until": "3.14.0.700",
+      "until": "4.1.0.171",
       "channel": "events",
       "command": 228,
       "direction": "serverToClient",
@@ -390,26 +390,6 @@
       "note": "It adds the amount to the gold the champion is counted as having earned, and leaves the gold it holds as it is."
     },
     {
-      "from": "3.14.0.700",
-      "until": "4.1.0.171",
-      "channel": "events",
-      "command": 228,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "owner",
-          "type": "u32",
-          "note": "The champion credited."
-        },
-        {
-          "name": "amount",
-          "type": "f32",
-          "note": "How much gold."
-        }
-      ]
-    },
-    {
       "from": "4.1.0.171",
       "until": "4.4.0.1858",
       "channel": "events",
@@ -427,7 +407,8 @@
           "type": "f32",
           "note": "How much gold."
         }
-      ]
+      ],
+      "note": "It adds the amount to the gold the champion is counted as having earned, and leaves the gold it holds as it is."
     },
     {
       "from": "4.4.0.1858",

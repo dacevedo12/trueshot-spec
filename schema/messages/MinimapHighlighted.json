@@ -73,7 +73,8 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which part of the minimap blinks; a server sends 0, its camera button."
         }
       ]
     },
@@ -102,7 +103,8 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which part of the minimap blinks; a server sends 0, its camera button."
         }
       ]
     },
@@ -116,7 +118,8 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which part of the minimap blinks; a server sends 0, its camera button."
         }
       ]
     },

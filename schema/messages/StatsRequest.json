@@ -320,7 +320,8 @@
       "fields": [
         {
           "name": "moduleOne",
-          "type": "u32"
+          "type": "u32",
+          "note": "One of three values a client reports about software it has detected alongside itself."
         },
         {
           "name": "moduleTwo",
@@ -328,7 +329,8 @@
         },
         {
           "name": "moduleThree",
-          "type": "u32"
+          "type": "u32",
+          "note": "The third."
         },
         {
           "name": "appearance",
@@ -352,7 +354,7 @@
         {
           "name": "moduleOne",
           "type": "u32",
-          "note": "One of three values a client reports about software it has detected alongside itself: once, after it first finds such software, a number that software's name gives; zero otherwise."
+          "note": "One of three values a client reports about software it has detected alongside itself. Once, after it first finds such software, a number that software's name gives; zero otherwise."
         },
         {
           "name": "moduleTwo",
@@ -362,7 +364,7 @@
         {
           "name": "moduleThree",
           "type": "u32",
-          "note": "The third: when that software was built, sent with the first; zero otherwise."
+          "note": "The third. When that software was built, sent with the first; zero otherwise."
         },
         {
           "name": "appearance",

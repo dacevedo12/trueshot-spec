@@ -504,7 +504,7 @@
           ]
         }
       ],
-      "note": "A client gives the new unit its id and node, deleting nothing first, and fails where it cannot make the unit. Where clone names a unit it holds, a client links the new unit to it as a clone and copies its current state: health, resource, their maxima and its other stats; zero or an unknown id leaves no link. The header names the unit that put it there; a client reads nothing of it."
+      "note": "A client gives the new unit its id and node, deleting nothing first, and fails where it cannot make the unit. Where clone names a unit it holds, a client links the new unit to it as a clone and copies its current state: health, resource, their maxima and its other stats; zero or an unknown id leaves no link. The header names the unit that put it there. A client reads nothing of it."
     },
     {
       "from": "1.0.0.61",
@@ -591,7 +591,8 @@
             }
           ]
         }
-      ]
+      ],
+      "note": "The header names the unit that put it there."
     },
     {
       "from": "1.0.0.63",
@@ -678,7 +679,8 @@
             }
           ]
         }
-      ]
+      ],
+      "note": "The header names the unit that put it there."
     },
     {
       "from": "1.0.0.74",
@@ -1219,7 +1221,7 @@
           ]
         }
       ],
-      "note": "A client deletes no object first; where one already holds the new unit's id, both answer to it. It does nothing more where it cannot make the unit. clone, where nonzero, is copied, state and inventory. The header names the unit that put it there; a client reads nothing of it."
+      "note": "A client deletes no object first; where one already holds the new unit's id, both answer to it. It does nothing more where it cannot make the unit. clone, where nonzero, is copied, state and inventory. The header names the unit that put it there. A client reads nothing of it."
     },
     {
       "from": "1.0.0.97",
@@ -1312,7 +1314,8 @@
             }
           ]
         }
-      ]
+      ],
+      "note": "The header names the unit that put it there."
     },
     {
       "from": "1.0.0.103",
@@ -1405,7 +1408,8 @@
             }
           ]
         }
-      ]
+      ],
+      "note": "The header names the unit that put it there."
     },
     {
       "from": "1.0.0.107",
@@ -1498,7 +1502,8 @@
             }
           ]
         }
-      ]
+      ],
+      "note": "The header names the unit that put it there."
     },
     {
       "from": "1.0.0.109",
@@ -1591,7 +1596,8 @@
             }
           ]
         }
-      ]
+      ],
+      "note": "The header names the unit that put it there."
     },
     {
       "from": "1.0.0.110",

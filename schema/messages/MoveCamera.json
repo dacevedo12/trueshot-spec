@@ -594,7 +594,7 @@
         {
           "name": "travelTime",
           "type": "f32",
-          "note": "How long the view takes to get there, in seconds."
+          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground."
         }
       ]
     },
@@ -662,7 +662,7 @@
         {
           "name": "travelTime",
           "type": "f32",
-          "note": "How long the view takes to get there, in seconds."
+          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground."
         }
       ]
     },
@@ -730,7 +730,7 @@
         {
           "name": "travelTime",
           "type": "f32",
-          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground; zero or less moves nothing."
+          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground. Zero or less moves nothing."
         }
       ],
       "note": "Only the client whose own champion the header names moves its view; others, and every client where the header names no champion, take the message and do nothing."
@@ -799,7 +799,7 @@
         {
           "name": "travelTime",
           "type": "f32",
-          "note": "How long the view takes to get there, in seconds."
+          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground."
         }
       ]
     },

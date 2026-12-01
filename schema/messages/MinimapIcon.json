@@ -507,7 +507,7 @@
         {
           "name": "changeIcon",
           "type": "u8",
-          "note": "1 to replace the unit's minimap icon with icon; any other value leaves it, and icon has no effect."
+          "note": "1 to replace the unit's minimap icon with icon. Any other value leaves it, and icon has no effect."
         },
         {
           "name": "icon",
@@ -546,7 +546,8 @@
         },
         {
           "name": "changeIcon",
-          "type": "u8"
+          "type": "u8",
+          "note": "1 to replace the unit's minimap icon with icon."
         },
         {
           "name": "icon",
@@ -583,7 +584,8 @@
         },
         {
           "name": "changeIcon",
-          "type": "u8"
+          "type": "u8",
+          "note": "1 to replace the unit's minimap icon with icon."
         },
         {
           "name": "icon",

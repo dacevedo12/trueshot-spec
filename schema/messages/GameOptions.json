@@ -6,86 +6,6 @@
   "revisions": [
     {
       "from": "3.01.0.1",
-      "until": "3.14.0.700",
-      "channel": "requests",
-      "command": 70,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "options",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "autoAttack",
-              "width": 1,
-              "note": "Set while the client attacks without being told to."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Always clear: a client writes the whole byte as 0 or 1."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "from": "3.14.0.700",
-      "until": "4.4.0.1858",
-      "channel": "requests",
-      "command": 70,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "options",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "autoAttack",
-              "width": 1
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Always clear: a client writes the whole byte as 0 or 1."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "from": "4.4.0.1858",
-      "until": "4.5.0.260",
-      "channel": "requests",
-      "command": 70,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "options",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "autoAttack",
-              "width": 1,
-              "note": "Set while the client attacks without being told to."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Always clear: a client writes the whole byte as 0 or 1."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "from": "4.5.0.260",
       "until": "4.11.0.386",
       "channel": "requests",
       "command": 70,
@@ -99,7 +19,8 @@
           "bits": [
             {
               "name": "autoAttack",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client attacks without being told to."
             },
             {
               "name": "unused",
@@ -112,32 +33,6 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.17.0.233",
-      "channel": "requests",
-      "command": 71,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "options",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "autoAttack",
-              "width": 1
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Always clear: a client writes the whole byte as 0 or 1."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "requests",
       "command": 71,
@@ -178,7 +73,8 @@
           "bits": [
             {
               "name": "autoAttack",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client attacks without being told to."
             },
             {
               "name": "unused",

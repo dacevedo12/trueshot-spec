@@ -60,7 +60,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot: from 120 up, a summoner slot, less 120; from 60 to 119, the unit's own spell slot, less 60; below 60, the unit's effect at that index, used only where it exists."
+          "note": "Which slot. From 120 up, a summoner slot, less 120; from 60 to 119, the unit's own spell slot, less 60; below 60, the unit's effect at that index, used only where it exists."
         },
         {
           "name": "values",
@@ -105,7 +105,8 @@
         },
         {
           "name": "slot",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which slot."
         },
         {
           "name": "values",
@@ -151,7 +152,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot: from 120 up, a summoner slot, less 120; from 60 to 119, the unit's own spell slot, less 60; below 60, a further number of the unit's."
+          "note": "Which slot. From 120 up, a summoner slot, less 120; from 60 to 119, the unit's own spell slot, less 60; below 60, a further number of the unit's."
         },
         {
           "name": "values",

@@ -373,7 +373,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did.",
+          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set; a click at most once in three seconds.",
           "values": {
             "0": {
               "name": "enter",
@@ -571,7 +571,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did.",
+          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set; a click at most once in three seconds.",
           "values": {
             "0": {
               "name": "enter",
@@ -604,7 +604,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did.",
+          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set; a click at most once in three seconds.",
           "values": {
             "0": {
               "name": "enter",
@@ -914,7 +914,8 @@
             "2": {
               "name": "click"
             }
-          }
+          },
+          "note": "Pointing and leaving are sent only for a quest activated with its first flag set; a click at most once in three seconds."
         },
         {
           "name": "quest",

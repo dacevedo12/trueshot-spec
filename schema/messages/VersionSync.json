@@ -112,7 +112,8 @@
       "fields": [
         {
           "name": "agreement",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero where the builds agree, letting the client go on into the game. For 0 a client shows both versions, reports a build mismatch and leaves."
         },
         {
           "name": "map",
@@ -419,7 +420,8 @@
       "fields": [
         {
           "name": "agreement",
-          "type": "u8"
+          "type": "u8",
+          "note": "A server writes 1."
         },
         {
           "name": "map",
@@ -457,7 +459,7 @@
         {
           "name": "agreement",
           "type": "u8",
-          "note": "A server writes 1: any other value has the client report a build mismatch and end. For 0 it first shows both versions; for any other it shows nothing."
+          "note": "A server writes 1. Any other value has the client report a build mismatch and end. For 0 it first shows both versions; for any other it shows nothing."
         },
         {
           "name": "map",
@@ -495,7 +497,8 @@
       "fields": [
         {
           "name": "agreement",
-          "type": "u8"
+          "type": "u8",
+          "note": "A server writes 1."
         },
         {
           "name": "map",
@@ -532,7 +535,8 @@
       "fields": [
         {
           "name": "agreement",
-          "type": "u8"
+          "type": "u8",
+          "note": "A server writes 1."
         },
         {
           "name": "map",
@@ -569,7 +573,8 @@
       "fields": [
         {
           "name": "agreement",
-          "type": "u8"
+          "type": "u8",
+          "note": "A server writes 1."
         },
         {
           "name": "map",
@@ -613,7 +618,8 @@
       "fields": [
         {
           "name": "agreement",
-          "type": "u8"
+          "type": "u8",
+          "note": "A server writes 1."
         },
         {
           "name": "map",
@@ -658,7 +664,7 @@
         {
           "name": "agreement",
           "type": "u8",
-          "note": "A server writes 1: any other value has the client leave. For 0 it first shows both versions; for any other it shows nothing."
+          "note": "A server writes 1. Any other value has the client leave. For 0 it first shows both versions; for any other it shows nothing."
         },
         {
           "name": "map",
@@ -703,7 +709,8 @@
       "fields": [
         {
           "name": "agreement",
-          "type": "u8"
+          "type": "u8",
+          "note": "A server writes 1."
         },
         {
           "name": "map",
@@ -748,7 +755,8 @@
       "fields": [
         {
           "name": "agreement",
-          "type": "u8"
+          "type": "u8",
+          "note": "A server writes 1."
         },
         {
           "name": "map",
@@ -793,7 +801,8 @@
       "fields": [
         {
           "name": "agreement",
-          "type": "u8"
+          "type": "u8",
+          "note": "A server writes 1."
         },
         {
           "name": "map",
@@ -838,7 +847,8 @@
       "fields": [
         {
           "name": "agreement",
-          "type": "u8"
+          "type": "u8",
+          "note": "A server writes 1."
         },
         {
           "name": "map",
@@ -1383,7 +1393,8 @@
           "bits": [
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "unused",
@@ -1491,7 +1502,8 @@
           "bits": [
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "unused",
@@ -2436,7 +2448,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
@@ -2568,7 +2581,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -2600,7 +2614,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
@@ -2732,7 +2747,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -2932,7 +2948,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
@@ -3107,7 +3124,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -3383,7 +3401,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
@@ -3558,7 +3577,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -3631,7 +3651,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
@@ -3810,7 +3831,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -3888,7 +3910,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
@@ -4067,7 +4090,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -4098,7 +4122,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "audioBackend",
@@ -4122,7 +4147,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "unused",
@@ -4423,7 +4449,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
@@ -4598,7 +4625,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -4635,7 +4663,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a hero's bounty when the hero kills a minion."
             },
             {
               "name": "audioBackend",
@@ -4659,7 +4688,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "bit10",
@@ -4700,7 +4730,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
@@ -4875,7 +4906,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -4912,7 +4944,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a hero's bounty when the hero kills a minion."
             },
             {
               "name": "audioBackend",
@@ -4936,7 +4969,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -5457,7 +5491,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -5486,7 +5521,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -5528,7 +5564,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a hero's bounty when the hero kills a minion."
             },
             {
               "name": "audioBackend",
@@ -5552,7 +5589,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -5799,7 +5837,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -5828,7 +5867,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -5865,7 +5905,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a hero's bounty when the hero kills a minion."
             },
             {
               "name": "audioBackend",
@@ -5889,7 +5930,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -6136,7 +6178,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -6165,7 +6208,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -6202,7 +6246,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a hero's bounty when the hero kills a minion."
             },
             {
               "name": "audioBackend",
@@ -6226,7 +6271,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -6483,7 +6529,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -6512,7 +6559,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -6549,7 +6597,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a hero's bounty when the hero kills a minion."
             },
             {
               "name": "audioBackend",
@@ -6573,7 +6622,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -7086,7 +7136,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -7250,7 +7301,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -7279,7 +7331,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -7316,7 +7369,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "audioBackend",
@@ -7343,7 +7397,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -7465,7 +7520,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -7629,7 +7685,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -7658,7 +7715,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -7695,7 +7753,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "audioBackend",
@@ -7722,7 +7781,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -7844,7 +7904,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -8008,7 +8069,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -8037,7 +8099,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -8074,7 +8137,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "audioBackend",
@@ -8101,7 +8165,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -8219,7 +8284,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -8383,7 +8449,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -8412,7 +8479,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -8449,7 +8517,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "audioBackend",
@@ -8472,7 +8541,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -8593,7 +8663,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -8757,7 +8828,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -8786,7 +8858,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -8823,7 +8896,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "audioBackend",
@@ -8846,7 +8920,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -8978,7 +9053,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -9142,7 +9218,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -9171,7 +9248,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -9208,7 +9286,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "audioBackend",
@@ -9231,7 +9310,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -9363,7 +9443,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -9527,7 +9608,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -9556,7 +9638,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -9593,7 +9676,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "audioBackend",
@@ -9616,7 +9700,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -9748,7 +9833,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -9919,7 +10005,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -9948,7 +10035,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -9985,7 +10073,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "audioBackend",
@@ -10008,7 +10097,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -10136,7 +10226,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -10307,7 +10398,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -10336,7 +10428,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -10373,7 +10466,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "audioBackend",
@@ -10396,7 +10490,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -10541,7 +10636,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -10712,7 +10808,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -10741,7 +10838,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -10778,7 +10876,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "animatedCursors",
@@ -10796,7 +10895,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -10941,7 +11041,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own, where it does not send them as event reports (features `eventReports` clear)."
             },
             {
               "name": "matched",
@@ -11112,7 +11213,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
         },
         {
           "name": "tipFlags",
@@ -11141,7 +11243,8 @@
             },
             {
               "name": "cycle",
-              "width": 1
+              "width": 1,
+              "note": "Set to have the box during play show every note in turn."
             },
             {
               "name": "unused",
@@ -11178,7 +11281,8 @@
             },
             {
               "name": "missileWarning",
-              "width": 1
+              "width": 1,
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way."
             },
             {
               "name": "animatedCursors",
@@ -11196,7 +11300,8 @@
             },
             {
               "name": "skillshotOutline",
-              "width": 1
+              "width": 1,
+              "note": "While aiming a line spell, the units it would hit are outlined."
             },
             {
               "name": "championIndicator",
@@ -11288,8 +11393,7 @@
             },
             {
               "name": "turretsPersist",
-              "width": 1,
-              "note": "Turrets stay as objects after they are destroyed."
+              "width": 1
             },
             {
               "name": "stateFlags",
@@ -11954,7 +12058,8 @@
         },
         {
           "name": "tip",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which note the client shows before play."
         },
         {
           "name": "tipColour",
@@ -12187,7 +12292,7 @@
         {
           "name": "tip",
           "type": "i8",
-          "note": "Which note the client shows before play; a number past the client's notes counts round from the first."
+          "note": "Which note the client shows before play. A number past the client's notes counts round from the first."
         },
         {
           "name": "tipColour",

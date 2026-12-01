@@ -117,6 +117,12 @@ names from the files.
 > `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
 > turret.
 
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> A word a name holds anywhere says what the object is, not only its opening, the first match winning: a minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a turret.
+
 <!-- holds from 0.9.25.24 up to 1.0.0.97 -->
 
 > **In 0.9.25.24–1.0.0.96**
@@ -302,7 +308,7 @@ names from the files.
 
 > **In 3.04–3.5**
 >
-> A word an object's path as `room.dsc` lists it holds anywhere, matched with its case, says what the object is, not the name its file gives, the first match winning: a minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a turret.
+> A word an object's path as `room.dsc` lists it holds anywhere, matched with its case, says what the object is, not the name its file gives, the first match winning: a minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a turret. A path holding `AIPath` makes no object.
 >
 > `room.dsc` lists each object as a `.sco`.
 
@@ -373,12 +379,6 @@ names from the files.
 **Objects and spawn points.** A champion begins at its side's spawn point,
 `__Spawn_T1` for Order and `__Spawn_T2` for Chaos.
 
-<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
-
-> **In 0.9.22.14–0.9.25.23**
->
-> A word a name holds anywhere says what the object is, not only its opening, the first match winning: a minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a turret.
-
 <!-- holds from 0.8.13.26 up to 3.11.0.306 -->
 
 > **In 0.8.13.26–3.10**
@@ -393,9 +393,261 @@ names from the files.
 > A champion begins on its side's spawn point itself, or at (6000, 0, 6000) on a
 > map with none.
 
-<!-- holds from 0.9.25.24 up to 4.18.0.271 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–4.17**
+> **In 0.9.25.24–0.9.25.35**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+
+> **In 3.03–3.6**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A spawn index of 6 or more begins the champion on the spawn point itself.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > A champion begins at its side's spawn point moved by an offset from
 > `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
@@ -412,18 +664,25 @@ names from the files.
 > In the section's name, n is how many players the side has plus the count
 > `SpawnStart` carries, added on both sides alike.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.140–1.0.0.150**
+> **In 1.0.0.140**
 >
 > In the section's name, n is how many players and bots the side has. A
 > champion begun on the spawn point itself faces along +X.
 
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
 
-> **In 1.0.0.151–3.02**
+> **In 1.0.0.141–1.0.0.149**
 >
-> A champion begun on the spawn point itself faces along +X.
+> In the section's name, n is how many players and bots the side has.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> In the section's name, n is how many players and bots the side has. A
+> champion begun on the spawn point itself faces along +X.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -433,12 +692,6 @@ names from the files.
 > `SpawnStart` carries for that side, the same n picking both the position and
 > the facing. A champion begun on the spawn point itself faces along +X.
 
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> A champion begun on the spawn point itself faces along +X.
-
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 3.6**
@@ -446,15 +699,41 @@ names from the files.
 > In the section's name, n is how many players and bots the side has. A
 > champion begun on the spawn point itself faces along +X.
 
-<!-- holds from 3.7.0.328 up to 3.13.0.399 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.7–3.12**
+> **In 3.10**
 >
 > A champion begun on the spawn point itself faces along +X.
 
-<!-- holds from 3.13.0.399 up to 4.18.0.271 -->
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
-> **In 3.13–4.17**
+> **In 3.13**
+>
+> In the section's name, n is how many players and bots the side has. A
+> champion begun on the spawn point itself faces along +X.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> In the section's name, n is how many players and bots the side has.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> In the section's name, n is how many players and bots the side has. A
+> champion begun on the spawn point itself faces along +X.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> In the section's name, n is how many players and bots the side has.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > In the section's name, n is how many players and bots the side has. A
 > champion begun on the spawn point itself faces along +X.

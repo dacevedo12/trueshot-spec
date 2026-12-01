@@ -82,7 +82,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
         }
       ]
     },
@@ -103,7 +104,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
         }
       ]
     },
@@ -146,7 +148,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
         }
       ]
     },
@@ -167,7 +170,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
         }
       ]
     },
@@ -413,7 +417,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "handle",
@@ -446,7 +451,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "handle",
@@ -479,7 +485,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "handle",
@@ -512,7 +519,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "handle",
@@ -738,7 +746,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "kind",
@@ -750,7 +759,8 @@
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion"
+              "name": "champion",
+              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
             }
           }
         },
@@ -785,7 +795,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "kind",
@@ -797,7 +808,8 @@
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion"
+              "name": "champion",
+              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
             }
           }
         },
@@ -930,7 +942,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "kind",
@@ -942,7 +955,8 @@
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion"
+              "name": "champion",
+              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
             }
           }
         },
@@ -1026,7 +1040,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "kind",
@@ -1038,7 +1053,8 @@
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion"
+              "name": "champion",
+              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
             }
           }
         },
@@ -1171,7 +1187,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "kind",
@@ -1183,7 +1200,8 @@
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion"
+              "name": "champion",
+              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
             }
           }
         },
@@ -1218,7 +1236,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "kind",
@@ -1230,7 +1249,8 @@
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion"
+              "name": "champion",
+              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
             }
           }
         },
@@ -1314,7 +1334,8 @@
         },
         {
           "name": "callback",
-          "type": "u8"
+          "type": "u8",
+          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
         },
         {
           "name": "kind",
@@ -1326,7 +1347,8 @@
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion"
+              "name": "champion",
+              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
             }
           }
         },

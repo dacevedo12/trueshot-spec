@@ -98,6 +98,12 @@ Payloads that gather several messages.
 
 > **In 1.0.0.87–1.0.0.95**
 >
+> In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
 > A container is the byte 255, then a count of entries in one byte, then the
 > entries one after another. The first entry is a length in one byte, the
 > command in one byte, the object identifier in four bytes, and then a body
@@ -150,6 +156,12 @@ Payloads that gather several messages.
 >
 > Where an entry's size bits read 63, its size is one byte that follows the
 > command and object identifier, just before the body.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own.
 
 <!-- holds from 1.0.0.111 up to 1.0.0.126 -->
 

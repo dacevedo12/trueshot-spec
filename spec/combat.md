@@ -1005,9 +1005,129 @@ into its death.
 >
 > A death that credits no killer still stops the unit's cast and attack.
 
+<!-- holds from 1.0.0.99 up to 1.0.0.103 -->
+
+> **In 1.0.0.99–1.0.0.102**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.98 up to 1.0.0.99 -->
+
+> **In 1.0.0.98**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
+
+> **In 1.0.0.97**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.109 up to 1.0.0.110 -->
+
+> **In 1.0.0.109**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.108 up to 1.0.0.109 -->
+
+> **In 1.0.0.108**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.107 up to 1.0.0.108 -->
+
+> **In 1.0.0.107**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.106 up to 1.0.0.107 -->
+
+> **In 1.0.0.106**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.105 up to 1.0.0.106 -->
+
+> **In 1.0.0.105**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.104 up to 1.0.0.105 -->
+
+> **In 1.0.0.104**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.104 -->
+
+> **In 1.0.0.103**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.125 up to 1.0.0.126 -->
+
+> **In 1.0.0.125**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.124 up to 1.0.0.125 -->
+
+> **In 1.0.0.124**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.123 up to 1.0.0.124 -->
+
+> **In 1.0.0.123**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.122 up to 1.0.0.123 -->
+
+> **In 1.0.0.122**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.120 up to 1.0.0.122 -->
+
+> **In 1.0.0.120–1.0.0.121**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.119 up to 1.0.0.120 -->
+
+> **In 1.0.0.119**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.117 up to 1.0.0.119 -->
+
+> **In 1.0.0.117–1.0.0.118**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.116 up to 1.0.0.117 -->
+
+> **In 1.0.0.116**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.113 up to 1.0.0.116 -->
+
+> **In 1.0.0.113–1.0.0.115**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.113 -->
+
+> **In 1.0.0.111–1.0.0.112**
 >
 > A death that credits no killer still stops the unit's cast and attack.
 
@@ -1150,9 +1270,113 @@ into its death.
 >
 > A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
 
-<!-- holds from 1.0.0.132 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 1.0.0.132–4.17**
+> **In 1.0.0.132**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
+> rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A death that credits no killer still stops the unit's cast and attack. Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
+> rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A death that credits no killer still stops the unit's cast and attack. Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
+> rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.151 up to 1.0.0.154 -->
+
+> **In 1.0.0.151–1.0.0.153**
+>
+> A death that credits no killer still stops the unit's cast and attack. Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.154 up to 3.01.0.1 -->
+
+> **In 1.0.0.154**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
+> rather than dead, without its death animation or death screen.
+
+<!-- holds from 3.01.0.1 up to 3.03.0.198 -->
+
+> **In 3.01–3.02**
+>
+> A death that credits no killer still stops the unit's cast and attack. Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+
+> **In 3.03–3.6**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
+> rather than dead, without its death animation or death screen.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A death that credits no killer still stops the unit's cast and attack. Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
+> rather than dead, without its death animation or death screen.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A death that credits no killer still stops the unit's cast and attack. Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
+> rather than dead, without its death animation or death screen.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A death that credits no killer still stops the unit's cast and attack. Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
+> rather than dead, without its death animation or death screen.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A death that credits no killer still stops the unit's cast and attack. Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
 > rather than dead, without its death animation or death screen.
@@ -1161,7 +1385,7 @@ into its death.
 
 > **In 4.18–4.19**
 >
-> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+> A death that credits no killer still stops the unit's cast and attack. Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

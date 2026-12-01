@@ -57,6 +57,17 @@ height (see [Space](space.md)).
 > A path that arrives before a client has loaded the map's ground grid is read
 > with a step of 1 in place of 2.
 
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `Movement` and `MovementAtSpeed` are compact: a path is a run of integer points, while positions elsewhere are world floats covering a far larger range (see [Space](space.md)). The two are related by an origin and a step:
+>
+> ```
+> encoded = truncate_toward_zero((world - origin) / 2)
+> world   = origin + 2 * encoded
+> ```
+
 <!-- holds from 1.0.0.99 up to 1.0.0.103 -->
 
 > **In 1.0.0.99–1.0.0.102**
@@ -146,6 +157,17 @@ height (see [Space](space.md)).
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
 
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> The two are related by an origin and a step:
+>
+> ```
+> encoded = truncate_toward_zero((world - origin) / 2)
+> world   = origin + 2 * encoded
+> ```
+
 <!-- holds from 1.0.0.125 up to 1.0.0.126 -->
 
 > **In 1.0.0.125**
@@ -232,6 +254,17 @@ height (see [Space](space.md)).
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
 
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> The two are related by an origin and a step:
+>
+> ```
+> encoded = truncate_toward_zero((world - origin) / 2)
+> world   = origin + 2 * encoded
+> ```
+
 <!-- holds from 1.0.0.131 up to 1.0.0.132 -->
 
 > **In 1.0.0.131**
@@ -290,6 +323,17 @@ height (see [Space](space.md)).
 > points, while positions elsewhere are world floats covering a far larger
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> The two are related by an origin and a step:
+>
+> ```
+> encoded = truncate_toward_zero((world - origin) / 2)
+> world   = origin + 2 * encoded
+> ```
 
 <!-- holds from 1.0.0.139 up to 1.0.0.140 -->
 
@@ -352,6 +396,17 @@ height (see [Space](space.md)).
 > points, while positions elsewhere are world floats covering a far larger
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> The two are related by an origin and a step:
+>
+> ```
+> encoded = truncate_toward_zero((world - origin) / 2)
+> world   = origin + 2 * encoded
+> ```
 
 <!-- holds from 1.0.0.149 up to 1.0.0.150 -->
 
@@ -436,6 +491,17 @@ height (see [Space](space.md)).
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
 
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> The two are related by an origin and a step:
+>
+> ```
+> encoded = truncate_toward_zero((world - origin) / 2)
+> world   = origin + 2 * encoded
+> ```
+
 <!-- holds from 3.02.0.30 up to 3.03.0.198 -->
 
 > **In 3.02**
@@ -495,6 +561,17 @@ height (see [Space](space.md)).
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
 
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> The two are related by an origin and a step:
+>
+> ```
+> encoded = truncate_toward_zero((world - origin) / 2)
+> world   = origin + 2 * encoded
+> ```
+
 <!-- holds from 3.5.0.68 up to 3.6.0.388 -->
 
 > **In 3.5**
@@ -532,6 +609,17 @@ height (see [Space](space.md)).
 > points, while positions elsewhere are world floats covering a far larger
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> The two are related by an origin and a step:
+>
+> ```
+> encoded = truncate_toward_zero((world - origin) / 2)
+> world   = origin + 2 * encoded
+> ```
 
 <!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
 
@@ -591,6 +679,17 @@ height (see [Space](space.md)).
 > points, while positions elsewhere are world floats covering a far larger
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> The two are related by an origin and a step:
+>
+> ```
+> encoded = truncate_toward_zero((world - origin) / 2)
+> world   = origin + 2 * encoded
+> ```
 
 <!-- holds from 4.9.0.239 up to 4.10.0.369 -->
 
@@ -897,7 +996,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -923,7 +1022,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -949,7 +1048,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -975,7 +1074,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1001,7 +1100,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -1027,7 +1126,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -1053,7 +1152,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -1079,7 +1178,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -1105,7 +1204,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -1131,7 +1230,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -1157,7 +1256,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -1183,7 +1282,7 @@ The origin a map's compact paths count from.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 >
-> A server MUST take the origin from the map it is hosting.
+> A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -1251,6 +1350,66 @@ Whether a path puts a unit at its start rather than walking it there.
 > **In 1.0.0.97–1.0.0.109**
 >
 > A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 1.0.0.99 up to 1.0.0.103 -->
+
+> **In 1.0.0.99–1.0.0.102**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 1.0.0.98 up to 1.0.0.99 -->
+
+> **In 1.0.0.98**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
+
+> **In 1.0.0.97**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 1.0.0.109 up to 1.0.0.110 -->
+
+> **In 1.0.0.109**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 1.0.0.108 up to 1.0.0.109 -->
+
+> **In 1.0.0.108**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 1.0.0.107 up to 1.0.0.108 -->
+
+> **In 1.0.0.107**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 1.0.0.106 up to 1.0.0.107 -->
+
+> **In 1.0.0.106**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 1.0.0.105 up to 1.0.0.106 -->
+
+> **In 1.0.0.105**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 1.0.0.104 up to 1.0.0.105 -->
+
+> **In 1.0.0.104**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.104 -->
+
+> **In 1.0.0.103**
+>
+> The token a receiving end remembers for a unit begins at zero.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -1367,6 +1526,24 @@ Whether a path puts a unit at its start rather than walking it there.
 >
 > A movement whose flag says so carries a token beside the unit (see `Movement`).
 
+<!-- holds from 3.9.0.491 up to 3.10.0.237 -->
+
+> **In 3.9**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 3.8.0.226 up to 3.9.0.491 -->
+
+> **In 3.8**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 3.7.0.328 up to 3.8.0.226 -->
+
+> **In 3.7**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
@@ -1389,6 +1566,18 @@ Whether a path puts a unit at its start rather than walking it there.
 > **In 3.11–3.12**
 >
 > A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 3.12.0.251 up to 3.13.0.399 -->
+
+> **In 3.12**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 3.11.0.306 up to 3.12.0.251 -->
+
+> **In 3.11**
+>
+> The token a receiving end remembers for a unit begins at zero.
 
 <!-- holds from 3.13.0.399 up to 4.5.0.260 -->
 

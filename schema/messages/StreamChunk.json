@@ -344,7 +344,7 @@
         {
           "name": "chunk",
           "type": "u32",
-          "note": "The chunk's id, or the key frame's. Key frames count separately, from 1."
+          "note": "The chunk's id, or the key frame's. Chunk 0 is dropped; chunks play in order from the one a client starts at, and a missing one after it stalls the stream. Key frames count separately, from 1."
         },
         {
           "name": "fragments",
@@ -389,7 +389,7 @@
         {
           "name": "duration",
           "type": "u32",
-          "note": "Seconds the chunk covers."
+          "note": "Seconds the chunk covers. A value too large holds a client that joins near the end on its loading screen."
         },
         {
           "name": "nextChunk",
@@ -415,7 +415,7 @@
         {
           "name": "chunk",
           "type": "u32",
-          "note": "The chunk's id, or the key frame's. Key frames count separately, from 1."
+          "note": "The chunk's id, or the key frame's. Chunk 0 is dropped; chunks play in order from the one a client starts at, and a missing one after it stalls the stream. Key frames count separately, from 1."
         },
         {
           "name": "fragments",
@@ -460,7 +460,7 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "Seconds the chunk covers."
+          "note": "Seconds the chunk covers. A value too large holds a client that joins near the end on its loading screen."
         },
         {
           "name": "nextChunk",
@@ -558,7 +558,7 @@
         {
           "name": "chunk",
           "type": "u32",
-          "note": "The chunk's id, or the key frame's. Key frames count separately, from 1."
+          "note": "The chunk's id, or the key frame's. Chunk 0 is dropped; chunks play in order from the one a client starts at, and a missing one after it stalls the stream. Key frames count separately, from 1."
         },
         {
           "name": "fragments",
@@ -603,7 +603,7 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "Seconds the chunk covers."
+          "note": "Seconds the chunk covers. A value too large holds a client that joins near the end on its loading screen."
         },
         {
           "name": "nextChunk",
@@ -630,7 +630,7 @@
         {
           "name": "chunk",
           "type": "u32",
-          "note": "The chunk's id, or the key frame's. Key frames count separately, from 1."
+          "note": "The chunk's id, or the key frame's. Chunk 0 is dropped; chunks play in order from the one a client starts at, and a missing one after it stalls the stream. Key frames count separately, from 1."
         },
         {
           "name": "fragments",
@@ -675,7 +675,7 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "Seconds the chunk covers."
+          "note": "Seconds the chunk covers. A value too large holds a client that joins near the end on its loading screen."
         },
         {
           "name": "nextChunk",
@@ -702,7 +702,7 @@
         {
           "name": "chunk",
           "type": "u32",
-          "note": "The chunk's id, or the key frame's. Key frames count separately, from 1."
+          "note": "The chunk's id, or the key frame's. Chunk 0 is dropped; chunks play in order from the one a client starts at, and a missing one after it stalls the stream. Key frames count separately, from 1."
         },
         {
           "name": "fragments",
@@ -747,7 +747,7 @@
         {
           "name": "duration",
           "type": "u32",
-          "note": "Seconds the chunk covers."
+          "note": "Seconds the chunk covers. A value too large holds a client that joins near the end on its loading screen."
         },
         {
           "name": "nextChunk",

@@ -642,7 +642,8 @@
           "type": "f32",
           "note": "How fast it travels, in world units a second, along the other ground axis."
         }
-      ]
+      ],
+      "note": "Only a scripted missile acts on it; any other missile ignores it."
     },
     {
       "from": "3.13.0.399",
@@ -768,7 +769,8 @@
           "type": "f32",
           "note": "How fast it travels, in world units a second, along the other ground axis."
         }
-      ]
+      ],
+      "note": "Only a scripted missile acts on it; any other missile ignores it."
     },
     {
       "from": "4.4.0.1858",
