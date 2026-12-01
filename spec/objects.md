@@ -818,6 +818,94 @@ The `Barracks` names above belong to inhibitors, whatever the name says.
 `SpawnFromBarracks` is for putting a minion on the field from a spawn point,
 not from an inhibitor such as `Barracks_T1_C1`.
 
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
+> point, and creates nothing for one naming an inhibitor such as
+> `Barracks_T1_C1`.
+
 A server MUST name each object a map holds by the identifier its name gives.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->

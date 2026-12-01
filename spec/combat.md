@@ -445,11 +445,18 @@ into its death.
 > Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
 > rather than dead, without its death animation or death screen.
 
-How long a champion stays down is `DeathTimer`. A server asks a client to draw the
-world without colour while its champion is down with `GreyscaleWhenDead`. What led to a
-death is `DeathHistory`, which a client lays out for its player. An inhibitor's
-state, and how long it lasts, is `InhibitorState`. A server also reports a death
-for what a client draws on its map with `UnitDiedOnMap`.
+How long a champion stays down is `DeathTimer`. A server asks a client to draw
+the world without colour while its champion is down with `GreyscaleWhenDead`.
+What led to a death is `DeathHistory`. An inhibitor's state, and how long it
+lasts, is `InhibitorState`. A server also reports a death for what a client
+draws on its map with `UnitDiedOnMap`.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.58 -->
+
+> **In 1.0.0.25–1.0.0.57**
+>
+> What led to a death is `DeathHistory`, which a client lays out for its
+> player.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
