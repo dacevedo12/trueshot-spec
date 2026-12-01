@@ -15,7 +15,7 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
           "values": {
             "0": {
               "name": "no"
@@ -38,7 +38,6 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait.",
           "values": {
             "0": {
               "name": "no"
@@ -46,7 +45,8 @@
             "1": {
               "name": "yes"
             }
-          }
+          },
+          "note": "Whether the server is ready."
         }
       ]
     },
@@ -61,7 +61,7 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
           "values": {
             "0": {
               "name": "no"
@@ -84,7 +84,6 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait.",
           "values": {
             "0": {
               "name": "no"
@@ -92,7 +91,8 @@
             "1": {
               "name": "yes"
             }
-          }
+          },
+          "note": "Whether the server is ready."
         }
       ]
     },
@@ -107,7 +107,7 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
           "values": {
             "0": {
               "name": "no"
@@ -130,7 +130,6 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait.",
           "values": {
             "0": {
               "name": "no"
@@ -138,7 +137,8 @@
             "1": {
               "name": "yes"
             }
-          }
+          },
+          "note": "Whether the server is ready."
         }
       ]
     },
@@ -153,7 +153,7 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
           "values": {
             "0": {
               "name": "no"
@@ -176,7 +176,7 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
           "values": {
             "0": {
               "name": "no"
@@ -199,7 +199,7 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
           "values": {
             "0": {
               "name": "no"
@@ -222,7 +222,7 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
           "values": {
             "0": {
               "name": "no"
@@ -245,7 +245,7 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
           "values": {
             "0": {
               "name": "no"
@@ -268,7 +268,7 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
           "values": {
             "0": {
               "name": "no"
@@ -291,7 +291,7 @@
         {
           "name": "ready",
           "type": "u8",
-          "note": "Whether the server is ready; any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
           "values": {
             "0": {
               "name": "no"

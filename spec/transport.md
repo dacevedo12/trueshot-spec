@@ -30,15 +30,9 @@ states.
 > Stock ENet 1.2.5 serves a client as it stands: the header, the constants and
 > the commands are the release's own.
 
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.151 -->
 
-> **In 1.0.0.127–1.0.0.131**
->
-> The header and the commands are the release's own.
-
-<!-- holds from 1.0.0.132 up to 3.03.0.198 -->
-
-> **In 1.0.0.132–3.02**
+> **In 1.0.0.132–1.0.0.150**
 >
 > Stock ENet 1.2.5 serves a client once its transmission unit is clamped (see
 > below). The header and the commands are the release's own.
@@ -72,15 +66,27 @@ A server's verify connect MUST state the channel count, and the throttle
 interval, acceleration and deceleration, the connect command carried: a client
 abandons a connection whose verify connect states anything else.
 
-<!-- holds from 0.9.25.24 up to 3.13.0.399 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.151 -->
 
-> **In 0.9.25.24–3.12**
+> **In 0.9.25.24–1.0.0.150**
 >
 > A client asks for 7 channels.
 
-<!-- holds from 3.03.0.198 up to 4.21.0.0 -->
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
 
-> **In 3.03–4.20**
+> **In 3.03–3.6**
+>
+> A client asks for 7 channels.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client asks for 7 channels.
+
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+
+> **In 3.03–3.6**
 >
 > A client's connect command takes ENet's layout, except that two of its fields
 > carry one byte of meaning each. The peer id is the first of the two bytes ENet
@@ -91,9 +97,56 @@ abandons a connection whose verify connect states anything else.
 > session id is then the byte every header carries, and a server that reads
 > either field at ENet's width answers a client that never hears it.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
 
-> **In 3.10–4.20**
+> **In 3.7–3.9**
+>
+> A client's connect command takes ENet's layout, except that two of its fields carry one byte of meaning each. The peer id is the first of the two bytes ENet gives it, and the session id is the first of the four.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client's connect command takes ENet's layout, except that two of its fields
+> carry one byte of meaning each. The peer id is the first of the two bytes ENet
+> gives it, and the session id is the first of the four. The bytes after each
+> carry nothing a server reads, and a client fills them with anything.
+>
+> A server MUST take the peer id and the session id from those first bytes. The
+> session id is then the byte every header carries, and a server that reads
+> either field at ENet's width answers a client that never hears it.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A client's connect command takes ENet's layout, except that two of its fields carry one byte of meaning each. The peer id is the first of the two bytes ENet gives it, and the session id is the first of the four.
+
+<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+
+> **In 3.13–4.20**
+>
+> A client's connect command takes ENet's layout, except that two of its fields
+> carry one byte of meaning each. The peer id is the first of the two bytes ENet
+> gives it, and the session id is the first of the four. The bytes after each
+> carry nothing a server reads, and a client fills them with anything.
+>
+> A server MUST take the peer id and the session id from those first bytes. The
+> session id is then the byte every header carries, and a server that reads
+> either field at ENet's width answers a client that never hears it.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client reads the verify connect's peer id from the first of the two bytes
+> ENet gives it, and carries that byte in every header it sends. A server MUST
+> write the peer id in that byte, because one written at ENet's width puts its
+> high byte there.
+
+<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+
+> **In 3.13–4.20**
 >
 > A client reads the verify connect's peer id from the first of the two bytes
 > ENet gives it, and carries that byte in every header it sends. A server MUST
@@ -119,9 +172,9 @@ datagram.
 >
 > That constant is above what a client asks for, so a server needs no clamp.
 
-<!-- holds from 1.0.0.127 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.132 up to 4.21.0.0 -->
 
-> **In 1.0.0.127–4.20**
+> **In 1.0.0.132–4.20**
 >
 > That constant is below what a client asks for. A server MUST accept a
 > connection at a transmission unit no greater than the constant, by clamping
@@ -144,9 +197,9 @@ implementation of Blowfish interoperates with a client.
 What a server sends carries no padding. Trailing bytes that do not fill a block
 travel unchanged, so a payload shorter than one block travels in the clear.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.116 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.111 -->
 
-> **In 0.8.13.26–1.0.0.115**
+> **In 0.8.13.26–1.0.0.110**
 >
 > A client pads what it sends to a whole number of blocks and enciphers all of
 > it. The bytes it adds follow the message's own fields to the end of the
@@ -167,9 +220,16 @@ Both ends hold the key before a connection opens. Nothing on the wire
 negotiates it, and no exchange derives it. A client receives it as a launch
 argument.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.111 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.110**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client decodes nothing: its key is the first sixteen characters of the
+> argument, as they stand.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.111 -->
+
+> **In 0.9.25.24–1.0.0.110**
 >
 > A client decodes nothing: its key is the first sixteen characters of the
 > argument, as they stand.
@@ -211,9 +271,15 @@ argument.
 > argument of sixteen characters or fewer is the key as it stands, followed by
 > zero bytes up to sixteen.
 
-<!-- holds from 1.0.0.133 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
 
-> **In 1.0.0.133–1.0.0.140**
+> **In 1.0.0.133–1.0.0.139**
+>
+> An argument longer than sixteen characters holds the key in base64, and the key is the first sixteen bytes it decodes to.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
 >
 > An argument longer than sixteen characters holds the key in base64, and the
 > key is the first sixteen bytes it decodes to. Such an argument MUST decode to
@@ -224,9 +290,7 @@ argument.
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> An argument longer than sixteen characters holds the key in base64, and the
-> key is the first sixteen bytes it decodes to. An argument of sixteen
-> characters or fewer is the key as it stands.
+> An argument longer than sixteen characters holds the key in base64, and the key is the first sixteen bytes it decodes to.
 
 <!-- holds from 1.0.0.150 up to 3.04.0.78 -->
 
@@ -237,9 +301,15 @@ argument.
 > characters or fewer is the key as it stands, followed by zero bytes up to
 > sixteen.
 
-<!-- holds from 3.04.0.78 up to 3.11.0.306 -->
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
 
-> **In 3.04–3.10**
+> **In 3.04–3.5**
+>
+> An argument longer than sixteen characters holds the key in base64, and the key is the first sixteen bytes it decodes to.
+
+<!-- holds from 3.6.0.388 up to 3.11.0.306 -->
+
+> **In 3.6–3.10**
 >
 > An argument longer than sixteen characters holds the key in base64, and the
 > key is the first sixteen bytes it decodes to. An argument of sixteen

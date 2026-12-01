@@ -33,12 +33,6 @@ says. So:
 > so every later record in that group is read from the wrong place. The group's
 > `WaypointAck` is still sent.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> A client leaves that record's path unread, so every later record in that group is read from the wrong place.
-
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
@@ -77,12 +71,6 @@ says. So:
 > does not hold is not simply lost. A client leaves that record's path unread,
 > so every later record in that group is read from the wrong place. The group's
 > `WaypointAck` is still sent.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> A client leaves that record's path unread, so every later record in that group is read from the wrong place.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -181,9 +169,104 @@ for. Each family keeps its own numbers, and compares them in its own way.
 > A client compares no numbers on movements: it takes every path as it
 > arrives, whatever `syncId` it carries.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–1.0.0.60**
+>
+> `WaypointGroup`, `WaypointGroupAtSpeed`,
+> `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and
+> `SpellCastAnswer` where they carry one, share one count per unit, from -1. A
+> client takes a statement whose number is equal to the unit's or ahead of it;
+> a number 2<sup>30</sup> or more behind counts as ahead, so the count can
+> wrap. A group of movements carries one `syncId` for every unit in it. A
+> server MUST give each statement about a unit a number equal to or ahead of
+> the last it gave that unit.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `WaypointGroup`, `WaypointGroupAtSpeed`, `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and `SpellCastAnswer` where they carry one, share one count per unit, from -1. A group of movements carries one `syncId` for every unit in it.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.87 -->
+
+> **In 1.0.0.74–1.0.0.86**
+>
+> `WaypointGroup`, `WaypointGroupAtSpeed`,
+> `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and
+> `SpellCastAnswer` where they carry one, share one count per unit, from -1. A
+> client takes a statement whose number is equal to the unit's or ahead of it;
+> a number 2<sup>30</sup> or more behind counts as ahead, so the count can
+> wrap. A group of movements carries one `syncId` for every unit in it. A
+> server MUST give each statement about a unit a number equal to or ahead of
+> the last it gave that unit.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `WaypointGroup`, `WaypointGroupAtSpeed`, `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and `SpellCastAnswer` where they carry one, share one count per unit, from -1. A group of movements carries one `syncId` for every unit in it.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> `WaypointGroup`, `WaypointGroupAtSpeed`,
+> `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and
+> `SpellCastAnswer` where they carry one, share one count per unit, from -1. A
+> client takes a statement whose number is equal to the unit's or ahead of it;
+> a number 2<sup>30</sup> or more behind counts as ahead, so the count can
+> wrap. A group of movements carries one `syncId` for every unit in it. A
+> server MUST give each statement about a unit a number equal to or ahead of
+> the last it gave that unit.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `WaypointGroup`, `WaypointGroupAtSpeed`, `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and `SpellCastAnswer` where they carry one, share one count per unit, from -1. A group of movements carries one `syncId` for every unit in it.
+
+<!-- holds from 1.0.0.110 up to 4.5.0.260 -->
+
+> **In 1.0.0.110–4.4**
+>
+> `WaypointGroup`, `WaypointGroupAtSpeed`,
+> `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and
+> `SpellCastAnswer` where they carry one, share one count per unit, from -1. A
+> client takes a statement whose number is equal to the unit's or ahead of it;
+> a number 2<sup>30</sup> or more behind counts as ahead, so the count can
+> wrap. A group of movements carries one `syncId` for every unit in it. A
+> server MUST give each statement about a unit a number equal to or ahead of
+> the last it gave that unit.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `WaypointGroup`, `WaypointGroupAtSpeed`, `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and `SpellCastAnswer` where they carry one, share one count per unit, from -1. A group of movements carries one `syncId` for every unit in it.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> `WaypointGroup`, `WaypointGroupAtSpeed`,
+> `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and
+> `SpellCastAnswer` where they carry one, share one count per unit, from -1. A
+> client takes a statement whose number is equal to the unit's or ahead of it;
+> a number 2<sup>30</sup> or more behind counts as ahead, so the count can
+> wrap. A group of movements carries one `syncId` for every unit in it. A
+> server MUST give each statement about a unit a number equal to or ahead of
+> the last it gave that unit.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `WaypointGroup`, `WaypointGroupAtSpeed`, `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and `SpellCastAnswer` where they carry one, share one count per unit, from -1. A group of movements carries one `syncId` for every unit in it.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > `WaypointGroup`, `WaypointGroupAtSpeed`,
 > `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and
@@ -368,6 +451,8 @@ a stream.
 > before it decides whether to take the path.
 
 ## What a server answers
+
+Answers to a client's view reports.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 

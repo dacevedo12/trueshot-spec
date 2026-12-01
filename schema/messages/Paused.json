@@ -260,7 +260,7 @@
         {
           "name": "timeLeft",
           "type": "i32",
-          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held."
+          "note": "The hold time left, in seconds, for any hold."
         },
         {
           "name": "how",
@@ -269,8 +269,7 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A hold still needs timeLeft above zero."
+              "width": 1
             },
             {
               "name": "unused",
@@ -334,7 +333,7 @@
         {
           "name": "timeLeft",
           "type": "i32",
-          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held."
+          "note": "The hold time left, in seconds, for any hold."
         },
         {
           "name": "how",
@@ -343,8 +342,7 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A hold still needs timeLeft above zero."
+              "width": 1
             },
             {
               "name": "unused",
@@ -371,7 +369,7 @@
         {
           "name": "timeLeft",
           "type": "i32",
-          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held."
+          "note": "The hold time left, in seconds, for any hold."
         },
         {
           "name": "how",
@@ -380,8 +378,7 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A hold still needs timeLeft above zero."
+              "width": 1
             },
             {
               "name": "unused",
@@ -408,7 +405,7 @@
         {
           "name": "timeLeft",
           "type": "i32",
-          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held."
+          "note": "The hold time left, in seconds, for any hold."
         },
         {
           "name": "how",
@@ -417,8 +414,7 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A hold still needs timeLeft above zero."
+              "width": 1
             },
             {
               "name": "unused",
@@ -445,7 +441,7 @@
         {
           "name": "timeLeft",
           "type": "i32",
-          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held."
+          "note": "The hold time left, in seconds, for any hold."
         },
         {
           "name": "how",
@@ -454,8 +450,7 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A hold still needs timeLeft above zero."
+              "width": 1
             },
             {
               "name": "unused",
@@ -482,7 +477,7 @@
         {
           "name": "timeLeft",
           "type": "i32",
-          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held."
+          "note": "The hold time left, in seconds, for any hold."
         },
         {
           "name": "how",
@@ -491,8 +486,7 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A hold still needs timeLeft above zero."
+              "width": 1
             },
             {
               "name": "unused",

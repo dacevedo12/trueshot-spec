@@ -1285,7 +1285,7 @@
           "note": "Written out in full and padded with zero bytes to the width above."
         }
       ],
-      "note": "With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id. It arrives on its own and also inside EnterSight."
+      "note": "It arrives on its own and also inside EnterSight."
     },
     {
       "from": "4.1.0.171",
@@ -1334,7 +1334,7 @@
           "type": "u32"
         }
       ],
-      "note": "With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id. It arrives on its own and also inside EnterSight."
+      "note": "It arrives on its own and also inside EnterSight."
     },
     {
       "from": "4.4.0.1858",
@@ -1432,8 +1432,7 @@
           "name": "targetableBy",
           "type": "u32"
         }
-      ],
-      "note": "With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -1481,8 +1480,7 @@
           "name": "targetableBy",
           "type": "u32"
         }
-      ],
-      "note": "With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id."
+      ]
     },
     {
       "from": "4.17.0.233",

@@ -2,10 +2,41 @@
   "$schema": "../meta/message.json",
   "message": "UseObject",
   "system": "combat",
-  "note": "What a client sends to use a unit: as its player right-clicks a unit its character data makes usable by them and off its use cooldown. The header names the unit using it.",
+  "note": "What a client sends to use a unit. The header names the unit using it.",
   "revisions": [
     {
       "from": "1.0.0.124",
+      "until": "1.0.0.126",
+      "channel": "requests",
+      "command": 63,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit to use."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.126",
+      "until": "1.0.0.127",
+      "channel": "requests",
+      "command": 63,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit to use."
+        }
+      ],
+      "note": "A client sends it as its player right-clicks a unit its character data makes usable by them and off its use cooldown."
+    },
+    {
+      "from": "1.0.0.127",
       "until": "1.0.0.132",
       "channel": "requests",
       "command": 63,
@@ -33,7 +64,7 @@
           "note": "The unit to use."
         }
       ],
-      "note": "A client also sends it as a champion, a minion or a turret changes side (TeamChanged), whether usable or not: once for each unit it holds whose target that unit is, naming that unit in the header."
+      "note": "A client sends it as its player right-clicks a unit its character data makes usable by them and off its use cooldown. A client also sends it as a champion, a minion or a turret changes side (TeamChanged), whether usable or not: once for each unit it holds whose target that unit is, naming that unit in the header."
     },
     {
       "from": "1.0.0.133",
@@ -63,7 +94,7 @@
           "note": "The unit to use, or the unit that changed side."
         }
       ],
-      "note": "As a champion, a minion or another unit with a mind changes side (TeamChanged), a client also sends it naming that unit, for every unit with a mind it holds that targets it, with that unit in the header; a building changing side sends none."
+      "note": "A client sends it as its player right-clicks a unit its character data makes usable by them and off its use cooldown. As a champion, a minion or another unit with a mind changes side (TeamChanged), a client also sends it naming that unit, for every unit with a mind it holds that targets it, with that unit in the header; a building changing side sends none."
     },
     {
       "from": "1.0.0.141",
@@ -107,10 +138,41 @@
           "note": "The unit to use."
         }
       ],
-      "note": "A client also sends it as a unit with a mind (a champion, a minion, a turret, a map prop or a follower) changes side (TeamChanged): one for each unit it holds whose target that unit is, stopping what that unit is doing first, with the header naming it and target the unit that changed side, whether usable or not. A building changing side brings none."
+      "note": "A client sends it as its player right-clicks a unit its character data makes usable by them and off its use cooldown. A client also sends it as a unit with a mind (a champion, a minion, a turret, a map prop or a follower) changes side (TeamChanged): one for each unit it holds whose target that unit is, stopping what that unit is doing first, with the header naming it and target the unit that changed side, whether usable or not. A building changing side brings none."
     },
     {
       "from": "1.0.0.151",
+      "until": "3.03.0.198",
+      "channel": "requests",
+      "command": 57,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit to use."
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.04.0.78",
+      "channel": "requests",
+      "command": 57,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit to use."
+        }
+      ],
+      "note": "A client sends it as its player right-clicks a unit its character data makes usable by them and off its use cooldown."
+    },
+    {
+      "from": "3.04.0.78",
       "until": "3.6.0.388",
       "channel": "requests",
       "command": 57,
@@ -138,7 +200,7 @@
           "note": "The unit to use."
         }
       ],
-      "note": "A client also sends it as a champion, a minion or a turret changes side (TeamChanged), whether usable or not: once for each unit it holds whose target that unit is, naming that unit in the header."
+      "note": "A client sends it as its player right-clicks a unit its character data makes usable by them and off its use cooldown. A client also sends it as a champion, a minion or a turret changes side (TeamChanged), whether usable or not: once for each unit it holds whose target that unit is, naming that unit in the header."
     },
     {
       "from": "3.7.0.328",
@@ -169,7 +231,7 @@
           "note": "The unit to use."
         }
       ],
-      "note": "A client also sends it as a unit changes side (TeamChanged): for each unit it holds whose target that unit is, naming it in target and the attacking unit in the header, whether usable or not, and clears that target."
+      "note": "A client sends it as its player right-clicks a unit its character data makes usable by them and off its use cooldown. A client also sends it as a unit changes side (TeamChanged): for each unit it holds whose target that unit is, naming it in target and the attacking unit in the header, whether usable or not, and clears that target."
     },
     {
       "from": "3.11.0.306",
@@ -200,7 +262,7 @@
           "note": "The unit to use."
         }
       ],
-      "note": "A client also sends it as a unit changes side (TeamChanged): for each unit it holds whose target that unit is, naming it in target and the attacking unit in the header, whether usable or not, and clears that target."
+      "note": "A client sends it as its player right-clicks a unit its character data makes usable by them and off its use cooldown. A client also sends it as a unit changes side (TeamChanged): for each unit it holds whose target that unit is, naming it in target and the attacking unit in the header, whether usable or not, and clears that target."
     },
     {
       "from": "4.5.0.260",
@@ -246,7 +308,7 @@
           "note": "The unit to use."
         }
       ],
-      "note": "A client also sends it as a unit changes side (TeamChanged): for each unit it holds whose target that unit is, naming it in target and the attacking unit in the header, whether usable or not, and clears that target."
+      "note": "A client sends it as its player right-clicks a unit its character data makes usable by them and off its use cooldown. A client also sends it as a unit changes side (TeamChanged): for each unit it holds whose target that unit is, naming it in target and the attacking unit in the header, whether usable or not, and clears that target."
     },
     {
       "from": "4.18.0.271",
@@ -277,7 +339,7 @@
           "note": "The unit to use."
         }
       ],
-      "note": "A client also sends it as a unit changes side (TeamChanged): for each unit it holds whose target that unit is, naming it in target and the attacking unit in the header, whether usable or not, and clears that target."
+      "note": "A client sends it as its player right-clicks a unit its character data makes usable by them and off its use cooldown. A client also sends it as a unit changes side (TeamChanged): for each unit it holds whose target that unit is, naming it in target and the attacking unit in the header, whether usable or not, and clears that target."
     }
   ]
 }

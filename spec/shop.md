@@ -84,17 +84,66 @@ shop by the champion's level.
 >
 > An item's own data says whether it can be bought.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.87 -->
 
-> **In 1.0.0.25–1.0.0.140**
+> **In 1.0.0.25–1.0.0.86**
 >
 > The data of the map `VersionSync` names lists the items that cannot be bought,
 > and can list the only items the shop holds. No mode or variant has a list of
 > its own, and nothing a server sends changes what can be bought.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
 
-> **In 1.0.0.25–1.0.0.96**
+> **In 1.0.0.87–1.0.0.95**
+>
+> The data of the map `VersionSync` names lists the items that cannot be bought, and can list the only items the shop holds.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> The data of the map `VersionSync` names lists the items that cannot be bought,
+> and can list the only items the shop holds. No mode or variant has a list of
+> its own, and nothing a server sends changes what can be bought.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> The data of the map `VersionSync` names lists the items that cannot be bought, and can list the only items the shop holds.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.133 -->
+
+> **In 1.0.0.110–1.0.0.132**
+>
+> The data of the map `VersionSync` names lists the items that cannot be bought,
+> and can list the only items the shop holds. No mode or variant has a list of
+> its own, and nothing a server sends changes what can be bought.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> The data of the map `VersionSync` names lists the items that cannot be bought, and can list the only items the shop holds.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> The data of the map `VersionSync` names lists the items that cannot be bought,
+> and can list the only items the shop holds. No mode or variant has a list of
+> its own, and nothing a server sends changes what can be bought.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.87 -->
+
+> **In 1.0.0.25–1.0.0.86**
+>
+> A client uses the map's list of the items the shop holds only where a setting
+> of its own turns it on.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > A client uses the map's list of the items the shop holds only where a setting
 > of its own turns it on.
@@ -149,8 +198,6 @@ shop by the champion's level.
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
 > **In 4.5–4.16**
->
-> Until the `Loadout` arrives, its shop opens empty and too big for the screen: no items, no suggested items, no builds. Given its own champion's `Loadout`, it shows every item and the items it suggests for the champion.
 >
 > What a match sells is settled by the client's own data for the map, the mode
 > and the variants named in `VersionSync`. The map's data lists items that
@@ -319,13 +366,6 @@ the shop sends nothing.
 > has the match stopped sends nothing; any other hold, or `GameSpeed` 0 alone,
 > does not stop it.
 
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 1.0.0.133–1.0.0.139**
->
-> A client asks to buy whether or not the shop is locked, except where a setting
-> of its own has it heed the lock.
-
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
@@ -351,24 +391,49 @@ the shop sends nothing.
 A client asks for an item not built from others only where it is one the match
 sells.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.60**
+> **In 0.8.13.26–0.9.22.13**
 >
 > A client asks for an item not built from others only where its price is
 > within the champion's gold and, unless the item can be used in the shop,
 > where a slot is free or holds the same item below its stack limit.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 1.0.0.61–1.0.0.73**
+> **In 0.9.25.24–0.9.25.35**
 >
 > A client asks for an item not built from others only where its price is
-> within the champion's gold.
+> within the champion's gold and, unless the item can be used in the shop,
+> where a slot is free or holds the same item below its stack limit.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 0.8.13.26–1.0.0.60**
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client asks for an item not built from others only where its price is
+> within the champion's gold and, unless the item can be used in the shop,
+> where a slot is free or holds the same item below its stack limit.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client asks for an item a player holds only one of even where the player
+> holds it already, and an item that can be used in the shop needs a slot as
+> any other does.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client asks for an item a player holds only one of even where the player
+> holds it already, and an item that can be used in the shop needs a slot as
+> any other does.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
 >
 > A client asks for an item a player holds only one of even where the player
 > holds it already, and an item that can be used in the shop needs a slot as
@@ -382,9 +447,121 @@ sells.
 > holds one of its parts, and where the champion's gold covers what remains
 > after the parts it holds, whether or not the item can be bought.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client asks for an item built from others only where it is one the match
+> sells too.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client asks for an item built from others only where it is one the match
 > sells too.
@@ -396,9 +573,9 @@ sells.
 > A client asks only while the shop is not locked, with the champion dead or
 > near a shop of its side.
 
-<!-- holds from 0.9.25.36 up to 1.0.0.58 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.58 -->
 
-> **In 0.9.25.36–1.0.0.57**
+> **In 1.0.0.25–1.0.0.57**
 >
 > A client asks only with the champion dead or near a shop of its side.
 
@@ -409,15 +586,9 @@ sells.
 > A client asks only while the shop is not locked, with the champion dead or
 > near a shop of its side.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 1.0.0.61–1.0.0.73**
->
-> A client asks only with the champion dead or near a shop of its side.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.87 -->
-
-> **In 1.0.0.74–1.0.0.86**
+> **In 1.0.0.74**
 >
 > A client asks for an item not built from others only where its price is
 > within the champion's gold and a slot is free or holds the same item below its
@@ -425,12 +596,15 @@ sells.
 >
 > A client asks only with the champion dead or near a shop of its side.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 1.0.0.87–1.0.0.95**
+> **In 1.0.0.86**
 >
 > A client asks for an item not built from others only where its price is
-> within the champion's gold.
+> within the champion's gold and a slot is free or holds the same item below its
+> stack limit, an item that can be used in the shop as any other.
+>
+> A client asks only with the champion dead or near a shop of its side.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -440,31 +614,26 @@ sells.
 > within the champion's gold and, unless the item can be used in the shop,
 > where a slot is free or holds the same item below its stack limit.
 
-<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 1.0.0.97–1.0.0.109**
->
-> A client asks for an item not built from others only where its price is
-> within the champion's gold.
-
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> A client asks only with the champion dead or near a shop of its side.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
-
-> **In 1.0.0.96–1.0.0.126**
+> **In 1.0.0.96**
 >
 > A client asks only while the shop is not locked, with the champion dead or
 > near a shop of its side.
 
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
-> **In 1.0.0.127–1.0.0.131**
+> **In 1.0.0.110**
 >
-> A client asks only with the champion dead or near a shop of its side.
+> A client asks only while the shop is not locked, with the champion dead or
+> near a shop of its side.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client asks only while the shop is not locked, with the champion dead or
+> near a shop of its side.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -475,13 +644,6 @@ sells.
 > champion is alive, where a slot is free or holds the same item below its stack
 > limit.
 
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> A client asks for an item not built from others only where its price is
-> within the champion's gold.
-
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -490,16 +652,27 @@ sells.
 > within the champion's gold and, unless the item can be used in the shop,
 > where a slot is free or holds the same item below its stack limit.
 
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.127–1.0.0.131**
+> **In 1.0.0.126**
 >
-> A client asks for an item not built from others only where its price is
-> within the champion's gold.
+> A client never asks for an item a player holds only one of and holds already.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 1.0.0.126–1.0.0.150**
+> **In 1.0.0.132**
+>
+> A client never asks for an item a player holds only one of and holds already.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client never asks for an item a player holds only one of and holds already.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
 >
 > A client never asks for an item a player holds only one of and holds already.
 
@@ -520,31 +693,25 @@ sells.
 >
 > A client asks only with the champion dead or near a shop of its side.
 
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.133–1.0.0.139**
->
-> A client asks for an item not built from others only where its price is
-> within the champion's gold.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.151 -->
-
-> **In 1.0.0.140–1.0.0.150**
+> **In 1.0.0.140**
 >
 > A client asks for an item not built from others only where its price is
 > within the champion's gold and, unless the item can be used in the shop,
 > where a slot is free or holds the same item below its stack limit.
 
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 1.0.0.151–3.02**
+> **In 1.0.0.150**
 >
 > A client asks for an item not built from others only where its price is
-> within the champion's gold.
+> within the champion's gold and, unless the item can be used in the shop,
+> where a slot is free or holds the same item below its stack limit.
 
-<!-- holds from 1.0.0.133 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.133–1.0.0.140**
+> **In 1.0.0.140**
 >
 > A client asks only with the champion dead or near a shop of its side.
 
@@ -568,18 +735,15 @@ sells.
 > one of and holds already, but asks for one built from others even where the
 > player holds it already.
 
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
-> **In 3.04–3.5**
+> **In 3.6**
 >
-> A client asks for an item not built from others only where its price is
-> within the champion's gold and, unless the item can be used in the shop and
-> the champion is alive, where a slot is free or holds the same item below its
-> stack limit.
+> A client never asks for an item a player holds only one of and holds already.
 
-<!-- holds from 3.6.0.388 up to 3.11.0.306 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.6–3.10**
+> **In 3.10**
 >
 > A client never asks for an item a player holds only one of and holds already.
 
@@ -672,13 +836,6 @@ sells.
 > In the tutorial, it does not ask while its shop is locked
 > ([The interface](interface.md)).
 
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> In the tutorial, it does not ask while its shop is locked ([The
-> interface](interface.md)).
-
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
@@ -710,12 +867,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
-<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
-
-> **In 0.9.22.14–0.9.25.23**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
-
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
@@ -724,13 +875,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
-
-<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
-
-> **In 0.9.25.36–1.0.0.24**
->
-> Gold falls only as replication states the champion's gold, and a purchase a
-> server never answers places nothing and spends nothing.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
@@ -741,12 +885,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
-
-> **In 1.0.0.61–1.0.0.73**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
-
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
@@ -755,13 +893,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
-
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
-
-> **In 1.0.0.75–1.0.0.85**
->
-> Gold falls only as replication states the champion's gold, and a purchase a
-> server never answers places nothing and spends nothing.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -772,12 +903,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
-
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
@@ -786,12 +911,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
-
-<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
-
-> **In 1.0.0.97–1.0.0.109**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -802,12 +921,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
-
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -816,12 +929,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -832,12 +939,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 1.0.0.133–1.0.0.139**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
-
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
@@ -846,12 +947,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
-
-<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
-
-> **In 1.0.0.141–1.0.0.149**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -862,12 +957,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
-
-> **In 1.0.0.151–3.02**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
-
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
@@ -876,12 +965,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
-
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -892,12 +975,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
-
-> **In 3.7–3.9**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
-
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
@@ -906,12 +983,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
-
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -922,13 +993,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> Gold falls only as replication states the champion's gold, and a purchase a
-> server never answers places nothing and spends nothing.
-
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -937,13 +1001,6 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> Gold falls only as replication states the champion's gold, and a purchase a
-> server never answers places nothing and spends nothing.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -954,15 +1011,106 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
-<!-- holds from 1.0.0.25 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 1.0.0.25–4.17**
+> **In 1.0.0.25–1.0.0.60**
 >
 > A purchase a server never answers still plays the sound of buying.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 4.4–4.17**
+> **In 1.0.0.74**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A purchase a server never answers still lists the item among recent
+> purchases.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > A purchase a server never answers still lists the item among recent
 > purchases.

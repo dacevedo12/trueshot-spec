@@ -128,24 +128,85 @@ champion's that [replication](replication.md) carries.
 > A client fails on a casting record whose length disagrees with its count of
 > targets, and a server MUST NOT send one.
 
-<!-- holds from 1.0.0.110 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
-> **In 1.0.0.110–4.17**
+> **In 1.0.0.110**
 >
 > A client casts nothing for a casting record whose length disagrees with its
 > count of targets.
 
-<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.126 up to 3.14.0.700 -->
 
-> **In 1.0.0.126–4.17**
+> **In 1.0.0.126–3.13**
+>
+> A client casts nothing for a casting record whose length disagrees with its
+> count of targets.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client casts nothing for a casting record whose length disagrees with its
+> count of targets.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client casts nothing for a casting record whose length disagrees with its
+> count of targets.
+
+<!-- holds from 1.0.0.126 up to 3.14.0.700 -->
+
+> **In 1.0.0.126–3.13**
 >
 > The casting record names the spell by the hash of its name, and a client
 > casts
 > nothing for a spell it has not loaded.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 4.4–4.17**
+> **In 4.4**
+>
+> The casting record names the spell by the hash of its name, and a client
+> casts
+> nothing for a spell it has not loaded.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> The casting record names the spell by the hash of its name, and a client
+> casts
+> nothing for a spell it has not loaded.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> `SpellCastAnswer` is both the answer to the client that asked and what every
+> client sees of the cast; there is nothing else to send it. A client applies
+> the cost and the cooldown only where the record names the caster. As the cast
+> lets go, a client starts the slot's cooldown from the record, where that is
+> longer than what remains, spends the record's cost, and launches the record's
+> missile itself while the caster is in view.
+>
+> A cast the client takes also places the caster at the record's launch point,
+> unless the record says to keep it, so a server sends where the caster stands.
+>
+> A client lets its player cast from a slot only where the spell in it has a
+> level above zero, its castable bit is set, it is off cooldown, its cost is
+> within the champion's mana, and the champion's action state allows casting.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `SpellCastAnswer` is both the answer to the client that asked and what every client sees of the cast; there is nothing else to send it.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > `SpellCastAnswer` is both the answer to the client that asked and what every
 > client sees of the cast; there is nothing else to send it. A client applies
@@ -304,12 +365,6 @@ levels, with `SpellRankLimits`.
 > server never answers leaves the level as it was and the point spent, until
 > the next `SpellUpgraded` or `LevelUp`.
 
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> A client asks only where the champion has a point to spend, is of the level the slot requires, and the spell is below its highest level.
-
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
@@ -318,12 +373,6 @@ levels, with `SpellRankLimits`.
 > the slot requires, and the spell is below its highest level. A request a
 > server never answers leaves the level as it was and the point spent, until
 > the next `SpellUpgraded` or `LevelUp`.
-
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> A client asks only where the champion has a point to spend, is of the level the slot requires, and the spell is below its highest level.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 

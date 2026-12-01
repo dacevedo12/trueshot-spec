@@ -251,12 +251,6 @@ target and the unit's own settings allow.
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
-<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
-
-> **In 0.9.25.36–1.0.0.24**
->
-> A client takes it apart from `TargetUnit`.
-
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
@@ -265,12 +259,6 @@ target and the unit's own settings allow.
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
-
-> **In 1.0.0.61–1.0.0.73**
->
-> A client takes it apart from `TargetUnit`.
-
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
@@ -278,12 +266,6 @@ target and the unit's own settings allow.
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
-
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
-
-> **In 1.0.0.75–1.0.0.85**
->
-> A client takes it apart from `TargetUnit`.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -317,12 +299,6 @@ target and the unit's own settings allow.
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> A client takes it apart from `TargetUnit`.
-
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
@@ -330,12 +306,6 @@ target and the unit's own settings allow.
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
-
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 1.0.0.133–1.0.0.139**
->
-> A client takes it apart from `TargetUnit`.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -388,9 +358,27 @@ target and the unit's own settings allow.
 > A champion, a minion, a turret, a follower or a level prop takes
 > `TargetUnit`, whatever it is attacking.
 
-<!-- holds from 3.03.0.198 up to 4.21.0.0 -->
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
 
-> **In 3.03–4.20**
+> **In 3.03–3.6**
+>
+> Any unit takes `TargetUnit`, whatever it is attacking.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> Any unit takes `TargetUnit`, whatever it is attacking.
+
+<!-- holds from 3.13.0.399 up to 4.18.0.271 -->
+
+> **In 3.13–4.17**
+>
+> Any unit takes `TargetUnit`, whatever it is attacking.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > Any unit takes `TargetUnit`, whatever it is attacking.
 
@@ -523,24 +511,12 @@ A server reports damage with `Damage`.
 > as that value less 128. Of the other results, 1 shows nothing, 2 a dodge and 5
 > a miss; 3 is critical, and 4 and 6 to 127 are normal.
 
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> 3 is critical.
-
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
 > Of the other results of `Damage`, 1 shows nothing, 2 a dodge and 5 a miss; 3
 > is critical, and 4 and any above 5 are normal.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> 3 is critical.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -702,7 +678,8 @@ into its death.
 > **In 1.0.0.154**
 >
 > A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
-> puts a unit down only where a killer is named.
+> puts a unit down only where a killer is named. A death that credits no killer
+> still stops the unit's cast and attack.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -739,21 +716,123 @@ into its death.
 > A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
 > puts a unit down only where a killer is named.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.111 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.110**
+> **In 0.8.13.26–0.9.22.13**
 >
 > A killer a client does not hold still puts the unit down.
 
-<!-- holds from 1.0.0.126 up to 3.11.0.306 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 1.0.0.126–3.10**
+> **In 0.9.25.24–0.9.25.35**
 >
 > A killer a client does not hold still puts the unit down.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 0.8.13.26–1.0.0.96**
+> **In 1.0.0.25–1.0.0.60**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A killer a client does not hold still puts the unit down.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> Every unit `UnitDied` puts down dies.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> Every unit `UnitDied` puts down dies.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> Every unit `UnitDied` puts down dies.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> Every unit `UnitDied` puts down dies.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> Every unit `UnitDied` puts down dies.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > Every unit `UnitDied` puts down dies.
 
@@ -764,9 +843,99 @@ into its death.
 > A server MUST NOT send `BuildingDied` for the nexus: a client removes the
 > nexus some 4 seconds later while still using it, and fails.
 
-<!-- holds from 1.0.0.58 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.58 up to 1.0.0.61 -->
 
-> **In 1.0.0.58–4.20**
+> **In 1.0.0.58–1.0.0.60**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A death that credits no killer still stops the unit's cast and attack.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A death that credits no killer still stops the unit's cast and attack.
 

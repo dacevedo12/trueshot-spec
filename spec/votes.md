@@ -14,7 +14,8 @@ menu on or off.
 
 > **In 0.9.22.16–0.9.25.20**
 >
-> A client has no panel for the vote.
+> A client has no panel for the vote. `SurrenderVoteCalled` only announces a
+> vote, as just cast or as cast already, and a client's player votes by typing.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -156,9 +157,16 @@ side, and `BalanceVoteAnswer` carries a client's answer from the panel.
 > A client also answers as its player types `/equalize`; either way it answers
 > once per vote.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.17–4.20**
+> **In 4.17**
+>
+> A client also answers as its player types `/equalize`; either way it answers
+> once per vote.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client also answers as its player types `/equalize`; either way it answers
 > once per vote.
@@ -202,7 +210,7 @@ side, and `BalanceVoteAnswer` carries a client's answer from the panel.
 
 > **In 4.18–4.19**
 >
-> `BalanceVote` opens the panel where it says the vote opens. A client takes `/equalize` only where the version answer's features turn the commands on, and outside the tutorial.
+> `BalanceVote` opens the panel where it says the vote opens.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

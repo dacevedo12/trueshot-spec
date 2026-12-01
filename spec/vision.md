@@ -253,12 +253,6 @@ ends.
 > A region can reveal hidden units within it. A region granting sight has a
 > client clear its map's cover over it.
 
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> A region can reveal hidden units within it.
-
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -266,24 +260,12 @@ ends.
 > A region can reveal hidden units within it. A region granting sight has a
 > client clear its map's cover over it.
 
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> A region can reveal hidden units within it.
-
 <!-- holds from 1.0.0.132 up to 3.14.0.700 -->
 
 > **In 1.0.0.132–3.13**
 >
 > A region can reveal hidden units within it. A region granting sight has a
 > client clear its map's cover over it.
-
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> A region can reveal hidden units within it.
 
 <!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
@@ -300,9 +282,21 @@ ends.
 > region granting sight has a client clear its map's cover over it is not
 > recorded.
 
-<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.126–4.17**
+> **In 1.0.0.126**
+>
+> A client makes only circular regions.
+
+<!-- holds from 1.0.0.132 up to 3.14.0.700 -->
+
+> **In 1.0.0.132–3.13**
+>
+> A client makes only circular regions.
+
+<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+
+> **In 4.4–4.17**
 >
 > A client makes only circular regions.
 
