@@ -18,7 +18,7 @@
           "note": "The number of the group it answers, as the group named itself."
         }
       ],
-      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. A client sends it as it takes it and before it moves any unit. The header names no object: it carries zero."
+      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. A client sends it on taking each of them, before moving any unit. The header names no object: it carries zero."
     },
     {
       "from": "0.9.25.36",
@@ -34,7 +34,7 @@
           "note": "The number of the group it answers, as the group named itself."
         }
       ],
-      "note": "The header names no object: it carries zero."
+      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. The header names no object: it carries zero."
     },
     {
       "from": "1.0.0.25",
@@ -50,7 +50,7 @@
           "note": "The number of the group it answers, as the group named itself."
         }
       ],
-      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. A client sends it as it takes it and before it moves any unit; an answer to a Path or PathWithSpeed travels on the transient channel. The header names no object: it carries zero."
+      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. A client sends it on taking each of them, before moving any unit; an answer to a Path or PathWithSpeed travels on the transient channel. The header names no object: it carries zero."
     },
     {
       "from": "1.0.0.61",
@@ -96,7 +96,7 @@
           "note": "The number of the group or path it answers, as that named itself."
         }
       ],
-      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. A client sends it as it takes it and before it moves any unit; an answer to a Path or PathWithSpeed travels on the transient channel. The header names no object: it carries zero."
+      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. A client sends it on taking each of them, before moving any unit; an answer to a Path or PathWithSpeed travels on the transient channel. The header names no object: it carries zero."
     },
     {
       "from": "1.0.0.75",

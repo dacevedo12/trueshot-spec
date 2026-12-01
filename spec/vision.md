@@ -73,9 +73,73 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > body whatever its length, so a server MUST NOT end one early. For a turret, an
 > inhibitor, a nexus or a prop it reads no body at all.
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 3.7.0.328 -->
 
-> **In 1.0.0.140–4.20**
+> **In 1.0.0.140–3.6**
+>
+> `EnterSight` and `EnterLocalSight` can carry whole messages of the game
+> family,
+> such as the `CreateTurret` or `CreateNeutral` that makes the unit, each
+> taking
+> effect as though it had arrived on its own.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> `EnterSight` states the unit's items. `EnterSight` and `EnterLocalSight` can carry whole messages of the game family, such as the `CreateTurret` or `CreateNeutral` that makes the unit, each taking effect as though it had arrived on its own.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> `EnterSight` and `EnterLocalSight` can carry whole messages of the game
+> family,
+> such as the `CreateTurret` or `CreateNeutral` that makes the unit, each
+> taking
+> effect as though it had arrived on its own.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> `EnterSight` states the unit's items. `EnterSight` and `EnterLocalSight` can carry whole messages of the game family, such as the `CreateTurret` or `CreateNeutral` that makes the unit, each taking effect as though it had arrived on its own.
+
+<!-- holds from 3.13.0.399 up to 4.5.0.260 -->
+
+> **In 3.13–4.4**
+>
+> `EnterSight` and `EnterLocalSight` can carry whole messages of the game
+> family,
+> such as the `CreateTurret` or `CreateNeutral` that makes the unit, each
+> taking
+> effect as though it had arrived on its own.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `EnterSight` states the unit's items. `EnterSight` and `EnterLocalSight` can carry whole messages of the game family, such as the `CreateTurret` or `CreateNeutral` that makes the unit, each taking effect as though it had arrived on its own.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> `EnterSight` and `EnterLocalSight` can carry whole messages of the game
+> family,
+> such as the `CreateTurret` or `CreateNeutral` that makes the unit, each
+> taking
+> effect as though it had arrived on its own.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `EnterSight` states the unit's items. `EnterSight` and `EnterLocalSight` can carry whole messages of the game family, such as the `CreateTurret` or `CreateNeutral` that makes the unit, each taking effect as though it had arrived on its own.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > `EnterSight` and `EnterLocalSight` can carry whole messages of the game
 > family,
@@ -122,9 +186,27 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 A client does not draw a champion that no `EnterSight` has placed. One `EnterSight` after the `CreateChampion` draws it, with
 its name over it.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.111 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–1.0.0.110**
+>
+> The `EnterSight` that draws a champion also puts its health bar over it.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `EnterSight` states the unit's items. The `EnterSight` that draws a champion also puts its health bar over it.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `EnterSight` states the unit's items.
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
 >
 > The `EnterSight` that draws a champion also puts its health bar over it.
 

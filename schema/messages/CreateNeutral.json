@@ -392,7 +392,8 @@
         },
         {
           "name": "healthBonus",
-          "type": "i32"
+          "type": "i32",
+          "note": "What is added to the health it holds, three times over: the unit's maximum and current health both end at its base health plus three times this, and not below 0."
         },
         {
           "name": "roaming",

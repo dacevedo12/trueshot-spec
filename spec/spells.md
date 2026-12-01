@@ -135,9 +135,35 @@ champion's that [replication](replication.md) carries.
 > A client casts nothing for a casting record whose length disagrees with its
 > count of targets.
 
-<!-- holds from 1.0.0.126 up to 3.14.0.700 -->
+<!-- holds from 1.0.0.126 up to 3.7.0.328 -->
 
-> **In 1.0.0.126–3.13**
+> **In 1.0.0.126–3.6**
+>
+> A client casts nothing for a casting record whose length disagrees with its
+> count of targets.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A client shows the cast from `SpellCastAnswer`. A client casts nothing for a casting record whose length disagrees with its count of targets.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client casts nothing for a casting record whose length disagrees with its
+> count of targets.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A client shows the cast from `SpellCastAnswer`. A client casts nothing for a casting record whose length disagrees with its count of targets.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
 >
 > A client casts nothing for a casting record whose length disagrees with its
 > count of targets.
@@ -197,6 +223,18 @@ champion's that [replication](replication.md) carries.
 > A client lets its player cast from a slot only where the spell in it has a
 > level above zero, its castable bit is set, it is off cooldown, its cost is
 > within the champion's mana, and the champion's action state allows casting.
+
+<!-- holds from 4.10.0.369 up to 4.17.0.233 -->
+
+> **In 4.10–4.16**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 4.5.0.260 up to 4.10.0.369 -->
+
+> **In 4.5–4.9**
+>
+> A client shows the cast from `SpellCastAnswer`.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
@@ -320,9 +358,33 @@ levels, with `SpellRankLimits`.
 >
 > A client spends the point as it sends `UpgradeSpell`.
 
-<!-- holds from 1.0.0.74 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 1.0.0.74–1.0.0.126**
+> **In 1.0.0.74**
+>
+> A client spends the point as it sends `UpgradeSpell`.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level. A client spends the point as it sends `UpgradeSpell`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client spends the point as it sends `UpgradeSpell`.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level. A client spends the point as it sends `UpgradeSpell`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
 >
 > A client spends the point as it sends `UpgradeSpell`.
 
@@ -355,6 +417,30 @@ levels, with `SpellRankLimits`.
 > **In 0.9.25.24–1.0.0.60**
 >
 > A command its player types sends `UpgradeSpell` without checking anything.
+
+<!-- holds from 1.0.0.72 up to 1.0.0.74 -->
+
+> **In 1.0.0.72–1.0.0.73**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 1.0.0.70 up to 1.0.0.72 -->
+
+> **In 1.0.0.70–1.0.0.71**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 1.0.0.63 up to 1.0.0.70 -->
+
+> **In 1.0.0.63–1.0.0.69**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.63 -->
+
+> **In 1.0.0.61–1.0.0.62**
+>
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 

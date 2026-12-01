@@ -21,7 +21,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -84,7 +84,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -147,7 +147,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -251,7 +251,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "1.0.0.132",
@@ -270,7 +271,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -331,7 +332,8 @@
         },
         {
           "name": "unit",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -374,7 +376,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "1.0.0.135",
@@ -391,7 +394,8 @@
         },
         {
           "name": "unit",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -434,7 +438,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "1.0.0.136",
@@ -451,7 +456,8 @@
         },
         {
           "name": "unit",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -494,7 +500,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "1.0.0.138",
@@ -511,7 +518,8 @@
         },
         {
           "name": "unit",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -554,7 +562,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "1.0.0.139",
@@ -571,7 +580,8 @@
         },
         {
           "name": "unit",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -614,7 +624,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "1.0.0.140",
@@ -633,7 +644,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point is left bound to nothing, neutral and empty, whatever it was bound to before."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point is left bound to nothing, neutral and empty, whatever it was bound to before."
         },
         {
           "name": "resourceKind",
@@ -694,7 +705,8 @@
         },
         {
           "name": "unit",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -737,7 +749,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "1.0.0.144",
@@ -754,7 +767,8 @@
         },
         {
           "name": "unit",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -797,7 +811,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "1.0.0.150",
@@ -816,7 +831,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -879,7 +894,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -957,7 +972,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -1038,7 +1053,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -1110,7 +1125,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -1251,7 +1266,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "3.15.0.244",
@@ -1333,7 +1349,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "4.1.0.171",
@@ -1415,7 +1432,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "4.4.0.1858",
@@ -1434,7 +1452,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -1581,7 +1599,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "4.11.0.386",
@@ -1666,7 +1685,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
     },
     {
       "from": "4.17.0.233",
@@ -1685,7 +1705,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. It binds any unit that can be attacked and that the client already holds when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",

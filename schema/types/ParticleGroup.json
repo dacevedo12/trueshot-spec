@@ -264,7 +264,8 @@
         },
         {
           "name": "flags",
-          "type": "u16"
+          "type": "u16",
+          "note": "How each particle of the group behaves, one bit each:"
         },
         {
           "name": "targetBone",
@@ -310,7 +311,8 @@
         },
         {
           "name": "flags",
-          "type": "u16"
+          "type": "u16",
+          "note": "How each particle of the group behaves, one bit each:"
         },
         {
           "name": "targetBone",

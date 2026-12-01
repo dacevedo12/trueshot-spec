@@ -2919,7 +2919,8 @@
             },
             {
               "name": "lockedFromIdle",
-              "width": 1
+              "width": 1,
+              "note": "Set where idle animations cannot fade it out."
             },
             {
               "name": "noBlend",
@@ -3072,11 +3073,13 @@
         },
         {
           "name": "scaleTime",
-          "type": "f32"
+          "type": "f32",
+          "note": "A scale on how long it plays."
         },
         {
           "name": "startProgress",
-          "type": "f32"
+          "type": "f32",
+          "note": "How far into the animation it starts."
         },
         {
           "name": "animation",
@@ -3200,11 +3203,13 @@
         },
         {
           "name": "scaleTime",
-          "type": "f32"
+          "type": "f32",
+          "note": "A scale on how long it plays."
         },
         {
           "name": "startProgress",
-          "type": "f32"
+          "type": "f32",
+          "note": "How far into the animation it starts."
         },
         {
           "name": "animation",
@@ -3262,11 +3267,13 @@
         },
         {
           "name": "scaleTime",
-          "type": "f32"
+          "type": "f32",
+          "note": "A scale on how long it plays."
         },
         {
           "name": "startProgress",
-          "type": "f32"
+          "type": "f32",
+          "note": "How far into the animation it starts."
         },
         {
           "name": "animation",

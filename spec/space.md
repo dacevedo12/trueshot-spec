@@ -85,9 +85,23 @@ which way it faces where it sets one.
 > A champion is created facing +z, whatever its map's table of spawn positions
 > says, and so is a monster.
 
-<!-- holds from 1.0.0.110 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.110 up to 4.5.0.260 -->
 
-> **In 1.0.0.110–4.17**
+> **In 1.0.0.110–4.4**
+>
+> `CreateNeutral` carries a point to face rather than a direction: the monster
+> faces from where it stands toward that point, or along +z where the two are
+> the same.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `FaceDirection` turns the unit over the time it gives where its flags say so, and at once otherwise. `CreateNeutral` carries a point to face rather than a direction: the monster faces from where it stands toward that point, or along +z where the two are the same.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > `CreateNeutral` carries a point to face rather than a direction: the monster
 > faces from where it stands toward that point, or along +z where the two are
@@ -108,9 +122,29 @@ which way it faces where it sets one.
 > `MapProp` carries a prop of scenery's position only, with no angles and no
 > direction.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
 
-> **In 1.0.0.126–4.20**
+> **In 4.18–4.19**
+>
+> `FaceDirection` turns the unit over the time it gives where its flags say so, and at once otherwise.
+
+<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
+
+> **In 1.0.0.126–4.17**
+>
+> A prop of scenery carries angles instead: `MapProp` gives its turn as pitch,
+> yaw and roll, in degrees, where yaw 0 faces +z and yaw 90 faces +x. For an
+> active prop, the same three fields are a direction vector.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `CreateNeutral` carries a point to face rather than a direction: the monster faces from where it stands toward that point, or along +z where the two are the same. A prop of scenery carries angles instead: `MapProp` gives its turn as pitch, yaw and roll, in degrees, where yaw 0 faces +z and yaw 90 faces +x. For an active prop, the same three fields are a direction vector.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A prop of scenery carries angles instead: `MapProp` gives its turn as pitch,
 > yaw and roll, in degrees, where yaw 0 faces +z and yaw 90 faces +x. For an

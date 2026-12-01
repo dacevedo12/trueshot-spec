@@ -1039,6 +1039,20 @@ Each row gives the group and bits that name a value and what the value is.
 > it
 > stands to the same value.
 >
+> ## A minion, and a unit belonging to no side
+>
+> | Group | Bits    | Value                                                                      | Shape    |
+> | ----- | ------- | -------------------------------------------------------------------------- | -------- |
+> | 1     | 0 to 1  | Health as it stands, then at its greatest                                  | measured |
+> | 1     | 2 to 4  | How long it lives, as it stands and at its greatest, and the count of that | measured |
+> | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
+> | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
+> | 1     | 12      | Damage it deals by striking                                                | measured |
+> | 3     | 0 to 1  | How far it sees                                                            | measured |
+> | 3     | 2       | How fast it moves                                                          | measured |
+> | 3     | 3       | Its size                                                                   | measured |
+> | 3     | 4 to 5  | Whether anything is allowed to aim at it, and which side is                | counted  |
+>
 > ## A building
 >
 > This table holds for inhibitors and nexuses, named as
@@ -1319,6 +1333,20 @@ Each row gives the group and bits that name a value and what the value is.
 > Where a server raises a turret's health at its greatest, it raises health as
 > it
 > stands to the same value.
+>
+> ## A minion, and a unit belonging to no side
+>
+> | Group | Bits    | Value                                                                      | Shape    |
+> | ----- | ------- | -------------------------------------------------------------------------- | -------- |
+> | 1     | 0 to 1  | Health as it stands, then at its greatest                                  | measured |
+> | 1     | 2 to 4  | How long it lives, as it stands and at its greatest, and the count of that | measured |
+> | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
+> | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
+> | 1     | 12      | Damage it deals by striking                                                | measured |
+> | 3     | 0 to 1  | How far it sees                                                            | measured |
+> | 3     | 2       | How fast it moves                                                          | measured |
+> | 3     | 3       | Its size                                                                   | measured |
+> | 3     | 4 to 5  | Whether anything is allowed to aim at it, and which side is                | counted  |
 >
 > ## A building
 >
@@ -1514,6 +1542,19 @@ Each row gives the group and bits that name a value and what the value is.
 >
 > Group 0 carries nothing at bits 26 and 27, and group 2 nothing at all.
 
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A champion's group 0 also carries:
+>
+> | Group | Bits   | Value                                                    | Shape    |
+> | ----- | ------ | -------------------------------------------------------- | -------- |
+> | 0     | 2      | The champion's own slots that can be cast from, one word | counted  |
+> | 0     | 4      | Points held for evolving a spell                         | counted  |
+> | 0     | 5      | Which spells have evolved                                | counted  |
+> | 0     | 6 to 9 | What the spells in slots 0 to 3 cost                     | measured |
+
 <!-- holds from 4.17.0.233 up to 4.21.0.0 -->
 
 > **In 4.17–4.20**
@@ -1585,6 +1626,18 @@ Each row gives the group and bits that name a value and what the value is.
 <!-- holds from 4.18.0.271 up to 4.20.0.315 -->
 
 > **In 4.18–4.19**
+>
+> The group 1 of a minion, or of a unit belonging to no side, also carries:
+>
+> | Group | Bits     | Value                                                                                                  | Shape    |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
+> | 1     | 13 to 14 | Armour and spell resistance                                                                            | measured |
+> | 1     | 15       | A multiplier on how fast it strikes                                                                    | measured |
+> | 1     | 16 to 18 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
+> | 1     | 19 to 20 | How fast health and resource return                                                                    | measured |
+> | 1     | 21 to 22 | Flat and percent reduction of the spell damage it takes                                                | measured |
+>
+> Its bits 23 to 31 name nothing.
 >
 > A prop's group 1 also carries:
 >

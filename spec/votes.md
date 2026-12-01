@@ -100,9 +100,23 @@ menu on or off.
 > is
 > on the field.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.111 -->
 
-> **In 1.0.0.86–1.0.0.126**
+> **In 1.0.0.86–1.0.0.110**
+>
+> A client ignores `SurrenderVoteCalled` that arrives before its own champion
+> is
+> on the field.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side. A client ignores `SurrenderVoteCalled` that arrives before its own champion is on the field.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
 >
 > A client ignores `SurrenderVoteCalled` that arrives before its own champion
 > is

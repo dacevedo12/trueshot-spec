@@ -211,6 +211,12 @@ match when a camp is next due with `CampTimer`.
 >
 > `CampCleared` sets it only where it names a timer.
 
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `CampCleared` also sets when the camp fills again.
+
 ## Capture points and score
 
 On a map won on score, a server binds each capture point to a unit with

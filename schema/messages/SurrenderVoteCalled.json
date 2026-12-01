@@ -193,7 +193,8 @@
           "bits": [
             {
               "name": "countAsYes",
-              "width": 1
+              "width": 1,
+              "note": "Applies only where side is the client's own: set shows caller voting yes, clear voting no, opening the menu or not."
             },
             {
               "name": "openTheMenu",

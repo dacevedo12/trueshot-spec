@@ -267,8 +267,7 @@ catch up with its own.
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> A client's match clock does not run until the first `ClockSync` arrives,
-> which sets it.
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -283,12 +282,26 @@ catch up with its own.
 
 > **In 1.0.0.151–3.02**
 >
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them.
+
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+
+> **In 3.03–3.6**
+>
 > A client's match clock does not run until the first `ClockSync` arrives,
-> which sets it.
+> which
+> sets it. After that it runs on the client's own timer, and a later
+> `ClockSync` only corrects it, however long a server leaves between them.
 
-<!-- holds from 3.03.0.198 up to 3.11.0.306 -->
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
 
-> **In 3.03–3.10**
+> **In 3.7–3.9**
+>
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them. `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
 >
 > A client's match clock does not run until the first `ClockSync` arrives,
 > which
