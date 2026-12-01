@@ -572,8 +572,7 @@ after another.
 >
 > Each record is a [`StreamRecord`](../schema/types/StreamRecord.json), written against the one before it to save space.
 >
-> A message is the command, the object and the body, laid out as a game message
-> is (see [Messages](messages.md)).
+> A message is the command, the object and the body, laid out as a game message is (see [Messages](messages.md)).
 >
 > Over the connection a chunk's bytes are its records as they stand: not
 > compressed, and enciphered only as every payload on the connection is (see

@@ -373,6 +373,12 @@ names from the files.
 **Objects and spawn points.** A champion begins at its side's spawn point,
 `__Spawn_T1` for Order and `__Spawn_T2` for Chaos.
 
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> A word a name holds anywhere says what the object is, not only its opening, the first match winning: a minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a turret.
+
 <!-- holds from 0.8.13.26 up to 3.11.0.306 -->
 
 > **In 0.8.13.26–3.10**

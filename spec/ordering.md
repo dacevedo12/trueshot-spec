@@ -121,9 +121,93 @@ is answered.
 >
 > A server can instead send `Replication` reliably on the events channel.
 
+<!-- holds from 1.0.0.149 up to 1.0.0.150 -->
+
+> **In 1.0.0.149**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.148 up to 1.0.0.149 -->
+
+> **In 1.0.0.148**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.147 up to 1.0.0.148 -->
+
+> **In 1.0.0.147**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.146 up to 1.0.0.147 -->
+
+> **In 1.0.0.146**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.145 up to 1.0.0.146 -->
+
+> **In 1.0.0.145**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.144 up to 1.0.0.145 -->
+
+> **In 1.0.0.144**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.143 up to 1.0.0.144 -->
+
+> **In 1.0.0.143**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.142 up to 1.0.0.143 -->
+
+> **In 1.0.0.142**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.142 -->
+
+> **In 1.0.0.141**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 3.02.0.30 up to 3.03.0.198 -->
+
+> **In 3.02**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 3.01.0.1 up to 3.02.0.30 -->
+
+> **In 3.01**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.154 up to 3.01.0.1 -->
+
+> **In 1.0.0.154**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.152 up to 1.0.0.154 -->
+
+> **In 1.0.0.152–1.0.0.153**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.151 up to 1.0.0.152 -->
+
+> **In 1.0.0.151**
 >
 > A server can instead send `Replication` reliably on the events channel.
 
@@ -133,9 +217,93 @@ is answered.
 >
 > A server can instead send `Replication` reliably on the events channel.
 
+<!-- holds from 3.5.0.68 up to 3.6.0.388 -->
+
+> **In 3.5**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 3.04.0.78 up to 3.5.0.68 -->
+
+> **In 3.04**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
 <!-- holds from 3.6.0.388 up to 4.5.0.260 -->
 
 > **In 3.6–4.4**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.9.0.239 up to 4.10.0.369 -->
+
+> **In 4.9**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.8.0.189 up to 4.9.0.239 -->
+
+> **In 4.8**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.7.0.296 up to 4.8.0.189 -->
+
+> **In 4.7**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.6.0.193 up to 4.7.0.296 -->
+
+> **In 4.6**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.5.0.260 up to 4.6.0.193 -->
+
+> **In 4.5**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.16.0.238 up to 4.17.0.233 -->
+
+> **In 4.16**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.15.0.238 up to 4.16.0.238 -->
+
+> **In 4.15**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.14.0.362 up to 4.15.0.238 -->
+
+> **In 4.14**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.13.0.265 up to 4.14.0.362 -->
+
+> **In 4.13**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.12.0.356 up to 4.13.0.265 -->
+
+> **In 4.12**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.11.0.386 up to 4.12.0.356 -->
+
+> **In 4.11**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.10.0.369 up to 4.11.0.386 -->
+
+> **In 4.10**
 >
 > A server can instead send `Replication` reliably on the events channel.
 
@@ -589,6 +757,12 @@ Answers to a client's view reports.
 >
 > A client sends a view report again, twice the round trip time plus 1/30 of a
 > second apart, until a server answers it with `CameraAck`, carrying its number.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A client sends a view report again, twice the round trip time plus 1/30 of a second apart, until a server answers it with `CameraAck`, carrying its number.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

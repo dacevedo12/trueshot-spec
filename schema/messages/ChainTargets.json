@@ -234,7 +234,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32"
+          "type": "i32",
+          "note": "A count above 32 has no defined effect."
         },
         {
           "name": "caster",
@@ -295,7 +296,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32"
+          "type": "i32",
+          "note": "A count above 32 has no defined effect."
         },
         {
           "name": "caster",
@@ -324,7 +326,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32"
+          "type": "i32",
+          "note": "A count above 32 has no defined effect."
         },
         {
           "name": "caster",
@@ -1287,7 +1290,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots; those past count keep what they held."
         }
       ]
     },

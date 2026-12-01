@@ -728,9 +728,22 @@ Among the identifiers with that top byte are these:
 > `Turret_T2_C_05`, `Turret_T2_L_01` to `Turret_T2_L_03`, and `Turret_T2_R_01`
 > to `Turret_T2_R_03`.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.60**
+> **In 0.9.25.24–0.9.25.35**
+>
+> Every object a map places carries the identifier its name gives, turrets,
+> navigation points and props among them.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> Every object a map places carries the identifier its name gives, turrets, navigation points and props among them.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
 >
 > Every object a map places carries the identifier its name gives, turrets,
 > navigation points and props among them.
@@ -1037,7 +1050,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.75–1.0.0.85**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn point, and creates nothing for one naming an inhibitor such as `Barracks_T1_C1`. `CreateTurret` gives a net id to a turret the map already holds, matched by name.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -1878,9 +1891,9 @@ Creating messages are the exception, and so are the messages below.
 > body names is not held it creates nothing, but still removes any object
 > holding that net id.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
 
-> **In 4.20**
+> **In 4.18–4.20**
 >
 > `SpawnPet` takes the net id in its header for the new pet.
 

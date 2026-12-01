@@ -1055,9 +1055,21 @@ every client has sent `ClientReady`.
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
 
-> **In 3.10–4.20**
+> **In 3.10–3.13**
+>
+> A client writes all ones where its player id goes in `LoadingProgress`.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A client writes all ones where its player id goes in `LoadingProgress`. The loading screen picks the card a `SeatLoadProgress` updates by the client id it carries, not by its player id.
+
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
 >
 > A client writes all ones where its player id goes in `LoadingProgress`.
 

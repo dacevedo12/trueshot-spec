@@ -39,7 +39,8 @@
         },
         {
           "name": "state",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero to toggle the spell on, zero off."
         }
       ]
     },
@@ -79,7 +80,8 @@
         },
         {
           "name": "state",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero to toggle the spell on, zero off."
         }
       ]
     },

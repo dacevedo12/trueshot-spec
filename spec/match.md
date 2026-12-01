@@ -485,6 +485,90 @@ A server holds the match with `Paused`.
 > A client begins a hold only where the time `Paused` carries is above zero and
 > the match is not already held.
 
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+
+> **In 4.3**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+
+> **In 4.1**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.149 up to 1.0.0.150 -->
+
+> **In 1.0.0.149**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.148 up to 1.0.0.149 -->
+
+> **In 1.0.0.148**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.147 up to 1.0.0.148 -->
+
+> **In 1.0.0.147**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.146 up to 1.0.0.147 -->
+
+> **In 1.0.0.146**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.145 up to 1.0.0.146 -->
+
+> **In 1.0.0.145**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.144 up to 1.0.0.145 -->
+
+> **In 1.0.0.144**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.143 up to 1.0.0.144 -->
+
+> **In 1.0.0.143**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.142 up to 1.0.0.143 -->
+
+> **In 1.0.0.142**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.142 -->
+
+> **In 1.0.0.141**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**

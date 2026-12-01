@@ -210,7 +210,7 @@ reports what each blow does with `Damage`.
 
 > **In 3.11–3.12**
 >
-> `TargetUnit` and `TargetHeldChampion` are not needed for a swing to show.
+> Each `Attack` plays one swing, cutting off any swing still under way. `TargetUnit` and `TargetHeldChampion` are not needed for a swing to show.
 
 <!-- holds from 3.13.0.399 up to 4.18.0.271 -->
 
@@ -532,9 +532,33 @@ A server reports damage with `Damage`.
 >
 > Of the other results, 1 shows nothing, 2 a dodge and 5 a miss; 3 is critical, and 4 and 6 to 127 are normal.
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.140–4.20**
+> **In 1.0.0.140**
+>
+> The health bar moves as [replication](replication.md) states the health.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> `Damage` shows a figure for the results that carry one, normal and critical; zero is the result that shows the unit as invulnerable, not a plain hit. The health bar moves as [replication](replication.md) states the health.
+
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 1.0.0.150–3.6**
+>
+> The health bar moves as [replication](replication.md) states the health.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> `Damage` shows a figure for the results that carry one, normal and critical; zero is the result that shows the unit as invulnerable, not a plain hit. The health bar moves as [replication](replication.md) states the health. Of the other results of `Damage`, 1 shows nothing, 2 a dodge and 5 a miss; 3 is critical, and 4 and any above 5 are normal.
+
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+
+> **In 3.10–4.20**
 >
 > The health bar moves as [replication](replication.md) states the health.
 
@@ -946,12 +970,48 @@ into its death.
 > Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
 > rather than dead, without its death animation or death screen.
 
+<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
+
+> **In 1.0.0.131**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
+
+> **In 1.0.0.130**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
+
+> **In 1.0.0.129**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
+
+> **In 1.0.0.128**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
+
+> **In 1.0.0.127**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+
 <!-- holds from 1.0.0.132 up to 4.18.0.271 -->
 
 > **In 1.0.0.132–4.17**
 >
 > Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
 > rather than dead, without its death animation or death screen.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

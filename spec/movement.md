@@ -37,9 +37,7 @@ height (see [Space](space.md)).
 
 > **In 1.0.0.87–1.0.0.95**
 >
-> `Movement` and `MovementAtSpeed` are compact: a path is a run of integer
-> points, while positions elsewhere are world floats covering a far larger
-> range (see [Space](space.md)).
+> `Movement` and `MovementAtSpeed` are compact: a path is a run of integer points, while positions elsewhere are world floats covering a far larger range (see [Space](space.md)). The two are related by an origin and a step:
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -58,6 +56,66 @@ height (see [Space](space.md)).
 >
 > A path that arrives before a client has loaded the map's ground grid is read
 > with a step of 1 in place of 2.
+
+<!-- holds from 1.0.0.99 up to 1.0.0.103 -->
+
+> **In 1.0.0.99–1.0.0.102**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.98 up to 1.0.0.99 -->
+
+> **In 1.0.0.98**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
+
+> **In 1.0.0.97**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.109 up to 1.0.0.110 -->
+
+> **In 1.0.0.109**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.108 up to 1.0.0.109 -->
+
+> **In 1.0.0.108**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.107 up to 1.0.0.108 -->
+
+> **In 1.0.0.107**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.106 up to 1.0.0.107 -->
+
+> **In 1.0.0.106**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.105 up to 1.0.0.106 -->
+
+> **In 1.0.0.105**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.104 up to 1.0.0.105 -->
+
+> **In 1.0.0.104**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.104 -->
+
+> **In 1.0.0.103**
+>
+> A path resolves a position to two world units, rounded toward the origin.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -88,6 +146,66 @@ height (see [Space](space.md)).
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
 
+<!-- holds from 1.0.0.125 up to 1.0.0.126 -->
+
+> **In 1.0.0.125**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.124 up to 1.0.0.125 -->
+
+> **In 1.0.0.124**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.123 up to 1.0.0.124 -->
+
+> **In 1.0.0.123**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.122 up to 1.0.0.123 -->
+
+> **In 1.0.0.122**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.120 up to 1.0.0.122 -->
+
+> **In 1.0.0.120–1.0.0.121**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.119 up to 1.0.0.120 -->
+
+> **In 1.0.0.119**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.117 up to 1.0.0.119 -->
+
+> **In 1.0.0.117–1.0.0.118**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.116 up to 1.0.0.117 -->
+
+> **In 1.0.0.116**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.113 up to 1.0.0.116 -->
+
+> **In 1.0.0.113–1.0.0.115**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.113 -->
+
+> **In 1.0.0.111–1.0.0.112**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -113,6 +231,36 @@ height (see [Space](space.md)).
 > points, while positions elsewhere are world floats covering a far larger
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
+
+<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
+
+> **In 1.0.0.131**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
+
+> **In 1.0.0.130**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
+
+> **In 1.0.0.129**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
+
+> **In 1.0.0.128**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
+
+> **In 1.0.0.127**
+>
+> A path resolves a position to two world units, rounded toward the origin.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -143,6 +291,42 @@ height (see [Space](space.md)).
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
 
+<!-- holds from 1.0.0.139 up to 1.0.0.140 -->
+
+> **In 1.0.0.139**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.138 up to 1.0.0.139 -->
+
+> **In 1.0.0.138**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.136 up to 1.0.0.138 -->
+
+> **In 1.0.0.136–1.0.0.137**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.135 up to 1.0.0.136 -->
+
+> **In 1.0.0.135**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.134 up to 1.0.0.135 -->
+
+> **In 1.0.0.134**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.134 -->
+
+> **In 1.0.0.133**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
@@ -168,6 +352,60 @@ height (see [Space](space.md)).
 > points, while positions elsewhere are world floats covering a far larger
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
+
+<!-- holds from 1.0.0.149 up to 1.0.0.150 -->
+
+> **In 1.0.0.149**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.148 up to 1.0.0.149 -->
+
+> **In 1.0.0.148**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.147 up to 1.0.0.148 -->
+
+> **In 1.0.0.147**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.146 up to 1.0.0.147 -->
+
+> **In 1.0.0.146**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.145 up to 1.0.0.146 -->
+
+> **In 1.0.0.145**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.144 up to 1.0.0.145 -->
+
+> **In 1.0.0.144**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.143 up to 1.0.0.144 -->
+
+> **In 1.0.0.143**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.142 up to 1.0.0.143 -->
+
+> **In 1.0.0.142**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.142 -->
+
+> **In 1.0.0.141**
+>
+> A path resolves a position to two world units, rounded toward the origin.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -198,6 +436,36 @@ height (see [Space](space.md)).
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
 
+<!-- holds from 3.02.0.30 up to 3.03.0.198 -->
+
+> **In 3.02**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 3.01.0.1 up to 3.02.0.30 -->
+
+> **In 3.01**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.154 up to 3.01.0.1 -->
+
+> **In 1.0.0.154**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.152 up to 1.0.0.154 -->
+
+> **In 1.0.0.152–1.0.0.153**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 1.0.0.151 up to 1.0.0.152 -->
+
+> **In 1.0.0.151**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
@@ -227,6 +495,18 @@ height (see [Space](space.md)).
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
 
+<!-- holds from 3.5.0.68 up to 3.6.0.388 -->
+
+> **In 3.5**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 3.04.0.78 up to 3.5.0.68 -->
+
+> **In 3.04**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
 <!-- holds from 3.6.0.388 up to 3.14.0.700 -->
 
 > **In 3.6–3.13**
@@ -252,6 +532,36 @@ height (see [Space](space.md)).
 > points, while positions elsewhere are world floats covering a far larger
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
+
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+
+> **In 4.3**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+
+> **In 4.1**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> A path resolves a position to two world units, rounded toward the origin.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -282,6 +592,78 @@ height (see [Space](space.md)).
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
 
+<!-- holds from 4.9.0.239 up to 4.10.0.369 -->
+
+> **In 4.9**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.8.0.189 up to 4.9.0.239 -->
+
+> **In 4.8**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.7.0.296 up to 4.8.0.189 -->
+
+> **In 4.7**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.6.0.193 up to 4.7.0.296 -->
+
+> **In 4.6**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.5.0.260 up to 4.6.0.193 -->
+
+> **In 4.5**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.16.0.238 up to 4.17.0.233 -->
+
+> **In 4.16**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.15.0.238 up to 4.16.0.238 -->
+
+> **In 4.15**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.14.0.362 up to 4.15.0.238 -->
+
+> **In 4.14**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.13.0.265 up to 4.14.0.362 -->
+
+> **In 4.13**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.12.0.356 up to 4.13.0.265 -->
+
+> **In 4.12**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.11.0.386 up to 4.12.0.356 -->
+
+> **In 4.11**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.10.0.369 up to 4.11.0.386 -->
+
+> **In 4.10**
+>
+> A path resolves a position to two world units, rounded toward the origin.
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
@@ -298,6 +680,12 @@ height (see [Space](space.md)).
 > ```
 >
 > A path resolves a position to two world units, rounded toward the origin.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `Movement` and `MovementAtSpeed` are compact: a path is a run of integer points, while positions elsewhere are world floats covering a far larger range (see [Space](space.md)), except a particle's points on the ground, carried in the units a path uses (see `Particle`). The two are related by an origin and a step:
 
 <!-- holds from 4.18.0.271 up to 4.20.0.315 -->
 
@@ -338,6 +726,24 @@ travel stated before them, and `WaypointGroupAtSpeed` is what carries it.
 >
 > Other messages carry their points as world floats.
 
+<!-- holds from 1.0.0.82 up to 1.0.0.83 -->
+
+> **In 1.0.0.82**
+>
+> Other messages carry their points as world floats.
+
+<!-- holds from 1.0.0.81 up to 1.0.0.82 -->
+
+> **In 1.0.0.81**
+>
+> Other messages carry their points as world floats.
+
+<!-- holds from 1.0.0.79 up to 1.0.0.81 -->
+
+> **In 1.0.0.79–1.0.0.80**
+>
+> Other messages carry their points as world floats.
+
 <!-- holds from 1.0.0.83 up to 1.0.0.86 -->
 
 > **In 1.0.0.83–1.0.0.85**
@@ -360,6 +766,12 @@ travel stated before them, and `WaypointGroupAtSpeed` is what carries it.
 > compact form `Movement` takes, and a particle carries its points on the
 > ground in the units a path uses (see `Particle`). Other messages carry their
 > points as world floats.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `MoveOrder` carries its destination in world floats and then a path in the compact form `Movement` takes, and a particle carries its points on the ground in the units a path uses (see `Particle`). Other messages carry their points as world floats.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
