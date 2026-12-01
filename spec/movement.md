@@ -37,7 +37,7 @@ height (see [Space](space.md)).
 
 > **In 1.0.0.87–1.0.0.95**
 >
-> `Movement` and `MovementAtSpeed` are compact: a path is a run of integer points, while positions elsewhere are world floats covering a far larger range (see [Space](space.md)). The two are related by an origin and a step:
+> `Movement` and `MovementAtSpeed` are compact: a path is a run of integer points, while positions elsewhere are world floats covering a far larger range (see [Space](space.md)).
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 

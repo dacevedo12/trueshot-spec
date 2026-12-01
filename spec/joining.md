@@ -804,9 +804,21 @@ what move a client on, and `StartGame` alone ends its loading. A server that
 means its players to begin together sends `StartGame` to none of them until
 every client has sent `ClientReady`.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.75 -->
 
-> **In 0.9.25.24–1.0.0.126**
+> **In 0.9.25.24–1.0.0.74**
+>
+> A client writes zero where its player id goes in `LoadingProgress`.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client goes on reporting after its progress reaches 100, until play begins. A client writes zero where its player id goes in `LoadingProgress`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+
+> **In 1.0.0.86–1.0.0.126**
 >
 > A client writes zero where its player id goes in `LoadingProgress`.
 
@@ -970,7 +982,7 @@ every client has sent `ClientReady`.
 
 > **In 1.0.0.151–3.02**
 >
-> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names.
+> A client goes on reporting after its progress reaches 100, until play begins. A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
