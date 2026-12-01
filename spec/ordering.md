@@ -33,6 +33,12 @@ says. So:
 > so every later record in that group is read from the wrong place. The group's
 > `WaypointAck` is still sent.
 
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place. The group's `WaypointAck` is still sent.
+
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
@@ -46,7 +52,7 @@ says. So:
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place.
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place. The group's `WaypointAck` is still sent.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -61,7 +67,7 @@ says. So:
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place.
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place. The group's `WaypointAck` is still sent.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -71,6 +77,12 @@ says. So:
 > does not hold is not simply lost. A client leaves that record's path unread,
 > so every later record in that group is read from the wrong place. The group's
 > `WaypointAck` is still sent.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place. The group's `WaypointAck` is still sent.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -85,7 +97,7 @@ says. So:
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place.
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place. The group's `WaypointAck` is still sent.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 

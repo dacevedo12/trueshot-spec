@@ -46,7 +46,7 @@
               "name": "yes"
             }
           },
-          "note": "Whether the server is ready."
+          "note": "Whether the server is ready. Any value but zero ends the client's wait."
         }
       ]
     },
@@ -92,7 +92,7 @@
               "name": "yes"
             }
           },
-          "note": "Whether the server is ready."
+          "note": "Whether the server is ready. Any value but zero ends the client's wait."
         }
       ]
     },
@@ -138,7 +138,7 @@
               "name": "yes"
             }
           },
-          "note": "Whether the server is ready."
+          "note": "Whether the server is ready. Any value but zero ends the client's wait."
         }
       ]
     },

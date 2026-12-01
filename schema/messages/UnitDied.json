@@ -768,7 +768,7 @@
         {
           "name": "standing",
           "type": "u8",
-          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says. Any nonzero value sets it."
+          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. Any nonzero value sets it."
         }
       ]
     },
@@ -802,7 +802,7 @@
         {
           "name": "standing",
           "type": "u8",
-          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says. Any nonzero value sets it."
+          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. Any nonzero value sets it."
         }
       ]
     },
@@ -836,7 +836,7 @@
         {
           "name": "standing",
           "type": "u8",
-          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says. Any nonzero value sets it."
+          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. Any nonzero value sets it."
         }
       ]
     },
@@ -870,7 +870,7 @@
         {
           "name": "standing",
           "type": "u8",
-          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says. Any nonzero value sets it."
+          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. Any nonzero value sets it."
         },
         {
           "name": "kind",
@@ -909,7 +909,7 @@
         {
           "name": "standing",
           "type": "u8",
-          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says. Any nonzero value sets it."
+          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. Any nonzero value sets it."
         },
         {
           "name": "kind",
@@ -979,7 +979,8 @@
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
         },
         {
           "name": "stayDown",
@@ -989,7 +990,7 @@
         {
           "name": "standing",
           "type": "u8",
-          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says. Any nonzero value sets it."
+          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. Any nonzero value sets it."
         },
         {
           "name": "kind",
@@ -1018,7 +1019,8 @@
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
         },
         {
           "name": "stayDown",
@@ -1028,7 +1030,7 @@
         {
           "name": "standing",
           "type": "u8",
-          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says. Any nonzero value sets it."
+          "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. Any nonzero value sets it."
         },
         {
           "name": "kind",
@@ -1057,7 +1059,8 @@
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
         },
         {
           "name": "stayDown",
@@ -1072,7 +1075,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",
@@ -1109,7 +1112,8 @@
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
         },
         {
           "name": "stayDown",
@@ -1124,7 +1128,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",
@@ -1228,7 +1232,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",
@@ -1278,7 +1282,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",
@@ -1329,7 +1333,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",
@@ -1432,7 +1436,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",
@@ -1535,7 +1539,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",
@@ -1639,7 +1643,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",
@@ -1690,7 +1694,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",
@@ -1793,7 +1797,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",
@@ -1844,7 +1848,7 @@
             {
               "name": "standing",
               "width": 1,
-              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen."
             },
             {
               "name": "unused",

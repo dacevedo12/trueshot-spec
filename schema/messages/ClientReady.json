@@ -344,7 +344,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client reports on itself."
             },
             {
               "name": "loadingTips",
@@ -358,7 +359,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client runs in a debugging state."
             },
             {
               "name": "unused",
@@ -413,7 +415,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client reports on itself."
             },
             {
               "name": "loadingTips",
@@ -427,7 +430,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client runs in a debugging state."
             },
             {
               "name": "unused",
@@ -555,7 +559,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client reports on itself."
             },
             {
               "name": "loadingTips",
@@ -569,7 +574,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client runs in a debugging state."
             },
             {
               "name": "unused",
@@ -697,7 +703,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client reports on itself."
             },
             {
               "name": "loadingTips",
@@ -711,7 +718,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client runs in a debugging state."
             },
             {
               "name": "unused",
@@ -720,7 +728,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play."
+      "note": "What a client sends once it has loaded and is ready to play. Playing a replay, a client sends all four as zero."
     },
     {
       "from": "3.10.0.237",
@@ -839,7 +847,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client reports on itself."
             },
             {
               "name": "loadingTips",
@@ -853,7 +862,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client runs in a debugging state."
             },
             {
               "name": "unused",
@@ -981,7 +991,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client reports on itself."
             },
             {
               "name": "loadingTips",
@@ -995,7 +1006,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client runs in a debugging state."
             },
             {
               "name": "unused",
@@ -1114,7 +1126,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client reports on itself."
             },
             {
               "name": "loadingTips",
@@ -1128,7 +1141,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client runs in a debugging state."
             },
             {
               "name": "unused",
@@ -1137,7 +1151,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
     },
     {
       "from": "4.11.0.386",
@@ -1174,7 +1188,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client reports on itself."
             },
             {
               "name": "loadingTips",
@@ -1188,7 +1203,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client runs in a debugging state."
             },
             {
               "name": "unused",
@@ -1197,7 +1213,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
     },
     {
       "from": "4.13.0.265",
@@ -1238,7 +1254,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client reports on itself."
             },
             {
               "name": "loadingTips",
@@ -1252,7 +1269,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client runs in a debugging state."
             },
             {
               "name": "unused",
@@ -1271,7 +1289,7 @@
           "note": "The third."
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
     },
     {
       "from": "4.17.0.233",
@@ -1390,7 +1408,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client reports on itself."
             },
             {
               "name": "loadingTips",
@@ -1404,7 +1423,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "Set while the client runs in a debugging state."
             },
             {
               "name": "unused",

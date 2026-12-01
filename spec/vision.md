@@ -22,21 +22,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > `EnterSight` states where the unit stands or which path it walks, and nothing
 > of its looks, shields, health or resource.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.110 up to 3.7.0.328 -->
 
-> **In 1.0.0.110**
->
-> `EnterSight` states the unit's items.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> `EnterSight` states the unit's items.
-
-<!-- holds from 1.0.0.132 up to 3.7.0.328 -->
-
-> **In 1.0.0.132–3.6**
+> **In 1.0.0.110–3.6**
 >
 > `EnterSight` states the unit's items.
 
@@ -186,27 +174,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 A client does not draw a champion that no `EnterSight` has placed. One `EnterSight` after the `CreateChampion` draws it, with
 its name over it.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.111 -->
+<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
 
-> **In 0.9.25.24–1.0.0.110**
->
-> The `EnterSight` that draws a champion also puts its health bar over it.
-
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> `EnterSight` states the unit's items. The `EnterSight` that draws a champion also puts its health bar over it.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> `EnterSight` states the unit's items.
-
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
-
-> **In 1.0.0.126–4.20**
+> **In 0.9.25.24–4.20**
 >
 > The `EnterSight` that draws a champion also puts its health bar over it.
 
@@ -255,6 +225,24 @@ leave it held (see [Objects and identifiers](objects.md)). A server sends
 > champion included: one no `EnterLocalSight` has brought in, or one
 > `LeaveLocalSight` has taken out, until an `EnterLocalSight` brings it back.
 
+<!-- holds from 0.9.25.21 up to 0.9.25.24 -->
+
+> **In 0.9.25.21–0.9.25.23**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 0.9.22.16 up to 0.9.25.21 -->
+
+> **In 0.9.22.16–0.9.25.20**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 0.9.22.14 up to 0.9.22.16 -->
+
+> **In 0.9.22.14–0.9.22.15**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
@@ -292,12 +280,54 @@ leave it held (see [Objects and identifiers](objects.md)). A server sends
 > `LeaveLocalSight` takes a unit out of what one client alone can see, and
 > leaves it held.
 
+<!-- holds from 3.12.0.251 up to 3.13.0.399 -->
+
+> **In 3.12**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 3.11.0.306 up to 3.12.0.251 -->
+
+> **In 3.11**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
 >
 > `LeaveLocalSight` takes a unit out of what one client alone can see, and
 > leaves it held.
+
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+
+> **In 4.3**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+
+> **In 4.1**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -306,12 +336,90 @@ leave it held (see [Objects and identifiers](objects.md)). A server sends
 > `LeaveLocalSight` takes a unit out of what one client alone can see, and
 > leaves it held.
 
+<!-- holds from 4.9.0.239 up to 4.10.0.369 -->
+
+> **In 4.9**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.8.0.189 up to 4.9.0.239 -->
+
+> **In 4.8**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.7.0.296 up to 4.8.0.189 -->
+
+> **In 4.7**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.6.0.193 up to 4.7.0.296 -->
+
+> **In 4.6**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.5.0.260 up to 4.6.0.193 -->
+
+> **In 4.5**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.16.0.238 up to 4.17.0.233 -->
+
+> **In 4.16**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.15.0.238 up to 4.16.0.238 -->
+
+> **In 4.15**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.14.0.362 up to 4.15.0.238 -->
+
+> **In 4.14**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.13.0.265 up to 4.14.0.362 -->
+
+> **In 4.13**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.12.0.356 up to 4.13.0.265 -->
+
+> **In 4.12**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.11.0.386 up to 4.12.0.356 -->
+
+> **In 4.11**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
+<!-- holds from 4.10.0.369 up to 4.11.0.386 -->
+
+> **In 4.10**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
 > `LeaveLocalSight` takes a unit out of what one client alone can see, and
 > leaves it held.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -334,6 +442,66 @@ ends.
 >
 > A region can reveal hidden units within it. A region granting sight has a
 > client clear its map's cover over it.
+
+<!-- holds from 1.0.0.125 up to 1.0.0.126 -->
+
+> **In 1.0.0.125**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.124 up to 1.0.0.125 -->
+
+> **In 1.0.0.124**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.123 up to 1.0.0.124 -->
+
+> **In 1.0.0.123**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.122 up to 1.0.0.123 -->
+
+> **In 1.0.0.122**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.120 up to 1.0.0.122 -->
+
+> **In 1.0.0.120–1.0.0.121**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.119 up to 1.0.0.120 -->
+
+> **In 1.0.0.119**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.117 up to 1.0.0.119 -->
+
+> **In 1.0.0.117–1.0.0.118**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.116 up to 1.0.0.117 -->
+
+> **In 1.0.0.116**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.113 up to 1.0.0.116 -->
+
+> **In 1.0.0.113–1.0.0.115**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.113 -->
+
+> **In 1.0.0.111–1.0.0.112**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -376,6 +544,36 @@ ends.
 >
 > A client makes only circular regions.
 
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+
+> **In 4.3**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+
+> **In 4.1**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
 <!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
 > **In 4.4–4.17**
@@ -388,6 +586,36 @@ ends.
 >
 > A region fastened to a unit with a radius of 3000 or less is blocked by walls,
 > and any other sees over them; nothing in a region chooses this.
+
+<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
+
+> **In 1.0.0.131**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
+
+> **In 1.0.0.130**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
+
+> **In 1.0.0.129**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
+
+> **In 1.0.0.128**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
+
+> **In 1.0.0.127**
+>
+> A region can reveal hidden units within it. A region granting sight has a client clear its map's cover over it.
 
 <!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
@@ -589,6 +817,24 @@ of them only for its own champion.
 > floating-text settings allow, the gold gained, or lost where the amount is
 > below 0, and nothing for 0.
 
+<!-- holds from 0.9.25.21 up to 0.9.25.24 -->
+
+> **In 0.9.25.21–0.9.25.23**
+>
+> `GoldGained` naming the client's own champion, with an amount above 0.5 and a source the client holds, shows the gold over the source. Any other `GoldGained` naming a unit the client holds floats over it, where the player's floating-text settings allow, the gold gained, or lost where the amount is below 0, and nothing for 0.
+
+<!-- holds from 0.9.22.16 up to 0.9.25.21 -->
+
+> **In 0.9.22.16–0.9.25.20**
+>
+> `GoldGained` naming the client's own champion, with an amount above 0.5 and a source the client holds, shows the gold over the source. Any other `GoldGained` naming a unit the client holds floats over it, where the player's floating-text settings allow, the gold gained, or lost where the amount is below 0, and nothing for 0.
+
+<!-- holds from 0.9.22.14 up to 0.9.22.16 -->
+
+> **In 0.9.22.14–0.9.22.15**
+>
+> `GoldGained` naming the client's own champion, with an amount above 0.5 and a source the client holds, shows the gold over the source. Any other `GoldGained` naming a unit the client holds floats over it, where the player's floating-text settings allow, the gold gained, or lost where the amount is below 0, and nothing for 0.
+
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
@@ -605,12 +851,24 @@ of them only for its own champion.
 >
 > `ItemAdded` announces no purchase, a client's own or another's.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.25 -->
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
-> **In 0.9.25.24–1.0.0.24**
+> **In 0.9.25.36–1.0.0.24**
+>
+> `GoldGained` naming the client's own champion, with an amount above 0.5 and a source the client holds, shows the gold over the source.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
 >
 > `LevelUp` shows its effect over any champion the client can see, and does
 > nothing for another unit.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> `ItemAdded` announces no purchase, a client's own or another's. `LevelUp` shows its effect over any champion the client can see, and does nothing for another unit.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.58 -->
 
@@ -655,6 +913,66 @@ of them only for its own champion.
 > naming a unit the client holds shows over it the gold gained, or lost where
 > the amount is below 0, and nothing for 0.
 
+<!-- holds from 1.0.0.99 up to 1.0.0.103 -->
+
+> **In 1.0.0.99–1.0.0.102**
+>
+> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.98 up to 1.0.0.99 -->
+
+> **In 1.0.0.98**
+>
+> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
+
+> **In 1.0.0.97**
+>
+> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.109 up to 1.0.0.110 -->
+
+> **In 1.0.0.109**
+>
+> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.108 up to 1.0.0.109 -->
+
+> **In 1.0.0.108**
+>
+> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.107 up to 1.0.0.108 -->
+
+> **In 1.0.0.107**
+>
+> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.106 up to 1.0.0.107 -->
+
+> **In 1.0.0.106**
+>
+> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.105 up to 1.0.0.106 -->
+
+> **In 1.0.0.105**
+>
+> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.104 up to 1.0.0.105 -->
+
+> **In 1.0.0.104**
+>
+> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.104 -->
+
+> **In 1.0.0.103**
+>
+> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
@@ -677,6 +995,42 @@ of them only for its own champion.
 > `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
 > champion; an ally's purchase is called out where the message asks for it.
 
+<!-- holds from 1.0.0.139 up to 1.0.0.140 -->
+
+> **In 1.0.0.139**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.138 up to 1.0.0.139 -->
+
+> **In 1.0.0.138**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.136 up to 1.0.0.138 -->
+
+> **In 1.0.0.136–1.0.0.137**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.135 up to 1.0.0.136 -->
+
+> **In 1.0.0.135**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.134 up to 1.0.0.135 -->
+
+> **In 1.0.0.134**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.134 -->
+
+> **In 1.0.0.133**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
@@ -691,12 +1045,54 @@ of them only for its own champion.
 > `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
 > champion; an ally's purchase is called out where the message asks for it.
 
+<!-- holds from 3.02.0.30 up to 3.03.0.198 -->
+
+> **In 3.02**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 3.01.0.1 up to 3.02.0.30 -->
+
+> **In 3.01**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.154 up to 3.01.0.1 -->
+
+> **In 1.0.0.154**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.152 up to 1.0.0.154 -->
+
+> **In 1.0.0.152–1.0.0.153**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.151 up to 1.0.0.152 -->
+
+> **In 1.0.0.151**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
 > `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
 > champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 3.5.0.68 up to 3.6.0.388 -->
+
+> **In 3.5**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 3.04.0.78 up to 3.5.0.68 -->
+
+> **In 3.04**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -705,6 +1101,24 @@ of them only for its own champion.
 > `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
 > champion; an ally's purchase is called out where the message asks for it.
 
+<!-- holds from 3.9.0.491 up to 3.10.0.237 -->
+
+> **In 3.9**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 3.8.0.226 up to 3.9.0.491 -->
+
+> **In 3.8**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 3.7.0.328 up to 3.8.0.226 -->
+
+> **In 3.7**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
@@ -712,12 +1126,24 @@ of them only for its own champion.
 > `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
 > champion; an ally's purchase is called out where the message asks for it.
 
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
 >
 > `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
 > champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -732,6 +1158,12 @@ of them only for its own champion.
 >
 > `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
 > champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -752,6 +1184,36 @@ of them only for its own champion.
 > naming a unit the client holds shows over it the gold gained, or lost where
 > the amount is below 0, and nothing for 0.
 
+<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
+
+> **In 1.0.0.131**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
+
+> **In 1.0.0.130**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
+
+> **In 1.0.0.129**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
+
+> **In 1.0.0.128**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
+
+> **In 1.0.0.127**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
@@ -760,6 +1222,60 @@ of them only for its own champion.
 > source the client holds other than its own player, shows the gold over the
 > source. Any other `GoldGained` naming a champion the client holds shows over
 > it the gold gained, or lost where the amount is below 0, and nothing for 0.
+
+<!-- holds from 1.0.0.149 up to 1.0.0.150 -->
+
+> **In 1.0.0.149**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.148 up to 1.0.0.149 -->
+
+> **In 1.0.0.148**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.147 up to 1.0.0.148 -->
+
+> **In 1.0.0.147**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.146 up to 1.0.0.147 -->
+
+> **In 1.0.0.146**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.145 up to 1.0.0.146 -->
+
+> **In 1.0.0.145**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.144 up to 1.0.0.145 -->
+
+> **In 1.0.0.144**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.143 up to 1.0.0.144 -->
+
+> **In 1.0.0.143**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.142 up to 1.0.0.143 -->
+
+> **In 1.0.0.142**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.142 -->
+
+> **In 1.0.0.141**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -779,15 +1295,9 @@ of them only for its own champion.
 > over that unit the gold gained, or lost where the amount is below 0, and
 > nothing for 0.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
 
-> **In 4.17**
->
-> `GoldGained` shows floating gold only for the client's own champion.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
+> **In 4.17–4.20**
 >
 > `GoldGained` shows floating gold only for the client's own champion.
 
@@ -805,15 +1315,81 @@ of them only for its own champion.
 >
 > `LevelUp` shows its effect over any unit the client can see.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.9.0.239 up to 4.10.0.369 -->
 
-> **In 4.17**
+> **In 4.9**
 >
-> `LevelUp` shows its effect over any unit the client can see.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.8.0.189 up to 4.9.0.239 -->
 
-> **In 4.20**
+> **In 4.8**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.7.0.296 up to 4.8.0.189 -->
+
+> **In 4.7**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.6.0.193 up to 4.7.0.296 -->
+
+> **In 4.6**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.5.0.260 up to 4.6.0.193 -->
+
+> **In 4.5**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.16.0.238 up to 4.17.0.233 -->
+
+> **In 4.16**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.15.0.238 up to 4.16.0.238 -->
+
+> **In 4.15**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.14.0.362 up to 4.15.0.238 -->
+
+> **In 4.14**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.13.0.265 up to 4.14.0.362 -->
+
+> **In 4.13**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.12.0.356 up to 4.13.0.265 -->
+
+> **In 4.12**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.11.0.386 up to 4.12.0.356 -->
+
+> **In 4.11**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.10.0.369 up to 4.11.0.386 -->
+
+> **In 4.10**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it. `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
 >
 > `LevelUp` shows its effect over any unit the client can see.
 

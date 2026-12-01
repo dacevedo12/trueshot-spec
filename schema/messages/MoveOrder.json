@@ -658,7 +658,7 @@
           ]
         }
       ],
-      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order."
+      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
       "from": "1.0.0.79",
@@ -773,7 +773,7 @@
           ]
         }
       ],
-      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order."
+      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
       "from": "1.0.0.83",
@@ -954,7 +954,7 @@
           ]
         }
       ],
-      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order."
+      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
       "from": "1.0.0.86",
@@ -1324,7 +1324,7 @@
           "note": "Every point after the first."
         }
       ],
-      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order."
+      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
       "from": "1.0.0.110",
@@ -2434,7 +2434,8 @@
             }
           ]
         }
-      ]
+      ],
+      "note": "The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
       "from": "1.0.0.132",
@@ -2800,7 +2801,7 @@
           ]
         }
       ],
-      "note": "The header names the sender's champion."
+      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
       "from": "1.0.0.138",
@@ -2976,7 +2977,7 @@
           ]
         }
       ],
-      "note": "The header names the sender's champion."
+      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
       "from": "1.0.0.140",
@@ -3207,7 +3208,7 @@
           "struct": "Movement"
         }
       ],
-      "note": "The header names the sender's champion."
+      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
       "from": "1.0.0.144",
@@ -3253,7 +3254,7 @@
           "struct": "Movement"
         }
       ],
-      "note": "The header names the sender's champion."
+      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
       "from": "1.0.0.150",

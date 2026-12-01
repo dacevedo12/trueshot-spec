@@ -121,7 +121,7 @@
             {
               "name": "ping",
               "width": 15,
-              "note": "The round trip time the client measures, in milliseconds; a time above 32767 does not fit and is cut off."
+              "note": "The round trip time the client measures, in milliseconds. A time above 32767 does not fit and is cut off."
             },
             {
               "name": "unused",
@@ -195,7 +195,8 @@
             },
             {
               "name": "ping",
-              "width": 15
+              "width": 15,
+              "note": "The round trip time the client measures, in milliseconds."
             },
             {
               "name": "unused",
@@ -269,7 +270,8 @@
             },
             {
               "name": "ping",
-              "width": 15
+              "width": 15,
+              "note": "The round trip time the client measures, in milliseconds."
             },
             {
               "name": "unused",

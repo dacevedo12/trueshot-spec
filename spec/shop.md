@@ -96,7 +96,7 @@ shop by the champion's level.
 
 > **In 1.0.0.87–1.0.0.95**
 >
-> The data of the map `VersionSync` names lists the items that cannot be bought, and can list the only items the shop holds.
+> The data of the map `VersionSync` names lists the items that cannot be bought, and can list the only items the shop holds. No mode or variant has a list of its own, and nothing a server sends changes what can be bought.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -110,7 +110,7 @@ shop by the champion's level.
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> The data of the map `VersionSync` names lists the items that cannot be bought, and can list the only items the shop holds.
+> The data of the map `VersionSync` names lists the items that cannot be bought, and can list the only items the shop holds. No mode or variant has a list of its own, and nothing a server sends changes what can be bought.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.133 -->
 
@@ -124,7 +124,7 @@ shop by the champion's level.
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> The data of the map `VersionSync` names lists the items that cannot be bought, and can list the only items the shop holds.
+> The data of the map `VersionSync` names lists the items that cannot be bought, and can list the only items the shop holds. No mode or variant has a list of its own, and nothing a server sends changes what can be bought.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -309,6 +309,12 @@ the shop sends nothing.
 > whether or not the shop is locked, except where a setting of its own has it
 > heed the lock.
 
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> Opening the shop sends `TutorialShopOpened`, in any match.
+
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
@@ -324,12 +330,24 @@ the shop sends nothing.
 > Opening the shop sends `TutorialShopOpened`, in any match, except while the
 > shop is locked.
 
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> Opening the shop sends `TutorialShopOpened`, in any match, except while the shop is locked.
+
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
 > Opening the shop sends `TutorialShopOpened`, in any match, except while the
 > shop is locked.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> Opening the shop sends `TutorialShopOpened`, in any match, except while the shop is locked.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -357,6 +375,12 @@ the shop sends nothing.
 > Opening the shop sends `TutorialShopOpened`, in any match. A client asks to
 > buy whether or not the shop is locked, except where a setting of its own has
 > it heed the lock.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> Opening the shop sends `TutorialShopOpened`, in any match.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -380,6 +404,12 @@ the shop sends nothing.
 >
 > Opening the shop sends nothing, except in the tutorial, where it sends
 > `TutorialShopOpened`.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> Opening the shop sends nothing, except in the tutorial, where it sends `TutorialShopOpened`.
 
 <!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
 
@@ -867,6 +897,24 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 0.9.25.21 up to 0.9.25.24 -->
+
+> **In 0.9.25.21–0.9.25.23**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
+
+<!-- holds from 0.9.22.16 up to 0.9.25.21 -->
+
+> **In 0.9.22.16–0.9.25.20**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
+
+<!-- holds from 0.9.22.14 up to 0.9.22.16 -->
+
+> **In 0.9.22.14–0.9.22.15**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
+
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
@@ -876,6 +924,12 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
+
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
@@ -984,6 +1038,12 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
+
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
@@ -1001,6 +1061,12 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -1017,11 +1083,65 @@ whole inventory (`InventorySnapshot`), change an item's charges
 >
 > A purchase a server never answers still plays the sound of buying.
 
+<!-- holds from 1.0.0.72 up to 1.0.0.74 -->
+
+> **In 1.0.0.72–1.0.0.73**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.70 up to 1.0.0.72 -->
+
+> **In 1.0.0.70–1.0.0.71**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.63 up to 1.0.0.70 -->
+
+> **In 1.0.0.63–1.0.0.69**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.63 -->
+
+> **In 1.0.0.61–1.0.0.62**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
 > A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
+
+> **In 1.0.0.83–1.0.0.85**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.82 up to 1.0.0.83 -->
+
+> **In 1.0.0.82**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.81 up to 1.0.0.82 -->
+
+> **In 1.0.0.81**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.79 up to 1.0.0.81 -->
+
+> **In 1.0.0.79–1.0.0.80**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.79 -->
+
+> **In 1.0.0.75–1.0.0.78**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -1029,11 +1149,77 @@ whole inventory (`InventorySnapshot`), change an item's charges
 >
 > A purchase a server never answers still plays the sound of buying.
 
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
 > A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.99 up to 1.0.0.103 -->
+
+> **In 1.0.0.99–1.0.0.102**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.98 up to 1.0.0.99 -->
+
+> **In 1.0.0.98**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
+
+> **In 1.0.0.97**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.109 up to 1.0.0.110 -->
+
+> **In 1.0.0.109**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.108 up to 1.0.0.109 -->
+
+> **In 1.0.0.108**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.107 up to 1.0.0.108 -->
+
+> **In 1.0.0.107**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.106 up to 1.0.0.107 -->
+
+> **In 1.0.0.106**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.105 up to 1.0.0.106 -->
+
+> **In 1.0.0.105**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.104 up to 1.0.0.105 -->
+
+> **In 1.0.0.104**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.104 -->
+
+> **In 1.0.0.103**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -1041,11 +1227,101 @@ whole inventory (`InventorySnapshot`), change an item's charges
 >
 > A purchase a server never answers still plays the sound of buying.
 
+<!-- holds from 1.0.0.125 up to 1.0.0.126 -->
+
+> **In 1.0.0.125**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.124 up to 1.0.0.125 -->
+
+> **In 1.0.0.124**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.123 up to 1.0.0.124 -->
+
+> **In 1.0.0.123**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.122 up to 1.0.0.123 -->
+
+> **In 1.0.0.122**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.120 up to 1.0.0.122 -->
+
+> **In 1.0.0.120–1.0.0.121**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.119 up to 1.0.0.120 -->
+
+> **In 1.0.0.119**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.117 up to 1.0.0.119 -->
+
+> **In 1.0.0.117–1.0.0.118**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.116 up to 1.0.0.117 -->
+
+> **In 1.0.0.116**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.113 up to 1.0.0.116 -->
+
+> **In 1.0.0.113–1.0.0.115**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.113 -->
+
+> **In 1.0.0.111–1.0.0.112**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
 > A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
+
+> **In 1.0.0.131**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
+
+> **In 1.0.0.130**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
+
+> **In 1.0.0.129**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
+
+> **In 1.0.0.128**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
+
+> **In 1.0.0.127**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -1053,11 +1329,101 @@ whole inventory (`InventorySnapshot`), change an item's charges
 >
 > A purchase a server never answers still plays the sound of buying.
 
+<!-- holds from 1.0.0.139 up to 1.0.0.140 -->
+
+> **In 1.0.0.139**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.138 up to 1.0.0.139 -->
+
+> **In 1.0.0.138**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.136 up to 1.0.0.138 -->
+
+> **In 1.0.0.136–1.0.0.137**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.135 up to 1.0.0.136 -->
+
+> **In 1.0.0.135**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.134 up to 1.0.0.135 -->
+
+> **In 1.0.0.134**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.134 -->
+
+> **In 1.0.0.133**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
 >
 > A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.149 up to 1.0.0.150 -->
+
+> **In 1.0.0.149**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.148 up to 1.0.0.149 -->
+
+> **In 1.0.0.148**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.147 up to 1.0.0.148 -->
+
+> **In 1.0.0.147**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.146 up to 1.0.0.147 -->
+
+> **In 1.0.0.146**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.145 up to 1.0.0.146 -->
+
+> **In 1.0.0.145**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.144 up to 1.0.0.145 -->
+
+> **In 1.0.0.144**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.143 up to 1.0.0.144 -->
+
+> **In 1.0.0.143**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.142 up to 1.0.0.143 -->
+
+> **In 1.0.0.142**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.142 -->
+
+> **In 1.0.0.141**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -1065,11 +1431,53 @@ whole inventory (`InventorySnapshot`), change an item's charges
 >
 > A purchase a server never answers still plays the sound of buying.
 
+<!-- holds from 3.02.0.30 up to 3.03.0.198 -->
+
+> **In 3.02**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.01.0.1 up to 3.02.0.30 -->
+
+> **In 3.01**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.154 up to 3.01.0.1 -->
+
+> **In 1.0.0.154**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.152 up to 1.0.0.154 -->
+
+> **In 1.0.0.152–1.0.0.153**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 1.0.0.151 up to 1.0.0.152 -->
+
+> **In 1.0.0.151**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
 > A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.5.0.68 up to 3.6.0.388 -->
+
+> **In 3.5**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.04.0.78 up to 3.5.0.68 -->
+
+> **In 3.04**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -1077,27 +1485,63 @@ whole inventory (`InventorySnapshot`), change an item's charges
 >
 > A purchase a server never answers still plays the sound of buying.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 3.9.0.491 up to 3.10.0.237 -->
 
-> **In 3.10**
+> **In 3.9**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.8.0.226 up to 3.9.0.491 -->
+
+> **In 3.8**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.7.0.328 up to 3.8.0.226 -->
+
+> **In 3.7**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+
+> **In 3.10–3.13**
 >
 > A purchase a server never answers still plays the sound of buying.
 
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
 
-> **In 3.13**
+> **In 4.3**
 >
-> A purchase a server never answers still plays the sound of buying.
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
 
-> **In 4.4**
+> **In 4.2**
 >
-> A purchase a server never answers still plays the sound of buying.
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
 
-> **In 4.17**
+> **In 4.1**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing. A purchase a server never answers still plays the sound of buying.
+
+<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+
+> **In 4.4–4.17**
 >
 > A purchase a server never answers still plays the sound of buying.
 
@@ -1107,6 +1551,12 @@ whole inventory (`InventorySnapshot`), change an item's charges
 >
 > A purchase a server never answers still lists the item among recent
 > purchases.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A purchase a server never answers still lists the item among recent purchases.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 

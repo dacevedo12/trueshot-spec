@@ -25,22 +25,13 @@
     },
     {
       "from": "0.9.25.36",
-      "until": "1.0.0.61",
+      "until": "1.0.0.63",
       "channel": "events",
       "command": 125,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
       "note": "It changes only what is drawn: what can be seen is still what a server sends."
-    },
-    {
-      "from": "1.0.0.61",
-      "until": "1.0.0.63",
-      "channel": "events",
-      "command": 125,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": []
     },
     {
       "from": "1.0.0.63",
@@ -49,11 +40,12 @@
       "command": 128,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "It changes only what is drawn: what can be seen is still what a server sends."
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.75",
+      "until": "1.0.0.82",
       "channel": "events",
       "command": 129,
       "direction": "serverToClient",
@@ -62,25 +54,7 @@
       "note": "It changes only what is drawn: what can be seen is still what a server sends."
     },
     {
-      "from": "1.0.0.75",
-      "until": "1.0.0.82",
-      "channel": "events",
-      "command": 129,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": []
-    },
-    {
       "from": "1.0.0.82",
-      "until": "1.0.0.86",
-      "channel": "events",
-      "command": 133,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": []
-    },
-    {
-      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 133,

@@ -101,7 +101,7 @@ abandons a connection whose verify connect states anything else.
 
 > **In 3.7–3.9**
 >
-> A client's connect command takes ENet's layout, except that two of its fields carry one byte of meaning each. The peer id is the first of the two bytes ENet gives it, and the session id is the first of the four.
+> A client's connect command takes ENet's layout, except that two of its fields carry one byte of meaning each. The peer id is the first of the two bytes ENet gives it, and the session id is the first of the four. The bytes after each carry nothing a server reads, and a client fills them with anything.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -120,7 +120,7 @@ abandons a connection whose verify connect states anything else.
 
 > **In 3.11–3.12**
 >
-> A client's connect command takes ENet's layout, except that two of its fields carry one byte of meaning each. The peer id is the first of the two bytes ENet gives it, and the session id is the first of the four.
+> A client's connect command takes ENet's layout, except that two of its fields carry one byte of meaning each. The peer id is the first of the two bytes ENet gives it, and the session id is the first of the four. The bytes after each carry nothing a server reads, and a client fills them with anything.
 
 <!-- holds from 3.13.0.399 up to 4.21.0.0 -->
 

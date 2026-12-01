@@ -21,7 +21,8 @@
       "command": 162,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "A client names no event: the message is its header alone."
     },
     {
       "from": "1.0.0.25",
@@ -40,7 +41,8 @@
       "command": 162,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "A client names no event: the message is its header alone."
     },
     {
       "from": "1.0.0.74",

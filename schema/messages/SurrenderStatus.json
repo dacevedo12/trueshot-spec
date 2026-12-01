@@ -228,7 +228,7 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does. 1 resets the vote only where side is the client's own."
         },
         {
           "name": "inFavour",
@@ -258,7 +258,7 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does. 1 resets the vote only where side is the client's own."
         },
         {
           "name": "inFavour",

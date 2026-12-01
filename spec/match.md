@@ -78,7 +78,7 @@ seconds.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> A client changes nothing it shows for `StatTick`.
+> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -105,7 +105,7 @@ seconds.
 
 > **In 1.0.0.151–3.02**
 >
-> A client changes nothing it shows for `StatTick`.
+> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -118,7 +118,7 @@ seconds.
 
 > **In 3.04–3.5**
 >
-> A client changes nothing it shows for `StatTick`.
+> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -131,7 +131,7 @@ seconds.
 
 > **In 3.7–3.9**
 >
-> A client changes nothing it shows for `StatTick`.
+> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -144,7 +144,7 @@ seconds.
 
 > **In 3.11–3.12**
 >
-> A client changes nothing it shows for `StatTick`.
+> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -157,7 +157,7 @@ seconds.
 
 > **In 3.14–4.3**
 >
-> A client changes nothing it shows for `StatTick`.
+> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -170,7 +170,7 @@ seconds.
 
 > **In 4.5–4.16**
 >
-> A client changes nothing it shows for `StatTick`.
+> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -189,6 +189,12 @@ seconds.
 > not, sets the match going at the speed it had when the last hold began.
 >
 > No unit advances for `StatTick`.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> A `GameSpeed` other than 0 takes effect at once: sent during a hold, it ends the hold, and a `Resumed` after it changes nothing. One of 0 sent during a hold leaves the match held.
 
 <!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
@@ -240,12 +246,60 @@ seconds.
 > A server MUST NOT send `GameSpeed` before the client's own champion exists,
 > because a client given one before then fails.
 
+<!-- holds from 1.0.0.72 up to 1.0.0.74 -->
+
+> **In 1.0.0.72–1.0.0.73**
+>
+> The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends the hold, and a `Resumed` after it changes nothing.
+
+<!-- holds from 1.0.0.63 up to 1.0.0.70 -->
+
+> **In 1.0.0.63–1.0.0.69**
+>
+> The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends the hold, and a `Resumed` after it changes nothing.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.63 -->
+
+> **In 1.0.0.61–1.0.0.62**
+>
+> The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends the hold, and a `Resumed` after it changes nothing.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
 > A server MUST NOT send `GameSpeed` before the client's own champion exists,
 > because a client given one before then fails.
+
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
+
+> **In 1.0.0.83–1.0.0.85**
+>
+> The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends the hold, and a `Resumed` after it changes nothing.
+
+<!-- holds from 1.0.0.82 up to 1.0.0.83 -->
+
+> **In 1.0.0.82**
+>
+> The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends the hold, and a `Resumed` after it changes nothing.
+
+<!-- holds from 1.0.0.81 up to 1.0.0.82 -->
+
+> **In 1.0.0.81**
+>
+> The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends the hold, and a `Resumed` after it changes nothing.
+
+<!-- holds from 1.0.0.79 up to 1.0.0.81 -->
+
+> **In 1.0.0.79–1.0.0.80**
+>
+> The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends the hold, and a `Resumed` after it changes nothing.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.79 -->
+
+> **In 1.0.0.75–1.0.0.78**
+>
+> The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends the hold, and a `Resumed` after it changes nothing.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.97 -->
 
@@ -263,6 +317,42 @@ seconds.
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.139 up to 1.0.0.140 -->
+
+> **In 1.0.0.139**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.138 up to 1.0.0.139 -->
+
+> **In 1.0.0.138**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.136 up to 1.0.0.138 -->
+
+> **In 1.0.0.136–1.0.0.137**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.135 up to 1.0.0.136 -->
+
+> **In 1.0.0.135**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.134 up to 1.0.0.135 -->
+
+> **In 1.0.0.134**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.134 -->
+
+> **In 1.0.0.133**
 >
 > Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
@@ -314,9 +404,69 @@ seconds.
 >
 > Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
-<!-- holds from 1.0.0.140 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.140–4.17**
+> **In 1.0.0.140**
+>
+> No unit advances for `StatTick`.
+
+<!-- holds from 1.0.0.149 up to 1.0.0.150 -->
+
+> **In 1.0.0.149**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.148 up to 1.0.0.149 -->
+
+> **In 1.0.0.148**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.147 up to 1.0.0.148 -->
+
+> **In 1.0.0.147**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.146 up to 1.0.0.147 -->
+
+> **In 1.0.0.146**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.145 up to 1.0.0.146 -->
+
+> **In 1.0.0.145**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.144 up to 1.0.0.145 -->
+
+> **In 1.0.0.144**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.143 up to 1.0.0.144 -->
+
+> **In 1.0.0.143**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.142 up to 1.0.0.143 -->
+
+> **In 1.0.0.142**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.142 -->
+
+> **In 1.0.0.141**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.150 up to 4.18.0.271 -->
+
+> **In 1.0.0.150–4.17**
 >
 > No unit advances for `StatTick`.
 
@@ -326,51 +476,9 @@ A client asks to hold the match with `Pause`, and to resume it with `Resume`. A
 server MUST attribute each to the connection it arrived on (see [Objects and
 identifiers](objects.md)).
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
 
-> **In 1.0.0.126**
->
-> A client names no one in `Pause` or `Resume`.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
->
-> A client names no one in `Pause` or `Resume`.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A client names no one in `Pause` or `Resume`.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A client names no one in `Pause` or `Resume`.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A client names no one in `Pause` or `Resume`.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A client names no one in `Pause` or `Resume`.
-
-<!-- holds from 3.10.0.237 up to 4.5.0.260 -->
-
-> **In 3.10–4.4**
->
-> A client names no one in `Pause` or `Resume`.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
+> **In 1.0.0.126–4.17**
 >
 > A client names no one in `Pause` or `Resume`.
 
@@ -404,15 +512,69 @@ A server holds the match with `Paused`.
 > A client reads nothing from `Paused`, keeps the speed it had, and shows
 > nothing.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.111 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 0.9.25.24–1.0.0.110**
 >
 > A hold stops the match clock where it is running, until play resumes.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.125 up to 1.0.0.126 -->
 
-> **In 1.0.0.110**
+> **In 1.0.0.125**
+>
+> A hold stops the match clock where it is running, until play resumes.
+
+<!-- holds from 1.0.0.124 up to 1.0.0.125 -->
+
+> **In 1.0.0.124**
+>
+> A hold stops the match clock where it is running, until play resumes.
+
+<!-- holds from 1.0.0.123 up to 1.0.0.124 -->
+
+> **In 1.0.0.123**
+>
+> A hold stops the match clock where it is running, until play resumes.
+
+<!-- holds from 1.0.0.122 up to 1.0.0.123 -->
+
+> **In 1.0.0.122**
+>
+> A hold stops the match clock where it is running, until play resumes.
+
+<!-- holds from 1.0.0.120 up to 1.0.0.122 -->
+
+> **In 1.0.0.120–1.0.0.121**
+>
+> A hold stops the match clock where it is running, until play resumes.
+
+<!-- holds from 1.0.0.119 up to 1.0.0.120 -->
+
+> **In 1.0.0.119**
+>
+> A hold stops the match clock where it is running, until play resumes.
+
+<!-- holds from 1.0.0.117 up to 1.0.0.119 -->
+
+> **In 1.0.0.117–1.0.0.118**
+>
+> A hold stops the match clock where it is running, until play resumes.
+
+<!-- holds from 1.0.0.116 up to 1.0.0.117 -->
+
+> **In 1.0.0.116**
+>
+> A hold stops the match clock where it is running, until play resumes.
+
+<!-- holds from 1.0.0.113 up to 1.0.0.116 -->
+
+> **In 1.0.0.113–1.0.0.115**
+>
+> A hold stops the match clock where it is running, until play resumes.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.113 -->
+
+> **In 1.0.0.111–1.0.0.112**
 >
 > A hold stops the match clock where it is running, until play resumes.
 
@@ -458,9 +620,81 @@ A server holds the match with `Paused`.
 >
 > A hold stops the match clock where it is running, until play resumes.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126**
+>
+> `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A hold stops the match clock where it is running, until play resumes. `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A hold stops the match clock where it is running, until play resumes. `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A hold stops the match clock where it is running, until play resumes. `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> A hold stops the match clock where it is running, until play resumes. `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> A hold stops the match clock where it is running, until play resumes. `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A hold stops the match clock where it is running, until play resumes. `Paused` carries how long the hold can last, in seconds.
+
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+
+> **In 3.10–4.20**
 >
 > `Paused` carries how long the hold can last, in seconds.
 
@@ -485,89 +719,119 @@ A server holds the match with `Paused`.
 > A client begins a hold only where the time `Paused` carries is above zero and
 > the match is not already held.
 
-<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+<!-- holds from 3.9.0.491 up to 3.10.0.237 -->
 
-> **In 4.3**
+> **In 3.9**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
-<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+<!-- holds from 3.8.0.226 up to 3.9.0.491 -->
 
-> **In 4.2**
+> **In 3.8**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
-<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+<!-- holds from 3.7.0.328 up to 3.8.0.226 -->
 
-> **In 4.1**
+> **In 3.7**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
-<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+<!-- holds from 3.5.0.68 up to 3.6.0.388 -->
 
-> **In 3.15**
+> **In 3.5**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
-<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+<!-- holds from 3.04.0.78 up to 3.5.0.68 -->
 
-> **In 3.14**
+> **In 3.04**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
+
+<!-- holds from 3.02.0.30 up to 3.03.0.198 -->
+
+> **In 3.02**
+>
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
+
+<!-- holds from 3.01.0.1 up to 3.02.0.30 -->
+
+> **In 3.01**
+>
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
+
+<!-- holds from 1.0.0.154 up to 3.01.0.1 -->
+
+> **In 1.0.0.154**
+>
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
+
+<!-- holds from 1.0.0.152 up to 1.0.0.154 -->
+
+> **In 1.0.0.152–1.0.0.153**
+>
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
+
+<!-- holds from 1.0.0.151 up to 1.0.0.152 -->
+
+> **In 1.0.0.151**
+>
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 1.0.0.149 up to 1.0.0.150 -->
 
 > **In 1.0.0.149**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 1.0.0.148 up to 1.0.0.149 -->
 
 > **In 1.0.0.148**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 1.0.0.147 up to 1.0.0.148 -->
 
 > **In 1.0.0.147**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 1.0.0.146 up to 1.0.0.147 -->
 
 > **In 1.0.0.146**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 1.0.0.145 up to 1.0.0.146 -->
 
 > **In 1.0.0.145**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 1.0.0.144 up to 1.0.0.145 -->
 
 > **In 1.0.0.144**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 1.0.0.143 up to 1.0.0.144 -->
 
 > **In 1.0.0.143**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 1.0.0.142 up to 1.0.0.143 -->
 
 > **In 1.0.0.142**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 1.0.0.141 up to 1.0.0.142 -->
 
 > **In 1.0.0.141**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -729,6 +993,66 @@ A server ends the hold with `Resumed`.
 > match stays held. A client shows the countdown only for a tournament's hold. A
 > `Resumed` arriving while the match is not held leaves the match as it is.
 
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.149 up to 1.0.0.150 -->
+
+> **In 1.0.0.149**
+>
+> A `Resumed` arriving while the match is not held leaves the match as it is.
+
+<!-- holds from 1.0.0.148 up to 1.0.0.149 -->
+
+> **In 1.0.0.148**
+>
+> A `Resumed` arriving while the match is not held leaves the match as it is.
+
+<!-- holds from 1.0.0.147 up to 1.0.0.148 -->
+
+> **In 1.0.0.147**
+>
+> A `Resumed` arriving while the match is not held leaves the match as it is.
+
+<!-- holds from 1.0.0.146 up to 1.0.0.147 -->
+
+> **In 1.0.0.146**
+>
+> A `Resumed` arriving while the match is not held leaves the match as it is.
+
+<!-- holds from 1.0.0.145 up to 1.0.0.146 -->
+
+> **In 1.0.0.145**
+>
+> A `Resumed` arriving while the match is not held leaves the match as it is.
+
+<!-- holds from 1.0.0.144 up to 1.0.0.145 -->
+
+> **In 1.0.0.144**
+>
+> A `Resumed` arriving while the match is not held leaves the match as it is.
+
+<!-- holds from 1.0.0.143 up to 1.0.0.144 -->
+
+> **In 1.0.0.143**
+>
+> A `Resumed` arriving while the match is not held leaves the match as it is.
+
+<!-- holds from 1.0.0.142 up to 1.0.0.143 -->
+
+> **In 1.0.0.142**
+>
+> A `Resumed` arriving while the match is not held leaves the match as it is.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.142 -->
+
+> **In 1.0.0.141**
+>
+> A `Resumed` arriving while the match is not held leaves the match as it is.
+
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
@@ -785,12 +1109,96 @@ A server ends the hold with `Resumed`.
 > and ignores a `Resumed` with a countdown that arrives while one runs. A
 > `Resumed` arriving while the match is not held leaves the match as it is.
 
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
 <!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
 
 > **In 4.4–4.20**
 >
 > `Resumed` ends the hold either at once or after a countdown, during which the
 > match stays held.
+
+<!-- holds from 4.9.0.239 up to 4.10.0.369 -->
+
+> **In 4.9**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.8.0.189 up to 4.9.0.239 -->
+
+> **In 4.8**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.7.0.296 up to 4.8.0.189 -->
+
+> **In 4.7**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.6.0.193 up to 4.7.0.296 -->
+
+> **In 4.6**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.5.0.260 up to 4.6.0.193 -->
+
+> **In 4.5**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.16.0.238 up to 4.17.0.233 -->
+
+> **In 4.16**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.15.0.238 up to 4.16.0.238 -->
+
+> **In 4.15**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.14.0.362 up to 4.15.0.238 -->
+
+> **In 4.14**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.13.0.265 up to 4.14.0.362 -->
+
+> **In 4.13**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.12.0.356 up to 4.13.0.265 -->
+
+> **In 4.12**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.11.0.386 up to 4.12.0.356 -->
+
+> **In 4.11**
+>
+> Input stays locked during the countdown.
+
+<!-- holds from 4.10.0.369 up to 4.11.0.386 -->
+
+> **In 4.10**
+>
+> Input stays locked during the countdown.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 

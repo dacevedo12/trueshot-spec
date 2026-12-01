@@ -72,7 +72,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "0 for text a client sends on a script's behalf. 1 for one of the client's own error texts, each distinct text sent once per session."
         },
         {
           "name": "unused",
@@ -155,7 +156,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "0 for text a client sends on a script's behalf. 1 for one of the client's own error texts, each distinct text sent once per session."
         },
         {
           "name": "unused",
@@ -239,7 +241,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "0 for text a client sends on a script's behalf. 1 for one of the client's own error texts, each distinct text sent once per session."
         },
         {
           "name": "unused",

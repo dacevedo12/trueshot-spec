@@ -455,7 +455,7 @@
             {
               "name": "slot",
               "width": 7,
-              "note": "Which slot is being cast from, from 0 to 48."
+              "note": "Which slot is being cast from, from 0 to 48. A client sends nothing for a larger slot."
             }
           ]
         },
@@ -1434,7 +1434,8 @@
             },
             {
               "name": "slot",
-              "width": 7
+              "width": 7,
+              "note": "Which slot is being cast from."
             }
           ]
         },
@@ -1495,7 +1496,8 @@
             },
             {
               "name": "slot",
-              "width": 7
+              "width": 7,
+              "note": "Which slot is being cast from."
             }
           ]
         },
@@ -1556,7 +1558,8 @@
             },
             {
               "name": "slot",
-              "width": 7
+              "width": 7,
+              "note": "Which slot is being cast from."
             }
           ]
         },
@@ -1617,7 +1620,8 @@
             },
             {
               "name": "slot",
-              "width": 7
+              "width": 7,
+              "note": "Which slot is being cast from."
             }
           ]
         },
@@ -1678,7 +1682,8 @@
             },
             {
               "name": "slot",
-              "width": 7
+              "width": 7,
+              "note": "Which slot is being cast from."
             }
           ]
         },
@@ -1740,7 +1745,7 @@
             {
               "name": "slot",
               "width": 7,
-              "note": "Which slot is being cast from: whichever slot is being aimed, 0 to 51, the champion's fourth spell included."
+              "note": "Which slot is being cast from. Whichever slot is being aimed, 0 to 51, the champion's fourth spell included."
             }
           ]
         },
@@ -1801,7 +1806,8 @@
             },
             {
               "name": "slot",
-              "width": 7
+              "width": 7,
+              "note": "Which slot is being cast from."
             }
           ]
         },
@@ -2320,7 +2326,8 @@
           "bits": [
             {
               "name": "slot",
-              "width": 6
+              "width": 6,
+              "note": "Which slot is being cast from."
             },
             {
               "name": "summonerSpell",
@@ -2377,7 +2384,7 @@
             {
               "name": "slot",
               "width": 6,
-              "note": "Which slot is being cast from: whichever slot its player is aiming, 0 to 59."
+              "note": "Which slot is being cast from. Whichever slot its player is aiming, 0 to 59."
             },
             {
               "name": "summonerSpell",
@@ -2433,7 +2440,8 @@
           "bits": [
             {
               "name": "slot",
-              "width": 6
+              "width": 6,
+              "note": "Which slot is being cast from."
             },
             {
               "name": "summonerSpell",
@@ -2490,7 +2498,7 @@
             {
               "name": "slot",
               "width": 6,
-              "note": "Which slot is being cast from: the slot of the spell being aimed, from 0 to 59."
+              "note": "Which slot is being cast from. The slot of the spell being aimed, from 0 to 59."
             },
             {
               "name": "summonerSpell",

@@ -831,7 +831,8 @@
           "bits": [
             {
               "name": "bounced",
-              "width": 1
+              "width": 1,
+              "note": "Set where the missile has bounced."
             },
             {
               "name": "unused",
@@ -953,7 +954,8 @@
           "bits": [
             {
               "name": "bounced",
-              "width": 1
+              "width": 1,
+              "note": "Set where the missile has bounced."
             },
             {
               "name": "unused",
@@ -1076,7 +1078,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced; a client tests the whole byte, so any set bit counts. For a missile it holds that flies straight, a client then turns it from where it is toward casterAt, raised to the missile's height above the ground; for any other missile it has no effect."
+              "note": "Set where the missile has bounced. A client tests the whole byte, so any set bit counts. For a missile it holds that flies straight, a client then turns it from where it is toward casterAt, raised to the missile's height above the ground; for any other missile it has no effect."
             },
             {
               "name": "unused",
@@ -1196,7 +1198,8 @@
           "bits": [
             {
               "name": "bounced",
-              "width": 1
+              "width": 1,
+              "note": "Set where the missile has bounced."
             },
             {
               "name": "unused",
@@ -1315,7 +1318,8 @@
           "bits": [
             {
               "name": "bounced",
-              "width": 1
+              "width": 1,
+              "note": "Set where the missile has bounced."
             },
             {
               "name": "unused",
@@ -1434,7 +1438,8 @@
           "bits": [
             {
               "name": "bounced",
-              "width": 1
+              "width": 1,
+              "note": "Set where the missile has bounced."
             },
             {
               "name": "unused",
@@ -3165,7 +3170,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced; a client takes any nonzero byte as set. Only a missile that flies straight uses it; any other missile ignores it, with casterAt, end and facing."
+              "note": "Set where the missile has bounced. A client takes any nonzero byte as set. Only a missile that flies straight uses it; any other missile ignores it, with casterAt, end and facing."
             },
             {
               "name": "unused",
@@ -3312,7 +3317,8 @@
           "bits": [
             {
               "name": "bounced",
-              "width": 1
+              "width": 1,
+              "note": "Set where the missile has bounced."
             },
             {
               "name": "unused",

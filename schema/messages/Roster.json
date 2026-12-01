@@ -104,7 +104,8 @@
             "name": "player",
             "type": "i64",
             "note": "One player."
-          }
+          },
+          "note": "The players on side 100, twenty four places of a player identifier's width."
         },
         {
           "name": "otherSide",
@@ -163,7 +164,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on side 100, twenty four places of a player identifier's width; the client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; a larger one has no defined effect. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
+          "note": "The players on side 100, twenty four places of a player identifier's width. The client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; a larger one has no defined effect. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -229,7 +230,8 @@
             "name": "player",
             "type": "i64",
             "note": "One player."
-          }
+          },
+          "note": "The players on side 100, twenty four places of a player identifier's width."
         },
         {
           "name": "otherSide",
@@ -354,7 +356,8 @@
             "name": "player",
             "type": "i64",
             "note": "One player."
-          }
+          },
+          "note": "The players on side 100, twenty four places of a player identifier's width."
         },
         {
           "name": "otherSide",
@@ -413,7 +416,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on side 100, twenty four places of a player identifier's width; the client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; a larger one has no defined effect. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
+          "note": "The players on side 100, twenty four places of a player identifier's width. The client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; a larger one has no defined effect. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
           "items": {
             "name": "player",
             "type": "i64",

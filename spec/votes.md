@@ -75,6 +75,12 @@ menu on or off.
 > before then. `SurrenderStatus` with reason 0, 2, 3 or 4 does not depend on that
 > champion.
 
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
 <!-- holds from 1.0.0.25 up to 1.0.0.58 -->
 
 > **In 1.0.0.25–1.0.0.57**
@@ -92,6 +98,30 @@ menu on or off.
 > is
 > on the field.
 
+<!-- holds from 1.0.0.72 up to 1.0.0.74 -->
+
+> **In 1.0.0.72–1.0.0.73**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.70 up to 1.0.0.72 -->
+
+> **In 1.0.0.70–1.0.0.71**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.63 up to 1.0.0.70 -->
+
+> **In 1.0.0.63–1.0.0.69**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.63 -->
+
+> **In 1.0.0.61–1.0.0.62**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
@@ -99,6 +129,36 @@ menu on or off.
 > A client ignores `SurrenderVoteCalled` that arrives before its own champion
 > is
 > on the field.
+
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
+
+> **In 1.0.0.83–1.0.0.85**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.82 up to 1.0.0.83 -->
+
+> **In 1.0.0.82**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.81 up to 1.0.0.82 -->
+
+> **In 1.0.0.81**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.79 up to 1.0.0.81 -->
+
+> **In 1.0.0.79–1.0.0.80**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.79 -->
+
+> **In 1.0.0.75–1.0.0.78**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.111 -->
 
@@ -130,11 +190,47 @@ menu on or off.
 > is
 > on the field.
 
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
 > A client opens no panel for a vote called while the match is paused.
+
+<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
+
+> **In 1.0.0.131**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
+
+> **In 1.0.0.130**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
+
+> **In 1.0.0.129**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
+
+> **In 1.0.0.128**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
+
+> **In 1.0.0.127**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
 
 ## Evening out a match
 

@@ -78,7 +78,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. Where the unit has an idle and the animation played is not it, a client also freezes the unit's oldest playing animation, fades it out over the unit's idle blend time and removes it, whatever the flags. No start point is carried: the animation starts from its beginning, except that with fadeOthers or freezeOthers set, where the same animation already plays, the new play goes on from where that one stands."
+      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. Where the unit has an idle and the animation played is not it, a client also freezes the unit's oldest playing animation, fades it out over the unit's idle blend time and removes it, whatever the flags. No start point is carried. The animation starts from its beginning, except that with fadeOthers or freezeOthers set, where the same animation already plays, the new play goes on from where that one stands."
     },
     {
       "from": "0.9.22.14",
@@ -149,7 +149,8 @@
           "size": "terminated",
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
-      ]
+      ],
+      "note": "Every play blends in over a blend time of 0.2 seconds. No start point is carried."
     },
     {
       "from": "0.9.25.24",
@@ -225,7 +226,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried: the animation starts from its beginning, except that with loop and fadeOthers both set, where the same animation already plays, the new play goes on from where that one stands. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning, except that with loop and fadeOthers both set, where the same animation already plays, the new play goes on from where that one stands. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "0.9.25.36",
@@ -299,7 +300,8 @@
           "size": "terminated",
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
-      ]
+      ],
+      "note": "Every play blends in over a blend time of 0.2 seconds. No start point is carried."
     },
     {
       "from": "1.0.0.25",
@@ -375,7 +377,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried: the animation starts from its beginning. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.58",
@@ -451,7 +453,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed; once the unit has no animation left, a client starts its idle, where it has one, looping at full weight at once. No start point is carried: the animation starts from its beginning, except as loop says. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed; once the unit has no animation left, a client starts its idle, where it has one, looping at full weight at once. No start point is carried. The animation starts from its beginning, except as loop says. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.61",
@@ -534,7 +536,8 @@
           "size": "terminated",
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
-      ]
+      ],
+      "note": "Every play blends in over a blend time of 0.2 seconds. No start point is carried."
     },
     {
       "from": "1.0.0.74",
@@ -620,7 +623,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried: the animation starts from its beginning, except as syncPhase says. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning, except as syncPhase says. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.75",
@@ -702,7 +705,8 @@
           "size": "terminated",
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
-      ]
+      ],
+      "note": "No start point is carried."
     },
     {
       "from": "1.0.0.86",
@@ -788,7 +792,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried: the animation starts from its beginning. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.87",
@@ -873,7 +877,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "No start point is carried: the animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.96",
@@ -959,7 +963,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried: the animation starts from its beginning. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.97",
@@ -1044,7 +1048,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "No start point is carried: the animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.110",
@@ -1130,7 +1134,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried: the animation starts from its beginning. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.111",
@@ -1215,7 +1219,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "No start point is carried: the animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.117",
@@ -1300,7 +1304,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "No start point is carried: the animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.119",
@@ -1385,7 +1389,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "No start point is carried: the animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.124",
@@ -1470,7 +1474,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "No start point is carried: the animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.125",
@@ -1555,7 +1559,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "No start point is carried: the animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.126",
@@ -1641,7 +1645,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried: the animation starts from its beginning. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.127",
@@ -1905,7 +1909,8 @@
             },
             {
               "name": "replaceable",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the next animation queued after it start at once."
             },
             {
               "name": "locked",
@@ -1983,7 +1988,8 @@
             },
             {
               "name": "replaceable",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the next animation queued after it start at once."
             },
             {
               "name": "locked",
@@ -2061,7 +2067,8 @@
             },
             {
               "name": "replaceable",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the next animation queued after it start at once."
             },
             {
               "name": "locked",
@@ -2139,7 +2146,8 @@
             },
             {
               "name": "replaceable",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the next animation queued after it start at once."
             },
             {
               "name": "locked",
@@ -2217,7 +2225,8 @@
             },
             {
               "name": "replaceable",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the next animation queued after it start at once."
             },
             {
               "name": "locked",
@@ -2376,7 +2385,8 @@
             },
             {
               "name": "replaceable",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the next animation queued after it start at once."
             },
             {
               "name": "locked",
@@ -2454,7 +2464,8 @@
             },
             {
               "name": "replaceable",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the next animation queued after it start at once."
             },
             {
               "name": "locked",
@@ -2613,7 +2624,8 @@
             },
             {
               "name": "replaceable",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the next animation queued after it start at once."
             },
             {
               "name": "locked",
@@ -2689,7 +2701,8 @@
             },
             {
               "name": "replaceable",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the next animation queued after it start at once."
             },
             {
               "name": "locked",
@@ -2770,7 +2783,8 @@
             },
             {
               "name": "replaceable",
-              "width": 1
+              "width": 1,
+              "note": "Set to let the next animation queued after it start at once."
             },
             {
               "name": "locked",
@@ -3063,7 +3077,8 @@
             },
             {
               "name": "keepEmotes",
-              "width": 1
+              "width": 1,
+              "note": "Set to let an emote playing go on; clear stops it."
             },
             {
               "name": "unused",
@@ -3193,7 +3208,8 @@
             },
             {
               "name": "keepEmotes",
-              "width": 1
+              "width": 1,
+              "note": "Set to let an emote playing go on; clear stops it."
             },
             {
               "name": "unused",
@@ -3257,7 +3273,8 @@
             },
             {
               "name": "keepEmotes",
-              "width": 1
+              "width": 1,
+              "note": "Set to let an emote playing go on; clear stops it."
             },
             {
               "name": "unused",
@@ -3387,7 +3404,8 @@
             },
             {
               "name": "keepEmotes",
-              "width": 1
+              "width": 1,
+              "note": "Set to let an emote playing go on; clear stops it."
             },
             {
               "name": "unused",
@@ -3414,7 +3432,8 @@
           "size": "terminated",
           "note": "Nothing plays for a name the unit does not have."
         }
-      ]
+      ],
+      "note": "scaleTime and startProgress are applied only where above zero. An animated building plays at normal speed, and keepEmotes has no effect on it."
     },
     {
       "from": "4.11.0.386",
@@ -3451,7 +3470,8 @@
             },
             {
               "name": "keepEmotes",
-              "width": 1
+              "width": 1,
+              "note": "Set to let an emote playing go on; clear stops it."
             },
             {
               "name": "unused",
@@ -3478,7 +3498,8 @@
           "size": "terminated",
           "note": "Nothing plays for a name the unit does not have."
         }
-      ]
+      ],
+      "note": "scaleTime and startProgress are applied only where above zero. An animated building plays at normal speed, and keepEmotes has no effect on it."
     },
     {
       "from": "4.13.0.265",
@@ -3515,7 +3536,8 @@
             },
             {
               "name": "keepEmotes",
-              "width": 1
+              "width": 1,
+              "note": "Set to let an emote playing go on; clear stops it."
             },
             {
               "name": "unused",
@@ -3547,7 +3569,8 @@
           "size": "terminated",
           "note": "Nothing plays for a name the unit does not have."
         }
-      ]
+      ],
+      "note": "scaleTime and startProgress are applied only where above zero. An animated building plays at normal speed, and keepEmotes has no effect on it."
     },
     {
       "from": "4.17.0.233",
@@ -3655,7 +3678,8 @@
             },
             {
               "name": "keepEmotes",
-              "width": 1
+              "width": 1,
+              "note": "Set to let an emote playing go on; clear stops it."
             },
             {
               "name": "unused",
@@ -3687,7 +3711,8 @@
           "size": "terminated",
           "note": "Nothing plays for a name the unit does not have."
         }
-      ]
+      ],
+      "note": "scaleTime and startProgress are applied only where above zero. An animated building plays at normal speed, and keepEmotes has no effect on it."
     },
     {
       "from": "4.20.0.315",

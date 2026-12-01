@@ -108,7 +108,8 @@
           "name": "result",
           "type": "u8"
         }
-      ]
+      ],
+      "note": "Once the match runs, it ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
     },
     {
       "from": "1.0.0.74",
@@ -138,7 +139,8 @@
           "name": "result",
           "type": "u8"
         }
-      ]
+      ],
+      "note": "Once the match runs, it ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
     },
     {
       "from": "1.0.0.86",
@@ -168,7 +170,8 @@
           "name": "result",
           "type": "u8"
         }
-      ]
+      ],
+      "note": "Once the match runs, it ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
     },
     {
       "from": "1.0.0.96",

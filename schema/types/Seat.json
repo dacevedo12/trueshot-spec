@@ -56,7 +56,7 @@
         {
           "name": "flags",
           "type": "u8",
-          "note": "How the seat is treated: any value other than zero marks the seat as a bot's, which the loading screen then shows from the bot fields below as already loaded. No bit chooses older art."
+          "note": "How the seat is treated. Any value other than zero marks the seat as a bot's, which the loading screen then shows from the bot fields below as already loaded. No bit chooses older art."
         },
         {
           "name": "side",
@@ -108,7 +108,8 @@
         },
         {
           "name": "flags",
-          "type": "u8"
+          "type": "u8",
+          "note": "How the seat is treated."
         },
         {
           "name": "side",
@@ -118,13 +119,14 @@
         {
           "name": "botName",
           "type": "bytes",
-          "size": 28
+          "size": 28,
+          "note": "A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
         },
         {
           "name": "botAsset",
           "type": "bytes",
           "size": 28,
-          "note": "The name the client loads art for it under where nobody holds it, written and padded as above."
+          "note": "The name the client loads art for it under where nobody holds it, written and padded as above. A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
         },
         {
           "name": "botDifficulty",
@@ -159,7 +161,8 @@
         },
         {
           "name": "flags",
-          "type": "u8"
+          "type": "u8",
+          "note": "How the seat is treated."
         },
         {
           "name": "side",
@@ -169,13 +172,14 @@
         {
           "name": "botName",
           "type": "bytes",
-          "size": 28
+          "size": 28,
+          "note": "A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
         },
         {
           "name": "botAsset",
           "type": "bytes",
           "size": 28,
-          "note": "The name the client loads art for it under where nobody holds it, written and padded as above."
+          "note": "The name the client loads art for it under where nobody holds it, written and padded as above. A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
         },
         {
           "name": "botDifficulty",

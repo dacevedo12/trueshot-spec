@@ -26,7 +26,7 @@
     },
     {
       "from": "3.10.0.237",
-      "until": "3.11.0.306",
+      "until": "3.12.0.251",
       "channel": "events",
       "command": 261,
       "direction": "serverToClient",
@@ -44,26 +44,6 @@
         }
       ],
       "note": "While on, each right click on the world also sends DrawPath."
-    },
-    {
-      "from": "3.11.0.306",
-      "until": "3.12.0.251",
-      "channel": "events",
-      "command": 261,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "It has no effect."
-        },
-        {
-          "name": "mode",
-          "type": "u8",
-          "note": "Zero to turn drawing off, any other value to turn it on."
-        }
-      ]
     },
     {
       "from": "3.12.0.251",
@@ -88,7 +68,8 @@
           "type": "f32",
           "note": "Seconds between repeats of a held right click."
         }
-      ]
+      ],
+      "note": "While on, each right click on the world also sends DrawPath."
     },
     {
       "from": "3.13.0.399",
@@ -139,7 +120,8 @@
           "type": "f32",
           "note": "Seconds between repeats of a held right click."
         }
-      ]
+      ],
+      "note": "While on, each right click on the world also sends DrawPath."
     },
     {
       "from": "4.17.0.233",
@@ -190,7 +172,8 @@
           "type": "f32",
           "note": "Seconds between repeats of a held right click."
         }
-      ]
+      ],
+      "note": "While on, each right click on the world also sends DrawPath."
     },
     {
       "from": "4.20.0.315",

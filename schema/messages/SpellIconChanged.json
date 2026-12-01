@@ -120,7 +120,7 @@
             {
               "name": "summonerSlots",
               "width": 1,
-              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells. Only a champion has summoner slots: a server sets it only for a champion, and for any other unit a client fails."
+              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells. Only a champion has summoner slots. A server sets it only for a champion, and for any other unit a client fails."
             }
           ]
         },
@@ -133,38 +133,6 @@
     },
     {
       "from": "1.0.0.133",
-      "until": "1.0.0.140",
-      "command": 54,
-      "channel": "events",
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "which",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "slot",
-              "width": 7,
-              "note": "Which slot. A champion's own spells count from 0."
-            },
-            {
-              "name": "summonerSlots",
-              "width": 1,
-              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells."
-            }
-          ]
-        },
-        {
-          "name": "icon",
-          "type": "u8",
-          "note": "Which icon the spell shows."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.140",
       "until": "1.0.0.144",
       "command": 54,
       "channel": "events",

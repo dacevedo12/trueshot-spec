@@ -46,6 +46,12 @@ something has come about (`Situation`).
 > any case, and the data the client installs for the map turns the tutorial
 > on. Of the maps, only map 12's data does.
 
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A client is in the tutorial where `VersionSync` names the mode TUTORIAL, in any case, and the data the client installs for the map turns the tutorial on. Of the maps, only map 12's data does.
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
@@ -53,6 +59,12 @@ something has come about (`Situation`).
 > A client is in the tutorial where `VersionSync` names the mode TUTORIAL, in
 > any case, and the data the client installs for the map turns the tutorial
 > on. Of the maps, only map 12's data does.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A client is in the tutorial where `VersionSync` names the mode TUTORIAL, in any case, and the data the client installs for the map turns the tutorial on. Of the maps, only map 12's data does.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

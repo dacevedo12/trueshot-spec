@@ -126,7 +126,7 @@
         {
           "name": "speaker",
           "type": "u32",
-          "note": "The client id the line is from. 4294967295 shows the whole line with no name and no tag."
+          "note": "The client id the line is from. A client sends its own. 4294967295 shows the whole line with no name and no tag."
         },
         {
           "name": "audience",
@@ -138,7 +138,8 @@
             "1": {
               "name": "team"
             }
-          }
+          },
+          "note": "1 for the speaker's side alone, which a client shows without a tag; any other value from a server is shown tagged as said to everyone. A client sends 0 where its player began the line with the all-chat prefix, which it leaves out of the text, and 1 otherwise."
         },
         {
           "name": "textLength",
@@ -218,7 +219,7 @@
         {
           "name": "speaker",
           "type": "u32",
-          "note": "The client id the line is from. 4294967295 shows the whole line with no name and no tag."
+          "note": "The client id the line is from. A client sends its own. 4294967295 shows the whole line with no name and no tag."
         },
         {
           "name": "audience",
@@ -230,7 +231,8 @@
             "1": {
               "name": "team"
             }
-          }
+          },
+          "note": "1 for the speaker's side alone, which a client shows without a tag; any other value from a server is shown tagged as said to everyone. A client sends 0 where its player began the line with the all-chat prefix, which it leaves out of the text, and 1 otherwise."
         },
         {
           "name": "textLength",
@@ -310,7 +312,7 @@
         {
           "name": "speaker",
           "type": "u32",
-          "note": "The client id the line is from."
+          "note": "The client id the line is from. A client sends its own."
         },
         {
           "name": "audience",
@@ -322,7 +324,8 @@
             "1": {
               "name": "team"
             }
-          }
+          },
+          "note": "A client sends 0 where its player began the line with the all-chat prefix, which it leaves out of the text, and 1 otherwise."
         },
         {
           "name": "textLength",
@@ -446,8 +449,7 @@
         },
         {
           "name": "netId",
-          "type": "u32",
-          "note": "The player's champion a client attributes the text to, wherever it is not 4294967295; there a client attributes the text to the sender's seat instead."
+          "type": "u32"
         },
         {
           "name": "localized",
@@ -498,8 +500,7 @@
         },
         {
           "name": "netId",
-          "type": "u32",
-          "note": "The player's champion a client attributes the text to, wherever it is not 4294967295; there a client attributes the text to the sender's seat instead."
+          "type": "u32"
         },
         {
           "name": "localized",

@@ -945,6 +945,12 @@ not from an inhibitor such as `Barracks_T1_C1`.
 > point, and creates nothing for one naming an inhibitor such as
 > `Barracks_T1_C1`.
 
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn point, and creates nothing for one naming an inhibitor such as `Barracks_T1_C1`.
+
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
@@ -1024,13 +1030,13 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 0.9.25.36–1.0.0.24**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
 > **In 0.9.25.36–1.0.0.24**
 >
-> Both ids name the turret.
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
@@ -1043,31 +1049,31 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.61–1.0.0.73**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 1.0.0.72 up to 1.0.0.74 -->
 
 > **In 1.0.0.72–1.0.0.73**
 >
-> Both ids name the turret.
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
 
 <!-- holds from 1.0.0.70 up to 1.0.0.72 -->
 
 > **In 1.0.0.70–1.0.0.71**
 >
-> Both ids name the turret.
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
 
 <!-- holds from 1.0.0.63 up to 1.0.0.70 -->
 
 > **In 1.0.0.63–1.0.0.69**
 >
-> Both ids name the turret.
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
 
 <!-- holds from 1.0.0.61 up to 1.0.0.63 -->
 
 > **In 1.0.0.61–1.0.0.62**
 >
-> Both ids name the turret.
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
@@ -1080,37 +1086,37 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.75–1.0.0.85**
 >
-> A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn point, and creates nothing for one naming an inhibitor such as `Barracks_T1_C1`. `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 1.0.0.83 up to 1.0.0.86 -->
 
 > **In 1.0.0.83–1.0.0.85**
 >
-> Both ids name the turret.
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
 
 <!-- holds from 1.0.0.82 up to 1.0.0.83 -->
 
 > **In 1.0.0.82**
 >
-> Both ids name the turret.
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
 
 <!-- holds from 1.0.0.81 up to 1.0.0.82 -->
 
 > **In 1.0.0.81**
 >
-> Both ids name the turret.
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
 
 <!-- holds from 1.0.0.79 up to 1.0.0.81 -->
 
 > **In 1.0.0.79–1.0.0.80**
 >
-> Both ids name the turret.
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
 
 <!-- holds from 1.0.0.75 up to 1.0.0.79 -->
 
 > **In 1.0.0.75–1.0.0.78**
 >
-> Both ids name the turret.
+> Both ids name the turret. `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -1123,7 +1129,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.87–1.0.0.95**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -1136,7 +1142,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 1.0.0.99 up to 1.0.0.103 -->
 
@@ -1209,7 +1215,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 1.0.0.125 up to 1.0.0.126 -->
 
@@ -1282,7 +1288,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 1.0.0.131 up to 1.0.0.132 -->
 
@@ -1325,7 +1331,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 1.0.0.139 up to 1.0.0.140 -->
 
@@ -1374,7 +1380,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 1.0.0.150 up to 3.7.0.328 -->
 
@@ -1387,7 +1393,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 3.7–3.9**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -1400,7 +1406,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 3.11–3.12**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -1413,7 +1419,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 3.14–4.3**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -1426,7 +1432,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 4.5–4.16**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -1439,7 +1445,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 4.18–4.19**
 >
-> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name. Given to a turret that already has one, it gives it a second.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -1746,15 +1752,236 @@ what each message that takes a unit out of view does.
 > | Marker               | only by a soft reconnect                                                                                                                                           |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed                                                |                                                                         |
 
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+<!-- holds from 4.10.0.369 up to 4.11.0.386 -->
 
-> **In 4.5–4.16**
+> **In 4.10**
 >
-> | Kind     | Removed                                                                                                             | Its death                            |
-> | -------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
-> | Champion | by `ChampionRemoved`, at once                                                                                       | kills it; it is held, and comes back |
-> | Missile  | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                      |
-> | Region   | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                      |
+> How each kind leaves a client's world:
+
+<!-- holds from 4.5.0.260 up to 4.6.0.193 -->
+
+> **In 4.5**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.5.0.260 up to 4.6.0.193 -->
+
+> **In 4.5**
+>
+> | Kind                 | Removed                                                                                                             | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                       | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise              | starts that wait                     |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                      |
+> | Follower             | once the unit it follows is removed                                                                                 |                                      |
+> | Marker               | only by a soft reconnect                                                                                            |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                      |
+
+<!-- holds from 4.6.0.193 up to 4.7.0.296 -->
+
+> **In 4.6**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.6.0.193 up to 4.7.0.296 -->
+
+> **In 4.6**
+>
+> | Kind                 | Removed                                                                                                             | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                       | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise              | starts that wait                     |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                      |
+> | Follower             | once the unit it follows is removed                                                                                 |                                      |
+> | Marker               | only by a soft reconnect                                                                                            |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                      |
+
+<!-- holds from 4.7.0.296 up to 4.8.0.189 -->
+
+> **In 4.7**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.7.0.296 up to 4.8.0.189 -->
+
+> **In 4.7**
+>
+> | Kind                 | Removed                                                                                                             | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                       | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise              | starts that wait                     |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                      |
+> | Follower             | once the unit it follows is removed                                                                                 |                                      |
+> | Marker               | only by a soft reconnect                                                                                            |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                      |
+
+<!-- holds from 4.8.0.189 up to 4.9.0.239 -->
+
+> **In 4.8**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.8.0.189 up to 4.9.0.239 -->
+
+> **In 4.8**
+>
+> | Kind                 | Removed                                                                                                             | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                       | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise              | starts that wait                     |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                      |
+> | Follower             | once the unit it follows is removed                                                                                 |                                      |
+> | Marker               | only by a soft reconnect                                                                                            |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                      |
+
+<!-- holds from 4.9.0.239 up to 4.10.0.369 -->
+
+> **In 4.9**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.9.0.239 up to 4.11.0.386 -->
+
+> **In 4.9–4.10**
+>
+> | Kind                 | Removed                                                                                                             | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                       | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise              | starts that wait                     |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                      |
+> | Follower             | once the unit it follows is removed                                                                                 |                                      |
+> | Marker               | only by a soft reconnect                                                                                            |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                      |
+
+<!-- holds from 4.11.0.386 up to 4.12.0.356 -->
+
+> **In 4.11**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.11.0.386 up to 4.12.0.356 -->
+
+> **In 4.11**
+>
+> | Kind                 | Removed                                                                                                             | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                       | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise              | starts that wait                     |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                      |
+> | Follower             | once the unit it follows is removed                                                                                 |                                      |
+> | Marker               | only by a soft reconnect                                                                                            |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                      |
+
+<!-- holds from 4.12.0.356 up to 4.13.0.265 -->
+
+> **In 4.12**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.12.0.356 up to 4.13.0.265 -->
+
+> **In 4.12**
+>
+> | Kind                 | Removed                                                                                                                                                            | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                                                                      | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise                                                             | starts that wait                     |
+> | Turret               | by the client, 1.2 seconds after its death, or after the time its `SpawnTurret` gives; a lane turret is held where `VersionSync`'s features keep destroyed turrets | kills it                             |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                                                                           |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                                                                  |                                      |
+> | Follower             | once the unit it follows is removed                                                                                                                                |                                      |
+> | Marker               | only by a soft reconnect                                                                                                                                           |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed                                                |                                      |
+
+<!-- holds from 4.13.0.265 up to 4.14.0.362 -->
+
+> **In 4.13**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.13.0.265 up to 4.14.0.362 -->
+
+> **In 4.13**
+>
+> | Kind                 | Removed                                                                                                                                                            | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                                                                      | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise                                                             | starts that wait                     |
+> | Turret               | by the client, 1.2 seconds after its death, or after the time its `SpawnTurret` gives; a lane turret is held where `VersionSync`'s features keep destroyed turrets | kills it                             |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                                                                           |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                                                                  |                                      |
+> | Follower             | once the unit it follows is removed                                                                                                                                |                                      |
+> | Marker               | only by a soft reconnect                                                                                                                                           |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed                                                |                                      |
+
+<!-- holds from 4.14.0.362 up to 4.15.0.238 -->
+
+> **In 4.14**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.14.0.362 up to 4.15.0.238 -->
+
+> **In 4.14**
+>
+> | Kind                 | Removed                                                                                                                                                            | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                                                                      | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise                                                             | starts that wait                     |
+> | Turret               | by the client, 1.2 seconds after its death, or after the time its `SpawnTurret` gives; a lane turret is held where `VersionSync`'s features keep destroyed turrets | kills it                             |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                                                                           |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                                                                  |                                      |
+> | Follower             | once the unit it follows is removed                                                                                                                                |                                      |
+> | Marker               | only by a soft reconnect                                                                                                                                           |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed                                                |                                      |
+
+<!-- holds from 4.15.0.238 up to 4.16.0.238 -->
+
+> **In 4.15**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.15.0.238 up to 4.16.0.238 -->
+
+> **In 4.15**
+>
+> | Kind                 | Removed                                                                                                                                                            | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                                                                      | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise                                                             | starts that wait                     |
+> | Turret               | by the client, 1.2 seconds after its death, or after the time its `SpawnTurret` gives; a lane turret is held where `VersionSync`'s features keep destroyed turrets | kills it                             |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                                                                           |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                                                                  |                                      |
+> | Follower             | once the unit it follows is removed                                                                                                                                |                                      |
+> | Marker               | only by a soft reconnect                                                                                                                                           |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed                                                |                                      |
+
+<!-- holds from 4.16.0.238 up to 4.17.0.233 -->
+
+> **In 4.16**
+>
+> How each kind leaves a client's world:
+
+<!-- holds from 4.16.0.238 up to 4.17.0.233 -->
+
+> **In 4.16**
+>
+> | Kind                 | Removed                                                                                                                                                            | Its death                            |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------ |
+> | Champion             | by `ChampionRemoved`, at once                                                                                                                                      | kills it; it is held, and comes back |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise                                                             | starts that wait                     |
+> | Turret               | by the client, 1.2 seconds after its death, or after the time its `SpawnTurret` gives; a lane turret is held where `VersionSync`'s features keep destroyed turrets | kills it                             |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                                                                           |                                      |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                                                                  |                                      |
+> | Follower             | once the unit it follows is removed                                                                                                                                |                                      |
+> | Marker               | only by a soft reconnect                                                                                                                                           |                                      |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed                                                |                                      |
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -1788,11 +2015,59 @@ halves. The first marks every unit and every object kept until a checkpoint,
 inhibitors aside. The second removes every object still marked. In between, a server sends again each object the client is to keep.
 Each stage either marks or removes.
 
-<!-- holds from 1.0.0.143 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.143 up to 4.5.0.260 -->
 
-> **In 1.0.0.143–4.17**
+> **In 1.0.0.143–4.4**
 >
 > The stage of `SoftReconnect` that marks is 0.
+
+<!-- holds from 4.5.0.260 up to 4.10.0.369 -->
+
+> **In 4.5–4.9**
+>
+> The stage of `SoftReconnect` that marks is 0. A create message for a marked net id replaces the marked object rather than keeping the id on it.
+
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+
+> **In 4.3**
+>
+> A create message for a marked net id replaces the marked object rather than keeping the id on it.
+
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> A create message for a marked net id replaces the marked object rather than keeping the id on it.
+
+<!-- holds from 4.10.0.369 up to 4.17.0.233 -->
+
+> **In 4.10–4.16**
+>
+> The stage of `SoftReconnect` that marks is 0. A create message for a marked net id replaces the marked object rather than keeping the id on it.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> The stage of `SoftReconnect` that marks is 0.
+
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+
+> **In 4.1**
+>
+> A create message for a marked net id replaces the marked object rather than keeping the id on it.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> A create message for a marked net id replaces the marked object rather than keeping the id on it.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> A create message for a marked net id replaces the marked object rather than keeping the id on it.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -1851,6 +2126,12 @@ Each stage either marks or removes.
 > A client reads only the two lowest bits of the stage: a stage with both clear
 > marks, and any other removes.
 
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A create message for a marked net id replaces the marked object rather than keeping the id on it.
+
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
@@ -1899,6 +2180,24 @@ Creating messages are the exception, and so are the messages below.
 > `SpawnPet` names the pet's owner in its header and carries the new pet's net
 > id in its body, and does nothing where that owner is not held.
 
+<!-- holds from 0.9.25.21 up to 0.9.25.24 -->
+
+> **In 0.9.25.21–0.9.25.23**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 0.9.22.16 up to 0.9.25.21 -->
+
+> **In 0.9.22.16–0.9.25.20**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 0.9.22.14 up to 0.9.22.16 -->
+
+> **In 0.9.22.14–0.9.22.15**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
+
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
@@ -1934,13 +2233,51 @@ Creating messages are the exception, and so are the messages below.
 > `SpawnPet` names the pet's owner in its header and carries the new pet's net
 > id in its body, and does nothing where that owner is not held.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.60**
+> **In 0.9.25.24–0.9.25.35**
 >
 > A path for a unit not held is read through and dropped, and is not applied
 > once an object takes that net id. [Movement](movement.md) says when the
 > `WaypointAck` is sent.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held. A path for a unit not held is read through and dropped, and is not applied once an object takes that net id. [Movement](movement.md) says when the `WaypointAck` is sent.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A path for a unit not held is read through and dropped, and is not applied
+> once an object takes that net id. [Movement](movement.md) says when the
+> `WaypointAck` is sent.
+
+<!-- holds from 1.0.0.72 up to 1.0.0.74 -->
+
+> **In 1.0.0.72–1.0.0.73**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held. A path for a unit not held is read through and dropped, and is not applied once an object takes that net id.
+
+<!-- holds from 1.0.0.70 up to 1.0.0.72 -->
+
+> **In 1.0.0.70–1.0.0.71**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held. A path for a unit not held is read through and dropped, and is not applied once an object takes that net id.
+
+<!-- holds from 1.0.0.63 up to 1.0.0.70 -->
+
+> **In 1.0.0.63–1.0.0.69**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held. A path for a unit not held is read through and dropped, and is not applied once an object takes that net id.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.63 -->
+
+> **In 1.0.0.61–1.0.0.62**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held. A path for a unit not held is read through and dropped, and is not applied once an object takes that net id.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
@@ -1969,6 +2306,36 @@ Creating messages are the exception, and so are the messages below.
 > `WorldEvent`, `NexusSkin`, `HudDisabled`, `NexusIdle`, `FadeMinions` and
 > `FadeSounds`. A client drops any other.
 
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
+
+> **In 1.0.0.83–1.0.0.85**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 1.0.0.82 up to 1.0.0.83 -->
+
+> **In 1.0.0.82**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 1.0.0.81 up to 1.0.0.82 -->
+
+> **In 1.0.0.81**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 1.0.0.79 up to 1.0.0.81 -->
+
+> **In 1.0.0.79–1.0.0.80**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.79 -->
+
+> **In 1.0.0.75–1.0.0.78**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
+
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
@@ -1978,6 +2345,12 @@ Creating messages are the exception, and so are the messages below.
 > from inside the one it skipped, so every later path of that message comes out
 > wrong. The `WaypointAck` is sent as usual and lists that path. A server MUST
 > NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
 
 <!-- holds from 1.0.0.87 up to 1.0.0.96 -->
 
@@ -1999,7 +2372,7 @@ Creating messages are the exception, and so are the messages below.
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong.
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong. The `WaypointAck` is sent as usual and lists that path.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -2015,7 +2388,7 @@ Creating messages are the exception, and so are the messages below.
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong.
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong. The `WaypointAck` is sent as usual and lists that path.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -2031,7 +2404,7 @@ Creating messages are the exception, and so are the messages below.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> A server MUST NOT name, in a group, a unit the client does not yet hold.
+> A server MUST NOT name, in a group, a unit the client does not yet hold. `RegionRemoved` for a region a client does not hold does nothing. `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -2047,7 +2420,7 @@ Creating messages are the exception, and so are the messages below.
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong.
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong. The `WaypointAck` is sent as usual and lists that path.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -2071,9 +2444,39 @@ Creating messages are the exception, and so are the messages below.
 >
 > `RegionRemoved` for a region a client does not hold does nothing.
 
+<!-- holds from 3.5.0.68 up to 3.6.0.388 -->
+
+> **In 3.5**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 3.04.0.78 up to 3.5.0.68 -->
+
+> **In 3.04**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 3.6**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 3.9.0.491 up to 3.10.0.237 -->
+
+> **In 3.9**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 3.8.0.226 up to 3.9.0.491 -->
+
+> **In 3.8**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 3.7.0.328 up to 3.8.0.226 -->
+
+> **In 3.7**
 >
 > `RegionRemoved` for a region a client does not hold does nothing.
 
@@ -2083,9 +2486,51 @@ Creating messages are the exception, and so are the messages below.
 >
 > `RegionRemoved` for a region a client does not hold does nothing.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
 
-> **In 4.4–4.17**
+> **In 4.3**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+
+> **In 4.1**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `RegionRemoved` for a region a client does not hold does nothing. A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is applied once an object takes that net id, and its `WaypointAck` is sent as usual. `EnterSight` and `EnterLocalSight` act on the messages they carry whether or not the client holds the unit they name.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > `RegionRemoved` for a region a client does not hold does nothing.
 
@@ -2185,6 +2630,12 @@ Creating messages are the exception, and so are the messages below.
 > `SpawnPet` takes the net id in its header for the new pet. Where the owner its
 > body names is not held it creates nothing, but still removes any object
 > holding that net id.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is applied once an object takes that net id, and its `WaypointAck` is sent as usual. `EnterSight` and `EnterLocalSight` act on the messages they carry whether or not the client holds the unit they name.
 
 <!-- holds from 4.18.0.271 up to 4.21.0.0 -->
 

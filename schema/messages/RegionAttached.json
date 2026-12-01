@@ -30,7 +30,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows: one that fights, such as a champion, a minion or a turret. A client fails where it holds no such unit under this id."
+          "note": "The unit the region follows. One that fights, such as a champion, a minion or a turret. A client fails where it holds no such unit under this id."
         },
         {
           "name": "lifetime",
@@ -40,7 +40,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -97,7 +97,8 @@
         },
         {
           "name": "unit",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
@@ -106,7 +107,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -125,7 +127,8 @@
             },
             {
               "name": "unused",
-              "width": 30
+              "width": 30,
+              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
             }
           ]
         },
@@ -177,7 +180,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -251,7 +254,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -323,7 +326,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -354,7 +358,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "note": "Kept with the region; what it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -392,7 +396,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -423,7 +428,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "note": "Kept with the region; what it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -463,7 +468,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -535,7 +540,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -554,7 +560,8 @@
             },
             {
               "name": "unused",
-              "width": 30
+              "width": 30,
+              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
             }
           ]
         },
@@ -566,7 +573,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "note": "Kept with the region; what it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -604,7 +611,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -623,7 +631,8 @@
             },
             {
               "name": "unused",
-              "width": 30
+              "width": 30,
+              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
             }
           ]
         },
@@ -635,7 +644,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "note": "Kept with the region; what it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -675,7 +684,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -746,7 +755,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -765,7 +775,8 @@
             },
             {
               "name": "unused",
-              "width": 30
+              "width": 30,
+              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
             }
           ]
         },
@@ -777,7 +788,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "note": "Kept with the region; what it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -817,7 +828,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -888,7 +899,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -907,7 +919,8 @@
             },
             {
               "name": "unused",
-              "width": 30
+              "width": 30,
+              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
             }
           ]
         },
@@ -919,7 +932,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "note": "Kept with the region; what it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -957,7 +970,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -976,7 +990,8 @@
             },
             {
               "name": "unused",
-              "width": 30
+              "width": 30,
+              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
             }
           ]
         },
@@ -988,7 +1003,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "note": "Kept with the region; what it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -1026,7 +1041,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -1045,7 +1061,8 @@
             },
             {
               "name": "unused",
-              "width": 30
+              "width": 30,
+              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
             }
           ]
         },
@@ -1057,7 +1074,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "note": "Kept with the region; what it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -1095,7 +1112,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -1114,7 +1132,8 @@
             },
             {
               "name": "unused",
-              "width": 30
+              "width": 30,
+              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
             }
           ]
         },
@@ -1126,7 +1145,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "note": "Kept with the region; what it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -1166,7 +1185,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -1238,7 +1257,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -1257,7 +1277,8 @@
             },
             {
               "name": "unused",
-              "width": 30
+              "width": 30,
+              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
             }
           ]
         },
@@ -1268,7 +1289,8 @@
         },
         {
           "name": "otherExtra",
-          "type": "u32"
+          "type": "u32",
+          "note": "A server sends zero."
         }
       ]
     },
@@ -1306,7 +1328,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -1325,7 +1348,8 @@
             },
             {
               "name": "unused",
-              "width": 30
+              "width": 30,
+              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
             }
           ]
         },
@@ -1336,7 +1360,8 @@
         },
         {
           "name": "otherExtra",
-          "type": "u32"
+          "type": "u32",
+          "note": "A server sends zero."
         }
       ]
     },
@@ -1376,7 +1401,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own. A region that matches one the client holds in kind, sightRadius, the first three bits of does, extra, otherExtra and unit only renews that one's lifetime; the id is not compared."
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own. A region that matches one the client holds in kind, sightRadius, the first three bits of does, extra, otherExtra and unit only renews that one's lifetime; the id is not compared."
         },
         {
           "name": "does",
@@ -1445,7 +1470,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -1489,7 +1515,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is; what each value means is not recorded."
+          "note": "What sort of region it is. What each value means is not recorded."
         },
         {
           "name": "clientId",
@@ -1514,7 +1540,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -1562,7 +1588,8 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "What sort of region it is."
         },
         {
           "name": "clientId",
@@ -1585,7 +1612,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names."
         },
         {
           "name": "does",
@@ -1729,7 +1757,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names."
         },
         {
           "name": "does",
@@ -1799,7 +1828,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names."
         },
         {
           "name": "does",
@@ -1869,7 +1899,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names."
         },
         {
           "name": "does",
@@ -1940,7 +1971,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names."
         },
         {
           "name": "does",
@@ -2011,7 +2043,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "note": "The region's id, which RegionRemoved names. Zero has the client pick one of its own."
         },
         {
           "name": "does",
@@ -2069,7 +2101,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names."
         },
         {
           "name": "does",
@@ -2141,7 +2174,8 @@
         },
         {
           "name": "marker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The region's id, which RegionRemoved names."
         },
         {
           "name": "does",
@@ -2247,7 +2281,8 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "What sort of region it is."
         },
         {
           "name": "clientId",
@@ -2319,7 +2354,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is; what each value means is not recorded."
+          "note": "What sort of region it is. What each value means is not recorded."
         },
         {
           "name": "clientId",
@@ -2392,7 +2427,8 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "What sort of region it is."
         },
         {
           "name": "clientId",
@@ -2431,7 +2467,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names."
+          "note": "The region's id, which RegionRemoved names. 0 has the client pick one of its own, and 4294967295 is an id like any other."
         },
         {
           "name": "does",

@@ -600,7 +600,8 @@
         },
         {
           "name": "runningFor",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
         },
         {
           "name": "caster",
@@ -635,7 +636,7 @@
         {
           "name": "runningFor",
           "type": "f32",
-          "note": "How long it has already run, in seconds: a client counts its start that long before the message arrived."
+          "note": "How long it has already run, in seconds. A client counts its start that long before the message arrived."
         },
         {
           "name": "caster",
@@ -669,7 +670,8 @@
         },
         {
           "name": "runningFor",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
         },
         {
           "name": "caster",
@@ -702,7 +704,8 @@
         },
         {
           "name": "runningFor",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
         },
         {
           "name": "caster",

@@ -47,7 +47,7 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
+          "note": "How many of the slots are used, 0 to 32. 0 or less leaves the targets the client holds as they are."
         },
         {
           "name": "caster",
@@ -389,7 +389,7 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
+          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds; a negative value sets none and clears none. Any other count sets that many targets and leaves the rest as they were."
         },
         {
           "name": "caster",
@@ -604,7 +604,7 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
+          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds."
         },
         {
           "name": "caster",
@@ -634,7 +634,7 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
+          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds."
         },
         {
           "name": "caster",
@@ -664,7 +664,7 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
+          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds."
         },
         {
           "name": "caster",
@@ -694,7 +694,7 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
+          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds."
         },
         {
           "name": "caster",
@@ -1017,7 +1017,8 @@
             "note": "A unit, in the order struck."
           }
         }
-      ]
+      ],
+      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
     },
     {
       "from": "3.01.0.1",
@@ -1046,7 +1047,8 @@
             "note": "A unit, in the order struck."
           }
         }
-      ]
+      ],
+      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
     },
     {
       "from": "3.03.0.198",
@@ -1231,7 +1233,8 @@
             "note": "A unit, in the order struck."
           }
         }
-      ]
+      ],
+      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
     },
     {
       "from": "3.13.0.399",
@@ -1293,7 +1296,8 @@
           },
           "note": "Always 32 slots; those past count keep what they held."
         }
-      ]
+      ],
+      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
     },
     {
       "from": "4.4.0.1858",

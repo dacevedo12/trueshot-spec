@@ -91,7 +91,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -139,7 +140,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -187,7 +189,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -235,7 +238,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -301,7 +305,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -367,7 +372,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -438,7 +444,7 @@
         {
           "name": "option",
           "type": "u8",
-          "note": "For linkEffect, zero; a client reads it for no other change."
+          "note": "For linkEffect, zero. A client reads it for no other change."
         },
         {
           "name": "effect",
@@ -503,7 +509,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -628,7 +635,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -640,7 +648,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -694,7 +703,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -706,7 +716,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -760,7 +771,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -772,7 +784,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -826,7 +839,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -838,7 +852,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -892,7 +907,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -904,7 +920,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -975,7 +992,7 @@
         {
           "name": "option",
           "type": "u8",
-          "note": "For linkEffect, zero: a client refuses the change otherwise. It has no effect for animate."
+          "note": "For linkEffect, zero. A client refuses the change otherwise. It has no effect for animate."
         },
         {
           "name": "effect",
@@ -1029,7 +1046,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -1041,7 +1059,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -1095,7 +1114,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -1107,7 +1127,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -1244,7 +1265,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -1310,7 +1332,8 @@
         },
         {
           "name": "option",
-          "type": "u8"
+          "type": "u8",
+          "note": "For linkEffect, zero."
         },
         {
           "name": "effect",
@@ -1381,7 +1404,7 @@
         {
           "name": "option",
           "type": "u8",
-          "note": "For linkEffect, zero: a client refuses the change otherwise. animate does not read it."
+          "note": "For linkEffect, zero. A client refuses the change otherwise. animate does not read it."
         },
         {
           "name": "effect",
@@ -1574,7 +1597,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -1713,7 +1737,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -1781,7 +1806,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -1920,7 +1946,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"
@@ -1988,7 +2015,8 @@
           "note": "What changes.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
             },
             "1": {
               "name": "linkEffect"

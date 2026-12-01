@@ -617,7 +617,8 @@
               },
               {
                 "name": "slot",
-                "type": "u8"
+                "type": "u8",
+                "note": "Which slot."
               },
               {
                 "name": "values",
@@ -664,7 +665,8 @@
               },
               {
                 "name": "slot",
-                "type": "u8"
+                "type": "u8",
+                "note": "Which slot."
               },
               {
                 "name": "values",
@@ -711,7 +713,8 @@
               },
               {
                 "name": "slot",
-                "type": "u8"
+                "type": "u8",
+                "note": "Which slot."
               },
               {
                 "name": "values",
@@ -758,7 +761,8 @@
               },
               {
                 "name": "slot",
-                "type": "u8"
+                "type": "u8",
+                "note": "Which slot."
               },
               {
                 "name": "values",
@@ -805,7 +809,8 @@
               },
               {
                 "name": "slot",
-                "type": "u8"
+                "type": "u8",
+                "note": "Which slot."
               },
               {
                 "name": "values",
@@ -852,7 +857,8 @@
               },
               {
                 "name": "slot",
-                "type": "u8"
+                "type": "u8",
+                "note": "Which slot."
               },
               {
                 "name": "values",
@@ -900,7 +906,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot: from 60 to 119 the champion's own spell slot, less 60; from 120 up a summoner slot, less 120. What 0 to 59 name is not recorded."
+                "note": "Which slot. From 60 to 119 the champion's own spell slot, less 60; from 120 up a summoner slot, less 120. What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -949,7 +955,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "What 0 to 59 name is not recorded."
+                "note": "Which slot. What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -998,7 +1004,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "What 0 to 59 name is not recorded."
+                "note": "Which slot. What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -1047,7 +1053,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "What 0 to 59 name is not recorded."
+                "note": "Which slot. What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -1096,7 +1102,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "What 0 to 59 name is not recorded."
+                "note": "Which slot. What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -1194,7 +1200,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "What 0 to 59 name is not recorded."
+                "note": "Which slot. What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -1243,7 +1249,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot: from 60 to 119 the unit's own spell slot, less 60; from 120 up a summoner slot, less 120, which a client skips for a unit with no summoner slots. What 0 to 59 name is not recorded."
+                "note": "Which slot. From 60 to 119 the unit's own spell slot, less 60; from 120 up a summoner slot, less 120, which a client skips for a unit with no summoner slots. What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -1291,7 +1297,8 @@
               },
               {
                 "name": "slot",
-                "type": "u8"
+                "type": "u8",
+                "note": "Which slot."
               },
               {
                 "name": "values",
@@ -1338,7 +1345,8 @@
               },
               {
                 "name": "slot",
-                "type": "u8"
+                "type": "u8",
+                "note": "Which slot."
               },
               {
                 "name": "values",
