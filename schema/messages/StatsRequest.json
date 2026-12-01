@@ -51,8 +51,7 @@
       "command": 74,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends no body."
+      "fields": []
     },
     {
       "from": "1.0.0.117",
@@ -61,8 +60,7 @@
       "command": 75,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends no body."
+      "fields": []
     },
     {
       "from": "1.0.0.119",
@@ -71,8 +69,7 @@
       "command": 76,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends no body."
+      "fields": []
     },
     {
       "from": "1.0.0.124",
@@ -81,8 +78,7 @@
       "command": 89,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends no body."
+      "fields": []
     },
     {
       "from": "1.0.0.126",
@@ -185,7 +181,7 @@
         {
           "name": "moduleOne",
           "type": "u32",
-          "note": "One of three values a client reports about software it has detected alongside itself. A client sends zero."
+          "note": "One of three values a client reports about software it has detected alongside itself."
         }
       ],
       "note": "The header names the sender's champion."
@@ -201,7 +197,7 @@
         {
           "name": "moduleOne",
           "type": "u32",
-          "note": "One of three values a client reports about software it has detected alongside itself. A client sends zero."
+          "note": "One of three values a client reports about software it has detected alongside itself."
         },
         {
           "name": "appearance",
@@ -227,7 +223,7 @@
         {
           "name": "moduleOne",
           "type": "u32",
-          "note": "One of three values a client reports about software it has detected alongside itself. A client sends zero."
+          "note": "One of three values a client reports about software it has detected alongside itself."
         },
         {
           "name": "appearance",
@@ -253,17 +249,17 @@
         {
           "name": "moduleOne",
           "type": "u32",
-          "note": "One of three values a client reports about software it has detected alongside itself. A client sends zero."
+          "note": "One of three values a client reports about software it has detected alongside itself."
         },
         {
           "name": "moduleTwo",
           "type": "u32",
-          "note": "The second of the three. A client sends zero."
+          "note": "The second of the three."
         },
         {
           "name": "moduleThree",
           "type": "u32",
-          "note": "The third. A client sends zero."
+          "note": "The third."
         },
         {
           "name": "appearance",
@@ -336,13 +332,11 @@
         },
         {
           "name": "appearance",
-          "type": "u32",
-          "note": "The skin the client's own champion wears."
+          "type": "u32"
         },
         {
           "name": "appearanceCheck",
-          "type": "u32",
-          "note": "A value standing for that appearance's content."
+          "type": "u32"
         }
       ],
       "note": "The header names the sender's champion. It says what the client has detected running alongside it, and which appearance it believes it is wearing."

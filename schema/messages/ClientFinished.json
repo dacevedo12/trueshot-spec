@@ -25,6 +25,25 @@
     },
     {
       "from": "0.9.25.24",
+      "until": "0.9.25.36",
+      "channel": "requests",
+      "command": 17,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "A client sends it each time GameEnded arrives."
+    },
+    {
+      "from": "0.9.25.36",
+      "until": "1.0.0.25",
+      "channel": "requests",
+      "command": 17,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "1.0.0.25",
       "until": "1.0.0.58",
       "channel": "requests",
       "command": 17,
@@ -73,13 +92,22 @@
     },
     {
       "from": "1.0.0.96",
-      "until": "1.0.0.110",
+      "until": "1.0.0.97",
       "channel": "requests",
       "command": 17,
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
       "note": "A client sends it each time GameEnded arrives once the match has started, and not for one that arrives while the match still loads."
+    },
+    {
+      "from": "1.0.0.97",
+      "until": "1.0.0.110",
+      "channel": "requests",
+      "command": 17,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": []
     },
     {
       "from": "1.0.0.110",
@@ -98,8 +126,7 @@
       "command": 138,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends it each time GameEnded arrives once the match is in play. For a GameEnded while the match still loads, it leaves without sending it."
+      "fields": []
     },
     {
       "from": "1.0.0.117",
@@ -108,8 +135,7 @@
       "command": 139,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends it each time GameEnded arrives once the match is in play. For a GameEnded while the match still loads, it leaves without sending it."
+      "fields": []
     },
     {
       "from": "1.0.0.119",
@@ -118,8 +144,7 @@
       "command": 140,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends it each time GameEnded arrives once the match is in play. For a GameEnded while the match still loads, it leaves without sending it."
+      "fields": []
     },
     {
       "from": "1.0.0.124",
@@ -138,8 +163,7 @@
       "command": 144,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends it each time GameEnded arrives once the match is in play; for one arriving before, it leaves without sending it."
+      "fields": []
     },
     {
       "from": "1.0.0.126",
@@ -158,8 +182,7 @@
       "command": 145,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends it each time GameEnded arrives once the match is in play. For a GameEnded while the match still loads, it leaves without sending it."
+      "fields": []
     },
     {
       "from": "1.0.0.132",
@@ -178,8 +201,7 @@
       "command": 146,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends it each time GameEnded arrives after the match has started."
+      "fields": []
     },
     {
       "from": "1.0.0.138",
@@ -188,8 +210,7 @@
       "command": 148,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends it each time GameEnded arrives after the match has started."
+      "fields": []
     },
     {
       "from": "1.0.0.139",
@@ -198,8 +219,7 @@
       "command": 147,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends it each time GameEnded arrives after the match has started."
+      "fields": []
     },
     {
       "from": "1.0.0.140",
@@ -265,8 +285,7 @@
       "command": 138,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends it each time GameEnded arrives in play, but none while watching a match or playing a replay."
+      "fields": []
     },
     {
       "from": "3.01.0.1",
@@ -298,7 +317,7 @@
     },
     {
       "from": "3.6.0.388",
-      "until": "4.1.0.171",
+      "until": "3.7.0.328",
       "channel": "requests",
       "command": 141,
       "direction": "clientToServer",
@@ -307,8 +326,64 @@
       "note": "A client sends it each time GameEnded arrives in play, and not while playing a replay."
     },
     {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "requests",
+      "command": 141,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "requests",
+      "command": 141,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "A client sends it each time GameEnded arrives in play, and not while playing a replay."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "requests",
+      "command": 141,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
+      "channel": "requests",
+      "command": 141,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "A client sends it each time GameEnded arrives in play, and not while playing a replay."
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.1.0.171",
+      "channel": "requests",
+      "command": 141,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
       "from": "4.1.0.171",
-      "until": "4.11.0.386",
+      "until": "4.4.0.1858",
+      "channel": "requests",
+      "command": 140,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.5.0.260",
       "channel": "requests",
       "command": 140,
       "direction": "clientToServer",
@@ -317,14 +392,22 @@
       "note": "A client sends it each time GameEnded arrives in play, and not while playing a replay."
     },
     {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "requests",
+      "command": 140,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
       "from": "4.11.0.386",
       "until": "4.17.0.233",
       "channel": "requests",
       "command": 141,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client sends it each time GameEnded arrives in play, and not while playing a replay."
+      "fields": []
     },
     {
       "from": "4.17.0.233",

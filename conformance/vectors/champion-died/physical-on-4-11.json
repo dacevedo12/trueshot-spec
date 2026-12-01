@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ChampionDied",
+  "version": "4.11.0.386",
+  "note": "Laid out as a 4.11.0.386 client takes it.",
+  "bytes": "5e01000040010000400000000000000000000070410000",
+  "fields": {
+    "command": 94,
+    "netId": 1073741825,
+    "extendedCommand": null,
+    "killer": 1073741825,
+    "damageType": 0,
+    "damageSource": 0,
+    "stayDown": 15,
+    "how": {
+      "zombie": 0,
+      "unused": 0
+    },
+    "kind": 0
+  }
+}

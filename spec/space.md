@@ -85,9 +85,9 @@ which way it faces where it sets one.
 > A champion is created facing +z, whatever its map's table of spawn positions
 > says, and so is a monster.
 
-<!-- holds from 1.0.0.104 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.110 up to 4.18.0.271 -->
 
-> **In 1.0.0.104–4.17**
+> **In 1.0.0.110–4.17**
 >
 > `CreateNeutral` carries a point to face rather than a direction: the monster
 > faces from where it stands toward that point, or along +z where the two are
@@ -108,9 +108,15 @@ which way it faces where it sets one.
 > `MapProp` carries a prop of scenery's position only, with no angles and no
 > direction.
 
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.124 up to 1.0.0.126 -->
 
-> **In 1.0.0.124–4.20**
+> **In 1.0.0.124–1.0.0.125**
+>
+> A prop of scenery carries angles instead: For an active prop, the same three fields are a direction vector.
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
 >
 > A prop of scenery carries angles instead: `MapProp` gives its turn as pitch,
 > yaw and roll, in degrees, where yaw 0 faces +z and yaw 90 faces +x. For an

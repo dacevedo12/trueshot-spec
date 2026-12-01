@@ -147,7 +147,6 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set.",
           "values": {
             "0": {
               "name": "enter",
@@ -180,7 +179,6 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set.",
           "values": {
             "0": {
               "name": "enter",
@@ -213,7 +211,6 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set.",
           "values": {
             "0": {
               "name": "enter",
@@ -246,7 +243,6 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set.",
           "values": {
             "0": {
               "name": "enter",
@@ -279,7 +275,6 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set.",
           "values": {
             "0": {
               "name": "enter",
@@ -312,7 +307,6 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set.",
           "values": {
             "0": {
               "name": "enter",
@@ -379,7 +373,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set; a click at most once in three seconds.",
+          "note": "What the player did.",
           "values": {
             "0": {
               "name": "enter",
@@ -577,7 +571,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set; a click at most once in three seconds.",
+          "note": "What the player did.",
           "values": {
             "0": {
               "name": "enter",
@@ -610,7 +604,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set; a click at most once in three seconds.",
+          "note": "What the player did.",
           "values": {
             "0": {
               "name": "enter",
@@ -677,7 +671,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set.",
+          "note": "What the player did.",
           "values": {
             "0": {
               "name": "enter",
@@ -710,7 +704,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set.",
+          "note": "What the player did.",
           "values": {
             "0": {
               "name": "enter",
@@ -776,7 +770,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set.",
+          "note": "What the player did.",
           "values": {
             "0": {
               "name": "enter",
@@ -866,7 +860,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.20.0.315",
+      "until": "4.18.0.271",
       "channel": "requests",
       "command": 205,
       "direction": "clientToServer",
@@ -876,6 +870,38 @@
           "name": "event",
           "type": "u8",
           "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set; a click at most once in three seconds.",
+          "values": {
+            "0": {
+              "name": "enter",
+              "note": "The pointer came over the quest."
+            },
+            "1": {
+              "name": "leave",
+              "note": "The pointer left it."
+            },
+            "2": {
+              "name": "click"
+            }
+          }
+        },
+        {
+          "name": "quest",
+          "type": "i32",
+          "note": "The quest's number, as QuestUpdated gave it."
+        }
+      ]
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "requests",
+      "command": 205,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "event",
+          "type": "u8",
           "values": {
             "0": {
               "name": "enter",

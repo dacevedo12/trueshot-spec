@@ -278,22 +278,6 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.128",
-      "channel": "requests",
-      "command": 176,
-      "direction": "clientToServer",
-      "reliability": "unsequenced",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "u32",
-          "note": "Which batch is being acknowledged, as the batch named itself."
-        }
-      ],
-      "note": "A client sends it for a Replication batch where it holds every unit the batch names."
-    },
-    {
-      "from": "1.0.0.128",
       "until": "1.0.0.132",
       "channel": "requests",
       "command": 176,
@@ -305,12 +289,11 @@
           "type": "u32",
           "note": "Which batch is being acknowledged, as the batch named itself."
         }
-      ],
-      "note": "Where the client holds every unit the batch names, it is sent."
+      ]
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
+      "until": "1.0.0.133",
       "channel": "requests",
       "command": 177,
       "direction": "clientToServer",
@@ -323,6 +306,21 @@
         }
       ],
       "note": "Where the client holds every unit the batch names, it is sent whether the client took the values or dropped them."
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.135",
+      "channel": "requests",
+      "command": 177,
+      "direction": "clientToServer",
+      "reliability": "unsequenced",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Which batch is being acknowledged, as the batch named itself."
+        }
+      ]
     },
     {
       "from": "1.0.0.135",
@@ -337,8 +335,7 @@
           "type": "u32",
           "note": "Which batch is being acknowledged, as the batch named itself."
         }
-      ],
-      "note": "Where the client holds every unit the batch names, it is sent whether the client took the values or dropped them."
+      ]
     },
     {
       "from": "1.0.0.136",
@@ -353,8 +350,7 @@
           "type": "u32",
           "note": "Which batch is being acknowledged, as the batch named itself."
         }
-      ],
-      "note": "Where the client holds every unit the batch names, it is sent whether the client took the values or dropped them."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -369,8 +365,7 @@
           "type": "u32",
           "note": "Which batch is being acknowledged, as the batch named itself."
         }
-      ],
-      "note": "Where the client holds every unit the batch names, it is sent whether the client took the values or dropped them."
+      ]
     },
     {
       "from": "1.0.0.139",
@@ -385,8 +380,7 @@
           "type": "u32",
           "note": "Which batch is being acknowledged, as the batch named itself."
         }
-      ],
-      "note": "Where the client holds every unit the batch names, it is sent whether the client took the values or dropped them."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -498,6 +492,21 @@
     },
     {
       "from": "3.04.0.78",
+      "until": "3.6.0.388",
+      "channel": "requests",
+      "command": 168,
+      "direction": "clientToServer",
+      "reliability": "unsequenced",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Which batch is being acknowledged, as the batch named itself."
+        }
+      ]
+    },
+    {
+      "from": "3.6.0.388",
       "until": "3.7.0.328",
       "channel": "requests",
       "command": 168,
@@ -525,8 +534,7 @@
           "type": "u32",
           "note": "Which batch is being acknowledged, as the batch named itself."
         }
-      ],
-      "note": "A client sends none for a batch naming a unit it does not hold, and none while it plays back a replay."
+      ]
     },
     {
       "from": "3.10.0.237",

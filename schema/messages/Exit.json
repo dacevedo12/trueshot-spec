@@ -21,7 +21,6 @@
       "command": 115,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it once, as it leaves play without a result: as its player confirms quitting or closes the window in play, as its player declines or cancels reconnecting, or as its player dismisses the notice that the reconnection failed or that it was dropped for being away.",
       "fields": []
     },
     {
@@ -79,7 +78,6 @@
       "command": 119,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match while the match runs: as its player confirms quitting or closes the window, declines to reconnect.",
       "fields": []
     },
     {
@@ -89,7 +87,6 @@
       "command": 123,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match while the match runs: as its player confirms quitting or closes the window, declines to reconnect.",
       "fields": []
     },
     {
@@ -109,7 +106,6 @@
       "command": 123,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match while the match runs: as its player confirms quitting or closes the window, declines to reconnect, or dismisses the notice that a reconnection failed or that it was dropped for being away.",
       "fields": []
     },
     {
@@ -129,7 +125,6 @@
       "command": 124,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting, closes the window, declines to reconnect, or dismisses the notice that it was dropped or away.",
       "fields": []
     },
     {
@@ -139,7 +134,6 @@
       "command": 126,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting, closes the window, declines to reconnect, or dismisses the notice that it was dropped or away.",
       "fields": []
     },
     {
@@ -149,7 +143,6 @@
       "command": 127,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting, closes the window, declines to reconnect, or dismisses the notice that it was dropped or away.",
       "fields": []
     },
     {
@@ -159,7 +152,6 @@
       "command": 128,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting, closes the window, declines to reconnect, or dismisses the notice that it was dropped or away.",
       "fields": []
     },
     {
@@ -179,7 +171,6 @@
       "command": 141,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window.",
       "fields": []
     },
     {
@@ -189,7 +180,6 @@
       "command": 142,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window.",
       "fields": []
     },
     {
@@ -199,7 +189,6 @@
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window.",
       "fields": []
     },
     {
@@ -209,7 +198,6 @@
       "command": 147,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window.",
       "fields": []
     },
     {
@@ -229,17 +217,25 @@
       "command": 148,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting.",
       "fields": []
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.138",
+      "until": "1.0.0.133",
       "channel": "requests",
       "command": 149,
       "direction": "clientToServer",
       "reliability": "reliable",
       "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting, or on Shutdown.",
+      "fields": []
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.138",
+      "channel": "requests",
+      "command": 149,
+      "direction": "clientToServer",
+      "reliability": "reliable",
       "fields": []
     },
     {
@@ -249,7 +245,6 @@
       "command": 151,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting, or on Shutdown.",
       "fields": []
     },
     {
@@ -259,7 +254,6 @@
       "command": 150,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting, or on Shutdown.",
       "fields": []
     },
     {
@@ -279,7 +273,6 @@
       "command": 150,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown or a BotKick whose first byte is 4.",
       "fields": []
     },
     {
@@ -289,7 +282,6 @@
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown or a BotKick whose first byte is 4.",
       "fields": []
     },
     {
@@ -309,17 +301,37 @@
       "command": 140,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown, or on a BotKick whose action is 4. The header names no object: it carries zero.",
+      "note": "The header names no object: it carries zero.",
       "fields": []
     },
     {
       "from": "3.01.0.1",
-      "until": "3.10.0.237",
+      "until": "3.03.0.198",
+      "channel": "requests",
+      "command": 143,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "note": "The header names no object: it carries zero.",
+      "fields": []
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.7.0.328",
       "channel": "requests",
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
       "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown, or on a BotKick whose action is 4. The header names no object: it carries zero.",
+      "fields": []
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "requests",
+      "command": 143,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "note": "The header names no object: it carries zero.",
       "fields": []
     },
     {
@@ -339,7 +351,6 @@
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown, or on a BotKick whose action is 4.",
       "fields": []
     },
     {
@@ -359,7 +370,6 @@
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown, or on a BotKick whose action is 4.",
       "fields": []
     },
     {
@@ -369,7 +379,6 @@
       "command": 142,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown, or on a BotKick whose action is 4.",
       "fields": []
     },
     {
@@ -389,7 +398,6 @@
       "command": 142,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match.",
       "fields": []
     },
     {
@@ -399,7 +407,6 @@
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match.",
       "fields": []
     },
     {

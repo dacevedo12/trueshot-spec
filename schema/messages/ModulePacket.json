@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "ModulePacket",
   "system": "joining",
-  "note": "What a client sends to carry data from a module of its own, often a message of its own that the module has taken over. A server need do nothing with it. The header carries zero.",
+  "note": "What a client sends to carry data from a module of its own, often a message of its own that the module has taken over. The header carries zero.",
   "revisions": [
     {
       "from": "1.0.0.113",
@@ -184,7 +184,8 @@
           "size": 1024,
           "note": "The data, in its first length bytes; a client leaves the rest unwritten."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.127",
@@ -206,8 +207,7 @@
         {
           "name": "data",
           "type": "bytes",
-          "size": 1024,
-          "note": "The data, in its first length bytes; a client leaves the rest unwritten."
+          "size": 1024
         }
       ]
     },
@@ -235,7 +235,8 @@
           "size": 1024,
           "note": "The data, in its first length bytes; a client leaves the rest unwritten."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.133",
@@ -251,14 +252,12 @@
         },
         {
           "name": "length",
-          "type": "u16",
-          "note": "How many bytes of the data below carry anything, at most 1024."
+          "type": "u16"
         },
         {
           "name": "data",
           "type": "bytes",
-          "size": 1024,
-          "note": "The data, in its first length bytes."
+          "size": 1024
         }
       ]
     },
@@ -276,14 +275,12 @@
         },
         {
           "name": "length",
-          "type": "u16",
-          "note": "How many bytes of the data below carry anything, at most 1024."
+          "type": "u16"
         },
         {
           "name": "data",
           "type": "bytes",
-          "size": 1024,
-          "note": "The data, in its first length bytes."
+          "size": 1024
         }
       ]
     },
@@ -301,14 +298,12 @@
         },
         {
           "name": "length",
-          "type": "u16",
-          "note": "How many bytes of the data below carry anything, at most 1024."
+          "type": "u16"
         },
         {
           "name": "data",
           "type": "bytes",
-          "size": 1024,
-          "note": "The data, in its first length bytes."
+          "size": 1024
         }
       ]
     },
@@ -326,14 +321,12 @@
         },
         {
           "name": "length",
-          "type": "u16",
-          "note": "How many bytes of the data below carry anything, at most 1024."
+          "type": "u16"
         },
         {
           "name": "data",
           "type": "bytes",
-          "size": 1024,
-          "note": "The data, in its first length bytes."
+          "size": 1024
         }
       ]
     },
@@ -351,14 +344,12 @@
         },
         {
           "name": "length",
-          "type": "u16",
-          "note": "How many bytes of the data below carry anything, at most 1024."
+          "type": "u16"
         },
         {
           "name": "data",
           "type": "bytes",
-          "size": 1024,
-          "note": "The data, in its first length bytes."
+          "size": 1024
         }
       ]
     },
@@ -391,7 +382,8 @@
           "size": "length",
           "note": "Data for a module of the client's own, which the message only carries."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.141",
@@ -469,7 +461,8 @@
           "size": "length",
           "note": "Data for a module of the client's own, which the message only carries."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "3.01.0.1",
@@ -495,7 +488,8 @@
           "size": "length",
           "note": "Data for a module of the client's own, which the message only carries."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "4.1.0.171",
@@ -521,7 +515,8 @@
           "size": "length",
           "note": "Data for a module of the client's own, which the message only carries."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     }
   ]
 }

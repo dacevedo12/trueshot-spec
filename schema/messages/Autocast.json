@@ -31,7 +31,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself. What -1 does is not recorded."
+          "note": "What -1 does is not recorded."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."
@@ -63,7 +63,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself. What -1 does is not recorded."
+          "note": "What -1 does is not recorded."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."
@@ -111,7 +111,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself. What -1 does is not recorded."
+          "note": "What -1 does is not recorded."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."
@@ -127,7 +127,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself. What -1 does is not recorded."
+          "note": "What -1 does is not recorded."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."
@@ -143,7 +143,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself. What -1 does is not recorded."
+          "note": "What -1 does is not recorded."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."
@@ -175,7 +175,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself. What -1 does is not recorded."
+          "note": "What -1 does is not recorded."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."
@@ -191,7 +191,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself. What -1 does is not recorded."
+          "note": "What -1 does is not recorded."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."
@@ -214,22 +214,6 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.128",
-      "channel": "events",
-      "command": 34,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "slot",
-          "type": "i8",
-          "note": "The slot cast by itself."
-        }
-      ],
-      "note": "It names one slot: there is no slot for a critical strike."
-    },
-    {
-      "from": "1.0.0.128",
       "until": "1.0.0.132",
       "channel": "events",
       "command": 34,
@@ -238,8 +222,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "i8",
-          "note": "The slot cast by itself."
+          "type": "i8"
         }
       ]
     },
@@ -275,7 +258,7 @@
     },
     {
       "from": "1.0.0.140",
-      "until": "1.0.0.144",
+      "until": "1.0.0.141",
       "channel": "events",
       "command": 34,
       "direction": "serverToClient",
@@ -294,7 +277,45 @@
       ]
     },
     {
+      "from": "1.0.0.141",
+      "until": "1.0.0.144",
+      "channel": "events",
+      "command": 34,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "i8",
+          "note": "The slot cast by itself, from 0 to 51."
+        },
+        {
+          "name": "criticalSlot",
+          "type": "i8"
+        }
+      ]
+    },
+    {
       "from": "1.0.0.144",
+      "until": "1.0.0.150",
+      "channel": "events",
+      "command": 31,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "i8",
+          "note": "The slot cast by itself, from 0 to 51."
+        },
+        {
+          "name": "criticalSlot",
+          "type": "i8"
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.150",
       "until": "1.0.0.151",
       "channel": "events",
       "command": 31,
@@ -323,13 +344,11 @@
       "fields": [
         {
           "name": "slot",
-          "type": "i8",
-          "note": "The slot cast by itself."
+          "type": "i8"
         },
         {
           "name": "criticalSlot",
-          "type": "i8",
-          "note": "The slot cast by itself on a critical strike, under the same terms."
+          "type": "i8"
         }
       ]
     },
@@ -364,12 +383,11 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself, from 0 to 59. A client ignores the whole message where either slot is outside 0 to 59."
+          "note": "The slot cast by itself, from 0 to 59."
         },
         {
           "name": "criticalSlot",
-          "type": "i8",
-          "note": "The slot cast by itself on a critical strike, under the same terms."
+          "type": "i8"
         }
       ]
     },
@@ -404,12 +422,11 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself, from 0 to 59. A client ignores the whole message where either slot is outside 0 to 59."
+          "note": "The slot cast by itself, from 0 to 59."
         },
         {
           "name": "criticalSlot",
-          "type": "i8",
-          "note": "The slot cast by itself on a critical strike, under the same terms."
+          "type": "i8"
         }
       ]
     },
@@ -443,13 +460,11 @@
       "fields": [
         {
           "name": "slot",
-          "type": "i8",
-          "note": "The slot cast by itself."
+          "type": "i8"
         },
         {
           "name": "criticalSlot",
-          "type": "i8",
-          "note": "The slot cast by itself on a critical strike, under the same terms."
+          "type": "i8"
         }
       ]
     },
@@ -483,8 +498,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "i8",
-          "note": "The slot cast by itself."
+          "type": "i8"
         },
         {
           "name": "criticalSlot",
@@ -523,8 +537,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "i8",
-          "note": "The slot cast by itself."
+          "type": "i8"
         },
         {
           "name": "criticalSlot",

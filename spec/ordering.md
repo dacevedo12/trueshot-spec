@@ -24,9 +24,84 @@ says. So:
   on one reliable channel, or sends the second once the transport has
   acknowledged the first.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 1.0.0.86–1.0.0.140**
+> **In 1.0.0.86**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client
+> does not hold is not simply lost. A client leaves that record's path unread,
+> so every later record in that group is read from the wrong place. The group's
+> `WaypointAck` is still sent.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A client leaves that record's path unread, so every later record in that group is read from the wrong place.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client
+> does not hold is not simply lost. A client leaves that record's path unread,
+> so every later record in that group is read from the wrong place. The group's
+> `WaypointAck` is still sent.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client
+> does not hold is not simply lost. A client leaves that record's path unread,
+> so every later record in that group is read from the wrong place. The group's
+> `WaypointAck` is still sent.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client
+> does not hold is not simply lost. A client leaves that record's path unread,
+> so every later record in that group is read from the wrong place. The group's
+> `WaypointAck` is still sent.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A client leaves that record's path unread, so every later record in that group is read from the wrong place.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client
+> does not hold is not simply lost. A client leaves that record's path unread,
+> so every later record in that group is read from the wrong place. The group's
+> `WaypointAck` is still sent.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client does not hold is not simply lost. A client leaves that record's path unread, so every later record in that group is read from the wrong place.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
 >
 > A `WaypointGroup` or `WaypointGroupAtSpeed` record naming a unit the client
 > does not hold is not simply lost. A client leaves that record's path unread,
@@ -40,9 +115,51 @@ batch skips a unit the client does not hold, and goes unanswered (see below),
 so a server sends a newly created unit's values again until a batch naming it
 is answered.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–1.0.0.60**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.141 -->
+
+> **In 1.0.0.86–1.0.0.140**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 3.6.0.388 up to 4.5.0.260 -->
+
+> **In 3.6–4.4**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A server can instead send `Replication` reliably on the events channel.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A server can instead send `Replication` reliably on the events channel.
 
@@ -84,9 +201,15 @@ for. Each family keeps its own numbers, and compares them in its own way.
 > A client compares a `PathWithSpeed`'s number with its unit's count but does
 > not advance the count to it.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.96 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 1.0.0.61–1.0.0.95**
+> **In 1.0.0.74**
+>
+> A client compares a `PathWithSpeed`'s number with its unit's count.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
 >
 > A client compares a `PathWithSpeed`'s number with its unit's count.
 
@@ -123,17 +246,89 @@ batch.
 A client sends the answers above when it plays a match, not while it plays back
 a stream.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.151 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.150**
+> **In 0.9.25.24–0.9.25.35**
 >
 > A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
 > `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
 > plays a match, not while it plays back a stream.
 
-<!-- holds from 1.0.0.151 up to 3.6.0.388 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 1.0.0.151–3.5**
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
+> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
+> plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
+> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
+> plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
+> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
+> plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
+> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
+> plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
+> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
+> plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
+> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
+> plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
+> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
+> plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
+> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
+> plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
+> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
+> plays a match, not while it plays back a stream.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
 >
 > A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
 > `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
@@ -190,9 +385,30 @@ a stream.
 > second apart, until a server answers it with `CameraAck`, carrying its number.
 > After a `CameraAck` carrying 255 it never takes one carrying 0.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 1.0.0.25–1.0.0.96**
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client sends a view report again, twice the round trip time plus 1/30 of a
+> second apart, until a server answers it with `CameraAck`, carrying its number.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client sends a view report again, twice the round trip time plus 1/30 of a
+> second apart, until a server answers it with `CameraAck`, carrying its number.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client sends a view report again, twice the round trip time plus 1/30 of a
+> second apart, until a server answers it with `CameraAck`, carrying its number.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > A client sends a view report again, twice the round trip time plus 1/30 of a
 > second apart, until a server answers it with `CameraAck`, carrying its number.
@@ -214,9 +430,16 @@ a stream.
 > A client sends a view report again, twice the round trip time plus 1/30 of a
 > second apart, until a server answers it with `CameraAck`, carrying its number.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 1.0.0.132–1.0.0.140**
+> **In 1.0.0.132**
+>
+> A client sends a view report again, twice the round trip time plus 1/30 of a
+> second apart, until a server answers it with `CameraAck`, carrying its number.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
 >
 > A client sends a view report again, twice the round trip time plus 1/30 of a
 > second apart, until a server answers it with `CameraAck`, carrying its number.
@@ -228,9 +451,19 @@ a stream.
 > A client sends a view report again, twice the round trip time plus 1/30 of a
 > second apart, until a server answers it with `CameraAck`, carrying its number.
 
-<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
-> **In 3.03–3.6**
+> **In 3.03**
+>
+> A client sends a view report again, twice the round trip time plus 1/30 of a
+> second apart, until a server answers it with `CameraAck`, carrying its number.
+> After a `CameraAck` carrying 255 it never takes one carrying 0, and sends its
+> report numbered 0 again until its view moves on and a later report is
+> answered.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
 >
 > A client sends a view report again, twice the round trip time plus 1/30 of a
 > second apart, until a server answers it with `CameraAck`, carrying its number.

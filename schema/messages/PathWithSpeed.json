@@ -114,7 +114,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -229,10 +229,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it and whatever its sync id. It applies it only where the sync id is not older than the last the unit took."
+      ]
     },
     {
       "from": "1.0.0.63",
@@ -287,10 +286,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it and whatever its sync id. It applies it only where the sync id is not older than the last the unit took."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -403,10 +401,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it and whatever its sync id, with WaypointAck. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
+      ]
     },
     {
       "from": "1.0.0.82",
@@ -461,14 +458,13 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it and whatever its sync id, with WaypointAck. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
+      ]
     },
     {
       "from": "1.0.0.86",
-      "until": "1.0.0.96",
+      "until": "1.0.0.87",
       "channel": "events",
       "command": 88,
       "direction": "serverToClient",
@@ -523,6 +519,63 @@
         }
       ],
       "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 88,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "The speed to move at, in world units a second."
+        },
+        {
+          "name": "gravity",
+          "type": "f32",
+          "note": "The arc's gravity, for a leap, in units of 150 world units a second squared. Zero or less moves the unit flat."
+        },
+        {
+          "name": "arcX",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "arcZ",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "points",
+          "type": "array",
+          "count": "remaining",
+          "items": {
+            "name": "pointsEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "x",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              },
+              {
+                "name": "z",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              }
+            ]
+          },
+          "note": "The path's points, to the end of the message."
+        }
+      ]
     },
     {
       "from": "1.0.0.96",
@@ -635,10 +688,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -693,10 +745,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -751,10 +802,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
+      ]
     },
     {
       "from": "1.0.0.108",
@@ -824,10 +874,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
+      ]
     },
     {
       "from": "1.0.0.109",
@@ -897,10 +946,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -1078,10 +1126,10 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
+      "note": "A unit can follow another unit."
     },
     {
       "from": "1.0.0.117",
@@ -1171,10 +1219,10 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
+      "note": "A unit can follow another unit."
     },
     {
       "from": "1.0.0.119",
@@ -1264,13 +1312,106 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
+      "note": "A unit can follow another unit."
     },
     {
       "from": "1.0.0.124",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 136,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "The speed to move at, in world units a second."
+        },
+        {
+          "name": "gravity",
+          "type": "f32",
+          "note": "The arc's gravity, for a leap, in units of 150 world units a second squared. Zero or less moves the unit flat."
+        },
+        {
+          "name": "arcX",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "arcZ",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "facing",
+          "type": "i8",
+          "note": "Which way the unit faces as it moves.",
+          "values": {
+            "0": {
+              "name": "along",
+              "note": "The way it moves."
+            },
+            "1": {
+              "name": "keep",
+              "note": "The way it faced."
+            }
+          }
+        },
+        {
+          "name": "follow",
+          "type": "u32",
+          "note": "A unit to follow, or zero for none."
+        },
+        {
+          "name": "followDistance",
+          "type": "f32",
+          "note": "How near to keep to it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "backOff",
+          "type": "f32",
+          "note": "How far to fall back from it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "travelTime",
+          "type": "f32",
+          "note": "How long the move takes, in seconds. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "points",
+          "type": "array",
+          "count": "remaining",
+          "items": {
+            "name": "pointsEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "x",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              },
+              {
+                "name": "z",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              }
+            ]
+          },
+          "note": "The path's points, to the end of the message."
+        }
+      ],
+      "note": "A unit can follow another unit."
+    },
+    {
+      "from": "1.0.0.126",
       "until": "1.0.0.127",
       "channel": "events",
       "command": 136,
@@ -1450,10 +1591,10 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
+          "note": "The path's points, to the end of the message."
         }
       ],
-      "note": "A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
+      "note": "A unit can follow another unit."
     },
     {
       "from": "1.0.0.132",
@@ -1829,7 +1970,7 @@
     },
     {
       "from": "1.0.0.150",
-      "until": "1.0.0.152",
+      "until": "1.0.0.151",
       "channel": "events",
       "command": 129,
       "direction": "serverToClient",
@@ -1921,10 +2062,289 @@
       "note": "A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
     },
     {
+      "from": "1.0.0.151",
+      "until": "1.0.0.152",
+      "channel": "events",
+      "command": 129,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "The speed to move at, in world units a second."
+        },
+        {
+          "name": "gravity",
+          "type": "f32",
+          "note": "The arc's gravity, for a leap, in units of 150 world units a second squared. Zero or less moves the unit flat."
+        },
+        {
+          "name": "arcX",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "arcZ",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "facing",
+          "type": "i8",
+          "note": "Which way the unit faces as it moves.",
+          "values": {
+            "0": {
+              "name": "along",
+              "note": "The way it moves."
+            },
+            "1": {
+              "name": "keep",
+              "note": "The way it faced."
+            }
+          }
+        },
+        {
+          "name": "follow",
+          "type": "u32",
+          "note": "A unit to follow, or zero for none."
+        },
+        {
+          "name": "followDistance",
+          "type": "f32",
+          "note": "How near to keep to it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "backOff",
+          "type": "f32",
+          "note": "How far to fall back from it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "travelTime",
+          "type": "f32",
+          "note": "How long the move takes, in seconds. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "points",
+          "type": "array",
+          "count": "remaining",
+          "items": {
+            "name": "pointsEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "x",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              },
+              {
+                "name": "z",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              }
+            ]
+          },
+          "note": "The path's points, to the end of the message."
+        }
+      ],
+      "note": "A unit can follow another unit."
+    },
+    {
       "from": "1.0.0.152",
       "until": "3.01.0.1",
       "channel": "events",
       "command": 129,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "The speed to move at, in world units a second."
+        },
+        {
+          "name": "gravity",
+          "type": "f32",
+          "note": "The arc's gravity, for a leap, in units of 150 world units a second squared. Zero or less moves the unit flat."
+        },
+        {
+          "name": "arcX",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "arcZ",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "facing",
+          "type": "u8",
+          "note": "Which way the unit faces as it moves.",
+          "values": {
+            "0": {
+              "name": "along",
+              "note": "The way it moves."
+            },
+            "1": {
+              "name": "keep",
+              "note": "The way it faced."
+            }
+          }
+        },
+        {
+          "name": "follow",
+          "type": "u32",
+          "note": "A unit to follow, or zero for none."
+        },
+        {
+          "name": "followDistance",
+          "type": "f32",
+          "note": "How near to keep to it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "backOff",
+          "type": "f32",
+          "note": "How far to fall back from it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "travelTime",
+          "type": "f32",
+          "note": "How long the move takes, in seconds. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "points",
+          "type": "array",
+          "count": "remaining",
+          "items": {
+            "name": "pointsEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "x",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              },
+              {
+                "name": "z",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              }
+            ]
+          },
+          "note": "The path's points, to the end of the message."
+        }
+      ],
+      "note": "A unit can follow another unit."
+    },
+    {
+      "from": "3.01.0.1",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 131,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "The speed to move at, in world units a second."
+        },
+        {
+          "name": "gravity",
+          "type": "f32",
+          "note": "The arc's gravity, for a leap, in units of 150 world units a second squared. Zero or less moves the unit flat."
+        },
+        {
+          "name": "arcX",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "arcZ",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "facing",
+          "type": "u8",
+          "note": "Which way the unit faces as it moves.",
+          "values": {
+            "0": {
+              "name": "along",
+              "note": "The way it moves."
+            },
+            "1": {
+              "name": "keep",
+              "note": "The way it faced."
+            }
+          }
+        },
+        {
+          "name": "follow",
+          "type": "u32",
+          "note": "A unit to follow, or zero for none."
+        },
+        {
+          "name": "followDistance",
+          "type": "f32",
+          "note": "How near to keep to it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "backOff",
+          "type": "f32",
+          "note": "How far to fall back from it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "travelTime",
+          "type": "f32",
+          "note": "How long the move takes, in seconds. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "points",
+          "type": "array",
+          "count": "remaining",
+          "items": {
+            "name": "pointsEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "x",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              },
+              {
+                "name": "z",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              }
+            ]
+          },
+          "note": "The path's points, to the end of the message."
+        }
+      ],
+      "note": "A unit can follow another unit."
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.04.0.78",
+      "channel": "events",
+      "command": 131,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [
@@ -2014,7 +2434,100 @@
       "note": "A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
     },
     {
-      "from": "3.01.0.1",
+      "from": "3.04.0.78",
+      "until": "3.6.0.388",
+      "channel": "events",
+      "command": 131,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "The speed to move at, in world units a second."
+        },
+        {
+          "name": "gravity",
+          "type": "f32",
+          "note": "The arc's gravity, for a leap, in units of 150 world units a second squared. Zero or less moves the unit flat."
+        },
+        {
+          "name": "arcX",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "arcZ",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "facing",
+          "type": "u8",
+          "note": "Which way the unit faces as it moves.",
+          "values": {
+            "0": {
+              "name": "along",
+              "note": "The way it moves."
+            },
+            "1": {
+              "name": "keep",
+              "note": "The way it faced."
+            }
+          }
+        },
+        {
+          "name": "follow",
+          "type": "u32",
+          "note": "A unit to follow, or zero for none."
+        },
+        {
+          "name": "followDistance",
+          "type": "f32",
+          "note": "How near to keep to it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "backOff",
+          "type": "f32",
+          "note": "How far to fall back from it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "travelTime",
+          "type": "f32",
+          "note": "How long the move takes, in seconds. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "points",
+          "type": "array",
+          "count": "remaining",
+          "items": {
+            "name": "pointsEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "x",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              },
+              {
+                "name": "z",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              }
+            ]
+          },
+          "note": "The path's points, to the end of the message."
+        }
+      ],
+      "note": "A unit can follow another unit."
+    },
+    {
+      "from": "3.6.0.388",
       "until": "3.7.0.328",
       "channel": "events",
       "command": 131,
@@ -2194,13 +2707,199 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
+          "note": "The path's points, to the end of the message."
         }
       ],
       "note": "A unit can follow another unit."
     },
     {
       "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 131,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "The speed to move at, in world units a second."
+        },
+        {
+          "name": "gravity",
+          "type": "f32",
+          "note": "The arc's gravity, for a leap, in units of 150 world units a second squared. Zero or less moves the unit flat."
+        },
+        {
+          "name": "arcX",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "arcZ",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "facing",
+          "type": "u8",
+          "note": "Which way the unit faces as it moves.",
+          "values": {
+            "0": {
+              "name": "along",
+              "note": "The way it moves."
+            },
+            "1": {
+              "name": "keep",
+              "note": "The way it faced."
+            }
+          }
+        },
+        {
+          "name": "follow",
+          "type": "u32",
+          "note": "A unit to follow, or zero for none."
+        },
+        {
+          "name": "followDistance",
+          "type": "f32",
+          "note": "How near to keep to it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "backOff",
+          "type": "f32",
+          "note": "How far to fall back from it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "travelTime",
+          "type": "f32",
+          "note": "How long the move takes, in seconds. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "points",
+          "type": "array",
+          "count": "remaining",
+          "items": {
+            "name": "pointsEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "x",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              },
+              {
+                "name": "z",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              }
+            ]
+          },
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
+        }
+      ],
+      "note": "A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 131,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "The speed to move at, in world units a second."
+        },
+        {
+          "name": "gravity",
+          "type": "f32",
+          "note": "The arc's gravity, for a leap, in units of 150 world units a second squared. Zero or less moves the unit flat."
+        },
+        {
+          "name": "arcX",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "arcZ",
+          "type": "f32",
+          "note": "Where the arc begins, in world units."
+        },
+        {
+          "name": "facing",
+          "type": "u8",
+          "note": "Which way the unit faces as it moves.",
+          "values": {
+            "0": {
+              "name": "along",
+              "note": "The way it moves."
+            },
+            "1": {
+              "name": "keep",
+              "note": "The way it faced."
+            }
+          }
+        },
+        {
+          "name": "follow",
+          "type": "u32",
+          "note": "A unit to follow, or zero for none."
+        },
+        {
+          "name": "followDistance",
+          "type": "f32",
+          "note": "How near to keep to it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "backOff",
+          "type": "f32",
+          "note": "How far to fall back from it, in world units. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "travelTime",
+          "type": "f32",
+          "note": "How long the move takes, in seconds. It takes effect only where follow is not zero."
+        },
+        {
+          "name": "points",
+          "type": "array",
+          "count": "remaining",
+          "items": {
+            "name": "pointsEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "x",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              },
+              {
+                "name": "z",
+                "type": "f32",
+                "note": "A point on the path, in world units."
+              }
+            ]
+          },
+          "note": "The path's points, to the end of the message."
+        }
+      ],
+      "note": "A unit can follow another unit."
+    },
+    {
+      "from": "3.13.0.399",
       "until": "4.1.0.171",
       "channel": "events",
       "command": 131,
@@ -2473,7 +3172,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
+          "note": "The path's points, to the end of the message."
         }
       ],
       "note": "A unit can follow another unit."
@@ -2566,7 +3265,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
+          "note": "The path's points, to the end of the message."
         }
       ],
       "note": "A unit can follow another unit."
@@ -2659,7 +3358,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
+          "note": "The path's points, to the end of the message."
         }
       ],
       "note": "A unit can follow another unit."
@@ -2845,7 +3544,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
+          "note": "The path's points, to the end of the message."
         }
       ],
       "note": "A unit can follow another unit."

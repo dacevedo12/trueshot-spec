@@ -34,8 +34,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
+          "type": "u8"
         },
         {
           "name": "left",
@@ -94,8 +93,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
+          "type": "u8"
         },
         {
           "name": "left",
@@ -114,8 +112,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
+          "type": "u8"
         },
         {
           "name": "left",
@@ -134,8 +131,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
+          "type": "u8"
         },
         {
           "name": "left",
@@ -146,7 +142,7 @@
     },
     {
       "from": "1.0.0.110",
-      "until": "1.0.0.126",
+      "until": "1.0.0.111",
       "channel": "events",
       "command": 11,
       "direction": "serverToClient",
@@ -156,6 +152,26 @@
           "name": "slot",
           "type": "u8",
           "note": "Which slot, 0 to 37. A client drops the message from 38 up."
+        },
+        {
+          "name": "left",
+          "type": "u8",
+          "note": "How many are left in the slot; zero empties it, item and charges cleared."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.111",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 11,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "left",
@@ -196,7 +212,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. A client drops the message from 38 up."
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "left",
@@ -207,7 +223,7 @@
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.140",
+      "until": "1.0.0.133",
       "channel": "events",
       "command": 11,
       "direction": "serverToClient",
@@ -226,8 +242,28 @@
       ]
     },
     {
+      "from": "1.0.0.133",
+      "until": "1.0.0.140",
+      "channel": "events",
+      "command": 11,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot, 0 to 37."
+        },
+        {
+          "name": "left",
+          "type": "u8",
+          "note": "How many are left in the slot; zero empties it, item and charges cleared."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.140",
-      "until": "3.9.0.491",
+      "until": "3.7.0.328",
       "channel": "events",
       "command": 11,
       "direction": "serverToClient",
@@ -242,6 +278,26 @@
           "name": "left",
           "type": "u8",
           "note": "How many are left in the slot; zero empties it, item and charges cleared. Whether a client cancels any spell or action its player had picked is not recorded."
+        }
+      ]
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.9.0.491",
+      "channel": "events",
+      "command": 11,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot, 0 to 37."
+        },
+        {
+          "name": "left",
+          "type": "u8",
+          "note": "How many are left in the slot; zero empties it, item and charges cleared."
         }
       ]
     },
@@ -261,12 +317,11 @@
             {
               "name": "slot",
               "width": 7,
-              "note": "Which slot. A client changes nothing from 38 up."
+              "note": "Which slot."
             },
             {
               "name": "notify",
-              "width": 1,
-              "note": "Set to have a client tell its screens the inventory changed; clear still updates the slot, quietly."
+              "width": 1
             }
           ]
         },
@@ -325,12 +380,11 @@
             {
               "name": "slot",
               "width": 7,
-              "note": "Which slot. A client changes nothing from 38 up."
+              "note": "Which slot."
             },
             {
               "name": "notify",
-              "width": 1,
-              "note": "Set to have a client tell its screens the inventory changed; clear still updates the slot, quietly."
+              "width": 1
             }
           ]
         },
@@ -501,6 +555,42 @@
     },
     {
       "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 11,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot."
+        },
+        {
+          "name": "left",
+          "type": "u8"
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "tellTheClient",
+              "width": 1,
+              "note": "Set where the client is to show the change."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 11,

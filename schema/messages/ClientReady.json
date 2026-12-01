@@ -22,7 +22,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "What a client sends once it has loaded and is ready to play. The message is the header alone."
+      "note": "What a client sends once it has loaded and is ready to play."
     },
     {
       "from": "1.0.0.110",
@@ -90,12 +90,11 @@
       "command": 86,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as SpawnEnd arrives.",
       "fields": [
         {
           "name": "maskedStatus",
           "type": "u32",
-          "note": "A status, masked. Taken by exclusive or with mask and with the client's own champion id, it gives 262917615 where the client found certain programs running beside it, and otherwise a random value other than that. While watching a match, a client leaves this and mask unset, so they carry no meaning."
+          "note": "A status, masked. Taken by exclusive or with mask and with the client's own champion id, it gives 262917615 where the client found certain programs running beside it, and otherwise a random value other than that."
         },
         {
           "name": "mask",
@@ -115,15 +114,14 @@
         {
           "name": "maskedStatus",
           "type": "u32",
-          "note": "A status, masked. Taken by exclusive or with mask and with the client's own champion id, it gives 262917615 where the client found certain programs running beside it, and otherwise a random value other than that. While watching a match, a client leaves this and mask unset, so they carry no meaning."
+          "note": "A status, masked. Taken by exclusive or with mask and with the client's own champion id, it gives 262917615 where the client found certain programs running beside it, and otherwise a random value other than that."
         },
         {
           "name": "mask",
           "type": "u32",
           "note": "A random value the client picks to mask the one above."
         }
-      ],
-      "note": "A client sends it as SpawnEnd arrives."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -220,13 +218,11 @@
         },
         {
           "name": "loadingTips",
-          "type": "u8",
-          "note": "As VersionSync gave it."
+          "type": "u8"
         },
         {
           "name": "playingTips",
-          "type": "u8",
-          "note": "As VersionSync gave it."
+          "type": "u8"
         }
       ],
       "note": "What a client sends once it has loaded and is ready to play."
@@ -314,8 +310,7 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "type": "u32"
         },
         {
           "name": "mask",
@@ -349,8 +344,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -364,13 +358,11 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -387,8 +379,7 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "type": "u32"
         },
         {
           "name": "mask",
@@ -422,8 +413,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -437,13 +427,11 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -533,8 +521,7 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "type": "u32"
         },
         {
           "name": "mask",
@@ -568,8 +555,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -583,13 +569,11 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -679,8 +663,7 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "type": "u32"
         },
         {
           "name": "mask",
@@ -714,8 +697,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -729,18 +711,16 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play."
     },
     {
       "from": "3.10.0.237",
@@ -825,8 +805,7 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "type": "u32"
         },
         {
           "name": "mask",
@@ -860,8 +839,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -875,18 +853,16 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes."
     },
     {
       "from": "3.13.0.399",
@@ -971,8 +947,7 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "type": "u32"
         },
         {
           "name": "mask",
@@ -1006,8 +981,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -1021,18 +995,16 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play."
     },
     {
       "from": "4.4.0.1858",
@@ -1142,8 +1114,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -1157,18 +1128,16 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is."
     },
     {
       "from": "4.11.0.386",
@@ -1205,8 +1174,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -1220,21 +1188,93 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is."
     },
     {
       "from": "4.13.0.265",
+      "until": "4.17.0.233",
+      "channel": "requests",
+      "command": 82,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "moduleOne",
+          "type": "u32"
+        },
+        {
+          "name": "tipChosen",
+          "type": "u8",
+          "note": "Which tip the client is set to show."
+        },
+        {
+          "name": "tipColour",
+          "type": "u8",
+          "note": "How it is coloured."
+        },
+        {
+          "name": "tipDuration",
+          "type": "u8",
+          "note": "How long it stays, as an entry among the display times in the client's own settings rather than a length of time."
+        },
+        {
+          "name": "settings",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "tips",
+              "width": 1,
+              "note": "Set while tips are wanted at all."
+            },
+            {
+              "name": "reporting",
+              "width": 1
+            },
+            {
+              "name": "loadingTips",
+              "width": 1,
+              "note": "Set while tips are wanted while loading."
+            },
+            {
+              "name": "playingTips",
+              "width": 1,
+              "note": "Set while tips are wanted during play."
+            },
+            {
+              "name": "debug",
+              "width": 1
+            },
+            {
+              "name": "unused",
+              "width": 3
+            }
+          ]
+        },
+        {
+          "name": "moduleTwo",
+          "type": "u32",
+          "note": "The second of the three."
+        },
+        {
+          "name": "moduleThree",
+          "type": "u32",
+          "note": "The third."
+        }
+      ],
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is."
+    },
+    {
+      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "requests",
       "command": 82,
@@ -1322,8 +1362,7 @@
       "fields": [
         {
           "name": "moduleOne",
-          "type": "u32",
-          "note": "One of three values a client reports about software it has detected alongside itself."
+          "type": "u32"
         },
         {
           "name": "tipChosen",
@@ -1337,8 +1376,7 @@
         },
         {
           "name": "tipDuration",
-          "type": "u8",
-          "note": "How long it stays."
+          "type": "u8"
         },
         {
           "name": "settings",
@@ -1352,8 +1390,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -1367,8 +1404,7 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",

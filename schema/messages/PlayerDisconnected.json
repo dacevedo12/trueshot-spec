@@ -17,8 +17,7 @@
           "type": "u32",
           "note": "The player's client id. A client takes the name and side the notice shows from that client id's player, not from a champion it holds."
         }
-      ],
-      "note": "A client shows a chat notice naming the player that client id belongs to, whenever its interface exists: in a neutral colour where it has no champion of its own, and otherwise coloured for whether that player is on its own side."
+      ]
     },
     {
       "from": "0.9.25.24",
@@ -46,11 +45,9 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "The player's client id."
+          "type": "u32"
         }
-      ],
-      "note": "A client shows a chat notice naming the player that client id belongs to, whenever its interface exists: in a neutral colour where it has no champion of its own, and otherwise coloured for whether that player is on its own side."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -80,8 +77,7 @@
           "name": "clientId",
           "type": "u32"
         }
-      ],
-      "note": "A client shows a chat notice naming the player, whenever its interface exists: in a neutral colour where it has no champion of its own, and otherwise coloured for whether that player is on its own side."
+      ]
     },
     {
       "from": "1.0.0.63",
@@ -95,8 +91,7 @@
           "name": "champion",
           "type": "u32"
         }
-      ],
-      "note": "Where it has its interface, a client shows a chat notice naming the player in the ally or the enemy colour, as against its own champion's side, or a plain colour where it has none."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -126,8 +121,7 @@
           "name": "champion",
           "type": "u32"
         }
-      ],
-      "note": "Where it has its interface, a client shows a chat notice naming the player in the ally or the enemy colour, as against its own champion's side, or a plain colour where it has none."
+      ]
     },
     {
       "from": "1.0.0.82",
@@ -141,8 +135,7 @@
           "name": "clientId",
           "type": "u32"
         }
-      ],
-      "note": "A client shows a chat notice naming the player, whenever its interface exists: in a neutral colour where it has no champion of its own, and otherwise coloured for whether that player is on its own side."
+      ]
     },
     {
       "from": "1.0.0.86",
@@ -170,11 +163,9 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32",
-          "note": "The player's client id."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player: in an ally's or an enemy's colour as against its own champion, or a colour of its own where it has none."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -186,11 +177,9 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32",
-          "note": "The player's client id."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player: in an ally's or an enemy's colour as against its own champion, or a colour of its own where it has none."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -202,11 +191,9 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32",
-          "note": "The player's client id."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player: in an ally's or an enemy's colour as against its own champion, or a colour of its own where it has none."
+      ]
     },
     {
       "from": "1.0.0.109",
@@ -218,11 +205,9 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32",
-          "note": "The player's client id."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player: in an ally's or an enemy's colour as against its own champion, or a colour of its own where it has none."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -250,11 +235,9 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32",
-          "note": "The player's client id, which names the player in the notice."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -266,11 +249,9 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32",
-          "note": "The player's client id, which names the player in the notice."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -282,11 +263,9 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32",
-          "note": "The player's client id, which names the player in the notice."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -298,11 +277,9 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32",
-          "note": "The player's client id, which names the player in the notice."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player."
+      ]
     },
     {
       "from": "1.0.0.125",
@@ -314,11 +291,9 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32",
-          "note": "The player's client id, which names the player in the notice."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -346,11 +321,9 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "The player's client id, which names the player in the notice."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player."
+      ]
     },
     {
       "from": "1.0.0.128",
@@ -362,11 +335,9 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32",
-          "note": "The player's client id, which names the player in the notice."
+          "type": "u32"
         }
-      ],
-      "note": "Wherever its interface exists, a client shows a chat notice naming the player."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -555,7 +526,7 @@
     },
     {
       "from": "1.0.0.140",
-      "until": "1.0.0.144",
+      "until": "1.0.0.141",
       "channel": "events",
       "command": 162,
       "direction": "serverToClient",
@@ -588,6 +559,39 @@
       "note": "A client shows a chat notice naming the player in their side's colour, and nothing where player names no champion it knows, names its own champion, or the match is not under way."
     },
     {
+      "from": "1.0.0.141",
+      "until": "1.0.0.144",
+      "channel": "events",
+      "command": 162,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.144",
       "until": "1.0.0.150",
       "channel": "events",
@@ -608,7 +612,7 @@
             {
               "name": "toEnemies",
               "width": 1,
-              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side. A client with no champion of its own shows it only where this is clear."
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side."
             },
             {
               "name": "unused",
@@ -618,8 +622,7 @@
           ],
           "note": "Who is told."
         }
-      ],
-      "note": "A client shows a chat notice naming the player in their side's colour, and nothing where player names no champion it knows, names its own champion, or the match is not under way."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -657,6 +660,207 @@
     },
     {
       "from": "3.01.0.1",
+      "until": "3.04.0.78",
+      "channel": "events",
+      "command": 152,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side. A client with no champion of its own shows it only where this is clear."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ],
+      "note": "A client shows a chat notice naming the player in their side's colour, and nothing where player names no champion it knows, names its own champion, or the match is not under way."
+    },
+    {
+      "from": "3.04.0.78",
+      "until": "3.6.0.388",
+      "channel": "events",
+      "command": 152,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ]
+    },
+    {
+      "from": "3.6.0.388",
+      "until": "3.7.0.328",
+      "channel": "events",
+      "command": 152,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side. A client with no champion of its own shows it only where this is clear."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ],
+      "note": "A client shows a chat notice naming the player in their side's colour, and nothing where player names no champion it knows, names its own champion, or the match is not under way."
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 152,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 152,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side. A client with no champion of its own shows it only where this is clear."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ],
+      "note": "A client shows a chat notice naming the player in their side's colour, and nothing where player names no champion it knows, names its own champion, or the match is not under way."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 152,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
       "until": "4.1.0.171",
       "channel": "events",
       "command": 152,
@@ -691,7 +895,7 @@
     },
     {
       "from": "4.1.0.171",
-      "until": "4.11.0.386",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 151,
       "direction": "serverToClient",
@@ -724,7 +928,140 @@
       "note": "A client shows a chat notice naming the player in their side's colour, and nothing where player names no champion it knows, names its own champion, or the match is not under way."
     },
     {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 151,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ]
+    },
+    {
       "from": "4.11.0.386",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 152,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ]
+    },
+    {
+      "from": "4.17.0.233",
+      "until": "4.18.0.271",
+      "channel": "events",
+      "command": 152,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side. A client with no champion of its own shows it only where this is clear."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ],
+      "note": "A client shows a chat notice naming the player in their side's colour, and nothing where player names no champion it knows, names its own champion, or the match is not under way."
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 152,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The player's champion."
+        },
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "toEnemies",
+              "width": 1,
+              "note": "Set to show the notice only to the other side; clear to show it only to the player's own side."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Who is told."
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 152,

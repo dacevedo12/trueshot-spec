@@ -33,8 +33,7 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "0.9.25.24",
@@ -65,8 +64,7 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -129,11 +127,25 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 102,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "entry",
+          "type": "u32",
+          "note": "The look, by the name AppearancePushed gave it."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 102,
@@ -161,8 +173,7 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -177,8 +188,7 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -193,8 +203,7 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "1.0.0.109",
@@ -209,8 +218,7 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -241,8 +249,7 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -257,8 +264,7 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -273,8 +279,7 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -289,8 +294,7 @@
           "type": "u32",
           "note": "The look, by the name AppearancePushed gave it."
         }
-      ],
-      "note": "A client also takes away every look laid over the unit on this command, so the unit is left with no look laid over it."
+      ]
     },
     {
       "from": "1.0.0.126",

@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "ParticleSource",
   "system": "effects",
-  "note": "What a server sends to drive a value of the lasting particle effects on a unit from something that changes. A client ignores it where the id names no unit it knows. The header carries zero.",
+  "note": "What a server sends to drive a value of the lasting particle effects on a unit from something that changes. The header carries zero.",
   "revisions": [
     {
       "from": "1.0.0.124",
@@ -122,7 +122,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     },
     {
       "from": "1.0.0.132",
@@ -162,7 +163,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     },
     {
       "from": "1.0.0.135",
@@ -202,7 +204,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     },
     {
       "from": "1.0.0.136",
@@ -242,7 +245,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     },
     {
       "from": "1.0.0.138",
@@ -282,7 +286,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     },
     {
       "from": "1.0.0.139",
@@ -322,7 +327,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     },
     {
       "from": "1.0.0.141",
@@ -446,7 +452,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     },
     {
       "from": "3.01.0.1",
@@ -490,7 +497,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     },
     {
       "from": "4.1.0.171",
@@ -534,7 +542,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     },
     {
       "from": "4.11.0.386",
@@ -578,10 +587,54 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     },
     {
       "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 210,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit: a champion, minion, turret or other unit."
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the effects' inputs to drive."
+        },
+        {
+          "name": "point",
+          "type": "u8"
+        },
+        {
+          "name": "source",
+          "type": "u32",
+          "note": "What drives it. Any other value drives it from nothing.",
+          "values": {
+            "1": {
+              "name": "capturePoint",
+              "note": "How far the point is taken (CapturePointChanged)."
+            },
+            "2": {
+              "name": "resource",
+              "note": "The unit's resource bar."
+            },
+            "3": {
+              "name": "resourceSmoothed",
+              "note": "The unit's resource bar, smoothed over time."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 210,
@@ -622,7 +675,8 @@
             }
           }
         }
-      ]
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
     }
   ]
 }

@@ -61,8 +61,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot."
+              "width": 7
             },
             {
               "name": "summonerSpell",
@@ -124,8 +123,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot."
+              "width": 7
             },
             {
               "name": "summonerSpell",
@@ -220,8 +218,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot."
+              "width": 7
             },
             {
               "name": "summonerSpell",
@@ -285,8 +282,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot."
+              "width": 7
             },
             {
               "name": "summonerSpell",
@@ -349,7 +345,7 @@
             {
               "name": "slot",
               "width": 7,
-              "note": "Which slot. For a slot outside the unit's range a client sends 0."
+              "note": "Which slot."
             },
             {
               "name": "summonerSpell",
@@ -416,8 +412,7 @@
             },
             {
               "name": "summonerSpell",
-              "width": 1,
-              "note": "Set where the slot belongs to the second spell book."
+              "width": 1
             }
           ]
         },
@@ -721,8 +716,7 @@
           "bits": [
             {
               "name": "unset",
-              "width": 1,
-              "note": "Always clear."
+              "width": 1
             },
             {
               "name": "unused",
@@ -769,8 +763,7 @@
           "bits": [
             {
               "name": "unset",
-              "width": 1,
-              "note": "Always clear."
+              "width": 1
             },
             {
               "name": "unused",

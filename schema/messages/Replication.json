@@ -2,11 +2,11 @@
   "$schema": "../meta/message.json",
   "message": "Replication",
   "system": "replication",
-  "note": "What a server sends to say what has changed about units a client can see. It is the most frequent thing a server sends. The header names no object: a server writes zero.",
+  "note": "What a server sends to say what has changed about units a client can see. The header names no object: a server writes zero.",
   "revisions": [
     {
       "from": "0.9.22.14",
-      "until": "0.9.25.36",
+      "until": "0.9.25.24",
       "channel": "transient",
       "command": 129,
       "direction": "serverToClient",
@@ -35,7 +35,69 @@
       ]
     },
     {
+      "from": "0.9.25.24",
+      "until": "0.9.25.36",
+      "channel": "transient",
+      "command": 129,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this batch of changes. spec/ordering.md says which batches a client takes values from."
+        },
+        {
+          "name": "unitCount",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "units",
+          "type": "array",
+          "count": "unitCount",
+          "items": {
+            "name": "unit",
+            "type": "struct",
+            "struct": "Replication"
+          }
+        }
+      ],
+      "note": "It is the most frequent thing a server sends."
+    },
+    {
       "from": "0.9.25.36",
+      "until": "1.0.0.61",
+      "channel": "transient",
+      "command": 128,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this batch of changes. spec/ordering.md says which batches a client takes values from."
+        },
+        {
+          "name": "unitCount",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "units",
+          "type": "array",
+          "count": "unitCount",
+          "items": {
+            "name": "unit",
+            "type": "struct",
+            "struct": "Replication"
+          }
+        }
+      ],
+      "note": "It is the most frequent thing a server sends."
+    },
+    {
+      "from": "1.0.0.61",
       "until": "1.0.0.63",
       "channel": "transient",
       "command": 128,
@@ -96,6 +158,37 @@
     },
     {
       "from": "1.0.0.74",
+      "until": "1.0.0.75",
+      "channel": "transient",
+      "command": 132,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this batch of changes. spec/ordering.md says which batches a client takes values from."
+        },
+        {
+          "name": "unitCount",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "units",
+          "type": "array",
+          "count": "unitCount",
+          "items": {
+            "name": "unit",
+            "type": "struct",
+            "struct": "Replication"
+          }
+        }
+      ],
+      "note": "It is the most frequent thing a server sends."
+    },
+    {
+      "from": "1.0.0.75",
       "until": "1.0.0.82",
       "channel": "transient",
       "command": 132,
@@ -126,7 +219,7 @@
     },
     {
       "from": "1.0.0.82",
-      "until": "1.0.0.97",
+      "until": "1.0.0.86",
       "channel": "transient",
       "command": 136,
       "direction": "serverToClient",
@@ -153,6 +246,37 @@
           }
         }
       ]
+    },
+    {
+      "from": "1.0.0.86",
+      "until": "1.0.0.97",
+      "channel": "transient",
+      "command": 136,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this batch of changes. spec/ordering.md says which batches a client takes values from."
+        },
+        {
+          "name": "unitCount",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "units",
+          "type": "array",
+          "count": "unitCount",
+          "items": {
+            "name": "unit",
+            "type": "struct",
+            "struct": "Replication"
+          }
+        }
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.97",
@@ -182,7 +306,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.98",
@@ -212,7 +337,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.103",
@@ -242,7 +368,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.107",
@@ -272,7 +399,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.109",
@@ -302,7 +430,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.110",
@@ -332,7 +461,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.111",
@@ -362,7 +492,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.117",
@@ -392,7 +523,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.119",
@@ -422,7 +554,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.124",
@@ -452,7 +585,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.125",
@@ -482,7 +616,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.126",
@@ -512,7 +647,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.132",
@@ -542,7 +678,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.135",
@@ -572,7 +709,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.136",
@@ -602,7 +740,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.138",
@@ -632,7 +771,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.139",
@@ -662,7 +802,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.141",
@@ -692,7 +833,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.143",
@@ -722,7 +864,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.144",
@@ -752,7 +895,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "1.0.0.150",
@@ -782,7 +926,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "3.01.0.1",
@@ -812,7 +957,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "3.04.0.78",
@@ -842,7 +988,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "4.1.0.171",
@@ -872,7 +1019,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "4.11.0.386",
@@ -902,11 +1050,12 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "4.18.0.271",
-      "until": "4.21.0.0",
+      "until": "4.20.0.315",
       "channel": "transient",
       "command": 196,
       "direction": "serverToClient",
@@ -940,6 +1089,44 @@
           }
         }
       ]
+    },
+    {
+      "from": "4.20.0.315",
+      "until": "4.21.0.0",
+      "channel": "transient",
+      "command": 196,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "alsoOn": [
+        {
+          "channel": "events",
+          "reliability": "reliable",
+          "note": "It travels here as well, under the same command and carrying the same body."
+        }
+      ],
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this batch of changes. spec/ordering.md says which batches a client takes values from."
+        },
+        {
+          "name": "unitCount",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "units",
+          "type": "array",
+          "count": "unitCount",
+          "items": {
+            "name": "unit",
+            "type": "struct",
+            "struct": "Replication"
+          }
+        }
+      ],
+      "note": "It is the most frequent thing a server sends."
     }
   ]
 }

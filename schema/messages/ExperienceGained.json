@@ -35,16 +35,14 @@
       "fields": [
         {
           "name": "unit",
-          "type": "u32",
-          "note": "The unit granted it. A client does nothing for a unit it does not know."
+          "type": "u32"
         },
         {
           "name": "amount",
           "type": "f32",
-          "note": "How much. A client shows a value below zero or from 100000 up as well."
+          "note": "How much."
         }
-      ],
-      "note": "It changes no unit's experience: a client only floats the amount as text over the unit, where the player's floating-text settings allow."
+      ]
     },
     {
       "from": "0.9.25.24",
@@ -69,6 +67,47 @@
     },
     {
       "from": "1.0.0.58",
+      "until": "1.0.0.61",
+      "channel": "events",
+      "command": 28,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit granted it, a champion. A client fails for any other unit it holds, and does nothing for a unit it does not know."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much. A client shows a value below zero or from 100000 up as well."
+        }
+      ],
+      "note": "It changes no unit's experience: a client only floats the amount as text over the unit, where the player's floating-text settings allow."
+    },
+    {
+      "from": "1.0.0.61",
+      "until": "1.0.0.74",
+      "channel": "events",
+      "command": 28,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit granted it, a champion."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.74",
       "until": "1.0.0.75",
       "channel": "events",
       "command": 28,
@@ -90,6 +129,26 @@
     },
     {
       "from": "1.0.0.75",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 28,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit granted it, a champion."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 28,
@@ -119,8 +178,7 @@
       "fields": [
         {
           "name": "unit",
-          "type": "u32",
-          "note": "The unit granted it."
+          "type": "u32"
         },
         {
           "name": "amount",
@@ -291,12 +349,31 @@
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "Where the unit is the client's own champion below its highest level, a client also shows the amount on its experience display."
+      ]
     },
     {
       "from": "1.0.0.144",
-      "until": "3.10.0.237",
+      "until": "1.0.0.150",
+      "channel": "events",
+      "command": 16,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit granted it."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.150",
+      "until": "3.7.0.328",
       "channel": "events",
       "command": 16,
       "direction": "serverToClient",
@@ -314,6 +391,26 @@
         }
       ],
       "note": "Where the unit is the client's own champion below its highest level, a client also shows the amount on its experience display."
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 16,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit granted it."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much."
+        }
+      ]
     },
     {
       "from": "3.10.0.237",
@@ -353,8 +450,7 @@
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "Where the unit is the client's own champion below its highest level, a client also shows the amount on its experience display."
+      ]
     },
     {
       "from": "3.13.0.399",

@@ -31,8 +31,7 @@
       "command": 119,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "After it, a client takes spawns again as they come."
+      "fields": []
     },
     {
       "from": "1.0.0.63",
@@ -41,12 +40,11 @@
       "command": 122,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "After it, a client takes spawns again as they come."
+      "fields": []
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "command": 123,
       "direction": "serverToClient",
@@ -55,7 +53,25 @@
       "note": "After it, a client takes spawns again as they come."
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "events",
+      "command": 123,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 127,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 127,
@@ -136,13 +152,22 @@
     },
     {
       "from": "1.0.0.124",
-      "until": "1.0.0.132",
+      "until": "1.0.0.127",
       "channel": "events",
       "command": 73,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
       "note": "After it, a client takes spawns again as they come."
+    },
+    {
+      "from": "1.0.0.127",
+      "until": "1.0.0.132",
+      "channel": "events",
+      "command": 73,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
     },
     {
       "from": "1.0.0.132",

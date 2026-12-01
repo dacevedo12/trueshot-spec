@@ -190,15 +190,13 @@
       "fields": [
         {
           "name": "source",
-          "type": "u32",
-          "note": "A client does not read it."
+          "type": "u32"
         },
         {
           "name": "text",
           "type": "string",
           "encoding": "utf8",
-          "size": 512,
-          "note": "The line itself."
+          "size": 512
         }
       ]
     },
@@ -212,15 +210,13 @@
       "fields": [
         {
           "name": "source",
-          "type": "u32",
-          "note": "A client does not read it."
+          "type": "u32"
         },
         {
           "name": "text",
           "type": "string",
           "encoding": "utf8",
-          "size": 512,
-          "note": "The line itself."
+          "size": 512
         }
       ]
     },
@@ -256,15 +252,13 @@
       "fields": [
         {
           "name": "source",
-          "type": "u32",
-          "note": "A client does not read it."
+          "type": "u32"
         },
         {
           "name": "text",
           "type": "string",
           "encoding": "utf8",
-          "size": 512,
-          "note": "The line itself."
+          "size": 512
         }
       ]
     },

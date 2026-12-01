@@ -104,6 +104,54 @@
     },
     {
       "from": "0.9.25.36",
+      "until": "1.0.0.25",
+      "channel": "events",
+      "command": 166,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "entryCount",
+          "type": "u16",
+          "note": "How many sets of numbers follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "entryCount",
+          "note": "The sets themselves.",
+          "items": {
+            "name": "entry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit whose spell this is."
+              },
+              {
+                "name": "slot",
+                "type": "u8"
+              },
+              {
+                "name": "values",
+                "type": "array",
+                "count": 3,
+                "note": "The numbers themselves, one place each.",
+                "items": {
+                  "name": "value",
+                  "type": "f32",
+                  "note": "One number."
+                }
+              }
+            ],
+            "note": "The numbers for one spell, three places of them."
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.25",
       "until": "1.0.0.58",
       "channel": "events",
       "command": 166,
@@ -202,55 +250,6 @@
     },
     {
       "from": "1.0.0.61",
-      "until": "1.0.0.63",
-      "channel": "events",
-      "command": 166,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "entryCount",
-          "type": "u16",
-          "note": "How many sets of numbers follow."
-        },
-        {
-          "name": "entries",
-          "type": "array",
-          "count": "entryCount",
-          "note": "The sets themselves.",
-          "items": {
-            "name": "entry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "unit",
-                "type": "u32",
-                "note": "The unit whose spell this is."
-              },
-              {
-                "name": "slot",
-                "type": "u8",
-                "note": "Which slot."
-              },
-              {
-                "name": "values",
-                "type": "array",
-                "count": 3,
-                "note": "The numbers themselves, one place each.",
-                "items": {
-                  "name": "value",
-                  "type": "f32",
-                  "note": "One number."
-                }
-              }
-            ],
-            "note": "The numbers for one spell, three places of them."
-          }
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.63",
       "until": "1.0.0.74",
       "channel": "events",
       "command": 166,
@@ -292,8 +291,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three of them."
+            ]
           }
         }
       ]
@@ -358,7 +356,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -390,8 +388,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three of them."
+            ]
           }
         }
       ]
@@ -407,6 +404,54 @@
         {
           "name": "entryCount",
           "type": "u16",
+          "note": "How many sets of numbers follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "entryCount",
+          "note": "The sets themselves.",
+          "items": {
+            "name": "entry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit whose spell this is."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which slot."
+              },
+              {
+                "name": "values",
+                "type": "array",
+                "count": 3,
+                "note": "The numbers themselves, one place each.",
+                "items": {
+                  "name": "value",
+                  "type": "f32",
+                  "note": "One number."
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
+      "until": "1.0.0.87",
+      "channel": "events",
+      "command": 171,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "entryCount",
+          "type": "u16",
           "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
         },
         {
@@ -440,13 +485,13 @@
                 }
               }
             ],
-            "note": "The numbers for one spell, three of them."
+            "note": "The numbers for one spell, three places of them."
           }
         }
       ]
     },
     {
-      "from": "1.0.0.86",
+      "from": "1.0.0.87",
       "until": "1.0.0.96",
       "channel": "events",
       "command": 171,
@@ -456,7 +501,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -554,7 +599,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -572,8 +617,7 @@
               },
               {
                 "name": "slot",
-                "type": "u8",
-                "note": "Which slot."
+                "type": "u8"
               },
               {
                 "name": "values",
@@ -586,8 +630,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three places of them."
+            ]
           }
         }
       ]
@@ -603,7 +646,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -621,8 +664,7 @@
               },
               {
                 "name": "slot",
-                "type": "u8",
-                "note": "Which slot."
+                "type": "u8"
               },
               {
                 "name": "values",
@@ -635,8 +677,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three places of them."
+            ]
           }
         }
       ]
@@ -652,7 +693,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -670,8 +711,7 @@
               },
               {
                 "name": "slot",
-                "type": "u8",
-                "note": "Which slot."
+                "type": "u8"
               },
               {
                 "name": "values",
@@ -684,8 +724,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three places of them."
+            ]
           }
         }
       ]
@@ -701,7 +740,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -719,8 +758,7 @@
               },
               {
                 "name": "slot",
-                "type": "u8",
-                "note": "Which slot."
+                "type": "u8"
               },
               {
                 "name": "values",
@@ -733,8 +771,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three places of them."
+            ]
           }
         }
       ]
@@ -750,7 +787,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -768,8 +805,7 @@
               },
               {
                 "name": "slot",
-                "type": "u8",
-                "note": "Which slot."
+                "type": "u8"
               },
               {
                 "name": "values",
@@ -782,8 +818,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three places of them."
+            ]
           }
         }
       ]
@@ -799,7 +834,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -817,8 +852,7 @@
               },
               {
                 "name": "slot",
-                "type": "u8",
-                "note": "Which slot."
+                "type": "u8"
               },
               {
                 "name": "values",
@@ -831,8 +865,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three places of them."
+            ]
           }
         }
       ]
@@ -897,7 +930,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -916,7 +949,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot. What 0 to 59 name is not recorded."
+                "note": "What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -946,7 +979,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -965,7 +998,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot. What 0 to 59 name is not recorded."
+                "note": "What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -995,7 +1028,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -1014,7 +1047,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot. What 0 to 59 name is not recorded."
+                "note": "What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -1044,7 +1077,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -1063,7 +1096,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot: from 60 to 119 the champion's own spell slot, less 60; from 120 up a summoner slot, less 120. What 0 to 59 name is not recorded."
+                "note": "What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -1133,55 +1166,6 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.128",
-      "channel": "events",
-      "command": 131,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "entryCount",
-          "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
-        },
-        {
-          "name": "entries",
-          "type": "array",
-          "count": "entryCount",
-          "note": "The sets themselves.",
-          "items": {
-            "name": "entry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "unit",
-                "type": "u32",
-                "note": "The unit whose spell this is."
-              },
-              {
-                "name": "slot",
-                "type": "u8",
-                "note": "Which slot: 60 to 119 name the unit's own spell slot, less 60, and 120 and up a summoner slot, less 120, the set skipped for a unit that has none. What 0 to 59 name is not recorded."
-              },
-              {
-                "name": "values",
-                "type": "array",
-                "count": 3,
-                "note": "The numbers themselves, one place each.",
-                "items": {
-                  "name": "value",
-                  "type": "f32",
-                  "note": "One number."
-                }
-              }
-            ],
-            "note": "The numbers for one spell, three of them."
-          }
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.128",
       "until": "1.0.0.132",
       "channel": "events",
       "command": 131,
@@ -1191,7 +1175,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -1210,7 +1194,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot. What 0 to 59 name is not recorded."
+                "note": "What 0 to 59 name is not recorded."
               },
               {
                 "name": "values",
@@ -1307,8 +1291,7 @@
               },
               {
                 "name": "slot",
-                "type": "u8",
-                "note": "Which slot."
+                "type": "u8"
               },
               {
                 "name": "values",
@@ -1321,8 +1304,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three of them. A client skips an entry whose unit it does not hold."
+            ]
           }
         }
       ]
@@ -1338,7 +1320,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where that many entries of 17 bytes run past its end."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -1356,8 +1338,7 @@
               },
               {
                 "name": "slot",
-                "type": "u8",
-                "note": "Which slot."
+                "type": "u8"
               },
               {
                 "name": "values",
@@ -1370,8 +1351,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three of them. A client skips an entry whose unit it does not hold."
+            ]
           }
         }
       ]
@@ -1436,7 +1416,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where that many entries of 17 bytes run past its end."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -1468,8 +1448,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three of them."
+            ]
           }
         }
       ]
@@ -1517,8 +1496,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell, three of them."
+            ]
           }
         }
       ]
@@ -1615,8 +1593,7 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell."
+            ]
           }
         }
       ]
@@ -1664,14 +1641,61 @@
                   "note": "One number."
                 }
               }
-            ],
-            "note": "The numbers for one spell."
+            ]
           }
         }
       ]
     },
     {
       "from": "3.01.0.1",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 127,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "entryCount",
+          "type": "u16",
+          "note": "How many sets of numbers follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "entryCount",
+          "note": "The sets themselves.",
+          "items": {
+            "name": "entry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit whose spell this is."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which slot."
+              },
+              {
+                "name": "values",
+                "type": "array",
+                "count": 5,
+                "note": "The numbers themselves, one place each.",
+                "items": {
+                  "name": "value",
+                  "type": "f32",
+                  "note": "One number."
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
       "until": "3.15.0.244",
       "channel": "events",
       "command": 127,
@@ -1789,7 +1813,7 @@
     },
     {
       "from": "4.1.0.171",
-      "until": "4.7.0.296",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 126,
       "direction": "serverToClient",
@@ -1851,6 +1875,73 @@
               }
             ],
             "note": "The numbers for one spell, five places of them."
+          }
+        }
+      ]
+    },
+    {
+      "from": "4.5.0.260",
+      "until": "4.7.0.296",
+      "channel": "events",
+      "command": 126,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "entryCount",
+          "type": "u16",
+          "note": "How many sets of numbers follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "entryCount",
+          "note": "The sets themselves.",
+          "items": {
+            "name": "entry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit whose spell this is."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which slot."
+              },
+              {
+                "name": "values",
+                "type": "array",
+                "count": 5,
+                "note": "The numbers themselves, one place each.",
+                "items": {
+                  "name": "value",
+                  "type": "f32",
+                  "note": "One number."
+                }
+              },
+              {
+                "name": "hidden",
+                "type": "array",
+                "count": 5,
+                "note": "Which of those places the other side is not shown, one for each.",
+                "items": {
+                  "name": "fromEnemy",
+                  "type": "u8",
+                  "note": "Whether that place is kept from the other side.",
+                  "values": {
+                    "0": {
+                      "name": "shown"
+                    },
+                    "1": {
+                      "name": "hidden"
+                    }
+                  }
+                }
+              }
+            ]
           }
         }
       ]

@@ -37,6 +37,34 @@
     },
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 57,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32"
+            },
+            {
+              "name": "health",
+              "type": "f32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "1.0.0.61",
       "channel": "events",
       "command": 57,
@@ -96,7 +124,7 @@
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "command": 58,
       "direction": "serverToClient",
@@ -126,8 +154,70 @@
       "note": "It carries no other messages: the body is the unit's health alone, always present."
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "events",
+      "command": 58,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32",
+              "note": "What the unit's health tops out at."
+            },
+            {
+              "name": "health",
+              "type": "f32",
+              "note": "What its health stands at."
+            }
+          ]
+        }
+      ],
+      "note": "It carries no other messages: the body is the unit's health alone, always present."
+    },
+    {
       "from": "1.0.0.82",
       "until": "1.0.0.86",
+      "channel": "events",
+      "command": 61,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32",
+              "note": "What the unit's health tops out at."
+            },
+            {
+              "name": "health",
+              "type": "f32",
+              "note": "What its health stands at."
+            }
+          ]
+        }
+      ],
+      "note": "It carries no other messages: the body is the unit's health alone, always present."
+    },
+    {
+      "from": "1.0.0.86",
+      "until": "1.0.0.87",
       "channel": "events",
       "command": 61,
       "direction": "serverToClient",
@@ -144,7 +234,7 @@
             {
               "name": "maxHealth",
               "type": "f32",
-              "note": "What the unit's health tops out at."
+              "note": "What the unit's health tops out at. A client keeps it at zero or above."
             },
             {
               "name": "health",
@@ -157,7 +247,38 @@
       "note": "It carries no other messages: the body is the unit's health alone, always present."
     },
     {
-      "from": "1.0.0.86",
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 61,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32",
+              "note": "What the unit's health tops out at."
+            },
+            {
+              "name": "health",
+              "type": "f32",
+              "note": "What its health stands at."
+            }
+          ]
+        }
+      ],
+      "note": "It carries no other messages: the body is the unit's health alone, always present."
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 61,
@@ -211,7 +332,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -242,7 +363,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -273,7 +394,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -335,7 +456,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -366,7 +487,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -397,7 +518,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -428,7 +549,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -459,7 +580,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -676,7 +797,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried.size",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",
@@ -734,7 +854,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried.size",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",
@@ -850,7 +969,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried.size",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",
@@ -908,7 +1026,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried.size",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",
@@ -1024,7 +1141,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried.size",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",
@@ -1082,7 +1198,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried.size",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",
@@ -1198,7 +1313,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried.size",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",
@@ -1314,7 +1428,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried.size",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",
@@ -1345,7 +1458,7 @@
     },
     {
       "from": "3.10.0.237",
-      "until": "4.1.0.171",
+      "until": "3.11.0.306",
       "channel": "events",
       "command": 174,
       "direction": "serverToClient",
@@ -1402,7 +1515,236 @@
       ]
     },
     {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 174,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "carried",
+          "type": "bits",
+          "size": 2,
+          "bits": [
+            {
+              "name": "size",
+              "width": 11,
+              "note": "How many bytes the messages below occupy in total."
+            },
+            {
+              "name": "unused",
+              "width": 5,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "messages",
+          "type": "array",
+          "size": "carried.size",
+          "items": {
+            "type": "struct",
+            "struct": "CarriedMessage",
+            "name": "message"
+          }
+        },
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32",
+              "note": "What the unit's health tops out at."
+            },
+            {
+              "name": "health",
+              "type": "f32",
+              "note": "What its health stands at."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
+      "channel": "events",
+      "command": 174,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "carried",
+          "type": "bits",
+          "size": 2,
+          "bits": [
+            {
+              "name": "size",
+              "width": 11,
+              "note": "How many bytes the messages below occupy in total."
+            },
+            {
+              "name": "unused",
+              "width": 5,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "messages",
+          "type": "array",
+          "size": "carried.size",
+          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
+          "items": {
+            "type": "struct",
+            "struct": "CarriedMessage",
+            "name": "message"
+          }
+        },
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health. A server sends this message without it too, ending after the carried messages.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32",
+              "note": "What the unit's health tops out at."
+            },
+            {
+              "name": "health",
+              "type": "f32",
+              "note": "What its health stands at."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.1.0.171",
+      "channel": "events",
+      "command": 174,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "carried",
+          "type": "bits",
+          "size": 2,
+          "bits": [
+            {
+              "name": "size",
+              "width": 11,
+              "note": "How many bytes the messages below occupy in total."
+            },
+            {
+              "name": "unused",
+              "width": 5,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "messages",
+          "type": "array",
+          "size": "carried.size",
+          "items": {
+            "type": "struct",
+            "struct": "CarriedMessage",
+            "name": "message"
+          }
+        },
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32",
+              "note": "What the unit's health tops out at."
+            },
+            {
+              "name": "health",
+              "type": "f32",
+              "note": "What its health stands at."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "from": "4.1.0.171",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 173,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "carried",
+          "type": "bits",
+          "size": 2,
+          "bits": [
+            {
+              "name": "size",
+              "width": 13,
+              "note": "How many bytes the messages below occupy in total."
+            },
+            {
+              "name": "unused",
+              "width": 3,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "messages",
+          "type": "array",
+          "size": "carried.size",
+          "items": {
+            "type": "struct",
+            "struct": "CarriedMessage",
+            "name": "message"
+          }
+        },
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32",
+              "note": "What the unit's health tops out at."
+            },
+            {
+              "name": "health",
+              "type": "f32",
+              "note": "What its health stands at."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
       "until": "4.5.0.260",
       "channel": "events",
       "command": 173,
@@ -1488,7 +1830,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried.size",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",
@@ -1546,7 +1887,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried.size",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",
@@ -1649,7 +1989,6 @@
           "name": "messages",
           "type": "array",
           "size": "carried",
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own.",
           "items": {
             "type": "struct",
             "struct": "CarriedMessage",

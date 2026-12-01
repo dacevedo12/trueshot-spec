@@ -6,7 +6,7 @@
   "revisions": [
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
+      "until": "1.0.0.133",
       "channel": "events",
       "command": 66,
       "direction": "serverToClient",
@@ -36,6 +36,73 @@
           "name": "targetX",
           "type": "f32",
           "note": "The point homed on, which the client refreshes from the target while it exists."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "Its height."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "Its other ground axis."
+        },
+        {
+          "name": "motionA",
+          "type": "f32",
+          "note": "A value of the homing motion; what it does is not recorded."
+        },
+        {
+          "name": "motionB",
+          "type": "f32",
+          "note": "Another."
+        },
+        {
+          "name": "motionC",
+          "type": "f32",
+          "note": "Another."
+        },
+        {
+          "name": "motionD",
+          "type": "f32",
+          "note": "Another."
+        },
+        {
+          "name": "last",
+          "type": "u32",
+          "note": "Kept with the homing; what it does is not recorded."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.135",
+      "channel": "events",
+      "command": 66,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "driver",
+          "type": "u8"
+        },
+        {
+          "name": "kind",
+          "type": "u32"
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit homed on."
+        },
+        {
+          "name": "height",
+          "type": "f32",
+          "note": "Added to the target's height."
+        },
+        {
+          "name": "targetX",
+          "type": "f32"
         },
         {
           "name": "targetY",
@@ -118,8 +185,7 @@
         },
         {
           "name": "kind",
-          "type": "u32",
-          "note": "A server writes 1; for any other value the block below is ignored."
+          "type": "u32"
         },
         {
           "name": "target",
@@ -133,8 +199,7 @@
         },
         {
           "name": "targetX",
-          "type": "f32",
-          "note": "The point homed on, which the client refreshes from the target while it exists."
+          "type": "f32"
         },
         {
           "name": "targetY",
@@ -175,6 +240,50 @@
     },
     {
       "from": "1.0.0.136",
+      "until": "1.0.0.140",
+      "channel": "events",
+      "command": 66,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "u8"
+        },
+        {
+          "name": "fromX",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along one ground axis."
+        },
+        {
+          "name": "fromY",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, in height."
+        },
+        {
+          "name": "fromZ",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along the other ground axis."
+        },
+        {
+          "name": "velocityX",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along one ground axis."
+        },
+        {
+          "name": "velocityY",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, in height."
+        },
+        {
+          "name": "velocityZ",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along the other ground axis."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
       "until": "1.0.0.144",
       "channel": "events",
       "command": 66,
@@ -447,7 +556,7 @@
     },
     {
       "from": "3.6.0.388",
-      "until": "3.13.0.399",
+      "until": "3.11.0.306",
       "channel": "events",
       "command": 59,
       "direction": "serverToClient",
@@ -490,6 +599,50 @@
         }
       ],
       "note": "Only a scripted missile acts on it; any other missile ignores it."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 59,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "u8"
+        },
+        {
+          "name": "fromX",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along one ground axis."
+        },
+        {
+          "name": "fromY",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, in height."
+        },
+        {
+          "name": "fromZ",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along the other ground axis."
+        },
+        {
+          "name": "velocityX",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along one ground axis."
+        },
+        {
+          "name": "velocityY",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, in height."
+        },
+        {
+          "name": "velocityZ",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along the other ground axis."
+        }
+      ]
     },
     {
       "from": "3.13.0.399",
@@ -575,6 +728,50 @@
     },
     {
       "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 59,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "u8"
+        },
+        {
+          "name": "fromX",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along one ground axis."
+        },
+        {
+          "name": "fromY",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, in height."
+        },
+        {
+          "name": "fromZ",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along the other ground axis."
+        },
+        {
+          "name": "velocityX",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along one ground axis."
+        },
+        {
+          "name": "velocityY",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, in height."
+        },
+        {
+          "name": "velocityZ",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along the other ground axis."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
       "until": "4.5.0.260",
       "channel": "events",
       "command": 59,

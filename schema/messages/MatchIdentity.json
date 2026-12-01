@@ -28,7 +28,29 @@
     },
     {
       "from": "0.9.22.14",
-      "until": "1.0.0.63",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 111,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "game",
+          "type": "i64",
+          "note": "The match's identifier."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 128,
+          "note": "The player's name, padded with zero bytes."
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
+      "until": "1.0.0.61",
       "channel": "events",
       "command": 111,
       "direction": "serverToClient",
@@ -49,6 +71,28 @@
       ]
     },
     {
+      "from": "1.0.0.61",
+      "until": "1.0.0.63",
+      "channel": "events",
+      "command": 111,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "game",
+          "type": "i64",
+          "note": "The match's identifier."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 128,
+          "note": "The player's name, padded with zero bytes."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.63",
       "until": "1.0.0.74",
       "channel": "events",
@@ -59,20 +103,20 @@
         {
           "name": "game",
           "type": "i64",
-          "note": "The match's identifier. A client only logs it."
+          "note": "The match's identifier."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The player's name, padded with zero bytes. A client reads nothing of it."
+          "note": "The player's name, padded with zero bytes."
         }
       ]
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "command": 115,
       "direction": "serverToClient",
@@ -93,7 +137,51 @@
       ]
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "events",
+      "command": 115,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "game",
+          "type": "i64",
+          "note": "The match's identifier."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 128,
+          "note": "The player's name, padded with zero bytes."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 119,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "game",
+          "type": "i64",
+          "note": "The match's identifier."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 128,
+          "note": "The player's name, padded with zero bytes."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 119,

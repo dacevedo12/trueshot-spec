@@ -36,7 +36,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit. A client ignores the message where it does not hold it."
+          "note": "The unit."
         },
         {
           "name": "side",
@@ -56,7 +56,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit. A client ignores the message where it does not hold it."
+          "note": "The unit."
         },
         {
           "name": "side",
@@ -76,7 +76,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit. A client ignores the message where it does not hold it."
+          "note": "The unit."
         },
         {
           "name": "side",
@@ -96,7 +96,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit. A client ignores the message where it does not hold it."
+          "note": "The unit."
         },
         {
           "name": "side",
@@ -116,7 +116,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit. A client ignores the message where it does not hold it."
+          "note": "The unit."
         },
         {
           "name": "side",
@@ -136,7 +136,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit. A client ignores the message where it does not hold it."
+          "note": "The unit."
         },
         {
           "name": "side",
@@ -188,7 +188,7 @@
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
+      "until": "1.0.0.133",
       "channel": "events",
       "command": 225,
       "direction": "serverToClient",
@@ -206,6 +206,26 @@
         }
       ],
       "note": "A client ignores the header."
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.135",
+      "channel": "events",
+      "command": 225,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "Its new side."
+        }
+      ]
     },
     {
       "from": "1.0.0.135",
@@ -225,8 +245,7 @@
           "type": "u32",
           "note": "Its new side."
         }
-      ],
-      "note": "A client ignores the header."
+      ]
     },
     {
       "from": "1.0.0.136",
@@ -246,8 +265,7 @@
           "type": "u32",
           "note": "Its new side."
         }
-      ],
-      "note": "A client ignores the header."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -267,8 +285,7 @@
           "type": "u32",
           "note": "Its new side."
         }
-      ],
-      "note": "A client ignores the header."
+      ]
     },
     {
       "from": "1.0.0.139",
@@ -288,8 +305,7 @@
           "type": "u32",
           "note": "Its new side."
         }
-      ],
-      "note": "A client ignores the header."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -330,8 +346,7 @@
           "type": "u32",
           "note": "Its new side."
         }
-      ],
-      "note": "A client ignores the header."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -351,8 +366,7 @@
           "type": "u32",
           "note": "Its new side."
         }
-      ],
-      "note": "A client ignores the header."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -577,12 +591,31 @@
           "type": "u32",
           "note": "Its new side."
         }
-      ],
-      "note": "The header has no effect: a client takes the unit from unit."
+      ]
     },
     {
       "from": "4.1.0.171",
-      "until": "4.11.0.386",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 214,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "Its new side."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 214,
       "direction": "serverToClient",
@@ -602,6 +635,26 @@
       "note": "The header has no effect: a client takes the unit from unit."
     },
     {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 214,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "Its new side."
+        }
+      ]
+    },
+    {
       "from": "4.11.0.386",
       "until": "4.17.0.233",
       "channel": "events",
@@ -619,8 +672,7 @@
           "type": "u32",
           "note": "Its new side."
         }
-      ],
-      "note": "The header has no effect: a client takes the unit from unit."
+      ]
     },
     {
       "from": "4.17.0.233",

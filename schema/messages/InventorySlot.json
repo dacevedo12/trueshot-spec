@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "InventorySlot",
   "system": "shop",
-  "note": "What a server sends to set one slot of a unit's inventory. The header names the unit. A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion.",
+  "note": "What a server sends to set one slot of a unit's inventory. The header names the unit.",
   "revisions": [
     {
       "from": "1.0.0.97",
@@ -96,7 +96,7 @@
     },
     {
       "from": "1.0.0.110",
-      "until": "1.0.0.117",
+      "until": "1.0.0.111",
       "channel": "events",
       "command": 82,
       "direction": "serverToClient",
@@ -106,6 +106,37 @@
           "name": "slot",
           "type": "u8",
           "note": "Which slot, 0 to 37. A client ignores the message from 38 up."
+        },
+        {
+          "name": "item",
+          "type": "u32",
+          "note": "The item. It has no effect where count is zero."
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many. Zero leaves the slot empty."
+        },
+        {
+          "name": "charges",
+          "type": "u8",
+          "note": "Its charges."
+        }
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
+    },
+    {
+      "from": "1.0.0.111",
+      "until": "1.0.0.117",
+      "channel": "events",
+      "command": 82,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "item",
@@ -135,7 +166,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. A client ignores the message from 38 up."
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "item",
@@ -165,7 +196,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. A client ignores the message from 38 up."
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "item",
@@ -186,6 +217,36 @@
     },
     {
       "from": "1.0.0.124",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 86,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot, 0 to 37."
+        },
+        {
+          "name": "item",
+          "type": "u32",
+          "note": "The item. It has no effect where count is zero."
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many. Zero leaves the slot empty."
+        },
+        {
+          "name": "charges",
+          "type": "u8",
+          "note": "Its charges."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.126",
       "until": "1.0.0.132",
       "channel": "events",
       "command": 86,
@@ -212,7 +273,8 @@
           "type": "u8",
           "note": "Its charges."
         }
-      ]
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
     },
     {
       "from": "1.0.0.132",
@@ -242,7 +304,8 @@
           "type": "u8",
           "note": "Its charges."
         }
-      ]
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
     },
     {
       "from": "1.0.0.135",
@@ -272,7 +335,8 @@
           "type": "u8",
           "note": "Its charges."
         }
-      ]
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
     },
     {
       "from": "1.0.0.138",
@@ -302,7 +366,8 @@
           "type": "u8",
           "note": "Its charges."
         }
-      ]
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
     },
     {
       "from": "1.0.0.144",
@@ -332,7 +397,8 @@
           "type": "u8",
           "note": "Its charges."
         }
-      ]
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
     },
     {
       "from": "1.0.0.150",
@@ -362,10 +428,72 @@
           "type": "u8",
           "note": "Its charges."
         }
-      ]
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
     },
     {
       "from": "3.01.0.1",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 82,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "item",
+          "type": "u32",
+          "note": "The item. It has no effect where count is zero."
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot, 0 to 37. A client ignores the message from 38 up."
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many. Zero leaves the slot empty."
+        },
+        {
+          "name": "charges",
+          "type": "u8",
+          "note": "Its charges."
+        }
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 82,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "item",
+          "type": "u32",
+          "note": "The item. It has no effect where count is zero."
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot, 0 to 37."
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many. Zero leaves the slot empty."
+        },
+        {
+          "name": "charges",
+          "type": "u8",
+          "note": "Its charges."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "events",
       "command": 82,
@@ -392,40 +520,11 @@
           "type": "u8",
           "note": "Its charges."
         }
-      ]
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
     },
     {
       "from": "3.14.0.700",
-      "until": "4.1.0.171",
-      "channel": "events",
-      "command": 82,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "item",
-          "type": "u32",
-          "note": "The item. It has no effect where count is zero."
-        },
-        {
-          "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
-        },
-        {
-          "name": "count",
-          "type": "u8",
-          "note": "How many. Zero leaves the slot empty."
-        },
-        {
-          "name": "charges",
-          "type": "u8",
-          "note": "Its charges."
-        }
-      ]
-    },
-    {
-      "from": "4.1.0.171",
       "until": "4.4.0.1858",
       "channel": "events",
       "command": 82,
@@ -439,8 +538,7 @@
         },
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot. A client ignores the message from 39 up."
+          "type": "u8"
         },
         {
           "name": "count",
@@ -482,7 +580,8 @@
           "type": "u8",
           "note": "Its charges."
         }
-      ]
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
     },
     {
       "from": "4.5.0.260",
@@ -499,8 +598,7 @@
         },
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
+          "type": "u8"
         },
         {
           "name": "count",
@@ -529,8 +627,7 @@
         },
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
+          "type": "u8"
         },
         {
           "name": "count",
@@ -572,7 +669,8 @@
           "type": "u8",
           "note": "Its charges."
         }
-      ]
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
     },
     {
       "from": "4.18.0.271",
@@ -589,8 +687,7 @@
         },
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
+          "type": "u8"
         },
         {
           "name": "count",
@@ -632,7 +729,8 @@
           "type": "u8",
           "note": "Its charges."
         }
-      ]
+      ],
+      "note": "A client empties the slot, then fills it where count is above zero, and refreshes the shop where the unit is its own champion."
     }
   ]
 }

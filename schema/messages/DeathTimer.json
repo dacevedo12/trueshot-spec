@@ -2,11 +2,11 @@
   "$schema": "../meta/message.json",
   "message": "DeathTimer",
   "system": "combat",
-  "note": "What a server sends to set how long a champion stays down. The header names the unit this is about. Sent about a champion that is not down, it shows nothing.",
+  "note": "What a server sends to set how long a champion stays down. The header names the unit this is about.",
   "revisions": [
     {
       "from": "3.12.0.251",
-      "until": "4.4.0.1858",
+      "until": "3.13.0.399",
       "channel": "events",
       "command": 279,
       "direction": "serverToClient",
@@ -16,6 +16,36 @@
           "name": "stayDown",
           "type": "f32",
           "note": "How long it stays down, in seconds."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
+      "channel": "events",
+      "command": 279,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long it stays down, in seconds."
+        }
+      ],
+      "note": "Sent about a champion that is not down, it shows nothing."
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 279,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "stayDown",
+          "type": "f32"
         }
       ]
     },
@@ -32,11 +62,26 @@
           "type": "f32",
           "note": "How long it stays down in all, in seconds, counted from when it went down; a client shows what is left of it."
         }
-      ]
+      ],
+      "note": "Sent about a champion that is not down, it shows nothing."
     },
     {
       "from": "4.5.0.260",
-      "until": "4.20.0.315",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 279,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "stayDown",
+          "type": "f32"
+        }
+      ]
+    },
+    {
+      "from": "4.17.0.233",
+      "until": "4.18.0.271",
       "channel": "events",
       "command": 279,
       "direction": "serverToClient",
@@ -46,6 +91,21 @@
           "name": "stayDown",
           "type": "f32",
           "note": "How long it stays down, in seconds."
+        }
+      ],
+      "note": "Sent about a champion that is not down, it shows nothing."
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 279,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "stayDown",
+          "type": "f32"
         }
       ]
     },
@@ -62,7 +122,8 @@
           "type": "f32",
           "note": "How long it stays down, in seconds, counted from when the death began: a client shows this less the time already spent down, and no less than 0."
         }
-      ]
+      ],
+      "note": "Sent about a champion that is not down, it shows nothing."
     }
   ]
 }

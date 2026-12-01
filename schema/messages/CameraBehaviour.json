@@ -105,8 +105,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.63",
@@ -131,8 +130,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -183,8 +181,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.82",
@@ -209,12 +206,11 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.86",
-      "until": "1.0.0.96",
+      "until": "1.0.0.87",
       "channel": "events",
       "command": 105,
       "direction": "serverToClient",
@@ -237,6 +233,31 @@
         }
       ],
       "note": "What the view then does with the point is not recorded. Only the client whose own champion the header names applies it."
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 105,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "Along one ground axis, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "In height, in world units."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "Along the other ground axis, in world units."
+        }
+      ]
     },
     {
       "from": "1.0.0.96",
@@ -287,8 +308,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -313,8 +333,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -339,8 +358,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.109",
@@ -365,8 +383,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -417,8 +434,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -443,8 +459,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -469,8 +484,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -495,8 +509,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "Only the client whose own champion the header names applies it."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -877,8 +890,7 @@
           "type": "f32",
           "note": "Along the other ground axis, in world units."
         }
-      ],
-      "note": "A client acts on it only where the header names its own champion: the view moves to the point once."
+      ]
     },
     {
       "from": "4.4.0.1858",

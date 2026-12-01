@@ -93,7 +93,7 @@
     },
     {
       "from": "3.13.0.399",
-      "until": "4.1.0.171",
+      "until": "3.14.0.700",
       "channel": "events",
       "command": 235,
       "direction": "serverToClient",
@@ -115,8 +115,52 @@
       "note": "A server sends it first, within 30 seconds of the client's request. A client waits on it, and stops taking the stream's messages once the last chunk has arrived."
     },
     {
+      "from": "3.14.0.700",
+      "until": "4.1.0.171",
+      "channel": "events",
+      "command": 235,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "u32",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "remaining",
+          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message."
+        }
+      ]
+    },
+    {
       "from": "4.1.0.171",
-      "until": "4.11.0.386",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 234,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "u32",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "remaining",
+          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 234,
       "direction": "serverToClient",
@@ -138,7 +182,51 @@
       "note": "A server sends it first, within 30 seconds of the client's request. A client waits on it, and stops taking the stream's messages once the last chunk has arrived."
     },
     {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 234,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "u32",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "remaining",
+          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message."
+        }
+      ]
+    },
+    {
       "from": "4.11.0.386",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 235,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "u32",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "remaining",
+          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message."
+        }
+      ]
+    },
+    {
+      "from": "4.17.0.233",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 235,

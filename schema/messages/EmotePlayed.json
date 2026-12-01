@@ -6,7 +6,7 @@
   "revisions": [
     {
       "from": "0.8.13.26",
-      "until": "1.0.0.110",
+      "until": "1.0.0.97",
       "channel": "events",
       "command": 11,
       "direction": "serverToClient",
@@ -16,6 +16,20 @@
           "name": "emote",
           "type": "u32",
           "note": "Which emote, by its place in the client's list; any value at or past the end of the list plays nothing."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.97",
+      "until": "1.0.0.110",
+      "channel": "events",
+      "command": 11,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "emote",
+          "type": "u32"
         }
       ]
     },
@@ -104,8 +118,7 @@
       "fields": [
         {
           "name": "emote",
-          "type": "u32",
-          "note": "Which emote."
+          "type": "u32"
         }
       ]
     },
@@ -119,8 +132,7 @@
       "fields": [
         {
           "name": "emote",
-          "type": "u8",
-          "note": "Which emote."
+          "type": "u8"
         }
       ]
     },
@@ -153,8 +165,7 @@
           "type": "u8",
           "note": "Which emote, by the number the client knows it as."
         }
-      ],
-      "note": "A client ignores the message while the champion is dead."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -227,13 +238,13 @@
         {
           "name": "emote",
           "type": "u8",
-          "note": "Which emote, by the number the client knows it as. A client takes 0 to 3 and does nothing for 4 and up."
+          "note": "Which emote, by the number the client knows it as."
         }
       ]
     },
     {
       "from": "3.6.0.388",
-      "until": "3.10.0.237",
+      "until": "3.7.0.328",
       "channel": "events",
       "command": 65,
       "direction": "serverToClient",
@@ -243,6 +254,21 @@
           "name": "emote",
           "type": "u8",
           "note": "Which emote, by the number the client knows it as. A client takes 0 to 3, each its own emote, and does nothing for 4 and up."
+        }
+      ]
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 65,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "emote",
+          "type": "u8",
+          "note": "Which emote, by the number the client knows it as."
         }
       ]
     },

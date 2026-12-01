@@ -739,13 +739,6 @@ Each row gives the group and bits that name a value and what the value is.
 > | 3     | 3      | Its size                                                    | measured |
 > | 3     | 4 to 5 | Whether anything is allowed to aim at it, and which side is | counted  |
 
-<!-- holds from 4.1.0.171 up to 4.4.0.1858 -->
-
-> **In 4.1–4.3**
->
-> A server first names a building in the `EnterSight` that brings it into a
-> side's sight.
-
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -1015,12 +1008,7 @@ Each row gives the group and bits that name a value and what the value is.
 > | 1     | 1      | Whether the building is proof against harm                  | counted  |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | counted  |
 >
-> The health figure does not follow the building's health. A server SHOULD send
-> an inhibitor's as 4000 on map 1 and 3000 on map 10, a nexus's as 5500 on
-> both,
-> and every building's as 0 on map 12. A server SHOULD NOT change it, even as a
-> building is destroyed. A server first names a building in the `EnterSight`
-> that brings it into a side's sight.
+> The health figure does not follow the building's health. A server SHOULD send an inhibitor's as 4000 on map 1 and 3000 on map 10, a nexus's as 5500 on both, and every building's as 0 on map 12. A server SHOULD NOT change it, even as a building is destroyed.
 >
 > ## A prop
 >
@@ -1303,12 +1291,7 @@ Each row gives the group and bits that name a value and what the value is.
 > | 1     | 1      | Whether the building is proof against harm                  | counted  |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | counted  |
 >
-> The health figure does not follow the building's health. A server SHOULD send
-> an inhibitor's as 4000 on map 1 and 3000 on map 10, a nexus's as 5500 on
-> both,
-> and every building's as 0 on map 12. A server SHOULD NOT change it, even as a
-> building is destroyed. A server first names a building in the `EnterSight`
-> that brings it into a side's sight.
+> The health figure does not follow the building's health. A server SHOULD send an inhibitor's as 4000 on map 1 and 3000 on map 10, a nexus's as 5500 on both, and every building's as 0 on map 12. A server SHOULD NOT change it, even as a building is destroyed.
 >
 > ## A prop
 >
@@ -1646,9 +1629,23 @@ Besides its batches, a server states some values with messages of their own.
 > gained over the unit and grants none: a champion's gold in hand and its
 > experience follow bits 0 and 1 of `ValueGroup1` alone.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 0.9.25.24–1.0.0.60**
+>
+> `ExperienceGained` shows the experience gained over the unit and grants none:
+> a champion's experience follows its batches alone.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> `ExperienceGained` shows the experience gained over the unit and grants none:
+> a champion's experience follows its batches alone.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
 >
 > `ExperienceGained` shows the experience gained over the unit and grants none:
 > a champion's experience follows its batches alone.
@@ -1667,9 +1664,16 @@ Besides its batches, a server states some values with messages of their own.
 > `ExperienceGained` shows the experience gained over the unit and grants none:
 > a champion's experience follows its batches alone.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.58 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.57**
+> **In 0.9.25.24–0.9.25.35**
+>
+> `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 1 of
+> its batches alone.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.58 -->
+
+> **In 1.0.0.25–1.0.0.57**
 >
 > `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 1 of
 > its batches alone.

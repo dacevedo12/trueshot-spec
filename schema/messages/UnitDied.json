@@ -63,8 +63,7 @@
           "type": "f32",
           "note": "How long the unit stays down, in seconds."
         }
-      ],
-      "note": "A client does nothing for a unit already dead."
+      ]
     },
     {
       "from": "0.9.25.24",
@@ -125,8 +124,7 @@
           "type": "f32",
           "note": "How long the unit stays down, in seconds."
         }
-      ],
-      "note": "A client does nothing for a unit already dead."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -218,8 +216,7 @@
           "type": "f32",
           "note": "How long the unit stays down, in seconds."
         }
-      ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it knows killer, and shows what that kind of unit shows for a kill."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -280,8 +277,7 @@
           "type": "f32",
           "note": "How long the unit stays down, in seconds."
         }
-      ],
-      "note": "A client does nothing for a unit already dead."
+      ]
     },
     {
       "from": "1.0.0.86",
@@ -342,8 +338,7 @@
           "type": "f32",
           "note": "How long the unit stays down, in seconds."
         }
-      ],
-      "note": "A client does nothing for a unit already dead."
+      ]
     },
     {
       "from": "1.0.0.96",
@@ -391,21 +386,18 @@
         },
         {
           "name": "damageType",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
           "type": "f32",
           "note": "How long the unit stays down, in seconds."
         }
-      ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it holds killer."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -422,13 +414,11 @@
         },
         {
           "name": "damageType",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -440,8 +430,7 @@
           "type": "u8",
           "note": "Any nonzero value leaves the unit standing rather than dead."
         }
-      ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it holds killer."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -494,13 +483,11 @@
         },
         {
           "name": "damageType",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "It has no effect; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -512,8 +499,7 @@
           "type": "u8",
           "note": "Any nonzero value leaves the unit standing rather than dead."
         }
-      ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it holds killer."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -530,13 +516,11 @@
         },
         {
           "name": "damageType",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "It has no effect; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -548,8 +532,7 @@
           "type": "u8",
           "note": "Any nonzero value leaves the unit standing rather than dead."
         }
-      ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it holds killer."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -566,13 +549,11 @@
         },
         {
           "name": "damageType",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "It has no effect; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -584,8 +565,7 @@
           "type": "u8",
           "note": "Any nonzero value leaves the unit standing rather than dead."
         }
-      ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it holds killer."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -602,13 +582,11 @@
         },
         {
           "name": "damageType",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "It has no effect; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -620,8 +598,7 @@
           "type": "u8",
           "note": "Any nonzero value leaves the unit standing rather than dead."
         }
-      ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it holds killer."
+      ]
     },
     {
       "from": "1.0.0.125",
@@ -638,13 +615,11 @@
         },
         {
           "name": "damageType",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "It has no effect; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -656,8 +631,7 @@
           "type": "u8",
           "note": "Any nonzero value leaves the unit standing rather than dead."
         }
-      ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it holds killer."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -715,8 +689,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -725,11 +698,9 @@
         },
         {
           "name": "standing",
-          "type": "u8",
-          "note": "Any nonzero value leaves the unit standing rather than dead. A champion then plays no death animation."
+          "type": "u8"
         }
-      ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, announces the kill, naming killer where it holds it, and puts the unit down by stayDown and standing."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -787,8 +758,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "A server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -800,8 +770,7 @@
           "type": "u8",
           "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says. Any nonzero value sets it."
         }
-      ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill."
+      ]
     },
     {
       "from": "1.0.0.135",
@@ -823,8 +792,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "A server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -836,8 +804,7 @@
           "type": "u8",
           "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says. Any nonzero value sets it."
         }
-      ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill."
+      ]
     },
     {
       "from": "1.0.0.136",
@@ -859,8 +826,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "A server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -872,8 +838,7 @@
           "type": "u8",
           "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says. Any nonzero value sets it."
         }
-      ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -895,8 +860,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "A server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -913,8 +877,7 @@
           "type": "u8",
           "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
         }
-      ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill."
+      ]
     },
     {
       "from": "1.0.0.139",
@@ -936,8 +899,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "A server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -954,8 +916,7 @@
           "type": "u8",
           "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
         }
-      ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -1018,8 +979,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -1058,8 +1018,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -1080,7 +1039,7 @@
     },
     {
       "from": "1.0.0.147",
-      "until": "1.0.0.150",
+      "until": "1.0.0.148",
       "channel": "events",
       "command": 158,
       "direction": "serverToClient",
@@ -1098,8 +1057,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -1130,6 +1088,57 @@
         }
       ],
       "note": "Where killer names a unit it knows, a client announces the kill for that unit, then the one kind picks. Where the unit is not already dead, it cancels the unit's cast and attack, and only where killer is nonzero puts the unit down, by stayDown and standing."
+    },
+    {
+      "from": "1.0.0.148",
+      "until": "1.0.0.150",
+      "channel": "events",
+      "command": 158,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with the death."
+        },
+        {
+          "name": "damageType",
+          "type": "u8",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "damageSource",
+          "type": "u8"
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the unit stays down, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "standing",
+              "width": 1,
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+        }
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -1204,8 +1213,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -1255,8 +1263,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u32",
-          "note": "A client reads it only where a minion dies."
+          "type": "u32"
         },
         {
           "name": "stayDown",
@@ -1285,7 +1292,7 @@
           "type": "u8"
         }
       ],
-      "note": "Where the unit is already dead, a client does nothing with the message and announces nothing. Otherwise it cancels the unit's cast and attack, and only where killer is nonzero puts the unit down, by stayDown and standing."
+      "note": "Where the unit is already dead, a client does nothing with the message and announces nothing."
     },
     {
       "from": "3.01.0.1",
@@ -1307,8 +1314,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u32",
-          "note": "A client reads it only where a minion dies."
+          "type": "u32"
         },
         {
           "name": "stayDown",
@@ -1411,8 +1417,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u32",
-          "note": "A client reads it only where a minion dies."
+          "type": "u32"
         },
         {
           "name": "stayDown",
@@ -1440,8 +1445,7 @@
           "name": "kind",
           "type": "u8"
         }
-      ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing."
+      ]
     },
     {
       "from": "3.6.0.388",
@@ -1544,8 +1548,7 @@
           "name": "kind",
           "type": "u8"
         }
-      ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill."
+      ]
     },
     {
       "from": "3.10.0.237",
@@ -1647,13 +1650,63 @@
         },
         {
           "name": "kind",
-          "type": "u8",
-          "note": "Which kill killer is credited with: zero a neutral monster's, nonzero a minion's."
+          "type": "u8"
         }
       ]
     },
     {
       "from": "4.1.0.171",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 157,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with the death."
+        },
+        {
+          "name": "damageType",
+          "type": "u32",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "damageSource",
+          "type": "u32",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the unit stays down, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "standing",
+              "width": 1,
+              "note": "Set to leave the unit standing as a husk rather than dead: no time of death, and for a champion no death animation and no death screen. A turret kept after death behaves so whatever this says."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
       "until": "4.5.0.260",
       "channel": "events",
       "command": 157,

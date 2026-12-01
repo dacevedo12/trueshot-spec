@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "MapProp",
   "system": "units",
-  "note": "What a server sends to place a prop on the map: a thing that stands there and is looked at rather than one that acts. The header carries zero or names the object this is about, and a client accepts either.",
+  "note": "What a server sends to place a prop on the map: a thing that stands there and is looked at rather than one that acts.",
   "revisions": [
     {
       "from": "1.0.0.110",
@@ -11,7 +11,7 @@
       "command": 206,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header, and makes every prop a level prop.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header, and makes every prop a level prop.",
       "fields": [
         {
           "name": "prop",
@@ -89,7 +89,6 @@
       "command": 207,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header.",
       "fields": [
         {
           "name": "prop",
@@ -121,7 +120,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -133,7 +132,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -150,8 +148,7 @@
         },
         {
           "name": "unused",
-          "type": "u8",
-          "note": "Unused; a client reads nothing here."
+          "type": "u8"
         },
         {
           "name": "skillLevel",
@@ -166,7 +163,6 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header.",
       "fields": [
         {
           "name": "prop",
@@ -198,7 +194,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -210,7 +206,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -227,8 +222,7 @@
         },
         {
           "name": "unused",
-          "type": "u8",
-          "note": "Unused; a client reads nothing here."
+          "type": "u8"
         },
         {
           "name": "skillLevel",
@@ -243,7 +237,6 @@
       "command": 209,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header.",
       "fields": [
         {
           "name": "prop",
@@ -275,7 +268,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -287,7 +280,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -304,8 +296,7 @@
         },
         {
           "name": "unused",
-          "type": "u8",
-          "note": "Unused; a client reads nothing here."
+          "type": "u8"
         },
         {
           "name": "skillLevel",
@@ -320,7 +311,6 @@
       "command": 209,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header.",
       "fields": [
         {
           "name": "prop",
@@ -350,7 +340,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -367,8 +356,7 @@
         },
         {
           "name": "unused",
-          "type": "u8",
-          "note": "Unused; a client reads nothing here."
+          "type": "u8"
         },
         {
           "name": "skillLevel",
@@ -378,17 +366,14 @@
           "name": "flags",
           "type": "bits",
           "size": 1,
-          "note": "How the prop is loaded.",
           "bits": [
             {
               "name": "nameIsAsset",
-              "width": 1,
-              "note": "Set to load the prop's art under name rather than asset."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
+              "width": 7
             }
           ]
         },
@@ -397,7 +382,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -415,7 +400,6 @@
       "command": 210,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header.",
       "fields": [
         {
           "name": "prop",
@@ -445,7 +429,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -462,8 +445,7 @@
         },
         {
           "name": "unused",
-          "type": "u8",
-          "note": "Unused; a client reads nothing here."
+          "type": "u8"
         },
         {
           "name": "skillLevel",
@@ -473,17 +455,14 @@
           "name": "flags",
           "type": "bits",
           "size": 1,
-          "note": "How the prop is loaded.",
           "bits": [
             {
               "name": "nameIsAsset",
-              "width": 1,
-              "note": "Set to load the prop's art under name rather than asset."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
+              "width": 7
             }
           ]
         },
@@ -492,7 +471,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -510,7 +489,6 @@
       "command": 215,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header.",
       "fields": [
         {
           "name": "prop",
@@ -570,7 +548,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -597,7 +574,6 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. A client deletes no object first: where one already holds the prop's id, both answer to it.",
           "values": {
             "0": {
               "name": "active",
@@ -605,7 +581,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, position, rotation (yaw, pitch, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead. A client always makes a new scenery prop; one already standing under that name stays."
+              "note": "Uses name, asset, position, rotation (yaw, pitch, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead."
             }
           }
         },
@@ -614,7 +590,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -632,7 +608,6 @@
       "command": 216,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header.",
       "fields": [
         {
           "name": "prop",
@@ -692,7 +667,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -719,7 +693,6 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. A client deletes no object first: where one already holds the prop's id, both answer to it.",
           "values": {
             "0": {
               "name": "active",
@@ -727,7 +700,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, position, rotation (yaw, pitch, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead. A client always makes a new scenery prop; one already standing under that name stays."
+              "note": "Uses name, asset, position, rotation (yaw, pitch, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead."
             }
           }
         },
@@ -736,7 +709,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -754,7 +727,7 @@
       "command": 217,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -872,132 +845,12 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.128",
-      "channel": "events",
-      "command": 217,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
-      "fields": [
-        {
-          "name": "prop",
-          "type": "u32",
-          "note": "The name the prop answers to, so later messages can name it."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "Which network node the object belongs to. It is a field of its own, not the leading byte of the name beside it."
-        },
-        {
-          "name": "atX",
-          "type": "f32",
-          "note": "Where the prop stands, along one ground axis, in world units."
-        },
-        {
-          "name": "atY",
-          "type": "f32",
-          "note": "Where the prop stands, in height, in world units."
-        },
-        {
-          "name": "atZ",
-          "type": "f32",
-          "note": "Where the prop stands, along the other ground axis, in world units."
-        },
-        {
-          "name": "rotationX",
-          "type": "f32",
-          "note": "For an active prop, x of the direction it faces."
-        },
-        {
-          "name": "rotationY",
-          "type": "f32",
-          "note": "For an active prop, y of its facing, which does not turn it."
-        },
-        {
-          "name": "rotationZ",
-          "type": "f32",
-          "note": "For scenery, the roll in degrees, a turn about the z axis. For an active prop, z of the direction it faces."
-        },
-        {
-          "name": "offsetX",
-          "type": "f32"
-        },
-        {
-          "name": "offsetY",
-          "type": "f32"
-        },
-        {
-          "name": "offsetZ",
-          "type": "f32"
-        },
-        {
-          "name": "side",
-          "type": "bits",
-          "note": "The side the prop belongs to.",
-          "size": 4,
-          "bits": [
-            {
-              "name": "side",
-              "width": 9,
-              "note": "The prop's side."
-            },
-            {
-              "name": "unused",
-              "width": 23,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "skillLevel",
-          "type": "u8",
-          "note": "Unused; a server writes zero."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "How far it is advanced."
-        },
-        {
-          "name": "kind",
-          "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. A client deletes no object first: where one already holds the prop's id, both answer to it.",
-          "values": {
-            "0": {
-              "name": "active",
-              "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
-            },
-            "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead."
-            }
-          }
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
-        },
-        {
-          "name": "asset",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.128",
       "until": "1.0.0.132",
       "channel": "events",
       "command": 217,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1037,7 +890,7 @@
         {
           "name": "rotationZ",
           "type": "f32",
-          "note": "For scenery, the roll in degrees, a turn about the z axis. For an active prop, z of the direction it faces."
+          "note": "For an active prop, z of the direction it faces."
         },
         {
           "name": "offsetX",
@@ -1054,7 +907,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -1082,7 +934,6 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. An object already holding the prop's id is not deleted.",
           "values": {
             "0": {
               "name": "active",
@@ -1090,7 +941,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, position, rotation and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead."
+              "note": "Where the map has a placement point of the same name, its position is used instead."
             }
           }
         },
@@ -1099,14 +950,13 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "size": 64
         }
       ]
     },
@@ -1117,7 +967,7 @@
       "command": 218,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1240,7 +1090,7 @@
       "command": 218,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1300,7 +1150,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -1328,15 +1177,13 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. An object already holding the prop's id is not deleted.",
           "values": {
             "0": {
               "name": "active",
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead."
+              "name": "scenery"
             }
           }
         },
@@ -1345,7 +1192,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1363,7 +1210,7 @@
       "command": 220,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1423,7 +1270,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -1451,15 +1297,13 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. An object already holding the prop's id is not deleted.",
           "values": {
             "0": {
               "name": "active",
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead."
+              "name": "scenery"
             }
           }
         },
@@ -1468,7 +1312,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1486,7 +1330,7 @@
       "command": 218,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1546,7 +1390,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -1574,15 +1417,13 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. An object already holding the prop's id is not deleted.",
           "values": {
             "0": {
               "name": "active",
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead."
+              "name": "scenery"
             }
           }
         },
@@ -1591,7 +1432,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1609,7 +1450,7 @@
       "command": 220,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1669,7 +1510,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -1697,15 +1537,13 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. An object already holding the prop's id is not deleted.",
           "values": {
             "0": {
               "name": "active",
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead."
+              "name": "scenery"
             }
           }
         },
@@ -1714,7 +1552,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1732,7 +1570,7 @@
       "command": 219,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1792,7 +1630,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -1820,15 +1657,13 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. An object already holding the prop's id is not deleted.",
           "values": {
             "0": {
               "name": "active",
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead."
+              "name": "scenery"
             }
           }
         },
@@ -1837,7 +1672,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1855,7 +1690,7 @@
       "command": 219,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX; none is wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX; none is wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1978,7 +1813,7 @@
       "command": 221,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2038,7 +1873,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -2066,15 +1900,13 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value.",
           "values": {
             "0": {
               "name": "active",
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
+              "name": "scenery"
             }
           }
         },
@@ -2083,7 +1915,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2101,7 +1933,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2161,7 +1993,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 4,
           "bits": [
             {
@@ -2189,15 +2020,13 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value.",
           "values": {
             "0": {
               "name": "active",
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
+              "name": "scenery"
             }
           }
         },
@@ -2206,7 +2035,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2224,7 +2053,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2284,7 +2113,6 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to.",
           "size": 2,
           "bits": [
             {
@@ -2312,15 +2140,13 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value.",
           "values": {
             "0": {
               "name": "active",
               "note": "Uses name, asset, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
+              "name": "scenery"
             }
           }
         },
@@ -2329,7 +2155,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2347,7 +2173,7 @@
       "command": 205,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2470,7 +2296,7 @@
       "command": 205,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2530,7 +2356,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
+          "note": "The side the prop belongs to.",
           "size": 2,
           "bits": [
             {
@@ -2558,15 +2384,12 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value.",
           "values": {
             "0": {
-              "name": "active",
-              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+              "name": "active"
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
+              "name": "scenery"
             }
           }
         },
@@ -2575,7 +2398,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2593,7 +2416,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2653,7 +2476,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
+          "note": "The side the prop belongs to.",
           "size": 2,
           "bits": [
             {
@@ -2681,15 +2504,12 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value.",
           "values": {
             "0": {
-              "name": "active",
-              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+              "name": "active"
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
+              "name": "scenery"
             }
           }
         },
@@ -2698,7 +2518,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2711,12 +2531,12 @@
     },
     {
       "from": "3.03.0.198",
-      "until": "3.6.0.388",
+      "until": "3.04.0.78",
       "channel": "events",
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2838,13 +2658,139 @@
       ]
     },
     {
+      "from": "3.04.0.78",
+      "until": "3.6.0.388",
+      "channel": "events",
+      "command": 208,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "fields": [
+        {
+          "name": "prop",
+          "type": "u32",
+          "note": "The name the prop answers to, so later messages can name it."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to. It is a field of its own, not the leading byte of the name beside it."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the prop wears."
+        },
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the prop stands, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where the prop stands, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where the prop stands, along the other ground axis, in world units."
+        },
+        {
+          "name": "rotationX",
+          "type": "f32",
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +y toward +z. For an active prop, x of the direction it faces."
+        },
+        {
+          "name": "rotationY",
+          "type": "f32",
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x. For an active prop, y of its facing, which does not turn it."
+        },
+        {
+          "name": "rotationZ",
+          "type": "f32",
+          "note": "For scenery, the roll in degrees: a turn about the z axis, positive turning +x toward +y. For an active prop, z of the direction it faces."
+        },
+        {
+          "name": "offsetX",
+          "type": "f32",
+          "note": "What is added to where it stands, along one ground axis, in world units."
+        },
+        {
+          "name": "offsetY",
+          "type": "f32",
+          "note": "What is added to where it stands, in height, in world units."
+        },
+        {
+          "name": "offsetZ",
+          "type": "f32",
+          "note": "What is added to where it stands, along the other ground axis, in world units."
+        },
+        {
+          "name": "side",
+          "type": "bits",
+          "note": "The side the prop belongs to.",
+          "size": 2,
+          "bits": [
+            {
+              "name": "side",
+              "width": 9,
+              "note": "The prop's side."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "skillLevel",
+          "type": "u8",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "rank",
+          "type": "u8",
+          "note": "How far it is advanced."
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "values": {
+            "0": {
+              "name": "active",
+              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+            },
+            "1": {
+              "name": "scenery"
+            }
+          }
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "Written out in full and padded with zero bytes to the width above."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name the client loads its art and sound under, written and padded as above."
+        }
+      ]
+    },
+    {
       "from": "3.6.0.388",
       "until": "3.7.0.328",
       "channel": "events",
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2972,7 +2918,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -3037,7 +2983,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
+          "note": "The side the prop belongs to.",
           "size": 2,
           "bits": [
             {
@@ -3065,15 +3011,12 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. A client first deletes any object holding the prop's id, whatever the kind.",
           "values": {
             "0": {
-              "name": "active",
-              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+              "name": "active"
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
+              "name": "scenery"
             }
           }
         },
@@ -3082,7 +3025,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -3100,7 +3043,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -3228,7 +3171,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -3293,7 +3236,7 @@
         {
           "name": "side",
           "type": "bits",
-          "note": "The side the prop belongs to. A server sends 300, the neutral side.",
+          "note": "The side the prop belongs to.",
           "size": 2,
           "bits": [
             {
@@ -3321,15 +3264,12 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of prop it is; a client makes nothing for any other value. A client first deletes any object holding the prop's id, whatever the kind.",
           "values": {
             "0": {
-              "name": "active",
-              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset."
+              "name": "active"
             },
             "1": {
-              "name": "scenery",
-              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank."
+              "name": "scenery"
             }
           }
         },
@@ -3338,7 +3278,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -3490,11 +3430,11 @@
           "note": "The name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
     },
     {
       "from": "4.1.0.171",
-      "until": "4.11.0.386",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 207,
       "direction": "serverToClient",
@@ -3633,10 +3573,294 @@
           "note": "The name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
+    },
+    {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 207,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "prop",
+          "type": "u32",
+          "note": "The name the prop answers to, so later messages can name it."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to. It is a field of its own, not the leading byte of the name beside it."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the prop wears."
+        },
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the prop stands, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where the prop stands, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where the prop stands, along the other ground axis, in world units."
+        },
+        {
+          "name": "rotationX",
+          "type": "f32",
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +y toward +z. For an active prop, x of the direction it faces."
+        },
+        {
+          "name": "rotationY",
+          "type": "f32",
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x. For an active prop, y of its facing, which does not turn it."
+        },
+        {
+          "name": "rotationZ",
+          "type": "f32",
+          "note": "For scenery, the roll in degrees: a turn about the z axis, positive turning +x toward +y. For an active prop, z of the direction it faces."
+        },
+        {
+          "name": "offsetX",
+          "type": "f32",
+          "note": "What is added to where it stands, along one ground axis, in world units."
+        },
+        {
+          "name": "offsetY",
+          "type": "f32",
+          "note": "What is added to where it stands, in height, in world units."
+        },
+        {
+          "name": "offsetZ",
+          "type": "f32",
+          "note": "What is added to where it stands, along the other ground axis, in world units."
+        },
+        {
+          "name": "scaleX",
+          "type": "f32",
+          "note": "What its drawn size is scaled by, along one ground axis."
+        },
+        {
+          "name": "scaleY",
+          "type": "f32",
+          "note": "What its drawn size is scaled by, in height."
+        },
+        {
+          "name": "scaleZ",
+          "type": "f32",
+          "note": "What its drawn size is scaled by, along the other ground axis."
+        },
+        {
+          "name": "side",
+          "type": "bits",
+          "note": "The side the prop belongs to.",
+          "size": 2,
+          "bits": [
+            {
+              "name": "side",
+              "width": 9,
+              "note": "The prop's side."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "skillLevel",
+          "type": "u8",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "rank",
+          "type": "u8",
+          "note": "How far it is advanced."
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "values": {
+            "0": {
+              "name": "active",
+              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+            },
+            "1": {
+              "name": "scenery",
+              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees), offset and scale; not side or rank."
+            }
+          }
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "Written out in full and padded with zero bytes to the width above."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name the client loads its art and sound under, written and padded as above."
+        }
+      ],
+      "note": "A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
     },
     {
       "from": "4.11.0.386",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 208,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "prop",
+          "type": "u32",
+          "note": "The name the prop answers to, so later messages can name it."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to. It is a field of its own, not the leading byte of the name beside it."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the prop wears."
+        },
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the prop stands, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where the prop stands, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where the prop stands, along the other ground axis, in world units."
+        },
+        {
+          "name": "rotationX",
+          "type": "f32",
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +y toward +z. For an active prop, x of the direction it faces."
+        },
+        {
+          "name": "rotationY",
+          "type": "f32",
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x. For an active prop, y of its facing, which does not turn it."
+        },
+        {
+          "name": "rotationZ",
+          "type": "f32",
+          "note": "For scenery, the roll in degrees: a turn about the z axis, positive turning +x toward +y. For an active prop, z of the direction it faces."
+        },
+        {
+          "name": "offsetX",
+          "type": "f32",
+          "note": "What is added to where it stands, along one ground axis, in world units."
+        },
+        {
+          "name": "offsetY",
+          "type": "f32",
+          "note": "What is added to where it stands, in height, in world units."
+        },
+        {
+          "name": "offsetZ",
+          "type": "f32",
+          "note": "What is added to where it stands, along the other ground axis, in world units."
+        },
+        {
+          "name": "scaleX",
+          "type": "f32",
+          "note": "What its drawn size is scaled by, along one ground axis."
+        },
+        {
+          "name": "scaleY",
+          "type": "f32",
+          "note": "What its drawn size is scaled by, in height."
+        },
+        {
+          "name": "scaleZ",
+          "type": "f32",
+          "note": "What its drawn size is scaled by, along the other ground axis."
+        },
+        {
+          "name": "side",
+          "type": "bits",
+          "note": "The side the prop belongs to.",
+          "size": 2,
+          "bits": [
+            {
+              "name": "side",
+              "width": 9,
+              "note": "The prop's side."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "skillLevel",
+          "type": "u8",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "rank",
+          "type": "u8",
+          "note": "How far it is advanced."
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "values": {
+            "0": {
+              "name": "active",
+              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+            },
+            "1": {
+              "name": "scenery",
+              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees), offset and scale; not side or rank."
+            }
+          }
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "Written out in full and padded with zero bytes to the width above."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name the client loads its art and sound under, written and padded as above."
+        }
+      ],
+      "note": "A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
+    },
+    {
+      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "events",
       "command": 208,
@@ -3776,7 +4000,7 @@
           "note": "The name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
     },
     {
       "from": "4.18.0.271",
@@ -3818,18 +4042,15 @@
         },
         {
           "name": "rotationX",
-          "type": "f32",
-          "note": "For scenery, an angle the prop is turned by about a ground axis, in degrees. For an active prop, the first part of the direction it faces."
+          "type": "f32"
         },
         {
           "name": "rotationY",
-          "type": "f32",
-          "note": "For scenery, an angle the prop is turned by about the upright axis, in degrees."
+          "type": "f32"
         },
         {
           "name": "rotationZ",
-          "type": "f32",
-          "note": "For scenery, an angle the prop is turned by about the other ground axis, in degrees. For an active prop, the second part of the direction it faces."
+          "type": "f32"
         },
         {
           "name": "offsetX",
@@ -3863,8 +4084,7 @@
         },
         {
           "name": "side",
-          "type": "u16",
-          "note": "The side the prop belongs to."
+          "type": "u16"
         },
         {
           "name": "rank",
@@ -3877,15 +4097,14 @@
         },
         {
           "name": "kind",
-          "type": "u32",
-          "note": "What sort of prop it is."
+          "type": "u32"
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -4013,7 +4232,8 @@
           "size": 64,
           "note": "The name the client loads its art and sound under, written and padded as above."
         }
-      ]
+      ],
+      "note": "The header carries zero or names the object this is about, and a client accepts either."
     }
   ]
 }

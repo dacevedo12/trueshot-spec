@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Register",
+  "version": "1.0.0.150",
+  "note": "Laid out as a 1.0.0.150 client sends it.",
+  "key": "000102030405060708090a0b0c0d0e0f",
+  "bytes": "00281f0a0000000001000000000000000e979800893fa0c88cfc47ab0092d208",
+  "fields": {
+    "command": 0,
+    "leading": "281f0a",
+    "clientId": 0,
+    "playerId": "1",
+    "version": 10000142,
+    "proof": "1",
+    "trailing": "0092d208"
+  }
+}

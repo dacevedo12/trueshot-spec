@@ -352,9 +352,51 @@ states.
 
 ## Quick chat
 
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
-> **In 3.13–4.20**
+> **In 3.13**
+>
+> Quick chat is a feature a server leaves off. A client sends a quick chat on
+> channel 6 only where `VersionSync`'s features turn quick chat on. This
+> specification records no layout for channel 6.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> Quick chat is a feature a server leaves off. This specification records no layout for channel 6.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> Quick chat is a feature a server leaves off. A client sends a quick chat on
+> channel 6 only where `VersionSync`'s features turn quick chat on. This
+> specification records no layout for channel 6.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> Quick chat is a feature a server leaves off. This specification records no layout for channel 6.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> Quick chat is a feature a server leaves off. A client sends a quick chat on
+> channel 6 only where `VersionSync`'s features turn quick chat on. This
+> specification records no layout for channel 6.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> Quick chat is a feature a server leaves off. This specification records no layout for channel 6.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > Quick chat is a feature a server leaves off. A client sends a quick chat on
 > channel 6 only where `VersionSync`'s features turn quick chat on. This

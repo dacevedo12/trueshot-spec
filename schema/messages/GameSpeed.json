@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "GameSpeed",
   "system": "match",
-  "note": "What a server sends to set how fast the game's clock runs. A client shows the new speed over its champion. The header carries zero.",
+  "note": "What a server sends to set how fast the game's clock runs. The header carries zero.",
   "revisions": [
     {
       "from": "0.9.22.14",
@@ -33,7 +33,7 @@
           "note": "How fast, 1 being normal. A client sets no bound."
         }
       ],
-      "note": "Sent while paused, it takes effect at once, and play runs at that speed."
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect at once, and play runs at that speed."
     },
     {
       "from": "0.9.25.36",
@@ -46,10 +46,9 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast, 1 being normal. A client applies it as given, with no limit."
+          "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect at once."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -65,7 +64,7 @@
           "note": "How fast, 1 being normal. A client applies it as given, with no limit."
         }
       ],
-      "note": "It takes effect at once, so sent while paused it ends the pause."
+      "note": "A client shows the new speed over its champion. It takes effect at once, so sent while paused it ends the pause."
     },
     {
       "from": "1.0.0.61",
@@ -78,10 +77,9 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast, 1 being normal. A client applies it as given, with no limit."
+          "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect at once."
+      ]
     },
     {
       "from": "1.0.0.63",
@@ -94,14 +92,13 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast, 1 being normal. A client takes the value as sent, with no limit."
+          "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect at once."
+      ]
     },
     {
       "from": "1.0.0.70",
-      "until": "1.0.0.74",
+      "until": "1.0.0.72",
       "channel": "events",
       "command": 138,
       "direction": "serverToClient",
@@ -114,6 +111,21 @@
         }
       ],
       "note": "Sent while paused, it takes effect at once: a nonzero speed starts the clock again."
+    },
+    {
+      "from": "1.0.0.72",
+      "until": "1.0.0.74",
+      "channel": "events",
+      "command": 138,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast, 1 being normal."
+        }
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -129,7 +141,7 @@
           "note": "How fast, 1 being normal; 0 stops the clock. A client takes the value as sent, with no limit."
         }
       ],
-      "note": "Sent while paused, it takes effect at once: a nonzero speed starts the clock again."
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect at once: a nonzero speed starts the clock again."
     },
     {
       "from": "1.0.0.75",
@@ -142,13 +154,27 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast, 1 being normal; 0 pauses the game."
+          "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "It takes effect at once: a nonzero speed sent while paused resumes the game."
+      ]
     },
     {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 143,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast, 1 being normal."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 143,
@@ -161,7 +187,7 @@
           "note": "How fast, 1 being normal; 0 pauses the game."
         }
       ],
-      "note": "It takes effect at once: a nonzero speed sent while paused resumes the game."
+      "note": "A client shows the new speed over its champion. It takes effect at once: a nonzero speed sent while paused resumes the game."
     },
     {
       "from": "1.0.0.97",
@@ -192,8 +218,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "It takes effect at once: a nonzero speed sent while paused resumes the game."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -208,8 +233,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "It takes effect at once: a nonzero speed sent while paused resumes the game."
+      ]
     },
     {
       "from": "1.0.0.104",
@@ -224,8 +248,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "It takes effect at once: a nonzero speed sent while paused resumes the game."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -240,8 +263,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "It takes effect at once: a nonzero speed sent while paused resumes the game."
+      ]
     },
     {
       "from": "1.0.0.109",
@@ -256,8 +278,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "It takes effect at once: a nonzero speed sent while paused resumes the game."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -273,7 +294,7 @@
           "note": "How fast, 1 being normal."
         }
       ],
-      "note": "It takes effect at once: a speed other than zero sent during a hold ends the hold, and a Resumed after it changes nothing."
+      "note": "A client shows the new speed over its champion. It takes effect at once: a speed other than zero sent during a hold ends the hold, and a Resumed after it changes nothing."
     },
     {
       "from": "1.0.0.111",
@@ -292,6 +313,68 @@
     },
     {
       "from": "1.0.0.126",
+      "until": "1.0.0.127",
+      "channel": "events",
+      "command": 19,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast, 1 being normal. Zero stops the clock as a pause does, and a client then holds any later GameSpeed until the game resumes."
+        }
+      ],
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
+    },
+    {
+      "from": "1.0.0.127",
+      "until": "1.0.0.132",
+      "channel": "events",
+      "command": 19,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast, 1 being normal."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.132",
+      "until": "1.0.0.133",
+      "channel": "events",
+      "command": 19,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast, 1 being normal. Zero stops the clock as a pause does, and a client then holds any later GameSpeed until the game resumes."
+        }
+      ],
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.140",
+      "channel": "events",
+      "command": 19,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast, 1 being normal."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
       "until": "1.0.0.141",
       "channel": "events",
       "command": 19,
@@ -304,7 +387,7 @@
           "note": "How fast, 1 being normal. Zero stops the clock as a pause does, and a client then holds any later GameSpeed until the game resumes."
         }
       ],
-      "note": "Sent while paused, it takes effect on resuming."
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
     },
     {
       "from": "1.0.0.141",
@@ -319,8 +402,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect on resuming."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -335,8 +417,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect on resuming."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -352,7 +433,7 @@
           "note": "How fast, 1 being normal. In a match it plays, a client keeps it between 0 and 10; playing back a replay or a watched match, it takes it as given."
         }
       ],
-      "note": "Sent while paused, it takes effect on resuming."
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
     },
     {
       "from": "1.0.0.151",
@@ -365,10 +446,9 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast, 1 being normal. In a match it plays, a client keeps it between 0 and 10."
+          "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect on resuming."
+      ]
     },
     {
       "from": "3.03.0.198",
@@ -384,7 +464,7 @@
           "note": "How fast, 1 being normal. A client keeps it between 0 and 10 in a match it plays, and takes it as given while it plays a match back, from a replay, a spectator stream or over its game connection."
         }
       ],
-      "note": "Sent while paused, it takes effect on resuming."
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
     },
     {
       "from": "3.04.0.78",
@@ -399,8 +479,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect on resuming."
+      ]
     },
     {
       "from": "3.6.0.388",
@@ -416,7 +495,7 @@
           "note": "How fast, 1 being normal. A client keeps it between 0 and 10 in a match it plays."
         }
       ],
-      "note": "Sent while paused, it takes effect on resuming."
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
     },
     {
       "from": "3.7.0.328",
@@ -431,11 +510,41 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect on resuming."
+      ]
     },
     {
       "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 18,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast, 1 being normal. A client keeps it between 0 and 10, except while it plays back a replay."
+        }
+      ],
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 18,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast, 1 being normal."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "events",
       "command": 18,
@@ -448,7 +557,7 @@
           "note": "How fast, 1 being normal. A client keeps it between 0 and 10, except while it plays back a replay."
         }
       ],
-      "note": "Sent while paused, it takes effect on resuming."
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
     },
     {
       "from": "3.14.0.700",
@@ -463,8 +572,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect on resuming."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -480,7 +588,7 @@
           "note": "How fast, 1 being normal. A client limits it only in a match it plays; while it watches a match, from a stream or a replay, it takes it as given."
         }
       ],
-      "note": "Sent while paused, it takes effect on resuming."
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
     },
     {
       "from": "4.5.0.260",
@@ -495,8 +603,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect on resuming."
+      ]
     },
     {
       "from": "4.17.0.233",
@@ -512,7 +619,7 @@
           "note": "How fast, 1 being normal. A client keeps it between 0 and 10, except while it plays a replay."
         }
       ],
-      "note": "Sent while paused, it takes effect on resuming."
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
     },
     {
       "from": "4.18.0.271",
@@ -527,8 +634,7 @@
           "type": "f32",
           "note": "How fast, 1 being normal."
         }
-      ],
-      "note": "Sent while paused, it takes effect on resuming."
+      ]
     },
     {
       "from": "4.20.0.315",
@@ -544,7 +650,7 @@
           "note": "How fast, 1 being normal. A client keeps it between 0 and 10, except while it plays back a replay, where it takes it as sent. The speed it shows is the value as sent."
         }
       ],
-      "note": "Sent while paused, it takes effect on resuming."
+      "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."
     }
   ]
 }

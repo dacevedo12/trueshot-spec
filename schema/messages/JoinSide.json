@@ -46,13 +46,11 @@
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the client asking."
+          "type": "u32"
         },
         {
           "name": "side",
-          "type": "u32",
-          "note": "The side it asks for."
+          "type": "u32"
         }
       ],
       "note": "It asks for a seat on one of the two sides."

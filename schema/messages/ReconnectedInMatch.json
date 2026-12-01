@@ -77,11 +77,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the client is playing, in the state StartGame puts it in; 1 at any other time, including after GameEnded."
+          "type": "u8"
         }
-      ],
-      "note": "A client dropped while playing connects again only where its player agrees; one dropped while loading leaves, once it has its own client id."
+      ]
     },
     {
       "from": "1.0.0.63",
@@ -93,11 +91,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the client is playing, in the state StartGame puts it in; 1 at any other time, including after GameEnded."
+          "type": "u8"
         }
-      ],
-      "note": "A client dropped while playing connects again only where its player agrees; one dropped while loading leaves, once it has its own client id."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -128,8 +124,7 @@
           "type": "u8",
           "note": "Zero while the match StartGame began is running, 1 otherwise: before StartGame, and once the match has ended."
         }
-      ],
-      "note": "A client dropped while playing connects again only where its player agrees."
+      ]
     },
     {
       "from": "1.0.0.82",
@@ -144,8 +139,7 @@
           "type": "u8",
           "note": "Zero while the match StartGame began is running, 1 otherwise: before StartGame, and once the match has ended."
         }
-      ],
-      "note": "A client dropped while playing connects again only where its player agrees."
+      ]
     },
     {
       "from": "1.0.0.86",
@@ -176,8 +170,7 @@
           "type": "u8",
           "note": "Zero while the match StartGame began is running, 1 otherwise: before StartGame, and once the match has ended."
         }
-      ],
-      "note": "A client sends it right after the server answers its registration with its own player id, on every connection, the first included. A client dropped while playing connects again only where its player agrees."
+      ]
     },
     {
       "from": "1.0.0.96",
@@ -205,11 +198,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match StartGame began is running."
+          "type": "u8"
         }
-      ],
-      "note": "A client dropped while playing does not connect again by itself; one dropped while loading leaves, once it holds its own client id."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -221,11 +212,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match StartGame began is running."
+          "type": "u8"
         }
-      ],
-      "note": "A client dropped while playing does not connect again by itself; one dropped while loading leaves, once it holds its own client id."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -237,11 +226,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match StartGame began is running."
+          "type": "u8"
         }
-      ],
-      "note": "A client dropped while playing does not connect again by itself; one dropped while loading leaves, once it holds its own client id."
+      ]
     },
     {
       "from": "1.0.0.109",
@@ -253,11 +240,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match StartGame began is running."
+          "type": "u8"
         }
-      ],
-      "note": "A client dropped while playing does not connect again by itself; one dropped while loading leaves, once it holds its own client id."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -285,11 +270,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match is in play."
+          "type": "u8"
         }
-      ],
-      "note": "A client sends it each time a connection is made, right after its registration request, without waiting for the answer."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -301,11 +284,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match is in play."
+          "type": "u8"
         }
-      ],
-      "note": "A client sends it each time a connection is made, right after its registration request, without waiting for the answer."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -317,11 +298,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match is in play."
+          "type": "u8"
         }
-      ],
-      "note": "A client sends it each time a connection is made, right after its registration request, without waiting for the answer."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -333,11 +312,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match is in play."
+          "type": "u8"
         }
-      ],
-      "note": "A client sends it each time a connection is made, right after its registration request, without waiting for the answer."
+      ]
     },
     {
       "from": "1.0.0.125",
@@ -349,15 +326,13 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match is in play."
+          "type": "u8"
         }
-      ],
-      "note": "A client sends it each time a connection is made, right after its registration request, without waiting for the answer."
+      ]
     },
     {
       "from": "1.0.0.126",
-      "until": "1.0.0.132",
+      "until": "1.0.0.127",
       "channel": "requests",
       "command": 164,
       "direction": "clientToServer",
@@ -370,6 +345,20 @@
         }
       ],
       "note": "A client sends it each time a connection is made, right after its registration request, without waiting for the answer."
+    },
+    {
+      "from": "1.0.0.127",
+      "until": "1.0.0.132",
+      "channel": "requests",
+      "command": 164,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "loading",
+          "type": "u8"
+        }
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -397,11 +386,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match is in play, 1 otherwise."
+          "type": "u8"
         }
-      ],
-      "note": "A client sends it on every connection it makes, the first included, without waiting for the registration answer."
+      ]
     },
     {
       "from": "1.0.0.135",
@@ -413,11 +400,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match is in play, 1 otherwise."
+          "type": "u8"
         }
-      ],
-      "note": "A client sends it on every connection it makes, the first included, without waiting for the registration answer."
+      ]
     },
     {
       "from": "1.0.0.136",
@@ -429,11 +414,9 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match is in play, 1 otherwise."
+          "type": "u8"
         }
-      ],
-      "note": "A client sends it on every connection it makes, the first included, without waiting for the registration answer."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -445,14 +428,26 @@
       "fields": [
         {
           "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match is in play, 1 otherwise."
+          "type": "u8"
         }
-      ],
-      "note": "A client sends it on every connection it makes, the first included, without waiting for the registration answer."
+      ]
     },
     {
       "from": "1.0.0.139",
+      "until": "1.0.0.140",
+      "channel": "requests",
+      "command": 166,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "loading",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
       "until": "1.0.0.141",
       "channel": "requests",
       "command": 166,
@@ -508,7 +503,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it as a connection comes up, without waiting for the registration answer, and only while the match is in play, so none on its first connection. It carries nothing of its own."
+      "note": "A client sends it as a connection comes up, without waiting for the registration answer, and only while the match is in play, so none on its first connection."
     },
     {
       "from": "1.0.0.148",
@@ -627,7 +622,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it once it has connected again to a match it was playing. It carries nothing of its own."
+      "note": "It carries nothing of its own."
     },
     {
       "from": "4.1.0.171",
@@ -637,7 +632,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it once it has connected again to a match it was playing. It carries nothing of its own."
+      "note": "It carries nothing of its own."
     },
     {
       "from": "4.4.0.1858",

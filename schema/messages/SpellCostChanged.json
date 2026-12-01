@@ -150,7 +150,7 @@
         {
           "name": "costType",
           "type": "u8",
-          "note": "How the amount applies. A client acts on 0 and 1 and ignores any other value.",
+          "note": "How the amount applies.",
           "values": {
             "0": {
               "name": "flat"
@@ -170,8 +170,7 @@
           "type": "f32",
           "note": "The amount."
         }
-      ],
-      "note": "A client applies it to its own champion, whatever the header names."
+      ]
     },
     {
       "from": "4.4.0.1858",

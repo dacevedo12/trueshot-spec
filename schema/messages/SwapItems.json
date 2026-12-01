@@ -26,6 +26,46 @@
     },
     {
       "from": "1.0.0.82",
+      "until": "1.0.0.87",
+      "channel": "requests",
+      "command": 48,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "from",
+          "type": "u8",
+          "note": "The slot the item leaves, 0 to 5."
+        },
+        {
+          "name": "to",
+          "type": "u8",
+          "note": "The slot it goes to, 0 to 5. A client never sends the slot named by from."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "requests",
+      "command": 48,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "from",
+          "type": "u8",
+          "note": "The slot the item leaves, 0 to 5."
+        },
+        {
+          "name": "to",
+          "type": "u8",
+          "note": "The slot it goes to, 0 to 5."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "requests",
       "command": 48,
@@ -134,13 +174,11 @@
       "fields": [
         {
           "name": "from",
-          "type": "u8",
-          "note": "The slot the item leaves."
+          "type": "u8"
         },
         {
           "name": "to",
-          "type": "u8",
-          "note": "The slot it goes to. A client never sends the slot named by from."
+          "type": "u8"
         }
       ]
     },
@@ -154,13 +192,11 @@
       "fields": [
         {
           "name": "from",
-          "type": "u8",
-          "note": "The slot the item leaves."
+          "type": "u8"
         },
         {
           "name": "to",
-          "type": "u8",
-          "note": "The slot it goes to. A client never sends the slot named by from."
+          "type": "u8"
         }
       ]
     },
@@ -270,13 +306,11 @@
       "fields": [
         {
           "name": "from",
-          "type": "u8",
-          "note": "The slot the item leaves."
+          "type": "u8"
         },
         {
           "name": "to",
-          "type": "u8",
-          "note": "The slot it goes to, never the one from names."
+          "type": "u8"
         }
       ]
     },
@@ -310,13 +344,11 @@
       "fields": [
         {
           "name": "from",
-          "type": "u8",
-          "note": "The slot the item leaves."
+          "type": "u8"
         },
         {
           "name": "to",
-          "type": "u8",
-          "note": "The slot it goes to, never the one from names."
+          "type": "u8"
         }
       ]
     },
@@ -350,18 +382,54 @@
       "fields": [
         {
           "name": "from",
-          "type": "u8",
-          "note": "The slot the item leaves."
+          "type": "u8"
         },
         {
           "name": "to",
-          "type": "u8",
-          "note": "The slot it goes to, never the one from names."
+          "type": "u8"
         }
       ]
     },
     {
       "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "requests",
+      "command": 32,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "from",
+          "type": "u8",
+          "note": "The slot the item leaves, which a client sends only from 0 to 5."
+        },
+        {
+          "name": "to",
+          "type": "u8",
+          "note": "The slot it goes to, never the one from names; a client sends only 0 to 5."
+        }
+      ]
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "requests",
+      "command": 32,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "from",
+          "type": "u8"
+        },
+        {
+          "name": "to",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "requests",
       "command": 32,
@@ -390,13 +458,11 @@
       "fields": [
         {
           "name": "from",
-          "type": "u8",
-          "note": "The slot the item leaves."
+          "type": "u8"
         },
         {
           "name": "to",
-          "type": "u8",
-          "note": "The slot it goes to, never the one from names."
+          "type": "u8"
         }
       ]
     },
@@ -430,13 +496,11 @@
       "fields": [
         {
           "name": "from",
-          "type": "u8",
-          "note": "The slot the item leaves, which a client sends only from 0 to 6."
+          "type": "u8"
         },
         {
           "name": "to",
-          "type": "u8",
-          "note": "The slot it goes to, never the one from names."
+          "type": "u8"
         }
       ]
     },
@@ -470,13 +534,11 @@
       "fields": [
         {
           "name": "from",
-          "type": "u8",
-          "note": "The slot the item leaves."
+          "type": "u8"
         },
         {
           "name": "to",
-          "type": "u8",
-          "note": "The slot it goes to, never the one from names."
+          "type": "u8"
         }
       ]
     },

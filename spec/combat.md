@@ -9,9 +9,9 @@ A server says a unit is swinging at another with `Attack`, or with
 breaks an attack off. `AttackSpeedBounds` puts a ceiling or a floor on how fast a
 unit attacks.
 
-<!-- holds from 0.8.13.26 up to 4.18.0.271 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–4.17**
+> **In 0.8.13.26–0.9.22.13**
 >
 > After `StopAttack`, a client clears the unit's attack whatever the message's
 > flags ask besides.
@@ -19,6 +19,55 @@ unit attacks.
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
 > **In 0.9.25.24–1.0.0.60**
+>
+> After `StopAttack`, a client clears the unit's attack whatever the message's
+> flags ask besides.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.127 -->
+
+> **In 1.0.0.74–1.0.0.126**
+>
+> After `StopAttack`, a client clears the unit's attack whatever the message's
+> flags ask besides.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+
+> **In 1.0.0.132–1.0.0.140**
+>
+> After `StopAttack`, a client clears the unit's attack whatever the message's
+> flags ask besides.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> After `StopAttack`, a client clears the unit's attack whatever the message's
+> flags ask besides.
+
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+
+> **In 3.03–3.6**
+>
+> After `StopAttack`, a client clears the unit's attack whatever the message's
+> flags ask besides.
+
+<!-- holds from 3.10.0.237 up to 4.18.0.271 -->
+
+> **In 3.10–4.17**
+>
+> After `StopAttack`, a client clears the unit's attack whatever the message's
+> flags ask besides.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client moves the attacker to the place `AttackFrom` gives only where it
+> stands more than 400 units from it.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
 >
 > A client moves the attacker to the place `AttackFrom` gives only where it
 > stands more than 400 units from it.
@@ -30,9 +79,37 @@ unit attacks.
 > A client moves the attacker to the place `AttackFrom` gives only where it
 > stands more than 400 units from it.
 
-<!-- holds from 1.0.0.86 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 1.0.0.86–3.10**
+> **In 1.0.0.86**
+>
+> A client moves the attacker to the place `AttackFrom` gives only where it
+> stands more than 400 units from it.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client moves the attacker to the place `AttackFrom` gives only where it
+> stands more than 400 units from it.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
+
+> **In 1.0.0.110–1.0.0.126**
+>
+> A client moves the attacker to the place `AttackFrom` gives only where it
+> stands more than 400 units from it.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client moves the attacker to the place `AttackFrom` gives only where it
+> stands more than 400 units from it.
+
+<!-- holds from 1.0.0.140 up to 3.11.0.306 -->
+
+> **In 1.0.0.140–3.10**
 >
 > A client moves the attacker to the place `AttackFrom` gives only where it
 > stands more than 400 units from it.
@@ -47,9 +124,57 @@ reports what each blow does with `Damage`.
 >
 > How long a swing takes comes from the champion's data and its attack speed.
 
-<!-- holds from 0.8.13.26 up to 3.11.0.306 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–3.10**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client ignores an `Attack` whose target it does not hold.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client ignores an `Attack` whose target it does not hold.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client ignores an `Attack` whose target it does not hold.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client ignores an `Attack` whose target it does not hold.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client ignores an `Attack` whose target it does not hold.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client ignores an `Attack` whose target it does not hold.
+
+<!-- holds from 1.0.0.126 up to 3.04.0.78 -->
+
+> **In 1.0.0.126–3.03**
+>
+> A client ignores an `Attack` whose target it does not hold.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client ignores an `Attack` whose target it does not hold.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
 >
 > A client ignores an `Attack` whose target it does not hold.
 
@@ -106,15 +231,63 @@ reports what each blow does with `Damage`.
 `TargetUnit` draws a unit's targeting beam at what it is attacking, where the
 target and the unit's own settings allow.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.97 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.96**
+> **In 0.8.13.26–0.9.22.13**
 >
 > Only a turret takes `TargetUnit`; every other unit ignores it.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
 
-> **In 0.9.25.24–1.0.0.86**
+> **In 0.9.25.24–1.0.0.96**
+>
+> Only a turret takes `TargetUnit`; every other unit ignores it.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion: a
+> client sets the mark only where the message names that champion, and clears
+> it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion: a
+> client sets the mark only where the message names that champion, and clears
+> it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion: a
+> client sets the mark only where the message names that champion, and clears
+> it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
 >
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
@@ -128,25 +301,75 @@ target and the unit's own settings allow.
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
-> **In 1.0.0.110–1.0.0.140**
+> **In 1.0.0.110**
 >
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
-<!-- holds from 1.0.0.147 up to 1.0.0.148 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.147**
+> **In 1.0.0.126**
 >
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
-<!-- holds from 1.0.0.150 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
 
-> **In 1.0.0.150–3.10**
+> **In 1.0.0.127–1.0.0.131**
+>
+> A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion: a
+> client sets the mark only where the message names that champion, and clears
+> it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion: a
+> client sets the mark only where the message names that champion, and clears
+> it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion: a
+> client sets the mark only where the message names that champion, and clears
+> it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion: a client sets the mark only where the message names that champion, and clears it for any other.
+
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+
+> **In 3.03–3.6**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion: a
+> client sets the mark only where the message names that champion, and clears
+> it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
 >
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
@@ -197,9 +420,44 @@ A champion's clicks can be made to attack the ground with `GroundAttackMode`.
 
 A server reports damage with `Damage`.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.141 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.140**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client shows nothing for `Damage` unless it holds the unit hurt; it need not
+> hold the unit dealing it.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+
+> **In 0.9.25.24–1.0.0.96**
+>
+> A client shows nothing for `Damage` unless it holds the unit hurt; it need not
+> hold the unit dealing it.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client shows nothing for `Damage` unless it holds the unit hurt; it need not
+> hold the unit dealing it.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client shows nothing for `Damage` unless it holds the unit hurt; it need not
+> hold the unit dealing it.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client shows nothing for `Damage` unless it holds the unit hurt; it need not
+> hold the unit dealing it.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
 >
 > A client shows nothing for `Damage` unless it holds the unit hurt; it need not
 > hold the unit dealing it.
@@ -243,9 +501,23 @@ A server reports damage with `Damage`.
 > Of the other results of `Damage`, 1 shows nothing, 2 a dodge and 5 a miss; 3
 > is critical, and 4 and any above 5 are normal.
 
-<!-- holds from 1.0.0.58 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.58 up to 1.0.0.97 -->
 
-> **In 1.0.0.58–1.0.0.110**
+> **In 1.0.0.58–1.0.0.96**
+>
+> A client reads only the low seven bits of a `Damage` result, so 128 and up act
+> as that value less 128. Of the other results, 1 shows nothing, 2 a dodge and 5
+> a miss; 3 is critical, and 4 and 6 to 127 are normal.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> Of the other results, 1 shows nothing, 2 a dodge and 5 a miss; 3 is critical, and 4 and 6 to 127 are normal.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
 >
 > A client reads only the low seven bits of a `Damage` result, so 128 and up act
 > as that value less 128. Of the other results, 1 shows nothing, 2 a dodge and 5
@@ -255,8 +527,7 @@ A server reports damage with `Damage`.
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> Of the other results of `Damage`, 1 shows nothing, 2 a dodge and 5 a miss; 3
-> is critical.
+> 3 is critical.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -269,16 +540,21 @@ A server reports damage with `Damage`.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> Of the other results of `Damage`, 1 shows nothing, 2 a dodge and 5 a miss; 3
-> is critical.
+> 3 is critical.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.140 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 1.0.0.132–1.0.0.139**
+> **In 1.0.0.132**
 >
 > A client reads only the low seven bits of a `Damage` result, so 128 and up act
 > as that value less 128. Of the other results, 1 shows nothing, 2 a dodge and 5
 > a miss; 3 is critical, and 4 and 6 to 127 are normal.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> Of the other results, 1 shows nothing, 2 a dodge and 5 a miss; 3 is critical, and 4 and 6 to 127 are normal.
 
 <!-- holds from 1.0.0.140 up to 4.21.0.0 -->
 
@@ -308,9 +584,30 @@ A server reports damage with `Damage`.
 > Of the other results of `Damage`, 1 shows nothing, 2 a dodge and 5 a miss; 3
 > is critical, and 4 and any above 5 are normal.
 
-<!-- holds from 3.10.0.237 up to 4.18.0.271 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.10–4.17**
+> **In 3.10**
+>
+> A client shows nothing at all for `Damage` unless it holds both the unit hurt
+> and the unit dealing it.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client shows nothing at all for `Damage` unless it holds both the unit hurt
+> and the unit dealing it.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client shows nothing at all for `Damage` unless it holds both the unit hurt
+> and the unit dealing it.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > A client shows nothing at all for `Damage` unless it holds both the unit hurt
 > and the unit dealing it.
@@ -321,9 +618,72 @@ A unit's death is `UnitDied`, a champion's `ChampionDied`, a building's
 `BuildingDied`, and an inhibitor's `InhibitorDied`. `ForceDeath` puts a unit
 into its death.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.141 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.140**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
 >
 > A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
 > puts a unit down only where a killer is named.
@@ -337,13 +697,6 @@ into its death.
 > holds the killer, and does nothing more. It puts a unit down only where a
 > killer is named.
 
-<!-- holds from 1.0.0.151 up to 1.0.0.154 -->
-
-> **In 1.0.0.151–1.0.0.153**
->
-> A client ignores `ChampionDied` naming a unit already dead, and puts a unit
-> down only where a killer is named.
-
 <!-- holds from 1.0.0.154 up to 3.01.0.1 -->
 
 > **In 1.0.0.154**
@@ -351,26 +704,26 @@ into its death.
 > A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
 > puts a unit down only where a killer is named.
 
-<!-- holds from 3.01.0.1 up to 3.03.0.198 -->
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
-> **In 3.01–3.02**
->
-> A client ignores `ChampionDied` naming a unit already dead, and puts a unit
-> down only where a killer is named.
-
-<!-- holds from 3.03.0.198 up to 3.14.0.700 -->
-
-> **In 3.03–3.13**
+> **In 3.03**
 >
 > A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
 > puts a unit down only where a killer is named.
 
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
-> **In 3.14–4.3**
+> **In 3.6**
 >
-> A client ignores `ChampionDied` naming a unit already dead, and puts a unit
-> down only where a killer is named.
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
+
+<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+
+> **In 3.10–3.13**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -378,13 +731,6 @@ into its death.
 >
 > A client ignores `ChampionDied` naming a champion already dead, and puts a
 > unit down only where a killer is named.
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> A client ignores `ChampionDied` naming a unit already dead, and puts a unit
-> down only where a killer is named.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -476,19 +822,29 @@ draws on its map with `UnitDiedOnMap`.
 
 `Revived` puts a champion back on the field.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.75 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.74**
+> **In 0.8.13.26–0.9.22.13**
 >
 > A client reads nothing from `Revived` or `Respawned`: each brings the
 > champion
 > back where it stands.
 
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 1.0.0.75–1.0.0.85**
+> **In 0.9.25.24–1.0.0.60**
 >
-> A client reads nothing from `Revived` or `Respawned`.
+> A client reads nothing from `Revived` or `Respawned`: each brings the
+> champion
+> back where it stands.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client reads nothing from `Revived` or `Respawned`: each brings the
+> champion
+> back where it stands.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -498,12 +854,6 @@ draws on its map with `UnitDiedOnMap`.
 > back at the first spawn point of its side, on the open ground nearest it.
 > `Revived` brings back a champion that is not dead too, first stopping it.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> A client reads nothing from `Revived` or `Respawned`.
-
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
@@ -512,9 +862,73 @@ draws on its map with `UnitDiedOnMap`.
 > champion
 > back where it stands.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126**
+>
+> A server can also bring a dead champion back at a place of its choosing
+> with `Respawned`, which keeps the champion's level, gold and spell ranks and
+> restores its health.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A server can also bring a dead champion back at a place of its choosing
+> with `Respawned`, which keeps the champion's level, gold and spell ranks and
+> restores its health.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A server can also bring a dead champion back at a place of its choosing
+> with `Respawned`, which keeps the champion's level, gold and spell ranks and
+> restores its health.
+
+<!-- holds from 1.0.0.150 up to 3.04.0.78 -->
+
+> **In 1.0.0.150–3.03**
+>
+> A server can also bring a dead champion back at a place of its choosing
+> with `Respawned`, which keeps the champion's level, gold and spell ranks and
+> restores its health.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A server can also bring a dead champion back at a place of its choosing
+> with `Respawned`, which keeps the champion's level, gold and spell ranks and
+> restores its health.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A server can also bring a dead champion back at a place of its choosing
+> with `Respawned`, which keeps the champion's level, gold and spell ranks and
+> restores its health.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A server can also bring a dead champion back at a place of its choosing
+> with `Respawned`, which keeps the champion's level, gold and spell ranks and
+> restores its health.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A server can also bring a dead champion back at a place of its choosing
+> with `Respawned`, which keeps the champion's level, gold and spell ranks and
+> restores its health.
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
 >
 > A server can also bring a dead champion back at a place of its choosing
 > with `Respawned`, which keeps the champion's level, gold and spell ranks and
@@ -552,9 +966,37 @@ A client sends `UseObject` as its player right-clicks a unit that can be used.
 > A client also sends `UseObject` for a unit its champion is attacking, as that
 > unit changes side.
 
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
-> **In 3.6–4.20**
+> **In 3.6**
+>
+> A client also sends `UseObject` for a unit its champion is attacking, as that
+> unit changes side.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client also sends `UseObject` for a unit its champion is attacking, as that
+> unit changes side.
+
+<!-- holds from 3.13.0.399 up to 4.5.0.260 -->
+
+> **In 3.13–4.4**
+>
+> A client also sends `UseObject` for a unit its champion is attacking, as that
+> unit changes side.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client also sends `UseObject` for a unit its champion is attacking, as that
+> unit changes side.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client also sends `UseObject` for a unit its champion is attacking, as that
 > unit changes side.

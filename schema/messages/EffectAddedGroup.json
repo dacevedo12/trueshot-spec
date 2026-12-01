@@ -6,7 +6,7 @@
   "revisions": [
     {
       "from": "1.0.0.82",
-      "until": "1.0.0.103",
+      "until": "1.0.0.97",
       "channel": "events",
       "command": 38,
       "direction": "serverToClient",
@@ -73,6 +73,73 @@
       "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
     },
     {
+      "from": "1.0.0.97",
+      "until": "1.0.0.103",
+      "channel": "events",
+      "command": 38,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What sort of effect it is."
+        },
+        {
+          "name": "effect",
+          "type": "u32",
+          "note": "Which effect, by the number its name gives."
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
+        },
+        {
+          "name": "lasts",
+          "type": "f32",
+          "note": "How long it runs in total, in seconds."
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "entriesEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit carrying the effect."
+              },
+              {
+                "name": "caster",
+                "type": "u32",
+                "note": "The unit that put it there."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which of the unit's effect slots it sits in."
+              },
+              {
+                "name": "stacks",
+                "type": "u8",
+                "note": "How many are stacked there."
+              }
+            ]
+          },
+          "note": "The units, one place each."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.103",
       "until": "1.0.0.107",
       "channel": "events",
@@ -137,8 +204,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -205,8 +271,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
+      ]
     },
     {
       "from": "1.0.0.108",
@@ -278,8 +343,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -416,15 +480,13 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -488,15 +550,13 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -560,15 +620,13 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -632,15 +690,13 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -777,8 +833,7 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
@@ -1097,8 +1152,7 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it has left to run, in seconds from when the message arrives: the whole run is runningFor plus lasts."
+          "type": "f32"
         },
         {
           "name": "count",
@@ -1135,8 +1189,7 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display: 1 hides it, and any other value shows it."
+                "type": "u8"
               }
             ]
           },
@@ -1169,8 +1222,7 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it has left to run, in seconds from when the message arrives."
+          "type": "f32"
         },
         {
           "name": "count",
@@ -1207,8 +1259,7 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
@@ -1246,8 +1297,7 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it has left to run, in seconds from when the message arrives."
+          "type": "f32"
         },
         {
           "name": "count",
@@ -1284,8 +1334,7 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
@@ -1400,8 +1449,7 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it has left to run, in seconds: a client ends it that long after it arrives."
+          "type": "f32"
         },
         {
           "name": "count",
@@ -1438,8 +1486,7 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
@@ -1477,8 +1524,7 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it has left to run, in seconds: a client ends it that long after it arrives."
+          "type": "f32"
         },
         {
           "name": "count",
@@ -1515,8 +1561,7 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
@@ -1668,8 +1713,7 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
@@ -1821,8 +1865,7 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },
@@ -1909,7 +1952,82 @@
     },
     {
       "from": "3.14.0.700",
-      "until": "4.11.0.386",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 103,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What sort of effect it is."
+        },
+        {
+          "name": "effect",
+          "type": "u32",
+          "note": "Which effect, by the number its name gives."
+        },
+        {
+          "name": "package",
+          "type": "u32",
+          "note": "Which set of art and sound the client draws it with."
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
+        },
+        {
+          "name": "lasts",
+          "type": "f32"
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "entriesEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit carrying the effect."
+              },
+              {
+                "name": "caster",
+                "type": "u32",
+                "note": "The unit that put it there."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which of the unit's effect slots it sits in."
+              },
+              {
+                "name": "stacks",
+                "type": "u8",
+                "note": "How many are stacked there."
+              },
+              {
+                "name": "hidden",
+                "type": "u8"
+              }
+            ]
+          },
+          "note": "The units, one place each."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 103,
       "direction": "serverToClient",
@@ -1985,10 +2103,10 @@
       ]
     },
     {
-      "from": "4.11.0.386",
-      "until": "4.17.0.233",
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
       "channel": "events",
-      "command": 104,
+      "command": 103,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [
@@ -2014,8 +2132,7 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it has left to run, in seconds: a client ends it that long after it arrives."
+          "type": "f32"
         },
         {
           "name": "count",
@@ -2052,8 +2169,82 @@
               },
               {
                 "name": "hidden",
+                "type": "u8"
+              }
+            ]
+          },
+          "note": "The units, one place each."
+        }
+      ]
+    },
+    {
+      "from": "4.11.0.386",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 104,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What sort of effect it is."
+        },
+        {
+          "name": "effect",
+          "type": "u32",
+          "note": "Which effect, by the number its name gives."
+        },
+        {
+          "name": "package",
+          "type": "u32",
+          "note": "Which set of art and sound the client draws it with."
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
+        },
+        {
+          "name": "lasts",
+          "type": "f32"
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "entriesEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit carrying the effect."
+              },
+              {
+                "name": "caster",
+                "type": "u32",
+                "note": "The unit that put it there."
+              },
+              {
+                "name": "slot",
                 "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "note": "Which of the unit's effect slots it sits in."
+              },
+              {
+                "name": "stacks",
+                "type": "u8",
+                "note": "How many are stacked there."
+              },
+              {
+                "name": "hidden",
+                "type": "u8"
               }
             ]
           },
@@ -2205,8 +2396,7 @@
               },
               {
                 "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
+                "type": "u8"
               }
             ]
           },

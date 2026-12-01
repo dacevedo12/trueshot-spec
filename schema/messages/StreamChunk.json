@@ -247,8 +247,7 @@
         },
         {
           "name": "duration",
-          "type": "u32",
-          "note": "How long the chunk runs."
+          "type": "u32"
         },
         {
           "name": "nextChunk",
@@ -260,8 +259,7 @@
           "size": "remaining",
           "note": "This fragment's bytes of the chunk, to the end of the message."
         }
-      ],
-      "note": "A fragment whose index is 0 begins a chunk, and the chunk is complete at the fragment whose index is fragments − 1."
+      ]
     },
     {
       "from": "3.13.0.399",
@@ -346,7 +344,7 @@
         {
           "name": "chunk",
           "type": "u32",
-          "note": "The chunk's id, or the key frame's. Chunk 0 is dropped; chunks play in order from the one a client starts at, and a missing one after it stalls the stream. Key frames count separately, from 1."
+          "note": "The chunk's id, or the key frame's. Key frames count separately, from 1."
         },
         {
           "name": "fragments",
@@ -391,12 +389,12 @@
         {
           "name": "duration",
           "type": "u32",
-          "note": "Seconds the chunk covers. A client reads it only from fragment 0, and uses it only for the match's last chunk: the match ends that many seconds after that chunk starts. A value too large holds a client that joins near the end on its loading screen."
+          "note": "Seconds the chunk covers."
         },
         {
           "name": "nextChunk",
           "type": "u32",
-          "note": "For a key frame, the ordinary chunk to go on from. Where zero or less, a client takes key frame interval over chunk interval, times the key frame's id less one, plus the start-game chunk: the one StreamChunkRange names, or the last chunk of kind 4 to arrive."
+          "note": "For a key frame, the ordinary chunk to go on from."
         },
         {
           "name": "data",
@@ -404,8 +402,7 @@
           "size": "remaining",
           "note": "This fragment's bytes of the chunk, to the end of the message."
         }
-      ],
-      "note": "A new fragment 0 drops an unfinished chunk. A client takes each fragment's data without checking it against size."
+      ]
     },
     {
       "from": "4.1.0.171",
@@ -418,7 +415,7 @@
         {
           "name": "chunk",
           "type": "u32",
-          "note": "The chunk's id, or the key frame's. Chunk 0 is dropped; chunks play in order from the one a client starts at, and a missing one after it stalls the stream. Key frames count separately, from 1."
+          "note": "The chunk's id, or the key frame's. Key frames count separately, from 1."
         },
         {
           "name": "fragments",
@@ -463,12 +460,12 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "Seconds the chunk covers. A client reads it only from fragment 0, and uses it only for the match's last chunk: the match ends that many seconds after that chunk starts. A value too large holds a client that joins near the end on its loading screen."
+          "note": "Seconds the chunk covers."
         },
         {
           "name": "nextChunk",
           "type": "u32",
-          "note": "For a key frame, the ordinary chunk to go on from. Where zero or less, a client takes key frame interval over chunk interval, times the key frame's id less one, plus the start-game chunk: the one StreamChunkRange names, or the last chunk of kind 4 to arrive."
+          "note": "For a key frame, the ordinary chunk to go on from."
         },
         {
           "name": "data",
@@ -476,8 +473,7 @@
           "size": "remaining",
           "note": "This fragment's bytes of the chunk, to the end of the message."
         }
-      ],
-      "note": "A new fragment 0 drops an unfinished chunk. A client takes each fragment's data without checking it against size."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -562,7 +558,7 @@
         {
           "name": "chunk",
           "type": "u32",
-          "note": "The chunk's id, or the key frame's. Chunk 0 is dropped; chunks play in order from the one a client starts at, and a missing one after it stalls the stream. Key frames count separately, from 1."
+          "note": "The chunk's id, or the key frame's. Key frames count separately, from 1."
         },
         {
           "name": "fragments",
@@ -607,12 +603,12 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "Seconds the chunk covers. A client reads it only from fragment 0, and uses it only for the match's last chunk: the match ends that many seconds after that chunk starts. A value too large holds a client that joins near the end on its loading screen."
+          "note": "Seconds the chunk covers."
         },
         {
           "name": "nextChunk",
           "type": "u32",
-          "note": "For a key frame, the ordinary chunk to go on from. Where zero or less, a client takes key frame interval over chunk interval, times the key frame's id less one, plus the start-game chunk: the one StreamChunkRange names, or the last chunk of kind 4 to arrive."
+          "note": "For a key frame, the ordinary chunk to go on from."
         },
         {
           "name": "data",
@@ -621,7 +617,7 @@
           "note": "This fragment's bytes of the chunk, to the end of the message."
         }
       ],
-      "note": "A chunk's facts come from its fragment 0. A new fragment 0 drops an unfinished chunk."
+      "note": "A chunk's facts come from its fragment 0."
     },
     {
       "from": "4.11.0.386",
@@ -634,7 +630,7 @@
         {
           "name": "chunk",
           "type": "u32",
-          "note": "The chunk's id, or the key frame's. Chunk 0 is dropped; chunks play in order from the one a client starts at, and a missing one after it stalls the stream. Key frames count separately, from 1."
+          "note": "The chunk's id, or the key frame's. Key frames count separately, from 1."
         },
         {
           "name": "fragments",
@@ -679,12 +675,12 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "Seconds the chunk covers. A client reads it only from fragment 0, and uses it only for the match's last chunk: the match ends that many seconds after that chunk starts. A value too large holds a client that joins near the end on its loading screen."
+          "note": "Seconds the chunk covers."
         },
         {
           "name": "nextChunk",
           "type": "u32",
-          "note": "For a key frame, the ordinary chunk to go on from. Where zero or less, a client takes key frame interval over chunk interval, times the key frame's id less one, plus the start-game chunk: the one StreamChunkRange names, or the last chunk of kind 4 to arrive."
+          "note": "For a key frame, the ordinary chunk to go on from."
         },
         {
           "name": "data",
@@ -693,7 +689,7 @@
           "note": "This fragment's bytes of the chunk, to the end of the message."
         }
       ],
-      "note": "A chunk's facts come from its fragment 0. A new fragment 0 drops an unfinished chunk."
+      "note": "A chunk's facts come from its fragment 0."
     },
     {
       "from": "4.14.0.362",
@@ -706,7 +702,7 @@
         {
           "name": "chunk",
           "type": "u32",
-          "note": "The chunk's id, or the key frame's. Chunk 0 is dropped; chunks play in order from the one a client starts at, and a missing one after it stalls the stream. Key frames count separately, from 1."
+          "note": "The chunk's id, or the key frame's. Key frames count separately, from 1."
         },
         {
           "name": "fragments",
@@ -751,12 +747,12 @@
         {
           "name": "duration",
           "type": "u32",
-          "note": "Seconds the chunk covers. A client reads it only from fragment 0, and uses it only for the match's last chunk: the match ends that many seconds after that chunk starts. A value too large holds a client that joins near the end on its loading screen."
+          "note": "Seconds the chunk covers."
         },
         {
           "name": "nextChunk",
           "type": "u32",
-          "note": "For a key frame, the ordinary chunk to go on from. Where zero or less, a client takes key frame interval over chunk interval, times the key frame's id less one, plus the start-game chunk: the one StreamChunkRange names, or the last chunk of kind 4 to arrive."
+          "note": "For a key frame, the ordinary chunk to go on from."
         },
         {
           "name": "data",

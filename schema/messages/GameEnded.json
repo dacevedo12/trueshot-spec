@@ -30,8 +30,7 @@
       "fields": [
         {
           "name": "result",
-          "type": "u8",
-          "note": "Nonzero where side 100 won, zero where side 200 did."
+          "type": "u8"
         }
       ]
     },
@@ -61,8 +60,7 @@
       "fields": [
         {
           "name": "result",
-          "type": "u8",
-          "note": "Nonzero where side 100 won, zero where side 200 did."
+          "type": "u8"
         }
       ]
     },
@@ -84,6 +82,66 @@
     },
     {
       "from": "1.0.0.58",
+      "until": "1.0.0.61",
+      "channel": "events",
+      "command": 14,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "result",
+          "type": "u8",
+          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
+        }
+      ],
+      "note": "A client counts a win where its own side is 100 and result is nonzero, or its side is 200 and result is zero, and a loss otherwise. Arriving while the match still loads, it records the result and the client leaves at once, sending nothing; where its own player does not yet exist, it shows an error and leaves as one abandoning the match. Once the match runs, it ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
+    },
+    {
+      "from": "1.0.0.61",
+      "until": "1.0.0.74",
+      "channel": "events",
+      "command": 14,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "result",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.74",
+      "until": "1.0.0.75",
+      "channel": "events",
+      "command": 14,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "result",
+          "type": "u8",
+          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
+        }
+      ],
+      "note": "A client counts a win where its own side is 100 and result is nonzero, or its side is 200 and result is zero, and a loss otherwise. Arriving while the match still loads, it records the result and the client leaves at once, sending nothing; where its own player does not yet exist, it shows an error and leaves as one abandoning the match. Once the match runs, it ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
+    },
+    {
+      "from": "1.0.0.75",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 14,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "result",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.87",
       "channel": "events",
       "command": 14,
@@ -100,6 +158,20 @@
     },
     {
       "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 14,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "result",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 14,
@@ -124,11 +196,9 @@
       "fields": [
         {
           "name": "result",
-          "type": "u8",
-          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
+          "type": "u8"
         }
-      ],
-      "note": "Once the match runs, the client ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -208,8 +278,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client does nothing with this bit."
+              "width": 7
             }
           ]
         }
@@ -235,8 +304,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client does nothing with this bit."
+              "width": 7
             }
           ]
         }
@@ -258,12 +326,11 @@
             {
               "name": "side100Won",
               "width": 1,
-              "note": "Set where side 100 won, clear where side 200 did. A client counts a win where this names its own side, and a loss otherwise."
+              "note": "Set where side 100 won, clear where side 200 did."
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client does nothing with this bit."
+              "width": 7
             }
           ]
         }
@@ -290,8 +357,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client does nothing with this bit."
+              "width": 7
             }
           ]
         }
@@ -567,8 +633,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it counts as a win or loss for the player's side and the client leaves at once; where the client has no champion of its own yet, it shows a notice and leaves with no win or loss."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -595,8 +660,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it counts as a win or loss for the player's side and the client leaves at once; where the client has no champion of its own yet, it shows a notice and leaves with no win or loss."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -651,8 +715,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it has the client leave, sending neither ClientFinished nor Exit: where the client has its own champion it counts as a win or loss for the player's side, and otherwise the client shows an error and counts neither."
+      ]
     },
     {
       "from": "3.01.0.1",
@@ -679,8 +742,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it has the client leave, sending neither ClientFinished nor Exit: where the client has its own champion it counts as a win or loss for the player's side, and otherwise the client shows an error and counts neither."
+      ]
     },
     {
       "from": "3.03.0.198",
@@ -735,8 +797,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it has the client leave, sending neither ClientFinished nor Exit: where the client has its own champion it counts as a win or loss for the player's side, and otherwise the client shows an error and counts neither."
+      ]
     },
     {
       "from": "3.6.0.388",
@@ -791,8 +852,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it has the client leave. Otherwise the client ends the match on its screen and sends ClientFinished, except while playing a replay."
+      ]
     },
     {
       "from": "3.10.0.237",
@@ -847,8 +907,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it has the client leave. Otherwise the client ends the match on its screen and sends ClientFinished, except while playing a replay."
+      ]
     },
     {
       "from": "3.12.0.251",
@@ -880,8 +939,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it has the client leave. Otherwise the client ends the match on its screen and sends ClientFinished, except while playing a replay."
+      ]
     },
     {
       "from": "3.13.0.399",
@@ -946,8 +1004,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it has the client leave: where the client has its own champion it counts as a win or loss for the player's side, and otherwise the client shows an error. Otherwise the client ends the match on its screen and sends ClientFinished, except while playing a replay."
+      ]
     },
     {
       "from": "4.1.0.171",
@@ -974,8 +1031,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it has the client leave: where the client has its own champion it counts as a win or loss for the player's side, and otherwise the client shows an error. Otherwise the client ends the match on its screen and sends ClientFinished, except while playing a replay."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -1040,8 +1096,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it has the client leave without sending ClientFinished. Otherwise the client ends the match on its screen and sends ClientFinished, except while playing a replay."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -1073,8 +1128,7 @@
             }
           ]
         }
-      ],
-      "note": "Arriving while the match still loads, it has the client leave without sending ClientFinished. Otherwise the client ends the match on its screen and sends ClientFinished, except while playing a replay."
+      ]
     },
     {
       "from": "4.17.0.233",

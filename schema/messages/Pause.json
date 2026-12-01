@@ -75,8 +75,7 @@
         },
         {
           "name": "timeLeft",
-          "type": "i32",
-          "note": "A client leaves it unwritten; its bytes carry no meaning."
+          "type": "i32"
         },
         {
           "name": "how",
@@ -85,13 +84,11 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A client sends it clear."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
@@ -99,7 +96,7 @@
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
+      "until": "1.0.0.133",
       "channel": "requests",
       "command": 170,
       "direction": "clientToServer",
@@ -129,6 +126,40 @@
               "name": "unused",
               "width": 7,
               "note": "Unused; a client leaves these bits unwritten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.135",
+      "channel": "requests",
+      "command": 170,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "A client writes 4294967295, the client id of no client."
+        },
+        {
+          "name": "timeLeft",
+          "type": "i32"
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "tournament",
+              "width": 1
+            },
+            {
+              "name": "unused",
+              "width": 7
             }
           ]
         }
@@ -149,8 +180,7 @@
         },
         {
           "name": "timeLeft",
-          "type": "i32",
-          "note": "A client leaves it unwritten; its bytes carry no meaning."
+          "type": "i32"
         },
         {
           "name": "how",
@@ -159,13 +189,11 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A client sends it clear."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves these bits unwritten."
+              "width": 7
             }
           ]
         }
@@ -186,8 +214,7 @@
         },
         {
           "name": "timeLeft",
-          "type": "i32",
-          "note": "A client leaves it unwritten; its bytes carry no meaning."
+          "type": "i32"
         },
         {
           "name": "how",
@@ -196,13 +223,11 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A client sends it clear."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves these bits unwritten."
+              "width": 7
             }
           ]
         }
@@ -223,8 +248,7 @@
         },
         {
           "name": "timeLeft",
-          "type": "i32",
-          "note": "A client leaves it unwritten; its bytes carry no meaning."
+          "type": "i32"
         },
         {
           "name": "how",
@@ -233,13 +257,11 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A client sends it clear."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves these bits unwritten."
+              "width": 7
             }
           ]
         }
@@ -260,8 +282,7 @@
         },
         {
           "name": "timeLeft",
-          "type": "i32",
-          "note": "A client leaves it unwritten; its bytes carry no meaning."
+          "type": "i32"
         },
         {
           "name": "how",
@@ -270,13 +291,11 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A client sends it clear."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves these bits unwritten."
+              "width": 7
             }
           ]
         }
@@ -335,8 +354,7 @@
         },
         {
           "name": "timeLeft",
-          "type": "i32",
-          "note": "A client leaves it unwritten; its bytes carry no meaning."
+          "type": "i32"
         },
         {
           "name": "how",
@@ -345,8 +363,7 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A client sends it clear."
+              "width": 1
             },
             {
               "name": "unused",
@@ -354,8 +371,7 @@
             }
           ]
         }
-      ],
-      "note": "A client sends the same values in every Pause, as each field states."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -372,8 +388,7 @@
         },
         {
           "name": "timeLeft",
-          "type": "i32",
-          "note": "A client leaves it unwritten; its bytes carry no meaning."
+          "type": "i32"
         },
         {
           "name": "how",
@@ -382,8 +397,7 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A client sends it clear."
+              "width": 1
             },
             {
               "name": "unused",
@@ -391,8 +405,7 @@
             }
           ]
         }
-      ],
-      "note": "A client sends the same values in every Pause, as each field states."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -456,8 +469,7 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A client sends it clear."
+              "width": 1
             },
             {
               "name": "unused",
@@ -466,8 +478,7 @@
             }
           ]
         }
-      ],
-      "note": "A client sends the same values in every Pause, as each field states."
+      ]
     },
     {
       "from": "3.01.0.1",
@@ -493,8 +504,7 @@
           "bits": [
             {
               "name": "tournament",
-              "width": 1,
-              "note": "A client sends it clear."
+              "width": 1
             },
             {
               "name": "unused",
@@ -503,8 +513,7 @@
             }
           ]
         }
-      ],
-      "note": "A client sends the same values in every Pause, as each field states."
+      ]
     },
     {
       "from": "3.03.0.198",
@@ -610,8 +619,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         }
@@ -645,8 +653,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         }
@@ -704,8 +711,7 @@
         },
         {
           "name": "timeLeft",
-          "type": "i32",
-          "note": "A client writes 0."
+          "type": "i32"
         },
         {
           "name": "how",
@@ -718,8 +724,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         }

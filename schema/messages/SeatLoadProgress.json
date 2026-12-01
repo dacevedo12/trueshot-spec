@@ -269,8 +269,7 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 16,
-              "note": "Unused; a server writes zero."
+              "width": 16
             },
             {
               "name": "ping",
@@ -278,8 +277,7 @@
             },
             {
               "name": "unusedHigh",
-              "width": 1,
-              "note": "Unused; a server writes zero."
+              "width": 1
             }
           ]
         },
@@ -294,8 +292,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Carries nothing."
+              "width": 7
             }
           ]
         },
@@ -304,7 +301,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Read once done.loaded is set and the bar is nearly full: a client compares it, ignoring case, with a fixed phrase saying champions are being spawned, and shows a spawning label where it matches and a ready label otherwise. Padded with zero bytes."
+          "note": "Padded with zero bytes."
         }
       ]
     },
@@ -343,8 +340,7 @@
           "bits": [
             {
               "name": "count",
-              "width": 16,
-              "note": "It rises with each report, not always by one."
+              "width": 16
             },
             {
               "name": "ping",
@@ -352,8 +348,7 @@
             },
             {
               "name": "loaded",
-              "width": 1,
-              "note": "Set in every report whose progress stands at one hundred, and in no other."
+              "width": 1
             }
           ]
         },
@@ -368,8 +363,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Carries nothing."
+              "width": 7
             }
           ]
         }
@@ -1209,75 +1203,6 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.128",
-      "channel": "transient",
-      "command": 157,
-      "direction": "serverToClient",
-      "reliability": "unreliable",
-      "fields": [
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id this is about."
-        },
-        {
-          "name": "player",
-          "type": "i64",
-          "note": "Who occupies it."
-        },
-        {
-          "name": "progress",
-          "type": "f32",
-          "note": "How far through loading it is, from zero to one hundred."
-        },
-        {
-          "name": "secondsLeft",
-          "type": "f32",
-          "note": "How much longer it is expected to take, in seconds."
-        },
-        {
-          "name": "status",
-          "type": "bits",
-          "size": 4,
-          "bits": [
-            {
-              "name": "count",
-              "width": 16,
-              "note": "It rises with each report, not always by one."
-            },
-            {
-              "name": "ping",
-              "width": 15,
-              "note": "Round trip time the client measures, in milliseconds."
-            },
-            {
-              "name": "loaded",
-              "width": 1
-            }
-          ],
-          "note": "Copied with the rest; no reader of it is known."
-        },
-        {
-          "name": "done",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "loaded",
-              "width": 1,
-              "note": "Set once loading is done."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Carries nothing."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.128",
       "until": "1.0.0.132",
       "channel": "transient",
       "command": 157,
@@ -1333,8 +1258,7 @@
           "bits": [
             {
               "name": "loaded",
-              "width": 1,
-              "note": "Set once loading is done."
+              "width": 1
             },
             {
               "name": "unused",
@@ -1346,7 +1270,7 @@
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.134",
+      "until": "1.0.0.133",
       "channel": "transient",
       "command": 158,
       "direction": "serverToClient",
@@ -1404,6 +1328,74 @@
               "name": "loaded",
               "width": 1,
               "note": "Set where the seat has loaded; a client then shows no time left."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.134",
+      "channel": "transient",
+      "command": 158,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id this is about."
+        },
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "Who occupies it."
+        },
+        {
+          "name": "progress",
+          "type": "f32",
+          "note": "How far through loading it is, from zero to one hundred."
+        },
+        {
+          "name": "secondsLeft",
+          "type": "f32",
+          "note": "How much longer it is expected to take, in seconds."
+        },
+        {
+          "name": "status",
+          "type": "bits",
+          "size": 4,
+          "bits": [
+            {
+              "name": "count",
+              "width": 16,
+              "note": "It rises with each report, not always by one."
+            },
+            {
+              "name": "ping",
+              "width": 15,
+              "note": "Round trip time the client measures, in milliseconds."
+            },
+            {
+              "name": "loaded",
+              "width": 1,
+              "note": "Set in every report whose progress stands at one hundred, and in no other."
+            }
+          ]
+        },
+        {
+          "name": "done",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "loaded",
+              "width": 1
             },
             {
               "name": "unused",
@@ -1882,7 +1874,7 @@
     },
     {
       "from": "3.03.0.198",
-      "until": "3.6.0.388",
+      "until": "3.04.0.78",
       "channel": "transient",
       "command": 149,
       "direction": "serverToClient",
@@ -1927,6 +1919,57 @@
               "name": "loaded",
               "width": 1,
               "note": "Set once that client has finished loading."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3.04.0.78",
+      "until": "3.6.0.388",
+      "channel": "transient",
+      "command": 149,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id this is about."
+        },
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "Who occupies it."
+        },
+        {
+          "name": "progress",
+          "type": "f32",
+          "note": "How far through loading it is, from zero to one hundred."
+        },
+        {
+          "name": "secondsLeft",
+          "type": "f32",
+          "note": "How much longer it is expected to take, in seconds."
+        },
+        {
+          "name": "status",
+          "type": "bits",
+          "size": 4,
+          "bits": [
+            {
+              "name": "count",
+              "width": 16,
+              "note": "It rises with each report, not always by one."
+            },
+            {
+              "name": "ping",
+              "width": 15,
+              "note": "Round trip time the client measures, in milliseconds."
+            },
+            {
+              "name": "loaded",
+              "width": 1
             }
           ]
         }

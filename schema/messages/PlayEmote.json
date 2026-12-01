@@ -89,14 +89,13 @@
       "fields": [
         {
           "name": "emote",
-          "type": "u32",
-          "note": "Which emote, by its place in the client's list."
+          "type": "u32"
         }
       ]
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
+      "until": "1.0.0.133",
       "channel": "requests",
       "command": 77,
       "direction": "clientToServer",
@@ -110,6 +109,20 @@
       ]
     },
     {
+      "from": "1.0.0.133",
+      "until": "1.0.0.135",
+      "channel": "requests",
+      "command": 77,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "emote",
+          "type": "u32"
+        }
+      ]
+    },
+    {
       "from": "1.0.0.135",
       "until": "1.0.0.138",
       "channel": "requests",
@@ -119,8 +132,7 @@
       "fields": [
         {
           "name": "emote",
-          "type": "u8",
-          "note": "Which emote."
+          "type": "u8"
         }
       ]
     },
@@ -134,8 +146,7 @@
       "fields": [
         {
           "name": "emote",
-          "type": "u8",
-          "note": "Which emote."
+          "type": "u8"
         }
       ]
     },

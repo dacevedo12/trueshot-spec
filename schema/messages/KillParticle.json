@@ -190,7 +190,7 @@
     },
     {
       "from": "3.13.0.399",
-      "until": "4.4.0.1858",
+      "until": "3.14.0.700",
       "channel": "events",
       "command": 55,
       "direction": "serverToClient",
@@ -205,8 +205,23 @@
       "note": "A client ignores the header."
     },
     {
+      "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 55,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "particle",
+          "type": "u32",
+          "note": "The particle to stop."
+        }
+      ]
+    },
+    {
       "from": "4.4.0.1858",
-      "until": "4.11.0.386",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 55,
       "direction": "serverToClient",
@@ -221,6 +236,21 @@
       "note": "A client ignores the header: it takes the particle from particle."
     },
     {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 55,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "particle",
+          "type": "u32",
+          "note": "The particle to stop."
+        }
+      ]
+    },
+    {
       "from": "4.11.0.386",
       "until": "4.17.0.233",
       "channel": "events",
@@ -233,12 +263,11 @@
           "type": "u32",
           "note": "The particle to stop."
         }
-      ],
-      "note": "A client ignores the header: it takes the particle from particle."
+      ]
     },
     {
       "from": "4.17.0.233",
-      "until": "4.20.0.315",
+      "until": "4.18.0.271",
       "channel": "events",
       "command": 56,
       "direction": "serverToClient",
@@ -251,6 +280,21 @@
         }
       ],
       "note": "The header has no effect: a client takes the particle from particle."
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 56,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "particle",
+          "type": "u32",
+          "note": "The particle to stop."
+        }
+      ]
     },
     {
       "from": "4.20.0.315",

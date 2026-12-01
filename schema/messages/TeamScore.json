@@ -161,7 +161,28 @@
       "command": 221,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this whenever its match interface exists, which it builds while loading. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "fields": [
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "Which side, 100 or 200."
+        },
+        {
+          "name": "score",
+          "type": "i32",
+          "note": "The score it now stands at: the whole of it, not a change."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.132",
+      "until": "1.0.0.133",
+      "channel": "events",
+      "command": 222,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "A client takes this once its game screen is up, which it builds while the match loads, after VersionSync; one that arrives before is dropped. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -176,18 +197,18 @@
       ]
     },
     {
-      "from": "1.0.0.132",
+      "from": "1.0.0.133",
       "until": "1.0.0.135",
       "channel": "events",
       "command": 222,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its game screen is up, which it builds while the match loads, after VersionSync; one that arrives before is dropped. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
           "type": "i32",
-          "note": "Which side, 100 or 200. A client ignores any other."
+          "note": "Which side, 100 or 200."
         },
         {
           "name": "score",
@@ -203,12 +224,12 @@
       "command": 224,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its game screen is up, which it builds while the match loads, after VersionSync; one that arrives before is dropped. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
           "type": "i32",
-          "note": "Which side, 100 or 200. A client ignores any other."
+          "note": "Which side, 100 or 200."
         },
         {
           "name": "score",
@@ -224,12 +245,12 @@
       "command": 222,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its game screen is up, which it builds while the match loads, after VersionSync; one that arrives before is dropped. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
           "type": "i32",
-          "note": "Which side, 100 or 200. A client ignores any other."
+          "note": "Which side, 100 or 200."
         },
         {
           "name": "score",
@@ -245,12 +266,12 @@
       "command": 224,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its game screen is up, which it builds while the match loads, after VersionSync; one that arrives before is dropped. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
           "type": "i32",
-          "note": "Which side, 100 or 200. A client ignores any other."
+          "note": "Which side, 100 or 200."
         },
         {
           "name": "score",
@@ -261,6 +282,27 @@
     },
     {
       "from": "1.0.0.139",
+      "until": "1.0.0.140",
+      "channel": "events",
+      "command": 223,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "fields": [
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "Which side, 100 or 200."
+        },
+        {
+          "name": "score",
+          "type": "i32",
+          "note": "The score it now stands at: the whole of it, not a change."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
       "until": "1.0.0.141",
       "channel": "events",
       "command": 223,
@@ -287,12 +329,12 @@
       "command": 225,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its interface for the match exists, which it builds while loading, after accepting VersionSync; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
           "type": "i32",
-          "note": "Which side, 100 or 200. A client ignores any other."
+          "note": "Which side, 100 or 200."
         },
         {
           "name": "score",
@@ -303,17 +345,59 @@
     },
     {
       "from": "1.0.0.144",
+      "until": "1.0.0.147",
+      "channel": "events",
+      "command": 212,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "fields": [
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "Which side, 100 or 200."
+        },
+        {
+          "name": "score",
+          "type": "i32",
+          "note": "The score it now stands at: the whole of it, not a change."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.147",
+      "until": "1.0.0.148",
+      "channel": "events",
+      "command": 212,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "A client takes this once its game screen is up, which it builds while the match loads; one that arrives before is dropped. The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "fields": [
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "Which side, 100 or 200."
+        },
+        {
+          "name": "score",
+          "type": "i32",
+          "note": "The score it now stands at: the whole of it, not a change."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.148",
       "until": "1.0.0.150",
       "channel": "events",
       "command": 212,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its game screen is up, which it builds while the match loads; one that arrives before is dropped. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
           "type": "i32",
-          "note": "Which side, 100 or 200. A client ignores any other."
+          "note": "Which side, 100 or 200."
         },
         {
           "name": "score",
@@ -350,6 +434,48 @@
       "command": 209,
       "direction": "serverToClient",
       "reliability": "reliable",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "fields": [
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "Which side, 100 or 200."
+        },
+        {
+          "name": "score",
+          "type": "i32",
+          "note": "The score it now stands at: the whole of it, not a change."
+        }
+      ]
+    },
+    {
+      "from": "3.01.0.1",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 212,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "fields": [
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "Which side, 100 or 200."
+        },
+        {
+          "name": "score",
+          "type": "i32",
+          "note": "The score it now stands at: the whole of it, not a change."
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 212,
+      "direction": "serverToClient",
+      "reliability": "reliable",
       "note": "A client takes this once its interface for the match exists, which it builds while loading, after accepting VersionSync; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
@@ -365,7 +491,28 @@
       ]
     },
     {
-      "from": "3.01.0.1",
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 212,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "fields": [
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "Which side, 100 or 200."
+        },
+        {
+          "name": "score",
+          "type": "i32",
+          "note": "The score it now stands at: the whole of it, not a change."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "events",
       "command": 212,
@@ -392,12 +539,12 @@
       "command": 212,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
           "type": "i32",
-          "note": "Which side, 100 or 200. A client ignores any other."
+          "note": "Which side, 100 or 200."
         },
         {
           "name": "score",
@@ -413,12 +560,12 @@
       "command": 211,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
           "type": "i32",
-          "note": "Which side, 100 or 200. A client ignores any other."
+          "note": "Which side, 100 or 200."
         },
         {
           "name": "score",
@@ -460,7 +607,7 @@
         {
           "name": "side",
           "type": "i32",
-          "note": "Which side, 100 or 200. A client ignores any other."
+          "note": "Which side, 100 or 200."
         },
         {
           "name": "score",
@@ -471,6 +618,27 @@
     },
     {
       "from": "4.11.0.386",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 212,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "The panel counts five points, and a score of 500 at most. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "fields": [
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "Which side, 100 or 200."
+        },
+        {
+          "name": "score",
+          "type": "i32",
+          "note": "The score it now stands at: the whole of it, not a change."
+        }
+      ]
+    },
+    {
+      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "events",
       "command": 212,
@@ -492,6 +660,24 @@
     },
     {
       "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 212,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "side",
+          "type": "u32"
+        },
+        {
+          "name": "score",
+          "type": "i32"
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 212,

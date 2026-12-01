@@ -136,15 +136,38 @@ says.
 
 > **In 4.5–4.16**
 >
+> A watching client registers as a player's client does (see [Joining a match](joining.md)), and is answered the same way, save for the client id.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
 > A watching client registers as a player's client does (see
 > [Joining a match](joining.md)), and is answered the same way, save for the
-> client id. From then on it takes only `StreamMetadata`, `StreamChunkRange` and
-> `StreamChunk`, on any channel, and drops every other message a server sends it
-> directly, `VersionSync` included.
+> client id. A server MUST answer a watching client with a client id that no
+> player in the streamed match holds: a watching client given a player's client
+> id takes that player's champion as its own, and fails as soon as it has caught
+> up with the stream. From then on it takes only `StreamMetadata`,
+> `StreamChunkRange` and `StreamChunk`, on any channel, and drops every other
+> message a server sends it directly, `VersionSync` included. Of what a player's
+> client sends while joining, it sends only `JoinSide`, once the stream's own
+> `VersionSync` has played, then `CharacterSelected` and `ClientReady`, with or
+> without a `GameOptions` before them: no `ClientVersion`, no `QueryStatus` and
+> no `LoadingProgress`.
+>
+> A server answers a watching client with a `Registered` naming the player
+> number the client was started with as its player id: the client takes no
+> other answer as its own.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
 
-> **In 4.17–4.20**
+> **In 4.18–4.19**
+>
+> A watching client registers as a player's client does (see [Joining a match](joining.md)), and is answered the same way, save for the client id. A server MUST answer a watching client with a client id that no player in the streamed match holds: a watching client given a player's client id takes that player's champion as its own, and fails as soon as it has caught up with the stream.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A watching client registers as a player's client does (see
 > [Joining a match](joining.md)), and is answered the same way, save for the
@@ -175,9 +198,35 @@ says.
 >
 > 1. A client answered on registration sends `StreamRequest`.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.17–4.20**
+> **In 4.17**
+>
+> 1. A client answered on registration sends `StreamRequest`.
+> 2. A server sends `StreamMetadata`, within 30 seconds: until it arrives the
+>    client waits.
+> 3. A server sends `StreamChunkRange`, with the match's end left at zero while
+>    it runs.
+> 4. A server sends the chunks, each cut into `StreamChunk` fragments sent in
+>    order and not mixed with another chunk's. It either sends every chunk from
+>    chunk 1 upward, or joins the client late:
+>    - the chunks of setting up, from 1 to the last of them (the chunk of kind
+>      3), and no chunk after it;
+>    - then the key frame nearest the present, the first key frame sent on the
+>      connection;
+>    - then the chunks from the one that key frame leads to.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> 1. A client answered on registration sends `StreamRequest`.
+> 2. A server sends `StreamMetadata`, within 30 seconds: until it arrives the client waits.
+> 3. A server sends the chunks, each cut into `StreamChunk` fragments sent in order and not mixed with another chunk's. It either sends every chunk from chunk 1 upward, or joins the client late: - the chunks of setting up, from 1 to the last of them (the chunk of kind 3), and no chunk after it; - then the key frame nearest the present, the first key frame sent on the connection; - then the chunks from the one that key frame leads to.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > 1. A client answered on registration sends `StreamRequest`.
 > 2. A server sends `StreamMetadata`, within 30 seconds: until it arrives the
@@ -429,9 +478,9 @@ and goes on by itself afterwards.
 > A client whose own build differs from the one `VersionSync` names asks its
 > player whether to go on, and leaves where the player declines.
 
-<!-- holds from 4.5.0.260 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.5–4.17**
+> **In 4.17**
 >
 > A client whose own build differs from the one `VersionSync` names leaves.
 

@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "FacePosition",
   "system": "movement",
-  "note": "What a client sends when a script it runs turns a unit to face a point. A server need do nothing with it. The header names the unit turned.",
+  "note": "What a client sends when a script it runs turns a unit to face a point. The header names the unit turned.",
   "revisions": [
     {
       "from": "0.8.13.26",
@@ -27,7 +27,8 @@
           "type": "f32",
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "0.9.22.14",
@@ -52,7 +53,8 @@
           "type": "f32",
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.63",
@@ -77,7 +79,8 @@
           "type": "f32",
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.74",
@@ -102,7 +105,8 @@
           "type": "f32",
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.82",
@@ -127,7 +131,8 @@
           "type": "f32",
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.97",
@@ -152,7 +157,8 @@
           "type": "f32",
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.103",
@@ -177,7 +183,8 @@
           "type": "f32",
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.107",
@@ -202,7 +209,8 @@
           "type": "f32",
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.109",
@@ -227,10 +235,37 @@
           "type": "f32",
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.110",
+      "until": "1.0.0.111",
+      "channel": "requests",
+      "command": 79,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "directionX",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along one ground axis."
+        },
+        {
+          "name": "directionY",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, in height."
+        },
+        {
+          "name": "directionZ",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
+        }
+      ],
+      "note": "A server need do nothing with it."
+    },
+    {
+      "from": "1.0.0.111",
       "until": "1.0.0.117",
       "channel": "requests",
       "command": 79,
@@ -353,7 +388,7 @@
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
       ],
-      "note": "A client also sends it once for each monster it creates from CreateNeutral, its header naming that monster, the direction running from the monster toward the point it faces."
+      "note": "A server need do nothing with it. A client also sends it once for each monster it creates from CreateNeutral, its header naming that monster, the direction running from the monster toward the point it faces."
     },
     {
       "from": "1.0.0.132",
@@ -379,7 +414,7 @@
           "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
         }
       ],
-      "note": "A client also sends it once for each monster it creates from CreateNeutral, its header naming that monster, the direction running from the monster toward the point it faces."
+      "note": "A server need do nothing with it. A client also sends it once for each monster it creates from CreateNeutral, its header naming that monster, the direction running from the monster toward the point it faces."
     },
     {
       "from": "1.0.0.133",
@@ -438,7 +473,7 @@
     },
     {
       "from": "1.0.0.138",
-      "until": "1.0.0.141",
+      "until": "1.0.0.140",
       "channel": "requests",
       "command": 86,
       "direction": "clientToServer",
@@ -465,6 +500,37 @@
           "note": "1 where the script turns the unit toward the point rather than snapping it there, and 0 otherwise."
         }
       ]
+    },
+    {
+      "from": "1.0.0.140",
+      "until": "1.0.0.141",
+      "channel": "requests",
+      "command": 86,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "directionX",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along one ground axis."
+        },
+        {
+          "name": "directionY",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, in height."
+        },
+        {
+          "name": "directionZ",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "1 where the script turns the unit toward the point rather than snapping it there, and 0 otherwise."
+        }
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "1.0.0.141",
@@ -524,8 +590,7 @@
         },
         {
           "name": "unknown",
-          "type": "f32",
-          "note": "A client never writes these bytes, so they carry whatever it held there; a server ignores them."
+          "type": "f32"
         }
       ]
     },
@@ -562,11 +627,12 @@
           "type": "f32",
           "note": "A client never writes these bytes, so they carry whatever it held there; a server ignores them."
         }
-      ]
+      ],
+      "note": "A server need do nothing with it."
     },
     {
       "from": "3.01.0.1",
-      "until": "3.12.0.251",
+      "until": "3.11.0.306",
       "channel": "requests",
       "command": 79,
       "direction": "clientToServer",
@@ -597,11 +663,81 @@
           "type": "f32",
           "note": "A client never writes these bytes, so they carry whatever it held there; a server ignores them."
         }
+      ],
+      "note": "A server need do nothing with it."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.12.0.251",
+      "channel": "requests",
+      "command": 79,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "directionX",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along one ground axis."
+        },
+        {
+          "name": "directionY",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, in height."
+        },
+        {
+          "name": "directionZ",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unknown",
+          "type": "f32"
+        }
       ]
     },
     {
       "from": "3.12.0.251",
-      "until": "3.15.0.244",
+      "until": "3.13.0.399",
+      "channel": "requests",
+      "command": 79,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "directionX",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along one ground axis."
+        },
+        {
+          "name": "directionY",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, in height."
+        },
+        {
+          "name": "directionZ",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unknown",
+          "type": "bytes",
+          "size": 4
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
       "channel": "requests",
       "command": 79,
       "direction": "clientToServer",
@@ -633,10 +769,116 @@
           "size": 4,
           "note": "A client leaves these four bytes unwritten; a server ignores them."
         }
+      ],
+      "note": "A server need do nothing with it."
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "3.15.0.244",
+      "channel": "requests",
+      "command": 79,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "directionX",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along one ground axis."
+        },
+        {
+          "name": "directionY",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, in height."
+        },
+        {
+          "name": "directionZ",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unknown",
+          "type": "bytes",
+          "size": 4
+        }
       ]
     },
     {
       "from": "3.15.0.244",
+      "until": "4.4.0.1858",
+      "channel": "requests",
+      "command": 79,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "directionX",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along one ground axis."
+        },
+        {
+          "name": "directionY",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, in height."
+        },
+        {
+          "name": "directionZ",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unknown",
+          "type": "f32"
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.5.0.260",
+      "channel": "requests",
+      "command": 79,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "directionX",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along one ground axis."
+        },
+        {
+          "name": "directionY",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, in height."
+        },
+        {
+          "name": "directionZ",
+          "type": "f32",
+          "note": "Which way the unit now faces, as a direction of length one, along the other ground axis."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unknown",
+          "type": "f32",
+          "note": "A client writes 0.1."
+        }
+      ],
+      "note": "A server need do nothing with it."
+    },
+    {
+      "from": "4.5.0.260",
       "until": "4.9.0.239",
       "channel": "requests",
       "command": 79,

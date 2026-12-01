@@ -108,7 +108,7 @@
           "note": "The network object the order is aimed at, or zero where it is aimed at open ground."
         }
       ],
-      "note": "What a client sends as its player gives an order. It carries no path. The header names the unit ordered: the player's champion, or a unit it controls alongside."
+      "note": "What a client sends as its player gives an order. It carries no path."
     },
     {
       "from": "0.9.25.24",
@@ -202,11 +202,11 @@
           "note": "The network object the order is aimed at, or zero where it is aimed at open ground."
         }
       ],
-      "note": "What a client sends as its player gives an order. It carries no path. The header names the unit ordered: the player's champion, or a unit it controls alongside."
+      "note": "What a client sends as its player gives an order. It carries no path."
     },
     {
       "from": "1.0.0.25",
-      "until": "1.0.0.63",
+      "until": "1.0.0.61",
       "channel": "requests",
       "command": 20,
       "direction": "clientToServer",
@@ -250,6 +250,53 @@
         }
       ],
       "note": "What a client sends as its player gives an order. It carries no path. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order."
+    },
+    {
+      "from": "1.0.0.61",
+      "until": "1.0.0.63",
+      "channel": "requests",
+      "command": 20,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What the order is.",
+          "values": {
+            "2": {
+              "name": "moveToPosition"
+            },
+            "3": {
+              "name": "attack"
+            },
+            "10": {
+              "name": "stop"
+            }
+          }
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "Where the order points, along one ground axis, in world units."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "The height of the place ordered."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "Where the order points, along the other ground axis."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The network object the order is aimed at, or zero where it is aimed at open ground."
+        }
+      ],
+      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order."
     },
     {
       "from": "1.0.0.63",
@@ -307,22 +354,20 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
-                  "width": 15,
-                  "note": "A client leaves these bits unwritten, so they hold anything."
+                  "width": 15
                 },
                 {
                   "name": "pointCount",
                   "width": 15,
-                  "note": "How many points the path holds. A client takes none, or more than 2048, as no path and reads nothing more of the movement."
+                  "note": "How many points the path holds."
                 },
                 {
                   "name": "unusedHigh",
-                  "width": 1,
-                  "note": "A client leaves this bit unwritten, so it holds anything."
+                  "width": 1
                 }
               ]
             },
@@ -523,8 +568,7 @@
         },
         {
           "name": "targetX",
-          "type": "f32",
-          "note": "Where the order points, along one ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "targetY",
@@ -553,7 +597,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
@@ -614,7 +658,7 @@
           ]
         }
       ],
-      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order."
     },
     {
       "from": "1.0.0.79",
@@ -642,8 +686,7 @@
         },
         {
           "name": "targetX",
-          "type": "f32",
-          "note": "Where the order points, along one ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "targetY",
@@ -672,7 +715,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
@@ -710,20 +753,17 @@
                   "name": "points",
                   "type": "array",
                   "count": "header.pointCount",
-                  "note": "Every point of the path, each stated whole. A client reads them even for a unit it does not hold.",
                   "items": {
                     "name": "point",
                     "type": "record",
                     "fields": [
                       {
                         "name": "x",
-                        "type": "i16",
-                        "note": "Along one ground axis, in the units spec/movement.md gives."
+                        "type": "i16"
                       },
                       {
                         "name": "z",
-                        "type": "i16",
-                        "note": "Along the other."
+                        "type": "i16"
                       }
                     ]
                   }
@@ -733,11 +773,192 @@
           ]
         }
       ],
-      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order."
     },
     {
       "from": "1.0.0.83",
       "until": "1.0.0.86",
+      "channel": "requests",
+      "command": 20,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What the order is.",
+          "values": {
+            "2": {
+              "name": "moveToPosition"
+            },
+            "3": {
+              "name": "attack"
+            },
+            "10": {
+              "name": "stop"
+            }
+          }
+        },
+        {
+          "name": "targetX",
+          "type": "f32"
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "The height of the place ordered."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "Where the order points, along the other ground axis."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The network object the order is aimed at, or zero where it is aimed at open ground."
+        },
+        {
+          "name": "movement",
+          "type": "record",
+          "fields": [
+            {
+              "name": "header",
+              "type": "bits",
+              "size": 4,
+              "bits": [
+                {
+                  "name": "hasTeleportToken",
+                  "width": 1,
+                  "note": "Set where a token sits beside the unit."
+                },
+                {
+                  "name": "unused",
+                  "width": 15
+                },
+                {
+                  "name": "pointCount",
+                  "width": 7,
+                  "note": "How many points the path holds."
+                },
+                {
+                  "name": "unusedHigh",
+                  "width": 9
+                }
+              ]
+            },
+            {
+              "name": "path",
+              "type": "record",
+              "fields": [
+                {
+                  "name": "unit",
+                  "type": "u32",
+                  "note": "The unit the path belongs to."
+                },
+                {
+                  "name": "teleportToken",
+                  "type": "u8",
+                  "present": {
+                    "when": "header.hasTeleportToken"
+                  },
+                  "note": "Tells one relocation from another. spec/movement.md says what a receiving end does with it."
+                },
+                {
+                  "name": "flags",
+                  "type": "bitArray",
+                  "count": {
+                    "field": "header.pointCount",
+                    "minus": 1
+                  },
+                  "bits": [
+                    {
+                      "name": "xIsStep",
+                      "width": 1,
+                      "note": "Set where this point states its first coordinate as a step."
+                    },
+                    {
+                      "name": "zIsStep",
+                      "width": 1,
+                      "note": "Set where this point states its second coordinate as a step."
+                    }
+                  ],
+                  "note": "One pair for each point after the first, in the order the points follow. Pairs run on from the low bits of the first byte, and the run reaches to the byte holding the last pair. The bits past it are clear."
+                },
+                {
+                  "name": "firstX",
+                  "type": "i16",
+                  "note": "The first point, along one ground axis, in the units spec/movement.md gives.",
+                  "present": {
+                    "when": "header.pointCount"
+                  }
+                },
+                {
+                  "name": "firstZ",
+                  "type": "i16",
+                  "note": "The first point, along the other.",
+                  "present": {
+                    "when": "header.pointCount"
+                  }
+                },
+                {
+                  "name": "steps",
+                  "type": "array",
+                  "count": {
+                    "field": "header.pointCount",
+                    "minus": 1
+                  },
+                  "items": {
+                    "name": "step",
+                    "type": "record",
+                    "fields": [
+                      {
+                        "name": "xStep",
+                        "type": "i8",
+                        "present": {
+                          "when": "flags[step].xIsStep"
+                        },
+                        "note": "Added to the first coordinate of the point before, as that point resolved."
+                      },
+                      {
+                        "name": "xWhole",
+                        "type": "i16",
+                        "present": {
+                          "when": "flags[step].xIsStep",
+                          "equals": 0
+                        },
+                        "note": "The first coordinate, stated without reference to the point before."
+                      },
+                      {
+                        "name": "zStep",
+                        "type": "i8",
+                        "present": {
+                          "when": "flags[step].zIsStep"
+                        },
+                        "note": "Added to the second coordinate of the point before, as that point resolved."
+                      },
+                      {
+                        "name": "zWhole",
+                        "type": "i16",
+                        "present": {
+                          "when": "flags[step].zIsStep",
+                          "equals": 0
+                        },
+                        "note": "The second coordinate, stated without reference to the point before."
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order."
+    },
+    {
+      "from": "1.0.0.86",
+      "until": "1.0.0.97",
       "channel": "requests",
       "command": 20,
       "direction": "clientToServer",
@@ -795,7 +1016,8 @@
                 },
                 {
                   "name": "unused",
-                  "width": 15
+                  "width": 15,
+                  "note": "Unused; a client reads nothing here."
                 },
                 {
                   "name": "pointCount",
@@ -921,7 +1143,7 @@
       "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
-      "from": "1.0.0.86",
+      "from": "1.0.0.97",
       "until": "1.0.0.110",
       "channel": "requests",
       "command": 20,
@@ -976,22 +1198,20 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
-                  "width": 15,
-                  "note": "Unused; a client reads nothing here."
+                  "width": 15
                 },
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds."
                 },
                 {
                   "name": "unusedHigh",
-                  "width": 9,
-                  "note": "Unused; a client reads nothing here."
+                  "width": 9
                 }
               ]
             },
@@ -1104,7 +1324,7 @@
           "note": "Every point after the first."
         }
       ],
-      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order."
     },
     {
       "from": "1.0.0.110",
@@ -2038,191 +2258,6 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.128",
-      "channel": "requests",
-      "command": 117,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "kind",
-          "type": "u8",
-          "note": "What the order is.",
-          "values": {
-            "2": {
-              "name": "moveToPosition"
-            },
-            "3": {
-              "name": "attack"
-            },
-            "10": {
-              "name": "stop"
-            }
-          }
-        },
-        {
-          "name": "targetX",
-          "type": "f32",
-          "note": "Where the order points, along one ground axis. Carried in world units rather than in the units a path uses."
-        },
-        {
-          "name": "targetY",
-          "type": "f32",
-          "note": "The height of the place ordered."
-        },
-        {
-          "name": "targetZ",
-          "type": "f32",
-          "note": "Where the order points, along the other ground axis."
-        },
-        {
-          "name": "target",
-          "type": "u32",
-          "note": "The network object the order is aimed at, or zero where it is aimed at open ground."
-        },
-        {
-          "name": "movement",
-          "type": "record",
-          "fields": [
-            {
-              "name": "header",
-              "type": "bits",
-              "size": 4,
-              "bits": [
-                {
-                  "name": "hasTeleportToken",
-                  "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
-                },
-                {
-                  "name": "unused",
-                  "width": 15,
-                  "note": "Unused; a client reads nothing here."
-                },
-                {
-                  "name": "pointCount",
-                  "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
-                },
-                {
-                  "name": "unusedHigh",
-                  "width": 9,
-                  "note": "Unused; a client reads nothing here."
-                }
-              ]
-            },
-            {
-              "name": "path",
-              "type": "record",
-              "fields": [
-                {
-                  "name": "unit",
-                  "type": "u32",
-                  "note": "The unit the path belongs to."
-                },
-                {
-                  "name": "teleportToken",
-                  "type": "u8",
-                  "present": {
-                    "when": "header.hasTeleportToken"
-                  },
-                  "note": "Tells one relocation from another. spec/movement.md says what a receiving end does with it."
-                },
-                {
-                  "name": "flags",
-                  "type": "bitArray",
-                  "count": {
-                    "field": "header.pointCount",
-                    "minus": 1
-                  },
-                  "bits": [
-                    {
-                      "name": "xIsStep",
-                      "width": 1,
-                      "note": "Set where this point states its first coordinate as a step."
-                    },
-                    {
-                      "name": "zIsStep",
-                      "width": 1,
-                      "note": "Set where this point states its second coordinate as a step."
-                    }
-                  ],
-                  "note": "One pair for each point after the first, in the order the points follow. Pairs run on from the low bits of the first byte, and the run reaches to the byte holding the last pair. The bits past it are clear."
-                },
-                {
-                  "name": "firstX",
-                  "type": "i16",
-                  "note": "The first point, along one ground axis, in the units spec/movement.md gives.",
-                  "present": {
-                    "when": "header.pointCount"
-                  }
-                },
-                {
-                  "name": "firstZ",
-                  "type": "i16",
-                  "note": "The first point, along the other.",
-                  "present": {
-                    "when": "header.pointCount"
-                  }
-                },
-                {
-                  "name": "steps",
-                  "type": "array",
-                  "count": {
-                    "field": "header.pointCount",
-                    "minus": 1
-                  },
-                  "items": {
-                    "name": "step",
-                    "type": "record",
-                    "fields": [
-                      {
-                        "name": "xStep",
-                        "type": "i8",
-                        "present": {
-                          "when": "flags[step].xIsStep"
-                        },
-                        "note": "Added to the first coordinate of the point before, as that point resolved."
-                      },
-                      {
-                        "name": "xWhole",
-                        "type": "i16",
-                        "present": {
-                          "when": "flags[step].xIsStep",
-                          "equals": 0
-                        },
-                        "note": "The first coordinate, stated without reference to the point before."
-                      },
-                      {
-                        "name": "zStep",
-                        "type": "i8",
-                        "present": {
-                          "when": "flags[step].zIsStep"
-                        },
-                        "note": "Added to the second coordinate of the point before, as that point resolved."
-                      },
-                      {
-                        "name": "zWhole",
-                        "type": "i16",
-                        "present": {
-                          "when": "flags[step].zIsStep",
-                          "equals": 0
-                        },
-                        "note": "The second coordinate, stated without reference to the point before."
-                      }
-                    ]
-                  }
-                }
-              ],
-              "note": "Everything the movement carries beyond its first byte."
-            }
-          ]
-        }
-      ],
-      "note": "The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
-    },
-    {
-      "from": "1.0.0.128",
       "until": "1.0.0.132",
       "channel": "requests",
       "command": 117,
@@ -2232,7 +2267,6 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What is being asked for.",
           "values": {
             "2": {
               "name": "moveToPosition"
@@ -2257,8 +2291,7 @@
         },
         {
           "name": "targetZ",
-          "type": "f32",
-          "note": "Where the order points, along the other."
+          "type": "f32"
         },
         {
           "name": "target",
@@ -2277,22 +2310,20 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
-                  "width": 15,
-                  "note": "Unused; a client reads nothing here."
+                  "width": 15
                 },
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds."
                 },
                 {
                   "name": "unusedHigh",
-                  "width": 9,
-                  "note": "Unused; a client reads nothing here."
+                  "width": 9
                 }
               ]
             },
@@ -2403,8 +2434,7 @@
             }
           ]
         }
-      ],
-      "note": "The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -2646,7 +2676,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
@@ -2655,7 +2685,7 @@
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds."
                 },
                 {
                   "name": "unusedHigh",
@@ -2770,7 +2800,7 @@
           ]
         }
       ],
-      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+      "note": "The header names the sender's champion."
     },
     {
       "from": "1.0.0.138",
@@ -2808,8 +2838,7 @@
         },
         {
           "name": "target",
-          "type": "u32",
-          "note": "The network object the order is aimed at."
+          "type": "u32"
         },
         {
           "name": "movement",
@@ -2823,7 +2852,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
@@ -2832,7 +2861,7 @@
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds."
                 },
                 {
                   "name": "unusedHigh",
@@ -2947,7 +2976,7 @@
           ]
         }
       ],
-      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+      "note": "The header names the sender's champion."
     },
     {
       "from": "1.0.0.140",
@@ -3170,8 +3199,7 @@
         },
         {
           "name": "target",
-          "type": "u32",
-          "note": "The network object the order is aimed at."
+          "type": "u32"
         },
         {
           "name": "movement",
@@ -3179,7 +3207,7 @@
           "struct": "Movement"
         }
       ],
-      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+      "note": "The header names the sender's champion."
     },
     {
       "from": "1.0.0.144",
@@ -3217,8 +3245,7 @@
         },
         {
           "name": "target",
-          "type": "u32",
-          "note": "The network object the order is aimed at."
+          "type": "u32"
         },
         {
           "name": "movement",
@@ -3226,7 +3253,7 @@
           "struct": "Movement"
         }
       ],
-      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+      "note": "The header names the sender's champion."
     },
     {
       "from": "1.0.0.150",

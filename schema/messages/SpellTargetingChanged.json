@@ -31,8 +31,7 @@
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed, 0 to 6; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
@@ -95,8 +94,7 @@
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed, 0 to 6; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
@@ -287,8 +285,7 @@
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
@@ -319,13 +316,76 @@
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
     {
       "from": "1.0.0.86",
+      "until": "1.0.0.87",
+      "channel": "events",
+      "command": 140,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "which",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot. A champion's own spells count from 0."
+            },
+            {
+              "name": "summonerSlots",
+              "width": 1,
+              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two. A client fails where it is set for a unit that is not a champion."
+            }
+          ]
+        },
+        {
+          "name": "targeting",
+          "type": "u8",
+          "note": "How the spell is aimed, 0 to 7. A client knows no other value, so a server never sends a larger one; no value asks for the spell's own default."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 140,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "which",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot. A champion's own spells count from 0."
+            },
+            {
+              "name": "summonerSlots",
+              "width": 1,
+              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
+            }
+          ]
+        },
+        {
+          "name": "targeting",
+          "type": "u8",
+          "note": "How the spell is aimed, 0 to 7."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 140,
@@ -383,8 +443,7 @@
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed, 0 to 7; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
@@ -415,8 +474,7 @@
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed, 0 to 7; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
@@ -447,8 +505,7 @@
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed, 0 to 7; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
@@ -479,8 +536,7 @@
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed, 0 to 7; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
@@ -511,8 +567,7 @@
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed, 0 to 7; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
@@ -543,8 +598,7 @@
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed, 0 to 7; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
@@ -601,14 +655,13 @@
             {
               "name": "summonerSlots",
               "width": 1,
-              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two. A client fails where it is set for a unit with no summoner slots."
+              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
             }
           ]
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed; no value asks for the spell's own default."
+          "type": "u8"
         }
       ]
     },
@@ -664,15 +717,13 @@
             },
             {
               "name": "summonerSlots",
-              "width": 1,
-              "note": "Set where the slot counts among the summoner slots. A client fails where it is set for a unit with no summoner slots."
+              "width": 1
             }
           ]
         },
         {
           "name": "targeting",
-          "type": "u8",
-          "note": "How the spell is aimed."
+          "type": "u8"
         }
       ]
     },
@@ -729,7 +780,7 @@
             {
               "name": "summonerSlots",
               "width": 1,
-              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells. Only a champion has summoner slots."
+              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells."
             }
           ]
         },
@@ -761,7 +812,7 @@
             {
               "name": "summonerSlots",
               "width": 1,
-              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells. Only a champion has summoner slots."
+              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells."
             }
           ]
         },
@@ -793,12 +844,11 @@
             {
               "name": "summonerSlots",
               "width": 1,
-              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells. Only a champion has summoner slots."
+              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells."
             },
             {
               "name": "unused",
-              "width": 1,
-              "note": "Unused; a server writes zero."
+              "width": 1
             }
           ]
         },

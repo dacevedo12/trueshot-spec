@@ -21,7 +21,38 @@
     },
     {
       "from": "1.0.0.119",
-      "until": "4.17.0.233",
+      "until": "1.0.0.126",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit hit."
+        },
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the hit is, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where the hit is, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where the hit is, along the other ground axis, in world units."
+        },
+        {
+          "name": "result",
+          "type": "u8",
+          "note": "How the hit landed."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.126",
+      "until": "4.5.0.260",
       "fields": [
         {
           "name": "unit",
@@ -42,6 +73,37 @@
           "name": "atZ",
           "type": "f32",
           "note": "Where the hit is, along the other ground axis, in world units. A client gives it to the missile it makes for this hit."
+        },
+        {
+          "name": "result",
+          "type": "u8",
+          "note": "How the hit landed."
+        }
+      ]
+    },
+    {
+      "from": "4.5.0.260",
+      "until": "4.17.0.233",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit hit."
+        },
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the hit is, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where the hit is, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where the hit is, along the other ground axis, in world units."
         },
         {
           "name": "result",

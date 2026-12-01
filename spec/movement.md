@@ -303,12 +303,7 @@ height (see [Space](space.md)).
 
 > **In 4.18–4.19**
 >
-> `Movement` and `MovementAtSpeed` are compact: a path is a run of integer
-> points, while positions elsewhere are world floats covering a far larger
-> range (see [Space](space.md)), except a particle's points on the ground and
-> the place on the ground of the unit a swing aims at, carried in the units a
-> path uses (see `Particle` and `Strike`). The two are related by an origin and
-> a step:
+> The two are related by an origin and a step.
 >
 > ```
 > encoded = truncate_toward_zero((world - origin) / 2)
@@ -345,17 +340,35 @@ travel stated before them, and `WaypointGroupAtSpeed` is what carries it.
 >
 > Other messages carry their points as world floats.
 
-<!-- holds from 1.0.0.83 up to 1.0.0.98 -->
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
 
-> **In 1.0.0.83–1.0.0.97**
+> **In 1.0.0.83–1.0.0.85**
+>
+> Other messages carry their points as world floats.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
 >
 > `MoveOrder` carries its destination in world floats and then a path in the
 > compact form `Movement` takes. Other messages carry their points as world
 > floats.
 
-<!-- holds from 1.0.0.98 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
 
-> **In 1.0.0.98–4.17**
+> **In 1.0.0.97**
+>
+> Other messages carry their points as world floats.
+
+<!-- holds from 1.0.0.98 up to 1.0.0.110 -->
+
+> **In 1.0.0.98–1.0.0.109**
+>
+> Other messages carry their points as world floats.
+
+<!-- holds from 1.0.0.110 up to 4.18.0.271 -->
+
+> **In 1.0.0.110–4.17**
 >
 > `MoveOrder` carries its destination in world floats and then a path in the
 > compact form `Movement` takes, and a particle carries its points on the
@@ -366,11 +379,7 @@ travel stated before them, and `WaypointGroupAtSpeed` is what carries it.
 
 > **In 4.18–4.19**
 >
-> `MoveOrder` carries its destination in world floats and then a path in the
-> compact form `Movement` takes, a particle carries its points on the ground in
-> the units a path uses (see `Particle`), and a swing the place on the ground
-> of the unit swung at (see `Strike`). Other messages carry their points as
-> world floats.
+> Other messages carry their points as world floats.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -452,9 +461,345 @@ says what a client does with a movement whose unit it does not hold.
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 
-<!-- holds from 1.0.0.96 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 1.0.0.96–4.20**
+> **In 1.0.0.96**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> [Space](space.md) gives the origin of each map, keyed by the map number a
+> server sends in `VersionSync`. A server hosting a map the table leaves out
+> takes its origin from that map's navigation data.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> The origin is the midpoint of the bounds a map's navigation data covers,
+> truncated to a whole number on each axis. **Nothing on the wire carries it.**
+> Both ends hold it before a match begins, and an end holding a different one
+> misplaces every position it reads.
+>
+> A server MUST take the origin from the map it is hosting.
+>
+> A server hosting a map the table leaves out takes its origin from that map's navigation data.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > The origin is the midpoint of the bounds a map's navigation data covers,
 > truncated to a whole number on each axis. **Nothing on the wire carries it.**
@@ -476,9 +821,24 @@ says what a client does with a movement whose unit it does not hold.
 > A path carries no flag and no token, so nothing relocates a unit: every path
 > is walked.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 1.0.0.86–1.0.0.96**
+> **In 1.0.0.86**
+>
+> A client answers each group with one `WaypointAck`, listing each unit whose
+> movement carried a token, in the order the group gives them, whether or not
+> the client holds the unit, and none whose movement follows a refused one; the
+> list is empty where it names none. A server MAY ignore it.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A server MAY ignore it.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > A client answers each group with one `WaypointAck`, listing each unit whose
 > movement carried a token, in the order the group gives them, whether or not
@@ -565,9 +925,39 @@ says what a client does with a movement whose unit it does not hold.
 > the client holds the unit, and none whose movement follows a refused one; the
 > list is empty where it names none. A server MAY ignore it.
 
-<!-- holds from 3.10.0.237 up to 4.5.0.260 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.10–4.4**
+> **In 3.10**
+>
+> A client answers each group with one `WaypointAck`, listing each unit whose
+> movement carried a token, in the order the group gives them, whether or not
+> the client holds the unit, and none whose movement follows a refused one; the
+> list is empty where it names none. A server MAY ignore it.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A server MAY ignore it.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client answers each group with one `WaypointAck`, listing each unit whose
+> movement carried a token, in the order the group gives them, whether or not
+> the client holds the unit, and none whose movement follows a refused one; the
+> list is empty where it names none. A server MAY ignore it.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A server MAY ignore it.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
 >
 > A client answers each group with one `WaypointAck`, listing each unit whose
 > movement carried a token, in the order the group gives them, whether or not
@@ -590,9 +980,57 @@ says what a client does with a movement whose unit it does not hold.
 > that carried a token, with an empty list where none did. A server MAY ignore
 > it.
 
-<!-- holds from 1.0.0.126 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.126–3.10**
+> **In 1.0.0.126**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
+> units but leaves its count of units unset, so a server MUST NOT rely on the
+> count.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
+> units but leaves its count of units unset, so a server MUST NOT rely on the
+> count.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
+> units but leaves its count of units unset, so a server MUST NOT rely on the
+> count.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
+> units but leaves its count of units unset, so a server MUST NOT rely on the
+> count.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
+> units but leaves its count of units unset, so a server MUST NOT rely on the
+> count.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
+> units but leaves its count of units unset, so a server MUST NOT rely on the
+> count.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
 >
 > The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
 > units but leaves its count of units unset, so a server MUST NOT rely on the
@@ -635,9 +1073,137 @@ sends back.
 > An order carries no path: only its destination, in world floats. A server
 > works out the route itself and sends it in the path that answers the order.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 0.9.25.36 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–0.9.25.35**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A server moves the champion by answering the `MoveOrder` with a
+> `WaypointGroup`, and the client returns that group's `syncId` in a
+> `WaypointAck` (see [Ordering](ordering.md)).
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A server moves the champion by answering the `MoveOrder` with a
 > `WaypointGroup`, and the client returns that group's `syncId` in a
@@ -650,16 +1216,44 @@ sends back.
 > A client does not move its own champion on a right click by itself: the
 > champion moves only along a path a server sends.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–1.0.0.126**
+> **In 0.9.25.24–1.0.0.60**
 >
 > A client takes a `WaypointGroup` or a `WaypointGroupAtSpeed` on channels 2, 3
 > and 4 alike.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 0.9.25.24–1.0.0.60**
+> **In 1.0.0.74**
+>
+> A client takes a `WaypointGroup` or a `WaypointGroupAtSpeed` on channels 2, 3
+> and 4 alike.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client takes a `WaypointGroup` or a `WaypointGroupAtSpeed` on channels 2, 3
+> and 4 alike.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
+>
+> A client takes a `WaypointGroup` or a `WaypointGroupAtSpeed` on channels 2, 3
+> and 4 alike.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client sends the `WaypointAck` before reading any movement in the group,
+> and lists no units in it.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
 >
 > A client sends the `WaypointAck` before reading any movement in the group,
 > and lists no units in it.
@@ -722,12 +1316,6 @@ sends back.
 > client replaces the circles it holds with those it carries, and answers with
 > its `syncId`; before then it takes nothing and does not answer.
 
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> A server MAY send `NavigationFlags`.
-
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -761,13 +1349,6 @@ sends back.
 > loaded, a client fails on the first one it takes. Before then it drops each,
 > marking nothing and answering nothing.
 
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> A server MUST NOT send `NavigationFlags`: a client whose map's ground data is
-> loaded fails on the first one a match brings.
-
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
@@ -776,9 +1357,9 @@ sends back.
 > loaded fails on the first one a match brings. Before that data is loaded, it
 > takes nothing and does not answer.
 
-<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 4.18–4.20**
+> **In 4.20**
 >
 > A server MUST NOT send `NavigationFlags`: a client whose map's ground data is
 > loaded fails on the first one a match brings.

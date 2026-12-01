@@ -65,18 +65,15 @@
       "fields": [
         {
           "name": "atX",
-          "type": "f32",
-          "note": "Where the view stands, along one ground axis."
+          "type": "f32"
         },
         {
           "name": "atY",
-          "type": "f32",
-          "note": "Its height."
+          "type": "f32"
         },
         {
           "name": "atZ",
-          "type": "f32",
-          "note": "Along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "facingX",
@@ -107,6 +104,77 @@
     },
     {
       "from": "0.9.25.24",
+      "until": "0.9.25.36",
+      "channel": "requests",
+      "command": 59,
+      "direction": "clientToServer",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "lookAtX",
+          "type": "f32",
+          "note": "The point the view looks at, along one ground axis: where it stands, plus 2000 units the way it faces."
+        },
+        {
+          "name": "lookAtY",
+          "type": "f32",
+          "note": "Its height, taken the same way."
+        },
+        {
+          "name": "lookAtZ",
+          "type": "f32",
+          "note": "Along the other ground axis, taken the same way."
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id the sender holds: that of the client the view belongs to."
+        },
+        {
+          "name": "syncId",
+          "type": "u8",
+          "note": "Names this report, counting up as the view moves and wrapping after 255. A client sends the report again until a server returns the name."
+        }
+      ],
+      "note": "A client sends each report once where a server answers it, and again and again where a server does not. A client sends a new report each time its view moves more than 200 units, at most one every tenth of a second, and sends an unanswered one again after twice its ping, in seconds, plus 1/30 of a second. While its view is locked it sends none."
+    },
+    {
+      "from": "0.9.25.36",
+      "until": "1.0.0.25",
+      "channel": "requests",
+      "command": 59,
+      "direction": "clientToServer",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "lookAtX",
+          "type": "f32",
+          "note": "The point the view looks at, along one ground axis: where it stands, plus 2000 units the way it faces."
+        },
+        {
+          "name": "lookAtY",
+          "type": "f32",
+          "note": "Its height, taken the same way."
+        },
+        {
+          "name": "lookAtZ",
+          "type": "f32",
+          "note": "Along the other ground axis, taken the same way."
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id the sender holds: that of the client the view belongs to."
+        },
+        {
+          "name": "syncId",
+          "type": "u8",
+          "note": "Names this report, counting up as the view moves and wrapping after 255."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.25",
       "until": "1.0.0.61",
       "channel": "requests",
       "command": 59,
@@ -172,10 +240,9 @@
         {
           "name": "syncId",
           "type": "u8",
-          "note": "Names this report, counting up as the view moves and wrapping after 255. A client sends the report again until a server returns the name."
+          "note": "Names this report, counting up as the view moves and wrapping after 255."
         }
-      ],
-      "note": "A client sends an unanswered report again after twice its ping, in seconds, plus 1/30 of a second, until a server answers it. While its view is locked it sends none."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -279,8 +346,7 @@
         },
         {
           "name": "syncId",
-          "type": "u8",
-          "note": "Names this report, counting up as the view moves. A client sends the report again until a server returns the name."
+          "type": "u8"
         }
       ]
     },
@@ -351,10 +417,9 @@
         {
           "name": "syncId",
           "type": "u8",
-          "note": "Names this report, counting up as the view moves. A client sends the report again until a server returns the name."
+          "note": "Names this report, counting up as the view moves."
         }
-      ],
-      "note": "A client sends each report once where a server answers it, and again and again where a server does not."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -387,10 +452,9 @@
         {
           "name": "syncId",
           "type": "u8",
-          "note": "Names this report, counting up as the view moves. A client sends the report again until a server returns the name."
+          "note": "Names this report, counting up as the view moves."
         }
-      ],
-      "note": "A client sends each report once where a server answers it, and again and again where a server does not."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -423,10 +487,9 @@
         {
           "name": "syncId",
           "type": "u8",
-          "note": "Names this report, counting up as the view moves. A client sends the report again until a server returns the name."
+          "note": "Names this report, counting up as the view moves."
         }
-      ],
-      "note": "A client sends each report once where a server answers it, and again and again where a server does not."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -474,18 +537,15 @@
       "fields": [
         {
           "name": "lookAtX",
-          "type": "f32",
-          "note": "The point the view looks at, along one ground axis: where it stands, plus 2000 units the way it faces."
+          "type": "f32"
         },
         {
           "name": "lookAtY",
-          "type": "f32",
-          "note": "Its height, taken the same way."
+          "type": "f32"
         },
         {
           "name": "lookAtZ",
-          "type": "f32",
-          "note": "Along the other ground axis, taken the same way."
+          "type": "f32"
         },
         {
           "name": "clientId",
@@ -509,18 +569,15 @@
       "fields": [
         {
           "name": "positionX",
-          "type": "f32",
-          "note": "Where the view stands, along one ground axis."
+          "type": "f32"
         },
         {
           "name": "positionY",
-          "type": "f32",
-          "note": "Its height."
+          "type": "f32"
         },
         {
           "name": "positionZ",
-          "type": "f32",
-          "note": "Along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "directionX",
@@ -556,18 +613,15 @@
       "fields": [
         {
           "name": "positionX",
-          "type": "f32",
-          "note": "Where the view stands, along one ground axis."
+          "type": "f32"
         },
         {
           "name": "positionY",
-          "type": "f32",
-          "note": "Its height."
+          "type": "f32"
         },
         {
           "name": "positionZ",
-          "type": "f32",
-          "note": "Along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "directionX",
@@ -675,8 +729,7 @@
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the client the view belongs to."
+          "type": "u32"
         },
         {
           "name": "syncId",

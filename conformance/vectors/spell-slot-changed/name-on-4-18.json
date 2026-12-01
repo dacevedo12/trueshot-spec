@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpellSlotChanged",
+  "version": "4.18.0.271",
+  "note": "Laid out as a 4.18.0.271 client takes it.",
+  "bytes": "1705000040313a020000004b68617a69785145766f00",
+  "fields": {
+    "command": 23,
+    "netId": 1073741829,
+    "extendedCommand": null,
+    "slot": 49,
+    "what": {
+      "summonerSpell": 0,
+      "unused": 29
+    },
+    "kind": 2,
+    "targeting": null,
+    "name": "KhazixQEvo",
+    "range": null,
+    "maxRange": null,
+    "shownRange": null,
+    "icon": null,
+    "targetCount": null,
+    "targets": null
+  }
+}

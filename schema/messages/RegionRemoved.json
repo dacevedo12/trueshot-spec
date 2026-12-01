@@ -30,8 +30,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away, by its id. A client takes away every region holding that id."
+          "type": "u32"
         }
       ]
     },
@@ -61,7 +60,7 @@
         {
           "name": "region",
           "type": "u32",
-          "note": "The region to take away, by the id RegionAdded or RegionAttached gave it. A client removes every region holding that id."
+          "note": "The region to take away, by the id RegionAdded or RegionAttached gave it."
         }
       ]
     },
@@ -76,13 +75,13 @@
         {
           "name": "region",
           "type": "u32",
-          "note": "The region to take away, by the id RegionAdded or RegionAttached gave it. A client removes every region holding that id."
+          "note": "The region to take away, by the id RegionAdded or RegionAttached gave it."
         }
       ]
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "command": 91,
       "direction": "serverToClient",
@@ -96,7 +95,37 @@
       ]
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "events",
+      "command": 91,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "region",
+          "type": "u32",
+          "note": "The region to take away, by the id RegionAdded or RegionAttached gave it."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 95,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "region",
+          "type": "u32",
+          "note": "The region to take away, by the id RegionAdded or RegionAttached gave it."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 95,
@@ -120,8 +149,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
@@ -135,8 +163,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
@@ -150,8 +177,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
@@ -165,8 +191,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
@@ -195,8 +220,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
@@ -210,8 +234,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
@@ -225,8 +248,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
@@ -240,8 +262,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
@@ -270,8 +291,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
@@ -330,8 +350,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
@@ -360,8 +379,7 @@
       "fields": [
         {
           "name": "region",
-          "type": "u32",
-          "note": "The region to take away."
+          "type": "u32"
         }
       ]
     },
