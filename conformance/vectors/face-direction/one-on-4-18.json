@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "FaceDirection",
+  "version": "4.18.0.271",
+  "note": "Laid out as a 4.18.0.271 client takes it.",
+  "bytes": "5074060040003c803abf00000000d35d2fbfeba8aa3d",
+  "fields": {
+    "command": 80,
+    "netId": 1073743476,
+    "extendedCommand": null,
+    "how": {
+      "turnOverTime": 0,
+      "unused": 0
+    },
+    "towardX": -0.7285192012786865,
+    "towardY": 0,
+    "towardZ": -0.6850253939628601,
+    "turnTime": 0.08332999795675278
+  }
+}

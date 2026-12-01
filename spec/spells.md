@@ -13,9 +13,15 @@ long until the slot is ready with `SpellCooldown`, and, for a spell with uses,
 how many are left with `SpellCharges`. A client reports a cooldown it sets by
 itself with `CooldownSet`.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.60**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
 >
 > A client shows the cast from `SpellCastAnswer`.
 
@@ -25,15 +31,39 @@ itself with `CooldownSet`.
 >
 > A client shows the cast from `SpellCastAnswer`.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.133 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 1.0.0.86–1.0.0.132**
+> **In 1.0.0.86**
 >
 > A client shows the cast from `SpellCastAnswer`.
 
-<!-- holds from 1.0.0.140 up to 3.7.0.328 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 1.0.0.140–3.6**
+> **In 1.0.0.96**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
+
+> **In 1.0.0.110–1.0.0.126**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client shows the cast from `SpellCastAnswer`.
+
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 1.0.0.150–3.6**
 >
 > A client shows the cast from `SpellCastAnswer`.
 
@@ -217,9 +247,33 @@ levels, with `SpellRankLimits`.
 >
 > A server answers with `SpellUpgraded`, and a client shows the new level.
 
-<!-- holds from 0.8.13.26 up to 3.7.0.328 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–3.6**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client spends the point as it sends `UpgradeSpell`.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client spends the point as it sends `UpgradeSpell`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.127 -->
+
+> **In 1.0.0.74–1.0.0.126**
+>
+> A client spends the point as it sends `UpgradeSpell`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+
+> **In 1.0.0.132–1.0.0.140**
+>
+> A client spends the point as it sends `UpgradeSpell`.
+
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 1.0.0.150–3.6**
 >
 > A client spends the point as it sends `UpgradeSpell`.
 
@@ -241,9 +295,54 @@ levels, with `SpellRankLimits`.
 >
 > A command its player types sends `UpgradeSpell` without checking anything.
 
-<!-- holds from 3.10.0.237 up to 4.18.0.271 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.10–4.17**
+> **In 3.10**
+>
+> A client asks only where the champion has a point to spend, is of the level
+> the slot requires, and the spell is below its highest level. A request a
+> server never answers leaves the level as it was and the point spent, until
+> the next `SpellUpgraded` or `LevelUp`.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A client asks only where the champion has a point to spend, is of the level the slot requires, and the spell is below its highest level.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client asks only where the champion has a point to spend, is of the level
+> the slot requires, and the spell is below its highest level. A request a
+> server never answers leaves the level as it was and the point spent, until
+> the next `SpellUpgraded` or `LevelUp`.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A client asks only where the champion has a point to spend, is of the level the slot requires, and the spell is below its highest level.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client asks only where the champion has a point to spend, is of the level
+> the slot requires, and the spell is below its highest level. A request a
+> server never answers leaves the level as it was and the point spent, until
+> the next `SpellUpgraded` or `LevelUp`.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A client asks only where the champion has a point to spend, is of the level the slot requires, and the spell is below its highest level.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > A client asks only where the champion has a point to spend, is of the level
 > the slot requires, and the spell is below its highest level. A request a
@@ -275,16 +374,37 @@ around its player's cursor with `CursorRings`.
 >
 > A client ignores a `SpellInSlot` naming a marker.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.17–4.20**
+> **In 4.17**
 >
 > A marker has no slots. A server MUST NOT send `SpellInSlot` naming a marker: a
 > client fails on it, whatever the slot.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.111 -->
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
 
-> **In 1.0.0.96–1.0.0.110**
+> **In 4.18–4.19**
+>
+> A marker has no slots.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A marker has no slots. A server MUST NOT send `SpellInSlot` naming a marker: a
+> client fails on it, whatever the slot.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A server MUST NOT set `summonerSlots` in `SpellNameChanged` or
+> `SpellTargetingChanged` for a unit with no summoner slots: a client fails on
+> it.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
 >
 > A server MUST NOT set `summonerSlots` in `SpellNameChanged` or
 > `SpellTargetingChanged` for a unit with no summoner slots: a client fails on
@@ -308,22 +428,108 @@ its flight.
 >
 > A client sends no `MissileReport`.
 
-<!-- holds from 1.0.0.25 up to 4.10.0.369 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 1.0.0.25–4.9**
+> **In 1.0.0.25–1.0.0.60**
 >
 > A client reports where a missile that flies straight is, and where it is
 > going, with `MissileReport`, which a server MAY ignore.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 1.0.0.74**
+>
+> A client reports where a missile that flies straight is, and where it is
+> going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client reports where a missile that flies straight is, and where it is
+> going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client reports where a missile that flies straight is, and where it is
+> going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client reports where a missile that flies straight is, and where it is
+> going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.133 -->
+
+> **In 1.0.0.126–1.0.0.132**
+>
+> A client reports where a missile that flies straight is, and where it is
+> going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client reports where a missile that flies straight is, and where it is
+> going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 1.0.0.150–3.6**
+>
+> A client reports where a missile that flies straight is, and where it is
+> going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 3.10.0.237 up to 4.10.0.369 -->
+
+> **In 3.10–4.9**
+>
+> A client reports where a missile that flies straight is, and where it is
+> going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
+
+> **In 0.9.25.24–1.0.0.86**
 >
 > Only a missile that flies straight acts on `MissileHits`.
 
-<!-- holds from 1.0.0.150 up to 4.5.0.260 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 1.0.0.150–4.4**
+> **In 1.0.0.96**
+>
+> Only a missile that flies straight acts on `MissileHits`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> Only a scripted missile acts on `MissileCourse`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> Only a scripted missile acts on `MissileCourse`.
+
+<!-- holds from 3.6.0.388 up to 3.11.0.306 -->
+
+> **In 3.6–3.10**
+>
+> Only a scripted missile acts on `MissileCourse`.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> Only a scripted missile acts on `MissileCourse`.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
 >
 > Only a scripted missile acts on `MissileCourse`.
 

@@ -23,14 +23,6 @@ its icon with `EffectCounter`.
 > and names its caster again, and does nothing where the slot is empty.
 > `EffectReplacedGroup` does the same for each unit.
 
-<!-- holds from 1.0.0.141 up to 1.0.0.144 -->
-
-> **In 1.0.0.141–1.0.0.143**
->
-> `EffectReplaced` carries no effect: it re-times the effect already in the
-> slot, and does nothing where the slot is empty. `EffectReplacedGroup` does
-> the same for each unit.
-
 ## Particles
 
 `ParticlesCreated` starts a client drawing particles, and `KillParticle` stops

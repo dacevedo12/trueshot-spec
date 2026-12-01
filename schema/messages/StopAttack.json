@@ -27,6 +27,51 @@
     },
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 48,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "keepAnimating",
+              "width": 1,
+              "note": "It applies only where forceStop is clear."
+            },
+            {
+              "name": "forceCast",
+              "width": 1
+            },
+            {
+              "name": "forceStop",
+              "width": 1
+            },
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "A unit with no summoner spells, such as any unit that is not a champion, stops nothing when this is set."
+            },
+            {
+              "name": "destroyMissile",
+              "width": 1,
+              "note": "Set to destroy the attack's missile, where it has one. It applies only where forceStop is set and a cast is under way."
+            },
+            {
+              "name": "unused",
+              "width": 3,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "1.0.0.61",
       "channel": "events",
       "command": 48,
@@ -92,18 +137,16 @@
             },
             {
               "name": "forceCast",
-              "width": 1,
-              "note": "Set to make the attack land first where it has not already."
+              "width": 1
             },
             {
               "name": "forceStop",
-              "width": 1,
-              "note": "Set to stop the current cast outright; clear, a client stops the attack the ordinary way."
+              "width": 1
             },
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Picks which spells the stop applies to: set, the summoner spells; clear, the unit's own. A unit with no summoner spells, such as any unit that is not a champion, stops nothing when this is set."
+              "note": "A unit with no summoner spells, such as any unit that is not a champion, stops nothing when this is set."
             },
             {
               "name": "destroyMissile",
@@ -116,8 +159,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -566,13 +608,11 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1,
-              "note": "Set to let the attack's animation play on after the stop."
+              "width": 1
             },
             {
               "name": "forceCast",
-              "width": 1,
-              "note": "Set to make the attack land first where it has not already."
+              "width": 1
             },
             {
               "name": "forceStop",
@@ -580,8 +620,7 @@
             },
             {
               "name": "summonerSpell",
-              "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "width": 1
             },
             {
               "name": "destroyMissile",
@@ -595,8 +634,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -661,18 +699,15 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1,
-              "note": "Set to let the attack's animation play on after the stop."
+              "width": 1
             },
             {
               "name": "forceCast",
-              "width": 1,
-              "note": "Set to make the attack land first where it has not already."
+              "width": 1
             },
             {
               "name": "forceStop",
-              "width": 1,
-              "note": "Set to stop the attack outright."
+              "width": 1
             },
             {
               "name": "summonerSpell",
@@ -681,8 +716,7 @@
             },
             {
               "name": "destroyMissile",
-              "width": 1,
-              "note": "Set to destroy the attack's missile, where it has one."
+              "width": 1
             },
             {
               "name": "unused",
@@ -691,8 +725,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -709,18 +742,15 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1,
-              "note": "Set to let the attack's animation play on after the stop."
+              "width": 1
             },
             {
               "name": "forceCast",
-              "width": 1,
-              "note": "Set to make the attack land first where it has not already."
+              "width": 1
             },
             {
               "name": "forceStop",
-              "width": 1,
-              "note": "Set to stop the attack outright."
+              "width": 1
             },
             {
               "name": "summonerSpell",
@@ -729,8 +759,7 @@
             },
             {
               "name": "destroyMissile",
-              "width": 1,
-              "note": "Set to destroy the attack's missile, where it has one."
+              "width": 1
             },
             {
               "name": "unused",
@@ -739,8 +768,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -792,7 +820,50 @@
     },
     {
       "from": "1.0.0.151",
-      "until": "3.8.0.226",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 51,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "keepAnimating",
+              "width": 1
+            },
+            {
+              "name": "forceCast",
+              "width": 1
+            },
+            {
+              "name": "forceStop",
+              "width": 1
+            },
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where the slot stopped is a summoner spell's."
+            },
+            {
+              "name": "destroyMissile",
+              "width": 1
+            },
+            {
+              "name": "unused",
+              "width": 3,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.7.0.328",
       "channel": "events",
       "command": 51,
       "direction": "serverToClient",
@@ -839,7 +910,98 @@
       "note": "Whatever the flags, a client then clears the unit's attack."
     },
     {
+      "from": "3.7.0.328",
+      "until": "3.8.0.226",
+      "channel": "events",
+      "command": 51,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "keepAnimating",
+              "width": 1
+            },
+            {
+              "name": "forceCast",
+              "width": 1
+            },
+            {
+              "name": "forceStop",
+              "width": 1
+            },
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where the slot stopped is a summoner spell's."
+            },
+            {
+              "name": "destroyMissile",
+              "width": 1
+            },
+            {
+              "name": "unused",
+              "width": 3,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "from": "3.8.0.226",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 51,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "missile",
+          "type": "u32",
+          "note": "The missile the attack would have thrown, where there is one."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "keepAnimating",
+              "width": 1
+            },
+            {
+              "name": "forceCast",
+              "width": 1
+            },
+            {
+              "name": "forceStop",
+              "width": 1
+            },
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where the slot stopped is a summoner spell's."
+            },
+            {
+              "name": "destroyMissile",
+              "width": 1
+            },
+            {
+              "name": "unused",
+              "width": 3,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
       "until": "4.11.0.386",
       "channel": "events",
       "command": 51,
@@ -963,23 +1125,19 @@
             },
             {
               "name": "finishSwing",
-              "width": 1,
-              "note": "Set where a swing not yet let go is let go before it stops."
+              "width": 1
             },
             {
               "name": "forced",
-              "width": 1,
-              "note": "Set to stop what the unit is casting at once, whether or not it would otherwise stop."
+              "width": 1
             },
             {
               "name": "summonerSpell",
-              "width": 1,
-              "note": "Set where what is broken off came from a summoner slot."
+              "width": 1
             },
             {
               "name": "destroyMissile",
-              "width": 1,
-              "note": "Set where the missile named below is to go too."
+              "width": 1
             },
             {
               "name": "unused",

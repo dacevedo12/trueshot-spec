@@ -189,9 +189,72 @@ ready answer is enough, and a query it sends after that answer needs none.
 Until a ready answer arrives, a client stays on a black screen and goes no
 further.
 
-<!-- holds from 0.8.13.26 up to 3.14.0.700 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–3.13**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.111 -->
+
+> **In 1.0.0.86–1.0.0.110**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 1.0.0.150–3.6**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
+> says the server is ready.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
 >
 > A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
 > says the server is ready.
@@ -228,9 +291,16 @@ further.
 `VersionSync`, and a client loads only where its `agreement` says the builds
 agree.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.133 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.127 -->
 
-> **In 0.8.13.26–1.0.0.132**
+> **In 0.8.13.26–1.0.0.126**
+>
+> Once an answer says the server is ready, a client sends `ClientVersion`
+> once.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
 >
 > Once an answer says the server is ready, a client sends `ClientVersion`
 > once.
@@ -300,9 +370,72 @@ agree.
 
 ## Taking a seat
 
-<!-- holds from 0.9.22.14 up to 1.0.0.151 -->
+<!-- holds from 0.9.22.14 up to 0.9.25.36 -->
 
-> **In 0.9.22.14–1.0.0.150**
+> **In 0.9.22.14–0.9.25.35**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
 >
 > Straight after `VersionSync`, a client sends `JoinSide` on the roster
 > channel.
@@ -314,9 +447,23 @@ agree.
 > Whether a client sends `JoinSide` on the roster channel straight after
 > `VersionSync` is not recorded.
 
-<!-- holds from 3.6.0.388 up to 3.14.0.700 -->
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
-> **In 3.6–3.13**
+> **In 3.6**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
 >
 > Straight after `VersionSync`, a client sends `JoinSide` on the roster
 > channel.
@@ -328,9 +475,16 @@ agree.
 > Straight after a `VersionSync` whose `agreement` is 1, a client sends
 > `JoinSide` on the roster channel.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.17–4.20**
+> **In 4.17**
+>
+> Straight after `VersionSync`, a client sends `JoinSide` on the roster
+> channel.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > Straight after `VersionSync`, a client sends `JoinSide` on the roster
 > channel.
@@ -338,9 +492,26 @@ agree.
 A server answers with one `Roster`, then a `SeatName` and a `SeatChampion` for
 each seat a player holds.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 4.4–4.17**
+> **In 4.4**
+>
+> Every seat a player holds needs its place in `Roster`, its `SeatName` and its
+> `SeatChampion`; a client shows a seat it lacks them for as an empty card. A
+> later `SeatName` replaces the one before it. A client whose own seat `Roster`
+> leaves out knows no side for its player, and announcements meant for allies
+> do
+> not show.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A later `SeatName` replaces the one before it.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > Every seat a player holds needs its place in `Roster`, its `SeatName` and its
 > `SeatChampion`; a client shows a seat it lacks them for as an empty card. A
@@ -355,9 +526,65 @@ each seat a player holds.
 server answers each report with `SeatLoadProgress`, carrying the report's
 figures under the seat that reported.
 
-<!-- holds from 0.9.25.24 up to 3.7.0.328 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–3.6**
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.111 -->
+
+> **In 1.0.0.86–1.0.0.110**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
 >
 > A client reports how far loading has got with `LoadingProgress`, repeatedly
 > through loading.
@@ -383,9 +610,16 @@ figures under the seat that reported.
 > A client reports how far loading has got with `LoadingProgress`, repeatedly
 > through loading.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.17–4.20**
+> **In 4.17**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly
+> through loading.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client reports how far loading has got with `LoadingProgress`, repeatedly
 > through loading.
@@ -482,14 +716,7 @@ every client has sent `ClientReady`.
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> A player's card takes its place on the screen from that seat's place in the
-> `Roster`, and its name from that player's `SeatName`. The registration
-> answers (`Registered`) pair each player with a client id, and the latest
-> `SeatLoadProgress` for that client gives the card its progress. The first
-> `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its
-> portrait and the champion's name, from that `SeatChampion`'s champion and
-> skin. A card with no registration or no `SeatLoadProgress` yet says it is not
-> connected. A later `SeatChampion` does not change a card already set up.
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -512,14 +739,7 @@ every client has sent `ClientReady`.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> A player's card takes its place on the screen from that seat's place in the
-> `Roster`, and its name from that player's `SeatName`. The registration
-> answers (`Registered`) pair each player with a client id, and the latest
-> `SeatLoadProgress` for that client gives the card its progress. The first
-> `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its
-> portrait and the champion's name, from that `SeatChampion`'s champion and
-> skin. A card with no registration or no `SeatLoadProgress` yet says it is not
-> connected. A later `SeatChampion` does not change a card already set up.
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -550,18 +770,57 @@ every client has sent `ClientReady`.
 
 > **In 1.0.0.133–1.0.0.139**
 >
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
 > A player's card takes its place on the screen from that seat's place in the
 > `Roster`, and its name from that player's `SeatName`. The registration
-> answers (`Registered`) pair each player with a client id, and the latest
-> `SeatLoadProgress` for that client gives the card its progress. The first
-> `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its
-> portrait and the champion's name, from that `SeatChampion`'s champion and
-> skin. A card with no registration or no `SeatLoadProgress` yet says it is not
-> connected. A later `SeatChampion` does not change a card already set up.
+> answers
+> (`Registered`) pair each player with a client id, and the latest
+> `SeatLoadProgress` for that client gives the card its progress and, on the
+> client's own card only, its ping. The first `SeatLoadProgress` after the
+> player's `SeatChampion` sets the card up: its portrait and the champion's
+> name, from that `SeatChampion`'s champion and skin, then everything else from
+> the `VersionSync` seat whose player id the `SeatLoadProgress` names. A card
+> with no `SeatChampion` yet shows a black portrait, and one with no
+> registration or no `SeatLoadProgress` yet says it is not connected. A later
+> `SeatChampion` does not change a card already set up.
 
-<!-- holds from 1.0.0.140 up to 3.04.0.78 -->
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
 
-> **In 1.0.0.140–3.03**
+> **In 1.0.0.141–1.0.0.149**
+>
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A player's card takes its place on the screen from that seat's place in the
+> `Roster`, and its name from that player's `SeatName`. The registration
+> answers
+> (`Registered`) pair each player with a client id, and the latest
+> `SeatLoadProgress` for that client gives the card its progress and, on the
+> client's own card only, its ping. The first `SeatLoadProgress` after the
+> player's `SeatChampion` sets the card up: its portrait and the champion's
+> name, from that `SeatChampion`'s champion and skin, then everything else from
+> the `VersionSync` seat whose player id the `SeatLoadProgress` names. A card
+> with no `SeatChampion` yet shows a black portrait, and one with no
+> registration or no `SeatLoadProgress` yet says it is not connected. A later
+> `SeatChampion` does not change a card already set up.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
 >
 > A player's card takes its place on the screen from that seat's place in the
 > `Roster`, and its name from that player's `SeatName`. The registration
@@ -580,17 +839,7 @@ every client has sent `ClientReady`.
 
 > **In 3.04–3.5**
 >
-> A player's card takes its place on the screen from that seat's place in the
-> `Roster`, and its name from that player's `SeatName`. The registration
-> answers (`Registered`) pair each player with a client id, and the latest
-> `SeatLoadProgress` for that client gives the card its progress. The first
-> `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its
-> portrait and the champion's name, from that `SeatChampion`'s champion and
-> skin, then everything else from the `VersionSync` seat whose player id the
-> `SeatLoadProgress` names. A card with no `SeatChampion` yet shows a black
-> portrait, and one with no registration or no `SeatLoadProgress` yet says it
-> is not connected. A later `SeatChampion` does not change a card already set
-> up.
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -627,17 +876,7 @@ every client has sent `ClientReady`.
 
 > **In 3.7–3.9**
 >
-> A player's card takes its place on the screen from that seat's place in the
-> `Roster`, and its name from that player's `SeatName`. The registration
-> answers (`Registered`) pair each player with a client id, and the latest
-> `SeatLoadProgress` for that client gives the card its progress. The first
-> `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its
-> portrait and the champion's name, from that `SeatChampion`'s champion and
-> skin, then everything else from the `VersionSync` seat whose player id the
-> `SeatLoadProgress` names. A card with no `SeatChampion` yet shows a black
-> portrait, and one with no registration or no `SeatLoadProgress` yet says it
-> is not connected. A later `SeatChampion` does not change a card already set
-> up.
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -660,17 +899,7 @@ every client has sent `ClientReady`.
 
 > **In 3.11–3.12**
 >
-> A player's card takes its place on the screen from that seat's place in the
-> `Roster`, and its name from that player's `SeatName`. The registration
-> answers (`Registered`) pair each player with a client id, and the latest
-> `SeatLoadProgress` for that client gives the card its progress.
-> The first `SeatLoadProgress` after the player's `SeatChampion` sets the card
-> up: its portrait and the champion's name, from that `SeatChampion`'s champion
-> and skin, then everything else from the `VersionSync` seat whose player id
-> the `SeatLoadProgress` names. A card with no `SeatChampion` yet shows a black
-> portrait, and one with no registration or no `SeatLoadProgress` yet says it
-> is not connected. A later `SeatChampion` does not change a card already set
-> up.
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 3.10.0.237 up to 4.21.0.0 -->
 
@@ -703,15 +932,7 @@ every client has sent `ClientReady`.
 
 > **In 3.14–4.3**
 >
-> A player's card takes its place on the screen from that seat's place in the
-> `Roster`, and its name from that player's `SeatName`. The registration
-> answers (`Registered`) pair each player with a client id, and the latest
-> `SeatLoadProgress` for that client gives the card its progress. The first
-> `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its
-> portrait and the champion's name, from that `SeatChampion`'s champion and
-> skin, then everything else from the `VersionSync` seat whose player id the
-> `SeatLoadProgress` names. A later `SeatChampion` does not change a card
-> already set up.
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -734,15 +955,7 @@ every client has sent `ClientReady`.
 
 > **In 4.5–4.16**
 >
-> A player's card takes its place on the screen from that seat's place in the
-> `Roster`, and its name from that player's `SeatName`. The registration
-> answers (`Registered`) pair each player with a client id, and the latest
-> `SeatLoadProgress` for that client gives the card its progress and, on the
-> client's own card only, its ping. The first `SeatLoadProgress` after the
-> player's `SeatChampion` sets the card up: its portrait and the champion's
-> name, from that `SeatChampion`'s champion and skin, then everything else from
-> the `VersionSync` seat whose player id the `SeatLoadProgress` names. A later
-> `SeatChampion` does not change a card already set up.
+> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names. A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -761,18 +974,23 @@ every client has sent `ClientReady`.
 > registration or no `SeatLoadProgress` yet says it is not connected. A later
 > `SeatChampion` does not change a card already set up.
 
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 4.18–4.19**
+> **In 4.4**
 >
-> The first `SeatLoadProgress` after the player's `SeatChampion` sets the card
-> up: its portrait and the champion's name, from that `SeatChampion`'s champion
-> and skin, then everything else from the `VersionSync` seat whose player id
-> the `SeatLoadProgress` names.
+> A server MUST put the seat's player id in `SeatLoadProgress`: the loading
+> screen shows a seat's card from the `VersionSync` seat with that id.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.4–4.20**
+> **In 4.17**
+>
+> A server MUST put the seat's player id in `SeatLoadProgress`: the loading
+> screen shows a seat's card from the `VersionSync` seat with that id.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A server MUST put the seat's player id in `SeatLoadProgress`: the loading
 > screen shows a seat's card from the `VersionSync` seat with that id.
@@ -836,8 +1054,6 @@ every client has sent `ClientReady`.
 
 > **In 4.5–4.16**
 >
-> From the `VersionSync` seat a card takes:
->
 > - the two summoner spells, as the name hashes of the spells, each drawn as
 >   its icon, or as a plain square for zero or a hash that names no spell;
 > - the profile icon, the art of icon 0 for a negative number or one with no
@@ -862,9 +1078,45 @@ every client has sent `ClientReady`.
 
 ## The spawn run
 
-<!-- holds from 0.8.13.26 up to 1.0.0.127 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.126**
+> **In 0.8.13.26–0.9.22.13**
+>
+> Once a character is settled, a client sends `CharacterSelected`, once.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> Once a character is settled, a client sends `CharacterSelected`, once.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> Once a character is settled, a client sends `CharacterSelected`, once.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> Once a character is settled, a client sends `CharacterSelected`, once.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> Once a character is settled, a client sends `CharacterSelected`, once.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> Once a character is settled, a client sends `CharacterSelected`, once.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
 >
 > Once a character is settled, a client sends `CharacterSelected`, once.
 
@@ -875,21 +1127,45 @@ every client has sent `ClientReady`.
 > A client sends `CharacterSelected` as it finishes loading, just before it
 > shows that it waits for the other players.
 
-<!-- holds from 1.0.0.140 up to 3.14.0.700 -->
+<!-- holds from 1.0.0.140 up to 3.7.0.328 -->
 
-> **In 1.0.0.140–3.13**
+> **In 1.0.0.140–3.6**
 >
 > Once a character is settled, a client sends `CharacterSelected`, once.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 4.17–4.20**
+> **In 3.10**
 >
 > Once a character is settled, a client sends `CharacterSelected`, once.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
-> **In 0.8.13.26–1.0.0.60**
+> **In 3.13**
+>
+> Once a character is settled, a client sends `CharacterSelected`, once.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> Once a character is settled, a client sends `CharacterSelected`, once.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> Once a character is settled, a client sends `CharacterSelected`, once.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client drops nothing for arriving before `CharacterSelected`.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
 >
 > A client drops nothing for arriving before `CharacterSelected`.
 
@@ -938,12 +1214,6 @@ every client has sent `ClientReady`.
 > and keeps nothing it drops for later. A server MUST NOT send any of the spawn
 > run before `CharacterSelected` arrives.
 
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> A server MUST NOT send any of the spawn run before `CharacterSelected` arrives.
-
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
@@ -953,13 +1223,6 @@ every client has sent `ClientReady`.
 > `GameEnded` and `ModuleData`, apart from what arrives on the registration and
 > roster channels, and keeps nothing it drops for later. A server MUST NOT send
 > any of the spawn run before `CharacterSelected` arrives.
-
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> A server MUST NOT send any of the spawn run before `CharacterSelected`
-> arrives.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -972,9 +1235,18 @@ every client has sent `ClientReady`.
 > `GameEnded` and `ModuleData`, and keeps nothing it drops for later. A server
 > MUST NOT send any of the spawn run before `CharacterSelected` arrives.
 
-<!-- holds from 4.5.0.260 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.5–4.20**
+> **In 4.17**
+>
+> Until it sends `CharacterSelected`, a client drops every game message but
+> `VersionSync`, `QueryStatusAnswer`, `MatchIdentity`, `SeatLoadProgress` and
+> `GameEnded`, and keeps nothing it drops for later. A server MUST NOT send any
+> of the spawn run before `CharacterSelected` arrives.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > Until it sends `CharacterSelected`, a client drops every game message but
 > `VersionSync`, `QueryStatusAnswer`, `MatchIdentity`, `SeatLoadProgress` and
@@ -1026,9 +1298,75 @@ free to come between them; `MatchStarted` carries 0 (see [Time](time.md)).
 [Leaving and coming back](match.md#leaving-and-coming-back) says what a client
 whose connection drops before play begins does.
 
-<!-- holds from 0.8.13.26 up to 3.14.0.700 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–3.13**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
+
+> **In 1.0.0.110–1.0.0.126**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
 >
 > A client sends `ClientReady` as soon as `SpawnEnd` arrives.
 

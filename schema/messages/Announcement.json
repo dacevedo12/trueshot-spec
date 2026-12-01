@@ -26,7 +26,27 @@
     },
     {
       "from": "0.9.22.14",
-      "until": "1.0.0.74",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "command": 66,
+      "fields": [
+        {
+          "name": "announcement",
+          "type": "u32",
+          "note": "Which of the client's announcements, -1 to 27. The text of each is the client's own and is not recorded here."
+        },
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
+      "until": "1.0.0.61",
       "channel": "events",
       "direction": "serverToClient",
       "reliability": "reliable",
@@ -45,8 +65,28 @@
       ]
     },
     {
+      "from": "1.0.0.61",
+      "until": "1.0.0.74",
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "command": 66,
+      "fields": [
+        {
+          "name": "announcement",
+          "type": "u32",
+          "note": "Which of the client's announcements, -1 to 27. The text of each is the client's own and is not recorded here."
+        },
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "direction": "serverToClient",
       "reliability": "reliable",
@@ -65,7 +105,47 @@
       ]
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "command": 67,
+      "fields": [
+        {
+          "name": "announcement",
+          "type": "u32",
+          "note": "Which of the client's announcements, -1 to 27. The text of each is the client's own and is not recorded here. -1 shows a text that is none of the 28, and 5, 6, 20, 21 and 25 show only a placeholder; any other value has no defined effect."
+        },
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "command": 70,
+      "fields": [
+        {
+          "name": "announcement",
+          "type": "u32",
+          "note": "Which of the client's announcements, -1 to 27. The text of each is the client's own and is not recorded here. -1 shows a text that is none of the 28, and 5, 6, 20, 21 and 25 show only a placeholder; any other value has no defined effect."
+        },
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "direction": "serverToClient",
@@ -95,12 +175,12 @@
         {
           "name": "announcement",
           "type": "u32",
-          "note": "Which of the client's announcements. The text of each is the client's own and is not recorded here. -1 shows a text that is none of the 28, and 5, 6, 20, 21 and 25 show only a placeholder."
+          "note": "The text of each is the client's own and is not recorded here."
         },
         {
           "name": "unit",
           "type": "u32",
-          "note": "A unit whose name the announcement carries, or zero for an announcement that names none. A client shows nothing where it does not know the unit."
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
         }
       ]
     },
@@ -115,12 +195,12 @@
         {
           "name": "announcement",
           "type": "u32",
-          "note": "Which of the client's announcements. The text of each is the client's own and is not recorded here. -1 shows a text that is none of the 28, and 5, 6, 20, 21 and 25 show only a placeholder."
+          "note": "The text of each is the client's own and is not recorded here."
         },
         {
           "name": "unit",
           "type": "u32",
-          "note": "A unit whose name the announcement carries, or zero for an announcement that names none. A client shows nothing where it does not know the unit."
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
         }
       ]
     },
@@ -135,12 +215,12 @@
         {
           "name": "announcement",
           "type": "u32",
-          "note": "Which of the client's announcements. The text of each is the client's own and is not recorded here. -1 shows a text that is none of the 28, and 5, 6, 20, 21 and 25 show only a placeholder."
+          "note": "The text of each is the client's own and is not recorded here."
         },
         {
           "name": "unit",
           "type": "u32",
-          "note": "A unit whose name the announcement carries, or zero for an announcement that names none. A client shows nothing where it does not know the unit."
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
         }
       ]
     },
@@ -180,7 +260,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "A unit whose name the announcement carries, or zero for an announcement that names none. A client shows nothing where it does not know the unit."
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
         }
       ]
     },
@@ -200,7 +280,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "A unit whose name the announcement carries, or zero for an announcement that names none. A client shows nothing where it does not know the unit."
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
         }
       ]
     },
@@ -220,7 +300,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "A unit whose name the announcement carries, or zero for an announcement that names none. A client shows nothing where it does not know the unit."
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
         }
       ]
     },
@@ -235,12 +315,12 @@
         {
           "name": "announcement",
           "type": "u32",
-          "note": "Which of the client's 28 announcements, 0 to 27. The text of each is the client's own and is not recorded here. 5, 6, 20, 21 and 25 show a placeholder of the client's own rather than an announcement, as 28 does. 4294967295 shows a word of the client's own that is none of them; any other value has no defined effect."
+          "note": "Which of the client's 28 announcements, 0 to 27. The text of each is the client's own and is not recorded here."
         },
         {
           "name": "unit",
           "type": "u32",
-          "note": "A unit whose name the announcement carries, or zero for an announcement that names none. A client shows nothing where it does not know the unit."
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
         }
       ]
     },
@@ -275,12 +355,12 @@
         {
           "name": "announcement",
           "type": "u32",
-          "note": "Which of the client's 28 announcements, 0 to 27. The text of each is the client's own and is not recorded here. 5, 6, 20, 21 and 25 show a placeholder of the client's own rather than an announcement, as 28 does."
+          "note": "Which of the client's 28 announcements, 0 to 27. The text of each is the client's own and is not recorded here."
         },
         {
           "name": "unit",
           "type": "u32",
-          "note": "A unit whose name the announcement carries, or zero for an announcement that names none. A client shows nothing where it does not know the unit."
+          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
         }
       ]
     },

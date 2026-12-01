@@ -229,7 +229,7 @@
         {
           "name": "hitCount",
           "type": "u8",
-          "note": "How many units the casting names as hit, at most 32. A client sets no bound of its own."
+          "note": "How many units the casting names as hit, at most 32."
         },
         {
           "name": "hits",
@@ -279,8 +279,7 @@
             },
             {
               "name": "unused",
-              "width": 6,
-              "note": "A client reads nothing here; a server writes zero."
+              "width": 6
             }
           ]
         },
@@ -313,7 +312,7 @@
     },
     {
       "from": "0.9.25.24",
-      "until": "1.0.0.25",
+      "until": "0.9.25.36",
       "fields": [
         {
           "name": "size",
@@ -435,6 +434,159 @@
               "name": "unused",
               "width": 6,
               "note": "A client reads nothing here; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the caster's slots the spell sits in."
+        },
+        {
+          "name": "cost",
+          "type": "f32",
+          "note": "What the casting spends from the caster's resource."
+        },
+        {
+          "name": "launchX",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, along one ground axis, in world units."
+        },
+        {
+          "name": "launchY",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, in height, in world units."
+        },
+        {
+          "name": "launchZ",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, along the other ground axis, in world units."
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.36",
+      "until": "1.0.0.25",
+      "fields": [
+        {
+          "name": "size",
+          "type": "u16",
+          "note": "How many bytes the casting takes, this field included."
+        },
+        {
+          "name": "spell",
+          "type": "u32",
+          "note": "Which spell, by the number its name gives, as spec/objects.md works it out."
+        },
+        {
+          "name": "cast",
+          "type": "u32",
+          "note": "The name this casting answers to, so later messages can name it."
+        },
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The rank the spell stands at, counting from 1: a spell at its first rank carries 1."
+        },
+        {
+          "name": "attackSpeed",
+          "type": "f32",
+          "note": "What the caster's attack rhythm is scaled by while this runs."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting."
+        },
+        {
+          "name": "chainOwner",
+          "type": "u32",
+          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "Where the casting is aimed, along one ground axis, in world units."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "Where the casting is aimed, in height, in world units."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "Where the casting is aimed, along the other ground axis, in world units."
+        },
+        {
+          "name": "targetEndX",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, along one ground axis, in world units."
+        },
+        {
+          "name": "targetEndY",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, in height, in world units."
+        },
+        {
+          "name": "targetEndZ",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, along the other ground axis, in world units."
+        },
+        {
+          "name": "hitCount",
+          "type": "u8",
+          "note": "How many units the casting names as hit, at most 32."
+        },
+        {
+          "name": "hits",
+          "type": "array",
+          "count": "hitCount",
+          "note": "The units the casting hits, each a unit then a one-byte result.",
+          "items": {
+            "type": "struct",
+            "struct": "SpellHit",
+            "name": "hit"
+          }
+        },
+        {
+          "name": "castTime",
+          "type": "f32",
+          "note": "How long the casting takes before it takes effect, in seconds."
+        },
+        {
+          "name": "extraCastTime",
+          "type": "f32",
+          "note": "What is added to that, in seconds."
+        },
+        {
+          "name": "totalTime",
+          "type": "f32",
+          "note": "How long the whole casting runs, in seconds."
+        },
+        {
+          "name": "cooldown",
+          "type": "f32",
+          "note": "How long until the spell can be cast again, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "basicAttack",
+              "width": 1,
+              "note": "Set where the casting is the caster's own swing rather than a spell."
+            },
+            {
+              "name": "secondBasicAttack",
+              "width": 1,
+              "note": "Set where the swing is the second of a pair."
+            },
+            {
+              "name": "unused",
+              "width": 6
             }
           ]
         },
@@ -844,8 +996,7 @@
         },
         {
           "name": "hitCount",
-          "type": "u8",
-          "note": "How many units the casting names as hit."
+          "type": "u8"
         },
         {
           "name": "hits",
@@ -900,8 +1051,7 @@
             },
             {
               "name": "unused",
-              "width": 6,
-              "note": "A client reads nothing here; a server writes zero."
+              "width": 6
             }
           ]
         },
@@ -1003,8 +1153,7 @@
         },
         {
           "name": "hitCount",
-          "type": "u8",
-          "note": "How many units the casting names as hit."
+          "type": "u8"
         },
         {
           "name": "hits",
@@ -1064,8 +1213,7 @@
             },
             {
               "name": "unused",
-              "width": 5,
-              "note": "A client reads nothing here; a server writes zero."
+              "width": 5
             }
           ]
         },
@@ -1098,7 +1246,7 @@
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.79",
+      "until": "1.0.0.75",
       "fields": [
         {
           "name": "size",
@@ -1261,7 +1409,343 @@
       ]
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.79",
+      "fields": [
+        {
+          "name": "size",
+          "type": "u16",
+          "note": "How many bytes the casting takes, this field included."
+        },
+        {
+          "name": "spell",
+          "type": "u32",
+          "note": "Which spell, by the number its name gives, as spec/objects.md works it out."
+        },
+        {
+          "name": "cast",
+          "type": "u32",
+          "note": "The name this casting answers to, so later messages can name it."
+        },
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The rank the spell stands at, counting from 1: a spell at its first rank carries 1."
+        },
+        {
+          "name": "attackSpeed",
+          "type": "f32",
+          "note": "What the caster's attack rhythm is scaled by while this runs."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting."
+        },
+        {
+          "name": "chainOwner",
+          "type": "u32",
+          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "Where the casting is aimed, along one ground axis, in world units."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "Where the casting is aimed, in height, in world units."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "Where the casting is aimed, along the other ground axis, in world units."
+        },
+        {
+          "name": "targetEndX",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, along one ground axis, in world units."
+        },
+        {
+          "name": "targetEndY",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, in height, in world units."
+        },
+        {
+          "name": "targetEndZ",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, along the other ground axis, in world units."
+        },
+        {
+          "name": "hitCount",
+          "type": "u8",
+          "note": "How many units the casting names as hit."
+        },
+        {
+          "name": "hits",
+          "type": "array",
+          "count": "hitCount",
+          "note": "The units the casting hits, each a unit then a one-byte result.",
+          "items": {
+            "type": "struct",
+            "struct": "SpellHit",
+            "name": "hit"
+          }
+        },
+        {
+          "name": "castTime",
+          "type": "f32",
+          "note": "How long the casting takes before it takes effect, in seconds."
+        },
+        {
+          "name": "extraCastTime",
+          "type": "f32",
+          "note": "What is added to that, in seconds."
+        },
+        {
+          "name": "totalTime",
+          "type": "f32",
+          "note": "How long the whole casting runs, in seconds."
+        },
+        {
+          "name": "cooldown",
+          "type": "f32",
+          "note": "How long until the spell can be cast again, in seconds."
+        },
+        {
+          "name": "startedAt",
+          "type": "f32",
+          "note": "When the casting began, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "basicAttack",
+              "width": 1,
+              "note": "Set where the casting is the caster's own swing rather than a spell."
+            },
+            {
+              "name": "secondBasicAttack",
+              "width": 1,
+              "note": "Set where the swing is the second of a pair."
+            },
+            {
+              "name": "forced",
+              "width": 1,
+              "note": "Set where the casting was not asked for by whoever holds the caster."
+            },
+            {
+              "name": "unused",
+              "width": 5
+            }
+          ]
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the caster's slots the spell sits in."
+        },
+        {
+          "name": "cost",
+          "type": "f32",
+          "note": "What the casting spends from the caster's resource."
+        },
+        {
+          "name": "launchX",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, along one ground axis, in world units."
+        },
+        {
+          "name": "launchY",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, in height, in world units."
+        },
+        {
+          "name": "launchZ",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, along the other ground axis, in world units."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.79",
+      "until": "1.0.0.86",
+      "fields": [
+        {
+          "name": "size",
+          "type": "u16",
+          "note": "How many bytes the casting takes, this field included."
+        },
+        {
+          "name": "spell",
+          "type": "u32",
+          "note": "Which spell, by the number its name gives, as spec/objects.md works it out."
+        },
+        {
+          "name": "cast",
+          "type": "u32",
+          "note": "The name this casting answers to, so later messages can name it."
+        },
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The rank the spell stands at, counting from 1: a spell at its first rank carries 1."
+        },
+        {
+          "name": "attackSpeed",
+          "type": "f32",
+          "note": "What the caster's attack rhythm is scaled by while this runs."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting."
+        },
+        {
+          "name": "chainOwner",
+          "type": "u32",
+          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "Where the casting is aimed, along one ground axis, in world units."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "Where the casting is aimed, in height, in world units."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "Where the casting is aimed, along the other ground axis, in world units."
+        },
+        {
+          "name": "targetEndX",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, along one ground axis, in world units."
+        },
+        {
+          "name": "targetEndY",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, in height, in world units."
+        },
+        {
+          "name": "targetEndZ",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, along the other ground axis, in world units."
+        },
+        {
+          "name": "hitCount",
+          "type": "u8",
+          "note": "How many units the casting names as hit."
+        },
+        {
+          "name": "hits",
+          "type": "array",
+          "count": "hitCount",
+          "note": "The units the casting hits, each a unit then a one-byte result.",
+          "items": {
+            "type": "struct",
+            "struct": "SpellHit",
+            "name": "hit"
+          }
+        },
+        {
+          "name": "castTime",
+          "type": "f32",
+          "note": "How long the casting takes before it takes effect, in seconds."
+        },
+        {
+          "name": "extraCastTime",
+          "type": "f32",
+          "note": "What is added to that, in seconds."
+        },
+        {
+          "name": "totalTime",
+          "type": "f32",
+          "note": "How long the whole casting runs, in seconds."
+        },
+        {
+          "name": "cooldown",
+          "type": "f32",
+          "note": "How long until the spell can be cast again, in seconds."
+        },
+        {
+          "name": "startedAt",
+          "type": "f32",
+          "note": "When the casting began, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "basicAttack",
+              "width": 1,
+              "note": "Set where the casting is the caster's own swing rather than a spell."
+            },
+            {
+              "name": "secondBasicAttack",
+              "width": 1,
+              "note": "Set where the swing is the second of a pair."
+            },
+            {
+              "name": "forced",
+              "width": 1,
+              "note": "Set where the casting was not asked for by whoever holds the caster."
+            },
+            {
+              "name": "overrideCastPosition",
+              "width": 1,
+              "note": "Set where the aim above replaces the one the caster would have used."
+            },
+            {
+              "name": "clicked",
+              "width": 1
+            },
+            {
+              "name": "unused",
+              "width": 3,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the caster's slots the spell sits in."
+        },
+        {
+          "name": "cost",
+          "type": "f32",
+          "note": "What the casting spends from the caster's resource."
+        },
+        {
+          "name": "launchX",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, along one ground axis, in world units."
+        },
+        {
+          "name": "launchY",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, in height, in world units."
+        },
+        {
+          "name": "launchZ",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, along the other ground axis, in world units."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.111",
       "fields": [
         {
@@ -1441,7 +1925,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -1512,7 +1996,6 @@
           "name": "hits",
           "type": "array",
           "count": "hitCount",
-          "note": "The units the casting hits.",
           "items": {
             "type": "struct",
             "struct": "SpellHit",
@@ -1571,8 +2054,7 @@
             },
             {
               "name": "clicked",
-              "width": 1,
-              "note": "A client does nothing with it."
+              "width": 1
             },
             {
               "name": "unused",
@@ -1784,7 +2266,181 @@
     },
     {
       "from": "3.04.0.78",
-      "until": "3.8.0.226",
+      "until": "3.6.0.388",
+      "fields": [
+        {
+          "name": "size",
+          "type": "u16",
+          "note": "How many bytes the casting takes, this field included."
+        },
+        {
+          "name": "spell",
+          "type": "u32",
+          "note": "Which spell, by the number its name gives, as spec/objects.md works it out."
+        },
+        {
+          "name": "cast",
+          "type": "u32",
+          "note": "The name this casting answers to, so later messages can name it."
+        },
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The rank the spell stands at, counting from 1: a spell at its first rank carries 1."
+        },
+        {
+          "name": "attackSpeed",
+          "type": "f32",
+          "note": "What the caster's attack rhythm is scaled by while this runs."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting."
+        },
+        {
+          "name": "chainOwner",
+          "type": "u32",
+          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "Where the casting is aimed, along one ground axis, in world units."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "Where the casting is aimed, in height, in world units."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "Where the casting is aimed, along the other ground axis, in world units."
+        },
+        {
+          "name": "targetEndX",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, along one ground axis, in world units."
+        },
+        {
+          "name": "targetEndY",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, in height, in world units."
+        },
+        {
+          "name": "targetEndZ",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, along the other ground axis, in world units."
+        },
+        {
+          "name": "hitCount",
+          "type": "u8",
+          "note": "How many units the casting names as hit."
+        },
+        {
+          "name": "hits",
+          "type": "array",
+          "count": "hitCount",
+          "note": "The units the casting hits, each a unit, a point, then a one-byte result.",
+          "items": {
+            "type": "struct",
+            "struct": "SpellHit",
+            "name": "hit"
+          }
+        },
+        {
+          "name": "castTime",
+          "type": "f32",
+          "note": "How long the casting takes before it takes effect, in seconds."
+        },
+        {
+          "name": "extraCastTime",
+          "type": "f32",
+          "note": "What is added to that, in seconds."
+        },
+        {
+          "name": "totalTime",
+          "type": "f32",
+          "note": "How long the whole casting runs, in seconds."
+        },
+        {
+          "name": "cooldown",
+          "type": "f32",
+          "note": "How long until the spell can be cast again, in seconds."
+        },
+        {
+          "name": "startedAt",
+          "type": "f32",
+          "note": "When the casting began, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "basicAttack",
+              "width": 1,
+              "note": "Set where the casting is the caster's own swing rather than a spell."
+            },
+            {
+              "name": "secondBasicAttack",
+              "width": 1,
+              "note": "Set where the swing is the second of a pair."
+            },
+            {
+              "name": "forced",
+              "width": 1,
+              "note": "Set where the casting was not asked for by whoever holds the caster."
+            },
+            {
+              "name": "overrideCastPosition",
+              "width": 1,
+              "note": "Set where the aim above replaces the one the caster would have used."
+            },
+            {
+              "name": "clicked",
+              "width": 1,
+              "note": "Set where a click on the spell's own button started the casting."
+            },
+            {
+              "name": "unused",
+              "width": 3,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the caster's slots the spell sits in."
+        },
+        {
+          "name": "cost",
+          "type": "f32",
+          "note": "What the casting spends from the caster's resource."
+        },
+        {
+          "name": "launchX",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, along one ground axis, in world units."
+        },
+        {
+          "name": "launchY",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, in height, in world units."
+        },
+        {
+          "name": "launchZ",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, along the other ground axis, in world units."
+        }
+      ]
+    },
+    {
+      "from": "3.6.0.388",
+      "until": "3.7.0.328",
       "fields": [
         {
           "name": "size",
@@ -1957,13 +2613,187 @@
       ]
     },
     {
+      "from": "3.7.0.328",
+      "until": "3.8.0.226",
+      "fields": [
+        {
+          "name": "size",
+          "type": "u16",
+          "note": "How many bytes the casting takes, this field included."
+        },
+        {
+          "name": "spell",
+          "type": "u32",
+          "note": "Which spell, by the number its name gives, as spec/objects.md works it out."
+        },
+        {
+          "name": "cast",
+          "type": "u32",
+          "note": "The name this casting answers to, so later messages can name it."
+        },
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The rank the spell stands at, counting from 1: a spell at its first rank carries 1."
+        },
+        {
+          "name": "attackSpeed",
+          "type": "f32",
+          "note": "What the caster's attack rhythm is scaled by while this runs."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting."
+        },
+        {
+          "name": "chainOwner",
+          "type": "u32",
+          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "Where the casting is aimed, along one ground axis, in world units."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "Where the casting is aimed, in height, in world units."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "Where the casting is aimed, along the other ground axis, in world units."
+        },
+        {
+          "name": "targetEndX",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, along one ground axis, in world units."
+        },
+        {
+          "name": "targetEndY",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, in height, in world units."
+        },
+        {
+          "name": "targetEndZ",
+          "type": "f32",
+          "note": "Where the casting stops being aimed, for a spell that sweeps, along the other ground axis, in world units."
+        },
+        {
+          "name": "hitCount",
+          "type": "u8",
+          "note": "How many units the casting names as hit."
+        },
+        {
+          "name": "hits",
+          "type": "array",
+          "count": "hitCount",
+          "note": "The units the casting hits, each a unit, a point, then a one-byte result.",
+          "items": {
+            "type": "struct",
+            "struct": "SpellHit",
+            "name": "hit"
+          }
+        },
+        {
+          "name": "castTime",
+          "type": "f32",
+          "note": "How long the casting takes before it takes effect, in seconds."
+        },
+        {
+          "name": "extraCastTime",
+          "type": "f32",
+          "note": "What is added to that, in seconds."
+        },
+        {
+          "name": "totalTime",
+          "type": "f32",
+          "note": "How long the whole casting runs, in seconds."
+        },
+        {
+          "name": "cooldown",
+          "type": "f32",
+          "note": "How long until the spell can be cast again, in seconds."
+        },
+        {
+          "name": "startedAt",
+          "type": "f32",
+          "note": "When the casting began, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "basicAttack",
+              "width": 1,
+              "note": "Set where the casting is the caster's own swing rather than a spell."
+            },
+            {
+              "name": "secondBasicAttack",
+              "width": 1,
+              "note": "Set where the swing is the second of a pair."
+            },
+            {
+              "name": "forced",
+              "width": 1,
+              "note": "Set where the casting was not asked for by whoever holds the caster."
+            },
+            {
+              "name": "overrideCastPosition",
+              "width": 1,
+              "note": "Set where the aim above replaces the one the caster would have used."
+            },
+            {
+              "name": "clicked",
+              "width": 1,
+              "note": "Set where a click on the spell's own button started the casting."
+            },
+            {
+              "name": "unused",
+              "width": 3,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the caster's slots the spell sits in."
+        },
+        {
+          "name": "cost",
+          "type": "f32",
+          "note": "What the casting spends from the caster's resource."
+        },
+        {
+          "name": "launchX",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, along one ground axis, in world units."
+        },
+        {
+          "name": "launchY",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, in height, in world units."
+        },
+        {
+          "name": "launchZ",
+          "type": "f32",
+          "note": "Where what the casting throws leaves from, along the other ground axis, in world units."
+        }
+      ]
+    },
+    {
       "from": "3.8.0.226",
       "until": "3.10.0.237",
       "fields": [
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -2140,8 +2970,7 @@
         },
         {
           "name": "applyRecharge",
-          "type": "u8",
-          "note": "Where it is not zero, a client sets the slot's recharge timer from ammoRecharge, where that is longer than what remains."
+          "type": "u8"
         }
       ]
     },
@@ -2341,7 +3170,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -2477,7 +3306,7 @@
             {
               "name": "clicked",
               "width": 1,
-              "note": "Set where a click on the spell's own button started the casting. A client does nothing with it."
+              "note": "Set where a click on the spell's own button started the casting."
             },
             {
               "name": "unused",
@@ -2724,7 +3553,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -2805,7 +3634,6 @@
           "name": "hits",
           "type": "array",
           "count": "hitCount",
-          "note": "The units the casting hits.",
           "items": {
             "type": "struct",
             "struct": "SpellHit",
@@ -2865,7 +3693,7 @@
             {
               "name": "clicked",
               "width": 1,
-              "note": "Set where a click on the spell's own button started the casting. A client does nothing with it."
+              "note": "Set where a click on the spell's own button started the casting."
             },
             {
               "name": "unused",
@@ -3112,7 +3940,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -3253,7 +4081,7 @@
             {
               "name": "clicked",
               "width": 1,
-              "note": "Set where a click on the spell's own button started the casting. A client does nothing with it."
+              "note": "Set where a click on the spell's own button started the casting."
             },
             {
               "name": "unused",

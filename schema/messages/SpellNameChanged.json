@@ -102,7 +102,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot, and treats a name it has no spell for as an error."
+          "note": "The name the client loads the spell under, ended by a zero byte."
         }
       ]
     },
@@ -142,6 +142,74 @@
     },
     {
       "from": "1.0.0.82",
+      "until": "1.0.0.87",
+      "command": 177,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "which",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot. A champion's own spells count from 0."
+            },
+            {
+              "name": "summonerSlots",
+              "width": 1,
+              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
+            }
+          ]
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated",
+          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot, and treats a name it has no spell for as an error."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "command": 177,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "which",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot. A champion's own spells count from 0."
+            },
+            {
+              "name": "summonerSlots",
+              "width": 1,
+              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
+            }
+          ]
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated",
+          "note": "The name the client loads the spell under, ended by a zero byte."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "command": 177,
       "channel": "events",
@@ -204,7 +272,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot, and treats a name it has no spell for as an error."
+          "note": "The name the client loads the spell under, ended by a zero byte."
         }
       ]
     },
@@ -238,7 +306,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot, and treats a name it has no spell for as an error."
+          "note": "The name the client loads the spell under, ended by a zero byte."
         }
       ]
     },
@@ -272,7 +340,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot, and treats a name it has no spell for as an error."
+          "note": "The name the client loads the spell under, ended by a zero byte."
         }
       ]
     },
@@ -306,7 +374,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot, and treats a name it has no spell for as an error."
+          "note": "The name the client loads the spell under, ended by a zero byte."
         }
       ]
     },
@@ -340,7 +408,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot, and treats a name it has no spell for as an error."
+          "note": "The name the client loads the spell under, ended by a zero byte."
         }
       ]
     },
@@ -374,7 +442,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot, and treats a name it has no spell for as an error."
+          "note": "The name the client loads the spell under, ended by a zero byte."
         }
       ]
     },
@@ -433,7 +501,7 @@
             {
               "name": "summonerSlots",
               "width": 1,
-              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two. A client fails where it is set for a unit with no summoner slots."
+              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
             }
           ]
         },
@@ -442,7 +510,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot."
+          "note": "The name the client loads the spell under, ended by a zero byte."
         }
       ]
     },
@@ -467,7 +535,7 @@
             {
               "name": "summonerSlots",
               "width": 1,
-              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two. A client fails where it is set for a unit with no summoner slots."
+              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
             }
           ]
         },
@@ -476,7 +544,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot."
+          "note": "The name the client loads the spell under, ended by a zero byte."
         }
       ]
     },
@@ -534,8 +602,7 @@
             },
             {
               "name": "summonerSlots",
-              "width": 1,
-              "note": "Set where the slot counts among the summoner slots. A client fails where it is set for a unit with no summoner slots."
+              "width": 1
             }
           ]
         },
@@ -544,7 +611,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The name the client loads the spell under, ended by a zero byte. A client shows the named spell's icon in the slot."
+          "note": "The name the client loads the spell under, ended by a zero byte."
         }
       ]
     },
@@ -584,6 +651,40 @@
     },
     {
       "from": "1.0.0.133",
+      "until": "1.0.0.140",
+      "command": 53,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "which",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot. A champion's own spells count from 0."
+            },
+            {
+              "name": "summonerSlots",
+              "width": 1,
+              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells."
+            }
+          ]
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated",
+          "note": "The name the client loads the spell under, ended by a zero byte."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
       "until": "1.0.0.144",
       "command": 53,
       "channel": "events",
@@ -675,8 +776,7 @@
             },
             {
               "name": "unused",
-              "width": 1,
-              "note": "Unused; a server writes zero."
+              "width": 1
             }
           ]
         },

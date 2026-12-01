@@ -84,12 +84,11 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -103,12 +102,11 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -123,12 +121,11 @@
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -140,7 +137,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "Kept with the region; what it names is not recorded."
         }
       ]
     },
@@ -303,12 +300,11 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -318,17 +314,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -338,18 +333,16 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 a client sets it and does.second."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -361,10 +354,9 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "Kept with the region; what it names is not recorded."
         }
-      ],
-      "note": "Every message adds a region; none renews one the client holds."
+      ]
     },
     {
       "from": "1.0.0.63",
@@ -377,12 +369,11 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -392,17 +383,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -412,18 +402,16 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 a client sets it and does.second."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -435,10 +423,9 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "Kept with the region; what it names is not recorded."
         }
-      ],
-      "note": "Every message adds a region; none renews one the client holds."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -525,12 +512,11 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -540,17 +526,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -560,18 +545,16 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "A client sets it, and does.second, wherever kind is 2."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -583,7 +566,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "Kept with the region; what it names is not recorded."
         }
       ]
     },
@@ -598,12 +581,11 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -613,17 +595,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -633,18 +614,16 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "A client sets it, and does.second, wherever kind is 2."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -656,7 +635,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "Kept with the region; what it names is not recorded."
         }
       ]
     },
@@ -744,12 +723,11 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -759,17 +737,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -779,18 +756,16 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "A client sets it, and does.second, wherever kind is 2."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -802,7 +777,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "Kept with the region; what it names is not recorded."
         }
       ]
     },
@@ -890,12 +865,11 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -905,17 +879,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -926,17 +899,16 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Set where the region shows the map; a client sets it, and does.second, wherever kind is 2. What else it changes is not recorded."
+              "note": "What else it changes is not recorded."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -948,7 +920,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "Kept with the region; what it names is not recorded."
         }
       ]
     },
@@ -963,12 +935,11 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -978,17 +949,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -999,17 +969,16 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Set where the region shows the map; a client sets it, and does.second, wherever kind is 2. What else it changes is not recorded."
+              "note": "What else it changes is not recorded."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -1021,7 +990,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "Kept with the region; what it names is not recorded."
         }
       ]
     },
@@ -1036,12 +1005,11 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -1051,17 +1019,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -1072,17 +1039,16 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Set where the region shows the map; a client sets it, and does.second, wherever kind is 2. What else it changes is not recorded."
+              "note": "What else it changes is not recorded."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -1094,7 +1060,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "Kept with the region; what it names is not recorded."
         }
       ]
     },
@@ -1109,12 +1075,11 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -1124,17 +1089,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -1145,17 +1109,16 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Set where the region shows the map; a client sets it, and does.second, wherever kind is 2. What else it changes is not recorded."
+              "note": "What else it changes is not recorded."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -1167,7 +1130,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "Kept with the region; what it names is not recorded."
         }
       ]
     },
@@ -1260,8 +1223,7 @@
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -1271,17 +1233,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -1291,18 +1252,16 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets does.second."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -1313,8 +1272,7 @@
         },
         {
           "name": "otherExtra",
-          "type": "u32",
-          "note": "A server sends zero."
+          "type": "u32"
         }
       ]
     },
@@ -1333,8 +1291,7 @@
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
@@ -1344,17 +1301,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -1369,12 +1325,11 @@
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Its value has no effect, because a client always sets this bit itself; a server writes zero."
+              "width": 30
             }
           ]
         },
@@ -1385,8 +1340,7 @@
         },
         {
           "name": "otherExtra",
-          "type": "u32",
-          "note": "A server sends zero."
+          "type": "u32"
         }
       ]
     },
@@ -1465,7 +1419,7 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.128",
+      "until": "1.0.0.132",
       "channel": "events",
       "direction": "serverToClient",
       "reliability": "reliable",
@@ -1477,28 +1431,25 @@
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "sightRadius",
-          "type": "f32",
-          "note": "How far the region shows the map around it, in world units. Zero takes the unit's own sight radius, or a default where it has none."
+          "type": "f32"
         },
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not know the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -1512,97 +1463,22 @@
             },
             {
               "name": "second",
-              "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 30,
-              "note": "Unused; a server writes zero."
+              "width": 30
             }
           ]
         },
         {
           "name": "extra",
-          "type": "u32",
-          "note": "Kept with the region. A server writes zero."
-        },
-        {
-          "name": "otherExtra",
           "type": "u32",
           "note": "A server writes zero."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.128",
-      "until": "1.0.0.132",
-      "channel": "events",
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "command": 38,
-      "fields": [
-        {
-          "name": "kind",
-          "type": "u32"
-        },
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
-        },
-        {
-          "name": "sightRadius",
-          "type": "f32",
-          "note": "How far the region shows the map around it, in world units. Zero takes the unit's own sight radius, or a default where it has none."
-        },
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not hold the unit."
-        },
-        {
-          "name": "lifetime",
-          "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
-        },
-        {
-          "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
-        },
-        {
-          "name": "does",
-          "type": "bits",
-          "size": 4,
-          "note": "What the region does.",
-          "bits": [
-            {
-              "name": "flag",
-              "width": 1,
-              "note": "What this changes on a client is not recorded."
-            },
-            {
-              "name": "second",
-              "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
-            },
-            {
-              "name": "unused",
-              "width": 30,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "extra",
-          "type": "u32",
-          "note": "Kept with the region as it stands; what it does is not recorded. A server writes zero."
         },
         {
           "name": "otherExtra",
-          "type": "u32",
-          "note": "Kept the same way; a server writes zero."
+          "type": "u32"
         }
       ]
     },
@@ -1682,79 +1558,6 @@
     },
     {
       "from": "1.0.0.133",
-      "until": "1.0.0.139",
-      "channel": "events",
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "command": 38,
-      "fields": [
-        {
-          "name": "kind",
-          "type": "u32",
-          "note": "What sort of region it is."
-        },
-        {
-          "name": "clientId",
-          "type": "u32"
-        },
-        {
-          "name": "sightRadius",
-          "type": "f32",
-          "note": "How far the region shows the map around it, in world units. Zero takes the unit's own sight radius, or a default where it has none."
-        },
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not hold the unit."
-        },
-        {
-          "name": "lifetime",
-          "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less."
-        },
-        {
-          "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names."
-        },
-        {
-          "name": "does",
-          "type": "bits",
-          "size": 4,
-          "note": "What the region does.",
-          "bits": [
-            {
-              "name": "flag",
-              "width": 1,
-              "note": "What this changes on a client is not recorded."
-            },
-            {
-              "name": "second",
-              "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
-            },
-            {
-              "name": "unused",
-              "width": 30,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "extra",
-          "type": "u32",
-          "note": "Kept with the region as it stands; what it does is not recorded. A server writes zero."
-        },
-        {
-          "name": "otherExtra",
-          "type": "u32",
-          "note": "Kept the same way; a server writes zero."
-        }
-      ],
-      "note": "A region matching one the client holds in kind, sightRadius, the first three bits of does, extra, otherExtra and unit only gives that one the new lifetime."
-    },
-    {
-      "from": "1.0.0.139",
       "until": "1.0.0.140",
       "channel": "events",
       "direction": "serverToClient",
@@ -1763,8 +1566,7 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32",
-          "note": "What sort of region it is."
+          "type": "u32"
         },
         {
           "name": "clientId",
@@ -1778,17 +1580,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. Where the client does not hold the unit, it drops the whole message and makes no region."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -1803,8 +1604,7 @@
             },
             {
               "name": "second",
-              "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
+              "width": 1
             },
             {
               "name": "unused",
@@ -1816,15 +1616,13 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region. A server writes zero."
+          "note": "A server writes zero."
         },
         {
           "name": "otherExtra",
-          "type": "u32",
-          "note": "Kept the same way; a server writes zero."
+          "type": "u32"
         }
-      ],
-      "note": "A region matching one the client holds in kind, sightRadius, the first three bits of does, extra, otherExtra and unit only gives that one the new lifetime."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -1916,7 +1714,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client."
+          "note": "The client the region belongs to where kind is 2."
         },
         {
           "name": "sightRadius",
@@ -1926,17 +1724,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. Where the client does not hold the unit, it drops the whole message and makes no region."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -1951,8 +1748,7 @@
             },
             {
               "name": "second",
-              "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
+              "width": 1
             },
             {
               "name": "unused",
@@ -1964,12 +1760,11 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region, and compared in matching a region already held, so a region differing only here is added as a new one. A server writes zero."
+          "note": "A server writes zero."
         },
         {
           "name": "otherExtra",
-          "type": "u32",
-          "note": "Kept and compared the same way; a server writes zero."
+          "type": "u32"
         }
       ]
     },
@@ -1989,7 +1784,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client."
+          "note": "The client the region belongs to where kind is 2."
         },
         {
           "name": "sightRadius",
@@ -1999,17 +1794,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not hold the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -2024,8 +1818,7 @@
             },
             {
               "name": "second",
-              "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
+              "width": 1
             },
             {
               "name": "unused",
@@ -2037,12 +1830,11 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region, and compared in matching a region already held, so a region differing only here is added as a new one. A server writes zero."
+          "note": "A server writes zero."
         },
         {
           "name": "otherExtra",
-          "type": "u32",
-          "note": "Kept the same way; a server writes zero."
+          "type": "u32"
         }
       ]
     },
@@ -2062,7 +1854,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client."
+          "note": "The client the region belongs to where kind is 2."
         },
         {
           "name": "sightRadius",
@@ -2072,7 +1864,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not hold the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
@@ -2081,8 +1873,7 @@
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -2097,8 +1888,7 @@
             },
             {
               "name": "second",
-              "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
+              "width": 1
             },
             {
               "name": "unused",
@@ -2110,12 +1900,11 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region, and compared in matching a region already held, so a region differing only here is added as a new one. A server writes zero."
+          "note": "A server writes zero."
         },
         {
           "name": "otherExtra",
-          "type": "u32",
-          "note": "Kept the same way; a server writes zero."
+          "type": "u32"
         }
       ],
       "note": "A region matching one the client holds only gives that one the new lifetime."
@@ -2136,7 +1925,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client."
+          "note": "The client the region belongs to where kind is 2."
         },
         {
           "name": "sightRadius",
@@ -2146,17 +1935,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not hold the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -2171,8 +1959,7 @@
             },
             {
               "name": "second",
-              "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
+              "width": 1
             },
             {
               "name": "unused",
@@ -2184,12 +1971,11 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region, and compared in matching a region already held, so a region differing only here is added as a new one. A server writes zero."
+          "note": "A server writes zero."
         },
         {
           "name": "otherExtra",
-          "type": "u32",
-          "note": "Kept the same way; a server writes zero."
+          "type": "u32"
         }
       ]
     },
@@ -2268,7 +2054,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client."
+          "note": "The client the region belongs to where kind is 2."
         },
         {
           "name": "sightRadius",
@@ -2278,17 +2064,16 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not hold the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -2326,7 +2111,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client."
+          "note": "The client the region belongs to where kind is 2."
         },
         {
           "name": "sightRadius",
@@ -2336,7 +2121,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not hold the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "atX",
@@ -2356,12 +2141,11 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
-          "type": "u32",
-          "note": "The region's id, which RegionRemoved names; zero has the client pick one of its own."
+          "type": "u32"
         },
         {
           "name": "does",
@@ -2467,8 +2251,7 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32",
-          "note": "What sort of region it is."
+          "type": "u32"
         },
         {
           "name": "clientId",
@@ -2482,7 +2265,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not hold the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "atX",
@@ -2502,12 +2285,12 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less. Whether one that starts at zero or less is kept is not recorded."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; 0 has the client pick one of its own, and 4294967295 is an id like any other."
+          "note": "The region's id, which RegionRemoved names."
         },
         {
           "name": "does",
@@ -2613,8 +2396,7 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32",
-          "note": "What sort of region it is."
+          "type": "u32"
         },
         {
           "name": "clientId",
@@ -2628,7 +2410,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client ignores the message where it does not hold the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "atX",
@@ -2648,12 +2430,12 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less. Whether one that starts at zero or less is kept is not recorded."
+          "note": "How long it lasts, in seconds. Whether one that starts at zero or less is kept is not recorded."
         },
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; 0 has the client pick one of its own, and 4294967295 is an id like any other."
+          "note": "The region's id, which RegionRemoved names."
         },
         {
           "name": "does",
@@ -2765,7 +2547,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client."
+          "note": "The client the region belongs to where kind is 2."
         },
         {
           "name": "sightRadius",
@@ -2775,7 +2557,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the region follows. A client drops the whole message where it does not hold the unit."
+          "note": "The unit the region follows."
         },
         {
           "name": "atX",
@@ -2795,7 +2577,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less. Whether one that starts at zero or less is kept is not recorded."
+          "note": "How long it lasts, in seconds. Whether one that starts at zero or less is kept is not recorded."
         },
         {
           "name": "marker",
@@ -2967,8 +2749,7 @@
             }
           ]
         }
-      ],
-      "note": "A region matching one the client holds only gives that one the new lifetime."
+      ]
     }
   ]
 }

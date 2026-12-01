@@ -156,7 +156,7 @@
     },
     {
       "from": "1.0.0.126",
-      "until": "1.0.0.128",
+      "until": "1.0.0.127",
       "channel": "events",
       "command": 215,
       "direction": "serverToClient",
@@ -170,7 +170,7 @@
       ]
     },
     {
-      "from": "1.0.0.128",
+      "from": "1.0.0.127",
       "until": "1.0.0.132",
       "channel": "events",
       "command": 215,
@@ -179,8 +179,7 @@
       "fields": [
         {
           "name": "show",
-          "type": "u8",
-          "note": "Set to show the bar, clear to hide it. Zero hides it, any other value shows it."
+          "type": "u8"
         }
       ]
     },

@@ -29,18 +29,15 @@
         },
         {
           "name": "targetX",
-          "type": "f32",
-          "note": "Where the unit swung at stands, along one ground axis. Carried in the units a path uses rather than in world units, and a server sends a whole number. spec/movement.md says how the two relate."
+          "type": "f32"
         },
         {
           "name": "targetY",
-          "type": "f32",
-          "note": "Where it stands, in height. Carried in world units."
+          "type": "f32"
         },
         {
           "name": "targetZ",
-          "type": "f32",
-          "note": "Where it stands, along the other ground axis. It shares the reading of the first."
+          "type": "f32"
         }
       ]
     },

@@ -54,8 +54,7 @@
           "encoding": "utf8",
           "size": "terminated"
         }
-      ],
-      "note": "A client ignores it where it has no objective panel."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -89,8 +88,7 @@
           "encoding": "utf8",
           "size": "terminated"
         }
-      ],
-      "note": "A client ignores it where it has no objective panel."
+      ]
     },
     {
       "from": "1.0.0.82",
@@ -106,8 +104,7 @@
           "encoding": "utf8",
           "size": "terminated"
         }
-      ],
-      "note": "A client ignores it where it has no objective panel."
+      ]
     },
     {
       "from": "1.0.0.86",
@@ -265,11 +262,9 @@
           "name": "text",
           "type": "string",
           "encoding": "utf8",
-          "size": 128,
-          "note": "The objective, ended by a zero byte."
+          "size": 128
         }
-      ],
-      "note": "A client ignores it where it has no objective panel."
+      ]
     },
     {
       "from": "1.0.0.126",

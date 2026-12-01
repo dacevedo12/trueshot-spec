@@ -63,22 +63,63 @@ champion's skin music (`ThemeMusic`), drive the music (`MusicCue`), mute or
 unmute a kind of sound (`VolumeMuted`) and fade sound effects out
 (`FadeSounds`).
 
-<!-- holds from 0.9.22.14 up to 0.9.25.21 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.22.14–0.9.25.20**
->
-> `VoiceEvent` carries only the event's name and asks for no answer.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.133 -->
-
-> **In 0.9.25.24–1.0.0.132**
+> **In 0.9.25.24–0.9.25.35**
 >
 > Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
 > it has played the event.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 1.0.0.25–1.0.0.60**
+>
+> Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
+> it has played the event.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
+> it has played the event.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
+> it has played the event.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
+> it has played the event.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.133 -->
+
+> **In 1.0.0.126–1.0.0.132**
+>
+> Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
+> it has played the event.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client never answers a `VoiceEvent` it cannot play.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client never answers a `VoiceEvent` it cannot play.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
 >
 > A client never answers a `VoiceEvent` it cannot play.
 

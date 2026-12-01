@@ -89,8 +89,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side the unit came into the view of, as an index from 0 to 3."
+          "type": "u8"
         }
       ]
     },
@@ -119,8 +118,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -134,8 +132,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -149,8 +146,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -164,8 +160,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -179,8 +174,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -209,8 +203,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view the unit came into, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -224,8 +217,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view the unit came into, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -246,7 +238,7 @@
     },
     {
       "from": "3.01.0.1",
-      "until": "3.10.0.237",
+      "until": "3.7.0.328",
       "channel": "events",
       "command": 224,
       "direction": "serverToClient",
@@ -260,8 +252,22 @@
       ]
     },
     {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 224,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "side",
+          "type": "u8"
+        }
+      ]
+    },
+    {
       "from": "3.10.0.237",
-      "until": "4.1.0.171",
+      "until": "3.14.0.700",
       "channel": "events",
       "command": 224,
       "direction": "serverToClient",
@@ -275,6 +281,20 @@
       ]
     },
     {
+      "from": "3.14.0.700",
+      "until": "4.1.0.171",
+      "channel": "events",
+      "command": 224,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "side",
+          "type": "u8"
+        }
+      ]
+    },
+    {
       "from": "4.1.0.171",
       "until": "4.4.0.1858",
       "channel": "events",
@@ -284,8 +304,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "The bit for the side the unit came into the view of, as an index from 0 to 3, not a side number."
+          "type": "u8"
         }
       ]
     },
@@ -314,8 +333,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side the unit came into the view of, as an index below 4 rather than a side number; which index names which side is undetermined."
+          "type": "u8"
         }
       ]
     },
@@ -329,8 +347,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side the unit came into the view of, as an index below 4 rather than a side number; which index names which side is undetermined."
+          "type": "u8"
         }
       ]
     },
@@ -360,8 +377,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side the unit came into the view of, as an index below 4 rather than a side number; which index names which side is undetermined."
+          "type": "u8"
         }
       ]
     },

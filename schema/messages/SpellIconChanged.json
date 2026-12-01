@@ -88,8 +88,7 @@
             },
             {
               "name": "summonerSlots",
-              "width": 1,
-              "note": "Set where the slot counts among the summoner slots. Only a champion has them."
+              "width": 1
             }
           ]
         },
@@ -134,6 +133,38 @@
     },
     {
       "from": "1.0.0.133",
+      "until": "1.0.0.140",
+      "command": 54,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "which",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot. A champion's own spells count from 0."
+            },
+            {
+              "name": "summonerSlots",
+              "width": 1,
+              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells."
+            }
+          ]
+        },
+        {
+          "name": "icon",
+          "type": "u8",
+          "note": "Which icon the spell shows."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
       "until": "1.0.0.144",
       "command": 54,
       "channel": "events",
@@ -221,8 +252,7 @@
             },
             {
               "name": "unused",
-              "width": 1,
-              "note": "Unused; a server writes zero."
+              "width": 1
             }
           ]
         },

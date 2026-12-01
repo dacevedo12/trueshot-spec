@@ -89,8 +89,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side the unit passed out of the view of, as an index from 0 to 3."
+          "type": "u8"
         }
       ]
     },
@@ -119,8 +118,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -134,8 +132,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -149,8 +146,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -164,8 +160,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -179,8 +174,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -209,8 +203,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view the unit left, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -224,8 +217,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side's view the unit left, as a number from 0 to 3 rather than a side such as 100."
+          "type": "u8"
         }
       ]
     },
@@ -246,7 +238,7 @@
     },
     {
       "from": "3.01.0.1",
-      "until": "3.10.0.237",
+      "until": "3.7.0.328",
       "channel": "events",
       "command": 225,
       "direction": "serverToClient",
@@ -256,6 +248,20 @@
           "name": "side",
           "type": "u8",
           "note": "Which side's view the unit left, as a number from 0 to 3 rather than a side such as 100."
+        }
+      ]
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 225,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "side",
+          "type": "u8"
         }
       ]
     },
@@ -284,8 +290,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "The bit for the side the unit passed out of the view of, as an index, not a side number. A client clears that bit alone."
+          "type": "u8"
         }
       ]
     },
@@ -314,8 +319,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "The bit for the side the unit passed out of the view of, as an index, not a side number."
+          "type": "u8"
         }
       ]
     },
@@ -329,8 +333,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "The bit for the side the unit passed out of the view of, as an index, not a side number."
+          "type": "u8"
         }
       ]
     },
@@ -359,8 +362,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side the unit passed out of the view of, as an index below 4 rather than a side number."
+          "type": "u8"
         }
       ]
     },
@@ -374,8 +376,7 @@
       "fields": [
         {
           "name": "side",
-          "type": "u8",
-          "note": "Which side the unit passed out of the view of, as an index below 4 rather than a side number."
+          "type": "u8"
         }
       ]
     },
@@ -397,6 +398,20 @@
     },
     {
       "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 225,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "side",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 225,

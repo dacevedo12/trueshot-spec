@@ -29,17 +29,16 @@
       "command": 0,
       "direction": "bidirectional",
       "reliability": "reliable",
-      "note": "A line of chat. A client sends one as its player says something, and shows one a server sends in its chat box.",
+      "note": "A line of chat.",
       "fields": [
         {
           "name": "speaker",
           "type": "u32",
-          "note": "The client id the line is from. A client sends its own. From a server, a client shows the line with the name of the player holding that client id, coloured for whether that player is on its own side, and with no name for a client id nobody holds; 4294967295 shows the whole line with no name and no tag. A client does not show a line from a player its own player has ignored or muted."
+          "note": "The client id the line is from. 4294967295 shows the whole line with no name and no tag."
         },
         {
           "name": "audience",
           "type": "u32",
-          "note": "1 for the speaker's side alone, which a client shows without a tag; any other value from a server is shown tagged as said to everyone. A client sends 0 where its player began the line with the all-chat prefix, which it leaves out of the text, and 1 otherwise.",
           "values": {
             "0": {
               "name": "everyone"
@@ -58,8 +57,7 @@
           "name": "text",
           "type": "string",
           "size": "textLength",
-          "encoding": "utf8",
-          "note": "The line, ended by a zero byte."
+          "encoding": "utf8"
         },
         {
           "name": "terminator",
@@ -123,17 +121,16 @@
       "command": 0,
       "direction": "bidirectional",
       "reliability": "reliable",
-      "note": "A line of chat. A client sends one as its player says something, and shows one a server sends in its chat box.",
+      "note": "A line of chat.",
       "fields": [
         {
           "name": "speaker",
           "type": "u32",
-          "note": "The client id the line is from. A client sends its own. From a server, a client shows the line with the name of the player holding that client id, coloured for whether that player is on its own side where the client has a champion of its own and is not playing a replay, and with no name for a client id nobody holds; 4294967295 shows the whole line with no name and no tag. A client does not show a line from a player its own player has ignored or muted."
+          "note": "The client id the line is from. 4294967295 shows the whole line with no name and no tag."
         },
         {
           "name": "audience",
           "type": "u32",
-          "note": "1 for the speaker's side alone, which a client shows without a tag; any other value from a server is shown tagged as said to everyone. A client sends 0 where its player began the line with the all-chat prefix, which it leaves out of the text, and 1 otherwise.",
           "values": {
             "0": {
               "name": "everyone"
@@ -152,8 +149,7 @@
           "name": "text",
           "type": "string",
           "size": "textLength",
-          "encoding": "utf8",
-          "note": "The line; a client sends at most 511 bytes of it, and reads it up to the zero byte that ends it."
+          "encoding": "utf8"
         },
         {
           "name": "terminator",
@@ -217,17 +213,16 @@
       "command": 0,
       "direction": "bidirectional",
       "reliability": "reliable",
-      "note": "A line of chat. A client sends one as its player says something, and shows one a server sends in its chat box.",
+      "note": "A line of chat.",
       "fields": [
         {
           "name": "speaker",
           "type": "u32",
-          "note": "The client id the line is from. A client sends its own. From a server, a client shows the line with the name of the player holding that client id, coloured for whether that player is on its own side where the client has a champion of its own and is not playing a replay, and with no name for a client id nobody holds; 4294967295 shows the whole line with no name and no tag. A client does not show a line from a player its own player has ignored or muted."
+          "note": "The client id the line is from. 4294967295 shows the whole line with no name and no tag."
         },
         {
           "name": "audience",
           "type": "u32",
-          "note": "1 for the speaker's side alone, which a client shows without a tag; any other value from a server is shown tagged as said to everyone. A client sends 0 where its player began the line with the all-chat prefix, which it leaves out of the text, and 1 otherwise.",
           "values": {
             "0": {
               "name": "everyone"
@@ -246,8 +241,7 @@
           "name": "text",
           "type": "string",
           "size": "textLength",
-          "encoding": "utf8",
-          "note": "The line; a client sends at most 511 bytes of it, and reads it up to the zero byte that ends it."
+          "encoding": "utf8"
         },
         {
           "name": "terminator",
@@ -316,12 +310,11 @@
         {
           "name": "speaker",
           "type": "u32",
-          "note": "The client id the line is from. A client sends its own."
+          "note": "The client id the line is from."
         },
         {
           "name": "audience",
           "type": "u32",
-          "note": "A client sends 0 where its player began the line with the all-chat prefix, which it leaves out of the text, and 1 otherwise.",
           "values": {
             "0": {
               "name": "everyone"
@@ -340,8 +333,7 @@
           "name": "text",
           "type": "string",
           "size": "textLength",
-          "encoding": "utf8",
-          "note": "The line; a client sends at most 511 bytes of it, and reads it up to the zero byte that ends it."
+          "encoding": "utf8"
         },
         {
           "name": "terminator",
@@ -408,13 +400,11 @@
       "fields": [
         {
           "name": "speaker",
-          "type": "u32",
-          "note": "The client id of the sender."
+          "type": "u32"
         },
         {
           "name": "audience",
           "type": "u32",
-          "note": "Who the message reaches.",
           "values": {
             "0": {
               "name": "everyone"
@@ -426,15 +416,13 @@
         },
         {
           "name": "textLength",
-          "type": "u32",
-          "note": "The length of the text in bytes, without the byte that ends it."
+          "type": "u32"
         },
         {
           "name": "text",
           "type": "string",
           "size": "textLength",
-          "encoding": "utf8",
-          "note": "The text, textLength bytes of it."
+          "encoding": "utf8"
         },
         {
           "name": "terminator",
@@ -454,8 +442,7 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the sender."
+          "type": "u32"
         },
         {
           "name": "netId",
@@ -470,7 +457,6 @@
         {
           "name": "audience",
           "type": "i32",
-          "note": "Who the message reaches.",
           "values": {
             "0": {
               "name": "everyone"
@@ -482,15 +468,13 @@
         },
         {
           "name": "textLength",
-          "type": "u32",
-          "note": "The length of the text, counted in bytes and excluding the byte that ends it."
+          "type": "u32"
         },
         {
           "name": "text",
           "type": "string",
           "encoding": "utf8",
-          "size": "textLength",
-          "note": "The text, textLength bytes of it."
+          "size": "textLength"
         },
         {
           "name": "terminator",
@@ -510,8 +494,7 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the sender."
+          "type": "u32"
         },
         {
           "name": "netId",
@@ -526,7 +509,6 @@
         {
           "name": "audience",
           "type": "i32",
-          "note": "Who the message reaches.",
           "values": {
             "0": {
               "name": "everyone"
@@ -543,8 +525,7 @@
         },
         {
           "name": "textLength",
-          "type": "u32",
-          "note": "The length of the text in bytes, without the byte that ends it."
+          "type": "u32"
         },
         {
           "name": "params",
@@ -556,8 +537,7 @@
           "name": "text",
           "type": "string",
           "encoding": "utf8",
-          "size": "textLength",
-          "note": "The text, textLength bytes of it."
+          "size": "textLength"
         },
         {
           "name": "terminator",
@@ -677,7 +657,7 @@
         {
           "name": "textLength",
           "type": "u32",
-          "note": "The length of the text, counted in bytes and excluding the byte that ends it. A client shows the text to its first zero byte."
+          "note": "The length of the text, counted in bytes and excluding the byte that ends it."
         },
         {
           "name": "params",

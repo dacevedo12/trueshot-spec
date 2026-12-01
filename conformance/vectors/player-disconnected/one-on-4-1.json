@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "PlayerDisconnected",
+  "version": "4.1.0.171",
+  "note": "Laid out as a 4.1.0.171 client takes it.",
+  "bytes": "97000000001e00004000",
+  "fields": {
+    "command": 151,
+    "netId": 0,
+    "extendedCommand": null,
+    "champion": 1073741854,
+    "flags": {
+      "toEnemies": 0,
+      "unused": 0
+    }
+  }
+}

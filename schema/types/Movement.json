@@ -5,7 +5,7 @@
   "revisions": [
     {
       "from": "0.8.13.26",
-      "until": "0.9.25.24",
+      "until": "0.9.22.14",
       "fields": [
         {
           "name": "header",
@@ -16,6 +16,57 @@
               "name": "pointCount",
               "width": 16,
               "note": "How many points the path holds."
+            }
+          ]
+        },
+        {
+          "name": "path",
+          "type": "record",
+          "fields": [
+            {
+              "name": "unit",
+              "type": "u32",
+              "note": "The unit the path belongs to."
+            },
+            {
+              "name": "points",
+              "type": "array",
+              "count": "header.pointCount",
+              "note": "Every point of the path, each stated in world units.",
+              "items": {
+                "name": "point",
+                "type": "record",
+                "fields": [
+                  {
+                    "name": "x",
+                    "type": "f32",
+                    "note": "Along one ground axis, in world units."
+                  },
+                  {
+                    "name": "z",
+                    "type": "f32",
+                    "note": "Along the other, in world units."
+                  }
+                ]
+              }
+            }
+          ],
+          "note": "Everything the movement carries after its point count."
+        }
+      ]
+    },
+    {
+      "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "fields": [
+        {
+          "name": "header",
+          "type": "bits",
+          "size": 2,
+          "bits": [
+            {
+              "name": "pointCount",
+              "width": 16
             }
           ]
         },
@@ -119,7 +170,7 @@
             {
               "name": "pointCount",
               "width": 16,
-              "note": "How many points the path holds; a server writes at least one. A client refuses a movement claiming none."
+              "note": "How many points the path holds; a server writes at least one."
             }
           ]
         },
@@ -136,7 +187,7 @@
               "name": "points",
               "type": "array",
               "count": "header.pointCount",
-              "note": "Every point of the path, each stated in world units. A client reads them even for a unit it does not hold, and takes each point's height from the ground.",
+              "note": "Every point of the path, each stated in world units.",
               "items": {
                 "name": "point",
                 "type": "record",
@@ -275,22 +326,20 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "unused",
-              "width": 15,
-              "note": "Unused; a client reads nothing here."
+              "width": 15
             },
             {
               "name": "pointCount",
               "width": 15,
-              "note": "How many points the path holds. A client takes none, or more than 2048, as no path, and reads nothing more of the message carrying it."
+              "note": "How many points the path holds."
             },
             {
               "name": "unusedHigh",
-              "width": 1,
-              "note": "Unused; a client reads nothing here."
+              "width": 1
             }
           ]
         },
@@ -333,8 +382,7 @@
                 ]
               }
             }
-          ],
-          "note": "Everything the movement carries beyond its header."
+          ]
         }
       ]
     },
@@ -425,22 +473,19 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "unused",
-              "width": 15,
-              "note": "Unused; a client reads nothing here."
+              "width": 15
             },
             {
               "name": "pointCount",
-              "width": 15,
-              "note": "How many points the path holds."
+              "width": 15
             },
             {
               "name": "unusedHigh",
-              "width": 1,
-              "note": "Unused; a client reads nothing here."
+              "width": 1
             }
           ]
         },
@@ -465,7 +510,7 @@
               "name": "points",
               "type": "array",
               "count": "header.pointCount",
-              "note": "Every point of the path, each stated in world units. A client reads them even for a unit it does not hold, and takes each point's height from the ground.",
+              "note": "Every point of the path, each stated in world units.",
               "items": {
                 "name": "point",
                 "type": "record",
@@ -483,8 +528,7 @@
                 ]
               }
             }
-          ],
-          "note": "Everything the movement carries beyond its header."
+          ]
         }
       ]
     },
@@ -500,22 +544,19 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "unused",
-              "width": 15,
-              "note": "Unused; a client reads nothing here."
+              "width": 15
             },
             {
               "name": "pointCount",
-              "width": 15,
-              "note": "How many points the path holds."
+              "width": 15
             },
             {
               "name": "unusedHigh",
-              "width": 1,
-              "note": "Unused; a client reads nothing here."
+              "width": 1
             }
           ]
         },
@@ -540,32 +581,156 @@
               "name": "points",
               "type": "array",
               "count": "header.pointCount",
-              "note": "Every point of the path, each stated whole. A client reads them even for a unit it does not hold.",
               "items": {
                 "name": "point",
                 "type": "record",
                 "fields": [
                   {
                     "name": "x",
-                    "type": "i16",
-                    "note": "Along one ground axis, in the units spec/movement.md gives."
+                    "type": "i16"
                   },
                   {
                     "name": "z",
-                    "type": "i16",
-                    "note": "Along the other."
+                    "type": "i16"
                   }
                 ]
               }
             }
-          ],
-          "note": "Everything the movement carries beyond its header."
+          ]
         }
       ]
     },
     {
       "from": "1.0.0.83",
       "until": "1.0.0.86",
+      "fields": [
+        {
+          "name": "header",
+          "type": "bits",
+          "size": 4,
+          "bits": [
+            {
+              "name": "hasTeleportToken",
+              "width": 1,
+              "note": "Set where a token sits beside the unit."
+            },
+            {
+              "name": "unused",
+              "width": 15
+            },
+            {
+              "name": "pointCount",
+              "width": 7
+            },
+            {
+              "name": "unusedHigh",
+              "width": 9
+            }
+          ]
+        },
+        {
+          "name": "path",
+          "type": "record",
+          "fields": [
+            {
+              "name": "unit",
+              "type": "u32",
+              "note": "The unit the path belongs to."
+            },
+            {
+              "name": "teleportToken",
+              "type": "u8",
+              "present": {
+                "when": "header.hasTeleportToken"
+              },
+              "note": "Tells one relocation from another. spec/movement.md says what a receiving end does with it."
+            },
+            {
+              "name": "flags",
+              "type": "bitArray",
+              "count": {
+                "field": "header.pointCount",
+                "minus": 1
+              },
+              "bits": [
+                {
+                  "name": "xIsStep",
+                  "width": 1,
+                  "note": "Set where this point states its first coordinate as a step."
+                },
+                {
+                  "name": "zIsStep",
+                  "width": 1,
+                  "note": "Set where this point states its second coordinate as a step."
+                }
+              ],
+              "note": "One pair for each point after the first, in the order the points follow. Pairs run on from the low bits of the first byte, and the run reaches to the byte holding the last pair. The bits past it are clear."
+            },
+            {
+              "name": "firstX",
+              "type": "i16",
+              "note": "The first point, along one ground axis, in the units spec/movement.md gives."
+            },
+            {
+              "name": "firstZ",
+              "type": "i16",
+              "note": "The first point, along the other."
+            },
+            {
+              "name": "steps",
+              "type": "array",
+              "count": {
+                "field": "header.pointCount",
+                "minus": 1
+              },
+              "items": {
+                "name": "step",
+                "type": "record",
+                "fields": [
+                  {
+                    "name": "xStep",
+                    "type": "i8",
+                    "present": {
+                      "when": "flags[step].xIsStep"
+                    },
+                    "note": "Added to the first coordinate of the point before, as that point resolved."
+                  },
+                  {
+                    "name": "xWhole",
+                    "type": "i16",
+                    "present": {
+                      "when": "flags[step].xIsStep",
+                      "equals": 0
+                    },
+                    "note": "The first coordinate, stated without reference to the point before."
+                  },
+                  {
+                    "name": "zStep",
+                    "type": "i8",
+                    "present": {
+                      "when": "flags[step].zIsStep"
+                    },
+                    "note": "Added to the second coordinate of the point before, as that point resolved."
+                  },
+                  {
+                    "name": "zWhole",
+                    "type": "i16",
+                    "present": {
+                      "when": "flags[step].zIsStep",
+                      "equals": 0
+                    },
+                    "note": "The second coordinate, stated without reference to the point before."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
+      "until": "1.0.0.87",
       "fields": [
         {
           "name": "header",
@@ -591,6 +756,136 @@
               "name": "unusedHigh",
               "width": 9,
               "note": "Unused; a client reads nothing here."
+            }
+          ]
+        },
+        {
+          "name": "path",
+          "type": "record",
+          "fields": [
+            {
+              "name": "unit",
+              "type": "u32",
+              "note": "The unit the path belongs to. A server names only a unit the client holds and can move: for any other, a client reads the unit and the token alone and misreads everything after them."
+            },
+            {
+              "name": "teleportToken",
+              "type": "u8",
+              "present": {
+                "when": "header.hasTeleportToken"
+              },
+              "note": "Tells one relocation from another. spec/movement.md says what a receiving end does with it."
+            },
+            {
+              "name": "flags",
+              "type": "bitArray",
+              "count": {
+                "field": "header.pointCount",
+                "minus": 1
+              },
+              "bits": [
+                {
+                  "name": "xIsStep",
+                  "width": 1,
+                  "note": "Set where this point states its first coordinate as a step."
+                },
+                {
+                  "name": "zIsStep",
+                  "width": 1,
+                  "note": "Set where this point states its second coordinate as a step."
+                }
+              ],
+              "note": "One pair for each point after the first, in the order the points follow. Pairs run on from the low bits of the first byte, and the run reaches to the byte holding the last pair. The bits past it are clear."
+            },
+            {
+              "name": "firstX",
+              "type": "i16",
+              "note": "The first point, along one ground axis, in the units spec/movement.md gives."
+            },
+            {
+              "name": "firstZ",
+              "type": "i16",
+              "note": "The first point, along the other."
+            },
+            {
+              "name": "steps",
+              "type": "array",
+              "count": {
+                "field": "header.pointCount",
+                "minus": 1
+              },
+              "items": {
+                "name": "step",
+                "type": "record",
+                "fields": [
+                  {
+                    "name": "xStep",
+                    "type": "i8",
+                    "present": {
+                      "when": "flags[step].xIsStep"
+                    },
+                    "note": "Added to the first coordinate of the point before, as that point resolved."
+                  },
+                  {
+                    "name": "xWhole",
+                    "type": "i16",
+                    "present": {
+                      "when": "flags[step].xIsStep",
+                      "equals": 0
+                    },
+                    "note": "The first coordinate, stated without reference to the point before."
+                  },
+                  {
+                    "name": "zStep",
+                    "type": "i8",
+                    "present": {
+                      "when": "flags[step].zIsStep"
+                    },
+                    "note": "Added to the second coordinate of the point before, as that point resolved."
+                  },
+                  {
+                    "name": "zWhole",
+                    "type": "i16",
+                    "present": {
+                      "when": "flags[step].zIsStep",
+                      "equals": 0
+                    },
+                    "note": "The second coordinate, stated without reference to the point before."
+                  }
+                ]
+              }
+            }
+          ],
+          "note": "Everything the movement carries beyond its first four bytes."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "fields": [
+        {
+          "name": "header",
+          "type": "bits",
+          "size": 4,
+          "bits": [
+            {
+              "name": "hasTeleportToken",
+              "width": 1,
+              "note": "Set where a token sits beside the unit."
+            },
+            {
+              "name": "unused",
+              "width": 15
+            },
+            {
+              "name": "pointCount",
+              "width": 7,
+              "note": "How many points the path holds; a sending end writes at least one."
+            },
+            {
+              "name": "unusedHigh",
+              "width": 9
             }
           ]
         },
@@ -696,7 +991,269 @@
       ]
     },
     {
-      "from": "1.0.0.86",
+      "from": "1.0.0.96",
+      "until": "1.0.0.97",
+      "fields": [
+        {
+          "name": "header",
+          "type": "bits",
+          "size": 4,
+          "bits": [
+            {
+              "name": "hasTeleportToken",
+              "width": 1,
+              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+            },
+            {
+              "name": "unused",
+              "width": 15,
+              "note": "Unused; a client reads nothing here."
+            },
+            {
+              "name": "pointCount",
+              "width": 7,
+              "note": "How many points the path holds; a sending end writes at least one. A client takes a movement claiming none as the end of the whole group: it reads no movement after it."
+            },
+            {
+              "name": "unusedHigh",
+              "width": 9,
+              "note": "Unused; a client reads nothing here."
+            }
+          ]
+        },
+        {
+          "name": "path",
+          "type": "record",
+          "fields": [
+            {
+              "name": "unit",
+              "type": "u32",
+              "note": "The unit the path belongs to. A server names only a unit the client holds and can move: for any other, a client reads the unit and the token alone and misreads everything after them."
+            },
+            {
+              "name": "teleportToken",
+              "type": "u8",
+              "present": {
+                "when": "header.hasTeleportToken"
+              },
+              "note": "Tells one relocation from another. spec/movement.md says what a receiving end does with it."
+            },
+            {
+              "name": "flags",
+              "type": "bitArray",
+              "count": {
+                "field": "header.pointCount",
+                "minus": 1
+              },
+              "bits": [
+                {
+                  "name": "xIsStep",
+                  "width": 1,
+                  "note": "Set where this point states its first coordinate as a step."
+                },
+                {
+                  "name": "zIsStep",
+                  "width": 1,
+                  "note": "Set where this point states its second coordinate as a step."
+                }
+              ],
+              "note": "One pair for each point after the first, in the order the points follow. Pairs run on from the low bits of the first byte, and the run reaches to the byte holding the last pair. The bits past it are clear."
+            },
+            {
+              "name": "firstX",
+              "type": "i16",
+              "note": "The first point, along one ground axis, in the units spec/movement.md gives."
+            },
+            {
+              "name": "firstZ",
+              "type": "i16",
+              "note": "The first point, along the other."
+            },
+            {
+              "name": "steps",
+              "type": "array",
+              "count": {
+                "field": "header.pointCount",
+                "minus": 1
+              },
+              "items": {
+                "name": "step",
+                "type": "record",
+                "fields": [
+                  {
+                    "name": "xStep",
+                    "type": "i8",
+                    "present": {
+                      "when": "flags[step].xIsStep"
+                    },
+                    "note": "Added to the first coordinate of the point before, as that point resolved."
+                  },
+                  {
+                    "name": "xWhole",
+                    "type": "i16",
+                    "present": {
+                      "when": "flags[step].xIsStep",
+                      "equals": 0
+                    },
+                    "note": "The first coordinate, stated without reference to the point before."
+                  },
+                  {
+                    "name": "zStep",
+                    "type": "i8",
+                    "present": {
+                      "when": "flags[step].zIsStep"
+                    },
+                    "note": "Added to the second coordinate of the point before, as that point resolved."
+                  },
+                  {
+                    "name": "zWhole",
+                    "type": "i16",
+                    "present": {
+                      "when": "flags[step].zIsStep",
+                      "equals": 0
+                    },
+                    "note": "The second coordinate, stated without reference to the point before."
+                  }
+                ]
+              }
+            }
+          ],
+          "note": "Everything the movement carries beyond its first four bytes."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.97",
+      "until": "1.0.0.110",
+      "fields": [
+        {
+          "name": "header",
+          "type": "bits",
+          "size": 4,
+          "bits": [
+            {
+              "name": "hasTeleportToken",
+              "width": 1,
+              "note": "Set where a token sits beside the unit."
+            },
+            {
+              "name": "unused",
+              "width": 15
+            },
+            {
+              "name": "pointCount",
+              "width": 7,
+              "note": "How many points the path holds; a sending end writes at least one."
+            },
+            {
+              "name": "unusedHigh",
+              "width": 9
+            }
+          ]
+        },
+        {
+          "name": "path",
+          "type": "record",
+          "fields": [
+            {
+              "name": "unit",
+              "type": "u32",
+              "note": "The unit the path belongs to."
+            },
+            {
+              "name": "teleportToken",
+              "type": "u8",
+              "present": {
+                "when": "header.hasTeleportToken"
+              },
+              "note": "Tells one relocation from another. spec/movement.md says what a receiving end does with it."
+            },
+            {
+              "name": "flags",
+              "type": "bitArray",
+              "count": {
+                "field": "header.pointCount",
+                "minus": 1
+              },
+              "bits": [
+                {
+                  "name": "xIsStep",
+                  "width": 1,
+                  "note": "Set where this point states its first coordinate as a step."
+                },
+                {
+                  "name": "zIsStep",
+                  "width": 1,
+                  "note": "Set where this point states its second coordinate as a step."
+                }
+              ],
+              "note": "One pair for each point after the first, in the order the points follow. Pairs run on from the low bits of the first byte, and the run reaches to the byte holding the last pair. The bits past it are clear."
+            },
+            {
+              "name": "firstX",
+              "type": "i16",
+              "note": "The first point, along one ground axis, in the units spec/movement.md gives."
+            },
+            {
+              "name": "firstZ",
+              "type": "i16",
+              "note": "The first point, along the other."
+            },
+            {
+              "name": "steps",
+              "type": "array",
+              "count": {
+                "field": "header.pointCount",
+                "minus": 1
+              },
+              "items": {
+                "name": "step",
+                "type": "record",
+                "fields": [
+                  {
+                    "name": "xStep",
+                    "type": "i8",
+                    "present": {
+                      "when": "flags[step].xIsStep"
+                    },
+                    "note": "Added to the first coordinate of the point before, as that point resolved."
+                  },
+                  {
+                    "name": "xWhole",
+                    "type": "i16",
+                    "present": {
+                      "when": "flags[step].xIsStep",
+                      "equals": 0
+                    },
+                    "note": "The first coordinate, stated without reference to the point before."
+                  },
+                  {
+                    "name": "zStep",
+                    "type": "i8",
+                    "present": {
+                      "when": "flags[step].zIsStep"
+                    },
+                    "note": "Added to the second coordinate of the point before, as that point resolved."
+                  },
+                  {
+                    "name": "zWhole",
+                    "type": "i16",
+                    "present": {
+                      "when": "flags[step].zIsStep",
+                      "equals": 0
+                    },
+                    "note": "The second coordinate, stated without reference to the point before."
+                  }
+                ]
+              }
+            }
+          ],
+          "note": "Everything the movement carries beyond its first four bytes."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.110",
       "until": "1.0.0.141",
       "fields": [
         {
@@ -839,7 +1396,7 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "pointCount",
@@ -944,8 +1501,7 @@
                 ]
               }
             }
-          ],
-          "note": "Everything the movement carries beyond its first byte."
+          ]
         }
       ]
     },
@@ -1083,12 +1639,12 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "pointCount",
               "width": 7,
-              "note": "How many points the path holds; a sending end writes at least one. A receiving end refuses a movement claiming none."
+              "note": "How many points the path holds; a sending end writes at least one."
             }
           ]
         },
@@ -1327,12 +1883,12 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "pointCount",
               "width": 7,
-              "note": "How many points the path holds; a sending end writes at least one. A receiving end refuses a movement claiming none."
+              "note": "How many points the path holds; a sending end writes at least one."
             }
           ]
         },
@@ -1571,12 +2127,12 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "pointCount",
               "width": 7,
-              "note": "How many points the path holds; a sending end writes at least one. A receiving end refuses a movement claiming none."
+              "note": "How many points the path holds; a sending end writes at least one."
             }
           ]
         },
@@ -1815,12 +2371,12 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "pointCount",
               "width": 7,
-              "note": "How many points the path holds; a sending end writes at least one. A receiving end refuses a movement claiming none."
+              "note": "How many points the path holds; a sending end writes at least one."
             }
           ]
         },

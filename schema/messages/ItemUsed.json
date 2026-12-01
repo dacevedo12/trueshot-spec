@@ -64,8 +64,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot. A client ignores the message where the slot is empty."
+          "type": "u8"
         },
         {
           "name": "left",
@@ -89,8 +88,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot. A client ignores the message where the slot is empty."
+          "type": "u8"
         },
         {
           "name": "left",
@@ -114,8 +112,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot. A client ignores the message where the slot is empty."
+          "type": "u8"
         },
         {
           "name": "left",
@@ -165,7 +162,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. A client ignores the message from 38 up, and where the slot is empty."
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "left",
@@ -190,7 +187,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. A client ignores the message from 38 up, and where the slot is empty."
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "left",
@@ -215,7 +212,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. A client ignores the message from 38 up, and where the slot is empty."
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "left",
@@ -240,7 +237,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. A client ignores the message from 38 up, and where the slot is empty."
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "left",
@@ -265,7 +262,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. A client ignores the message from 38 up, and where the slot is empty."
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "left",
@@ -314,8 +311,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
+          "type": "u8"
         },
         {
           "name": "left",

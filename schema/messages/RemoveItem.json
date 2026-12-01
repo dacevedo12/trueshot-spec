@@ -46,25 +46,6 @@
     },
     {
       "from": "1.0.0.97",
-      "until": "1.0.0.99",
-      "channel": "requests",
-      "command": 47,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
-        },
-        {
-          "name": "sell",
-          "type": "u8"
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.99",
       "until": "1.0.0.103",
       "channel": "requests",
       "command": 47,
@@ -78,8 +59,7 @@
         },
         {
           "name": "sell",
-          "type": "u8",
-          "note": "A client sends 1 from the shop or a hotkey."
+          "type": "u8"
         }
       ]
     },
@@ -98,8 +78,7 @@
         },
         {
           "name": "sell",
-          "type": "u8",
-          "note": "A client sends 1 from the shop or a hotkey."
+          "type": "u8"
         }
       ]
     },
@@ -118,14 +97,13 @@
         },
         {
           "name": "sell",
-          "type": "u8",
-          "note": "A client sends 1 from the shop or a hotkey."
+          "type": "u8"
         }
       ]
     },
     {
       "from": "1.0.0.110",
-      "until": "1.0.0.126",
+      "until": "1.0.0.111",
       "channel": "requests",
       "command": 9,
       "direction": "clientToServer",
@@ -140,6 +118,25 @@
           "name": "sell",
           "type": "u8",
           "note": "A client sends 1 from the shop or a hotkey, and 0 after an answer to a purchase."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.111",
+      "until": "1.0.0.126",
+      "channel": "requests",
+      "command": 9,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot."
+        },
+        {
+          "name": "sell",
+          "type": "u8"
         }
       ]
     },
@@ -271,13 +268,11 @@
           "bits": [
             {
               "name": "sell",
-              "width": 1,
-              "note": "A client always sets it."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client may leave any value here, and a server ignores it."
+              "width": 7
             }
           ]
         }

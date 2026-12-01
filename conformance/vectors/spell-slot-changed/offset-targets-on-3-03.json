@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpellSlotChanged",
+  "version": "3.03.0.198",
+  "note": "Laid out as a 3.03.0.198 client takes it.",
+  "bytes": "1721000040020400",
+  "fields": {
+    "command": 23,
+    "netId": 1073741857,
+    "which": {
+      "slot": 2,
+      "summonerSlots": 0,
+      "unused": 0
+    },
+    "kind": 4,
+    "name": null,
+    "targeting": null,
+    "range": null,
+    "icon": null,
+    "targetCount": 0,
+    "targets": []
+  }
+}

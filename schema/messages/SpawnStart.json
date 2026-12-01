@@ -6,6 +6,36 @@
   "revisions": [
     {
       "from": "0.8.13.26",
+      "until": "0.9.22.14",
+      "channel": "events",
+      "command": 5,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "A client reads nothing here. A server writes zero."
+        }
+      ]
+    },
+    {
+      "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 5,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "A server writes zero."
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "1.0.0.61",
       "channel": "events",
       "command": 5,
@@ -35,7 +65,7 @@
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.104",
+      "until": "1.0.0.97",
       "channel": "events",
       "command": 5,
       "direction": "serverToClient",
@@ -49,6 +79,20 @@
       ]
     },
     {
+      "from": "1.0.0.97",
+      "until": "1.0.0.104",
+      "channel": "events",
+      "command": 5,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u8"
+        }
+      ]
+    },
+    {
       "from": "1.0.0.104",
       "until": "1.0.0.110",
       "channel": "events",
@@ -58,8 +102,7 @@
       "fields": [
         {
           "name": "botsOnOneSide",
-          "type": "u8",
-          "note": "How many bots play on side 100. A client adds it to that side's head count, which picks the set of spawn positions and facings it places champions by (CreateChampion's spawnIndex)."
+          "type": "u8"
         },
         {
           "name": "botsOnTheOther",
@@ -210,7 +253,7 @@
     },
     {
       "from": "1.0.0.150",
-      "until": "3.01.0.1",
+      "until": "1.0.0.151",
       "channel": "events",
       "command": 95,
       "direction": "serverToClient",
@@ -229,7 +272,127 @@
       ]
     },
     {
+      "from": "1.0.0.151",
+      "until": "3.01.0.1",
+      "channel": "events",
+      "command": 95,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "botsOnOneSide",
+          "type": "u8",
+          "note": "How many bots play on side 100."
+        },
+        {
+          "name": "botsOnTheOther",
+          "type": "u8",
+          "note": "The other. It shares the reading above."
+        }
+      ]
+    },
+    {
       "from": "3.01.0.1",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 97,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "botsOnOneSide",
+          "type": "u8",
+          "note": "How many bots play on side 100."
+        },
+        {
+          "name": "botsOnTheOther",
+          "type": "u8",
+          "note": "The other. It shares the reading above."
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.04.0.78",
+      "channel": "events",
+      "command": 97,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "botsOnOneSide",
+          "type": "u8",
+          "note": "How many bots play on side 100. A client adds it to that side's head count, which picks the set of spawn positions and facings it places champions by (CreateChampion's spawnIndex)."
+        },
+        {
+          "name": "botsOnTheOther",
+          "type": "u8",
+          "note": "The other. It shares the reading above."
+        }
+      ]
+    },
+    {
+      "from": "3.04.0.78",
+      "until": "3.6.0.388",
+      "channel": "events",
+      "command": 97,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "botsOnOneSide",
+          "type": "u8",
+          "note": "How many bots play on side 100."
+        },
+        {
+          "name": "botsOnTheOther",
+          "type": "u8",
+          "note": "The other. It shares the reading above."
+        }
+      ]
+    },
+    {
+      "from": "3.6.0.388",
+      "until": "3.7.0.328",
+      "channel": "events",
+      "command": 97,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "botsOnOneSide",
+          "type": "u8",
+          "note": "How many bots play on side 100. A client adds it to that side's head count, which picks the set of spawn positions and facings it places champions by (CreateChampion's spawnIndex)."
+        },
+        {
+          "name": "botsOnTheOther",
+          "type": "u8",
+          "note": "The other. It shares the reading above."
+        }
+      ]
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 97,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "botsOnOneSide",
+          "type": "u8",
+          "note": "How many bots play on side 100."
+        },
+        {
+          "name": "botsOnTheOther",
+          "type": "u8",
+          "note": "The other. It shares the reading above."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
       "until": "4.11.0.386",
       "channel": "events",
       "command": 97,
@@ -278,13 +441,11 @@
       "fields": [
         {
           "name": "firstCount",
-          "type": "u8",
-          "note": "Added to the count Roster gives as taken on side 100, it chooses the layout of the side's starting places."
+          "type": "u8"
         },
         {
           "name": "secondCount",
-          "type": "u8",
-          "note": "The same for side 200."
+          "type": "u8"
         }
       ]
     },

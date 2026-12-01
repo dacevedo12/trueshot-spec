@@ -22,9 +22,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > `EnterSight` states where the unit stands or which path it walks, and nothing
 > of its looks, shields, health or resource.
 
-<!-- holds from 1.0.0.97 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
-> **In 1.0.0.97–1.0.0.110**
+> **In 1.0.0.110**
 >
 > `EnterSight` states the unit's items.
 
@@ -73,9 +73,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > body whatever its length, so a server MUST NOT end one early. For a turret, an
 > inhibitor, a nexus or a prop it reads no body at all.
 
-<!-- holds from 1.0.0.138 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
 
-> **In 1.0.0.138–4.20**
+> **In 1.0.0.140–4.20**
 >
 > `EnterSight` and `EnterLocalSight` can carry whole messages of the game
 > family,
@@ -151,9 +151,16 @@ leave it held (see [Objects and identifiers](objects.md)). A server sends
 `ParticleEnterTeamSight` as a particle comes into a side's view and
 `ParticleLeaveTeamSight` as one leaves it.
 
-<!-- holds from 0.8.13.26 up to 0.9.25.36 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–0.9.25.35**
+> **In 0.8.13.26–0.9.22.13**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and
+> leaves it held.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
 >
 > `LeaveLocalSight` takes a unit out of what one client alone can see, and
 > leaves it held.
@@ -196,9 +203,16 @@ leave it held (see [Objects and identifiers](objects.md)). A server sends
 > until an `EnterLocalSight` brings it back. A client playing a replay ignores
 > `LeaveLocalSight`.
 
-<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.10–3.13**
+> **In 3.10**
+>
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and
+> leaves it held.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
 >
 > `LeaveLocalSight` takes a unit out of what one client alone can see, and
 > leaves it held.
@@ -314,9 +328,153 @@ ends.
 A client acts on a message about whichever unit it names, its own champion or
 another, so what a client knows is whatever a server sends it.
 
-<!-- holds from 0.8.13.26 up to 4.18.0.271 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–4.17**
+> **In 0.8.13.26–0.9.22.13**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
+> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
+> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
+> the one command each.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
 > `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
@@ -345,9 +503,9 @@ levels, cooldowns and charges, and whether it can shop, are applied to the
 champion they name on any client that receives them, but a client shows some
 of them only for its own champion.
 
-<!-- holds from 0.8.13.26 up to 0.9.25.36 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–0.9.25.35**
+> **In 0.8.13.26–0.9.22.13**
 >
 > `GoldGained` naming the client's own champion, with an amount above 0.5 and a
 > source the client holds, shows the gold over the source. Any other `GoldGained`
@@ -355,9 +513,19 @@ of them only for its own champion.
 > floating-text settings allow, the gold gained, or lost where the amount is
 > below 0, and nothing for 0.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.25 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.24**
+> **In 0.9.25.24–0.9.25.35**
+>
+> `GoldGained` naming the client's own champion, with an amount above 0.5 and a
+> source the client holds, shows the gold over the source. Any other `GoldGained`
+> naming a unit the client holds floats over it, where the player's
+> floating-text settings allow, the gold gained, or lost where the amount is
+> below 0, and nothing for 0.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
 >
 > `ItemAdded` announces no purchase, a client's own or another's.
 
@@ -367,13 +535,6 @@ of them only for its own champion.
 >
 > `LevelUp` shows its effect over any champion the client can see, and does
 > nothing for another unit.
-
-<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
-
-> **In 0.9.25.36–1.0.0.24**
->
-> `GoldGained` naming the client's own champion, with an amount above 0.5 and a
-> source the client holds, shows the gold over the source.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.58 -->
 
@@ -402,9 +563,9 @@ of them only for its own champion.
 > any other unit, it has no defined effect. `ItemAdded` announces no purchase, a
 > client's own or another's.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.110 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 1.0.0.96–1.0.0.109**
+> **In 1.0.0.96**
 >
 > `ItemAdded` announces a purchase only for the client's own champion; an ally's
 > purchase is called out where the message asks for it.
@@ -426,16 +587,79 @@ of them only for its own champion.
 > purchase is called out where the message asks for it. `InventorySlot`
 > announces no purchase.
 
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.111–1.0.0.125**
+> **In 1.0.0.126**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an
-> ally's purchase is called out where the message asks for it.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
+> champion; an ally's purchase is called out where the message asks for it.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.132**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
+> champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
+> champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
+> champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
+> champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
+> champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
+> champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
+> champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
+> champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
+> champion; an ally's purchase is called out where the message asks for it.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
 > champion; an ally's purchase is called out where the message asks for it.
@@ -471,17 +695,23 @@ of them only for its own champion.
 > client holds shows over that unit the gold gained, or lost where the amount
 > is below 0, and nothing for 0.
 
-<!-- holds from 3.11.0.306 up to 3.14.0.700 -->
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
-> **In 3.11–3.13**
+> **In 3.13**
 >
 > `GoldGained` naming a unit the client holds other than its own champion shows
 > over that unit the gold gained, or lost where the amount is below 0, and
 > nothing for 0.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.17–4.20**
+> **In 4.17**
+>
+> `GoldGained` shows floating gold only for the client's own champion.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > `GoldGained` shows floating gold only for the client's own champion.
 
@@ -493,9 +723,21 @@ of them only for its own champion.
 > source the client holds, shows the gold over the source, or over the champion
 > where the source cannot show text.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 4.4–4.20**
+> **In 4.4**
+>
+> `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> `LevelUp` shows its effect over any unit the client can see.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > `LevelUp` shows its effect over any unit the client can see.
 

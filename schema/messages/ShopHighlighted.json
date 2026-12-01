@@ -15,7 +15,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "A shop element blinks once, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, and 3 the item second names within the category number names."
+          "note": "A shop element blinks once, where the shop window is open."
         },
         {
           "name": "number",
@@ -74,8 +74,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },
@@ -148,8 +147,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },
@@ -197,8 +195,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },
@@ -221,8 +218,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },
@@ -262,7 +258,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "A shop element blinks once, where the shop exists. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
         },
         {
           "name": "number",
@@ -270,8 +266,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },
@@ -311,7 +306,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "A shop element blinks once, where the shop exists. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
         },
         {
           "name": "number",
@@ -319,8 +314,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -335,7 +329,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "A shop element blinks once, where the shop exists. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
         },
         {
           "name": "number",
@@ -343,8 +337,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -359,7 +352,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "A shop element blinks once, where the shop exists. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
         },
         {
           "name": "number",
@@ -367,8 +360,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -383,7 +375,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "A shop element blinks once, where the shop exists. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
         },
         {
           "name": "number",
@@ -391,8 +383,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -407,7 +398,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "A shop element blinks once, where the shop exists. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
         },
         {
           "name": "number",
@@ -415,8 +406,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -431,7 +421,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "A shop element blinks once, where the shop exists. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger value than 4 has no defined effect."
         },
         {
           "name": "number",
@@ -439,8 +429,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -488,8 +477,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -512,8 +500,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -536,8 +523,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -560,8 +546,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -584,8 +569,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -625,7 +609,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "A shop element blinks once, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A client ignores any value above 4."
+          "note": "A shop element blinks once, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
         },
         {
           "name": "number",
@@ -633,8 +617,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },
@@ -674,7 +657,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A client ignores any value above 4."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
         },
         {
           "name": "number",
@@ -682,8 +665,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },
@@ -698,7 +680,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A client ignores any value above 4."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
         },
         {
           "name": "number",
@@ -706,8 +688,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },
@@ -722,7 +703,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A client ignores any value above 4."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
         },
         {
           "name": "number",
@@ -730,8 +711,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },
@@ -746,7 +726,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A client ignores any value above 4."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
         },
         {
           "name": "number",
@@ -754,8 +734,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },
@@ -770,7 +749,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A client ignores any value above 4."
+          "note": "Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
         },
         {
           "name": "number",
@@ -778,8 +757,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         }
       ]
     },

@@ -188,15 +188,135 @@ last slot.
 > 0 to 5. A client takes a `RemoveItemAnswer` naming a slot above 36 all the
 > same, reporting it as an error and writing past the end of the inventory.
 
-<!-- holds from 1.0.0.96 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.111 -->
 
-> **In 1.0.0.96–3.10**
+> **In 1.0.0.96–1.0.0.110**
 >
 > A client asks to swap only slots 0 to 5 (`SwapItems`).
 
-<!-- holds from 1.0.0.126 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.126–3.10**
+> **In 1.0.0.126**
+>
+> A client asks to swap only slots 0 to 5 (`SwapItems`).
+
+<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+
+> **In 1.0.0.132–1.0.0.140**
+>
+> A client asks to swap only slots 0 to 5 (`SwapItems`).
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client asks to swap only slots 0 to 5 (`SwapItems`).
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client asks to swap only slots 0 to 5 (`SwapItems`).
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client asks to swap only slots 0 to 5 (`SwapItems`).
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client asks to swap only slots 0 to 5 (`SwapItems`).
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A champion's inventory ends at slot 37. A client ignores a
+> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
+> naming a slot above 37.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A champion's inventory ends at slot 37.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A champion's inventory ends at slot 37. A client ignores a
+> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
+> naming a slot above 37.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A champion's inventory ends at slot 37.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A champion's inventory ends at slot 37. A client ignores a
+> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
+> naming a slot above 37.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A champion's inventory ends at slot 37.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A champion's inventory ends at slot 37. A client ignores a
+> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
+> naming a slot above 37.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> A champion's inventory ends at slot 37.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A champion's inventory ends at slot 37. A client ignores a
+> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
+> naming a slot above 37.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> A champion's inventory ends at slot 37.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A champion's inventory ends at slot 37. A client ignores a
+> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
+> naming a slot above 37.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A champion's inventory ends at slot 37.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
 >
 > A champion's inventory ends at slot 37. A client ignores a
 > `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
@@ -209,9 +329,15 @@ last slot.
 > Slot 6 holds the trinket, slot 7 the item recalling uses, and slots from 8 on
 > items held for the match's own purposes, which nothing a player sees shows.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 4.4–4.17**
+> **In 4.4**
+>
+> A client asks to swap only slots 0 to 6 (`SwapItems`).
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > A client asks to swap only slots 0 to 6 (`SwapItems`).
 

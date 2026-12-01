@@ -32,9 +32,9 @@ Exceptions:
 > The time between two of a stream's records (`StreamRecord`) is in
 > milliseconds.
 
-<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 4.18–4.20**
+> **In 4.20**
 >
 > `MapPropChanged` gives when its change begins in milliseconds of match time.
 
@@ -47,9 +47,58 @@ round trip from the client's answers (see
 [Ordering](ordering.md#what-a-client-answers)). A server can report
 the round trip it measured with `ClockConvergence`.
 
-<!-- holds from 0.8.13.26 up to 4.18.0.271 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–4.17**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client takes the round trip `ClockConvergence` reports into its allowance
+> for lateness.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client takes the round trip `ClockConvergence` reports into its allowance
+> for lateness.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client takes the round trip `ClockConvergence` reports into its allowance
+> for lateness.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client takes the round trip `ClockConvergence` reports into its allowance
+> for lateness.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client takes the round trip `ClockConvergence` reports into its allowance
+> for lateness.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
+>
+> A client takes the round trip `ClockConvergence` reports into its allowance
+> for lateness.
+
+<!-- holds from 1.0.0.132 up to 3.11.0.306 -->
+
+> **In 1.0.0.132–3.10**
+>
+> A client takes the round trip `ClockConvergence` reports into its allowance
+> for lateness.
+
+<!-- holds from 3.13.0.399 up to 4.18.0.271 -->
+
+> **In 3.13–4.17**
 >
 > A client takes the round trip `ClockConvergence` reports into its allowance
 > for lateness.
@@ -61,21 +110,23 @@ the round trip it measured with `ClockConvergence`.
 > Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
 > plus 0.1 times the round trip it reports.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 1.0.0.96–1.0.0.110**
+> **In 1.0.0.96**
 >
 > The allowance starts at 0, and nothing but `ClockConvergence` changes it: a
 > client that has had none takes `ClockSync` as it stands. A server SHOULD send
 > `ClockConvergence`, or each `ClockSync` sets a client's clock behind by the
 > time it took to arrive.
 
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
-> **In 1.0.0.111–1.0.0.125**
+> **In 1.0.0.110**
 >
-> A server SHOULD send `ClockConvergence`, or each `ClockSync` sets a client's
-> clock behind by the time it took to arrive.
+> The allowance starts at 0, and nothing but `ClockConvergence` changes it: a
+> client that has had none takes `ClockSync` as it stands. A server SHOULD send
+> `ClockConvergence`, or each `ClockSync` sets a client's clock behind by the
+> time it took to arrive.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -85,13 +136,6 @@ the round trip it measured with `ClockConvergence`.
 > client that has had none takes `ClockSync` as it stands. A server SHOULD send
 > `ClockConvergence`, or each `ClockSync` sets a client's clock behind by the
 > time it took to arrive.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> A server SHOULD send `ClockConvergence`, or each `ClockSync` sets a client's
-> clock behind by the time it took to arrive.
 
 <!-- holds from 1.0.0.132 up to 3.11.0.306 -->
 
@@ -114,9 +158,69 @@ catch up with its own.
 > on the client's own timer from then; a `ClockSync` sets it wherever it
 > stands.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.111 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–1.0.0.110**
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client's match clock does not run until the first `ClockSync` arrives,
+> which
+> sets it. After that it runs on the client's own timer, and a later
+> `ClockSync` only corrects it, however long a server leaves between them.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client's match clock does not run until the first `ClockSync` arrives,
+> which
+> sets it. After that it runs on the client's own timer, and a later
+> `ClockSync` only corrects it, however long a server leaves between them.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client's match clock does not run until the first `ClockSync` arrives,
+> which
+> sets it. After that it runs on the client's own timer, and a later
+> `ClockSync` only corrects it, however long a server leaves between them.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client's match clock does not run until the first `ClockSync` arrives,
+> which
+> sets it. After that it runs on the client's own timer, and a later
+> `ClockSync` only corrects it, however long a server leaves between them.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
 >
 > A client's match clock does not run until the first `ClockSync` arrives,
 > which
@@ -164,9 +268,39 @@ catch up with its own.
 > A client's match clock does not run until the first `ClockSync` arrives,
 > which sets it.
 
-<!-- holds from 3.03.0.198 up to 4.18.0.271 -->
+<!-- holds from 3.03.0.198 up to 3.11.0.306 -->
 
-> **In 3.03–4.17**
+> **In 3.03–3.10**
+>
+> A client's match clock does not run until the first `ClockSync` arrives,
+> which
+> sets it. After that it runs on the client's own timer, and a later
+> `ClockSync` only corrects it, however long a server leaves between them.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client's match clock does not run until the first `ClockSync` arrives,
+> which
+> sets it. After that it runs on the client's own timer, and a later
+> `ClockSync` only corrects it, however long a server leaves between them.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+
+<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+
+> **In 4.4–4.17**
 >
 > A client's match clock does not run until the first `ClockSync` arrives,
 > which
@@ -180,9 +314,9 @@ catch up with its own.
 > Once a `StartGame` sets `rules.fixedStep`, a client's match clock instead
 > runs in steps of 0.0333433 seconds a frame.
 
-<!-- holds from 0.9.25.24 up to 3.7.0.328 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–3.6**
+> **In 0.9.25.24–0.9.25.35**
 >
 > `GameSpeed` sets the pace of the match clock
 > ([The match](match.md#holding-and-resuming) says what a hold does to it). A
@@ -190,12 +324,165 @@ catch up with its own.
 > MUST send `GameSpeed` with that speed, or a client's match clock runs apart
 > from its own.
 
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
-> **In 3.7–3.9**
+> **In 0.9.25.36–1.0.0.24**
 >
-> A server that runs a match at other than normal speed MUST send `GameSpeed`
-> with that speed, or a client's match clock runs apart from its own.
+> `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> `GameSpeed` sets the pace of the match clock
+> ([The match](match.md#holding-and-resuming) says what a hold does to it). A
+> server that runs a match at other than normal speed
+> MUST send `GameSpeed` with that speed, or a client's match clock runs apart
+> from its own.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> `GameSpeed` sets the pace of the match clock
+> ([The match](match.md#holding-and-resuming) says what a hold does to it). A
+> server that runs a match at other than normal speed
+> MUST send `GameSpeed` with that speed, or a client's match clock runs apart
+> from its own.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> `GameSpeed` sets the pace of the match clock
+> ([The match](match.md#holding-and-resuming) says what a hold does to it). A
+> server that runs a match at other than normal speed
+> MUST send `GameSpeed` with that speed, or a client's match clock runs apart
+> from its own.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> `GameSpeed` sets the pace of the match clock
+> ([The match](match.md#holding-and-resuming) says what a hold does to it). A
+> server that runs a match at other than normal speed
+> MUST send `GameSpeed` with that speed, or a client's match clock runs apart
+> from its own.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> `GameSpeed` sets the pace of the match clock
+> ([The match](match.md#holding-and-resuming) says what a hold does to it). A
+> server that runs a match at other than normal speed
+> MUST send `GameSpeed` with that speed, or a client's match clock runs apart
+> from its own.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> `GameSpeed` sets the pace of the match clock
+> ([The match](match.md#holding-and-resuming) says what a hold does to it). A
+> server that runs a match at other than normal speed
+> MUST send `GameSpeed` with that speed, or a client's match clock runs apart
+> from its own.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> `GameSpeed` sets the pace of the match clock
+> ([The match](match.md#holding-and-resuming) says what a hold does to it). A
+> server that runs a match at other than normal speed
+> MUST send `GameSpeed` with that speed, or a client's match clock runs apart
+> from its own.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> `GameSpeed` sets the pace of the match clock
+> ([The match](match.md#holding-and-resuming) says what a hold does to it). A
+> server that runs a match at other than normal speed
+> MUST send `GameSpeed` with that speed, or a client's match clock runs apart
+> from its own.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> `GameSpeed` sets the pace of the match clock
+> ([The match](match.md#holding-and-resuming) says what a hold does to it). A
+> server that runs a match at other than normal speed
+> MUST send `GameSpeed` with that speed, or a client's match clock runs apart
+> from its own.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> `GameSpeed` sets the pace of the match clock ([The match](match.md#holding-and-resuming) says what a hold does to it).
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> `GameSpeed` sets the pace of the match clock
+> ([The match](match.md#holding-and-resuming) says what a hold does to it). A
+> server that runs a match at other than normal speed
+> MUST send `GameSpeed` with that speed, or a client's match clock runs apart
+> from its own.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -207,9 +494,58 @@ catch up with its own.
 > MUST send `GameSpeed` with that speed, or a client's match clock runs apart
 > from its own.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.141 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.140**
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client runs no clock but the match clock, and takes whatever speed
+> `GameSpeed` gives.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client runs no clock but the match clock, and takes whatever speed
+> `GameSpeed` gives.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client runs no clock but the match clock, and takes whatever speed
+> `GameSpeed` gives.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> A client runs no clock but the match clock, and takes whatever speed
+> `GameSpeed` gives.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client runs no clock but the match clock, and takes whatever speed
+> `GameSpeed` gives.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client runs no clock but the match clock, and takes whatever speed
+> `GameSpeed` gives.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client runs no clock but the match clock, and takes whatever speed
+> `GameSpeed` gives.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
 >
 > A client runs no clock but the match clock, and takes whatever speed
 > `GameSpeed` gives.
@@ -252,9 +588,7 @@ which the match began.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> `MatchStarted` gives that moment. Until it arrives, a client takes the match
-> clock's reading, and a `MatchStarted` arriving later replaces it. While the
-> match clock is before that moment, a client shows a negative time.
+> `MatchStarted` gives that moment. While the match clock is before that moment, a client shows a negative time.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -269,9 +603,7 @@ which the match began.
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> `MatchStarted` gives that moment. Until it arrives, a client takes the match
-> clock's reading, and a `MatchStarted` arriving later replaces it. While the
-> match clock is before that moment, a client shows a negative time.
+> `MatchStarted` gives that moment. While the match clock is before that moment, a client shows a negative time.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -286,9 +618,7 @@ which the match began.
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> `MatchStarted` gives that moment. Until it arrives, a client takes the match
-> clock's reading, and a `MatchStarted` arriving later replaces it. While the
-> match clock is before that moment, a client shows a negative time.
+> `MatchStarted` gives that moment. While the match clock is before that moment, a client shows a negative time.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -303,9 +633,7 @@ which the match began.
 
 > **In 1.0.0.151–3.02**
 >
-> `MatchStarted` gives that moment. Until it arrives, a client takes the match
-> clock's reading, and a `MatchStarted` arriving later replaces it. While the
-> match clock is before that moment, a client shows a negative time.
+> `MatchStarted` gives that moment. While the match clock is before that moment, a client shows a negative time.
 
 <!-- holds from 3.03.0.198 up to 3.11.0.306 -->
 
@@ -358,9 +686,57 @@ Moments on the match clock include:
 > When an assisting unit last dealt damage (`ClientEvent`) is a moment on the
 > match clock too.
 
-<!-- holds from 0.8.13.26 up to 3.14.0.700 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–3.13**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A server MUST state each of these on the clock it sends in `ClockSync`.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> A server MUST state each of these on the clock it sends in `ClockSync`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A server MUST state each of these on the clock it sends in `ClockSync`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A server MUST state each of these on the clock it sends in `ClockSync`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A server MUST state each of these on the clock it sends in `ClockSync`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A server MUST state each of these on the clock it sends in `ClockSync`.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A server MUST state each of these on the clock it sends in `ClockSync`.
+
+<!-- holds from 1.0.0.132 up to 3.11.0.306 -->
+
+> **In 1.0.0.132–3.10**
+>
+> A server MUST state each of these on the clock it sends in `ClockSync`.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
 >
 > A server MUST state each of these on the clock it sends in `ClockSync`.
 
@@ -399,12 +775,7 @@ Moments on the match clock include:
 >
 > ## The game clock
 >
-> A client also runs a game clock of its own, whose pace `GameSpeed` sets, and
-> which `ClockSync` does not set. How long a unit stays dead, how long an
-> object lives, and how long a client waits before removing a dead unit (see
-> [Objects and identifiers](objects.md)) run on it. A server that runs a match
-> at other than normal speed MUST send `GameSpeed` with that speed, or those
-> durations run apart from its own.
+> How long a unit stays dead, how long an object lives, and how long a client waits before removing a dead unit (see [Objects and identifiers](objects.md)) run on it.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 

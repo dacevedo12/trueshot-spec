@@ -251,8 +251,7 @@
           "name": "text",
           "type": "string",
           "encoding": "utf8",
-          "size": 128,
-          "note": "The objective, ended by a zero byte."
+          "size": 128
         }
       ]
     },
@@ -268,8 +267,7 @@
           "name": "text",
           "type": "string",
           "encoding": "utf8",
-          "size": 128,
-          "note": "The objective, ended by a zero byte."
+          "size": 128
         }
       ]
     },
@@ -285,8 +283,7 @@
           "name": "text",
           "type": "string",
           "encoding": "utf8",
-          "size": 128,
-          "note": "The objective, ended by a zero byte."
+          "size": 128
         }
       ]
     },
@@ -302,8 +299,7 @@
           "name": "text",
           "type": "string",
           "encoding": "utf8",
-          "size": 128,
-          "note": "The objective, ended by a zero byte."
+          "size": 128
         }
       ]
     },
@@ -384,11 +380,9 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
+              "width": 7
             }
-          ],
-          "note": "One option for how the text is shown."
+          ]
         }
       ]
     },

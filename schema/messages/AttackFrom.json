@@ -55,7 +55,7 @@
         {
           "name": "target",
           "type": "u32",
-          "note": "The unit swung at. A client throws the swing at it."
+          "note": "The unit swung at."
         },
         {
           "name": "timing",
@@ -75,7 +75,7 @@
         {
           "name": "fromX",
           "type": "f32",
-          "note": "Where the swinging unit stands, along one ground axis, in world units. Where the unit stands more than 400 units from this point, measured along the ground alone, a client first moves it there."
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
         },
         {
           "name": "fromY",
@@ -145,7 +145,7 @@
         {
           "name": "target",
           "type": "u32",
-          "note": "The unit swung at. A client throws the swing at it."
+          "note": "The unit swung at."
         },
         {
           "name": "timing",
@@ -165,7 +165,7 @@
         {
           "name": "fromX",
           "type": "f32",
-          "note": "Where the swinging unit stands, along one ground axis, in world units. Where the unit stands more than 400 units from this point, measured along the ground alone, a client first moves it there."
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
         },
         {
           "name": "fromY",
@@ -301,12 +301,12 @@
           "name": "unread",
           "type": "bytes",
           "size": 4,
-          "note": "A client reads nothing here. A server writes zero."
+          "note": "A server writes zero."
         },
         {
           "name": "fromX",
           "type": "f32",
-          "note": "Where the swinging unit stands, along one ground axis, in world units. Wherever the point is, where the unit stands more than 400 units from it, measured along the ground alone, the client places the unit there at once."
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
         },
         {
           "name": "fromY",
@@ -387,7 +387,7 @@
         {
           "name": "timing",
           "type": "f32",
-          "note": "A shift in time. It moves when the swing lets go and ends, and when the unit may next attack."
+          "note": "It moves when the swing lets go and ends, and when the unit may next attack."
         },
         {
           "name": "missile",
@@ -403,7 +403,7 @@
           "name": "unread",
           "type": "bytes",
           "size": 4,
-          "note": "A client reads nothing here. A server writes zero."
+          "note": "A server writes zero."
         },
         {
           "name": "fromX",
@@ -438,7 +438,7 @@
         {
           "name": "timing",
           "type": "u8",
-          "note": "A shift in time. It moves when the swing lets go and ends, and when the unit may next attack."
+          "note": "It moves when the swing lets go and ends, and when the unit may next attack."
         },
         {
           "name": "missile",
@@ -478,7 +478,7 @@
         {
           "name": "timing",
           "type": "u8",
-          "note": "A shift in time. It moves when the swing lets go and ends, and when the unit may next attack."
+          "note": "It moves when the swing lets go and ends, and when the unit may next attack."
         },
         {
           "name": "missile",
@@ -573,7 +573,7 @@
         {
           "name": "fromX",
           "type": "f32",
-          "note": "Where the swinging unit stands, along one ground axis, in world units. Where the unit stands more than 400 units from this point, a client first moves it there; nearer, the point has no effect."
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
         },
         {
           "name": "fromZ",
@@ -653,7 +653,7 @@
         {
           "name": "fromX",
           "type": "f32",
-          "note": "Where the swinging unit stands, along one ground axis, in world units. Where the unit stands more than 400 units from this point, a client first moves it there; nearer, the point has no effect."
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
         },
         {
           "name": "fromZ",
@@ -693,7 +693,7 @@
         {
           "name": "fromX",
           "type": "f32",
-          "note": "Where the swinging unit stands, along one ground axis, in world units. Where the unit stands more than 400 units from this point, a client first moves it there; nearer, the point has no effect."
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
         },
         {
           "name": "fromZ",
@@ -733,7 +733,7 @@
         {
           "name": "fromX",
           "type": "f32",
-          "note": "Where the swinging unit stands, along one ground axis, in world units. Where the unit stands more than 400 units from this point, a client first moves it there; nearer, the point has no effect."
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
         },
         {
           "name": "fromZ",
@@ -824,7 +824,47 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.140",
+      "until": "1.0.0.132",
+      "channel": "events",
+      "command": 29,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit swung at."
+        },
+        {
+          "name": "timing",
+          "type": "u8",
+          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing. It moves when the swing lets go and ends, and when the unit may next attack."
+        },
+        {
+          "name": "missile",
+          "type": "u32",
+          "note": "The name the missile this swing throws will answer to."
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the unit's attacks this is."
+        },
+        {
+          "name": "fromX",
+          "type": "f32",
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
+        },
+        {
+          "name": "fromZ",
+          "type": "f32",
+          "note": "Where it stands, along the other, in world units."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.132",
+      "until": "1.0.0.133",
       "channel": "events",
       "command": 29,
       "direction": "serverToClient",
@@ -834,6 +874,46 @@
           "name": "target",
           "type": "u32",
           "note": "The unit swung at. A client throws the swing at it."
+        },
+        {
+          "name": "timing",
+          "type": "u8",
+          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing. It moves when the swing lets go and ends, and when the unit may next attack."
+        },
+        {
+          "name": "missile",
+          "type": "u32",
+          "note": "The name the missile this swing throws will answer to."
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the unit's attacks this is."
+        },
+        {
+          "name": "fromX",
+          "type": "f32",
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
+        },
+        {
+          "name": "fromZ",
+          "type": "f32",
+          "note": "Where it stands, along the other, in world units."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.140",
+      "channel": "events",
+      "command": 29,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit swung at."
         },
         {
           "name": "timing",
@@ -904,6 +984,86 @@
     },
     {
       "from": "1.0.0.144",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 26,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit swung at. A client throws the swing at it."
+        },
+        {
+          "name": "timing",
+          "type": "u8",
+          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing. It moves when the swing lets go and ends, and when the unit may next attack."
+        },
+        {
+          "name": "missile",
+          "type": "u32",
+          "note": "The name the missile this swing throws will answer to. Zero for a swing that throws none."
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the unit's attacks this is."
+        },
+        {
+          "name": "fromX",
+          "type": "f32",
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
+        },
+        {
+          "name": "fromZ",
+          "type": "f32",
+          "note": "Where it stands, along the other, in world units."
+        }
+      ]
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 26,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit swung at."
+        },
+        {
+          "name": "timing",
+          "type": "u8",
+          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing. It moves when the swing lets go and ends, and when the unit may next attack."
+        },
+        {
+          "name": "missile",
+          "type": "u32",
+          "note": "The name the missile this swing throws will answer to. Zero for a swing that throws none."
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the unit's attacks this is."
+        },
+        {
+          "name": "fromX",
+          "type": "f32",
+          "note": "Where the swinging unit stands, along one ground axis, in world units."
+        },
+        {
+          "name": "fromZ",
+          "type": "f32",
+          "note": "Where it stands, along the other, in world units."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
       "until": "4.5.0.260",
       "channel": "events",
       "command": 26,

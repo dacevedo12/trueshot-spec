@@ -14,10 +14,7 @@ menu on or off.
 
 > **In 0.9.22.16–0.9.25.20**
 >
-> A client has no panel for the vote. `SurrenderVoteCalled` only announces a
-> vote, as just cast or as cast already, and a client's player votes by typing.
-> Where a vote does not pass, `SurrenderFailed` says how long until another can
-> be called.
+> A client has no panel for the vote.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -26,9 +23,23 @@ menu on or off.
 > `SurrenderVoteCalled` shows the caller's vote to that side and, where it says
 > the vote opens, opens the vote's panel for that side.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 1.0.0.25–1.0.0.110**
+> **In 1.0.0.25–1.0.0.60**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says
+> the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says
+> the vote opens, opens the vote's panel for that side.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.111 -->
+
+> **In 1.0.0.86–1.0.0.110**
 >
 > `SurrenderVoteCalled` shows the caller's vote to that side and, where it says
 > the vote opens, opens the vote's panel for that side.
@@ -72,9 +83,33 @@ menu on or off.
 > with reason 1, before its own champion exists fails, so a server MUST NOT send
 > either once the client's interface is up and before its own champion exists.
 
-<!-- holds from 1.0.0.58 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.58 up to 1.0.0.61 -->
 
-> **In 1.0.0.58–4.17**
+> **In 1.0.0.58–1.0.0.60**
+>
+> A client ignores `SurrenderVoteCalled` that arrives before its own champion
+> is
+> on the field.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client ignores `SurrenderVoteCalled` that arrives before its own champion
+> is
+> on the field.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+
+> **In 1.0.0.86–1.0.0.126**
+>
+> A client ignores `SurrenderVoteCalled` that arrives before its own champion
+> is
+> on the field.
+
+<!-- holds from 1.0.0.132 up to 4.18.0.271 -->
+
+> **In 1.0.0.132–4.17**
 >
 > A client ignores `SurrenderVoteCalled` that arrives before its own champion
 > is
@@ -167,10 +202,7 @@ side, and `BalanceVoteAnswer` carries a client's answer from the panel.
 
 > **In 4.18–4.19**
 >
-> `BalanceVote` opens the panel where it says the vote opens. A client takes
-> `/equalize` only where the version answer's features turn the commands on,
-> and outside the tutorial. There, outside the tutorial, it also sends
-> `BalanceVoteRefused`, a vote against, as its player types `/noequalize`.
+> `BalanceVote` opens the panel where it says the vote opens. A client takes `/equalize` only where the version answer's features turn the commands on, and outside the tutorial.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

@@ -209,7 +209,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -272,7 +272,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -290,8 +290,7 @@
             }
           ]
         }
-      ],
-      "note": "A client ignores it where the champion is already dead. Where killer is zero, it stops the champion's cast and attack and puts nothing down."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -304,7 +303,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -367,7 +366,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -385,8 +384,7 @@
             }
           ]
         }
-      ],
-      "note": "A client ignores it where the champion is already dead. Where killer is zero, it stops the champion's cast and attack and puts nothing down."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -399,7 +397,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -462,7 +460,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -480,8 +478,7 @@
             }
           ]
         }
-      ],
-      "note": "A client ignores it where the champion is already dead. Where killer is zero, it stops the champion's cast and attack and puts nothing down."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -494,7 +491,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -557,7 +554,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -575,8 +572,7 @@
             }
           ]
         }
-      ],
-      "note": "A client ignores it where the champion is already dead. Where killer is zero, it stops the champion's cast and attack and puts nothing down."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -686,7 +682,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -707,7 +703,6 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
           "values": {
             "0": {
               "name": "raw"
@@ -750,7 +745,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -759,8 +754,7 @@
           "bits": [
             {
               "name": "zombie",
-              "width": 1,
-              "note": "Any value other than zero leaves the champion standing in a zombie state rather than dead, with no death animation."
+              "width": 1
             },
             {
               "name": "unused",
@@ -768,8 +762,7 @@
             }
           ]
         }
-      ],
-      "note": "A client ignores it where the champion is already dead. Where killer is zero, it stops the champion's cast and attack and puts nothing down."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -879,7 +872,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -899,7 +892,6 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -942,7 +934,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -960,8 +952,7 @@
             }
           ]
         }
-      ],
-      "note": "A client ignores it where the champion is already dead. Where killer is zero, it stops the champion's cast and attack and puts nothing down."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -974,7 +965,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -994,7 +985,6 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -1037,7 +1027,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1055,8 +1045,7 @@
             }
           ]
         }
-      ],
-      "note": "A client ignores it where the champion is already dead. Where killer is zero, it stops the champion's cast and attack and puts nothing down."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -1166,7 +1155,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1228,7 +1217,195 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "zombie",
+              "width": 1,
+              "note": "Set to leave the champion standing in a zombie state rather than dead: no death animation and no death screen."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.144",
+      "until": "1.0.0.147",
+      "channel": "events",
+      "command": 94,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with the death."
+        },
+        {
+          "name": "damageType",
+          "type": "u8",
+          "values": {
+            "0": {
+              "name": "physical"
+            },
+            "1": {
+              "name": "magic"
+            },
+            "2": {
+              "name": "true"
+            }
+          }
+        },
+        {
+          "name": "damageSource",
+          "type": "u8",
+          "values": {
+            "0": {
+              "name": "raw"
+            },
+            "1": {
+              "name": "internalRaw"
+            },
+            "2": {
+              "name": "periodic"
+            },
+            "3": {
+              "name": "proc"
+            },
+            "4": {
+              "name": "reactive"
+            },
+            "5": {
+              "name": "onDeath"
+            },
+            "6": {
+              "name": "spell"
+            },
+            "7": {
+              "name": "attack"
+            },
+            "8": {
+              "name": "default"
+            },
+            "9": {
+              "name": "areaSpell"
+            },
+            "10": {
+              "name": "persistentSpell"
+            },
+            "11": {
+              "name": "pet"
+            }
+          }
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the champion stays down, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "zombie",
+              "width": 1,
+              "note": "Set to leave the champion standing in a zombie state rather than dead: no death animation and no death screen."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.147",
+      "until": "1.0.0.148",
+      "channel": "events",
+      "command": 94,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with the death."
+        },
+        {
+          "name": "damageType",
+          "type": "u8",
+          "values": {
+            "0": {
+              "name": "physical"
+            },
+            "1": {
+              "name": "magic"
+            },
+            "2": {
+              "name": "true"
+            }
+          }
+        },
+        {
+          "name": "damageSource",
+          "type": "u8",
+          "values": {
+            "0": {
+              "name": "raw"
+            },
+            "1": {
+              "name": "internalRaw"
+            },
+            "2": {
+              "name": "periodic"
+            },
+            "3": {
+              "name": "proc"
+            },
+            "4": {
+              "name": "reactive"
+            },
+            "5": {
+              "name": "onDeath"
+            },
+            "6": {
+              "name": "spell"
+            },
+            "7": {
+              "name": "attack"
+            },
+            "8": {
+              "name": "default"
+            },
+            "9": {
+              "name": "areaSpell"
+            },
+            "10": {
+              "name": "persistentSpell"
+            },
+            "11": {
+              "name": "pet"
+            }
+          }
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1251,7 +1428,7 @@
       "note": "A client ignores it where the champion is already dead. Otherwise it stops the champion's cast and attack, and puts it down only where killer is nonzero."
     },
     {
-      "from": "1.0.0.144",
+      "from": "1.0.0.148",
       "until": "1.0.0.150",
       "channel": "events",
       "command": 94,
@@ -1261,7 +1438,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1323,7 +1500,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1342,8 +1519,7 @@
             }
           ]
         }
-      ],
-      "note": "A client ignores it where the champion is already dead. Otherwise it stops the champion's cast and attack, and puts it down only where killer is nonzero."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -1458,7 +1634,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1520,7 +1696,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1541,11 +1717,9 @@
         },
         {
           "name": "kind",
-          "type": "u8",
-          "note": "It has no effect in this message."
+          "type": "u8"
         }
-      ],
-      "note": "A client ignores it where the champion is already dead. Otherwise it stops the champion's cast and attack, and puts it down only where killer is nonzero."
+      ]
     },
     {
       "from": "1.0.0.154",
@@ -1558,7 +1732,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1620,7 +1794,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1641,8 +1815,7 @@
         },
         {
           "name": "kind",
-          "type": "u8",
-          "note": "It has no effect in this message."
+          "type": "u8"
         }
       ],
       "note": "A client ignores it where the champion is already dead. Otherwise it stops the champion's cast and attack, and puts it down only where killer is nonzero."
@@ -1658,7 +1831,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1723,7 +1896,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1744,15 +1917,13 @@
         },
         {
           "name": "kind",
-          "type": "u8",
-          "note": "It has no effect in this message."
+          "type": "u8"
         }
-      ],
-      "note": "A client ignores it where the champion is already dead. Otherwise it stops the champion's cast and attack, and puts it down only where killer is nonzero."
+      ]
     },
     {
       "from": "3.03.0.198",
-      "until": "4.11.0.386",
+      "until": "3.14.0.700",
       "channel": "events",
       "command": 93,
       "direction": "serverToClient",
@@ -1856,7 +2027,424 @@
       "note": "A client ignores it where the champion is already dead. Otherwise it stops the champion's cast and attack, and puts it down only where killer is nonzero."
     },
     {
+      "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 93,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with the death."
+        },
+        {
+          "name": "damageType",
+          "type": "u32",
+          "note": "The kind of the killing blow.",
+          "values": {
+            "0": {
+              "name": "physical"
+            },
+            "1": {
+              "name": "magic"
+            },
+            "2": {
+              "name": "true"
+            },
+            "3": {
+              "name": "mixed"
+            }
+          }
+        },
+        {
+          "name": "damageSource",
+          "type": "u32",
+          "note": "Where the killing blow came from.",
+          "values": {
+            "0": {
+              "name": "raw"
+            },
+            "1": {
+              "name": "internalRaw"
+            },
+            "2": {
+              "name": "periodic"
+            },
+            "3": {
+              "name": "proc"
+            },
+            "4": {
+              "name": "reactive"
+            },
+            "5": {
+              "name": "onDeath"
+            },
+            "6": {
+              "name": "spell"
+            },
+            "7": {
+              "name": "attack"
+            },
+            "8": {
+              "name": "default"
+            },
+            "9": {
+              "name": "areaSpell"
+            },
+            "10": {
+              "name": "persistentSpell"
+            },
+            "11": {
+              "name": "pet"
+            }
+          }
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the champion stays down, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "zombie",
+              "width": 1,
+              "note": "Set to leave the champion standing in a zombie state rather than dead: no death animation and no death screen."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "It has no effect in this message."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.5.0.260",
+      "channel": "events",
+      "command": 93,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+        },
+        {
+          "name": "damageType",
+          "type": "u32",
+          "note": "The kind of the killing blow. A client shows nothing for it.",
+          "values": {
+            "0": {
+              "name": "physical"
+            },
+            "1": {
+              "name": "magic"
+            },
+            "2": {
+              "name": "true"
+            },
+            "3": {
+              "name": "mixed"
+            }
+          }
+        },
+        {
+          "name": "damageSource",
+          "type": "u32",
+          "note": "Where the killing blow came from. A client shows nothing for it.",
+          "values": {
+            "0": {
+              "name": "raw"
+            },
+            "1": {
+              "name": "internalRaw"
+            },
+            "2": {
+              "name": "periodic"
+            },
+            "3": {
+              "name": "proc"
+            },
+            "4": {
+              "name": "reactive"
+            },
+            "5": {
+              "name": "onDeath"
+            },
+            "6": {
+              "name": "spell"
+            },
+            "7": {
+              "name": "attack"
+            },
+            "8": {
+              "name": "default"
+            },
+            "9": {
+              "name": "areaSpell"
+            },
+            "10": {
+              "name": "persistentSpell"
+            },
+            "11": {
+              "name": "pet"
+            }
+          }
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "zombie",
+              "width": 1,
+              "note": "Set to leave the champion standing in a zombie state rather than dead: no death animation and no death screen."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "It has no effect in this message."
+        }
+      ],
+      "note": "A client ignores it where the champion is already dead. Otherwise it stops the champion's cast and attack, and puts it down only where killer is nonzero."
+    },
+    {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 93,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with the death."
+        },
+        {
+          "name": "damageType",
+          "type": "u32",
+          "note": "The kind of the killing blow.",
+          "values": {
+            "0": {
+              "name": "physical"
+            },
+            "1": {
+              "name": "magic"
+            },
+            "2": {
+              "name": "true"
+            },
+            "3": {
+              "name": "mixed"
+            }
+          }
+        },
+        {
+          "name": "damageSource",
+          "type": "u32",
+          "note": "Where the killing blow came from.",
+          "values": {
+            "0": {
+              "name": "raw"
+            },
+            "1": {
+              "name": "internalRaw"
+            },
+            "2": {
+              "name": "periodic"
+            },
+            "3": {
+              "name": "proc"
+            },
+            "4": {
+              "name": "reactive"
+            },
+            "5": {
+              "name": "onDeath"
+            },
+            "6": {
+              "name": "spell"
+            },
+            "7": {
+              "name": "attack"
+            },
+            "8": {
+              "name": "default"
+            },
+            "9": {
+              "name": "areaSpell"
+            },
+            "10": {
+              "name": "persistentSpell"
+            },
+            "11": {
+              "name": "pet"
+            }
+          }
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the champion stays down, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "zombie",
+              "width": 1,
+              "note": "Set to leave the champion standing in a zombie state rather than dead: no death animation and no death screen."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "It has no effect in this message."
+        }
+      ]
+    },
+    {
       "from": "4.11.0.386",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 94,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with the death."
+        },
+        {
+          "name": "damageType",
+          "type": "u32",
+          "note": "The kind of the killing blow.",
+          "values": {
+            "0": {
+              "name": "physical"
+            },
+            "1": {
+              "name": "magic"
+            },
+            "2": {
+              "name": "true"
+            },
+            "3": {
+              "name": "mixed"
+            }
+          }
+        },
+        {
+          "name": "damageSource",
+          "type": "u32",
+          "note": "Where the killing blow came from.",
+          "values": {
+            "0": {
+              "name": "raw"
+            },
+            "1": {
+              "name": "internalRaw"
+            },
+            "2": {
+              "name": "periodic"
+            },
+            "3": {
+              "name": "proc"
+            },
+            "4": {
+              "name": "reactive"
+            },
+            "5": {
+              "name": "onDeath"
+            },
+            "6": {
+              "name": "spell"
+            },
+            "7": {
+              "name": "attack"
+            },
+            "8": {
+              "name": "default"
+            },
+            "9": {
+              "name": "areaSpell"
+            },
+            "10": {
+              "name": "persistentSpell"
+            },
+            "11": {
+              "name": "pet"
+            }
+          }
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the champion stays down, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "zombie",
+              "width": 1,
+              "note": "Set to leave the champion standing in a zombie state rather than dead: no death animation and no death screen."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "It has no effect in this message."
+        }
+      ]
+    },
+    {
+      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "events",
       "command": 94,

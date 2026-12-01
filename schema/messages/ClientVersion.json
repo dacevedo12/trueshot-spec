@@ -397,21 +397,19 @@
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the client reporting."
+          "type": "u32"
         },
         {
           "name": "text",
           "type": "string",
           "encoding": "ascii",
-          "size": 256,
-          "note": "The build, as text. The text ends at a zero byte."
+          "size": 256
         }
       ]
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
+      "until": "1.0.0.133",
       "channel": "requests",
       "command": 198,
       "direction": "clientToServer",
@@ -433,6 +431,33 @@
           "encoding": "ascii",
           "size": 256,
           "note": "The build, as text. The text ends at a zero byte."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.135",
+      "channel": "requests",
+      "command": 198,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "clock",
+          "type": "f32",
+          "note": "The client's own clock as it sends this, in seconds."
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the client reporting."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "ascii",
+          "size": 256,
+          "note": "The text ends at a zero byte."
         }
       ]
     },
@@ -459,7 +484,7 @@
           "type": "string",
           "encoding": "ascii",
           "size": 256,
-          "note": "The build, as text. The text ends at a zero byte."
+          "note": "The text ends at a zero byte."
         }
       ]
     },
@@ -486,7 +511,7 @@
           "type": "string",
           "encoding": "ascii",
           "size": 256,
-          "note": "The build, as text. The text ends at a zero byte."
+          "note": "The text ends at a zero byte."
         }
       ]
     },
@@ -513,7 +538,7 @@
           "type": "string",
           "encoding": "ascii",
           "size": 256,
-          "note": "The build, as text. The text ends at a zero byte."
+          "note": "The text ends at a zero byte."
         }
       ]
     },
@@ -540,7 +565,7 @@
           "type": "string",
           "encoding": "ascii",
           "size": 256,
-          "note": "The build, as text. The text ends at a zero byte."
+          "note": "The text ends at a zero byte."
         }
       ]
     },
@@ -595,7 +620,7 @@
           "type": "string",
           "encoding": "ascii",
           "size": 256,
-          "note": "The build, as text. The text ends at a zero byte."
+          "note": "The text ends at a zero byte."
         }
       ]
     },
@@ -622,7 +647,7 @@
           "type": "string",
           "encoding": "ascii",
           "size": 256,
-          "note": "The build, as text. The text ends at a zero byte."
+          "note": "The text ends at a zero byte."
         }
       ]
     },
@@ -644,7 +669,7 @@
           "type": "string",
           "encoding": "ascii",
           "size": 256,
-          "note": "The build, as text. The text ends at a zero byte."
+          "note": "The text ends at a zero byte."
         }
       ]
     },

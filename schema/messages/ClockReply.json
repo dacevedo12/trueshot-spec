@@ -287,37 +287,6 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.128",
-      "channel": "clock",
-      "command": 8,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "value",
-          "type": "u32",
-          "note": "The client id the sender holds."
-        },
-        {
-          "name": "serverSaid",
-          "type": "f32",
-          "note": "What the server last said the clock stood at, in seconds."
-        },
-        {
-          "name": "clientSaid",
-          "type": "f32",
-          "note": "What the client's own clock reads, in seconds, just after it set itself from that statement."
-        },
-        {
-          "name": "check",
-          "type": "bytes",
-          "size": 32,
-          "note": "The same thirty two bytes from every client of the build; they carry nothing a server needs."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.128",
       "until": "1.0.0.132",
       "channel": "clock",
       "command": 8,
@@ -326,24 +295,20 @@
       "fields": [
         {
           "name": "value",
-          "type": "u32",
-          "note": "The client id the sender holds."
+          "type": "u32"
         },
         {
           "name": "serverSaid",
-          "type": "f32",
-          "note": "What the server last said the clock stood at, in seconds."
+          "type": "f32"
         },
         {
           "name": "clientSaid",
-          "type": "f32",
-          "note": "What the client's own clock reads, in seconds, just after it set itself from that statement."
+          "type": "f32"
         },
         {
           "name": "check",
           "type": "bytes",
-          "size": 32,
-          "note": "Thirty-two bytes every client of this build sends alike; a server ignores them."
+          "size": 32
         }
       ]
     },
@@ -380,7 +345,37 @@
     },
     {
       "from": "1.0.0.133",
-      "until": "1.0.0.150",
+      "until": "1.0.0.140",
+      "channel": "clock",
+      "command": 8,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "value",
+          "type": "u32",
+          "note": "The client id the sender holds, as it sends in clientId in Camera and CameraLock."
+        },
+        {
+          "name": "serverSaid",
+          "type": "f32",
+          "note": "What the server last said the clock stood at, in seconds."
+        },
+        {
+          "name": "clientSaid",
+          "type": "f32",
+          "note": "What the client's own clock reads, in seconds, just after it set itself from that statement: elapsed plus its smoothed estimate of the delay."
+        },
+        {
+          "name": "check",
+          "type": "bytes",
+          "size": 32
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
+      "until": "1.0.0.141",
       "channel": "clock",
       "command": 8,
       "direction": "clientToServer",
@@ -410,8 +405,38 @@
       ]
     },
     {
+      "from": "1.0.0.141",
+      "until": "1.0.0.150",
+      "channel": "clock",
+      "command": 8,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "value",
+          "type": "u32",
+          "note": "The client id the sender holds, as it sends in clientId in Camera and CameraLock."
+        },
+        {
+          "name": "serverSaid",
+          "type": "f32",
+          "note": "What the server last said the clock stood at, in seconds."
+        },
+        {
+          "name": "clientSaid",
+          "type": "f32",
+          "note": "What the client's own clock reads, in seconds, just after it set itself from that statement: elapsed plus its smoothed estimate of the delay."
+        },
+        {
+          "name": "check",
+          "type": "bytes",
+          "size": 32
+        }
+      ]
+    },
+    {
       "from": "1.0.0.150",
-      "until": "3.12.0.251",
+      "until": "3.11.0.306",
       "channel": "clock",
       "command": 8,
       "direction": "clientToServer",
@@ -437,6 +462,36 @@
           "type": "bytes",
           "size": 32,
           "note": "Thirty-two bytes every client of this build sends alike; a server ignores them."
+        }
+      ]
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.12.0.251",
+      "channel": "clock",
+      "command": 8,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "value",
+          "type": "u32",
+          "note": "The client id the sender holds, as it sends in clientId in Camera and CameraLock."
+        },
+        {
+          "name": "serverSaid",
+          "type": "f32",
+          "note": "What the server last said the clock stood at, in seconds."
+        },
+        {
+          "name": "clientSaid",
+          "type": "f32",
+          "note": "What the client's own clock reads, in seconds, just after it set itself from that statement: elapsed plus its smoothed estimate of the delay."
+        },
+        {
+          "name": "check",
+          "type": "bytes",
+          "size": 32
         }
       ]
     },
@@ -475,14 +530,13 @@
         },
         {
           "name": "clientSaid",
-          "type": "f32",
-          "note": "What the client's own clock reads, in seconds, just after it set itself from that statement."
+          "type": "f32"
         }
       ]
     },
     {
       "from": "4.4.0.1858",
-      "until": "4.20.0.315",
+      "until": "4.18.0.271",
       "channel": "clock",
       "command": 8,
       "direction": "clientToServer",
@@ -497,6 +551,25 @@
           "name": "clientSaid",
           "type": "f32",
           "note": "What the client's own clock stood at once that statement set it, in seconds: serverSaid plus the client's allowance for lateness."
+        }
+      ]
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "clock",
+      "command": 8,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "serverSaid",
+          "type": "f32",
+          "note": "What the server last said the clock stood at, in seconds."
+        },
+        {
+          "name": "clientSaid",
+          "type": "f32"
         }
       ]
     },

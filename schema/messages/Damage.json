@@ -77,7 +77,7 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount; any value above 5 shows as 4.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
                   "name": "invulnerable"
@@ -229,11 +229,10 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt: 0 the word for an invulnerable unit, 1 nothing, 2 the word for a dodge, 3 the amount as a critical strike, 5 the word for a miss, and 4 the amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
-                  "name": "invulnerable",
-                  "note": "The word for invulnerable, no number."
+                  "name": "invulnerable"
                 },
                 "1": {
                   "name": "silent",
@@ -280,15 +279,14 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it. A client shows nothing, notices included, unless it holds target and target can be attacked; it does not need to hold source, and a champion source has the amount added to its damage dealt where result is 3, 4 or above 5."
+          "note": "The unit dealing it."
         },
         {
           "name": "amount",
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "A client shows the figure, but the health it shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -383,11 +381,10 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
-                  "name": "invulnerable",
-                  "note": "The word for invulnerable, no number."
+                  "name": "invulnerable"
                 },
                 "1": {
                   "name": "silent",
@@ -441,8 +438,7 @@
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "A client shows the figure; the health it shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -460,11 +456,10 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
-                  "name": "invulnerable",
-                  "note": "The word for invulnerable, no number."
+                  "name": "invulnerable"
                 },
                 "1": {
                   "name": "silent",
@@ -518,8 +513,7 @@
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "A client shows the figure; the health it shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -537,11 +531,10 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
-                  "name": "invulnerable",
-                  "note": "The word for invulnerable, no number."
+                  "name": "invulnerable"
                 },
                 "1": {
                   "name": "silent",
@@ -595,8 +588,7 @@
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "A client shows the figure; the health it shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -614,11 +606,10 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
-                  "name": "invulnerable",
-                  "note": "The word for invulnerable, no number."
+                  "name": "invulnerable"
                 },
                 "1": {
                   "name": "silent",
@@ -672,8 +663,7 @@
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "A client shows the figure; the health it shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -754,83 +744,6 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.128",
-      "channel": "events",
-      "command": 104,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "result",
-              "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
-              "values": {
-                "0": {
-                  "name": "invulnerable",
-                  "note": "The word for invulnerable, no number."
-                },
-                "1": {
-                  "name": "silent",
-                  "note": "Nothing shown."
-                },
-                "2": {
-                  "name": "dodge",
-                  "note": "The word for a dodge."
-                },
-                "3": {
-                  "name": "critical",
-                  "note": "The number, as a critical."
-                },
-                "4": {
-                  "name": "normal",
-                  "note": "The number."
-                },
-                "5": {
-                  "name": "miss",
-                  "note": "The word for a miss."
-                },
-                "6": {
-                  "name": "normal6",
-                  "note": "As 4."
-                },
-                "7": {
-                  "name": "normal7",
-                  "note": "As 4."
-                }
-              }
-            },
-            {
-              "name": "unused",
-              "width": 1,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "target",
-          "type": "u32",
-          "note": "The unit hurt."
-        },
-        {
-          "name": "source",
-          "type": "u32",
-          "note": "The unit dealing it. A client shows the figure without holding it."
-        },
-        {
-          "name": "amount",
-          "type": "f32",
-          "note": "How much."
-        }
-      ],
-      "note": "A client shows the figure; the health it shows for the unit is what replication carries, and this message leaves it as it was."
-    },
-    {
-      "from": "1.0.0.128",
       "until": "1.0.0.132",
       "channel": "events",
       "command": 104,
@@ -845,7 +758,7 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
                   "name": "invulnerable",
@@ -903,8 +816,7 @@
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "A client shows the figure; the health it shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -999,7 +911,7 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
                   "name": "invulnerable",
@@ -1050,15 +962,14 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it. A client shows the figure without holding it; the figure drifts from source toward target, and a champion source it holds has the amount added to its damage dealt."
+          "note": "The unit dealing it."
         },
         {
           "name": "amount",
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "The health a client shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -1076,7 +987,7 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
                   "name": "invulnerable",
@@ -1127,7 +1038,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it. A client shows the figure without holding it; the figure drifts from source toward target, and a champion source it holds has the amount added to its damage dealt."
+          "note": "The unit dealing it."
         },
         {
           "name": "amount",
@@ -1142,7 +1053,7 @@
             {
               "name": "kind",
               "width": 4,
-              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white. A client reads the low 4 bits only, so 16 shows as 0 and 17 as 1; low bits from 3 to 15 show as 0 does."
+              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white."
             },
             {
               "name": "unused",
@@ -1151,8 +1062,7 @@
             }
           ]
         }
-      ],
-      "note": "The health a client shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -1264,101 +1174,7 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
-              "values": {
-                "0": {
-                  "name": "invulnerable",
-                  "note": "The word for invulnerable, no number."
-                },
-                "1": {
-                  "name": "silent",
-                  "note": "Nothing shown."
-                },
-                "2": {
-                  "name": "dodge",
-                  "note": "The word for a dodge."
-                },
-                "3": {
-                  "name": "critical",
-                  "note": "The number, as a critical."
-                },
-                "4": {
-                  "name": "normal",
-                  "note": "The number."
-                },
-                "5": {
-                  "name": "miss",
-                  "note": "The word for a miss."
-                },
-                "6": {
-                  "name": "normal6",
-                  "note": "As 4."
-                },
-                "7": {
-                  "name": "normal7",
-                  "note": "As 4."
-                }
-              }
-            },
-            {
-              "name": "unused",
-              "width": 1,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "target",
-          "type": "u32",
-          "note": "The unit hurt."
-        },
-        {
-          "name": "source",
-          "type": "u32",
-          "note": "The unit dealing it."
-        },
-        {
-          "name": "amount",
-          "type": "f32",
-          "note": "How much."
-        },
-        {
-          "name": "damageKind",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "kind",
-              "width": 4,
-              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white. A client reads the low 4 bits only, so 16 shows as 0 and 17 as 1; low bits from 3 to 15 show as 0 does."
-            },
-            {
-              "name": "unused",
-              "width": 4,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The health a client shows for the unit is what replication carries, and this message leaves it as it was."
-    },
-    {
-      "from": "1.0.0.144",
-      "until": "1.0.0.147",
-      "channel": "events",
-      "command": 101,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "result",
-              "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
                   "name": "invulnerable",
@@ -1433,8 +1249,100 @@
             }
           ]
         }
-      ],
-      "note": "The health a client shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
+    },
+    {
+      "from": "1.0.0.144",
+      "until": "1.0.0.147",
+      "channel": "events",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "result",
+              "width": 7,
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
+              "values": {
+                "0": {
+                  "name": "invulnerable",
+                  "note": "The word for invulnerable, no number."
+                },
+                "1": {
+                  "name": "silent",
+                  "note": "Nothing shown."
+                },
+                "2": {
+                  "name": "dodge",
+                  "note": "The word for a dodge."
+                },
+                "3": {
+                  "name": "critical",
+                  "note": "The number, as a critical."
+                },
+                "4": {
+                  "name": "normal",
+                  "note": "The number."
+                },
+                "5": {
+                  "name": "miss",
+                  "note": "The word for a miss."
+                },
+                "6": {
+                  "name": "normal6",
+                  "note": "As 4."
+                },
+                "7": {
+                  "name": "normal7",
+                  "note": "As 4."
+                }
+              }
+            },
+            {
+              "name": "unused",
+              "width": 1,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit hurt."
+        },
+        {
+          "name": "source",
+          "type": "u32",
+          "note": "The unit dealing it."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much."
+        },
+        {
+          "name": "damageKind",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "kind",
+              "width": 4,
+              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white."
+            },
+            {
+              "name": "unused",
+              "width": 4,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
     },
     {
       "from": "1.0.0.147",
@@ -1452,7 +1360,7 @@
             {
               "name": "result",
               "width": 3,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
                   "name": "invulnerable",
@@ -1535,8 +1443,7 @@
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "The health a client shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -1642,7 +1549,7 @@
     },
     {
       "from": "3.01.0.1",
-      "until": "3.10.0.237",
+      "until": "3.7.0.328",
       "channel": "events",
       "command": 100,
       "direction": "serverToClient",
@@ -1741,6 +1648,107 @@
         }
       ],
       "note": "A client shows the figure; the health it shows for the unit is what replication carries, and this message leaves it as it was."
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 100,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "result",
+              "width": 3,
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
+              "values": {
+                "0": {
+                  "name": "invulnerable",
+                  "note": "The word for invulnerable, no number."
+                },
+                "1": {
+                  "name": "silent",
+                  "note": "Nothing shown."
+                },
+                "2": {
+                  "name": "dodge",
+                  "note": "The word for a dodge."
+                },
+                "3": {
+                  "name": "critical",
+                  "note": "The number, as a critical."
+                },
+                "4": {
+                  "name": "normal",
+                  "note": "The number."
+                },
+                "5": {
+                  "name": "miss",
+                  "note": "The word for a miss."
+                },
+                "6": {
+                  "name": "normal6",
+                  "note": "As 4."
+                },
+                "7": {
+                  "name": "normal7",
+                  "note": "As 4."
+                }
+              }
+            },
+            {
+              "name": "unused1",
+              "width": 1,
+              "note": "Unused; a server writes zero."
+            },
+            {
+              "name": "kind",
+              "width": 2,
+              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white.",
+              "values": {
+                "0": {
+                  "name": "physical"
+                },
+                "1": {
+                  "name": "magic"
+                },
+                "2": {
+                  "name": "true"
+                },
+                "3": {
+                  "name": "mixed",
+                  "note": "Shown as physical."
+                }
+              }
+            },
+            {
+              "name": "unused",
+              "width": 2,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit hurt."
+        },
+        {
+          "name": "source",
+          "type": "u32",
+          "note": "The unit dealing it."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much."
+        }
+      ]
     },
     {
       "from": "3.10.0.237",
@@ -1860,7 +1868,7 @@
             {
               "name": "result",
               "width": 3,
-              "note": "How the damage landed, and so what a client shows over the unit hurt. 4 shows the amount, 3 shows it as a critical strike, and 2 shows the word for a dodge in place of an amount.",
+              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
                   "name": "invulnerable",
@@ -1936,15 +1944,14 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it. A client shows nothing, notices included, unless it holds both target and source; the figure drifts from source toward target, and a champion source has the amount added to its damage dealt."
+          "note": "The unit dealing it."
         },
         {
           "name": "amount",
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "A client shows the figure. The health it shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "3.13.0.399",
@@ -2108,7 +2115,6 @@
             {
               "name": "kind",
               "width": 2,
-              "note": "What sort of damage it is, which picks the style a client shows the figure in: 0, 1 and 2 each have their own.",
               "values": {
                 "0": {
                   "name": "physical"
@@ -2140,15 +2146,14 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it. A client shows nothing, notices included, unless it holds both target and source; the figure drifts from source toward target, and a champion source has the amount added to its damage dealt."
+          "note": "The unit dealing it."
         },
         {
           "name": "amount",
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "A client shows the figure; the health it shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -2351,8 +2356,7 @@
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "A client shows the figure; the health it shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -2453,8 +2457,7 @@
           "type": "f32",
           "note": "How much."
         }
-      ],
-      "note": "A client shows the figure; the health it shows for the unit is what replication carries, and this message leaves it as it was."
+      ]
     },
     {
       "from": "4.17.0.233",
@@ -2636,8 +2639,7 @@
         },
         {
           "name": "source",
-          "type": "u32",
-          "note": "The unit that hurt it."
+          "type": "u32"
         }
       ]
     },

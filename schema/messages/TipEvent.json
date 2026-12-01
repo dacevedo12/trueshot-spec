@@ -246,7 +246,7 @@
     },
     {
       "from": "1.0.0.126",
-      "until": "1.0.0.132",
+      "until": "1.0.0.127",
       "channel": "requests",
       "command": 112,
       "direction": "clientToServer",
@@ -276,8 +276,38 @@
       "note": "Where what is 0, the header names the champion the TipShown named; where it is 1, the sender's champion."
     },
     {
+      "from": "1.0.0.127",
+      "until": "1.0.0.132",
+      "channel": "requests",
+      "command": 112,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "what",
+          "type": "u8",
+          "note": "What happened to the tip.",
+          "values": {
+            "0": {
+              "name": "clicked",
+              "note": "The player clicked the tip: once per tip, and only while no tip's dialogue is open."
+            },
+            "1": {
+              "name": "closed",
+              "note": "The player closed the tip's dialogue."
+            }
+          }
+        },
+        {
+          "name": "tip",
+          "type": "u32",
+          "note": "Which tip, as TipShown named it."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.132",
-      "until": "1.0.0.138",
+      "until": "1.0.0.133",
       "channel": "requests",
       "command": 113,
       "direction": "clientToServer",
@@ -307,6 +337,36 @@
       "note": "For what 1 the header names the sender's champion; for 0, the unit the TipShown was addressed to."
     },
     {
+      "from": "1.0.0.133",
+      "until": "1.0.0.138",
+      "channel": "requests",
+      "command": 113,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "what",
+          "type": "u8",
+          "note": "What happened to the tip.",
+          "values": {
+            "0": {
+              "name": "clicked",
+              "note": "The player clicked the tip: once per tip, and only while no tip's dialogue is open."
+            },
+            "1": {
+              "name": "closed",
+              "note": "The player closed the tip's dialogue."
+            }
+          }
+        },
+        {
+          "name": "tip",
+          "type": "u32",
+          "note": "Which tip, as TipShown named it."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.138",
       "until": "1.0.0.140",
       "channel": "requests",
@@ -334,8 +394,7 @@
           "type": "u32",
           "note": "Which tip, as TipShown named it."
         }
-      ],
-      "note": "For what 1 the header names the sender's champion; for 0, the unit the TipShown was addressed to."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -553,6 +612,37 @@
     },
     {
       "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "requests",
+      "command": 108,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "what",
+          "type": "u8",
+          "note": "What happened to the tip.",
+          "values": {
+            "0": {
+              "name": "clicked",
+              "note": "The player clicked the tip: once per tip, and only while no tip's dialogue is open."
+            },
+            "1": {
+              "name": "closed",
+              "note": "The player closed the tip's dialogue."
+            }
+          }
+        },
+        {
+          "name": "tip",
+          "type": "u32",
+          "note": "Which tip, as TipShown named it."
+        }
+      ],
+      "note": "For what 1 the header names the sender's champion."
+    },
+    {
+      "from": "4.4.0.1858",
       "until": "4.5.0.260",
       "channel": "requests",
       "command": 108,
@@ -675,6 +765,26 @@
     },
     {
       "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "requests",
+      "command": 109,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "what",
+          "type": "u8",
+          "note": "What happened to the tip."
+        },
+        {
+          "name": "tip",
+          "type": "u32"
+        }
+      ],
+      "note": "The header names the sender's champion."
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "requests",
       "command": 109,

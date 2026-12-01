@@ -65,11 +65,9 @@
           "name": "runes",
           "type": "array",
           "count": 30,
-          "note": "The runes set before the match.",
           "items": {
             "name": "rune",
-            "type": "u32",
-            "note": "One rune."
+            "type": "u32"
           }
         },
         {
@@ -87,7 +85,6 @@
           "name": "choices",
           "type": "array",
           "count": 80,
-          "note": "The choices made alongside them, 400 bytes that a client keeps as one block.",
           "items": {
             "name": "choice",
             "type": "struct",
@@ -350,7 +347,6 @@
       "command": 89,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client sets the champion's two summoner slots from summoners, a zero leaving its slot as it was, and keeps the runes, the choices and level.",
       "fields": [
         {
           "name": "runes",
@@ -690,7 +686,6 @@
       "command": 95,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client keeps the runes, the choices and level, and puts each nonzero summoner spell in the champion's summoner slots.",
       "fields": [
         {
           "name": "runes",
@@ -699,8 +694,7 @@
           "note": "The runes set before the match, thirty places.",
           "items": {
             "name": "rune",
-            "type": "u32",
-            "note": "One rune."
+            "type": "u32"
           }
         },
         {
@@ -738,7 +732,6 @@
       "command": 96,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client keeps the runes, the choices and level, and puts each nonzero summoner spell in the champion's summoner slots.",
       "fields": [
         {
           "name": "runes",
@@ -747,8 +740,7 @@
           "note": "The runes set before the match, thirty places.",
           "items": {
             "name": "rune",
-            "type": "u32",
-            "note": "One rune."
+            "type": "u32"
           }
         },
         {
@@ -786,7 +778,6 @@
       "command": 97,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client keeps the runes, the choices and level, and puts each nonzero summoner spell in the champion's summoner slots.",
       "fields": [
         {
           "name": "runes",
@@ -795,8 +786,7 @@
           "note": "The runes set before the match, thirty places.",
           "items": {
             "name": "rune",
-            "type": "u32",
-            "note": "One rune."
+            "type": "u32"
           }
         },
         {
@@ -834,7 +824,6 @@
       "command": 98,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client keeps the runes, the choices and level, and puts each nonzero summoner spell in the champion's summoner slots.",
       "fields": [
         {
           "name": "runes",
@@ -843,8 +832,7 @@
           "note": "The runes set before the match, thirty places.",
           "items": {
             "name": "rune",
-            "type": "u32",
-            "note": "One rune."
+            "type": "u32"
           }
         },
         {
@@ -931,7 +919,6 @@
       "command": 43,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Of it, a client applies only the two summoner slots, which nothing else sets.",
       "fields": [
         {
           "name": "runes",
@@ -980,7 +967,6 @@
       "command": 44,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Of it, a client applies only the two summoner slots, which nothing else sets.",
       "fields": [
         {
           "name": "runes",
@@ -1078,7 +1064,6 @@
       "command": 44,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes it whenever it arrives, for a champion it holds; of it, a client applies only the two summoner slots.",
       "fields": [
         {
           "name": "runes",
@@ -1176,17 +1161,14 @@
       "command": 44,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes it whenever it arrives, for a champion it holds.",
       "fields": [
         {
           "name": "runes",
           "type": "array",
           "count": 30,
-          "note": "The runes set before the match, thirty places.",
           "items": {
             "name": "rune",
-            "type": "u32",
-            "note": "One rune."
+            "type": "u32"
           }
         },
         {
@@ -1204,7 +1186,6 @@
           "name": "choices",
           "type": "array",
           "count": 80,
-          "note": "The choices made alongside them.",
           "items": {
             "name": "choice",
             "type": "struct",
@@ -1476,7 +1457,7 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A server sends one for every champion at spawning, between SpawnStart and SpawnEnd. Whether it also says what the champion's wards look like is not recorded.",
+      "note": "Whether it also says what the champion's wards look like is not recorded.",
       "fields": [
         {
           "name": "runes",
@@ -1584,7 +1565,7 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A server sends one for every champion at spawning, between SpawnStart and SpawnEnd. Whether it also says what the champion's wards look like is not recorded.",
+      "note": "Whether it also says what the champion's wards look like is not recorded.",
       "fields": [
         {
           "name": "runes",
@@ -1691,7 +1672,7 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A server sends one for every champion at spawning, between SpawnStart and SpawnEnd. Whether it also says what the champion's wards look like is not recorded.",
+      "note": "Whether it also says what the champion's wards look like is not recorded.",
       "fields": [
         {
           "name": "runes",
@@ -1799,7 +1780,6 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A server sends one for every champion at spawning, between SpawnStart and SpawnEnd.",
       "fields": [
         {
           "name": "runes",
@@ -1975,7 +1955,6 @@
           "name": "summoners",
           "type": "array",
           "count": 2,
-          "note": "The spells in the champion's summoner slots.",
           "items": {
             "name": "summoner",
             "type": "u32",

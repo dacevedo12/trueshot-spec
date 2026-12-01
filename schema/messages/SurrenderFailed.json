@@ -2,7 +2,6 @@
   "$schema": "../meta/message.json",
   "message": "SurrenderFailed",
   "system": "votes",
-  "note": "What a server sends when a surrender vote fails, to say how long until another can be called. The header carries zero.",
   "revisions": [
     {
       "from": "0.9.22.16",
@@ -14,8 +13,7 @@
       "fields": [
         {
           "name": "secondsLeft",
-          "type": "f32",
-          "note": "How long until a vote can be called again, in seconds."
+          "type": "f32"
         }
       ]
     }

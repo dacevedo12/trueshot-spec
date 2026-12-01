@@ -77,7 +77,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
       ]
     },
@@ -132,10 +132,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name against the map's turrets, ignoring case. With no match it does nothing; a matched turret takes the id, and one missing or dead is not rebuilt."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -216,13 +215,67 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name against the map's turrets, ignoring case. With no match it does nothing; a matched turret takes the id, and one missing or dead is not rebuilt."
+      ]
     },
     {
       "from": "1.0.0.74",
+      "until": "1.0.0.75",
+      "channel": "events",
+      "command": 8,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "turret",
+          "type": "u32",
+          "note": "The name the turret answers to, so later messages can name it."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to, in a field of its own."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+        }
+      ],
+      "note": "A client matches name against the map's turrets, ignoring case. With no match it does nothing; a matched turret takes the id and node, and one missing or dead is not rebuilt."
+    },
+    {
+      "from": "1.0.0.75",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 8,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "turret",
+          "type": "u32",
+          "note": "The name the turret answers to, so later messages can name it."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to, in a field of its own."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "Written out in full and padded with zero bytes to the width above."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 8,
@@ -272,10 +325,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name against the map's turrets, ignoring case. With no match it does nothing; a matched turret takes the id, and one missing or dead is not rebuilt."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -328,10 +380,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name against the map's turrets without regard to case. With no match it does nothing, and removes no object."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -356,10 +407,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name against the map's turrets without regard to case. With no match it does nothing, and removes no object."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -384,10 +434,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name against the map's turrets without regard to case. With no match it does nothing, and removes no object."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -412,10 +461,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name against the map's turrets without regard to case. With no match it does nothing, and removes no object."
+      ]
     },
     {
       "from": "1.0.0.125",
@@ -440,10 +488,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name against the map's turrets without regard to case. With no match it does nothing, and removes no object."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -496,10 +543,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name against the map's turrets."
+      ]
     },
     {
       "from": "1.0.0.129",
@@ -524,7 +570,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "state",
@@ -545,15 +591,13 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "Read, then overwritten; a client keeps nothing of it."
+          "type": "u32"
         }
-      ],
-      "note": "A client matches name against the map's turrets."
+      ]
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
+      "until": "1.0.0.133",
       "channel": "events",
       "command": 166,
       "direction": "serverToClient",
@@ -600,6 +644,54 @@
         }
       ],
       "note": "A client matches name exactly against the map's turrets; a matched turret missing or dead is rebuilt before it takes the id. With no match, the last of the map's turret buildings has its turret rebuilt under the id, and on a map with no turrets a client fails."
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.135",
+      "channel": "events",
+      "command": 166,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "turret",
+          "type": "u32",
+          "note": "The name the turret answers to, so later messages can name it."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to, in a field of its own."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "Written out in full and padded with zero bytes to the width above."
+        },
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "targetable",
+              "width": 1,
+              "note": "Set where the turret can be aimed at."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "targetableToTeam",
+          "type": "u32"
+        }
+      ]
     },
     {
       "from": "1.0.0.135",
@@ -624,7 +716,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "state",
@@ -645,11 +737,9 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "Read, then overwritten; a client keeps nothing of it."
+          "type": "u32"
         }
-      ],
-      "note": "A client matches name exactly against the map's turrets; a matched turret missing or dead is rebuilt before it takes the id. With no match, the last of the map's turret buildings has its turret rebuilt under the id, and on a map with no turrets a client fails."
+      ]
     },
     {
       "from": "1.0.0.136",
@@ -674,7 +764,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "state",
@@ -695,11 +785,9 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "Read, then overwritten; a client keeps nothing of it."
+          "type": "u32"
         }
-      ],
-      "note": "A client matches name exactly against the map's turrets; a matched turret missing or dead is rebuilt before it takes the id. With no match, the last of the map's turret buildings has its turret rebuilt under the id, and on a map with no turrets a client fails."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -724,7 +812,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "state",
@@ -745,11 +833,9 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "Read, then overwritten; a client keeps nothing of it."
+          "type": "u32"
         }
-      ],
-      "note": "A client matches name exactly against the map's turrets; a matched turret missing or dead is rebuilt before it takes the id. With no match, the last of the map's turret buildings has its turret rebuilt under the id, and on a map with no turrets a client fails."
+      ]
     },
     {
       "from": "1.0.0.139",
@@ -774,7 +860,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "state",
@@ -795,11 +881,9 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "Read, then overwritten; a client keeps nothing of it."
+          "type": "u32"
         }
-      ],
-      "note": "A client matches name exactly against the map's turrets; a matched turret missing or dead is rebuilt before it takes the id."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -874,7 +958,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "state",
@@ -895,8 +979,7 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "Read, then overwritten; a client keeps nothing of it."
+          "type": "u32"
         }
       ]
     },
@@ -923,10 +1006,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A matched turret missing or dead is rebuilt before it takes the id."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -951,10 +1033,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A matched turret missing or dead is rebuilt before it takes the id."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -1007,10 +1088,10 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
       ],
-      "note": "A matched turret missing or dead is rebuilt before it takes the id. It arrives on its own and also inside EnterSight."
+      "note": "It arrives on its own and also inside EnterSight."
     },
     {
       "from": "3.01.0.1",
@@ -1035,10 +1116,10 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
       ],
-      "note": "A matched turret missing or dead is rebuilt before it takes the id. It arrives on its own and also inside EnterSight."
+      "note": "It arrives on its own and also inside EnterSight."
     },
     {
       "from": "3.03.0.198",
@@ -1091,10 +1172,9 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name exactly against the map's turrets."
+      ]
     },
     {
       "from": "3.10.0.237",
@@ -1147,14 +1227,13 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         }
-      ],
-      "note": "A client matches name exactly against the map's turrets."
+      ]
     },
     {
       "from": "3.13.0.399",
-      "until": "4.1.0.171",
+      "until": "3.14.0.700",
       "channel": "events",
       "command": 157,
       "direction": "serverToClient",
@@ -1181,7 +1260,84 @@
       "note": "A client matches name exactly against the map's turrets. With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id. It arrives on its own and also inside EnterSight."
     },
     {
+      "from": "3.14.0.700",
+      "until": "4.1.0.171",
+      "channel": "events",
+      "command": 157,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "turret",
+          "type": "u32",
+          "note": "The name the turret answers to, so later messages can name it."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to, in a field of its own."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "Written out in full and padded with zero bytes to the width above."
+        }
+      ],
+      "note": "With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id. It arrives on its own and also inside EnterSight."
+    },
+    {
       "from": "4.1.0.171",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 156,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "turret",
+          "type": "u32",
+          "note": "The name the turret answers to, so later messages can name it."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to, in a field of its own."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "Written out in full and padded with zero bytes to the width above."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "targetable",
+              "width": 1,
+              "note": "It has no effect: a turret's targetability comes by replication."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "targetableBy",
+          "type": "u32"
+        }
+      ],
+      "note": "With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id. It arrives on its own and also inside EnterSight."
+    },
+    {
+      "from": "4.4.0.1858",
       "until": "4.5.0.260",
       "channel": "events",
       "command": 156,
@@ -1253,7 +1409,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "how",
@@ -1274,11 +1430,10 @@
         },
         {
           "name": "targetableBy",
-          "type": "u32",
-          "note": "A client does not read it."
+          "type": "u32"
         }
       ],
-      "note": "A client matches name exactly against the map's turrets. With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id."
+      "note": "With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id."
     },
     {
       "from": "4.11.0.386",
@@ -1303,7 +1458,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "how",
@@ -1324,11 +1479,10 @@
         },
         {
           "name": "targetableBy",
-          "type": "u32",
-          "note": "A client does not read it."
+          "type": "u32"
         }
       ],
-      "note": "A client matches name exactly against the map's turrets. With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id."
+      "note": "With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id."
     },
     {
       "from": "4.17.0.233",
@@ -1424,8 +1578,7 @@
           "name": "targetableBy",
           "type": "u32"
         }
-      ],
-      "note": "It arrives on its own and also inside EnterSight."
+      ]
     },
     {
       "from": "4.20.0.315",

@@ -53,8 +53,7 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6,
-              "note": "A client ignores these; a server sends zero."
+              "width": 6
             },
             {
               "name": "unlock",
@@ -62,13 +61,11 @@
             },
             {
               "name": "unusedHigh",
-              "width": 25,
-              "note": "A client ignores these; a server sends zero."
+              "width": 25
             }
           ]
         }
-      ],
-      "note": "No name is carried."
+      ]
     },
     {
       "from": "0.9.25.24",
@@ -119,8 +116,7 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6,
-              "note": "A client ignores these; a server sends zero."
+              "width": 6
             },
             {
               "name": "unlock",
@@ -129,8 +125,7 @@
             },
             {
               "name": "unusedHigh",
-              "width": 25,
-              "note": "A client ignores these; a server sends zero."
+              "width": 25
             }
           ],
           "note": "How it stops."
@@ -221,8 +216,7 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6,
-              "note": "A client ignores these; a server sends zero."
+              "width": 6
             },
             {
               "name": "unlock",
@@ -231,14 +225,12 @@
             },
             {
               "name": "unusedHigh",
-              "width": 25,
-              "note": "A client ignores these; a server sends zero."
+              "width": 25
             }
           ],
           "note": "How it stops."
         }
-      ],
-      "note": "No name is carried."
+      ]
     },
     {
       "from": "1.0.0.63",
@@ -255,8 +247,7 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6,
-              "note": "A client ignores these; a server sends zero."
+              "width": 6
             },
             {
               "name": "unlock",
@@ -265,18 +256,16 @@
             },
             {
               "name": "unusedHigh",
-              "width": 25,
-              "note": "A client ignores these; a server sends zero."
+              "width": 25
             }
           ],
           "note": "How it stops."
         }
-      ],
-      "note": "No name is carried."
+      ]
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "command": 95,
       "direction": "serverToClient",
@@ -309,6 +298,37 @@
       "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "events",
+      "command": 95,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 4,
+          "bits": [
+            {
+              "name": "unusedLow",
+              "width": 6
+            },
+            {
+              "name": "unlock",
+              "width": 1,
+              "note": "Set to release the unit's animation lock in every case. Clear releases it only where the unit's own state allows; the animation stops either way."
+            },
+            {
+              "name": "unusedHigh",
+              "width": 25
+            }
+          ],
+          "note": "How it stops."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.82",
       "until": "1.0.0.83",
       "channel": "events",
@@ -323,8 +343,7 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6,
-              "note": "A client ignores these; a server sends zero."
+              "width": 6
             },
             {
               "name": "unlock",
@@ -333,17 +352,55 @@
             },
             {
               "name": "unusedHigh",
-              "width": 25,
-              "note": "A client ignores these; a server sends zero."
+              "width": 25
             }
           ],
           "note": "How it stops."
         }
-      ],
-      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
+      ]
     },
     {
       "from": "1.0.0.83",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 99,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 4,
+          "bits": [
+            {
+              "name": "unusedLow",
+              "width": 6
+            },
+            {
+              "name": "unlock",
+              "width": 1,
+              "note": "Set to release the unit's animation lock in every case. Clear releases it only where the unit's own state allows; the animation stops either way."
+            },
+            {
+              "name": "unusedMid",
+              "width": 2
+            },
+            {
+              "name": "blend",
+              "width": 1,
+              "note": "What that state changes is not recorded."
+            },
+            {
+              "name": "unusedHigh",
+              "width": 22
+            }
+          ],
+          "note": "How it stops."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 99,
@@ -665,8 +722,7 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6,
-              "note": "A client ignores these; a server sends zero."
+              "width": 6
             },
             {
               "name": "unlock",
@@ -675,18 +731,16 @@
             },
             {
               "name": "unusedMid",
-              "width": 2,
-              "note": "A client ignores these; a server sends zero."
+              "width": 2
             },
             {
               "name": "blend",
               "width": 1,
-              "note": "Set to put the unit's animation into a second blend state, which a client applies only where one of its own settings is on. What that state changes is not recorded."
+              "note": "What that state changes is not recorded."
             },
             {
               "name": "unusedHigh",
-              "width": 22,
-              "note": "A client ignores these; a server sends zero."
+              "width": 22
             }
           ],
           "note": "How it stops."
@@ -814,7 +868,7 @@
     },
     {
       "from": "1.0.0.140",
-      "until": "1.0.0.144",
+      "until": "1.0.0.141",
       "channel": "events",
       "command": 43,
       "direction": "serverToClient",
@@ -858,6 +912,50 @@
       ]
     },
     {
+      "from": "1.0.0.141",
+      "until": "1.0.0.144",
+      "channel": "events",
+      "command": 43,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "fade",
+              "width": 1,
+              "note": "Set where the animation fades out."
+            },
+            {
+              "name": "ignoreLock",
+              "width": 1
+            },
+            {
+              "name": "stopAll",
+              "width": 1,
+              "note": "Set where every animation stops when the name below is empty."
+            },
+            {
+              "name": "unused",
+              "width": 5,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "How it stops."
+        },
+        {
+          "name": "animation",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated",
+          "note": "The animation's name, ended by a zero byte, or empty."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.144",
       "until": "1.0.0.150",
       "channel": "events",
@@ -877,8 +975,7 @@
             },
             {
               "name": "ignoreLock",
-              "width": 1,
-              "note": "Set where a lock on the animation is ignored."
+              "width": 1
             },
             {
               "name": "stopAll",
@@ -949,6 +1046,50 @@
     },
     {
       "from": "1.0.0.151",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 40,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "fade",
+              "width": 1,
+              "note": "Set where the animation fades out."
+            },
+            {
+              "name": "ignoreLock",
+              "width": 1
+            },
+            {
+              "name": "stopAll",
+              "width": 1,
+              "note": "Set where every animation stops when the name below is empty."
+            },
+            {
+              "name": "unused",
+              "width": 5,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "How it stops."
+        },
+        {
+          "name": "animation",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated",
+          "note": "The animation's name, ended by a zero byte, or empty."
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
       "until": "4.11.0.386",
       "channel": "events",
       "command": 40,

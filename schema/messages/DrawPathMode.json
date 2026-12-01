@@ -2,10 +2,51 @@
   "$schema": "../meta/message.json",
   "message": "DrawPathMode",
   "system": "movement",
-  "note": "What a server sends its player's champion to have the player draw paths with the mouse. The header names the champion. While on, each right click on the world also sends DrawPath.",
+  "note": "What a server sends its player's champion to have the player draw paths with the mouse. The header names the champion.",
   "revisions": [
     {
       "from": "3.8.0.226",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 261,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "It has no effect."
+        },
+        {
+          "name": "mode",
+          "type": "u8",
+          "note": "Zero to turn drawing off, any other value to turn it on."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 261,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "It has no effect."
+        },
+        {
+          "name": "mode",
+          "type": "u8",
+          "note": "Zero to turn drawing off, any other value to turn it on."
+        }
+      ],
+      "note": "While on, each right click on the world also sends DrawPath."
+    },
+    {
+      "from": "3.11.0.306",
       "until": "3.12.0.251",
       "channel": "events",
       "command": 261,
@@ -51,7 +92,7 @@
     },
     {
       "from": "3.13.0.399",
-      "until": "4.17.0.233",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 261,
       "direction": "serverToClient",
@@ -73,7 +114,32 @@
           "note": "Seconds between repeats of a held right click."
         }
       ],
-      "note": "Where the header names the client's own champion, a client sets how often a held right click repeats a move to the interval, at least 0.1 seconds, whether on or off; for any other unit it keeps only the mode."
+      "note": "While on, each right click on the world also sends DrawPath. Where the header names the client's own champion, a client sets how often a held right click repeats a move to the interval, at least 0.1 seconds, whether on or off; for any other unit it keeps only the mode."
+    },
+    {
+      "from": "4.5.0.260",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 261,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "It has no effect."
+        },
+        {
+          "name": "mode",
+          "type": "u8",
+          "note": "Zero to turn drawing off, any other value to turn it on."
+        },
+        {
+          "name": "interval",
+          "type": "f32",
+          "note": "Seconds between repeats of a held right click."
+        }
+      ]
     },
     {
       "from": "4.17.0.233",
@@ -99,7 +165,7 @@
           "note": "Seconds between repeats of a held right click."
         }
       ],
-      "note": "Where the header names the client's own champion, a client sets how often a held right click repeats a move to the interval, at least 0.1 seconds, whether on or off; for any other unit it stores only the mode."
+      "note": "While on, each right click on the world also sends DrawPath. Where the header names the client's own champion, a client sets how often a held right click repeats a move to the interval, at least 0.1 seconds, whether on or off; for any other unit it stores only the mode."
     },
     {
       "from": "4.18.0.271",
@@ -150,7 +216,7 @@
           "note": "Seconds between repeats of a held right click."
         }
       ],
-      "note": "A client sets how often a held right click repeats a move to the interval, at least 0.1 seconds, whether on or off."
+      "note": "While on, each right click on the world also sends DrawPath. A client sets how often a held right click repeats a move to the interval, at least 0.1 seconds, whether on or off."
     }
   ]
 }

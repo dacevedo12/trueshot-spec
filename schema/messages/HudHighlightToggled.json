@@ -77,15 +77,14 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
               "note": "The main controls, with element as in HudHighlighted."
             },
             "2": {
-              "name": "shop",
-              "note": "A shop element blinks or stops, where the shop exists. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger element has no defined effect."
+              "name": "shop"
             },
             "3": {
               "name": "minimap",
@@ -119,8 +118,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -200,7 +198,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -242,8 +240,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -323,7 +320,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -366,8 +363,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -385,7 +381,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -428,8 +424,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -509,7 +504,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -520,8 +515,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -552,8 +546,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -571,7 +564,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -582,8 +575,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -614,8 +606,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -633,7 +624,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -644,8 +635,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -676,8 +666,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -695,7 +684,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -706,8 +695,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -738,8 +726,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -757,7 +744,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -768,8 +755,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -800,8 +786,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -819,7 +804,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -830,8 +815,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -862,8 +846,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -943,7 +926,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -954,8 +937,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -986,8 +968,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -1005,7 +986,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -1016,8 +997,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -1048,8 +1028,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -1067,7 +1046,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -1078,8 +1057,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -1110,8 +1088,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -1129,7 +1106,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -1140,8 +1117,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -1172,8 +1148,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -1253,7 +1228,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -1264,15 +1239,14 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; element 0 is its camera button."
+              "name": "minimap"
             }
           }
         },
         {
           "name": "element",
           "type": "u8",
-          "note": "What to light up, as in HudHighlighted. A value past the last a part names has no defined effect."
+          "note": "What to light up, as in HudHighlighted."
         },
         {
           "name": "number",
@@ -1295,8 +1269,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these bits; a server writes zero."
+              "width": 7
             }
           ],
           "note": "Whether it is lit."
@@ -1376,7 +1349,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -1387,8 +1360,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap."
+              "name": "minimap"
             }
           }
         },
@@ -1404,8 +1376,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         },
         {
           "name": "state",
@@ -1438,7 +1409,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -1449,8 +1420,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap."
+              "name": "minimap"
             }
           }
         },
@@ -1466,8 +1436,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         },
         {
           "name": "state",
@@ -1562,7 +1531,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -1573,8 +1542,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap."
+              "name": "minimap"
             }
           }
         },
@@ -1590,8 +1558,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         },
         {
           "name": "state",
@@ -1624,7 +1591,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -1635,8 +1602,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap."
+              "name": "minimap"
             }
           }
         },
@@ -1652,8 +1618,7 @@
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category; a client reads nothing here otherwise."
+          "type": "u8"
         },
         {
           "name": "state",
@@ -1748,7 +1713,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -1759,8 +1724,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; a client acts on element 0 only, its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -1809,7 +1773,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
@@ -1820,8 +1784,7 @@
               "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; a client acts on element 0 only, its camera button."
+              "name": "minimap"
             }
           }
         },
@@ -1870,15 +1833,14 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "1": {
               "name": "hud",
               "note": "The main controls, with element as in HudHighlighted."
             },
             "3": {
-              "name": "minimap",
-              "note": "The minimap; a client acts on element 0 only, its camera button."
+              "name": "minimap"
             }
           }
         },

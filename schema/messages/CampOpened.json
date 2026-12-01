@@ -228,7 +228,7 @@
     },
     {
       "from": "3.01.0.1",
-      "until": "4.1.0.171",
+      "until": "3.7.0.328",
       "channel": "events",
       "command": 233,
       "direction": "serverToClient",
@@ -255,6 +255,191 @@
           "encoding": "utf8",
           "size": 64,
           "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+        },
+        {
+          "name": "camp",
+          "type": "u8",
+          "note": "Which camp."
+        }
+      ]
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 233,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the camp sits, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where it sits, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where it sits, along the other ground axis, in world units."
+        },
+        {
+          "name": "campIcon",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+        },
+        {
+          "name": "camp",
+          "type": "u8",
+          "note": "Which camp."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 233,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the camp sits, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where it sits, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where it sits, along the other ground axis, in world units."
+        },
+        {
+          "name": "campIcon",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+        },
+        {
+          "name": "camp",
+          "type": "u8",
+          "note": "Which camp."
+        }
+      ]
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 233,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the camp sits, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where it sits, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where it sits, along the other ground axis, in world units."
+        },
+        {
+          "name": "campIcon",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+        },
+        {
+          "name": "camp",
+          "type": "u8",
+          "note": "Which camp."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
+      "channel": "events",
+      "command": 233,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the camp sits, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where it sits, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where it sits, along the other ground axis, in world units."
+        },
+        {
+          "name": "campIcon",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+        },
+        {
+          "name": "camp",
+          "type": "u8",
+          "note": "Which camp."
+        }
+      ]
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.1.0.171",
+      "channel": "events",
+      "command": 233,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the camp sits, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where it sits, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where it sits, along the other ground axis, in world units."
+        },
+        {
+          "name": "campIcon",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
         },
         {
           "name": "camp",
@@ -291,14 +476,13 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
         },
         {
           "name": "proximityAnimations",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "The name of a set of animations the camp plays as units come near, written and padded as above; empty means none."
+          "size": 64
         },
         {
           "name": "camp",
@@ -309,6 +493,48 @@
     },
     {
       "from": "4.2.0.2718",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 232,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the camp sits, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where it sits, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where it sits, along the other ground axis, in world units."
+        },
+        {
+          "name": "campIcon",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+        },
+        {
+          "name": "spawnDuration",
+          "type": "f32",
+          "note": "How long until the camp next opens, in seconds."
+        },
+        {
+          "name": "camp",
+          "type": "u8",
+          "note": "Which camp."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
       "until": "4.5.0.260",
       "channel": "events",
       "command": 232,
@@ -359,25 +585,22 @@
       "fields": [
         {
           "name": "atX",
-          "type": "f32",
-          "note": "Where the camp sits, along one ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "atY",
-          "type": "f32",
-          "note": "Where it sits, in height, in world units."
+          "type": "f32"
         },
         {
           "name": "atZ",
-          "type": "f32",
-          "note": "Where it sits, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "campIcon",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
         },
         {
           "name": "spawnDuration",
@@ -464,7 +687,7 @@
     },
     {
       "from": "4.17.0.233",
-      "until": "4.20.0.315",
+      "until": "4.18.0.271",
       "channel": "events",
       "command": 233,
       "direction": "serverToClient",
@@ -484,6 +707,43 @@
           "name": "atZ",
           "type": "f32",
           "note": "A client does not read it."
+        },
+        {
+          "name": "spawnDuration",
+          "type": "f32",
+          "note": "How long the opening takes, in seconds."
+        },
+        {
+          "name": "camp",
+          "type": "u8",
+          "note": "Which camp."
+        },
+        {
+          "name": "timerKind",
+          "type": "i32",
+          "note": "Which clock the client shows for it."
+        }
+      ]
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 233,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "atX",
+          "type": "f32"
+        },
+        {
+          "name": "atY",
+          "type": "f32"
+        },
+        {
+          "name": "atZ",
+          "type": "f32"
         },
         {
           "name": "spawnDuration",

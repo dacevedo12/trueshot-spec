@@ -91,13 +91,22 @@
     },
     {
       "from": "1.0.0.86",
-      "until": "1.0.0.96",
+      "until": "1.0.0.87",
       "channel": "events",
       "command": 62,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
       "note": "Sent for the receiving client's own champion, it changes nothing the client shows."
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 62,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
     },
     {
       "from": "1.0.0.96",
@@ -208,8 +217,7 @@
       "command": 58,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client ignores the message while watching a match."
+      "fields": []
     },
     {
       "from": "1.0.0.140",
@@ -308,6 +316,15 @@
     },
     {
       "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 52,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "events",
       "command": 52,

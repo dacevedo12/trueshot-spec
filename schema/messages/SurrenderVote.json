@@ -75,13 +75,11 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits as they happen to be; a server ignores them."
+              "width": 7
             }
           ]
         }
@@ -158,18 +156,15 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten, so they hold anything."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "A client sends it from the vote's panel."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -219,8 +214,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten, so they hold anything."
+              "width": 7
             }
           ]
         }
@@ -246,8 +240,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten, so they hold anything."
+              "width": 7
             }
           ]
         }
@@ -301,13 +294,11 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves them as they happen to be, and a server ignores them."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.96",
@@ -352,13 +343,11 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves them as they happen to be, and a server ignores them."
+              "width": 7
             }
           ]
         }
@@ -380,13 +369,11 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves them as they happen to be, and a server ignores them."
+              "width": 7
             }
           ]
         }
@@ -408,13 +395,11 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves them as they happen to be, and a server ignores them."
+              "width": 7
             }
           ]
         }
@@ -436,13 +421,11 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves them as they happen to be, and a server ignores them."
+              "width": 7
             }
           ]
         }
@@ -464,13 +447,11 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves them as they happen to be, and a server ignores them."
+              "width": 7
             }
           ]
         }
@@ -492,13 +473,11 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a client leaves them as they happen to be, and a server ignores them."
+              "width": 7
             }
           ]
         }
@@ -553,13 +532,11 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -581,13 +558,11 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -609,13 +584,11 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -637,13 +610,11 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.125",
@@ -665,13 +636,11 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -744,18 +713,15 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes, clear where it is no."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.135",
@@ -772,18 +738,15 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes, clear where it is no."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.136",
@@ -800,18 +763,15 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes, clear where it is no."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -828,18 +788,15 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes, clear where it is no."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.139",
@@ -856,18 +813,15 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes, clear where it is no."
+              "width": 1
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client leaves these bits unwritten; they carry no meaning."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -912,8 +866,7 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes, clear where it is no."
+              "width": 1
             },
             {
               "name": "unused",
@@ -921,8 +874,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -939,8 +891,7 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes, clear where it is no."
+              "width": 1
             },
             {
               "name": "unused",
@@ -948,8 +899,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -1004,8 +954,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "3.01.0.1",
@@ -1032,8 +981,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "3.03.0.198",
@@ -1088,8 +1036,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "3.6.0.388",
@@ -1144,8 +1091,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "3.10.0.237",
@@ -1200,8 +1146,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "3.13.0.399",
@@ -1256,8 +1201,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "4.1.0.171",
@@ -1284,8 +1228,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -1340,8 +1283,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -1368,8 +1310,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "4.17.0.233",
@@ -1414,8 +1355,7 @@
           "bits": [
             {
               "name": "inFavour",
-              "width": 1,
-              "note": "Set where the answer is yes."
+              "width": 1
             },
             {
               "name": "unused",
@@ -1423,8 +1363,7 @@
             }
           ]
         }
-      ],
-      "note": "It answers a call to surrender."
+      ]
     },
     {
       "from": "4.20.0.315",

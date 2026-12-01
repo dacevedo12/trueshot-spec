@@ -243,8 +243,7 @@
           "type": "f32",
           "note": "How much gold."
         }
-      ],
-      "note": "It adds the amount to the gold the champion is counted as having earned, and leaves the gold it holds as it is."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -264,8 +263,7 @@
           "type": "f32",
           "note": "How much gold."
         }
-      ],
-      "note": "It adds the amount to the gold the champion is counted as having earned, and leaves the gold it holds as it is."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -311,7 +309,27 @@
     },
     {
       "from": "3.7.0.328",
-      "until": "3.13.0.399",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 228,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "owner",
+          "type": "u32",
+          "note": "The champion credited."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much gold."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
       "channel": "events",
       "command": 228,
       "direction": "serverToClient",
@@ -331,8 +349,28 @@
       "note": "It adds the amount to the champion's tally of gold earned; the gold it can spend does not change."
     },
     {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 228,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "owner",
+          "type": "u32",
+          "note": "The champion credited."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much gold."
+        }
+      ]
+    },
+    {
       "from": "3.13.0.399",
-      "until": "4.1.0.171",
+      "until": "3.14.0.700",
       "channel": "events",
       "command": 228,
       "direction": "serverToClient",
@@ -350,6 +388,26 @@
         }
       ],
       "note": "It adds the amount to the gold the champion is counted as having earned, and leaves the gold it holds as it is."
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.1.0.171",
+      "channel": "events",
+      "command": 228,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "owner",
+          "type": "u32",
+          "note": "The champion credited."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much gold."
+        }
+      ]
     },
     {
       "from": "4.1.0.171",
@@ -369,12 +427,11 @@
           "type": "f32",
           "note": "How much gold."
         }
-      ],
-      "note": "It adds the amount to the gold the champion is counted as having earned, and leaves the gold it holds as it is."
+      ]
     },
     {
       "from": "4.4.0.1858",
-      "until": "4.11.0.386",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 227,
       "direction": "serverToClient",
@@ -394,6 +451,26 @@
       "note": "A client acts on it whether it watches the match or plays in it. It adds the amount to the gold the champion is counted as having earned, and leaves the gold it holds as it is."
     },
     {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 227,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "owner",
+          "type": "u32",
+          "note": "The champion credited."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much gold."
+        }
+      ]
+    },
+    {
       "from": "4.11.0.386",
       "until": "4.17.0.233",
       "channel": "events",
@@ -411,8 +488,7 @@
           "type": "f32",
           "note": "How much gold."
         }
-      ],
-      "note": "A client acts on it whether it watches the match or plays in it. It adds the amount to the gold the champion is counted as having earned, and leaves the gold it holds as it is."
+      ]
     },
     {
       "from": "4.17.0.233",

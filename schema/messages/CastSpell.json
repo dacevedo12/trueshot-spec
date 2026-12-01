@@ -86,8 +86,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -210,8 +209,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -329,8 +327,7 @@
           "bits": [
             {
               "name": "summonerSpell",
-              "width": 1,
-              "note": "Set for a slot of one of the unit's two spell books and clear for the other, whatever the slot's number; which book sets it is not recorded."
+              "width": 1
             },
             {
               "name": "slot",
@@ -378,7 +375,7 @@
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.86",
+      "until": "1.0.0.75",
       "channel": "requests",
       "command": 35,
       "direction": "clientToServer",
@@ -439,8 +436,69 @@
       ]
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.86",
+      "channel": "requests",
+      "command": 35,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "summonerSpell",
+              "width": 1
+            },
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot is being cast from, from 0 to 48."
+            }
+          ]
+        },
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "A point on the ground the cast is described by, along one axis, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "The same point, in height, in world units: the height of the place aimed at."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "The same point, along the other axis, in world units."
+        },
+        {
+          "name": "endX",
+          "type": "f32",
+          "note": "The second point of what aims the spell; for a spell that takes no aim it is the caster's own position, the same as the first."
+        },
+        {
+          "name": "endY",
+          "type": "f32",
+          "note": "The second point, in height, in world units: the height of where the cast ends."
+        },
+        {
+          "name": "endZ",
+          "type": "f32",
+          "note": "The second point, along the other axis, in world units."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit aimed at; for a spell that takes no aim, the caster itself, with its own position in both points. Zero only where no unit is aimed at."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.86",
-      "until": "1.0.0.96",
+      "until": "1.0.0.87",
       "channel": "requests",
       "command": 35,
       "direction": "clientToServer",
@@ -460,6 +518,68 @@
               "name": "slot",
               "width": 7,
               "note": "Which slot is being cast from, from 0 to 48. A client sends nothing for a larger slot."
+            }
+          ]
+        },
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "A point on the ground the cast is described by, along one axis, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "The same point, in height, in world units: the height of the place aimed at."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "The same point, along the other axis, in world units."
+        },
+        {
+          "name": "endX",
+          "type": "f32",
+          "note": "The second point of what aims the spell; for a spell that takes no aim it is the caster's own position, the same as the first."
+        },
+        {
+          "name": "endY",
+          "type": "f32",
+          "note": "The second point, in height, in world units: the height of where the cast ends."
+        },
+        {
+          "name": "endZ",
+          "type": "f32",
+          "note": "The second point, along the other axis, in world units."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit aimed at; for a spell that takes no aim, the caster itself, with its own position in both points. Zero only where no unit is aimed at."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "requests",
+      "command": 35,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where the slot is a summoner spell's."
+            },
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot is being cast from, from 0 to 48."
             }
           ]
         },
@@ -582,8 +702,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -644,8 +763,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -706,8 +824,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -830,8 +947,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -892,8 +1008,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -954,8 +1069,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -1016,8 +1130,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -1078,8 +1191,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -1202,8 +1314,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -1214,8 +1325,7 @@
         },
         {
           "name": "y",
-          "type": "f32",
-          "note": "The height of the place aimed at."
+          "type": "f32"
         },
         {
           "name": "z",
@@ -1224,13 +1334,11 @@
         },
         {
           "name": "endX",
-          "type": "f32",
-          "note": "The second point of what aims the spell."
+          "type": "f32"
         },
         {
           "name": "endY",
-          "type": "f32",
-          "note": "The height of where the cast ends."
+          "type": "f32"
         },
         {
           "name": "endZ",
@@ -1326,8 +1434,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -1388,8 +1495,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -1450,8 +1556,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -1512,8 +1617,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -1574,8 +1678,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -1698,8 +1801,7 @@
             },
             {
               "name": "slot",
-              "width": 7,
-              "note": "Which slot is being cast from."
+              "width": 7
             }
           ]
         },
@@ -1936,8 +2038,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 6,
-              "note": "Which slot is being cast from."
+              "width": 6
             },
             {
               "name": "summonerSpell",
@@ -1993,8 +2094,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 6,
-              "note": "Which slot is being cast from."
+              "width": 6
             },
             {
               "name": "summonerSpell",
@@ -2107,8 +2207,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 6,
-              "note": "Which slot is being cast from."
+              "width": 6
             },
             {
               "name": "summonerSpell",
@@ -2221,8 +2320,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 6,
-              "note": "Which slot is being cast from."
+              "width": 6
             },
             {
               "name": "summonerSpell",
@@ -2322,6 +2420,62 @@
     },
     {
       "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "requests",
+      "command": 154,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "slot",
+              "width": 6
+            },
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where the slot is a summoner spell's."
+            },
+            {
+              "name": "clicked",
+              "width": 1,
+              "note": "Set where the cast began with a click on the spell's button rather than its key."
+            }
+          ]
+        },
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "A point on the ground the cast is described by, along one axis, in world units."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "The same point, along the other axis, in world units."
+        },
+        {
+          "name": "endX",
+          "type": "f32",
+          "note": "The second point of what aims the spell: the same as x and z for a point or a unit; for a line dragged out, its far end, cut to the spell's length; for a cone, its far point."
+        },
+        {
+          "name": "endZ",
+          "type": "f32",
+          "note": "The second point, along the other axis, in world units."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit aimed at; for a spell that takes no aim, the caster itself, with its own position in both points. Zero only where no unit is aimed at."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "requests",
       "command": 154,
@@ -2392,8 +2546,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 6,
-              "note": "Which slot is being cast from."
+              "width": 6
             },
             {
               "name": "summonerSpell",
@@ -2449,8 +2602,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 6,
-              "note": "Which slot is being cast from."
+              "width": 6
             },
             {
               "name": "summonerSpell",
@@ -2564,7 +2716,7 @@
             {
               "name": "slot",
               "width": 6,
-              "note": "Which slot is being cast from. Which slots a player's controls send is undetermined."
+              "note": "Which slots a player's controls send is undetermined."
             },
             {
               "name": "summonerSpell",
@@ -2621,7 +2773,7 @@
             {
               "name": "slot",
               "width": 6,
-              "note": "Which slot is being cast from. Which slots a player's controls send is undetermined."
+              "note": "Which slots a player's controls send is undetermined."
             },
             {
               "name": "summonerSpell",
@@ -2744,8 +2896,7 @@
             },
             {
               "name": "unused",
-              "width": 6,
-              "note": "Unused; a client may leave any value here, and a server ignores it."
+              "width": 6
             }
           ]
         },

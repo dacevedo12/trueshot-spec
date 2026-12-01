@@ -45,7 +45,7 @@
     },
     {
       "from": "0.9.25.36",
-      "until": "1.0.0.63",
+      "until": "1.0.0.61",
       "channel": "events",
       "command": 131,
       "direction": "serverToClient",
@@ -66,6 +66,27 @@
       ]
     },
     {
+      "from": "1.0.0.61",
+      "until": "1.0.0.63",
+      "channel": "events",
+      "command": 131,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "event",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The event's name."
+        },
+        {
+          "name": "callback",
+          "type": "u8"
+        }
+      ]
+    },
+    {
       "from": "1.0.0.63",
       "until": "1.0.0.74",
       "channel": "events",
@@ -78,18 +99,17 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The event's name. A client sends no VoiceEventDone for a name that names no event it holds."
+          "note": "The event's name."
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         }
       ]
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "command": 135,
       "direction": "serverToClient",
@@ -110,7 +130,49 @@
       ]
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "events",
+      "command": 135,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "event",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The event's name."
+        },
+        {
+          "name": "callback",
+          "type": "u8"
+        }
+      ]
+    },
+    {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 139,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "event",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The event's name."
+        },
+        {
+          "name": "callback",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 139,
@@ -148,8 +210,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         }
       ]
     },
@@ -219,8 +280,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         },
         {
           "name": "handle",
@@ -253,8 +313,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         },
         {
           "name": "handle",
@@ -287,8 +346,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         },
         {
           "name": "handle",
@@ -355,8 +413,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Nonzero asks the client to send VoiceEventDone once the event has played. A client sends it at once where it cannot play the event, whatever this holds."
+          "type": "u8"
         },
         {
           "name": "handle",
@@ -389,8 +446,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Nonzero asks the client to send VoiceEventDone once the event has played. A client sends it at once where it cannot play the event, whatever this holds."
+          "type": "u8"
         },
         {
           "name": "handle",
@@ -423,8 +479,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Nonzero asks the client to send VoiceEventDone once the event has played. A client sends it at once where it cannot play the event, whatever this holds."
+          "type": "u8"
         },
         {
           "name": "handle",
@@ -435,6 +490,39 @@
     },
     {
       "from": "1.0.0.124",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 125,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "folder",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The event's folder."
+        },
+        {
+          "name": "event",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The event's name."
+        },
+        {
+          "name": "callback",
+          "type": "u8"
+        },
+        {
+          "name": "handle",
+          "type": "u32",
+          "note": "A number a client returns in VoiceEventDone."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.126",
       "until": "1.0.0.132",
       "channel": "events",
       "command": 125,
@@ -520,8 +608,7 @@
           "name": "event",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "The event's name."
+          "size": 64
         },
         {
           "name": "callback",
@@ -546,14 +633,13 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The event's folder. It has no effect where kind is 1."
+          "note": "The event's folder."
         },
         {
           "name": "event",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "The event's name; for kind 1, the conversation's."
+          "size": 64
         },
         {
           "name": "callback",
@@ -562,22 +648,20 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of event. A client does nothing for any other value.",
+          "note": "What sort of event.",
           "values": {
             "0": {
               "name": "general",
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion",
-              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
+              "name": "champion"
             }
           }
         },
         {
           "name": "handle",
-          "type": "u32",
-          "note": "For kind 0, a number a client returns in VoiceEventDone; for kind 1, the champion."
+          "type": "u32"
         }
       ]
     },
@@ -654,21 +738,19 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of event. A client does nothing for any other value.",
+          "note": "What sort of event.",
           "values": {
             "0": {
               "name": "general",
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion",
-              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
+              "name": "champion"
             }
           }
         },
@@ -703,21 +785,19 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of event. A client does nothing for any other value.",
+          "note": "What sort of event.",
           "values": {
             "0": {
               "name": "general",
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion",
-              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
+              "name": "champion"
             }
           }
         },
@@ -850,21 +930,19 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of event. A client does nothing for any other value.",
+          "note": "What sort of event.",
           "values": {
             "0": {
               "name": "general",
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion",
-              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
+              "name": "champion"
             }
           }
         },
@@ -948,21 +1026,19 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of event. A client does nothing for any other value.",
+          "note": "What sort of event.",
           "values": {
             "0": {
               "name": "general",
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion",
-              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
+              "name": "champion"
             }
           }
         },
@@ -1095,21 +1171,19 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of event. A client does nothing for any other value.",
+          "note": "What sort of event.",
           "values": {
             "0": {
               "name": "general",
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion",
-              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
+              "name": "champion"
             }
           }
         },
@@ -1144,21 +1218,19 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of event. A client does nothing for any other value.",
+          "note": "What sort of event.",
           "values": {
             "0": {
               "name": "general",
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion",
-              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
+              "name": "champion"
             }
           }
         },
@@ -1242,21 +1314,19 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of event. A client does nothing for any other value.",
+          "note": "What sort of event.",
           "values": {
             "0": {
               "name": "general",
               "note": "Played with no place."
             },
             "1": {
-              "name": "champion",
-              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
+              "name": "champion"
             }
           }
         },

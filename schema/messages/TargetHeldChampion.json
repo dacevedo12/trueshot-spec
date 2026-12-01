@@ -49,8 +49,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit where target is its own champion; any other target clears the mark. A client fails on a nonzero target where it has no player of its own."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -81,8 +80,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit where target is its own champion; any other target clears the mark."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -113,8 +111,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit where target is nonzero and is its own champion; any other target clears the mark."
+      ]
     },
     {
       "from": "1.0.0.82",
@@ -129,8 +126,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit where target is nonzero and is its own champion; any other target clears the mark."
+      ]
     },
     {
       "from": "1.0.0.86",
@@ -253,8 +249,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion; any other target clears the mark."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -269,8 +264,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion; any other target clears the mark."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -285,8 +279,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion; any other target clears the mark."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -301,8 +294,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion; any other target clears the mark."
+      ]
     },
     {
       "from": "1.0.0.125",
@@ -317,8 +309,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion; any other target clears the mark."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -349,8 +340,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion; any other target clears the mark."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -381,8 +371,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion, with no test of sides; any other target, zero included, clears the mark."
+      ]
     },
     {
       "from": "1.0.0.135",
@@ -397,8 +386,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion, with no test of sides; any other target, zero included, clears the mark."
+      ]
     },
     {
       "from": "1.0.0.136",
@@ -413,8 +401,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion, with no test of sides; any other target, zero included, clears the mark."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -429,8 +416,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion, with no test of sides; any other target, zero included, clears the mark."
+      ]
     },
     {
       "from": "1.0.0.139",
@@ -445,8 +431,7 @@
           "type": "u32",
           "note": "The champion being attacked."
         }
-      ],
-      "note": "A client marks the unit only where target is its own champion, with no test of sides; any other target, zero included, clears the mark."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -481,6 +466,21 @@
     },
     {
       "from": "1.0.0.144",
+      "until": "1.0.0.147",
+      "channel": "events",
+      "command": 192,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The champion being attacked."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.147",
       "until": "1.0.0.148",
       "channel": "events",
       "command": 192,
@@ -493,7 +493,7 @@
           "note": "The champion being attacked."
         }
       ],
-      "note": "A client marks the unit only where target is its own champion, drawing an indicator on the unit's health bar unless the unit's data turns it off; it does not check the unit's side. Any other target, another champion included, clears the mark."
+      "note": "A client marks the unit only where target is its own champion, drawing an indicator on the unit's health bar unless the unit's data turns it off; it does not check the unit's side."
     },
     {
       "from": "1.0.0.148",
@@ -528,7 +528,7 @@
     },
     {
       "from": "3.01.0.1",
-      "until": "4.1.0.171",
+      "until": "3.7.0.328",
       "channel": "events",
       "command": 192,
       "direction": "serverToClient",
@@ -543,7 +543,99 @@
       "note": "A client marks the unit only where target is its own champion and the unit is on the other side, drawing an indicator on the unit's health bar unless the unit's data turns it off; any other target clears the mark."
     },
     {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 192,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The champion being attacked."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 192,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The champion being attacked."
+        }
+      ],
+      "note": "A client marks the unit only where target is its own champion and the unit is on the other side, drawing an indicator on the unit's health bar unless the unit's data turns it off; any other target clears the mark."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 192,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The champion being attacked."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
+      "channel": "events",
+      "command": 192,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The champion being attacked."
+        }
+      ],
+      "note": "A client marks the unit only where target is its own champion and the unit is on the other side, drawing an indicator on the unit's health bar unless the unit's data turns it off; any other target clears the mark."
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.1.0.171",
+      "channel": "events",
+      "command": 192,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The champion being attacked."
+        }
+      ]
+    },
+    {
       "from": "4.1.0.171",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 191,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The champion being attacked."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
       "until": "4.11.0.386",
       "channel": "events",
       "command": 191,
@@ -560,6 +652,37 @@
     },
     {
       "from": "4.11.0.386",
+      "until": "4.18.0.271",
+      "channel": "events",
+      "command": 192,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The champion being attacked."
+        }
+      ],
+      "note": "A client marks the unit only where target is its own champion and the unit is on the other side, drawing an indicator on the unit's health bar unless the unit's data turns it off; any other target clears the mark."
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 192,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The champion being attacked."
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 192,

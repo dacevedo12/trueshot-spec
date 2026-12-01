@@ -66,8 +66,7 @@
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
         }
-      ],
-      "note": "A client sends it as its player sets the lock, carrying the new state; while a forced lock holds, the player's setting is dropped."
+      ]
     },
     {
       "from": "0.9.25.24",
@@ -132,8 +131,7 @@
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
         }
-      ],
-      "note": "A client sends it on each CameraLockSet with state as that message carried it, all eight bits included, and also as its player sets the lock or the game forces a lock or lifts one. While a forced lock holds, a CameraLockSet or player setting is dropped. As a forced lock begins, a client keeps the state then in force and sends it as the lock lifts."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -390,8 +388,7 @@
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
         }
-      ],
-      "note": "A client sends it on each CameraLockSet with state as that message carried it, all eight bits included, and also as its player sets the lock or the game forces a lock. While a forced lock holds, a CameraLockSet or player setting is kept and sent only as that lock lifts."
+      ]
     },
     {
       "from": "1.0.0.96",
@@ -456,8 +453,7 @@
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
         }
-      ],
-      "note": "A client sends it on each CameraLockSet with state as that message carried it, all eight bits included. While it holds the view free, a CameraLockSet is kept and sent only as it lets go."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -489,8 +485,7 @@
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
         }
-      ],
-      "note": "A client sends it on each CameraLockSet with state as that message carried it, all eight bits included. While it holds the view free, a CameraLockSet is kept and sent only as it lets go."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -522,8 +517,7 @@
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
         }
-      ],
-      "note": "A client sends it on each CameraLockSet with state as that message carried it, all eight bits included. While it holds the view free, a CameraLockSet is kept and sent only as it lets go."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -803,8 +797,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client sends these bits as it holds them, so after a CameraLockSet they are what that message carried."
+              "width": 7
             }
           ]
         },
@@ -835,8 +828,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client sends these bits as it holds them, so after a CameraLockSet they are what that message carried."
+              "width": 7
             }
           ]
         },
@@ -867,8 +859,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client sends back the whole byte it holds: after CameraLockSet, the byte it received, unchanged."
+              "width": 7
             }
           ]
         },
@@ -1199,8 +1190,7 @@
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
         }
-      ],
-      "note": "A client sends it whenever its lock changes: by the player. It sends none while playing a replay."
+      ]
     },
     {
       "from": "3.13.0.399",
@@ -1265,8 +1255,7 @@
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
         }
-      ],
-      "note": "A client sends it whenever its lock changes by the player. It sends none while playing a replay."
+      ]
     },
     {
       "from": "4.1.0.171",
@@ -1298,12 +1287,11 @@
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
         }
-      ],
-      "note": "A client sends it whenever its lock changes by the player. It sends none while playing a replay."
+      ]
     },
     {
       "from": "4.4.0.1858",
-      "until": "4.11.0.386",
+      "until": "4.5.0.260",
       "channel": "requests",
       "command": 128,
       "direction": "clientToServer",
@@ -1335,6 +1323,38 @@
       "note": "A client sends it whenever its lock changes: by the player, or as the game forces a lock or lifts one. It sends none while playing a replay."
     },
     {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "requests",
+      "command": 128,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "locked",
+              "width": 1,
+              "note": "Set while the view follows a unit."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a client writes zero."
+            }
+          ]
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
+        }
+      ]
+    },
+    {
       "from": "4.11.0.386",
       "until": "4.17.0.233",
       "channel": "requests",
@@ -1364,8 +1384,7 @@
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
         }
-      ],
-      "note": "A client sends it whenever its lock changes: by the player, or as the game forces a lock or lifts one. It sends none while playing a replay."
+      ]
     },
     {
       "from": "4.17.0.233",

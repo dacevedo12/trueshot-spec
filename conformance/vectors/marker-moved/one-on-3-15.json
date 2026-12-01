@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MarkerMoved",
+  "version": "3.15.0.244",
+  "note": "Laid out as a 3.15.0.244 client takes it.",
+  "bytes": "fe210000401401000048440000c843000096440000c8430000c84201",
+  "fields": {
+    "command": 254,
+    "netId": 1073741857,
+    "extendedCommand": 276,
+    "fromX": 800,
+    "fromZ": 400,
+    "toX": 1200,
+    "toZ": 400,
+    "speed": 100,
+    "faceGoal": 1
+  }
+}

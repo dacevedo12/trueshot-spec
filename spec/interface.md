@@ -16,9 +16,51 @@ A server carries a client's view from one place to another with `MoveCamera`. A
 server can also lock or free a client's camera with `CameraLockSet`, and set a
 point for a player's view with `CameraBehaviour`.
 
-<!-- holds from 0.9.22.14 up to 1.0.0.127 -->
+<!-- holds from 0.9.22.14 up to 0.9.25.36 -->
 
-> **In 0.9.22.14–1.0.0.126**
+> **In 0.9.22.14–0.9.25.35**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
 >
 > A client answers `CameraLockSet` with `CameraLock` except while it holds its
 > camera itself.
@@ -37,9 +79,9 @@ point for a player's view with `CameraBehaviour`.
 > A client answers `CameraLockSet` with `CameraLock` except while it holds its
 > camera itself.
 
-<!-- holds from 1.0.0.150 up to 3.03.0.198 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 1.0.0.150–3.02**
+> **In 1.0.0.150**
 >
 > A client answers `CameraLockSet` with `CameraLock` except while it holds its
 > camera itself, and sends none while watching a match.
@@ -52,9 +94,44 @@ point for a player's view with `CameraBehaviour`.
 > camera itself, and sends none while it plays a match back, from a replay, a
 > spectator stream or over its game connection.
 
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
-> **In 3.6–4.20**
+> **In 3.6**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself, and sends none while playing a replay.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself, and sends none while playing a replay.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself, and sends none while playing a replay.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself, and sends none while playing a replay.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its
+> camera itself, and sends none while playing a replay.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client answers `CameraLockSet` with `CameraLock` except while it holds its
 > camera itself, and sends none while playing a replay.
@@ -68,22 +145,106 @@ point for a player's view with `CameraBehaviour`.
 > never while its view is locked; a report sent again until answered comes
 > sooner.
 
-<!-- holds from 0.9.25.24 up to 3.11.0.306 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–3.10**
+> **In 0.9.25.24–0.9.25.35**
 >
 > A server that needs a client's view reports while its camera is locked frees
 > it with `CameraLockSet`.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.120 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–1.0.0.119**
+> **In 1.0.0.25–1.0.0.60**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
+
+> **In 1.0.0.110–1.0.0.126**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A server that needs a client's view reports while its camera is locked frees
+> it with `CameraLockSet`.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.111 -->
+
+> **In 0.9.25.24–1.0.0.110**
 >
 > `Camera` names one point, the one the view looks at.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.60**
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client ignores `CameraLockSet` that arrives while it holds its camera
+> itself, and answers nothing.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
 >
 > A client ignores `CameraLockSet` that arrives while it holds its camera
 > itself, and answers nothing.
@@ -95,24 +256,75 @@ point for a player's view with `CameraBehaviour`.
 > A client's view report, `Camera`, goes out as its view moves more than 200
 > units, at most every tenth of a second, and never while its view is locked.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.110 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 1.0.0.25–1.0.0.109**
+> **In 1.0.0.25–1.0.0.60**
 >
 > A client's view report, `Camera`, goes out as its view moves more than 200
 > units, at most every tenth of a second, and never while its view is locked; a
 > report sent again until answered can come sooner.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.87 -->
 
-> **In 1.0.0.96–1.0.0.140**
+> **In 1.0.0.74–1.0.0.86**
+>
+> A client's view report, `Camera`, goes out as its view moves more than 200
+> units, at most every tenth of a second, and never while its view is locked; a
+> report sent again until answered can come sooner.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client's view report, `Camera`, goes out as its view moves more than 200
+> units, at most every tenth of a second, and never while its view is locked; a
+> report sent again until answered can come sooner.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > A client keeps a `CameraLockSet` that arrives while it holds its camera
 > itself, and applies and answers it once the hold ends.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
 
-> **In 1.0.0.96–1.0.0.110**
+> **In 1.0.0.110–1.0.0.126**
+>
+> A client keeps a `CameraLockSet` that arrives while it holds its camera
+> itself, and applies and answers it once the hold ends.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client keeps a `CameraLockSet` that arrives while it holds its camera
+> itself, and applies and answers it once the hold ends.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client keeps a `CameraLockSet` that arrives while it holds its camera
+> itself, and applies and answers it once the hold ends.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client takes the lock from the player's own settings when `StartGame`
+> arrives, and answers with `CameraLock`; `CameraLockSet` changes it for the
+> match without changing those settings.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `CameraLockSet` changes it for the match without changing those settings.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
 >
 > A client takes the lock from the player's own settings when `StartGame`
 > arrives, and answers with `CameraLock`; `CameraLockSet` changes it for the

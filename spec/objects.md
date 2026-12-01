@@ -122,9 +122,37 @@ gives the client its own client id.
 > `CreateTurret`, because a client given one before it has its own client id
 > stops.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.126 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 1.0.0.25–1.0.0.125**
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client records the pair every `Registered` carries, and takes as its own
+> only the one carrying its own player id.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client records the pair every `Registered` carries, and takes as its own
+> only the one carrying its own player id.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client records the pair every `Registered` carries, and takes as its own
+> only the one carrying its own player id.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client records the pair every `Registered` carries, and takes as its own
+> only the one carrying its own player id.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
 >
 > A client records the pair every `Registered` carries, and takes as its own
 > only the one carrying its own player id.
@@ -137,9 +165,29 @@ gives the client its own client id.
 > `CreateChampion` or `CreateNeutral`, because a client given one of them
 > before that `VersionSync` stops.
 
-<!-- holds from 1.0.0.74 up to 1.0.0.87 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 1.0.0.74–1.0.0.86**
+> **In 1.0.0.74**
+>
+> A client takes a client id only from 0 to 252, and leaves on any other but
+> 4294967295, for which it waits on as if given none; a server MUST give each
+> player a client id in that range.
+>
+> A server MUST send that `Registered`, and then a `VersionSync` whose
+> `agreement` is 1, before any create message, because a client given a create
+> message before that `VersionSync` stops.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client takes a client id only from 0 to 252, and leaves on any other but
+> 4294967295, for which it waits on as if given none; a server MUST give each
+> player a client id in that range.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
 >
 > A client takes a client id only from 0 to 252, and leaves on any other but
 > 4294967295, for which it waits on as if given none; a server MUST give each
@@ -203,9 +251,6 @@ gives the client its own client id.
 >
 > A client takes a client id only from 0 to 252, so a server MUST give each
 > player a client id in that range.
->
-> A client records the pair every `Registered` carries, and takes as its own
-> only the one carrying its own player id.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -233,9 +278,9 @@ gives the client its own client id.
 > A server MUST send that `Registered` before any create message, because a
 > client given a create message before it has its own client id stops.
 
-<!-- holds from 1.0.0.133 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.133–1.0.0.140**
+> **In 1.0.0.140**
 >
 > A client records the pair every `Registered` carries, and takes as its own
 > only the one carrying its own player id.
@@ -290,9 +335,16 @@ gives the client its own client id.
 > A client takes a client id only from 0 to 252, and leaves on any other, so a
 > server MUST give each player a client id in that range.
 
-<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.10–3.13**
+> **In 3.10**
+>
+> A server MUST send that `Registered` before any create message, because a
+> client given a create message before it has its own client id stops.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
 >
 > A server MUST send that `Registered` before any create message, because a
 > client given a create message before it has its own client id stops.
@@ -310,9 +362,43 @@ gives the client its own client id.
 >
 > Registration pairs each player id with a client id.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 4.4–4.20**
+> **In 4.4**
+>
+> Registration pairs each player id with a client id, and a client records the
+> pair each `Registered` carries. A client takes a client id only from 0 to
+> 252,
+> and leaves on any other, so a server MUST give each player a client id in
+> that
+> range.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A client takes a client id only from 0 to 252, and leaves on any other, so a server MUST give each player a client id in that range.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> Registration pairs each player id with a client id, and a client records the
+> pair each `Registered` carries. A client takes a client id only from 0 to
+> 252,
+> and leaves on any other, so a server MUST give each player a client id in
+> that
+> range.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A client takes a client id only from 0 to 252, and leaves on any other, so a server MUST give each player a client id in that range.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > Registration pairs each player id with a client id, and a client records the
 > pair each `Registered` carries. A client takes a client id only from 0 to
@@ -506,13 +592,6 @@ naming a unit, an owner or a target carry one too.
 > new one but keeps the net id on the old one, so messages naming it reach the
 > old object, and removing either leaves the id naming neither.
 
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> `SpawnPet` first removes any object holding the net id, and the new pet takes
-> the id.
-
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
@@ -563,9 +642,16 @@ A create message carries a node beside the object's net id.
 > A client applies a `SpawnPet`'s effect and spell level only where the owner's
 > node is its own.
 
-<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
-> **In 3.03–3.6**
+> **In 3.03**
+>
+> A client applies a `SpawnPet`'s effect and spell level only where the owner's
+> node is its own, and never while playing back.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
 >
 > A client applies a `SpawnPet`'s effect and spell level only where the owner's
 > node is its own, and never while playing back.
@@ -931,9 +1017,30 @@ A server MUST name each object a map holds by the identifier its name gives.
 >
 > Both ids name the turret.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 0.9.25.24–0.9.25.35**
+>
+> `CreateTurret` matches a turret's name without regard to case, and does
+> nothing where the map holds no turret of that name.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> `CreateTurret` matches a turret's name without regard to case, and does
+> nothing where the map holds no turret of that name.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> `CreateTurret` matches a turret's name without regard to case, and does
+> nothing where the map holds no turret of that name.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
 >
 > `CreateTurret` matches a turret's name without regard to case, and does
 > nothing where the map holds no turret of that name.
@@ -945,9 +1052,9 @@ A server MUST name each object a map holds by the identifier its name gives.
 > `CreateTurret` matches a turret's name without regard to case, and does
 > nothing where the map holds no turret of that name.
 
-<!-- holds from 1.0.0.140 up to 4.20.0.315 -->
+<!-- holds from 1.0.0.140 up to 4.18.0.271 -->
 
-> **In 1.0.0.140–4.19**
+> **In 1.0.0.140–4.17**
 >
 > `CreateTurret` names a turret by its building's name with `_A` after it.
 
@@ -1055,9 +1162,44 @@ what each message that takes a unit out of view does.
 >
 > No message removes a champion.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 4.4–4.17**
+> **In 4.4**
+>
+> How each kind leaves a client's world:
+>
+> | Kind                 | Removed                                                                                                                                                            | Its death                                                               |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+> | Champion             | by `ChampionRemoved`, at once                                                                                                                                      | kills it; it is held, and comes back                                    |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise                                                             | starts that wait                                                        |
+> | Turret               | by the client, 1.2 seconds after its death, or after the time its `SpawnTurret` gives; a lane turret is held where `VersionSync`'s features keep destroyed turrets | kills it                                                                |
+> | Inhibitor, nexus     | never                                                                                                                                                              | `BuildingDied` plays its death; it is held, and an inhibitor comes back |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                                                                           |                                                                         |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                                                                  |                                                                         |
+> | Follower             | once the unit it follows is removed                                                                                                                                |                                                                         |
+> | Marker               | only by a soft reconnect                                                                                                                                           |                                                                         |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed                                                |                                                                         |
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> How each kind leaves a client's world:
+>
+> | Kind                 | Removed                                                                                                             | Its death                                                               |
+> | -------------------- | ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+> | Champion             | by `ChampionRemoved`, at once                                                                                       | kills it; it is held, and comes back                                    |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise              | starts that wait                                                        |
+> | Inhibitor, nexus     | never                                                                                                               | `BuildingDied` plays its death; it is held, and an inhibitor comes back |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
+> | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
+> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > How each kind leaves a client's world:
 >
@@ -1170,9 +1312,44 @@ Creating messages are the exception, and so are the messages below.
 > `ClockConvergence`, `RegionRemoved`, `RegionAttached`, `RegionAdded`,
 > `SpawnUnit`, `ChainTargets`, `CameraAck` and `MatchIdentity`.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.97 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.96**
+> **In 0.8.13.26–0.9.22.13**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net
+> id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net
+> id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net
+> id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net
+> id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net
+> id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > `SpawnPet` names the pet's owner in its header and carries the new pet's net
 > id in its body, and does nothing where that owner is not held.
@@ -1212,9 +1389,9 @@ Creating messages are the exception, and so are the messages below.
 > `WorldEvent`, `NexusSkin`, `HudDisabled`, `NexusIdle`, `FadeMinions` and
 > `FadeSounds`. A client drops any other.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 1.0.0.86–1.0.0.140**
+> **In 1.0.0.86**
 >
 > A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never
 > applied, and a client does not read past its points: it reads the next path
@@ -1222,15 +1399,126 @@ Creating messages are the exception, and so are the messages below.
 > wrong. The `WaypointAck` is sent as usual and lists that path. A server MUST
 > NOT name, in a group, a unit the client does not yet hold.
 
-<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
 
-> **In 1.0.0.126–4.17**
+> **In 1.0.0.87–1.0.0.95**
+>
+> A server MUST NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never
+> applied, and a client does not read past its points: it reads the next path
+> from inside the one it skipped, so every later path of that message comes out
+> wrong. The `WaypointAck` is sent as usual and lists that path. A server MUST
+> NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong. A server MUST NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never
+> applied, and a client does not read past its points: it reads the next path
+> from inside the one it skipped, so every later path of that message comes out
+> wrong. The `WaypointAck` is sent as usual and lists that path. A server MUST
+> NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong. A server MUST NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never
+> applied, and a client does not read past its points: it reads the next path
+> from inside the one it skipped, so every later path of that message comes out
+> wrong. The `WaypointAck` is sent as usual and lists that path. A server MUST
+> NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A server MUST NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never
+> applied, and a client does not read past its points: it reads the next path
+> from inside the one it skipped, so every later path of that message comes out
+> wrong. The `WaypointAck` is sent as usual and lists that path. A server MUST
+> NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong. A server MUST NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never
+> applied, and a client does not read past its points: it reads the next path
+> from inside the one it skipped, so every later path of that message comes out
+> wrong. The `WaypointAck` is sent as usual and lists that path. A server MUST
+> NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
 >
 > `RegionRemoved` for a region a client does not hold does nothing.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.133 -->
+<!-- holds from 1.0.0.132 up to 3.04.0.78 -->
 
-> **In 1.0.0.126–1.0.0.132**
+> **In 1.0.0.132–3.03**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+
+> **In 3.10–3.13**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+
+> **In 4.4–4.17**
+>
+> `RegionRemoved` for a region a client does not hold does nothing.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net
+> id in its body, and does nothing where that owner is not held.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
 >
 > `SpawnPet` names the pet's owner in its header and carries the new pet's net
 > id in its body, and does nothing where that owner is not held.
@@ -1270,16 +1558,31 @@ Creating messages are the exception, and so are the messages below.
 > applied once an object takes that net id, and its `WaypointAck` is sent as
 > usual.
 
-<!-- holds from 4.1.0.171 up to 4.4.0.1858 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 4.1–4.3**
+> **In 4.4**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is
+> applied once an object takes that net id, and its `WaypointAck` is sent as
+> usual.
 >
 > `EnterSight` and `EnterLocalSight` act on the messages they carry whether or
 > not the client holds the unit they name.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.4–4.20**
+> **In 4.17**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is
+> applied once an object takes that net id, and its `WaypointAck` is sent as
+> usual.
+>
+> `EnterSight` and `EnterLocalSight` act on the messages they carry whether or
+> not the client holds the unit they name.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is
 > applied once an object takes that net id, and its `WaypointAck` is sent as

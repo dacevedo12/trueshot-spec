@@ -6,6 +6,63 @@
   "revisions": [
     {
       "from": "0.8.13.26",
+      "until": "0.9.22.14",
+      "channel": "events",
+      "command": 12,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "A client answers it at once with ClientReady."
+    },
+    {
+      "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 12,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "0.9.25.24",
+      "until": "1.0.0.61",
+      "channel": "events",
+      "command": 12,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "A client answers it at once with ClientReady."
+    },
+    {
+      "from": "1.0.0.61",
+      "until": "1.0.0.74",
+      "channel": "events",
+      "command": 12,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "1.0.0.74",
+      "until": "1.0.0.75",
+      "channel": "events",
+      "command": 12,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "A client answers it at once with ClientReady."
+    },
+    {
+      "from": "1.0.0.75",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 12,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 12,

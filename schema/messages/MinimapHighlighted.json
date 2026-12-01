@@ -29,8 +29,7 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8",
-          "note": "Which part of the minimap blinks. 0 is its camera button, and a server sends only 0; any other value has no defined effect."
+          "type": "u8"
         }
       ]
     },
@@ -51,7 +50,7 @@
     },
     {
       "from": "1.0.0.58",
-      "until": "1.0.0.74",
+      "until": "1.0.0.61",
       "command": 163,
       "channel": "events",
       "direction": "serverToClient",
@@ -61,6 +60,20 @@
           "name": "element",
           "type": "u8",
           "note": "Which part of the minimap blinks; a server sends 0, its camera button. A client acts only once it knows its own champion, and does not check the value: any other has no defined effect."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.61",
+      "until": "1.0.0.74",
+      "command": 163,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "element",
+          "type": "u8"
         }
       ]
     },
@@ -89,13 +102,26 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8",
-          "note": "Which part of the minimap blinks; a server sends 0, its camera button. A client acts only once it knows its own champion, and does not check the value: any other has no defined effect."
+          "type": "u8"
         }
       ]
     },
     {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "command": 168,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "element",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "command": 168,
       "channel": "events",
@@ -119,8 +145,7 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8",
-          "note": "Which part of the minimap blinks. A client acts only once it knows its own champion."
+          "type": "u8"
         }
       ]
     },
@@ -134,8 +159,7 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8",
-          "note": "Which part of the minimap blinks. A client acts only once it knows its own champion."
+          "type": "u8"
         }
       ]
     },
@@ -149,8 +173,7 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8",
-          "note": "Which part of the minimap blinks. A client acts only once it knows its own champion."
+          "type": "u8"
         }
       ]
     },
@@ -164,8 +187,7 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8",
-          "note": "Which part of the minimap blinks. A client acts only once it knows its own champion."
+          "type": "u8"
         }
       ]
     },
@@ -179,8 +201,7 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8",
-          "note": "Which part of the minimap blinks. A client acts only once it knows its own champion."
+          "type": "u8"
         }
       ]
     },
@@ -194,8 +215,7 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8",
-          "note": "Which part of the minimap blinks. A client acts only once it knows its own champion."
+          "type": "u8"
         }
       ]
     },
@@ -231,7 +251,7 @@
     },
     {
       "from": "1.0.0.126",
-      "until": "1.0.0.128",
+      "until": "1.0.0.127",
       "command": 20,
       "channel": "events",
       "direction": "serverToClient",
@@ -245,7 +265,21 @@
       ]
     },
     {
-      "from": "1.0.0.128",
+      "from": "1.0.0.127",
+      "until": "1.0.0.132",
+      "command": 20,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "element",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.132",
       "until": "1.0.0.144",
       "command": 20,
       "channel": "events",

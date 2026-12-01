@@ -2,11 +2,11 @@
   "$schema": "../meta/message.json",
   "message": "ModuleData",
   "system": "joining",
-  "note": "What a server sends to carry data to a module of the client's own. A server need send none.",
+  "note": "What a server sends to carry data to a module of the client's own.",
   "revisions": [
     {
       "from": "3.01.0.1",
-      "until": "3.04.0.78",
+      "until": "3.03.0.198",
       "channel": "events",
       "command": 221,
       "direction": "serverToClient",
@@ -30,6 +30,33 @@
         }
       ],
       "note": "A client takes it even before it is ready to play. Kind 4 has a client act on what the data carries as on a message that had arrived, where its module is present; kind 1 has it keep the data's first byte, module or not; it drops any kind but 1, 2 and 4. What kind 2 does is not shown."
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.04.0.78",
+      "channel": "events",
+      "command": 221,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What the data is for."
+        },
+        {
+          "name": "length",
+          "type": "u16",
+          "note": "How many bytes of data follow; at most 1024."
+        },
+        {
+          "name": "data",
+          "type": "bytes",
+          "size": "length",
+          "note": "Data for a module of the client's own, which the message only carries."
+        }
+      ],
+      "note": "A server need send none. A client takes it even before it is ready to play. Kind 4 has a client act on what the data carries as on a message that had arrived, where its module is present; kind 1 has it keep the data's first byte, module or not; it drops any kind but 1, 2 and 4. What kind 2 does is not shown."
     },
     {
       "from": "3.04.0.78",
@@ -82,7 +109,7 @@
           "note": "Data for a module of the client's own, which the message only carries."
         }
       ],
-      "note": "A client drops it until it is ready to play. Kind 4 has a client act on what the data carries as on a message that had arrived, and it drops any kind but 1, 2 and 4. What kinds 1 and 2 do is not shown."
+      "note": "A server need send none. A client drops it until it is ready to play. Kind 4 has a client act on what the data carries as on a message that had arrived, and it drops any kind but 1, 2 and 4. What kinds 1 and 2 do is not shown."
     },
     {
       "from": "3.7.0.328",
@@ -99,8 +126,7 @@
         },
         {
           "name": "length",
-          "type": "u16",
-          "note": "How many bytes of data follow."
+          "type": "u16"
         },
         {
           "name": "data",
@@ -135,7 +161,7 @@
           "note": "Data for a module of the client's own, which the message only carries."
         }
       ],
-      "note": "A client takes it even before it is ready to play. Kind 1 starts the module, and a client takes exactly 4 bytes of data for it, whatever length says. Kind 2 hands the data to the module, and kind 4 hands it over and then acts on what comes back as on a message that had arrived. Kinds 2 and 4 do nothing until a kind 1 has arrived, and a client drops every other kind."
+      "note": "A server need send none. A client takes it even before it is ready to play. Kind 1 starts the module, and a client takes exactly 4 bytes of data for it, whatever length says. Kind 2 hands the data to the module, and kind 4 hands it over and then acts on what comes back as on a message that had arrived. Kinds 2 and 4 do nothing until a kind 1 has arrived, and a client drops every other kind."
     },
     {
       "from": "3.11.0.306",
@@ -188,7 +214,7 @@
           "note": "Data for a module of the client's own, which the message only carries."
         }
       ],
-      "note": "A client takes it even before it is ready to play. Kind 1 starts the module, a client reading one byte of the data for it. Kind 2 hands the data to the module, and kind 4 hands it over and then acts on the data, or what the module gives back for it, as on a message that had arrived. Until a module has started a client acts only on kind 1, and it drops every kind but 1, 2 and 4."
+      "note": "A server need send none. A client takes it even before it is ready to play. Kind 1 starts the module, a client reading one byte of the data for it. Kind 2 hands the data to the module, and kind 4 hands it over and then acts on the data, or what the module gives back for it, as on a message that had arrived. Until a module has started a client acts only on kind 1, and it drops every kind but 1, 2 and 4."
     },
     {
       "from": "3.14.0.700",
@@ -214,8 +240,7 @@
           "size": "length",
           "note": "Data for a module of the client's own, which the message only carries."
         }
-      ],
-      "note": "A client takes it even before it is ready to play. Until a module is loaded only kind 1 does anything, and a client ignores every kind but 1, 2 and 4."
+      ]
     },
     {
       "from": "4.1.0.171",
@@ -241,8 +266,7 @@
           "size": "length",
           "note": "Data for a module of the client's own, which the message only carries."
         }
-      ],
-      "note": "A client takes it even before it is ready to play. Until a module is loaded only kind 1 does anything, and a client ignores every kind but 1, 2 and 4."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -269,7 +293,7 @@
           "note": "Data for a module of the client's own, which the message only carries."
         }
       ],
-      "note": "A client takes it even before it is ready to play. With kind 4, and only once a module is loaded, a client acts on what the data carries as on a message that had arrived. Until a module is loaded only kind 1 does anything, and a client ignores every kind but 1, 2 and 4. What kinds 1 and 2 do is not shown."
+      "note": "A server need send none. A client takes it even before it is ready to play. With kind 4, and only once a module is loaded, a client acts on what the data carries as on a message that had arrived. Until a module is loaded only kind 1 does anything, and a client ignores every kind but 1, 2 and 4. What kinds 1 and 2 do is not shown."
     }
   ]
 }

@@ -375,12 +375,10 @@
           "name": "how",
           "type": "bits",
           "size": 1,
-          "note": "Which mark it is.",
           "bits": [
             {
               "name": "kind",
               "width": 4,
-              "note": "Which mark it is.",
               "values": {
                 "0": {
                   "name": "here"
@@ -415,6 +413,64 @@
     },
     {
       "from": "1.0.0.124",
+      "until": "1.0.0.126",
+      "channel": "requests",
+      "command": 90,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "Where on the map, along one ground axis, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "The height of the place pinged, in world units."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "Where on the map, along the other ground axis, in world units."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "A network object the mark is on, or zero where it is on open ground."
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "Which mark it is.",
+          "values": {
+            "0": {
+              "name": "here"
+            },
+            "1": {
+              "name": "attackDirection"
+            },
+            "2": {
+              "name": "danger"
+            },
+            "3": {
+              "name": "targetUnaccountedFor"
+            },
+            "4": {
+              "name": "onMyWay"
+            },
+            "5": {
+              "name": "fallBack"
+            },
+            "6": {
+              "name": "comeHere"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.126",
       "until": "1.0.0.127",
       "channel": "requests",
       "command": 90,
@@ -486,6 +542,63 @@
         },
         {
           "name": "y",
+          "type": "f32"
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "Where on the map, along the other ground axis, in world units."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "A network object the mark is on, or zero where it is on open ground."
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "Which mark it is.",
+          "values": {
+            "0": {
+              "name": "here"
+            },
+            "1": {
+              "name": "attackDirection"
+            },
+            "2": {
+              "name": "danger"
+            },
+            "3": {
+              "name": "targetUnaccountedFor"
+            },
+            "4": {
+              "name": "onMyWay"
+            },
+            "5": {
+              "name": "fallBack"
+            },
+            "6": {
+              "name": "comeHere"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.132",
+      "until": "1.0.0.133",
+      "channel": "requests",
+      "command": 91,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "Where on the map, along one ground axis, in world units."
+        },
+        {
+          "name": "y",
           "type": "f32",
           "note": "The height of the place pinged."
         },
@@ -530,7 +643,7 @@
       ]
     },
     {
-      "from": "1.0.0.132",
+      "from": "1.0.0.133",
       "until": "1.0.0.138",
       "channel": "requests",
       "command": 91,
@@ -560,7 +673,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which mark it is. A client sends any of the seven below, and 1 where the mark shows a direction of attack.",
+          "note": "Which mark it is.",
           "values": {
             "0": {
               "name": "here"
@@ -618,7 +731,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which mark it is. A client sends any of the seven below, and 1 where the mark shows a direction of attack.",
+          "note": "Which mark it is.",
           "values": {
             "0": {
               "name": "here"
@@ -735,7 +848,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which mark it is. A client sends any of the seven below, and 1 where the mark shows a direction of attack.",
+          "note": "Which mark it is.",
           "values": {
             "0": {
               "name": "here"
@@ -793,7 +906,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which mark it is. A client sends any of the seven below, and 1 where the mark shows a direction of attack.",
+          "note": "Which mark it is.",
           "values": {
             "0": {
               "name": "here"
@@ -846,7 +959,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which mark it is. A client sends any of the seven below, and 1 where the mark shows a direction of attack.",
+          "note": "Which mark it is.",
           "values": {
             "0": {
               "name": "here"

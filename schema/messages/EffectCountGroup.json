@@ -72,8 +72,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "The whole run of the effect, in seconds, counted from its start: a client takes it as the timeLeft of an EffectCount."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -117,8 +116,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -130,8 +128,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "The whole run of the effect, in seconds, counted from its start: a client takes it as the timeLeft of an EffectCount."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -175,8 +172,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -188,8 +184,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "The whole run of the effect, in seconds, counted from its start: a client takes it as the timeLeft of an EffectCount."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -233,8 +228,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
+      ]
     },
     {
       "from": "1.0.0.109",
@@ -246,8 +240,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "The whole run of the effect, in seconds, counted from its start: a client takes it as the timeLeft of an EffectCount."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -291,8 +284,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -362,8 +354,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "A client takes it as the timeLeft of an EffectCount."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -407,8 +398,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -420,8 +410,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "A client takes it as the timeLeft of an EffectCount."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -465,8 +454,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -478,8 +466,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "A client takes it as the timeLeft of an EffectCount."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -523,8 +510,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -536,8 +522,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "A client takes it as the timeLeft of an EffectCount."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -581,8 +566,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
+      ]
     },
     {
       "from": "1.0.0.125",
@@ -594,8 +578,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "A client takes it as the timeLeft of an EffectCount."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -639,8 +622,7 @@
           },
           "note": "The units, one place each."
         }
-      ],
-      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -710,8 +692,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long the effect has left to run, in seconds: a client takes it as the timeLeft of an EffectCount."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -1280,6 +1261,118 @@
       "fields": [
         {
           "name": "lasts",
+          "type": "f32"
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "entriesEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit carrying the effect."
+              },
+              {
+                "name": "caster",
+                "type": "u32",
+                "note": "The unit that put it there."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which of the unit's effect slots it sits in."
+              },
+              {
+                "name": "stacks",
+                "type": "u8",
+                "note": "How many are stacked there now."
+              }
+            ]
+          },
+          "note": "The units, one place each."
+        }
+      ]
+    },
+    {
+      "from": "3.01.0.1",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 191,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "lasts",
+          "type": "f32"
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "entriesEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit carrying the effect."
+              },
+              {
+                "name": "caster",
+                "type": "u32",
+                "note": "The unit that put it there."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which of the unit's effect slots it sits in."
+              },
+              {
+                "name": "stacks",
+                "type": "u8",
+                "note": "How many are stacked there now."
+              }
+            ]
+          },
+          "note": "The units, one place each."
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.04.0.78",
+      "channel": "events",
+      "command": 191,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "lasts",
           "type": "f32",
           "note": "How long the effect has left to run, in seconds, as EffectCount's timeLeft."
         },
@@ -1328,7 +1421,7 @@
       ]
     },
     {
-      "from": "3.01.0.1",
+      "from": "3.04.0.78",
       "until": "3.6.0.388",
       "channel": "events",
       "command": 191,
@@ -1337,8 +1430,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long the effect has left to run, in seconds, as EffectCount's timeLeft."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -1443,6 +1535,62 @@
     },
     {
       "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 191,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "lasts",
+          "type": "f32"
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "entriesEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit carrying the effect."
+              },
+              {
+                "name": "caster",
+                "type": "u32",
+                "note": "The unit that put it there."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which of the unit's effect slots it sits in."
+              },
+              {
+                "name": "stacks",
+                "type": "u8",
+                "note": "How many are stacked there now."
+              }
+            ]
+          },
+          "note": "The units, one place each."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
       "until": "4.1.0.171",
       "channel": "events",
       "command": 191,
@@ -1565,8 +1713,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long the effect has left to run, in seconds."
+          "type": "f32"
         },
         {
           "name": "runningFor",
@@ -1622,8 +1769,7 @@
       "fields": [
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long the effect has left to run, in seconds."
+          "type": "f32"
         },
         {
           "name": "runningFor",

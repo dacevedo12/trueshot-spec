@@ -40,7 +40,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots. A client fails where it is above 31."
+          "note": "Which of the unit's effect slots."
         },
         {
           "name": "lasts",
@@ -49,7 +49,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
+          "note": "The unit that put it there."
         }
       ]
     },
@@ -64,7 +64,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots. A client fails where it is above 31."
+          "note": "Which of the unit's effect slots."
         },
         {
           "name": "runningFor",
@@ -78,7 +78,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
+          "note": "The unit that put it there."
         }
       ]
     },
@@ -370,8 +370,7 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it has left to run, in seconds from when the message arrives."
+          "type": "f32"
         },
         {
           "name": "caster",
@@ -431,16 +430,14 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it has left to run, in seconds from when the message arrives."
+          "type": "f32"
         },
         {
           "name": "caster",
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ],
-      "note": "It names no effect: it re-times the effect already in the slot and does nothing where the slot is empty."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -462,16 +459,14 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long the effect has left to run, in seconds from when the message arrives."
+          "type": "f32"
         },
         {
           "name": "caster",
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ],
-      "note": "It carries no effect number: a client re-times the effect already in the slot. Where the slot is empty, nothing happens."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -524,16 +519,14 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it has left to run, in seconds."
+          "type": "f32"
         },
         {
           "name": "caster",
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ],
-      "note": "It names no effect: a client re-times the effect already in the slot. Where the slot is empty it does nothing."
+      ]
     },
     {
       "from": "3.03.0.198",
@@ -593,8 +586,7 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ],
-      "note": "It names no effect: it re-times the effect already in the slot and sets its caster, and does nothing where the slot is empty."
+      ]
     },
     {
       "from": "3.6.0.388",
@@ -654,12 +646,11 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ],
-      "note": "It names no effect: it re-times the effect already in the slot and sets its caster, and does nothing where the slot is empty."
+      ]
     },
     {
       "from": "3.10.0.237",
-      "until": "3.13.0.399",
+      "until": "3.11.0.306",
       "channel": "events",
       "command": 47,
       "direction": "serverToClient",
@@ -687,6 +678,36 @@
         }
       ],
       "note": "It names no effect: a client re-times the effect already in the slot, to run for lasts from its arrival, and takes caster as its caster. Where the slot is empty it does nothing."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 47,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the unit's effect slots."
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long the effect has already run, in seconds."
+        },
+        {
+          "name": "lasts",
+          "type": "f32",
+          "note": "How long it has left to run, in seconds."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit that put it there."
+        }
+      ]
     },
     {
       "from": "3.13.0.399",
@@ -746,8 +767,7 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ],
-      "note": "It names no effect: a client re-times the effect already in the slot. Where the slot is empty it does nothing."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -807,8 +827,7 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ],
-      "note": "It names no effect and puts nothing new in the slot: it times again what the slot holds, and does nothing where the slot is empty."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -837,8 +856,7 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ],
-      "note": "It names no effect and puts nothing new in the slot: it times again what the slot holds, and does nothing where the slot is empty."
+      ]
     },
     {
       "from": "4.17.0.233",
@@ -886,21 +904,18 @@
         },
         {
           "name": "runningFor",
-          "type": "f32",
-          "note": "How long the effect counts as having run, in seconds."
+          "type": "f32"
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it runs from now on, in seconds: the effect ends this long after the message arrives."
+          "type": "f32"
         },
         {
           "name": "caster",
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ],
-      "note": "It names no effect and puts nothing new in the slot: it times again what the slot holds, and does nothing where the slot is empty."
+      ]
     },
     {
       "from": "4.20.0.315",

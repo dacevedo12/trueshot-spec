@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MovementBounds",
+  "version": "1.0.0.147",
+  "note": "Laid out as a 1.0.0.147 client takes it.",
+  "bytes": "06000000000000c843000000000000c8430000fa4301",
+  "fields": {
+    "command": 6,
+    "netId": 0,
+    "x": 400,
+    "y": 0,
+    "z": 400,
+    "radius": 500,
+    "flags": {
+      "camera": 1,
+      "unused": 0
+    }
+  }
+}

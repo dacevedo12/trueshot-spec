@@ -59,12 +59,11 @@
           ],
           "note": "Which spell."
         }
-      ],
-      "note": "A client cancels the aiming only where that slot is being aimed, and otherwise does nothing."
+      ]
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.138",
+      "until": "1.0.0.133",
       "channel": "events",
       "command": 140,
       "direction": "serverToClient",
@@ -92,6 +91,34 @@
       "note": "A client cancels the aiming only where that slot is being aimed, and otherwise does nothing."
     },
     {
+      "from": "1.0.0.133",
+      "until": "1.0.0.138",
+      "channel": "events",
+      "command": 140,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "which",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot."
+            },
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where the slot is a summoner slot."
+            }
+          ],
+          "note": "Which spell."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.138",
       "until": "1.0.0.139",
       "channel": "events",
@@ -117,8 +144,7 @@
           ],
           "note": "Which spell."
         }
-      ],
-      "note": "A client cancels the aiming only where that slot is being aimed, and otherwise does nothing."
+      ]
     },
     {
       "from": "1.0.0.139",
@@ -146,8 +172,7 @@
           ],
           "note": "Which spell."
         }
-      ],
-      "note": "A client cancels the aiming only where that slot is being aimed, and otherwise does nothing."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -204,8 +229,7 @@
           ],
           "note": "Which spell."
         }
-      ],
-      "note": "A client cancels the aiming only where that slot is being aimed, and otherwise does nothing."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -233,8 +257,7 @@
           ],
           "note": "Which spell."
         }
-      ],
-      "note": "A client cancels the aiming only where that slot is being aimed, and otherwise does nothing."
+      ]
     },
     {
       "from": "1.0.0.147",
@@ -267,8 +290,7 @@
           ],
           "note": "Which spell."
         }
-      ],
-      "note": "A client cancels the aiming only where that slot is being aimed, and otherwise does nothing."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -408,6 +430,38 @@
     },
     {
       "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 134,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot; all eight bits count."
+        },
+        {
+          "name": "which",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where the slot is a summoner slot."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 134,

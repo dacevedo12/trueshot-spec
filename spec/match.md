@@ -20,9 +20,161 @@ seconds.
 > regeneration over that span, up to their maxima; a dead unit does not
 > advance.
 
-<!-- holds from 0.9.25.24 up to 4.18.0.271 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–4.17**
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A client changes nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> A client changes nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A client changes nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> A client changes nothing it shows for `StatTick`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> A client changes nothing it shows for `StatTick`.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A client changes nothing it shows for `StatTick`.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A client changes nothing it shows for `StatTick`.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A client changes nothing it shows for `StatTick`.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client shows the speed `GameSpeed` sets over its champion. A client changes
+> nothing it shows for `StatTick`.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A client changes nothing it shows for `StatTick`.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > A client shows the speed `GameSpeed` sets over its champion. A client changes
 > nothing it shows for `StatTick`.
@@ -38,9 +190,15 @@ seconds.
 >
 > No unit advances for `StatTick`.
 
-<!-- holds from 0.9.25.36 up to 1.0.0.58 -->
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
-> **In 0.9.25.36–1.0.0.57**
+> **In 0.9.25.36–1.0.0.24**
+>
+> One of 0 sent during a hold leaves the match held. A `Resumed` that arrives while the speed is 0, held or not, sets the match going at the speed it had when the last hold began.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.58 -->
+
+> **In 1.0.0.25–1.0.0.57**
 >
 > A `GameSpeed` other than 0 takes effect at once: sent during a hold, it ends
 > the hold, and a `Resumed` after it changes nothing. One of 0 sent during a hold
@@ -54,23 +212,105 @@ seconds.
 > The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends
 > the hold, and a `Resumed` after it changes nothing.
 
-<!-- holds from 1.0.0.70 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.70 up to 1.0.0.72 -->
 
-> **In 1.0.0.70–1.0.0.96**
+> **In 1.0.0.70–1.0.0.71**
 >
 > The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends
 > the hold, and a `Resumed` after it changes nothing.
 
-<!-- holds from 1.0.0.58 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 1.0.0.58–1.0.0.96**
+> **In 1.0.0.74**
+>
+> The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends
+> the hold, and a `Resumed` after it changes nothing.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> The speed `GameSpeed` sets takes effect at once: sent during a hold, it ends
+> the hold, and a `Resumed` after it changes nothing.
+
+<!-- holds from 1.0.0.58 up to 1.0.0.61 -->
+
+> **In 1.0.0.58–1.0.0.60**
 >
 > A server MUST NOT send `GameSpeed` before the client's own champion exists,
 > because a client given one before then fails.
 
-<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 1.0.0.126–4.17**
+> **In 1.0.0.74**
+>
+> A server MUST NOT send `GameSpeed` before the client's own champion exists,
+> because a client given one before then fails.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> A server MUST NOT send `GameSpeed` before the client's own champion exists,
+> because a client given one before then fails.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> Sent during a hold, `GameSpeed` takes effect as the match resumes.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
@@ -86,9 +326,51 @@ A client asks to hold the match with `Pause`, and to resume it with `Resume`. A
 server MUST attribute each to the connection it arrived on (see [Objects and
 identifiers](objects.md)).
 
-<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.126–4.17**
+> **In 1.0.0.126**
+>
+> A client names no one in `Pause` or `Resume`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client names no one in `Pause` or `Resume`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client names no one in `Pause` or `Resume`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client names no one in `Pause` or `Resume`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client names no one in `Pause` or `Resume`.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client names no one in `Pause` or `Resume`.
+
+<!-- holds from 3.10.0.237 up to 4.5.0.260 -->
+
+> **In 3.10–4.4**
+>
+> A client names no one in `Pause` or `Resume`.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > A client names no one in `Pause` or `Resume`.
 
@@ -101,9 +383,23 @@ identifiers](objects.md)).
 
 A server holds the match with `Paused`.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client reads nothing from `Paused`, keeps the speed it had, and shows
+> nothing.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client reads nothing from `Paused`, keeps the speed it had, and shows
+> nothing.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
 >
 > A client reads nothing from `Paused`, keeps the speed it had, and shows
 > nothing.
@@ -120,9 +416,30 @@ A server holds the match with `Paused`.
 >
 > `Paused` carries how long the hold can last, in seconds.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126**
+>
+> A client begins a hold only where the time `Paused` carries is above zero and
+> the match is not already held.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client begins a hold only where the time `Paused` carries is above zero and
+> the match is not already held.
+
+<!-- holds from 1.0.0.140 up to 4.18.0.271 -->
+
+> **In 1.0.0.140–4.17**
+>
+> A client begins a hold only where the time `Paused` carries is above zero and
+> the match is not already held.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client begins a hold only where the time `Paused` carries is above zero and
 > the match is not already held.
@@ -161,9 +478,35 @@ A server holds the match with `Paused`.
 
 A server ends the hold with `Resumed`.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client reads nothing from `Resumed`. Where the match is held, it goes on at
+> once at the speed it had, with no countdown and no announcement.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> Where the match is held, it goes on at once at the speed it had, with no countdown and no announcement.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client reads nothing from `Resumed`. Where the match is held, it goes on at
+> once at the speed it had, with no countdown and no announcement.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> Where the match is held, it goes on at once at the speed it had, with no countdown and no announcement.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
 >
 > A client reads nothing from `Resumed`. Where the match is held, it goes on at
 > once at the speed it had, with no countdown and no announcement.
@@ -204,9 +547,7 @@ A server ends the hold with `Resumed`.
 
 > **In 1.0.0.151–3.02**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the
-> match stays held. A client shows the countdown only for a tournament's hold,
-> and ignores a `Resumed` with a countdown that arrives while one runs.
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -222,9 +563,7 @@ A server ends the hold with `Resumed`.
 
 > **In 3.04–3.5**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the
-> match stays held. A client shows the countdown only for a tournament's hold,
-> and ignores a `Resumed` with a countdown that arrives while one runs.
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -284,9 +623,23 @@ A server ends the hold with `Resumed`.
 > A client announces who resumed the match even where it was not held, and
 > announces nothing where `Resumed` names no one.
 
-<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 1.0.0.150–3.6**
+> **In 1.0.0.150**
+>
+> A client announces who resumed the match even where it was not held, and
+> announces nothing where `Resumed` names no one.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client announces who resumed the match even where it was not held, and
+> announces nothing where `Resumed` names no one.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
 >
 > A client announces who resumed the match even where it was not held, and
 > announces nothing where `Resumed` names no one.
@@ -331,16 +684,44 @@ A server ends the match with `GameEnded`, saying which side won, and sends
 > A client sends `ClientFinished` every time `GameEnded` arrives in play, while
 > playing a replay too.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 0.9.25.24–0.9.25.35**
 >
 > A client sends `ClientFinished` every time `GameEnded` arrives in play, while
 > playing a replay too.
 
-<!-- holds from 1.0.0.97 up to 1.0.0.124 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 1.0.0.97–1.0.0.123**
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client sends `ClientFinished` every time `GameEnded` arrives in play, while
+> playing a replay too.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client sends `ClientFinished` every time `GameEnded` arrives in play, while
+> playing a replay too.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client sends `ClientFinished` every time `GameEnded` arrives in play, while
+> playing a replay too.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client sends `ClientFinished` every time `GameEnded` arrives in play, while
+> playing a replay too.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
 >
 > A client sends `ClientFinished` every time `GameEnded` arrives in play.
 
@@ -351,12 +732,6 @@ A server ends the match with `GameEnded`, saying which side won, and sends
 > A client sends `ClientFinished` every time `GameEnded` arrives in play, and
 > none while playing a replay.
 
-<!-- holds from 1.0.0.125 up to 1.0.0.126 -->
-
-> **In 1.0.0.125**
->
-> A client sends `ClientFinished` every time `GameEnded` arrives in play.
-
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -364,9 +739,9 @@ A server ends the match with `GameEnded`, saying which side won, and sends
 > A client sends `ClientFinished` every time `GameEnded` arrives in play, while
 > playing a replay too.
 
-<!-- holds from 1.0.0.127 up to 1.0.0.140 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 1.0.0.127–1.0.0.139**
+> **In 1.0.0.132**
 >
 > A client sends `ClientFinished` every time `GameEnded` arrives in play.
 
@@ -394,9 +769,27 @@ A server ends the match with `GameEnded`, saying which side won, and sends
 > A client that receives `GameEnded` while still loading takes it as in play:
 > it records the result and sends `ClientFinished`.
 
-<!-- holds from 1.0.0.58 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.58 up to 1.0.0.61 -->
 
-> **In 1.0.0.58–1.0.0.96**
+> **In 1.0.0.58–1.0.0.60**
+>
+> A client that receives `GameEnded` while still loading leaves at once.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client that receives `GameEnded` while still loading leaves at once.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client that receives `GameEnded` while still loading leaves at once.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > A client that receives `GameEnded` while still loading leaves at once.
 
@@ -436,16 +829,46 @@ A server ends the match with `GameEnded`, saying which side won, and sends
 >
 > Before it leaves, it shows an error where it has no champion of its own yet.
 
-<!-- holds from 1.0.0.150 up to 3.03.0.198 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 1.0.0.150–3.02**
+> **In 1.0.0.150**
 >
 > A client sends `ClientFinished` every time `GameEnded` arrives in play, and
 > none while watching a match or playing a replay.
 
-<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 1.0.0.150–3.6**
+> **In 1.0.0.150**
+>
+> A client that receives
+> `GameEnded` while still loading sends neither `ClientFinished` nor `Exit`.
+> Where it has a champion of its own it leaves at once; otherwise it first shows
+> an error, and leaves once its player dismisses it.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> Where it has a champion of its own it leaves at once; otherwise it first shows an error, and leaves once its player dismisses it.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client that receives
+> `GameEnded` while still loading sends neither `ClientFinished` nor `Exit`.
+> Where it has a champion of its own it leaves at once; otherwise it first shows
+> an error, and leaves once its player dismisses it.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> Where it has a champion of its own it leaves at once; otherwise it first shows an error, and leaves once its player dismisses it.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
 >
 > A client that receives
 > `GameEnded` while still loading sends neither `ClientFinished` nor `Exit`.
@@ -466,9 +889,23 @@ A server ends the match with `GameEnded`, saying which side won, and sends
 >
 > A client that receives `GameEnded` while still loading leaves at once.
 
-<!-- holds from 3.6.0.388 up to 4.4.0.1858 -->
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
-> **In 3.6–4.3**
+> **In 3.6**
+>
+> A client sends `ClientFinished` every time `GameEnded` arrives in play, and
+> not while playing a replay.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client sends `ClientFinished` every time `GameEnded` arrives in play, and
+> not while playing a replay.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
 >
 > A client sends `ClientFinished` every time `GameEnded` arrives in play, and
 > not while playing a replay.
@@ -482,30 +919,57 @@ A server ends the match with `GameEnded`, saying which side won, and sends
 > once; otherwise it first shows an error, and leaves once its player dismisses
 > it.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 4.4–4.20**
+> **In 4.4**
 >
 > A client sends no `ClientFinished` while playing a replay.
 
-<!-- holds from 4.1.0.171 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.1–4.17**
+> **In 4.17**
+>
+> A client sends no `ClientFinished` while playing a replay.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A client sends no `ClientFinished` while playing a replay.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
 >
 > A client that receives `GameEnded` while still loading leaves.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.4–4.17**
+> **In 4.17**
+>
+> A client that receives `GameEnded` while still loading leaves.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
 >
 > A client sends `ClientFinished` every time `GameEnded` arrives in play. One
 > that receives `GameEnded` while still loading sends neither `ClientFinished`
 > nor `Exit`; where it has no champion of its own yet, it first shows an error,
 > and leaves once its player dismisses it.
 
-<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.18–4.20**
+> **In 4.17**
+>
+> A client sends `ClientFinished` every time `GameEnded` arrives in play. One
+> that receives `GameEnded` while still loading sends neither `ClientFinished`
+> nor `Exit`; where it has no champion of its own yet, it first shows an error,
+> and leaves once its player dismisses it.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client sends `ClientFinished` for a `GameEnded` that arrives in play.
 
@@ -517,9 +981,21 @@ A server ends the match with `GameEnded`, saying which side won, and sends
 >
 > A client moves no neutral unit for `VictoryDance`.
 
-<!-- holds from 1.0.0.140 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.140–3.10**
+> **In 1.0.0.140**
+>
+> A client moves no neutral unit for `VictoryDance`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client moves no neutral unit for `VictoryDance`.
+
+<!-- holds from 3.03.0.198 up to 3.11.0.306 -->
+
+> **In 3.03–3.10**
 >
 > A client moves no neutral unit for `VictoryDance`.
 
@@ -562,9 +1038,65 @@ A client also leaves at once on `BotKick` with the action that means leave.
 > A client also leaves as one abandoning the match as its player closes the
 > window, and as an attempt to connect again does not succeed.
 
-<!-- holds from 1.0.0.130 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.130 up to 1.0.0.133 -->
 
-> **In 1.0.0.130–4.20**
+> **In 1.0.0.130–1.0.0.132**
+>
+> A client also sends `Exit` on a server's `Shutdown`, which has it leave at
+> once.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client also sends `Exit` on a server's `Shutdown`, which has it leave at
+> once.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client also sends `Exit` on a server's `Shutdown`, which has it leave at
+> once.
+
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+
+> **In 3.03–3.6**
+>
+> A client also sends `Exit` on a server's `Shutdown`, which has it leave at
+> once.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client also sends `Exit` on a server's `Shutdown`, which has it leave at
+> once.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client also sends `Exit` on a server's `Shutdown`, which has it leave at
+> once.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client also sends `Exit` on a server's `Shutdown`, which has it leave at
+> once.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client also sends `Exit` on a server's `Shutdown`, which has it leave at
+> once.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client also sends `Exit` on a server's `Shutdown`, which has it leave at
 > once.
@@ -597,9 +1129,9 @@ A client also leaves at once on `BotKick` with the action that means leave.
 > A client also leaves as one abandoning the match as its player dismisses the
 > notice that it was dropped for being away.
 
-<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 4.18–4.20**
+> **In 4.20**
 >
 > The action of `BotKick` that means leave is 5.
 
@@ -613,9 +1145,45 @@ A server tells the others that a player's client dropped with
 > A client whose connection drops, while loading or in play, shows its player
 > that it was disconnected, and neither connects again nor leaves.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.133 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.132**
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client shows a notice in chat for `PlayerDisconnected`.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client shows a notice in chat for `PlayerDisconnected`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client shows a notice in chat for `PlayerDisconnected`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> A client shows a notice in chat for `PlayerDisconnected`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client shows a notice in chat for `PlayerDisconnected`.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client shows a notice in chat for `PlayerDisconnected`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
 >
 > A client shows a notice in chat for `PlayerDisconnected`.
 
@@ -655,9 +1223,9 @@ A server tells the others that a player's client dropped with
 >
 > A client shows a notice in chat for `PlayerDisconnected`.
 
-<!-- holds from 0.9.25.24 up to 3.11.0.306 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–3.10**
+> **In 0.9.25.24–1.0.0.60**
 >
 > A client started again for a match in progress knows nothing of it, and joins
 > as at the start: a server takes it through [Joining a match](joining.md)
@@ -667,14 +1235,214 @@ A server tells the others that a player's client dropped with
 > A client the server drops with the reason that means its player was away
 > shows that, and does not connect again.
 
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
 
-> **In 3.11–3.12**
+> **In 1.0.0.61–1.0.0.73**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
 >
 > A client started again for a match in progress knows nothing of it, and joins
-> as at the start: a server takes it through [Joining a match](joining.md) from
-> registering to `StartGame`, with a spawn run that states the field as it
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -719,18 +1487,47 @@ A server tells the others that a player's client dropped with
 > A client dropped during play with the reason that means its player was away
 > shows that, and does not connect again.
 
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 3.14–4.3**
+> **In 4.4**
 >
 > A client started again for a match in progress knows nothing of it, and joins
-> as at the start: a server takes it through [Joining a match](joining.md) from
-> registering to `StartGame`, with a spawn run that states the field as it
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
-> **In 4.4–4.20**
+> **In 4.5–4.16**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client started again for a match in progress knows nothing of it, and joins
+> as at the start: a server takes it through [Joining a match](joining.md)
+> from registering to `StartGame`, with a spawn run that states the field as it
+> stands, and a `ClockSync`.
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client started again for a match in progress knows nothing of it, and joins
 > as at the start: a server takes it through [Joining a match](joining.md)
@@ -748,9 +1545,9 @@ A server tells the others that a player's client dropped with
 > `PlayerDisconnected` names, other than its own, and only on the side the
 > message's flags choose.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.141 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.140**
+> **In 0.9.25.24–0.9.25.35**
 >
 > A client sends `ReconnectedInMatch` on every connection it makes, the first
 > included, with a byte that is 0 where the match is in play and 1 otherwise.
@@ -758,9 +1555,214 @@ A server tells the others that a player's client dropped with
 > `Reconnected` announces that a player came back. A client shows it in chat for
 > any other player, ally or enemy.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
-> **In 0.9.25.24–1.0.0.126**
+> **In 0.9.25.36–1.0.0.24**
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client sends `ReconnectedInMatch` on every connection it makes, the first
+> included, with a byte that is 0 where the match is in play and 1 otherwise.
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client sends `ReconnectedInMatch` on every connection it makes, the first
+> included, with a byte that is 0 where the match is in play and 1 otherwise.
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client sends `ReconnectedInMatch` on every connection it makes, the first
+> included, with a byte that is 0 where the match is in play and 1 otherwise.
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client sends `ReconnectedInMatch` on every connection it makes, the first
+> included, with a byte that is 0 where the match is in play and 1 otherwise.
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client sends `ReconnectedInMatch` on every connection it makes, the first
+> included, with a byte that is 0 where the match is in play and 1 otherwise.
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client sends `ReconnectedInMatch` on every connection it makes, the first
+> included, with a byte that is 0 where the match is in play and 1 otherwise.
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client sends `ReconnectedInMatch` on every connection it makes, the first
+> included, with a byte that is 0 where the match is in play and 1 otherwise.
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client sends `ReconnectedInMatch` on every connection it makes, the first
+> included, with a byte that is 0 where the match is in play and 1 otherwise.
+>
+> `Reconnected` announces that a player came back. A client shows it in chat for
+> any other player, ally or enemy.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client dropped during play connects again only where its player agrees: for
+> the reason 0 it asks, and on a yes connects again, showing that it is
+> reconnecting until it is back or its player cancels. For any other reason but
+> the one that means its player was away, it shows that it could not connect
+> again.
+>
+> Where `Reconnected` names the client's own, the client resynchronises until
+> `ResyncEnded`.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> A client dropped during play connects again only where its player agrees: for
+> the reason 0 it asks, and on a yes connects again, showing that it is
+> reconnecting until it is back or its player cancels. For any other reason but
+> the one that means its player was away, it shows that it could not connect
+> again.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client dropped during play connects again only where its player agrees: for
+> the reason 0 it asks, and on a yes connects again, showing that it is
+> reconnecting until it is back or its player cancels. For any other reason but
+> the one that means its player was away, it shows that it could not connect
+> again.
+>
+> Where `Reconnected` names the client's own, the client resynchronises until
+> `ResyncEnded`.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> A client dropped during play connects again only where its player agrees: for
+> the reason 0 it asks, and on a yes connects again, showing that it is
+> reconnecting until it is back or its player cancels. For any other reason but
+> the one that means its player was away, it shows that it could not connect
+> again.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client dropped during play connects again only where its player agrees: for
+> the reason 0 it asks, and on a yes connects again, showing that it is
+> reconnecting until it is back or its player cancels. For any other reason but
+> the one that means its player was away, it shows that it could not connect
+> again.
+>
+> Where `Reconnected` names the client's own, the client resynchronises until
+> `ResyncEnded`.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client dropped during play connects again only where its player agrees: for
+> the reason 0 it asks, and on a yes connects again, showing that it is
+> reconnecting until it is back or its player cancels. For any other reason but
+> the one that means its player was away, it shows that it could not connect
+> again.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+
+> **In 1.0.0.86–1.0.0.126**
 >
 > A client dropped during play connects again only where its player agrees: for
 > the reason 0 it asks, and on a yes connects again, showing that it is
@@ -813,9 +1815,23 @@ A server tells the others that a player's client dropped with
 > A client sends `ReconnectedInMatch` as the `Registered` naming its own player
 > id arrives, not as the connection is made.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 1.0.0.96–1.0.0.126**
+> **In 1.0.0.96**
+>
+> While it resynchronises, a client ignores `SpawnFromBarracks`, `SpawnUnit` and
+> `CreateNeutral` naming a unit it already holds.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> While it resynchronises, a client ignores `SpawnFromBarracks`, `SpawnUnit` and
+> `CreateNeutral` naming a unit it already holds.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
 >
 > While it resynchronises, a client ignores `SpawnFromBarracks`, `SpawnUnit` and
 > `CreateNeutral` naming a unit it already holds.
@@ -953,9 +1969,41 @@ A server tells the others that a player's client dropped with
 [Objects and identifiers](objects.md#a-soft-reconnect) says what `SoftReconnect`
 does.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.10–4.20**
+> **In 3.10**
+>
+> A server MUST NOT send `SpawnStart` to a client that connects again by itself
+> after a drop: it returns the client to spawning, from which only another
+> `StartGame` brings it back into play.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A server MUST NOT send `SpawnStart` to a client that connects again by itself
+> after a drop: it returns the client to spawning, from which only another
+> `StartGame` brings it back into play.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A server MUST NOT send `SpawnStart` to a client that connects again by itself
+> after a drop: it returns the client to spawning, from which only another
+> `StartGame` brings it back into play.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A server MUST NOT send `SpawnStart` to a client that connects again by itself
+> after a drop: it returns the client to spawning, from which only another
+> `StartGame` brings it back into play.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A server MUST NOT send `SpawnStart` to a client that connects again by itself
 > after a drop: it returns the client to spawning, from which only another
@@ -971,9 +2019,25 @@ does.
 > was: it asks for no status and no version, loads nothing, and keeps every
 > seat, name and identifier it held. A server answers with `SoftReconnect`.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.17–4.20**
+> **In 4.17**
+>
+> A client dropped during play connects again to the same address and port, and
+> shows its player that it is reconnecting until it is back. It goes on where
+> it
+> was: it asks for no status and no version, loads nothing, and keeps every
+> seat, name and identifier it held. A server answers with `SoftReconnect`.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A client dropped during play connects again to the same address and port, and shows its player that it is reconnecting until it is back. It goes on where it was: it asks for no status and no version, loads nothing, and keeps every seat, name and identifier it held.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client dropped during play connects again to the same address and port, and
 > shows its player that it is reconnecting until it is back. It goes on where

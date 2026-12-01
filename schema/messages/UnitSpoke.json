@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "UnitSpoke",
   "system": "communication",
-  "note": "What a client sends when a unit says something on its screen. A server need do nothing with it.",
+  "note": "What a client sends when a unit says something on its screen.",
   "revisions": [
     {
       "from": "0.8.13.26",
@@ -45,7 +45,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "The header names the unit speaking, except for kind 1, which no unit speaks: there it names a unit with a mind the client holds, and a client holding none it can name sends nothing."
+      "note": "A server need do nothing with it. The header names the unit speaking, except for kind 1, which no unit speaks: there it names a unit with a mind the client holds, and a client holding none it can name sends nothing."
     },
     {
       "from": "0.9.22.14",
@@ -72,8 +72,7 @@
         },
         {
           "name": "kind",
-          "type": "u8",
-          "note": "0 for text a client sends on a script's behalf. 1 for one of the client's own error texts, each distinct text sent once per session."
+          "type": "u8"
         },
         {
           "name": "unused",
@@ -130,7 +129,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "The header names the unit speaking."
+      "note": "A server need do nothing with it. The header names the unit speaking."
     },
     {
       "from": "1.0.0.61",
@@ -156,8 +155,7 @@
         },
         {
           "name": "kind",
-          "type": "u8",
-          "note": "0 for text a client sends on a script's behalf. 1 for one of the client's own error texts, each distinct text sent once per session."
+          "type": "u8"
         },
         {
           "name": "unused",
@@ -215,7 +213,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "The header names the unit speaking."
+      "note": "A server need do nothing with it. The header names the unit speaking."
     },
     {
       "from": "1.0.0.75",
@@ -241,8 +239,7 @@
         },
         {
           "name": "kind",
-          "type": "u8",
-          "note": "0 for text a client sends on a script's behalf. 1 for one of the client's own error texts, each distinct text sent once per session."
+          "type": "u8"
         },
         {
           "name": "unused",
@@ -300,7 +297,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "The header names the unit speaking."
+      "note": "A server need do nothing with it. The header names the unit speaking."
     },
     {
       "from": "1.0.0.97",
@@ -385,7 +382,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "The header names the unit speaking."
+      "note": "A server need do nothing with it. The header names the unit speaking."
     },
     {
       "from": "1.0.0.133",
@@ -431,6 +428,53 @@
     },
     {
       "from": "1.0.0.138",
+      "until": "1.0.0.140",
+      "channel": "requests",
+      "command": 27,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "A value the client takes from the unit that speaks; what it names is not recorded."
+        },
+        {
+          "name": "unknown",
+          "type": "f32",
+          "note": "A client writes 2."
+        },
+        {
+          "name": "unknownToo",
+          "type": "u32",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "kind",
+          "type": "u8"
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unusedToo",
+          "type": "u32",
+          "note": "Where a level script makes a unit speak, a client writes the third value that script gave; otherwise zero."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated",
+          "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
+        }
+      ],
+      "note": "The header names the unit speaking."
+    },
+    {
+      "from": "1.0.0.140",
       "until": "1.0.0.141",
       "channel": "requests",
       "command": 27,
@@ -475,7 +519,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "The header names the unit speaking."
+      "note": "A server need do nothing with it. The header names the unit speaking."
     },
     {
       "from": "1.0.0.141",
@@ -615,7 +659,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "The header names the unit speaking."
+      "note": "A server need do nothing with it. The header names the unit speaking."
     },
     {
       "from": "3.11.0.306",
@@ -666,7 +710,54 @@
     },
     {
       "from": "3.12.0.251",
-      "until": "3.15.0.244",
+      "until": "3.13.0.399",
+      "channel": "requests",
+      "command": 24,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "A value the client takes from the unit that speaks; what it names is not recorded."
+        },
+        {
+          "name": "unknown",
+          "type": "u32"
+        },
+        {
+          "name": "unknownToo",
+          "type": "u32",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unusedToo",
+          "type": "u32",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated",
+          "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
+        }
+      ],
+      "note": "The header names the unit speaking."
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
       "channel": "requests",
       "command": 24,
       "direction": "clientToServer",
@@ -710,10 +801,152 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
+      "note": "A server need do nothing with it. The header names the unit speaking."
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "3.15.0.244",
+      "channel": "requests",
+      "command": 24,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "A value the client takes from the unit that speaks; what it names is not recorded."
+        },
+        {
+          "name": "unknown",
+          "type": "u32",
+          "note": "A client writes 1073741824."
+        },
+        {
+          "name": "unknownToo",
+          "type": "u32",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unusedToo",
+          "type": "u32",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated"
+        }
+      ],
       "note": "The header names the unit speaking."
     },
     {
       "from": "3.15.0.244",
+      "until": "4.4.0.1858",
+      "channel": "requests",
+      "command": 24,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unknown",
+          "type": "u32",
+          "note": "A client writes 1073741824."
+        },
+        {
+          "name": "unknownToo",
+          "type": "u32",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unusedToo",
+          "type": "u32",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "length",
+          "type": "u32",
+          "note": "The text's length in bytes, counting its zero byte; at most 1024."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "length"
+        }
+      ],
+      "note": "The header names the unit speaking."
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.5.0.260",
+      "channel": "requests",
+      "command": 24,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unknown",
+          "type": "u32",
+          "note": "A client writes 1073741824."
+        },
+        {
+          "name": "unknownToo",
+          "type": "u32",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "unusedToo",
+          "type": "u32",
+          "note": "A client writes zero."
+        },
+        {
+          "name": "length",
+          "type": "u32",
+          "note": "The text's length in bytes, counting its zero byte; at most 1024."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "length",
+          "note": "What the unit says."
+        }
+      ],
+      "note": "A server need do nothing with it. The header names the unit speaking."
+    },
+    {
+      "from": "4.5.0.260",
       "until": "4.10.0.369",
       "channel": "requests",
       "command": 24,

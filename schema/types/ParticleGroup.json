@@ -57,7 +57,7 @@
         {
           "name": "flags",
           "type": "u16",
-          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself. Bits 9 to 15 have no effect."
+          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself."
         },
         {
           "name": "targetBone",
@@ -140,7 +140,7 @@
         {
           "name": "flags",
           "type": "u16",
-          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled to the bound unit's bounding box and its effect scale (to 1 where the bound object cannot be attacked), only where the client holds the unit boundTo names. Bits 2, 16, 64, 128 and 256, and bits 9 to 15, have no effect."
+          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself."
         },
         {
           "name": "targetBone",
