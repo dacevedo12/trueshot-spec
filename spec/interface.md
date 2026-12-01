@@ -316,12 +316,6 @@ point for a player's view with `CameraBehaviour`.
 > arrives, and answers with `CameraLock`; `CameraLockSet` changes it for the
 > match without changing those settings.
 
-<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
-
-> **In 1.0.0.97–1.0.0.109**
->
-> `CameraLockSet` changes it for the match without changing those settings.
-
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
@@ -434,9 +428,9 @@ A server locks or unlocks kinds of input, such as movement, spells or the
 shop, with `InputLock` or `InputLockToggled`. A message that locks the shop
 alone closes the shop and turns off its key.
 
-<!-- holds from 0.9.22.16 up to 0.9.25.36 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.22.16–0.9.25.35**
+> **In 0.9.25.24–0.9.25.35**
 >
 > A client locks and unlocks its own input too, and tells the server each time:
 > `InputLocksFlipped` for the locks it flipped, as when a camera move a script
@@ -450,13 +444,6 @@ alone closes the shop and turns off its key.
 > A client keeps every lock a message sets or clears, and later input obeys
 > them, but it acts on a lock at once only where the message's mask is exactly
 > one of 1, 4, 8, 16, 32 or 128.
-
-<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
-
-> **In 0.9.25.36–1.0.0.24**
->
-> A client keeps every lock a message sets or clears, but it acts on a lock at
-> once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.58 -->
 
@@ -475,26 +462,12 @@ alone closes the shop and turns off its key.
 > them, but it acts on a lock at once only where the message's mask is exactly
 > one of 1, 4, 8, 16, 32 or 128.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
-
-> **In 1.0.0.61–1.0.0.73**
->
-> A client keeps every lock a message sets or clears, but it acts on a lock at
-> once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
-
 <!-- holds from 1.0.0.74 up to 1.0.0.111 -->
 
 > **In 1.0.0.74–1.0.0.110**
 >
 > A client keeps every lock a message sets or clears, but acts on a lock at once
 > only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
-
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> A client keeps every lock a message sets or clears, but it acts on a lock at
-> once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -504,26 +477,12 @@ alone closes the shop and turns off its key.
 > them, but it acts on a lock at once only where the message's mask is exactly
 > one of 1, 4, 8, 16, 32 or 128.
 
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> A client keeps every lock a message sets or clears, but it acts on a lock at
-> once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
-
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
 >
 > A client keeps every lock a message sets or clears, but acts on a lock at once
 > only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
-
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 1.0.0.133–1.0.0.139**
->
-> A client keeps every lock a message sets or clears, but it acts on a lock at
-> once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -532,13 +491,6 @@ alone closes the shop and turns off its key.
 > A client keeps every lock a message sets or clears, and later input obeys
 > them, but it acts on a lock at once only where the message's mask is exactly
 > one of 1, 4, 8, 16, 32 or 128.
-
-<!-- holds from 1.0.0.141 up to 1.0.0.147 -->
-
-> **In 1.0.0.141–1.0.0.146**
->
-> A client keeps every lock a message sets or clears, but it acts on a lock at
-> once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
 
 <!-- holds from 1.0.0.147 up to 1.0.0.148 -->
 
@@ -549,9 +501,9 @@ alone closes the shop and turns off its key.
 > other lock a message sets or clears, and later input obeys them, but for the
 > shop lock only in the tutorial.
 
-<!-- holds from 1.0.0.148 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 1.0.0.148–1.0.0.150**
+> **In 1.0.0.150**
 >
 > A client keeps every lock a message sets or clears, but acts on a lock at
 > once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.

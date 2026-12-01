@@ -349,7 +349,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -372,8 +372,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -426,7 +425,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -449,8 +448,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -503,7 +501,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -526,8 +524,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -587,7 +584,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -610,8 +607,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -758,7 +754,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -781,8 +777,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -1278,7 +1273,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -1301,8 +1296,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -1363,7 +1357,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -1386,8 +1380,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -1535,7 +1528,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -1558,8 +1551,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -1707,7 +1699,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -1730,8 +1722,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -2237,7 +2228,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -2263,8 +2254,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -2332,7 +2322,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -2358,8 +2348,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -2431,7 +2420,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -2457,8 +2446,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },
@@ -2632,7 +2620,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "note": "Which tracker it goes in.",
           "values": {
             "0": {
               "name": "primary"
@@ -2658,8 +2646,7 @@
               "name": "complete"
             },
             "2": {
-              "name": "remove",
-              "note": "Take it from the tracker at once; a quest held back takes its place."
+              "name": "remove"
             }
           }
         },

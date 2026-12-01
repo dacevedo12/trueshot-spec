@@ -91,26 +91,19 @@ gives the client its own client id.
 > `agreement` is 1, before any create message, because a client given a create
 > message before that `VersionSync` stops.
 
-<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.22.14–0.9.25.23**
->
-> A client takes a client id only from 0 to 252, so a server MUST give each
-> player a client id in that range.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
-
-> **In 0.9.25.24–1.0.0.60**
+> **In 0.9.25.24–0.9.25.35**
 >
 > A client takes a client id only from 0 to 252, and leaves on any other, so a
 > server MUST give each player a client id in that range.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 1.0.0.61–1.0.0.73**
+> **In 1.0.0.25–1.0.0.60**
 >
-> A client takes a client id only from 0 to 252, so a server MUST give each
-> player a client id in that range.
+> A client takes a client id only from 0 to 252, and leaves on any other, so a
+> server MUST give each player a client id in that range.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -197,26 +190,12 @@ gives the client its own client id.
 > `agreement` is 1, before any create message, because a client given a create
 > message before that `VersionSync` stops.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> A client takes a client id only from 0 to 252, so a server MUST give each
-> player a client id in that range.
-
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
 > A client takes a client id only from 0 to 252, and leaves on any other, so a
 > server MUST give each player a client id in that range.
-
-<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
-
-> **In 1.0.0.97–1.0.0.109**
->
-> A client takes a client id only from 0 to 252, so a server MUST give each
-> player a client id in that range.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -231,26 +210,12 @@ gives the client its own client id.
 > `CreateNeutral`, `SpawnUnit`, `MapProp` or `SpawnPet`, because a client given
 > one of them before that `VersionSync` stops.
 
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> A client takes a client id only from 0 to 252, so a server MUST give each
-> player a client id in that range.
-
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
 > A client takes a client id only from 0 to 252, and leaves on any other, so a
 > server MUST give each player a client id in that range.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> A client takes a client id only from 0 to 252, so a server MUST give each
-> player a client id in that range.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -292,13 +257,6 @@ gives the client its own client id.
 > A client acts on that `Registered` alone and ignores every other, so it pairs
 > no other player's player id with a client id.
 
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 1.0.0.133–1.0.0.139**
->
-> A client takes a client id only from 0 to 252, so a server MUST give each
-> player a client id in that range.
-
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
@@ -306,31 +264,32 @@ gives the client its own client id.
 > A client takes a client id only from 0 to 252, and leaves on any other, so a
 > server MUST give each player a client id in that range.
 
-<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 1.0.0.141–1.0.0.149**
->
-> A client takes a client id only from 0 to 252, so a server MUST give each
-> player a client id in that range.
-
-<!-- holds from 1.0.0.150 up to 3.04.0.78 -->
-
-> **In 1.0.0.150–3.03**
+> **In 1.0.0.150**
 >
 > A client takes a client id only from 0 to 252, and leaves on any other but
 > 4294967295, for which it waits on as if given none; a server MUST give each
 > player a client id in that range.
 
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
-> **In 3.04–3.5**
+> **In 3.03**
 >
-> A client takes a client id only from 0 to 252, so a server MUST give each
+> A client takes a client id only from 0 to 252, and leaves on any other but
+> 4294967295, for which it waits on as if given none; a server MUST give each
 > player a client id in that range.
 
-<!-- holds from 3.6.0.388 up to 3.11.0.306 -->
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
-> **In 3.6–3.10**
+> **In 3.6**
+>
+> A client takes a client id only from 0 to 252, and leaves on any other, so a
+> server MUST give each player a client id in that range.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
 >
 > A client takes a client id only from 0 to 252, and leaves on any other, so a
 > server MUST give each player a client id in that range.
@@ -356,12 +315,6 @@ gives the client its own client id.
 > A client shows a chat line from a seat it has had no `Registered` for, but
 > without the sender's name.
 
-<!-- holds from 4.1.0.171 up to 4.4.0.1858 -->
-
-> **In 4.1–4.3**
->
-> Registration pairs each player id with a client id.
-
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -373,12 +326,6 @@ gives the client its own client id.
 > that
 > range.
 
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> A client takes a client id only from 0 to 252, and leaves on any other, so a server MUST give each player a client id in that range.
-
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
@@ -389,12 +336,6 @@ gives the client its own client id.
 > and leaves on any other, so a server MUST give each player a client id in
 > that
 > range.
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> A client takes a client id only from 0 to 252, and leaves on any other, so a server MUST give each player a client id in that range.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -418,9 +359,15 @@ gives the client its own client id.
 place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name
 a player by player id; `SeatLoadProgress` names both.
 
-<!-- holds from 0.9.22.14 up to 1.0.0.58 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.22.14–1.0.0.57**
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client finds a seat's client id through its player id.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.58 -->
+
+> **In 1.0.0.25–1.0.0.57**
 >
 > A client finds a seat's client id through its player id.
 
@@ -431,9 +378,21 @@ a player by player id; `SeatLoadProgress` names both.
 > Whether a client finds a seat's client id through its player id is not
 > recorded.
 
-<!-- holds from 1.0.0.74 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.87 -->
 
-> **In 1.0.0.74–1.0.0.110**
+> **In 1.0.0.74–1.0.0.86**
+>
+> A client finds a seat's client id through its player id.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client finds a seat's client id through its player id.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
 >
 > A client finds a seat's client id through its player id.
 
@@ -444,9 +403,15 @@ a player by player id; `SeatLoadProgress` names both.
 > Whether a client finds a seat's client id through its player id is not
 > recorded.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 1.0.0.132–1.0.0.140**
+> **In 1.0.0.132**
+>
+> A client finds a seat's client id through its player id.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
 >
 > A client finds a seat's client id through its player id.
 
@@ -456,9 +421,45 @@ a player by player id; `SeatLoadProgress` names both.
 >
 > A client finds a seat's client id through its player id.
 
-<!-- holds from 3.03.0.198 up to 4.21.0.0 -->
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
-> **In 3.03–4.20**
+> **In 3.03**
+>
+> A client finds a seat's client id through its player id.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client finds a seat's client id through its player id.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client finds a seat's client id through its player id.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client finds a seat's client id through its player id.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client finds a seat's client id through its player id.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client finds a seat's client id through its player id.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client finds a seat's client id through its player id.
 
@@ -734,13 +735,6 @@ Among the identifiers with that top byte are these:
 > Every object a map places carries the identifier its name gives, turrets,
 > navigation points and props among them.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
-
-> **In 1.0.0.61–1.0.0.73**
->
-> Every object a map places carries the identifier its name gives, turrets and
-> navigation points among them.
-
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
@@ -773,13 +767,6 @@ Among the identifiers with that top byte are these:
 > | 3    | `Barracks_T1_C1`, `Barracks_T2_C1`, `HQ_T1`, `HQ_T2`, `OrderShop01`, `ChaosShop01`, `____P_Chaos_Spawn_Barracks__C01`                                                         |
 > | 4    | `Barracks_T1_L1`, `Barracks_T1_R1`, `Barracks_T2_L1`, `Barracks_T2_R1`, `HQ_T1`, `HQ_T2`, `OrderShop01`, `chaosShop01`, the four spawn points named `__P_…L01` and `__P_…R01` |
 
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
-
-> **In 1.0.0.75–1.0.0.85**
->
-> Every object a map places carries the identifier its name gives, turrets and
-> navigation points among them.
-
 <!-- holds from 1.0.0.86 up to 3.11.0.306 -->
 
 > **In 1.0.0.86–3.10**
@@ -797,9 +784,18 @@ Among the identifiers with that top byte are these:
 > | 3    | `Barracks_T1_C1`, `Barracks_T2_C1`, `HQ_T1`, `HQ_T2`, `OrderShop01`, `ChaosShop01`, `____P_Chaos_Spawn_Barracks__C01`                                                         |
 > | 4    | `Barracks_T1_L1`, `Barracks_T1_R1`, `Barracks_T2_L1`, `Barracks_T2_R1`, `HQ_T1`, `HQ_T2`, `OrderShop01`, `chaosShop01`, the four spawn points named `__P_…L01` and `__P_…R01` |
 
-<!-- holds from 1.0.0.87 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
 
-> **In 1.0.0.87–1.0.0.96**
+> **In 1.0.0.87–1.0.0.95**
+>
+> | Map  | Holds                                                                                                                 |
+> | ---- | --------------------------------------------------------------------------------------------------------------------- |
+> | 1, 2 | the six `Barracks` names, `HQ_T1`, `HQ_T2`, `orderShop01`, `chaosShop01`, the six spawn points named `__P_…`          |
+> | 3    | `Barracks_T1_C1`, `Barracks_T2_C1`, `HQ_T1`, `HQ_T2`, `OrderShop01`, `ChaosShop01`, `____P_Chaos_Spawn_Barracks__C01` |
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > | Map  | Holds                                                                                                                  |
 > | ---- | ---------------------------------------------------------------------------------------------------------------------- |
@@ -1004,16 +1000,264 @@ A server MUST name each object a map holds by the identifier its name gives.
 > the building keeps its own identifier, and each `PlaceTurret` makes another
 > turret.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–0.9.25.35**
 >
 > `CreateTurret` gives a net id to a turret the map already holds, matched by
 > name. Given to a turret that already has one, it gives it a second.
 
-<!-- holds from 0.9.25.24 up to 3.14.0.700 -->
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
-> **In 0.9.25.24–3.13**
+> **In 0.9.25.36–1.0.0.24**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 1.0.0.150–3.6**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by name.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> `CreateTurret` gives a net id to a turret the map already holds, matched by
+> name. Given to a turret that already has one, it gives it a second.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> Both ids name the turret.
+
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 1.0.0.150–3.6**
+>
+> Both ids name the turret.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> Both ids name the turret.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
 >
 > Both ids name the turret.
 
@@ -1096,13 +1340,6 @@ A server MUST name each object a map holds by the identifier its name gives.
 > second in every message but `LevelUp`, `Path`, `PathWithSpeed`,
 > `EnterTeamSight` and `LeaveTeamSight`, which do nothing under it.
 
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> One naming no turret removes any object holding its net id, and nothing takes
-> the id.
-
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
@@ -1142,9 +1379,30 @@ what each message that takes a unit out of view does.
 > An inhibitor `BuildingDied` names is held. [Combat](combat.md) says what
 > becomes of a nexus.
 
-<!-- holds from 1.0.0.96 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 1.0.0.96–3.10**
+> **In 1.0.0.96**
+>
+> A client removes a region once its lifetime reaches 0, so a region given a
+> lifetime of 0 does not last.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client removes a region once its lifetime reaches 0, so a region given a
+> lifetime of 0 does not last.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client removes a region once its lifetime reaches 0, so a region given a
+> lifetime of 0 does not last.
+
+<!-- holds from 1.0.0.132 up to 3.11.0.306 -->
+
+> **In 1.0.0.132–3.10**
 >
 > A client removes a region once its lifetime reaches 0, so a region given a
 > lifetime of 0 does not last.
@@ -1184,18 +1442,11 @@ what each message that takes a unit out of view does.
 
 > **In 4.5–4.16**
 >
-> How each kind leaves a client's world:
->
-> | Kind                 | Removed                                                                                                             | Its death                                                               |
-> | -------------------- | ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-> | Champion             | by `ChampionRemoved`, at once                                                                                       | kills it; it is held, and comes back                                    |
-> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise              | starts that wait                                                        |
-> | Inhibitor, nexus     | never                                                                                                               | `BuildingDied` plays its death; it is held, and an inhibitor comes back |
-> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
-> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
-> | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
-> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
+> | Kind     | Removed                                                                                                             | Its death                            |
+> | -------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+> | Champion | by `ChampionRemoved`, at once                                                                                       | kills it; it is held, and comes back |
+> | Missile  | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                      |
+> | Region   | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                      |
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -1235,16 +1486,16 @@ Each stage either marks or removes.
 >
 > The stage of `SoftReconnect` that marks is 0.
 
-<!-- holds from 1.0.0.147 up to 1.0.0.148 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 1.0.0.147**
+> **In 1.0.0.150**
 >
 > A client reads only the two lowest bits of the stage: a stage with both clear
 > marks, and any other removes.
 
-<!-- holds from 1.0.0.150 up to 3.14.0.700 -->
+<!-- holds from 3.03.0.198 up to 3.14.0.700 -->
 
-> **In 1.0.0.150–3.13**
+> **In 3.03–3.13**
 >
 > A client reads only the two lowest bits of the stage: a stage with both clear
 > marks, and any other removes.
@@ -1257,9 +1508,30 @@ Each stage either marks or removes.
 > keeping the id on it, `ParticlesCreated` included: a marked object holding a
 > new particle's net id is removed before the particle is created.
 
-<!-- holds from 1.0.0.151 up to 4.21.0.0 -->
+<!-- holds from 3.03.0.198 up to 3.14.0.700 -->
 
-> **In 1.0.0.151–4.20**
+> **In 3.03–3.13**
+>
+> A create message for a marked net id replaces the marked object rather than
+> keeping the id on it.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A create message for a marked net id replaces the marked object rather than
+> keeping the id on it.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A create message for a marked net id replaces the marked object rather than
+> keeping the id on it.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A create message for a marked net id replaces the marked object rather than
 > keeping the id on it.
@@ -1419,7 +1691,7 @@ Creating messages are the exception, and so are the messages below.
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong. A server MUST NOT name, in a group, a unit the client does not yet hold.
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -1435,7 +1707,7 @@ Creating messages are the exception, and so are the messages below.
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong. A server MUST NOT name, in a group, a unit the client does not yet hold.
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -1467,7 +1739,7 @@ Creating messages are the exception, and so are the messages below.
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong. A server MUST NOT name, in a group, a unit the client does not yet hold.
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1611,13 +1883,6 @@ Creating messages are the exception, and so are the messages below.
 > **In 4.20**
 >
 > `SpawnPet` takes the net id in its header for the new pet.
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> Where the owner its body names is not held it creates nothing, but still
-> removes any object holding that net id.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

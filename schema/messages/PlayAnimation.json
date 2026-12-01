@@ -299,8 +299,7 @@
           "size": "terminated",
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
-      ],
-      "note": "Every play blends in over a blend time of 0.2 seconds."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -535,8 +534,7 @@
           "size": "terminated",
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
-      ],
-      "note": "Every play blends in over a blend time of 0.2 seconds."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -669,8 +667,7 @@
             },
             {
               "name": "locked",
-              "width": 1,
-              "note": "Whether the unit's own character data can opt out is not recorded."
+              "width": 1
             },
             {
               "name": "fadeAtEnd",
@@ -874,7 +871,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried: the animation starts from its beginning."
+      "note": "No start point is carried: the animation starts from its beginning."
     },
     {
       "from": "1.0.0.96",
@@ -1045,7 +1042,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried: the animation starts from its beginning."
+      "note": "No start point is carried: the animation starts from its beginning."
     },
     {
       "from": "1.0.0.110",
@@ -1216,7 +1213,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried: the animation starts from its beginning."
+      "note": "No start point is carried: the animation starts from its beginning."
     },
     {
       "from": "1.0.0.117",
@@ -1301,7 +1298,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried: the animation starts from its beginning."
+      "note": "No start point is carried: the animation starts from its beginning."
     },
     {
       "from": "1.0.0.119",
@@ -1386,7 +1383,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried: the animation starts from its beginning."
+      "note": "No start point is carried: the animation starts from its beginning."
     },
     {
       "from": "1.0.0.124",
@@ -1471,7 +1468,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried: the animation starts from its beginning."
+      "note": "No start point is carried: the animation starts from its beginning."
     },
     {
       "from": "1.0.0.125",
@@ -1556,7 +1553,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried: the animation starts from its beginning."
+      "note": "No start point is carried: the animation starts from its beginning."
     },
     {
       "from": "1.0.0.126",
@@ -3408,8 +3405,7 @@
           "size": "terminated",
           "note": "Nothing plays for a name the unit does not have."
         }
-      ],
-      "note": "scaleTime and startProgress are applied only where above zero."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -3473,8 +3469,7 @@
           "size": "terminated",
           "note": "Nothing plays for a name the unit does not have."
         }
-      ],
-      "note": "scaleTime and startProgress are applied only where above zero."
+      ]
     },
     {
       "from": "4.13.0.265",
@@ -3543,8 +3538,7 @@
           "size": "terminated",
           "note": "Nothing plays for a name the unit does not have."
         }
-      ],
-      "note": "scaleTime and startProgress are applied only where above zero."
+      ]
     },
     {
       "from": "4.17.0.233",
@@ -3684,8 +3678,7 @@
           "size": "terminated",
           "note": "Nothing plays for a name the unit does not have."
         }
-      ],
-      "note": "scaleTime and startProgress are applied only where above zero."
+      ]
     },
     {
       "from": "4.20.0.315",

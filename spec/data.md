@@ -24,9 +24,21 @@ that packs them into archives keeps the same paths inside.
 line each: a file name and a quality number. Each object's own file sits beside
 it and gives its name.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.97 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.96**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client creates no object from a name holding `_Destroyed`.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
+
+> **In 0.9.25.24–1.0.0.86**
+>
+> A client creates no object from a name holding `_Destroyed`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > A client creates no object from a name holding `_Destroyed`.
 
@@ -36,9 +48,57 @@ it and gives its name.
 >
 > A client creates no object from a name holding `_Destroyed`.
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.140–4.20**
+> **In 1.0.0.140**
+>
+> A client creates no object from a name holding `_Destroyed`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client creates no object from a name holding `_Destroyed`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client creates no object from a name holding `_Destroyed`.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client creates no object from a name holding `_Destroyed`.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client creates no object from a name holding `_Destroyed`.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client creates no object from a name holding `_Destroyed`.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client creates no object from a name holding `_Destroyed`.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client creates no object from a name holding `_Destroyed`.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client creates no object from a name holding `_Destroyed`.
 
@@ -77,9 +137,15 @@ names from the files.
 > A name holding `_FB` still makes an object, though not one of the kind its
 > other words name.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 0.9.25.24–1.0.0.86**
+>
+> A client creates no object from a name holding `_FB` either.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > A client creates no object from a name holding `_FB` either.
 
@@ -89,9 +155,57 @@ names from the files.
 >
 > A client creates no object from a name holding `_FB` either.
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.140–4.20**
+> **In 1.0.0.140**
+>
+> A client creates no object from a name holding `_FB` either.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client creates no object from a name holding `_FB` either.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client creates no object from a name holding `_FB` either.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client creates no object from a name holding `_FB` either.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client creates no object from a name holding `_FB` either.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client creates no object from a name holding `_FB` either.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client creates no object from a name holding `_FB` either.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client creates no object from a name holding `_FB` either.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client creates no object from a name holding `_FB` either.
 
@@ -156,17 +270,23 @@ names from the files.
 > name exists, a client reads that instead, which holds its name within it; only
 > a `.sco` gives its name on its `Name=` line.
 
-<!-- holds from 1.0.0.150 up to 3.03.0.198 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 1.0.0.150–3.02**
+> **In 1.0.0.150**
 >
 > `room.dsc` lists each object as a `.sco`. Where a binary `.SCB` of the same
 > name exists, a client reads that instead, which holds its name within it;
 > only a `.sco` gives its name on its `Name=` line.
 
-<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
 
-> **In 3.03–3.6**
+> **In 1.0.0.151–3.02**
+>
+> `room.dsc` lists each object as a `.sco`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
 >
 > A word an object's path as `room.dsc` lists it holds anywhere, matched with
 > its case, says what the object is, not the name its file gives, the first
@@ -178,11 +298,27 @@ names from the files.
 > name exists, a client reads that instead, which holds its name within it; only
 > a `.sco` gives its name on its `Name=` line.
 
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
 
-> **In 3.7–3.9**
+> **In 3.04–3.5**
 >
-> Each object's file is `.sco` as text or `.SCB` as binary.
+> A word an object's path as `room.dsc` lists it holds anywhere, matched with its case, says what the object is, not the name its file gives, the first match winning: a minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a turret.
+>
+> `room.dsc` lists each object as a `.sco`.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A word an object's path as `room.dsc` lists it holds anywhere, matched with
+> its case, says what the object is, not the name its file gives, the first
+> match winning: a minion spawner's `Spawn_Barracks` is tested before
+> `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
+> turret. A path holding `AIPath` makes no object.
+>
+> `room.dsc` lists each object as a `.sco`. Where a binary `.SCB` of the same
+> name exists, a client reads that instead, which holds its name within it; only
+> a `.sco` gives its name on its `Name=` line.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -190,12 +326,6 @@ names from the files.
 >
 > Each object's file is `.sco` as text or `.SCB` as binary, and gives its name
 > on its `Name=` line.
-
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> Each object's file is `.sco` as text or `.SCB` as binary.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -214,9 +344,15 @@ names from the files.
 > `.SCB` as binary, holding its name in its header. Where both exist, a client
 > reads the `.SCB`, and the `.sco` only where there is no `.SCB`.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 4.4–4.17**
+> **In 4.4**
+>
+> A client creates no object the map's object list below already holds.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > A client creates no object the map's object list below already holds.
 

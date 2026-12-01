@@ -4,9 +4,36 @@ With `Replication` a server states what has changed about the units a client
 can see: for each unit, the groups of values it carries and which values of
 each follow. What the values are follows from the unit.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.141 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
-> **In 0.9.25.24–1.0.0.140**
+> **In 0.9.25.24–1.0.0.126**
+>
+> The groups follow in the order 0 to 4, and nothing gives a group's length:
+> each value is four bytes, so a group takes four bytes for its set of values and
+> four for each bit that set has set.
+>
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it
+> stands.
+>
+> A client passes over a set bit its table has no row for, and a group its table
+> has none of, by their four bytes each, without taking anything from them. It
+> passes over the values of a unit whose kind has no table the same way, and
+> still answers the batch.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> The groups follow in the order 0 to 4, and nothing gives a group's length:
+> each value is four bytes, so a group takes four bytes for its set of values and
+> four for each bit that set has set.
+>
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it
+> stands.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+
+> **In 1.0.0.132–1.0.0.140**
 >
 > The groups follow in the order 0 to 4, and nothing gives a group's length:
 > each value is four bytes, so a group takes four bytes for its set of values and
@@ -114,9 +141,15 @@ which batches a client takes, and what that requires of a server.
 > A client answers a batch with `TransientAck` only where it holds every unit
 > the batch names, whether or not it took the values.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.141 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
-> **In 0.9.25.24–1.0.0.140**
+> **In 0.9.25.24–1.0.0.126**
+>
+> A client answers a batch as soon as it arrives, within the spawn run or not.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+
+> **In 1.0.0.132–1.0.0.140**
 >
 > A client answers a batch as soon as it arrives, within the spawn run or not.
 
@@ -126,9 +159,21 @@ which batches a client takes, and what that requires of a server.
 >
 > A client answers a batch as soon as it arrives, within the spawn run or not.
 
-<!-- holds from 3.03.0.198 up to 3.11.0.306 -->
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
-> **In 3.03–3.10**
+> **In 3.03**
+>
+> A client answers a batch as soon as it arrives, within the spawn run or not.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client answers a batch as soon as it arrives, within the spawn run or not.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
 >
 > A client answers a batch as soon as it arrives, within the spawn run or not.
 
@@ -1012,8 +1057,6 @@ Each row gives the group and bits that name a value and what the value is.
 >
 > ## A prop
 >
-> A server MAY leave a prop's values unreplicated.
->
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
 > | 1     | 2      | Whether the prop is proof against harm                      | counted  |
@@ -1294,8 +1337,6 @@ Each row gives the group and bits that name a value and what the value is.
 > The health figure does not follow the building's health. A server SHOULD send an inhibitor's as 4000 on map 1 and 3000 on map 10, a nexus's as 5500 on both, and every building's as 0 on map 12. A server SHOULD NOT change it, even as a building is destroyed.
 >
 > ## A prop
->
-> A server MAY leave a prop's values unreplicated.
 >
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |

@@ -108,12 +108,6 @@ which way it faces where it sets one.
 > `MapProp` carries a prop of scenery's position only, with no angles and no
 > direction.
 
-<!-- holds from 1.0.0.124 up to 1.0.0.126 -->
-
-> **In 1.0.0.124–1.0.0.125**
->
-> A prop of scenery carries angles instead: For an active prop, the same three fields are a direction vector.
-
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
 > **In 1.0.0.126–4.20**
@@ -149,9 +143,15 @@ data (see [Movement](movement.md)).
 >
 > A client has data for maps 1, 2 and 3.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.87 -->
 
-> **In 1.0.0.25–1.0.0.96**
+> **In 1.0.0.25–1.0.0.86**
+>
+> A client has data for maps 1 to 4.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > A client has data for maps 1 to 4.
 

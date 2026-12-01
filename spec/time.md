@@ -103,9 +103,51 @@ the round trip it measured with `ClockConvergence`.
 > A client takes the round trip `ClockConvergence` reports into its allowance
 > for lateness.
 
-<!-- holds from 0.8.13.26 up to 3.11.0.306 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–3.10**
+> **In 0.8.13.26–0.9.22.13**
+>
+> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
+> plus 0.1 times the round trip it reports.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
+> plus 0.1 times the round trip it reports.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
+> plus 0.1 times the round trip it reports.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
+> plus 0.1 times the round trip it reports.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
+> plus 0.1 times the round trip it reports.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
+>
+> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
+> plus 0.1 times the round trip it reports.
+
+<!-- holds from 1.0.0.132 up to 3.11.0.306 -->
+
+> **In 1.0.0.132–3.10**
 >
 > Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
 > plus 0.1 times the round trip it reports.
@@ -167,12 +209,6 @@ catch up with its own.
 > sets it. After that it runs on the client's own timer, and a later
 > `ClockSync` only corrects it, however long a server leaves between them.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
-
-> **In 1.0.0.61–1.0.0.73**
->
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
-
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
@@ -181,12 +217,6 @@ catch up with its own.
 > which
 > sets it. After that it runs on the client's own timer, and a later
 > `ClockSync` only corrects it, however long a server leaves between them.
-
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
-
-> **In 1.0.0.75–1.0.0.85**
->
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -197,12 +227,6 @@ catch up with its own.
 > sets it. After that it runs on the client's own timer, and a later
 > `ClockSync` only corrects it, however long a server leaves between them.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
-
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
@@ -211,12 +235,6 @@ catch up with its own.
 > which
 > sets it. After that it runs on the client's own timer, and a later
 > `ClockSync` only corrects it, however long a server leaves between them.
-
-<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
-
-> **In 1.0.0.97–1.0.0.109**
->
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -277,12 +295,6 @@ catch up with its own.
 > sets it. After that it runs on the client's own timer, and a later
 > `ClockSync` only corrects it, however long a server leaves between them.
 
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
-
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
@@ -291,12 +303,6 @@ catch up with its own.
 > which
 > sets it. After that it runs on the client's own timer, and a later
 > `ClockSync` only corrects it, however long a server leaves between them.
-
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
 
 <!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
@@ -568,9 +574,16 @@ catch up with its own.
 A client shows the match's time counted from the moment on the match clock at
 which the match began.
 
-<!-- holds from 0.8.13.26 up to 0.9.25.36 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–0.9.25.35**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client takes that moment from its own match clock, once, as its game loop
+> runs.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
 >
 > A client takes that moment from its own match clock, once, as its game loop
 > runs.
@@ -588,7 +601,7 @@ which the match began.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> `MatchStarted` gives that moment. While the match clock is before that moment, a client shows a negative time.
+> `MatchStarted` gives that moment.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -603,7 +616,7 @@ which the match began.
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> `MatchStarted` gives that moment. While the match clock is before that moment, a client shows a negative time.
+> `MatchStarted` gives that moment.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -618,7 +631,7 @@ which the match began.
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> `MatchStarted` gives that moment. While the match clock is before that moment, a client shows a negative time.
+> `MatchStarted` gives that moment.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -633,11 +646,26 @@ which the match began.
 
 > **In 1.0.0.151–3.02**
 >
-> `MatchStarted` gives that moment. While the match clock is before that moment, a client shows a negative time.
+> `MatchStarted` gives that moment.
 
-<!-- holds from 3.03.0.198 up to 3.11.0.306 -->
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
 
-> **In 3.03–3.10**
+> **In 3.03–3.6**
+>
+> `MatchStarted` gives that moment. Until it arrives, a client takes the match
+> clock's reading as its game loop runs, and a `MatchStarted` arriving later
+> replaces it. While the match clock is before that moment, a client shows a
+> negative time.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> `MatchStarted` gives that moment. Until it arrives, a client takes the match clock's reading as its game loop runs, and a `MatchStarted` arriving later replaces it.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
 >
 > `MatchStarted` gives that moment. Until it arrives, a client takes the match
 > clock's reading as its game loop runs, and a `MatchStarted` arriving later
@@ -657,12 +685,6 @@ which the match began.
 > Until `MatchStarted` arrives, a client takes the match clock's reading once,
 > as its game loop runs. While the match clock is before that moment, a client
 > shows a negative time.
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> While the match clock is before that moment, a client shows a negative time.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -768,14 +790,6 @@ Moments on the match clock include:
 > removing a dead unit (see [Objects and identifiers](objects.md)) run on it. A
 > server that runs a match at other than normal speed MUST send `GameSpeed`
 > with that speed, or those durations run apart from its own.
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> ## The game clock
->
-> How long a unit stays dead, how long an object lives, and how long a client waits before removing a dead unit (see [Objects and identifiers](objects.md)) run on it.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 

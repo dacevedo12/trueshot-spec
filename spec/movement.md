@@ -303,8 +303,6 @@ height (see [Space](space.md)).
 
 > **In 4.18–4.19**
 >
-> The two are related by an origin and a step.
->
 > ```
 > encoded = truncate_toward_zero((world - origin) / 2)
 > world   = origin + 2 * encoded
@@ -354,18 +352,6 @@ travel stated before them, and `WaypointGroupAtSpeed` is what carries it.
 > compact form `Movement` takes. Other messages carry their points as world
 > floats.
 
-<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
-
-> **In 1.0.0.97**
->
-> Other messages carry their points as world floats.
-
-<!-- holds from 1.0.0.98 up to 1.0.0.110 -->
-
-> **In 1.0.0.98–1.0.0.109**
->
-> Other messages carry their points as world floats.
-
 <!-- holds from 1.0.0.110 up to 4.18.0.271 -->
 
 > **In 1.0.0.110–4.17**
@@ -374,12 +360,6 @@ travel stated before them, and `WaypointGroupAtSpeed` is what carries it.
 > compact form `Movement` takes, and a particle carries its points on the
 > ground in the units a path uses (see `Particle`). Other messages carry their
 > points as world floats.
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> Other messages carry their points as world floats.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -414,9 +394,27 @@ and facing while it stands.
 >
 > A movement with no points empties the unit's path.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 3.11.0.306 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–3.10**
+>
+> A server MUST NOT send a movement with no points; a client refuses it.
+
+<!-- holds from 3.13.0.399 up to 4.5.0.260 -->
+
+> **In 3.13–4.4**
+>
+> A server MUST NOT send a movement with no points; a client refuses it.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A server MUST NOT send a movement with no points; a client refuses it.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A server MUST NOT send a movement with no points; a client refuses it.
 
@@ -446,15 +444,17 @@ says what a client does with a movement whose unit it does not hold.
 
 ## The origin
 
+The origin a map's compact paths count from.
+
 <!-- holds from 0.8.13.26 up to 1.0.0.61 -->
 
 > **In 0.8.13.26–1.0.0.60**
 >
 > A server needs no origin.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.96 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 1.0.0.86–1.0.0.95**
+> **In 1.0.0.86**
 >
 > The origin is the midpoint of the bounds a map's navigation data covers,
 > truncated to a whole number on each axis. **Nothing on the wire carries it.**
@@ -486,8 +486,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -514,8 +512,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -542,8 +538,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -570,8 +564,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -598,8 +590,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -626,8 +616,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -654,8 +642,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -682,8 +668,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -710,8 +694,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -738,8 +720,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -766,8 +746,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -794,8 +772,6 @@ says what a client does with a movement whose unit it does not hold.
 > misplaces every position it reads.
 >
 > A server MUST take the origin from the map it is hosting.
->
-> A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -814,6 +790,8 @@ says what a client does with a movement whose unit it does not hold.
 
 ## Relocating rather than walking
 
+Whether a path puts a unit at its start rather than walking it there.
+
 <!-- holds from 0.8.13.26 up to 1.0.0.61 -->
 
 > **In 0.8.13.26–1.0.0.60**
@@ -830,12 +808,6 @@ says what a client does with a movement whose unit it does not hold.
 > the client holds the unit, and none whose movement follows a refused one; the
 > list is empty where it names none. A server MAY ignore it.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> A server MAY ignore it.
-
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
@@ -845,9 +817,9 @@ says what a client does with a movement whose unit it does not hold.
 > the client holds the unit, and none whose movement follows a refused one; the
 > list is empty where it names none. A server MAY ignore it.
 
-<!-- holds from 1.0.0.96 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 1.0.0.96–4.20**
+> **In 1.0.0.96**
 >
 > A movement whose flag says so carries a token beside the unit (see
 > `Movement`). A receiving end remembers one token for each unit.
@@ -862,9 +834,222 @@ says what a client does with a movement whose unit it does not hold.
 > followed and the remembered token kept, so a token is taken up only once it
 > has moved something.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
 
-> **In 1.0.0.96–1.0.0.110**
+> **In 1.0.0.97–1.0.0.109**
+>
+> A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A movement whose flag says so carries a token beside the unit (see
+> `Movement`). A receiving end remembers one token for each unit.
+>
+> A token unlike the remembered one puts the unit where the path begins rather
+> than walking it there, where either ground axis differs by more than fifty
+> world units, taken on its own. Fifty exactly does not, and height is not
+> weighed.
+>
+> A token the receiving end already holds changes nothing, and neither does an
+> unfamiliar one arriving while the unit is near enough. In both the path is
+> followed and the remembered token kept, so a token is taken up only once it
+> has moved something.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A movement whose flag says so carries a token beside the unit (see
+> `Movement`). A receiving end remembers one token for each unit.
+>
+> A token unlike the remembered one puts the unit where the path begins rather
+> than walking it there, where either ground axis differs by more than fifty
+> world units, taken on its own. Fifty exactly does not, and height is not
+> weighed.
+>
+> A token the receiving end already holds changes nothing, and neither does an
+> unfamiliar one arriving while the unit is near enough. In both the path is
+> followed and the remembered token kept, so a token is taken up only once it
+> has moved something.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A movement whose flag says so carries a token beside the unit (see
+> `Movement`). A receiving end remembers one token for each unit.
+>
+> A token unlike the remembered one puts the unit where the path begins rather
+> than walking it there, where either ground axis differs by more than fifty
+> world units, taken on its own. Fifty exactly does not, and height is not
+> weighed.
+>
+> A token the receiving end already holds changes nothing, and neither does an
+> unfamiliar one arriving while the unit is near enough. In both the path is
+> followed and the remembered token kept, so a token is taken up only once it
+> has moved something.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A movement whose flag says so carries a token beside the unit (see
+> `Movement`). A receiving end remembers one token for each unit.
+>
+> A token unlike the remembered one puts the unit where the path begins rather
+> than walking it there, where either ground axis differs by more than fifty
+> world units, taken on its own. Fifty exactly does not, and height is not
+> weighed.
+>
+> A token the receiving end already holds changes nothing, and neither does an
+> unfamiliar one arriving while the unit is near enough. In both the path is
+> followed and the remembered token kept, so a token is taken up only once it
+> has moved something.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 1.0.0.150–3.6**
+>
+> A movement whose flag says so carries a token beside the unit (see
+> `Movement`). A receiving end remembers one token for each unit.
+>
+> A token unlike the remembered one puts the unit where the path begins rather
+> than walking it there, where either ground axis differs by more than fifty
+> world units, taken on its own. Fifty exactly does not, and height is not
+> weighed.
+>
+> A token the receiving end already holds changes nothing, and neither does an
+> unfamiliar one arriving while the unit is near enough. In both the path is
+> followed and the remembered token kept, so a token is taken up only once it
+> has moved something.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A movement whose flag says so carries a token beside the unit (see
+> `Movement`). A receiving end remembers one token for each unit.
+>
+> A token unlike the remembered one puts the unit where the path begins rather
+> than walking it there, where either ground axis differs by more than fifty
+> world units, taken on its own. Fifty exactly does not, and height is not
+> weighed.
+>
+> A token the receiving end already holds changes nothing, and neither does an
+> unfamiliar one arriving while the unit is near enough. In both the path is
+> followed and the remembered token kept, so a token is taken up only once it
+> has moved something.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 3.13.0.399 up to 4.5.0.260 -->
+
+> **In 3.13–4.4**
+>
+> A movement whose flag says so carries a token beside the unit (see
+> `Movement`). A receiving end remembers one token for each unit.
+>
+> A token unlike the remembered one puts the unit where the path begins rather
+> than walking it there, where either ground axis differs by more than fifty
+> world units, taken on its own. Fifty exactly does not, and height is not
+> weighed.
+>
+> A token the receiving end already holds changes nothing, and neither does an
+> unfamiliar one arriving while the unit is near enough. In both the path is
+> followed and the remembered token kept, so a token is taken up only once it
+> has moved something.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A movement whose flag says so carries a token beside the unit (see
+> `Movement`). A receiving end remembers one token for each unit.
+>
+> A token unlike the remembered one puts the unit where the path begins rather
+> than walking it there, where either ground axis differs by more than fifty
+> world units, taken on its own. Fifty exactly does not, and height is not
+> weighed.
+>
+> A token the receiving end already holds changes nothing, and neither does an
+> unfamiliar one arriving while the unit is near enough. In both the path is
+> followed and the remembered token kept, so a token is taken up only once it
+> has moved something.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A movement whose flag says so carries a token beside the unit (see `Movement`).
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A movement whose flag says so carries a token beside the unit (see
+> `Movement`). A receiving end remembers one token for each unit.
+>
+> A token unlike the remembered one puts the unit where the path begins rather
+> than walking it there, where either ground axis differs by more than fifty
+> world units, taken on its own. Fifty exactly does not, and height is not
+> weighed.
+>
+> A token the receiving end already holds changes nothing, and neither does an
+> unfamiliar one arriving while the unit is near enough. In both the path is
+> followed and the remembered token kept, so a token is taken up only once it
+> has moved something.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
 >
 > The token a receiving end remembers for a unit begins at zero.
 
@@ -888,9 +1073,21 @@ says what a client does with a movement whose unit it does not hold.
 > Whether the token a receiving end remembers for a unit begins at zero is not
 > recorded.
 
-<!-- holds from 1.0.0.150 up to 4.5.0.260 -->
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
 
-> **In 1.0.0.150–4.4**
+> **In 1.0.0.150–3.6**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> The token a receiving end remembers for a unit begins at zero.
+
+<!-- holds from 3.13.0.399 up to 4.5.0.260 -->
+
+> **In 3.13–4.4**
 >
 > The token a receiving end remembers for a unit begins at zero.
 
@@ -934,12 +1131,6 @@ says what a client does with a movement whose unit it does not hold.
 > the client holds the unit, and none whose movement follows a refused one; the
 > list is empty where it names none. A server MAY ignore it.
 
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> A server MAY ignore it.
-
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
@@ -948,12 +1139,6 @@ says what a client does with a movement whose unit it does not hold.
 > movement carried a token, in the order the group gives them, whether or not
 > the client holds the unit, and none whose movement follows a refused one; the
 > list is empty where it names none. A server MAY ignore it.
-
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> A server MAY ignore it.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -1066,9 +1251,22 @@ says what a client does with a movement whose unit it does not hold.
 An order from a client is a request: what a unit does is whatever the server
 sends back.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.60**
+> **In 0.8.13.26–0.9.22.13**
+>
+> An order carries no path: only its destination, in world floats. A server
+> works out the route itself and sends it in the path that answers the order.
+
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> An order carries no path: only its destination, in world floats.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
 >
 > An order carries no path: only its destination, in world floats. A server
 > works out the route itself and sends it in the path that answers the order.
@@ -1258,17 +1456,121 @@ sends back.
 > A client sends the `WaypointAck` before reading any movement in the group,
 > and lists no units in it.
 
-<!-- holds from 1.0.0.74 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.87 -->
 
-> **In 1.0.0.74–4.20**
+> **In 1.0.0.74–1.0.0.86**
 >
 > Unless its player has movement prediction on, a client does not move its own
 > champion on a right click by itself: the champion moves only along a path a
 > server sends.
 
-<!-- holds from 1.0.0.96 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
 
-> **In 1.0.0.96–4.20**
+> **In 1.0.0.96–1.0.0.126**
+>
+> Unless its player has movement prediction on, a client does not move its own
+> champion on a right click by itself: the champion moves only along a path a
+> server sends.
+
+<!-- holds from 1.0.0.132 up to 3.7.0.328 -->
+
+> **In 1.0.0.132–3.6**
+>
+> Unless its player has movement prediction on, a client does not move its own
+> champion on a right click by itself: the champion moves only along a path a
+> server sends.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> Unless its player has movement prediction on, a client does not move its own
+> champion on a right click by itself: the champion moves only along a path a
+> server sends.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> Unless its player has movement prediction on, a client does not move its own
+> champion on a right click by itself: the champion moves only along a path a
+> server sends.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> Unless its player has movement prediction on, a client does not move its own
+> champion on a right click by itself: the champion moves only along a path a
+> server sends.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> Unless its player has movement prediction on, a client does not move its own
+> champion on a right click by itself: the champion moves only along a path a
+> server sends.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> Unless its player has movement prediction on, a client does not move its own
+> champion on a right click by itself: the champion moves only along a path a
+> server sends.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
+>
+> A client sends the path it would take, with its destination beside it in
+> world floats. A `WaypointGroup` carrying that path back unchanged moves the
+> champion along it.
+
+<!-- holds from 1.0.0.132 up to 3.7.0.328 -->
+
+> **In 1.0.0.132–3.6**
+>
+> A client sends the path it would take, with its destination beside it in
+> world floats. A `WaypointGroup` carrying that path back unchanged moves the
+> champion along it.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client sends the path it would take, with its destination beside it in
+> world floats. A `WaypointGroup` carrying that path back unchanged moves the
+> champion along it.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client sends the path it would take, with its destination beside it in
+> world floats. A `WaypointGroup` carrying that path back unchanged moves the
+> champion along it.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client sends the path it would take, with its destination beside it in
+> world floats. A `WaypointGroup` carrying that path back unchanged moves the
+> champion along it.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client sends the path it would take, with its destination beside it in
+> world floats. A `WaypointGroup` carrying that path back unchanged moves the
+> champion along it.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client sends the path it would take, with its destination beside it in
 > world floats. A `WaypointGroup` carrying that path back unchanged moves the

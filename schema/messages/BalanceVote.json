@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "BalanceVote",
   "system": "votes",
-  "note": "What a server sends as a side votes on evening out a match: where it says the vote opens, it opens the vote's panel for that side, and each message adds one voter. The header carries zero.",
+  "note": "What a server sends as a side votes on evening out a match. The header carries zero.",
   "revisions": [
     {
       "from": "3.02.0.30",
@@ -159,7 +159,7 @@
           "note": "Turrets it would be given."
         }
       ],
-      "note": "A client sends BalanceVoteAnswer as its player votes. A client with no champion of its own ignores it."
+      "note": "Where it says the vote opens, it opens the vote's panel for that side, and each message adds one voter. A client sends BalanceVoteAnswer as its player votes. A client with no champion of its own ignores it."
     },
     {
       "from": "3.7.0.328",
@@ -316,7 +316,7 @@
           "note": "Turrets it would be given."
         }
       ],
-      "note": "A client sends BalanceVoteAnswer as its player votes. A client with no champion of its own ignores it."
+      "note": "Where it says the vote opens, it opens the vote's panel for that side, and each message adds one voter. A client sends BalanceVoteAnswer as its player votes. A client with no champion of its own ignores it."
     },
     {
       "from": "3.14.0.700",
@@ -551,7 +551,7 @@
           "note": "Turrets it would be given."
         }
       ],
-      "note": "A client sends BalanceVoteAnswer as its player votes. A client with no champion of its own ignores it."
+      "note": "Where it says the vote opens, it opens the vote's panel for that side, and each message adds one voter. A client sends BalanceVoteAnswer as its player votes. A client with no champion of its own ignores it."
     },
     {
       "from": "4.5.0.260",
@@ -786,7 +786,7 @@
           "note": "Turrets it would be given."
         }
       ],
-      "note": "A client sends BalanceVoteAnswer as its player votes. A client with no champion of its own ignores it."
+      "note": "Where it says the vote opens, it opens the vote's panel for that side, and each message adds one voter. A client sends BalanceVoteAnswer as its player votes. A client with no champion of its own ignores it."
     }
   ]
 }

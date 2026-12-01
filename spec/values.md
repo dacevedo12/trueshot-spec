@@ -180,9 +180,23 @@ last slot.
 > above 14 all the same, reporting it as an error and writing past the end of
 > the inventory.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 0.9.25.24–1.0.0.86**
+>
+> A champion's inventory ends at slot 36, and a player sees and uses only slots
+> 0 to 5. A client takes a `RemoveItemAnswer` naming a slot above 36 all the
+> same, reporting it as an error and writing past the end of the inventory.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A client takes a `RemoveItemAnswer` naming a slot above 36 all the same, reporting it as an error and writing past the end of the inventory.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > A champion's inventory ends at slot 36, and a player sees and uses only slots
 > 0 to 5. A client takes a `RemoveItemAnswer` naming a slot above 36 all the

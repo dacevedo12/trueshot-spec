@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "TutorialPopup",
   "system": "guidance",
-  "note": "What a server sends to open the tutorial's popup: a caption, this text and a single button, which a client answers with TutorialPopupClosed. The header carries zero.",
+  "note": "What a server sends to open the tutorial's popup: a caption, this text and a single button. The header carries zero.",
   "revisions": [
     {
       "from": "0.9.22.14",
@@ -37,7 +37,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "0.9.25.36",
@@ -72,7 +72,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.61",
@@ -107,7 +107,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.75",
@@ -159,7 +159,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.97",
@@ -279,7 +279,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.111",
@@ -297,7 +297,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.117",
@@ -315,7 +315,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.119",
@@ -333,7 +333,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.124",
@@ -351,7 +351,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.125",
@@ -369,7 +369,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.126",
@@ -387,7 +387,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.132",
@@ -405,7 +405,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.135",
@@ -423,7 +423,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.136",
@@ -441,7 +441,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.138",
@@ -459,7 +459,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.139",
@@ -477,7 +477,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.141",
@@ -495,7 +495,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.144",
@@ -513,7 +513,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "1.0.0.150",
@@ -531,7 +531,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "3.01.0.1",
@@ -549,7 +549,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "4.1.0.171",
@@ -567,7 +567,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     },
     {
       "from": "4.5.0.260",
@@ -619,7 +619,7 @@
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client has one such popup; a second message replaces its text."
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
     }
   ]
 }
