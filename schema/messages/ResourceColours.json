@@ -15,12 +15,12 @@
         {
           "name": "unused",
           "type": "u32",
-          "note": "Unused; its bytes carry no meaning. The header names the unit."
+          "note": "Unused; its bytes carry no meaning."
         },
         {
           "name": "on",
           "type": "u8",
-          "note": "Nonzero gives the bar the two colours below; zero takes them back, and a client reads neither."
+          "note": "Nonzero gives the bar the two colours below."
         },
         {
           "name": "fill",
@@ -29,8 +29,7 @@
         },
         {
           "name": "lost",
-          "type": "u32",
-          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above."
+          "type": "u32"
         }
       ]
     },
@@ -396,7 +395,7 @@
     },
     {
       "from": "1.0.0.150",
-      "until": "3.01.0.1",
+      "until": "1.0.0.151",
       "channel": "events",
       "command": 144,
       "direction": "serverToClient",
@@ -421,6 +420,35 @@
           "name": "lost",
           "type": "u32",
           "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.151",
+      "until": "3.01.0.1",
+      "channel": "events",
+      "command": 144,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "u32",
+          "note": "Unused; its bytes carry no meaning."
+        },
+        {
+          "name": "on",
+          "type": "u8",
+          "note": "Nonzero gives the bar the two colours below."
+        },
+        {
+          "name": "fill",
+          "type": "u32",
+          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales."
+        },
+        {
+          "name": "lost",
+          "type": "u32"
         }
       ]
     }

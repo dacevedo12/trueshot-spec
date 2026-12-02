@@ -29,7 +29,8 @@
       "fields": [
         {
           "name": "emote",
-          "type": "u32"
+          "type": "u32",
+          "note": "Which emote, by its place in the client's list."
         }
       ]
     },

@@ -31,7 +31,7 @@
         {
           "name": "attacker",
           "type": "u32",
-          "note": "The unit that destroyed it."
+          "note": "The unit that destroyed it. Only an inhibitor reads it; a client reads nothing here for any other building."
         }
       ]
     },
@@ -397,7 +397,8 @@
         },
         {
           "name": "lastChampion",
-          "type": "u32"
+          "type": "u32",
+          "note": "Unused."
         }
       ]
     },
@@ -416,7 +417,8 @@
         },
         {
           "name": "lastChampion",
-          "type": "u32"
+          "type": "u32",
+          "note": "Unused."
         }
       ]
     },
@@ -456,7 +458,8 @@
         },
         {
           "name": "lastChampion",
-          "type": "u32"
+          "type": "u32",
+          "note": "Unused; a client reads nothing here."
         }
       ]
     },
@@ -475,7 +478,8 @@
         },
         {
           "name": "lastChampion",
-          "type": "u32"
+          "type": "u32",
+          "note": "Unused; a client reads nothing here."
         }
       ]
     },
@@ -579,7 +583,7 @@
     },
     {
       "from": "3.13.0.399",
-      "until": "3.14.0.700",
+      "until": "4.1.0.171",
       "channel": "events",
       "command": 137,
       "direction": "serverToClient",
@@ -598,47 +602,7 @@
       ]
     },
     {
-      "from": "3.14.0.700",
-      "until": "4.1.0.171",
-      "channel": "events",
-      "command": 137,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "attacker",
-          "type": "u32",
-          "note": "The unit that destroyed it."
-        },
-        {
-          "name": "lastChampion",
-          "type": "u32",
-          "note": "The last champion to have harmed it."
-        }
-      ]
-    },
-    {
       "from": "4.1.0.171",
-      "until": "4.4.0.1858",
-      "channel": "events",
-      "command": 136,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "attacker",
-          "type": "u32",
-          "note": "The unit that destroyed it."
-        },
-        {
-          "name": "lastChampion",
-          "type": "u32",
-          "note": "The last champion to have harmed it."
-        }
-      ]
-    },
-    {
-      "from": "4.4.0.1858",
       "until": "4.5.0.260",
       "channel": "events",
       "command": 136,

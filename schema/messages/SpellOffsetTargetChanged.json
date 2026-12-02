@@ -20,7 +20,7 @@
             {
               "name": "slot",
               "width": 7,
-              "note": "Which slot. A champion's own spells count from 0."
+              "note": "Which slot."
             },
             {
               "name": "summonerSlots",
@@ -32,12 +32,44 @@
         {
           "name": "target",
           "type": "u32",
-          "note": "The unit the slot's targeting indicator works from instead of the caster. A client takes an id it does not hold as no unit."
+          "note": "The unit the slot's targeting indicator works from instead of the caster."
         }
       ]
     },
     {
       "from": "1.0.0.124",
+      "until": "1.0.0.126",
+      "command": 55,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "which",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot."
+            },
+            {
+              "name": "summonerSlots",
+              "width": 1,
+              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
+            }
+          ]
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit the slot's targeting indicator works from instead of the caster."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.126",
       "until": "1.0.0.127",
       "command": 55,
       "channel": "events",
@@ -151,19 +183,20 @@
             {
               "name": "summonerSlots",
               "width": 1,
-              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells. Only a champion has summoner slots."
+              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells."
             }
           ]
         },
         {
           "name": "target",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit the slot's targeting indicator works from instead of the caster, while the client holds it; one it does not hold resets this to none."
         }
       ]
     },
     {
       "from": "1.0.0.140",
-      "until": "1.0.0.144",
+      "until": "1.0.0.141",
       "command": 55,
       "channel": "events",
       "direction": "serverToClient",
@@ -194,6 +227,38 @@
       ]
     },
     {
+      "from": "1.0.0.141",
+      "until": "1.0.0.144",
+      "command": 55,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "which",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot."
+            },
+            {
+              "name": "summonerSlots",
+              "width": 1,
+              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells."
+            }
+          ]
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit the slot's targeting indicator works from instead of the caster, while the client holds it."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.144",
       "until": "1.0.0.147",
       "command": 52,
@@ -209,19 +274,19 @@
             {
               "name": "slot",
               "width": 7,
-              "note": "Which slot. A champion's own spells count from 0."
+              "note": "Which slot."
             },
             {
               "name": "summonerSlots",
               "width": 1,
-              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells. Only a champion has summoner slots."
+              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells."
             }
           ]
         },
         {
           "name": "target",
           "type": "u32",
-          "note": "The unit the slot's targeting indicator works from instead of the caster, while the client holds it; one it does not hold resets this to none."
+          "note": "The unit the slot's targeting indicator works from instead of the caster, while the client holds it."
         }
       ]
     },
@@ -241,12 +306,12 @@
             {
               "name": "slot",
               "width": 6,
-              "note": "Which slot. A champion's own spells count from 0."
+              "note": "Which slot."
             },
             {
               "name": "summonerSlots",
               "width": 1,
-              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells. Only a champion has summoner slots."
+              "note": "Set where slot names a summoner spell's slot, clear for the unit's own spells."
             },
             {
               "name": "unused",
@@ -257,7 +322,7 @@
         {
           "name": "target",
           "type": "u32",
-          "note": "The unit the slot's targeting indicator works from instead of the caster, while the client holds it; one it does not hold resets this to none."
+          "note": "The unit the slot's targeting indicator works from instead of the caster, while the client holds it."
         }
       ]
     }

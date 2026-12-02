@@ -6,7 +6,73 @@
   "revisions": [
     {
       "from": "1.0.0.82",
-      "until": "1.0.0.97",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 38,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What sort of effect it is."
+        },
+        {
+          "name": "effect",
+          "type": "u32",
+          "note": "Which effect, by the number its name gives."
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
+        },
+        {
+          "name": "lasts",
+          "type": "f32",
+          "note": "How long it runs in total, in seconds."
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "entriesEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit carrying the effect."
+              },
+              {
+                "name": "caster",
+                "type": "u32",
+                "note": "The unit that put it there."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which of the unit's effect slots it sits in."
+              },
+              {
+                "name": "stacks",
+                "type": "u8"
+              }
+            ]
+          },
+          "note": "The units, one place each."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
+      "until": "1.0.0.103",
       "channel": "events",
       "command": 38,
       "direction": "serverToClient",
@@ -73,73 +139,6 @@
       "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
     },
     {
-      "from": "1.0.0.97",
-      "until": "1.0.0.103",
-      "channel": "events",
-      "command": 38,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "kind",
-          "type": "u8",
-          "note": "What sort of effect it is."
-        },
-        {
-          "name": "effect",
-          "type": "u32",
-          "note": "Which effect, by the number its name gives."
-        },
-        {
-          "name": "runningFor",
-          "type": "f32",
-          "note": "How long it has already run, in seconds."
-        },
-        {
-          "name": "lasts",
-          "type": "f32",
-          "note": "How long it runs in total, in seconds."
-        },
-        {
-          "name": "count",
-          "type": "u8",
-          "note": "How many units follow."
-        },
-        {
-          "name": "entries",
-          "type": "array",
-          "count": "count",
-          "items": {
-            "name": "entriesEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "unit",
-                "type": "u32",
-                "note": "The unit carrying the effect."
-              },
-              {
-                "name": "caster",
-                "type": "u32",
-                "note": "The unit that put it there."
-              },
-              {
-                "name": "slot",
-                "type": "u8",
-                "note": "Which of the unit's effect slots it sits in."
-              },
-              {
-                "name": "stacks",
-                "type": "u8",
-                "note": "How many are stacked there."
-              }
-            ]
-          },
-          "note": "The units, one place each."
-        }
-      ]
-    },
-    {
       "from": "1.0.0.103",
       "until": "1.0.0.107",
       "channel": "events",
@@ -204,7 +203,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
     },
     {
       "from": "1.0.0.107",
@@ -271,7 +271,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
     },
     {
       "from": "1.0.0.108",
@@ -343,7 +344,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
     },
     {
       "from": "1.0.0.110",
@@ -486,7 +488,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
     },
     {
       "from": "1.0.0.117",
@@ -556,7 +559,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
     },
     {
       "from": "1.0.0.119",
@@ -626,7 +630,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
     },
     {
       "from": "1.0.0.124",
@@ -696,7 +701,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectAdded for that unit, with the kind, effect and times above, and holds it to the same rules."
     },
     {
       "from": "1.0.0.126",
@@ -1152,7 +1158,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds from when the message arrives."
         },
         {
           "name": "count",
@@ -1222,7 +1229,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds from when the message arrives."
         },
         {
           "name": "count",
@@ -1297,7 +1305,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds from when the message arrives."
         },
         {
           "name": "count",
@@ -1980,7 +1989,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds: a client ends it that long after it arrives."
         },
         {
           "name": "count",

@@ -10,12 +10,12 @@
         {
           "name": "target",
           "type": "u32",
-          "note": "The unit swung at. A server sends a nonzero unit."
+          "note": "The unit swung at."
         },
         {
           "name": "timing",
           "type": "u8",
-          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing. It moves when the swing lets go and ends, and when the unit may next attack."
+          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing."
         },
         {
           "name": "missile",
@@ -29,11 +29,13 @@
         },
         {
           "name": "targetX",
-          "type": "f32"
+          "type": "f32",
+          "note": "Where the unit swung at stands, along one ground axis, in world units."
         },
         {
           "name": "targetY",
-          "type": "f32"
+          "type": "f32",
+          "note": "Where it stands, in height, in world units."
         },
         {
           "name": "targetZ",

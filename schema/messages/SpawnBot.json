@@ -311,7 +311,7 @@
             {
               "name": "unused",
               "width": 23,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "Its side."
@@ -403,7 +403,7 @@
             {
               "name": "unused",
               "width": 23,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "Its side."
@@ -495,7 +495,7 @@
             {
               "name": "unused",
               "width": 23,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "Its side."
@@ -572,7 +572,7 @@
             {
               "name": "unused",
               "width": 23,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "Its side."
@@ -1759,316 +1759,6 @@
     },
     {
       "from": "3.03.0.198",
-      "until": "3.7.0.328",
-      "channel": "events",
-      "command": 207,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The id the bot's champion takes."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "The network node it belongs to."
-        },
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "y",
-          "type": "f32",
-          "note": "Its height, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "The bot's rank."
-        },
-        {
-          "name": "sides",
-          "type": "bits",
-          "size": 2,
-          "bits": [
-            {
-              "name": "side",
-              "width": 9,
-              "note": "Its side: 100, 200 or 300."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ],
-          "note": "Its side."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which skin."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The name shown for it. The text ends at its first zero byte, which falls within the field."
-        },
-        {
-          "name": "character",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The champion's character name, which is also its unique name."
-        }
-      ],
-      "note": "A client first deletes any object it holds under the same id."
-    },
-    {
-      "from": "3.7.0.328",
-      "until": "3.10.0.237",
-      "channel": "events",
-      "command": 207,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The id the bot's champion takes."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "The network node it belongs to."
-        },
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "y",
-          "type": "f32",
-          "note": "Its height, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "The bot's rank."
-        },
-        {
-          "name": "sides",
-          "type": "bits",
-          "size": 2,
-          "bits": [
-            {
-              "name": "side",
-              "width": 9,
-              "note": "Its side: 100, 200 or 300."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ],
-          "note": "Its side."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which skin."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The name shown for it. The text ends at its first zero byte, which falls within the field."
-        },
-        {
-          "name": "character",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The champion's character name, which is also its unique name."
-        }
-      ]
-    },
-    {
-      "from": "3.10.0.237",
-      "until": "3.11.0.306",
-      "channel": "events",
-      "command": 207,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The id the bot's champion takes."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "The network node it belongs to."
-        },
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "y",
-          "type": "f32",
-          "note": "Its height, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "The bot's rank."
-        },
-        {
-          "name": "sides",
-          "type": "bits",
-          "size": 2,
-          "bits": [
-            {
-              "name": "side",
-              "width": 9,
-              "note": "Its side: 100, 200 or 300."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ],
-          "note": "Its side."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which skin."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The name shown for it. The text ends at its first zero byte, which falls within the field."
-        },
-        {
-          "name": "character",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The champion's character name, which is also its unique name."
-        }
-      ],
-      "note": "A client first deletes any object it holds under the same id."
-    },
-    {
-      "from": "3.11.0.306",
-      "until": "3.13.0.399",
-      "channel": "events",
-      "command": 207,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The id the bot's champion takes."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "The network node it belongs to."
-        },
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "y",
-          "type": "f32",
-          "note": "Its height, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "The bot's rank."
-        },
-        {
-          "name": "sides",
-          "type": "bits",
-          "size": 2,
-          "bits": [
-            {
-              "name": "side",
-              "width": 9,
-              "note": "Its side: 100, 200 or 300."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ],
-          "note": "Its side."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which skin."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The name shown for it. The text ends at its first zero byte, which falls within the field."
-        },
-        {
-          "name": "character",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The champion's character name, which is also its unique name."
-        }
-      ]
-    },
-    {
-      "from": "3.13.0.399",
       "until": "4.1.0.171",
       "channel": "events",
       "command": 207,
@@ -2147,84 +1837,6 @@
     },
     {
       "from": "4.1.0.171",
-      "until": "4.5.0.260",
-      "channel": "events",
-      "command": 206,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The id the bot's champion takes."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "The network node it belongs to."
-        },
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "y",
-          "type": "f32",
-          "note": "Its height, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "The bot's rank."
-        },
-        {
-          "name": "sides",
-          "type": "bits",
-          "size": 2,
-          "bits": [
-            {
-              "name": "side",
-              "width": 9,
-              "note": "Its side: 100, 200 or 300."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ],
-          "note": "Its side."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which skin."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The name shown for it. The text ends at its first zero byte, which falls within the field."
-        },
-        {
-          "name": "character",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The champion's character name, which is also its unique name."
-        }
-      ],
-      "note": "A client first deletes any object it holds under the same id."
-    },
-    {
-      "from": "4.5.0.260",
       "until": "4.11.0.386",
       "channel": "events",
       "command": 206,
@@ -2298,88 +1910,12 @@
           "size": 64,
           "note": "The champion's character name, which is also its unique name."
         }
-      ]
+      ],
+      "note": "A client first deletes any object it holds under the same id."
     },
     {
       "from": "4.11.0.386",
-      "until": "4.17.0.233",
-      "channel": "events",
-      "command": 207,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The id the bot's champion takes."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "The network node it belongs to."
-        },
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "y",
-          "type": "f32",
-          "note": "Its height, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "Where it appears, in world units."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "The bot's rank."
-        },
-        {
-          "name": "sides",
-          "type": "bits",
-          "size": 2,
-          "bits": [
-            {
-              "name": "side",
-              "width": 9,
-              "note": "Its side: 100, 200 or 300."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ],
-          "note": "Its side."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which skin."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The name shown for it. The text ends at its first zero byte, which falls within the field."
-        },
-        {
-          "name": "character",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "The champion's character name, which is also its unique name."
-        }
-      ]
-    },
-    {
-      "from": "4.17.0.233",
-      "until": "4.20.0.315",
+      "until": "4.18.0.271",
       "channel": "events",
       "command": 207,
       "direction": "serverToClient",
@@ -2454,6 +1990,83 @@
         }
       ],
       "note": "A client first deletes any object it holds under the same id."
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 207,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The id the bot's champion takes."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "The network node it belongs to."
+        },
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "Where it appears, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "Its height, in world units."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "Where it appears, in world units."
+        },
+        {
+          "name": "rank",
+          "type": "u8",
+          "note": "The bot's rank."
+        },
+        {
+          "name": "sides",
+          "type": "bits",
+          "size": 2,
+          "bits": [
+            {
+              "name": "side",
+              "width": 9,
+              "note": "Its side: 100, 200 or 300."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused."
+            }
+          ],
+          "note": "Its side."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which skin."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name shown for it."
+        },
+        {
+          "name": "character",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The champion's character name, which is also its unique name."
+        }
+      ]
     }
   ]
 }

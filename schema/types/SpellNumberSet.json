@@ -14,7 +14,8 @@
         },
         {
           "name": "slot",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which slot."
         },
         {
           "name": "values",
@@ -31,11 +32,9 @@
           "name": "hidden",
           "type": "array",
           "count": 16,
-          "note": "Which of those places the other side is not shown, one for each.",
           "items": {
             "name": "fromEnemy",
             "type": "u8",
-            "note": "Whether that place is kept from the other side.",
             "values": {
               "0": {
                 "name": "shown"

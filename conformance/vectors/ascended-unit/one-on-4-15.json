@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "AscendedUnit",
+  "version": "4.15.0.238",
+  "note": "Laid out as a 4.15.0.238 client takes it: the bytes of the 4.17.0.267 vector one-on-4-17, which reads the same.",
+  "bytes": "fe 000000002401 01000040",
+  "fields": {
+    "command": 254,
+    "netId": 0,
+    "extendedCommand": 292,
+    "unit": 1073741825
+  }
+}

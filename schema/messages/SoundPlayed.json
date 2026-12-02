@@ -6,6 +6,28 @@
   "revisions": [
     {
       "from": "3.01.0.1",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 66,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "sound",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 1024,
+          "note": "The sound event's name."
+        },
+        {
+          "name": "owner",
+          "type": "u32",
+          "note": "The object to play it at."
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
       "until": "4.11.0.386",
       "channel": "events",
       "command": 66,

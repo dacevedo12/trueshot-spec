@@ -22,52 +22,6 @@
     },
     {
       "from": "0.9.22.14",
-      "until": "0.9.25.24",
-      "channel": "events",
-      "command": 110,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "u8",
-          "note": "The name the report carried."
-        }
-      ]
-    },
-    {
-      "from": "0.9.25.24",
-      "until": "0.9.25.36",
-      "channel": "events",
-      "command": 110,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "u8",
-          "note": "The name the report carried. A client takes a value only 1 to 127 ahead of the last it took, counting a value below the last as 255 more, so after 255 it ignores 0. It sends its latest report again until the value it takes is that report's."
-        }
-      ],
-      "note": "A client ignores the header."
-    },
-    {
-      "from": "0.9.25.36",
-      "until": "1.0.0.25",
-      "channel": "events",
-      "command": 110,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "u8",
-          "note": "The name the report carried."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.25",
       "until": "1.0.0.61",
       "channel": "events",
       "command": 110,
@@ -95,7 +49,8 @@
           "type": "u8",
           "note": "The name the report carried."
         }
-      ]
+      ],
+      "note": "A client ignores the header."
     },
     {
       "from": "1.0.0.63",
@@ -110,7 +65,8 @@
           "type": "u8",
           "note": "The name the report carried."
         }
-      ]
+      ],
+      "note": "A client ignores the header."
     },
     {
       "from": "1.0.0.74",
@@ -141,7 +97,8 @@
           "type": "u8",
           "note": "The name the report carried."
         }
-      ]
+      ],
+      "note": "A client ignores the header."
     },
     {
       "from": "1.0.0.82",
@@ -156,7 +113,8 @@
           "type": "u8",
           "note": "The name the report carried."
         }
-      ]
+      ],
+      "note": "A client ignores the header."
     },
     {
       "from": "1.0.0.86",
@@ -294,7 +252,8 @@
           "type": "u8",
           "note": "The name the report carried."
         }
-      ]
+      ],
+      "note": "A client ignores the header."
     },
     {
       "from": "1.0.0.124",
@@ -309,7 +268,8 @@
           "type": "u8",
           "note": "The name the report carried."
         }
-      ]
+      ],
+      "note": "A client ignores the header."
     },
     {
       "from": "1.0.0.126",
@@ -340,7 +300,8 @@
           "type": "u8",
           "note": "The name the report carried."
         }
-      ]
+      ],
+      "note": "A client ignores the header."
     },
     {
       "from": "1.0.0.132",
@@ -371,7 +332,8 @@
           "type": "u8",
           "note": "The name the report carried."
         }
-      ]
+      ],
+      "note": "A client ignores the header."
     },
     {
       "from": "1.0.0.140",
@@ -402,7 +364,8 @@
           "type": "u8",
           "note": "The name the report carried."
         }
-      ]
+      ],
+      "note": "A client ignores the header."
     },
     {
       "from": "1.0.0.144",
@@ -417,7 +380,8 @@
           "type": "u8",
           "note": "The name the report carried."
         }
-      ]
+      ],
+      "note": "A client ignores the header."
     },
     {
       "from": "1.0.0.150",
@@ -477,7 +441,7 @@
         {
           "name": "syncId",
           "type": "u8",
-          "note": "The name the report carried."
+          "note": "The name the report carried. A client sends the report again until this comes back."
         }
       ]
     },
@@ -508,7 +472,7 @@
         {
           "name": "syncId",
           "type": "u8",
-          "note": "The name the report carried."
+          "note": "The name the report carried. A client sends the report again until this comes back."
         }
       ]
     },
@@ -539,7 +503,7 @@
         {
           "name": "syncId",
           "type": "u8",
-          "note": "The name the report carried."
+          "note": "The name the report carried. A client sends the report again until this comes back."
         }
       ]
     },

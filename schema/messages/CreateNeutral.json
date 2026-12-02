@@ -142,15 +142,14 @@
         },
         {
           "name": "campAtZ",
-          "type": "f32",
-          "note": "Where the camp it belongs to sits, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -163,8 +162,7 @@
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "size": 64
         },
         {
           "name": "side",
@@ -364,7 +362,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -416,7 +414,8 @@
           "type": "u32",
           "note": "Which camp the unit belongs to."
         }
-      ]
+      ],
+      "note": "A client leaves the monster facing as it was made. A client adds damageBonus to the damage the unit deals twice over."
     },
     {
       "from": "1.0.0.25",
@@ -687,7 +686,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -902,7 +901,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1117,7 +1116,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1332,7 +1331,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1382,7 +1381,7 @@
         {
           "name": "camp",
           "type": "u32",
-          "note": "Which camp the unit belongs to."
+          "note": "Which camp the unit belongs to. Where an earlier CreateNeutral made a camp of that number, a client adds the unit to it; otherwise it makes one at the unit's own position and adds the unit to it."
         }
       ]
     },
@@ -1439,7 +1438,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1489,12 +1488,12 @@
         {
           "name": "camp",
           "type": "u32",
-          "note": "Which camp the unit belongs to."
+          "note": "Which camp the unit belongs to. Where an earlier CreateNeutral made a camp of that number, a client adds the unit to it; otherwise it makes one at the unit's own position and adds the unit to it."
         },
         {
           "name": "extra",
           "type": "u16",
-          "note": "A server writes zero."
+          "note": "Kept with the camp."
         }
       ]
     },
@@ -1558,15 +1557,14 @@
         },
         {
           "name": "facingZ",
-          "type": "f32",
-          "note": "That point, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1616,12 +1614,12 @@
         {
           "name": "camp",
           "type": "u32",
-          "note": "Which camp the unit belongs to."
+          "note": "Which camp the unit belongs to. Where an earlier CreateNeutral made a camp of that number, a client adds the unit to it; otherwise it makes one at the unit's own position and adds the unit to it."
         },
         {
           "name": "extra",
           "type": "u16",
-          "note": "A server writes zero."
+          "note": "Kept with the camp."
         }
       ]
     },
@@ -1821,7 +1819,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -1876,7 +1874,7 @@
         {
           "name": "extra",
           "type": "u16",
-          "note": "A server writes zero."
+          "note": "Kept with the camp."
         }
       ]
     },
@@ -1948,7 +1946,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2003,7 +2001,7 @@
         {
           "name": "extra",
           "type": "u16",
-          "note": "A server writes zero."
+          "note": "Kept with the camp."
         }
       ]
     },
@@ -2075,7 +2073,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2130,7 +2128,7 @@
         {
           "name": "extra",
           "type": "u16",
-          "note": "A server writes zero."
+          "note": "Kept with the camp."
         }
       ]
     },
@@ -2202,7 +2200,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2223,7 +2221,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What the client shows by it is not recorded."
+          "note": "A name the client gives the camp it sets up for the unit where it holds no camp of that number yet; it has no effect where the camp already exists."
         },
         {
           "name": "side",
@@ -2458,7 +2456,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2713,7 +2711,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2734,7 +2732,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "side",
@@ -2839,7 +2837,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -2860,7 +2858,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "side",
@@ -3118,7 +3116,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -3139,7 +3137,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "side",
@@ -3257,7 +3255,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -3278,7 +3276,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "side",
@@ -3536,7 +3534,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -3557,7 +3555,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "side",
@@ -3605,7 +3603,7 @@
           "type": "i32"
         }
       ],
-      "note": "It arrives on its own and also inside EnterSight."
+      "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
     },
     {
       "from": "3.01.0.1",
@@ -3675,7 +3673,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -3696,7 +3694,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "side",
@@ -3744,7 +3742,7 @@
           "type": "i32"
         }
       ],
-      "note": "It arrives on its own and also inside EnterSight."
+      "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
     },
     {
       "from": "3.03.0.198",
@@ -3954,7 +3952,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -3975,7 +3973,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "side",
@@ -4232,7 +4230,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -4253,7 +4251,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "side",
@@ -4301,7 +4299,8 @@
           "type": "i32",
           "note": "What makes the unit known to a side that cannot see it."
         }
-      ]
+      ],
+      "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. A server sends it only inside EnterSight, and the channel and delivery given here are those of the message carrying it."
     },
     {
       "from": "3.10.0.237",
@@ -4511,7 +4510,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -4532,7 +4531,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "side",
@@ -4796,7 +4795,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -4817,7 +4816,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "side",
@@ -4869,8 +4868,7 @@
           "type": "i32",
           "note": "The level it starts at."
         }
-      ],
-      "note": "It arrives on its own and also inside EnterSight."
+      ]
     },
     {
       "from": "4.1.0.171",
@@ -4937,7 +4935,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -4958,7 +4956,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "proximityAnimations",
@@ -5017,8 +5015,7 @@
           "type": "i32",
           "note": "The level it starts at."
         }
-      ],
-      "note": "It arrives on its own and also inside EnterSight."
+      ]
     },
     {
       "from": "4.2.0.2718",
@@ -5085,7 +5082,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -5106,7 +5103,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
         },
         {
           "name": "spawnAnimation",
@@ -5175,8 +5172,7 @@
           "type": "f32",
           "note": "How much of its arrival has already passed, in seconds."
         }
-      ],
-      "note": "It arrives on its own and also inside EnterSight."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -5405,7 +5401,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -5432,8 +5428,7 @@
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "The name the client loads what it does on arriving under, written and padded as above."
+          "size": 64
         },
         {
           "name": "side",
@@ -5496,8 +5491,7 @@
           "type": "f32",
           "note": "How much of its arrival has already passed, in seconds."
         }
-      ],
-      "note": "Its spawnAnimation plays only where named and time is left to spawn, and it cannot be targeted while it plays."
+      ]
     },
     {
       "from": "4.9.0.239",
@@ -5564,7 +5558,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -5648,8 +5642,7 @@
           "type": "f32",
           "note": "When it arrives, in seconds of match time counted from the moment MatchStarted gives."
         }
-      ],
-      "note": "Its spawnAnimation plays only where named and time is left to spawn, and it cannot be targeted while it plays."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -5716,7 +5709,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -5800,8 +5793,7 @@
           "type": "f32",
           "note": "When it arrives, in seconds of match time counted from the moment MatchStarted gives."
         }
-      ],
-      "note": "Its spawnAnimation plays only where named and time is left to spawn, and it cannot be targeted while it plays."
+      ]
     },
     {
       "from": "4.12.0.356",
@@ -5868,7 +5860,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
@@ -5957,8 +5949,7 @@
           "type": "u8",
           "note": "It has no effect."
         }
-      ],
-      "note": "Its spawnAnimation plays only where named and time is left to spawn, and it cannot be targeted while it plays."
+      ]
     },
     {
       "from": "4.17.0.233",
@@ -6188,7 +6179,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",

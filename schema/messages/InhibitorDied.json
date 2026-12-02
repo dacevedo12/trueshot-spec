@@ -6,6 +6,20 @@
   "revisions": [
     {
       "from": "3.01.0.1",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 138,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "attacker",
+          "type": "u32"
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
       "until": "3.04.0.78",
       "channel": "events",
       "command": 138,

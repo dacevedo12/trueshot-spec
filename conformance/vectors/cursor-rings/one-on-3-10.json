@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CursorRings",
+  "version": "3.10.0.237",
+  "note": "Laid out as a 3.10.0.237 client takes it: the bytes of the 3.9.0.491 vector one-on-3-9, which reads the same.",
+  "bytes": "fe0100004008010000964300001643",
+  "fields": {
+    "command": 254,
+    "netId": 1073741825,
+    "extendedCommand": 264,
+    "radius": 300,
+    "secondRadius": 150
+  }
+}

@@ -12,7 +12,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "The header carries zero. A client sends it each time its player opens the scoreboard, with no body."
+      "note": "The header carries zero."
     },
     {
       "from": "1.0.0.107",
@@ -22,7 +22,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "The header carries zero. A client sends it each time its player opens the scoreboard, with no body."
+      "note": "The header carries zero."
     },
     {
       "from": "1.0.0.109",
@@ -32,7 +32,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "The header carries zero. A client sends it each time its player opens the scoreboard, with no body."
+      "note": "The header carries zero."
     },
     {
       "from": "1.0.0.110",
@@ -180,8 +180,7 @@
       "fields": [
         {
           "name": "moduleOne",
-          "type": "u32",
-          "note": "One of three values a client reports about software it has detected alongside itself."
+          "type": "u32"
         }
       ],
       "note": "The header names the sender's champion."
@@ -196,8 +195,7 @@
       "fields": [
         {
           "name": "moduleOne",
-          "type": "u32",
-          "note": "One of three values a client reports about software it has detected alongside itself."
+          "type": "u32"
         },
         {
           "name": "appearance",
@@ -222,8 +220,7 @@
       "fields": [
         {
           "name": "moduleOne",
-          "type": "u32",
-          "note": "One of three values a client reports about software it has detected alongside itself."
+          "type": "u32"
         },
         {
           "name": "appearance",
@@ -253,8 +250,7 @@
         },
         {
           "name": "moduleTwo",
-          "type": "u32",
-          "note": "The second of the three."
+          "type": "u32"
         },
         {
           "name": "moduleThree",

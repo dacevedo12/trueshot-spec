@@ -53,7 +53,8 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6
+              "width": 6,
+              "note": "A client ignores these; a server sends zero."
             },
             {
               "name": "unlock",
@@ -61,7 +62,8 @@
             },
             {
               "name": "unusedHigh",
-              "width": 25
+              "width": 25,
+              "note": "A client ignores these; a server sends zero."
             }
           ]
         }
@@ -116,7 +118,8 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6
+              "width": 6,
+              "note": "A client ignores these; a server sends zero."
             },
             {
               "name": "unlock",
@@ -125,7 +128,8 @@
             },
             {
               "name": "unusedHigh",
-              "width": 25
+              "width": 25,
+              "note": "A client ignores these; a server sends zero."
             }
           ],
           "note": "How it stops."
@@ -216,7 +220,8 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6
+              "width": 6,
+              "note": "A client ignores these; a server sends zero."
             },
             {
               "name": "unlock",
@@ -225,12 +230,14 @@
             },
             {
               "name": "unusedHigh",
-              "width": 25
+              "width": 25,
+              "note": "A client ignores these; a server sends zero."
             }
           ],
           "note": "How it stops."
         }
-      ]
+      ],
+      "note": "No name is carried."
     },
     {
       "from": "1.0.0.63",
@@ -247,7 +254,8 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6
+              "width": 6,
+              "note": "A client ignores these; a server sends zero."
             },
             {
               "name": "unlock",
@@ -256,12 +264,14 @@
             },
             {
               "name": "unusedHigh",
-              "width": 25
+              "width": 25,
+              "note": "A client ignores these; a server sends zero."
             }
           ],
           "note": "How it stops."
         }
-      ]
+      ],
+      "note": "No name is carried."
     },
     {
       "from": "1.0.0.74",
@@ -312,7 +322,8 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6
+              "width": 6,
+              "note": "A client ignores these; a server sends zero."
             },
             {
               "name": "unlock",
@@ -326,7 +337,8 @@
           ],
           "note": "How it stops."
         }
-      ]
+      ],
+      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.82",
@@ -343,7 +355,8 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6
+              "width": 6,
+              "note": "A client ignores these; a server sends zero."
             },
             {
               "name": "unlock",
@@ -357,7 +370,8 @@
           ],
           "note": "How it stops."
         }
-      ]
+      ],
+      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.83",
@@ -374,7 +388,8 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 6
+              "width": 6,
+              "note": "A client ignores these; a server sends zero."
             },
             {
               "name": "unlock",
@@ -387,7 +402,8 @@
             },
             {
               "name": "blend",
-              "width": 1
+              "width": 1,
+              "note": "Set to put the unit's animation into a second blend state."
             },
             {
               "name": "unusedHigh",
@@ -396,7 +412,8 @@
           ],
           "note": "How it stops."
         }
-      ]
+      ],
+      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.86",
@@ -726,7 +743,7 @@
             {
               "name": "unlock",
               "width": 1,
-              "note": "Set to release the unit's animation lock in every case. Clear releases it only where the unit's own state allows; the animation stops either way."
+              "note": "Set to release the unit's animation lock in every case."
             },
             {
               "name": "unusedMid",
@@ -734,7 +751,8 @@
             },
             {
               "name": "blend",
-              "width": 1
+              "width": 1,
+              "note": "Set to put the unit's animation into a second blend state."
             },
             {
               "name": "unusedHigh",
@@ -747,6 +765,44 @@
     },
     {
       "from": "1.0.0.128",
+      "until": "1.0.0.132",
+      "channel": "events",
+      "command": 43,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "fade",
+              "width": 1,
+              "note": "Set where the animation fades out."
+            },
+            {
+              "name": "ignoreLock",
+              "width": 1,
+              "note": "Set where a lock on the animation is ignored."
+            },
+            {
+              "name": "stopAll",
+              "width": 1,
+              "note": "Set where every animation stops."
+            },
+            {
+              "name": "unused",
+              "width": 5,
+              "note": "Unused."
+            }
+          ],
+          "note": "How it stops."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.132",
       "until": "1.0.0.133",
       "channel": "events",
       "command": 43,

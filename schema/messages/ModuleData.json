@@ -28,8 +28,7 @@
           "size": "length",
           "note": "Data for a module of the client's own, which the message only carries."
         }
-      ],
-      "note": "A client takes it even before it is ready to play. Kind 4 has a client act on what the data carries as on a message that had arrived, where its module is present; kind 1 has it keep the data's first byte, module or not; it drops any kind but 1, 2 and 4. What kind 2 does is not shown."
+      ]
     },
     {
       "from": "3.03.0.198",
@@ -126,7 +125,8 @@
         },
         {
           "name": "length",
-          "type": "u16"
+          "type": "u16",
+          "note": "How many bytes of data follow."
         },
         {
           "name": "data",

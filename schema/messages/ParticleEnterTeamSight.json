@@ -6,6 +6,26 @@
   "revisions": [
     {
       "from": "1.0.0.139",
+      "until": "1.0.0.140",
+      "channel": "events",
+      "command": 237,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "particle",
+          "type": "u32",
+          "note": "The particle."
+        },
+        {
+          "name": "team",
+          "type": "u8",
+          "note": "Which side, by an index."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
       "until": "1.0.0.141",
       "channel": "events",
       "command": 237,
@@ -163,7 +183,8 @@
           "name": "team",
           "type": "u8"
         }
-      ]
+      ],
+      "note": "A client reads nothing of it and does nothing."
     },
     {
       "from": "4.11.0.386",
@@ -181,7 +202,8 @@
           "name": "team",
           "type": "u8"
         }
-      ]
+      ],
+      "note": "A client reads nothing of it and does nothing."
     },
     {
       "from": "4.17.0.233",

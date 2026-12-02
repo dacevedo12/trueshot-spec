@@ -94,12 +94,11 @@
         {
           "name": "maskedStatus",
           "type": "u32",
-          "note": "A status, masked. Taken by exclusive or with mask and with the client's own champion id, it gives 262917615 where the client found certain programs running beside it, and otherwise a random value other than that."
+          "note": "A status, masked."
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         }
       ]
     },
@@ -114,12 +113,11 @@
         {
           "name": "maskedStatus",
           "type": "u32",
-          "note": "A status, masked. Taken by exclusive or with mask and with the client's own champion id, it gives 262917615 where the client found certain programs running beside it, and otherwise a random value other than that."
+          "note": "A status, masked."
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         }
       ]
     },
@@ -158,8 +156,7 @@
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         }
       ],
       "note": "What a client sends once it has loaded and is ready to play."
@@ -179,8 +176,7 @@
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         }
       ]
     },
@@ -198,8 +194,7 @@
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         },
         {
           "name": "tipChosen",
@@ -310,7 +305,8 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32"
+          "type": "u32",
+          "note": "It varies from client to client; a server ignores it."
         },
         {
           "name": "mask",
@@ -364,7 +360,8 @@
             },
             {
               "name": "unused",
-              "width": 3
+              "width": 3,
+              "note": "A client returns them as the server sent them."
             }
           ]
         }
@@ -381,7 +378,8 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32"
+          "type": "u32",
+          "note": "It varies from client to client; a server ignores it."
         },
         {
           "name": "mask",
@@ -435,7 +433,8 @@
             },
             {
               "name": "unused",
-              "width": 3
+              "width": 3,
+              "note": "A client returns them as the server sent them."
             }
           ]
         }
@@ -525,7 +524,8 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32"
+          "type": "u32",
+          "note": "It varies from client to client; a server ignores it."
         },
         {
           "name": "mask",
@@ -579,7 +579,8 @@
             },
             {
               "name": "unused",
-              "width": 3
+              "width": 3,
+              "note": "A client returns them as the server sent them."
             }
           ]
         }
@@ -669,7 +670,8 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32"
+          "type": "u32",
+          "note": "It varies from client to client; a server ignores it."
         },
         {
           "name": "mask",
@@ -723,12 +725,13 @@
             },
             {
               "name": "unused",
-              "width": 3
+              "width": 3,
+              "note": "A client returns them as the server sent them."
             }
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play."
     },
     {
       "from": "3.10.0.237",
@@ -813,7 +816,8 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32"
+          "type": "u32",
+          "note": "It varies from client to client; a server ignores it."
         },
         {
           "name": "mask",
@@ -867,12 +871,13 @@
             },
             {
               "name": "unused",
-              "width": 3
+              "width": 3,
+              "note": "A client returns them as the server sent them."
             }
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes."
+      "note": "What a client sends once it has loaded and is ready to play."
     },
     {
       "from": "3.13.0.399",
@@ -957,7 +962,8 @@
       "fields": [
         {
           "name": "maskedStatus",
-          "type": "u32"
+          "type": "u32",
+          "note": "It varies from client to client; a server ignores it."
         },
         {
           "name": "mask",
@@ -1011,7 +1017,8 @@
             },
             {
               "name": "unused",
-              "width": 3
+              "width": 3,
+              "note": "A client returns them as the server sent them."
             }
           ]
         }
@@ -1146,7 +1153,8 @@
             },
             {
               "name": "unused",
-              "width": 3
+              "width": 3,
+              "note": "A client returns them as the server sent them."
             }
           ]
         }
@@ -1208,7 +1216,8 @@
             },
             {
               "name": "unused",
-              "width": 3
+              "width": 3,
+              "note": "A client returns them as the server sent them."
             }
           ]
         }
@@ -1274,7 +1283,8 @@
             },
             {
               "name": "unused",
-              "width": 3
+              "width": 3,
+              "note": "A client returns them as the server sent them."
             }
           ]
         },
@@ -1434,8 +1444,7 @@
         },
         {
           "name": "moduleTwo",
-          "type": "u32",
-          "note": "The second of the three."
+          "type": "u32"
         },
         {
           "name": "moduleThree",

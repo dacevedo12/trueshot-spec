@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SwapItems",
+  "version": "1.0.0.70",
+  "note": "Laid out as a 1.0.0.70 client sends it: the bytes of the 1.0.0.75 vector one-on-1-0-0-75, which reads the same.",
+  "bytes": "2d000000010000400002",
+  "fields": {
+    "command": 45,
+    "padding": "000000",
+    "netId": 1073741825,
+    "from": 0,
+    "to": 2
+  }
+}

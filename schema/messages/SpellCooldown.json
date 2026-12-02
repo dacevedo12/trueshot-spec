@@ -651,7 +651,8 @@
             },
             {
               "name": "speakWhenReady",
-              "width": 1
+              "width": 1,
+              "note": "Set where the champion says something once the wait is over."
             }
           ]
         },
@@ -881,7 +882,8 @@
         },
         {
           "name": "outOf",
-          "type": "f32"
+          "type": "f32",
+          "note": "The whole cooldown the time left is shown against, taken only where above zero and above timeLeft; otherwise, as for -1."
         }
       ]
     },
@@ -921,7 +923,8 @@
         },
         {
           "name": "outOf",
-          "type": "f32"
+          "type": "f32",
+          "note": "The whole cooldown the time left is shown against, taken only where above zero and above timeLeft; otherwise, as for -1."
         }
       ]
     },
@@ -1029,7 +1032,8 @@
           "bits": [
             {
               "name": "summonerSpell",
-              "width": 1
+              "width": 1,
+              "note": "Set to put the wait on that slot of the unit's summoner spells; clear, on that slot of its own."
             },
             {
               "name": "speakWhenReady",
@@ -1039,7 +1043,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },

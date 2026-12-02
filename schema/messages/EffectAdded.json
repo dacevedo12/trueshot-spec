@@ -55,7 +55,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots it sits in."
+          "note": "Which of the unit's effect slots it sits in. A client fails where it is above 31."
         },
         {
           "name": "kind",
@@ -160,7 +160,7 @@
         {
           "name": "effect",
           "type": "u32",
-          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero."
+          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero. A client adds nothing for an effect it does not know."
         },
         {
           "name": "runningFor",
@@ -205,7 +205,7 @@
         {
           "name": "effect",
           "type": "u32",
-          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero."
+          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero. A client adds nothing for an effect it does not know."
         },
         {
           "name": "runningFor",
@@ -250,7 +250,7 @@
         {
           "name": "effect",
           "type": "u32",
-          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero."
+          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero. A client adds nothing for an effect it does not know."
         },
         {
           "name": "runningFor",
@@ -308,7 +308,7 @@
         {
           "name": "effect",
           "type": "u32",
-          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero."
+          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero. A client adds nothing for an effect it does not know."
         },
         {
           "name": "runningFor",
@@ -411,7 +411,7 @@
         {
           "name": "hidden",
           "type": "u8",
-          "note": "Whether the client keeps it off the unit's display.",
+          "note": "Whether the client keeps it off the unit's display. A client hides it only for 1 and shows it for any other value.",
           "values": {
             "0": {
               "name": "shown"
@@ -424,7 +424,7 @@
         {
           "name": "effect",
           "type": "u32",
-          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero."
+          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero. A client adds nothing for an effect it does not know."
         },
         {
           "name": "runningFor",
@@ -468,7 +468,7 @@
         {
           "name": "hidden",
           "type": "u8",
-          "note": "Whether the client keeps it off the unit's display.",
+          "note": "Whether the client keeps it off the unit's display. A client hides it only for 1 and shows it for any other value.",
           "values": {
             "0": {
               "name": "shown"
@@ -481,7 +481,7 @@
         {
           "name": "effect",
           "type": "u32",
-          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero."
+          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero. A client adds nothing for an effect it does not know."
         },
         {
           "name": "runningFor",
@@ -525,7 +525,7 @@
         {
           "name": "hidden",
           "type": "u8",
-          "note": "Whether the client keeps it off the unit's display.",
+          "note": "Whether the client keeps it off the unit's display. A client hides it only for 1 and shows it for any other value.",
           "values": {
             "0": {
               "name": "shown"
@@ -538,7 +538,7 @@
         {
           "name": "effect",
           "type": "u32",
-          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero."
+          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero. A client adds nothing for an effect it does not know."
         },
         {
           "name": "runningFor",
@@ -582,7 +582,7 @@
         {
           "name": "hidden",
           "type": "u8",
-          "note": "Whether the client keeps it off the unit's display.",
+          "note": "Whether the client keeps it off the unit's display. A client hides it only for 1 and shows it for any other value.",
           "values": {
             "0": {
               "name": "shown"
@@ -595,7 +595,7 @@
         {
           "name": "effect",
           "type": "u32",
-          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero."
+          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero. A client adds nothing for an effect it does not know."
         },
         {
           "name": "runningFor",
@@ -639,7 +639,7 @@
         {
           "name": "hidden",
           "type": "u8",
-          "note": "Whether the client keeps it off the unit's display.",
+          "note": "Whether the client keeps it off the unit's display. A client hides it only for 1 and shows it for any other value.",
           "values": {
             "0": {
               "name": "shown"
@@ -652,7 +652,7 @@
         {
           "name": "effect",
           "type": "u32",
-          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero."
+          "note": "Which effect, by the number its name gives, as spec/objects.md works it out. A server never sends zero. A client adds nothing for an effect it does not know."
         },
         {
           "name": "runningFor",
@@ -1227,7 +1227,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds from when the message arrives."
         },
         {
           "name": "caster",
@@ -1282,7 +1283,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds from when the message arrives."
         },
         {
           "name": "caster",
@@ -1342,7 +1344,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds from when the message arrives."
         },
         {
           "name": "caster",
@@ -1899,7 +1902,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds: a client ends it that long after it arrives."
         },
         {
           "name": "caster",
@@ -1960,7 +1964,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds: a client ends it that long after it arrives."
         },
         {
           "name": "caster",

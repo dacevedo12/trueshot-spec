@@ -6,6 +6,21 @@
   "revisions": [
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "requests",
+      "command": 117,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "loading",
+          "type": "u8",
+          "note": "Zero while the client is playing, in the state StartGame puts it in; 1 at any other time, including after GameEnded."
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "0.9.25.36",
       "channel": "requests",
       "command": 117,
@@ -531,8 +546,7 @@
       "command": 153,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "It carries nothing of its own."
+      "fields": []
     },
     {
       "from": "3.01.0.1",
@@ -541,8 +555,7 @@
       "command": 156,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "It carries nothing of its own."
+      "fields": []
     },
     {
       "from": "3.03.0.198",
@@ -561,8 +574,7 @@
       "command": 156,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "It carries nothing of its own."
+      "fields": []
     },
     {
       "from": "3.6.0.388",
@@ -581,8 +593,7 @@
       "command": 156,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "It carries nothing of its own."
+      "fields": []
     },
     {
       "from": "3.10.0.237",
@@ -601,8 +612,7 @@
       "command": 156,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "It carries nothing of its own."
+      "fields": []
     },
     {
       "from": "3.13.0.399",
@@ -621,8 +631,7 @@
       "command": 156,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "It carries nothing of its own."
+      "fields": []
     },
     {
       "from": "4.1.0.171",
@@ -631,8 +640,7 @@
       "command": 155,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "It carries nothing of its own."
+      "fields": []
     },
     {
       "from": "4.4.0.1858",
@@ -651,8 +659,7 @@
       "command": 155,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "It carries nothing of its own."
+      "fields": []
     },
     {
       "from": "4.11.0.386",
@@ -661,8 +668,7 @@
       "command": 156,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "It carries nothing of its own."
+      "fields": []
     },
     {
       "from": "4.17.0.233",
@@ -681,8 +687,7 @@
       "command": 156,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "fields": [],
-      "note": "It carries nothing of its own."
+      "fields": []
     },
     {
       "from": "4.20.0.315",

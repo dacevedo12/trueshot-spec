@@ -15,7 +15,7 @@
         {
           "name": "paused",
           "type": "u8",
-          "note": "Set to pause, clear to resume. Any nonzero value sets it."
+          "note": "Set to pause, clear to resume."
         }
       ]
     },
@@ -30,7 +30,7 @@
         {
           "name": "paused",
           "type": "u8",
-          "note": "Set to pause, clear to resume. Any nonzero value sets it."
+          "note": "Set to pause, clear to resume."
         }
       ]
     },
@@ -45,7 +45,7 @@
         {
           "name": "paused",
           "type": "u8",
-          "note": "Set to pause, clear to resume. Any nonzero value sets it."
+          "note": "Set to pause, clear to resume."
         }
       ]
     },
@@ -141,7 +141,7 @@
     },
     {
       "from": "1.0.0.138",
-      "until": "1.0.0.144",
+      "until": "1.0.0.141",
       "channel": "events",
       "command": 119,
       "direction": "serverToClient",
@@ -151,6 +151,21 @@
           "name": "paused",
           "type": "u8",
           "note": "Set to pause, clear to resume. Any nonzero value sets it."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.141",
+      "until": "1.0.0.144",
+      "channel": "events",
+      "command": 119,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "paused",
+          "type": "u8",
+          "note": "Set to pause, clear to resume."
         }
       ]
     },
@@ -165,7 +180,7 @@
         {
           "name": "paused",
           "type": "u8",
-          "note": "Set to pause, clear to resume. Any nonzero value sets it."
+          "note": "Set to pause, clear to resume."
         }
       ]
     },
@@ -190,7 +205,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "Whether to pause."

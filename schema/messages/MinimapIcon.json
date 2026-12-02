@@ -207,7 +207,8 @@
           "encoding": "utf8",
           "size": 64
         }
-      ]
+      ],
+      "note": "A client does nothing unless unit is a unit it holds that can be attacked."
     },
     {
       "from": "1.0.0.132",
@@ -410,10 +411,10 @@
           "name": "icon",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "size": 64
         }
-      ]
+      ],
+      "note": "A client does nothing unless unit is a unit it holds that can be attacked."
     },
     {
       "from": "1.0.0.154",
@@ -430,14 +431,14 @@
         },
         {
           "name": "changeIcon",
-          "type": "u8"
+          "type": "u8",
+          "note": "1 to replace the unit's minimap icon with icon."
         },
         {
           "name": "icon",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "size": 64
         },
         {
           "name": "changeBorder",
@@ -448,10 +449,10 @@
           "name": "border",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "size": 64
         }
-      ]
+      ],
+      "note": "A client does nothing unless unit is a unit it holds that can be attacked."
     },
     {
       "from": "3.01.0.1",
@@ -468,14 +469,14 @@
         },
         {
           "name": "changeIcon",
-          "type": "u8"
+          "type": "u8",
+          "note": "1 to replace the unit's minimap icon with icon."
         },
         {
           "name": "icon",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "Written out in full and padded with zero bytes to the width above."
+          "size": 64
         },
         {
           "name": "changeBorder",
@@ -486,10 +487,10 @@
           "name": "border",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "size": 64
         }
-      ]
+      ],
+      "note": "A client does nothing unless unit is a unit it holds that can be attacked."
     },
     {
       "from": "3.03.0.198",
@@ -558,7 +559,8 @@
         },
         {
           "name": "changeBorder",
-          "type": "u8"
+          "type": "u8",
+          "note": "1 to replace the unit's ring with border."
         },
         {
           "name": "border",
@@ -567,7 +569,8 @@
           "size": 64,
           "note": "The name the client loads the ring around the mark under, written and padded as above."
         }
-      ]
+      ],
+      "note": "A client does nothing unless unit is a unit it holds that can be attacked."
     },
     {
       "from": "4.1.0.171",
@@ -596,7 +599,8 @@
         },
         {
           "name": "changeBorder",
-          "type": "u8"
+          "type": "u8",
+          "note": "1 to replace the unit's ring with border."
         },
         {
           "name": "border",
@@ -605,7 +609,8 @@
           "size": 64,
           "note": "The name the client loads the ring around the mark under, written and padded as above."
         }
-      ]
+      ],
+      "note": "A client does nothing unless unit is a unit it holds that can be attacked."
     },
     {
       "from": "4.4.0.1858",
@@ -683,7 +688,8 @@
           "size": 64,
           "note": "The name the client loads the ring around the mark under, written and padded as above."
         }
-      ]
+      ],
+      "note": "A client does nothing unless unit is a unit it holds that can be attacked."
     },
     {
       "from": "4.11.0.386",
@@ -721,7 +727,8 @@
           "size": 64,
           "note": "The name the client loads the ring around the mark under, written and padded as above."
         }
-      ]
+      ],
+      "note": "A client does nothing unless unit is a unit it holds that can be attacked."
     },
     {
       "from": "4.14.0.362",
@@ -766,7 +773,8 @@
           "size": 64,
           "note": "The name the client loads the ring's own doings under, written and padded as above."
         }
-      ]
+      ],
+      "note": "A client does nothing unless unit is a unit it holds that can be attacked."
     },
     {
       "from": "4.17.0.233",
@@ -817,6 +825,76 @@
     },
     {
       "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 216,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit this is about."
+        },
+        {
+          "name": "changeIcon",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "change",
+              "width": 1,
+              "note": "Set where the mark below replaces what the client draws."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused."
+            }
+          ]
+        },
+        {
+          "name": "icon",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name the client loads the mark under. Written out in full and padded with zero bytes to the width above."
+        },
+        {
+          "name": "changeBorder",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "change",
+              "width": 1,
+              "note": "Set where the ring below replaces what the client draws."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused."
+            }
+          ]
+        },
+        {
+          "name": "border",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name the client loads the ring around the mark under, written and padded as above."
+        },
+        {
+          "name": "borderScript",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name the client loads the ring's own doings under, written and padded as above."
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 216,

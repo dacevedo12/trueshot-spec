@@ -6,21 +6,6 @@
   "revisions": [
     {
       "from": "1.0.0.25",
-      "until": "1.0.0.61",
-      "channel": "events",
-      "command": 175,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "time",
-          "type": "f32",
-          "note": "How long the fade takes, in seconds on the match clock; a client fades its main sound effects out over that time."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.61",
       "until": "1.0.0.74",
       "channel": "events",
       "command": 175,
@@ -29,13 +14,14 @@
       "fields": [
         {
           "name": "time",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long the fade takes, in seconds on the match clock; a client fades its main sound effects out over that time."
         }
       ]
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.75",
+      "until": "1.0.0.82",
       "channel": "events",
       "command": 176,
       "direction": "serverToClient",
@@ -49,35 +35,7 @@
       ]
     },
     {
-      "from": "1.0.0.75",
-      "until": "1.0.0.82",
-      "channel": "events",
-      "command": 176,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "time",
-          "type": "f32"
-        }
-      ]
-    },
-    {
       "from": "1.0.0.82",
-      "until": "1.0.0.86",
-      "channel": "events",
-      "command": 180,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "time",
-          "type": "f32"
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 180,

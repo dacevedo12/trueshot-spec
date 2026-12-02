@@ -88,7 +88,8 @@
         },
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "A server writes 1; for any other value the block is ignored."
         },
         {
           "name": "target",
@@ -102,7 +103,8 @@
         },
         {
           "name": "targetX",
-          "type": "f32"
+          "type": "f32",
+          "note": "The point homed on."
         },
         {
           "name": "targetY",
@@ -165,8 +167,7 @@
         },
         {
           "name": "fromZ",
-          "type": "f32",
-          "note": "Where the missile starts, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "velocityX",
@@ -180,12 +181,12 @@
         },
         {
           "name": "velocityZ",
-          "type": "f32",
-          "note": "How fast it travels, in world units a second, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "A server writes 1; for any other value the block is ignored."
         },
         {
           "name": "target",
@@ -199,7 +200,8 @@
         },
         {
           "name": "targetX",
-          "type": "f32"
+          "type": "f32",
+          "note": "The point homed on."
         },
         {
           "name": "targetY",
@@ -262,8 +264,7 @@
         },
         {
           "name": "fromZ",
-          "type": "f32",
-          "note": "Where the missile starts, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "velocityX",
@@ -277,8 +278,7 @@
         },
         {
           "name": "velocityZ",
-          "type": "f32",
-          "note": "How fast it travels, in world units a second, along the other ground axis."
+          "type": "f32"
         }
       ]
     },
@@ -461,7 +461,8 @@
           "type": "f32",
           "note": "How fast it travels, in world units a second, along the other ground axis."
         }
-      ]
+      ],
+      "note": "Only a scripted missile acts on it."
     },
     {
       "from": "3.03.0.198",
@@ -552,7 +553,8 @@
           "type": "f32",
           "note": "How fast it travels, in world units a second, along the other ground axis."
         }
-      ]
+      ],
+      "note": "Only a scripted missile acts on it."
     },
     {
       "from": "3.6.0.388",
@@ -829,7 +831,7 @@
         {
           "name": "unused",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "Unused."
         },
         {
           "name": "fromX",
@@ -843,8 +845,7 @@
         },
         {
           "name": "fromZ",
-          "type": "f32",
-          "note": "Where the missile starts, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "velocityX",
@@ -858,10 +859,10 @@
         },
         {
           "name": "velocityZ",
-          "type": "f32",
-          "note": "How fast it travels, in world units a second, along the other ground axis."
+          "type": "f32"
         }
-      ]
+      ],
+      "note": "Only a scripted missile acts on it; any other missile ignores it."
     }
   ]
 }

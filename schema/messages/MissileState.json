@@ -71,8 +71,7 @@
         },
         {
           "name": "keptZ",
-          "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "directionX",
@@ -86,8 +85,7 @@
         },
         {
           "name": "directionZ",
-          "type": "f32",
-          "note": "Which way the missile points, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "how",
@@ -96,12 +94,13 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1
+              "width": 1,
+              "note": "For a missile that flies in a line."
             },
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -148,8 +147,7 @@
         },
         {
           "name": "casterAtZ",
-          "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "facingX",
@@ -163,8 +161,7 @@
         },
         {
           "name": "facingZ",
-          "type": "f32",
-          "note": "Which way the missile points, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "velocityX",
@@ -178,8 +175,7 @@
         },
         {
           "name": "velocityZ",
-          "type": "f32",
-          "note": "How fast the missile travels, along the other ground axis, in world units a second."
+          "type": "f32"
         },
         {
           "name": "endX",
@@ -193,8 +189,7 @@
         },
         {
           "name": "endZ",
-          "type": "f32",
-          "note": "Where the missile is bound for, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "unitAtX",
@@ -203,7 +198,8 @@
         },
         {
           "name": "unitAtY",
-          "type": "f32"
+          "type": "f32",
+          "note": "Its height, in world units, read as unitAtX is."
         },
         {
           "name": "unitAtZ",
@@ -217,12 +213,12 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "For a missile that flies in a line. Set, it flies from atX to atZ toward casterAt, raised by casterAt's height above the ground below it; clear, it flies toward endX to endZ along facingX to facingZ."
+              "note": "For a missile that flies in a line."
             },
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -393,8 +389,7 @@
         },
         {
           "name": "casterAtZ",
-          "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "facingX",
@@ -408,8 +403,7 @@
         },
         {
           "name": "facingZ",
-          "type": "f32",
-          "note": "Which way the missile points, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "velocityX",
@@ -438,8 +432,7 @@
         },
         {
           "name": "endZ",
-          "type": "f32",
-          "note": "Where the missile is bound for, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "unitAtX",
@@ -475,8 +468,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "Whether a client takes the ground's height for endY, or moves a trail on by an age, is not recorded. The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -1683,7 +1675,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced."
+              "note": "Set where the missile has bounced. For a missile the client holds that flies straight, a client then sets its end to casterAt raised by the missile's height above the ground, and its travel to that end less its position; for any other missile the client holds it has no effect."
             },
             {
               "name": "unused",
@@ -1943,8 +1935,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -2065,8 +2056,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.104",
@@ -2192,8 +2182,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -2319,8 +2308,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -2531,8 +2519,7 @@
         },
         {
           "name": "startZ",
-          "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "endX",
@@ -2567,12 +2554,12 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast the missile travels, in world units a second."
+          "note": "How fast the missile travels, in world units a second. A client uses it only for a missile that flies in a straight line."
         },
         {
           "name": "lifeSpent",
           "type": "f32",
-          "note": "How far through the spell's fixed travel time the missile is, as a part of one. A missile aimed at a unit, or bouncing, paces itself to arrive as that time runs out; with no fixed travel time it has no effect."
+          "note": "How far through the spell's fixed travel time the missile is, as a part of one."
         },
         {
           "name": "how",
@@ -2595,8 +2582,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -2678,8 +2664,7 @@
         },
         {
           "name": "startZ",
-          "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "endX",
@@ -2714,12 +2699,12 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast the missile travels, in world units a second."
+          "note": "How fast the missile travels, in world units a second. A client uses it only for a missile that flies in a straight line."
         },
         {
           "name": "lifeSpent",
           "type": "f32",
-          "note": "How far through the spell's fixed travel time the missile is, as a part of one. A missile aimed at a unit, or bouncing, paces itself to arrive as that time runs out; with no fixed travel time it has no effect."
+          "note": "How far through the spell's fixed travel time the missile is, as a part of one."
         },
         {
           "name": "how",
@@ -2742,8 +2727,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -2825,8 +2809,7 @@
         },
         {
           "name": "startZ",
-          "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "endX",
@@ -2861,12 +2844,12 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast the missile travels, in world units a second."
+          "note": "How fast the missile travels, in world units a second. A client uses it only for a missile that flies in a straight line."
         },
         {
           "name": "lifeSpent",
           "type": "f32",
-          "note": "How far through the spell's fixed travel time the missile is, as a part of one. A missile aimed at a unit, or bouncing, paces itself to arrive as that time runs out; with no fixed travel time it has no effect."
+          "note": "How far through the spell's fixed travel time the missile is, as a part of one."
         },
         {
           "name": "how",
@@ -2889,8 +2872,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -2972,8 +2954,7 @@
         },
         {
           "name": "startZ",
-          "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "endX",
@@ -3008,12 +2989,12 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast the missile travels, in world units a second."
+          "note": "How fast the missile travels, in world units a second. A client uses it only for a missile that flies in a straight line."
         },
         {
           "name": "lifeSpent",
           "type": "f32",
-          "note": "How far through the spell's fixed travel time the missile is, as a part of one. A missile aimed at a unit, or bouncing, paces itself to arrive as that time runs out; with no fixed travel time it has no effect."
+          "note": "How far through the spell's fixed travel time the missile is, as a part of one."
         },
         {
           "name": "how",
@@ -3036,8 +3017,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -3333,8 +3313,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -3621,7 +3600,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -3631,8 +3610,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -3775,7 +3753,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -3785,8 +3763,7 @@
           "struct": "SpellCast",
           "note": "The casting that threw it."
         }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -4078,12 +4055,12 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced."
+              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
             },
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -4094,7 +4071,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the unit casting, as the casting inside does."
     },
     {
       "from": "1.0.0.144",
@@ -4232,12 +4209,12 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced."
+              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
             },
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -4248,11 +4225,11 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the unit casting, as the casting inside does."
     },
     {
       "from": "1.0.0.150",
-      "until": "3.7.0.328",
+      "until": "3.8.0.226",
       "channel": "events",
       "command": 58,
       "direction": "serverToClient",
@@ -4405,160 +4382,6 @@
       "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the unit casting, as the casting inside does."
     },
     {
-      "from": "3.7.0.328",
-      "until": "3.8.0.226",
-      "channel": "events",
-      "command": 58,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "atX",
-          "type": "f32",
-          "note": "Where the missile is, along one ground axis, in world units."
-        },
-        {
-          "name": "atY",
-          "type": "f32",
-          "note": "Where the missile is, in height, in world units."
-        },
-        {
-          "name": "atZ",
-          "type": "f32",
-          "note": "Where the missile is, along the other ground axis, in world units."
-        },
-        {
-          "name": "casterAtX",
-          "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
-        },
-        {
-          "name": "casterAtY",
-          "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
-        },
-        {
-          "name": "casterAtZ",
-          "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
-        },
-        {
-          "name": "facingX",
-          "type": "f32",
-          "note": "Which way the missile points, along one ground axis."
-        },
-        {
-          "name": "facingY",
-          "type": "f32",
-          "note": "Which way the missile points, in height."
-        },
-        {
-          "name": "facingZ",
-          "type": "f32",
-          "note": "Which way the missile points, along the other ground axis."
-        },
-        {
-          "name": "velocityX",
-          "type": "f32",
-          "note": "How fast the missile travels, along one ground axis, in world units a second."
-        },
-        {
-          "name": "velocityY",
-          "type": "f32",
-          "note": "How fast the missile travels, in height, in world units a second."
-        },
-        {
-          "name": "velocityZ",
-          "type": "f32",
-          "note": "How fast the missile travels, along the other ground axis, in world units a second."
-        },
-        {
-          "name": "startX",
-          "type": "f32",
-          "note": "Where the missile began, along one ground axis, in world units."
-        },
-        {
-          "name": "startY",
-          "type": "f32",
-          "note": "Where the missile began, in height, in world units."
-        },
-        {
-          "name": "startZ",
-          "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
-        },
-        {
-          "name": "endX",
-          "type": "f32",
-          "note": "Where the missile is bound for, along one ground axis, in world units."
-        },
-        {
-          "name": "endY",
-          "type": "f32",
-          "note": "Where the missile is bound for, in height, in world units."
-        },
-        {
-          "name": "endZ",
-          "type": "f32",
-          "note": "Where the missile is bound for, along the other ground axis, in world units."
-        },
-        {
-          "name": "unitAtX",
-          "type": "f32",
-          "note": "Where to place the casting unit, along one ground axis, in world units, unless the casting itself places it."
-        },
-        {
-          "name": "unitAtY",
-          "type": "f32",
-          "note": "Its height, in world units."
-        },
-        {
-          "name": "unitAtZ",
-          "type": "f32",
-          "note": "Where to place the casting unit, along the other ground axis, in world units."
-        },
-        {
-          "name": "age",
-          "type": "f32",
-          "note": "How long the missile has existed, in seconds."
-        },
-        {
-          "name": "speed",
-          "type": "f32",
-          "note": "How fast the missile travels, in world units a second."
-        },
-        {
-          "name": "lifeSpent",
-          "type": "f32",
-          "note": "How much of its life is gone, as a part of one."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "bounced",
-              "width": 1,
-              "note": "Set where the missile has bounced."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "cast",
-          "type": "struct",
-          "struct": "SpellCast",
-          "note": "The casting that threw it."
-        }
-      ],
-      "note": "The header names the unit casting, as the casting inside does."
-    },
-    {
       "from": "3.8.0.226",
       "until": "3.9.0.491",
       "channel": "events",
@@ -4694,7 +4517,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced."
+              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
             },
             {
               "name": "unused",
@@ -4710,7 +4533,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the unit casting, as the casting inside does."
     },
     {
       "from": "3.9.0.491",
@@ -4847,7 +4670,8 @@
         },
         {
           "name": "speedChangeTime",
-          "type": "f32"
+          "type": "f32",
+          "note": "When the speed changes, in seconds from when the client creates the missile."
         },
         {
           "name": "how",
@@ -4857,7 +4681,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced."
+              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
             },
             {
               "name": "unused",
@@ -4873,7 +4697,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the unit casting, as the casting inside does."
     },
     {
       "from": "3.10.0.237",
@@ -5502,7 +5326,8 @@
         },
         {
           "name": "speedChangeTime",
-          "type": "f32"
+          "type": "f32",
+          "note": "When the speed changes, in seconds from when the client creates the missile: once that much time has passed, a client adds the change to the speed, once. Where the speed never changes, a server sends the largest finite float, 340282346638528859811704183484516925440; zero or less takes effect at once."
         },
         {
           "name": "how",
@@ -5512,7 +5337,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced."
+              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
             },
             {
               "name": "unused",
@@ -5664,7 +5489,8 @@
         },
         {
           "name": "speedChangeTime",
-          "type": "f32"
+          "type": "f32",
+          "note": "When the speed changes, in seconds from when the client creates the missile: once that much time has passed, a client adds the change to the speed, once. Where the speed never changes, a server sends the largest finite float, 340282346638528859811704183484516925440; zero or less takes effect at once."
         },
         {
           "name": "how",
@@ -5674,7 +5500,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced."
+              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
             },
             {
               "name": "unused",
@@ -5990,7 +5816,8 @@
         },
         {
           "name": "speedChangeTime",
-          "type": "f32"
+          "type": "f32",
+          "note": "When the speed changes, in seconds from when the client creates the missile: once that much time has passed, a client adds the change to the speed, once. Where the speed never changes, a server sends the largest finite float, 340282346638528859811704183484516925440; zero or less takes effect at once."
         },
         {
           "name": "how",

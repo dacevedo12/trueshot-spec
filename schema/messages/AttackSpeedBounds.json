@@ -44,13 +44,11 @@
       "fields": [
         {
           "name": "useCeiling",
-          "type": "u8",
-          "note": "0 leaves the unit's ceiling as it was."
+          "type": "u8"
         },
         {
           "name": "useFloor",
-          "type": "u8",
-          "note": "0 leaves the unit's floor as it was."
+          "type": "u8"
         },
         {
           "name": "ceiling",
@@ -120,19 +118,19 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
         {
           "name": "ceiling",
           "type": "f32",
-          "note": "The fastest the unit can attack, in attacks a second, where the flag says to use it. A value of 0.00001 or less, -1 among them, sets the game's own standard bound."
+          "note": "The fastest the unit can attack, in attacks a second, where the flag says to use it."
         },
         {
           "name": "floor",
           "type": "f32",
-          "note": "The slowest the unit can attack, in attacks a second, where the flag says to use it. A value of 0.00001 or less, -1 among them, sets the game's own standard bound."
+          "note": "The slowest the unit can attack, in attacks a second, where the flag says to use it."
         }
       ]
     },

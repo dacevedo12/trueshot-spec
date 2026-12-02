@@ -51,7 +51,8 @@
               "name": "down"
             },
             "1": {
-              "name": "restored"
+              "name": "restored",
+              "note": "The inhibitor stands again."
             }
           }
         },
@@ -110,7 +111,8 @@
               "note": "The inhibitor is down for duration."
             },
             "1": {
-              "name": "restored"
+              "name": "restored",
+              "note": "The inhibitor stands again."
             }
           }
         },
@@ -192,14 +194,15 @@
         {
           "name": "state",
           "type": "u32",
-          "note": "What state the inhibitor takes.",
+          "note": "What state the inhibitor takes. For any other value a client shows nothing but keeps it as the inhibitor's state, so a later 0 or 1 is applied even where it repeats the state before.",
           "values": {
             "0": {
               "name": "down",
               "note": "The inhibitor is down for duration."
             },
             "1": {
-              "name": "restored"
+              "name": "restored",
+              "note": "The inhibitor stands again."
             }
           }
         },
@@ -251,13 +254,14 @@
         {
           "name": "state",
           "type": "u32",
-          "note": "What state the inhibitor takes.",
+          "note": "What state the inhibitor takes. For any other value a client shows nothing but keeps it as the inhibitor's state, so a later 0 or 1 is applied even where it repeats the state before.",
           "values": {
             "0": {
               "name": "down"
             },
             "1": {
-              "name": "restored"
+              "name": "restored",
+              "note": "The inhibitor stands again."
             }
           }
         },
@@ -279,13 +283,14 @@
         {
           "name": "state",
           "type": "u32",
-          "note": "What state the inhibitor takes.",
+          "note": "What state the inhibitor takes. For any other value a client shows nothing but keeps it as the inhibitor's state, so a later 0 or 1 is applied even where it repeats the state before.",
           "values": {
             "0": {
               "name": "down"
             },
             "1": {
-              "name": "restored"
+              "name": "restored",
+              "note": "The inhibitor stands again."
             }
           }
         },
@@ -337,13 +342,15 @@
         {
           "name": "state",
           "type": "u32",
-          "note": "What state the inhibitor takes.",
+          "note": "What state the inhibitor takes. For any other value a client shows nothing but keeps it as the inhibitor's state, so a later 0 or 1 is applied even where it repeats the state before.",
           "values": {
             "0": {
-              "name": "down"
+              "name": "down",
+              "note": "The inhibitor goes down."
             },
             "1": {
-              "name": "restored"
+              "name": "restored",
+              "note": "The inhibitor stands again."
             }
           }
         },
@@ -400,7 +407,8 @@
               "name": "down"
             },
             "1": {
-              "name": "restored"
+              "name": "restored",
+              "note": "The inhibitor stands again."
             }
           }
         },
@@ -427,7 +435,8 @@
               "name": "down"
             },
             "1": {
-              "name": "restored"
+              "name": "restored",
+              "note": "The inhibitor stands again."
             }
           }
         },
@@ -454,7 +463,8 @@
               "name": "down"
             },
             "1": {
-              "name": "restored"
+              "name": "restored",
+              "note": "The inhibitor stands again."
             }
           }
         },
@@ -511,13 +521,15 @@
               "note": "The inhibitor is down for duration."
             },
             "1": {
-              "name": "restored"
+              "name": "restored",
+              "note": "The inhibitor stands again."
             }
           }
         },
         {
           "name": "duration",
-          "type": "u32"
+          "type": "u32",
+          "note": "How long the state lasts, in whole seconds."
         }
       ]
     },
@@ -739,7 +751,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -781,7 +793,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -952,32 +964,6 @@
     },
     {
       "from": "3.14.0.700",
-      "until": "4.4.0.1858",
-      "channel": "events",
-      "command": 42,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "state",
-          "type": "bits",
-          "size": 2,
-          "bits": [
-            {
-              "name": "duration",
-              "width": 15
-            },
-            {
-              "name": "alive",
-              "width": 1,
-              "note": "Set while the inhibitor stands, with duration zero; clear while a state lasts the duration given."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "from": "4.4.0.1858",
       "until": "4.5.0.260",
       "channel": "events",
       "command": 42,
@@ -1019,7 +1005,8 @@
           "bits": [
             {
               "name": "duration",
-              "width": 15
+              "width": 15,
+              "note": "How long the state lasts, in seconds."
             },
             {
               "name": "alive",
@@ -1045,7 +1032,8 @@
           "bits": [
             {
               "name": "duration",
-              "width": 15
+              "width": 15,
+              "note": "How long the state lasts, in seconds."
             },
             {
               "name": "alive",

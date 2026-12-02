@@ -30,7 +30,8 @@
       "fields": [
         {
           "name": "result",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
         }
       ]
     },
@@ -60,7 +61,8 @@
       "fields": [
         {
           "name": "result",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
         }
       ]
     },
@@ -82,68 +84,6 @@
     },
     {
       "from": "1.0.0.58",
-      "until": "1.0.0.61",
-      "channel": "events",
-      "command": 14,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "result",
-          "type": "u8",
-          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
-        }
-      ],
-      "note": "A client counts a win where its own side is 100 and result is nonzero, or its side is 200 and result is zero, and a loss otherwise. Arriving while the match still loads, it records the result and the client leaves at once, sending nothing; where its own player does not yet exist, it shows an error and leaves as one abandoning the match. Once the match runs, it ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
-    },
-    {
-      "from": "1.0.0.61",
-      "until": "1.0.0.74",
-      "channel": "events",
-      "command": 14,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "result",
-          "type": "u8"
-        }
-      ],
-      "note": "Once the match runs, it ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
-    },
-    {
-      "from": "1.0.0.74",
-      "until": "1.0.0.75",
-      "channel": "events",
-      "command": 14,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "result",
-          "type": "u8",
-          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
-        }
-      ],
-      "note": "A client counts a win where its own side is 100 and result is nonzero, or its side is 200 and result is zero, and a loss otherwise. Arriving while the match still loads, it records the result and the client leaves at once, sending nothing; where its own player does not yet exist, it shows an error and leaves as one abandoning the match. Once the match runs, it ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
-    },
-    {
-      "from": "1.0.0.75",
-      "until": "1.0.0.86",
-      "channel": "events",
-      "command": 14,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "result",
-          "type": "u8"
-        }
-      ],
-      "note": "Once the match runs, it ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
-    },
-    {
-      "from": "1.0.0.86",
       "until": "1.0.0.87",
       "channel": "events",
       "command": 14,
@@ -168,10 +108,10 @@
       "fields": [
         {
           "name": "result",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
         }
-      ],
-      "note": "Once the match runs, it ends the match on its screen and sends ClientFinished, counting a win where its own player does not exist."
+      ]
     },
     {
       "from": "1.0.0.96",
@@ -199,7 +139,8 @@
       "fields": [
         {
           "name": "result",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
         }
       ]
     },
@@ -906,7 +847,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -933,12 +874,12 @@
             {
               "name": "surrendered",
               "width": 1,
-              "note": "Set aside for a match ended by surrender. It has no effect."
+              "note": "Set aside for a match ended by surrender."
             },
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -1029,8 +970,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
+              "width": 7
             }
           ]
         }
@@ -1099,7 +1039,8 @@
             }
           ]
         }
-      ]
+      ],
+      "note": "Arriving while the match still loads, it has the client leave without sending ClientFinished."
     },
     {
       "from": "4.11.0.386",
@@ -1131,7 +1072,8 @@
             }
           ]
         }
-      ]
+      ],
+      "note": "Arriving while the match still loads, it has the client leave without sending ClientFinished."
     },
     {
       "from": "4.17.0.233",
@@ -1186,7 +1128,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }

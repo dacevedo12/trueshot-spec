@@ -104,7 +104,8 @@
           "type": "u8",
           "note": "Whether it shows on the minimap."
         }
-      ]
+      ],
+      "note": "The header has no effect."
     },
     {
       "from": "4.4.0.1858",
@@ -155,7 +156,8 @@
           "type": "u8",
           "note": "Whether it shows on the minimap."
         }
-      ]
+      ],
+      "note": "The header has no effect."
     },
     {
       "from": "4.17.0.233",
@@ -214,7 +216,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }

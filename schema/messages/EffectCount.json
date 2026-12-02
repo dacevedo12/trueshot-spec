@@ -106,7 +106,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot."
+          "note": "Which slot. A client fails where it is above 31."
         },
         {
           "name": "count",
@@ -125,7 +125,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there."
+          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
         }
       ]
     },
@@ -140,7 +140,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot."
+          "note": "Which slot. A client fails where it is above 31."
         },
         {
           "name": "count",
@@ -159,7 +159,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there."
+          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
         }
       ]
     },
@@ -210,7 +210,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot."
+          "note": "Which slot. A client fails where it is above 31."
         },
         {
           "name": "count",
@@ -229,7 +229,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there."
+          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
         }
       ]
     },
@@ -244,7 +244,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot."
+          "note": "Which slot. A client fails where it is above 31."
         },
         {
           "name": "count",
@@ -263,7 +263,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there."
+          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
         }
       ]
     },
@@ -317,8 +317,7 @@
         },
         {
           "name": "count",
-          "type": "u8",
-          "note": "How many are stacked there now."
+          "type": "u8"
         },
         {
           "name": "timeLeft",
@@ -351,8 +350,7 @@
         },
         {
           "name": "count",
-          "type": "u8",
-          "note": "How many are stacked there now."
+          "type": "u8"
         },
         {
           "name": "timeLeft",
@@ -385,8 +383,7 @@
         },
         {
           "name": "count",
-          "type": "u8",
-          "note": "How many are stacked there now."
+          "type": "u8"
         },
         {
           "name": "timeLeft",
@@ -419,8 +416,7 @@
         },
         {
           "name": "count",
-          "type": "u8",
-          "note": "How many are stacked there now."
+          "type": "u8"
         },
         {
           "name": "timeLeft",
@@ -488,8 +484,7 @@
         },
         {
           "name": "count",
-          "type": "u8",
-          "note": "How many are stacked there now."
+          "type": "u8"
         },
         {
           "name": "timeLeft",
@@ -522,8 +517,7 @@
         },
         {
           "name": "count",
-          "type": "u8",
-          "note": "How many are stacked there now."
+          "type": "u8"
         },
         {
           "name": "timeLeft",
@@ -591,8 +585,7 @@
         },
         {
           "name": "count",
-          "type": "u8",
-          "note": "How many are stacked there now."
+          "type": "u8"
         },
         {
           "name": "timeLeft",

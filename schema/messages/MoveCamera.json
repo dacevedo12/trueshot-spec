@@ -24,8 +24,7 @@
         },
         {
           "name": "fromZ",
-          "type": "f32",
-          "note": "Where the view starts, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "toX",
@@ -39,16 +38,14 @@
         },
         {
           "name": "toZ",
-          "type": "f32",
-          "note": "Where the view ends, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "travelTime",
           "type": "f32",
           "note": "How long the view takes to get there, in seconds."
         }
-      ],
-      "note": "Only the client whose own champion the header names moves its view; others, and every client where the header names no champion, take the message and do nothing."
+      ]
     },
     {
       "from": "0.9.25.21",
@@ -71,12 +68,12 @@
             {
               "name": "unused1",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "How the view moves."
@@ -93,8 +90,7 @@
         },
         {
           "name": "fromZ",
-          "type": "f32",
-          "note": "Where the view starts, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "toX",
@@ -108,16 +104,14 @@
         },
         {
           "name": "toZ",
-          "type": "f32",
-          "note": "Where the view ends, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "travelTime",
           "type": "f32",
           "note": "How long the view takes to get there, in seconds."
         }
-      ],
-      "note": "Only the client whose own champion the header names moves its view; others, and every client where the header names no champion, take the message and do nothing."
+      ]
     },
     {
       "from": "0.9.25.24",
@@ -252,7 +246,7 @@
         {
           "name": "travelTime",
           "type": "f32",
-          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground."
+          "note": "How long the view takes to get there, in seconds."
         }
       ]
     },
@@ -389,9 +383,10 @@
         {
           "name": "travelTime",
           "type": "f32",
-          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground."
+          "note": "How long the view takes to get there, in seconds."
         }
-      ]
+      ],
+      "note": "Only the client whose own champion the header names moves its view; others, and every client where the header names no champion, take the message and do nothing."
     },
     {
       "from": "1.0.0.63",
@@ -457,9 +452,10 @@
         {
           "name": "travelTime",
           "type": "f32",
-          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground."
+          "note": "How long the view takes to get there, in seconds."
         }
-      ]
+      ],
+      "note": "Only the client whose own champion the header names moves its view; others, and every client where the header names no champion, take the message and do nothing."
     },
     {
       "from": "1.0.0.74",
@@ -594,9 +590,10 @@
         {
           "name": "travelTime",
           "type": "f32",
-          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground."
+          "note": "How long the view takes to get there, in seconds."
         }
-      ]
+      ],
+      "note": "Only the client whose own champion the header names moves its view; others, and every client where the header names no champion, take the message and do nothing."
     },
     {
       "from": "1.0.0.82",
@@ -662,9 +659,10 @@
         {
           "name": "travelTime",
           "type": "f32",
-          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground."
+          "note": "How long the view takes to get there, in seconds."
         }
-      ]
+      ],
+      "note": "Only the client whose own champion the header names moves its view; others, and every client where the header names no champion, take the message and do nothing."
     },
     {
       "from": "1.0.0.86",
@@ -799,9 +797,10 @@
         {
           "name": "travelTime",
           "type": "f32",
-          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground."
+          "note": "How long the view takes to get there, in seconds."
         }
-      ]
+      ],
+      "note": "Only the client whose own champion the header names moves its view; others, and every client where the header names no champion, take the message and do nothing."
     },
     {
       "from": "1.0.0.96",
@@ -1493,73 +1492,6 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.132",
-      "channel": "events",
-      "command": 39,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "fromWhereItIs",
-              "width": 1,
-              "note": "Set to start from where the camera stands, fromX, fromY and fromZ having no effect; clear to start from them."
-            },
-            {
-              "name": "unused1",
-              "width": 1,
-              "note": "Unused; a server writes zero."
-            },
-            {
-              "name": "unused",
-              "width": 6,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "fromX",
-          "type": "f32",
-          "note": "Where the view starts, along one ground axis, in world units."
-        },
-        {
-          "name": "fromY",
-          "type": "f32",
-          "note": "Where the view starts, in height, in world units."
-        },
-        {
-          "name": "fromZ",
-          "type": "f32",
-          "note": "Where the view starts, along the other ground axis, in world units."
-        },
-        {
-          "name": "toX",
-          "type": "f32",
-          "note": "Where the view ends, along one ground axis, in world units."
-        },
-        {
-          "name": "toY",
-          "type": "f32",
-          "note": "Where the view ends, in height, in world units."
-        },
-        {
-          "name": "toZ",
-          "type": "f32",
-          "note": "Where the view ends, along the other ground axis, in world units."
-        },
-        {
-          "name": "travelTime",
-          "type": "f32",
-          "note": "How long the view takes to get there, in seconds. The view moves at an even speed over the distance along the ground."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.132",
       "until": "1.0.0.144",
       "channel": "events",
       "command": 39,

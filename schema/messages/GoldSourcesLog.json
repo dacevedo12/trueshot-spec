@@ -6,6 +6,28 @@
   "revisions": [
     {
       "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 282,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "length",
+          "type": "u32",
+          "note": "How many bytes of text follow."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "length",
+          "note": "The text, with no terminating zero."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 282,

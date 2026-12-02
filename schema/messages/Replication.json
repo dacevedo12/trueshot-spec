@@ -15,7 +15,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "Names this batch of changes. spec/ordering.md says which batches a client takes values from."
+          "note": "Names this batch of changes."
         },
         {
           "name": "unitCount",
@@ -32,7 +32,8 @@
             "struct": "Replication"
           }
         }
-      ]
+      ],
+      "note": "It is the most frequent thing a server sends."
     },
     {
       "from": "0.9.25.24",

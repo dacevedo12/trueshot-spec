@@ -40,15 +40,18 @@
       "fields": [
         {
           "name": "x",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "y",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "z",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         }
       ]
     },
@@ -114,15 +117,18 @@
       "fields": [
         {
           "name": "x",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "y",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "z",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         }
       ]
     },
@@ -136,15 +142,18 @@
       "fields": [
         {
           "name": "x",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "y",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "z",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         }
       ]
     },
@@ -184,15 +193,18 @@
       "fields": [
         {
           "name": "x",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "y",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "z",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         }
       ]
     },
@@ -206,15 +218,18 @@
       "fields": [
         {
           "name": "x",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "y",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "z",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         }
       ]
     },
@@ -254,15 +269,18 @@
       "fields": [
         {
           "name": "x",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "y",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         },
         {
           "name": "z",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client reads nothing here."
         }
       ]
     },
@@ -417,7 +435,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where it comes back, along one ground axis, in world units."
+          "note": "Where it comes back, along one ground axis, in world units. A client sets the champion on the nearest open ground to this point and z."
         },
         {
           "name": "y",
@@ -442,7 +460,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where it comes back, along one ground axis, in world units."
+          "note": "Where it comes back, along one ground axis, in world units. A client sets the champion on the nearest open ground to this point and z."
         },
         {
           "name": "y",
@@ -467,7 +485,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where it comes back, along one ground axis, in world units."
+          "note": "Where it comes back, along one ground axis, in world units. A client sets the champion on the nearest open ground to this point and z."
         },
         {
           "name": "y",
@@ -492,7 +510,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where it comes back, along one ground axis, in world units."
+          "note": "Where it comes back, along one ground axis, in world units. A client sets the champion on the nearest open ground to this point and z."
         },
         {
           "name": "y",
@@ -552,8 +570,7 @@
         },
         {
           "name": "z",
-          "type": "f32",
-          "note": "Where it comes back, along the other ground axis, in world units."
+          "type": "f32"
         }
       ]
     },
@@ -577,8 +594,7 @@
         },
         {
           "name": "z",
-          "type": "f32",
-          "note": "Where it comes back, along the other ground axis, in world units."
+          "type": "f32"
         },
         {
           "name": "resource",
@@ -918,7 +934,8 @@
           "type": "f32",
           "note": "Its resource, such as mana, once back."
         }
-      ]
+      ],
+      "note": "A client keeps the champion's level, experience, gold, maxima and spell ranks, and plays the coming back. The champion comes back with full health, and for its own champion a client moves the camera onto it where the player asked for that. A client sets the champion on the nearest open ground."
     },
     {
       "from": "3.9.0.491",
@@ -941,61 +958,11 @@
           "type": "f32",
           "note": "Its resource, such as mana, once back."
         }
-      ]
-    },
-    {
-      "from": "3.10.0.237",
-      "until": "3.11.0.306",
-      "channel": "events",
-      "command": 73,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "Where it comes back, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "Where it comes back, in world units."
-        },
-        {
-          "name": "resource",
-          "type": "f32",
-          "note": "Its resource, such as mana, once back."
-        }
       ],
       "note": "A client keeps the champion's level, experience, gold, maxima and spell ranks, and plays the coming back. The champion comes back with full health, and for its own champion a client moves the camera onto it where the player asked for that. A client sets the champion on the nearest open ground."
     },
     {
-      "from": "3.11.0.306",
-      "until": "3.13.0.399",
-      "channel": "events",
-      "command": 73,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "Where it comes back, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "Where it comes back, in world units."
-        },
-        {
-          "name": "resource",
-          "type": "f32",
-          "note": "Its resource, such as mana, once back."
-        }
-      ]
-    },
-    {
-      "from": "3.13.0.399",
+      "from": "3.10.0.237",
       "until": "3.14.0.700",
       "channel": "events",
       "command": 73,

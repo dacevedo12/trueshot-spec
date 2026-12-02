@@ -77,10 +77,10 @@
             {
               "name": "result",
               "width": 7,
-              "note": "How the damage landed, and so what a client shows over the unit hurt.",
               "values": {
                 "0": {
-                  "name": "invulnerable"
+                  "name": "invulnerable",
+                  "note": "The word for invulnerable, no number."
                 },
                 "1": {
                   "name": "silent",
@@ -110,12 +110,13 @@
                   "name": "normal7",
                   "note": "As 4."
                 }
-              }
+              },
+              "note": "How the damage landed, and so what a client shows over the unit hurt: 0 the word for invulnerable, 1 nothing, 2 the word for a dodge, 3 the amount as a critical strike, 4 the amount, and 5 the word for a miss; any value above 5 shows as 4."
             },
             {
               "name": "sound",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -1058,7 +1059,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -1213,7 +1214,7 @@
             {
               "name": "unused",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -1245,7 +1246,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -1306,7 +1307,7 @@
             {
               "name": "unused",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -1338,7 +1339,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -1399,12 +1400,11 @@
             {
               "name": "unused1",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "kind",
               "width": 2,
-              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white.",
               "values": {
                 "0": {
                   "name": "physical"
@@ -1419,12 +1419,13 @@
                   "name": "mixed",
                   "note": "Shown as physical."
                 }
-              }
+              },
+              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white."
             },
             {
               "name": "unused",
               "width": 2,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -1709,7 +1710,6 @@
             {
               "name": "kind",
               "width": 2,
-              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white.",
               "values": {
                 "0": {
                   "name": "physical"
@@ -1724,7 +1724,8 @@
                   "name": "mixed",
                   "note": "Shown as physical."
                 }
-              }
+              },
+              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white."
             },
             {
               "name": "unused",
@@ -1741,7 +1742,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it."
+          "note": "The unit dealing it. A client shows nothing, notices included, unless it holds both target and source; the figure drifts from source toward target, and a champion source has the amount added to its damage dealt."
         },
         {
           "name": "amount",
@@ -1912,7 +1913,6 @@
             {
               "name": "kind",
               "width": 2,
-              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white.",
               "values": {
                 "0": {
                   "name": "physical"
@@ -1927,7 +1927,8 @@
                   "name": "mixed",
                   "note": "Shown as physical."
                 }
-              }
+              },
+              "note": "What sort of damage it is, which sets how a client colours the figure: 0 red, 1 purple and 2 white."
             },
             {
               "name": "unused",
@@ -1944,7 +1945,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it."
+          "note": "The unit dealing it. A client shows nothing, notices included, unless it holds both target and source; the figure drifts from source toward target, and a champion source has the amount added to its damage dealt."
         },
         {
           "name": "amount",
@@ -2146,7 +2147,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it."
+          "note": "The unit dealing it. A client shows nothing, notices included, unless it holds both target and source; the figure drifts from source toward target, and a champion source has the amount added to its damage dealt."
         },
         {
           "name": "amount",
@@ -2603,7 +2604,7 @@
         {
           "name": "unused",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "Unused."
         },
         {
           "name": "kind",

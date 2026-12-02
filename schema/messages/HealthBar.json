@@ -269,7 +269,7 @@
         {
           "name": "show",
           "type": "u8",
-          "note": "Set to show the bar, clear to hide it. Zero hides it, any other value shows it."
+          "note": "Set to show the bar, clear to hide it."
         }
       ]
     },
@@ -300,17 +300,17 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
         {
           "name": "barType",
           "type": "u8",
-          "note": "Which sort of bar, applying only where changeType is set and side is the client's player's side or zero: 1 a unit's, 2 a champion's; any other value only makes sure the unit has a bar.",
           "present": {
             "when": "flags.changeType"
-          }
+          },
+          "note": "Which sort of bar, applying only where changeType is set and side is the client's player's side or zero: 1 a unit's, 2 a champion's; any other value only makes sure the unit has a bar."
         },
         {
           "name": "side",

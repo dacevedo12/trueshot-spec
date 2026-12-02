@@ -528,7 +528,7 @@
         {
           "name": "endCharge",
           "type": "u8",
-          "note": "Any nonzero value sets it."
+          "note": "Set where the cast ends a charge."
         },
         {
           "name": "cast",
@@ -554,7 +554,7 @@
         {
           "name": "endCharge",
           "type": "u8",
-          "note": "Any nonzero value sets it."
+          "note": "Set where the cast ends a charge."
         },
         {
           "name": "cast",
@@ -606,7 +606,7 @@
         {
           "name": "endCharge",
           "type": "u8",
-          "note": "Any nonzero value sets it."
+          "note": "Set where the cast ends a charge."
         },
         {
           "name": "cast",
@@ -632,7 +632,7 @@
         {
           "name": "endCharge",
           "type": "u8",
-          "note": "Any nonzero value sets it."
+          "note": "Set where the cast ends a charge."
         },
         {
           "name": "cast",
@@ -662,12 +662,13 @@
           "bits": [
             {
               "name": "endCharge",
-              "width": 1
+              "width": 1,
+              "note": "Set where the cast ends a charge."
             },
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -833,7 +834,7 @@
     },
     {
       "from": "3.13.0.399",
-      "until": "3.14.0.700",
+      "until": "4.1.0.171",
       "channel": "events",
       "command": 181,
       "direction": "serverToClient",
@@ -870,83 +871,7 @@
       ]
     },
     {
-      "from": "3.14.0.700",
-      "until": "4.1.0.171",
-      "channel": "events",
-      "command": 181,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "u32",
-          "note": "It settles whether a client brings the caster's position in line for this cast, and nothing else."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "endCharge",
-              "width": 1,
-              "note": "Clear lets a client charge a spell that charges, sending SpellCharge as it does."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "cast",
-          "type": "struct",
-          "struct": "SpellCast",
-          "note": "The casting."
-        }
-      ]
-    },
-    {
       "from": "4.1.0.171",
-      "until": "4.4.0.1858",
-      "channel": "events",
-      "command": 180,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "u32",
-          "note": "It settles whether a client brings the caster's position in line for this cast, and nothing else."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "endCharge",
-              "width": 1,
-              "note": "Clear lets a client charge a spell that charges, sending SpellCharge as it does."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "cast",
-          "type": "struct",
-          "struct": "SpellCast",
-          "note": "The casting."
-        }
-      ]
-    },
-    {
-      "from": "4.4.0.1858",
       "until": "4.11.0.386",
       "channel": "events",
       "command": 180,

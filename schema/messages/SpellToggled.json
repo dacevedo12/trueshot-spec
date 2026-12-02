@@ -42,7 +42,8 @@
           "type": "u8",
           "note": "Nonzero to toggle the spell on, zero off."
         }
-      ]
+      ],
+      "note": "Only a champion acts on it."
     },
     {
       "from": "4.4.0.1858",
@@ -75,8 +76,7 @@
       "fields": [
         {
           "name": "slot",
-          "type": "u32",
-          "note": "Summoner spells are never toggled by it."
+          "type": "u32"
         },
         {
           "name": "state",
@@ -131,7 +131,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }

@@ -303,7 +303,8 @@
         },
         {
           "name": "clientSaid",
-          "type": "f32"
+          "type": "f32",
+          "note": "What the client's own clock reads, in seconds, just after it set itself from that statement."
         },
         {
           "name": "check",
@@ -491,7 +492,8 @@
         {
           "name": "check",
           "type": "bytes",
-          "size": 32
+          "size": 32,
+          "note": "Thirty-two bytes every client of this build sends alike."
         }
       ]
     },

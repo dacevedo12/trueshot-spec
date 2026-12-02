@@ -6,6 +6,15 @@
   "revisions": [
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 135,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "0.9.25.24",
       "until": "0.9.25.36",
       "channel": "events",
       "command": 135,
@@ -16,22 +25,13 @@
     },
     {
       "from": "0.9.25.36",
-      "until": "1.0.0.61",
+      "until": "1.0.0.63",
       "channel": "events",
       "command": 134,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
       "note": "A client resumes the match at once where it is held, and announces no one."
-    },
-    {
-      "from": "1.0.0.61",
-      "until": "1.0.0.63",
-      "channel": "events",
-      "command": 134,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": []
     },
     {
       "from": "1.0.0.63",
@@ -40,11 +40,12 @@
       "command": 137,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "A client resumes the match at once where it is held, and announces no one."
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.75",
+      "until": "1.0.0.82",
       "channel": "events",
       "command": 138,
       "direction": "serverToClient",
@@ -53,25 +54,7 @@
       "note": "A client resumes the match at once where it is held, and announces no one."
     },
     {
-      "from": "1.0.0.75",
-      "until": "1.0.0.82",
-      "channel": "events",
-      "command": 138,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": []
-    },
-    {
       "from": "1.0.0.82",
-      "until": "1.0.0.86",
-      "channel": "events",
-      "command": 142,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": []
-    },
-    {
-      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 142,
@@ -87,7 +70,8 @@
       "command": 143,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "A client resumes the match at once where it is held, and announces no one."
     },
     {
       "from": "1.0.0.98",
@@ -96,7 +80,8 @@
       "command": 144,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "A client resumes the match at once where it is held, and announces no one."
     },
     {
       "from": "1.0.0.103",
@@ -105,7 +90,8 @@
       "command": 146,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "A client resumes the match at once where it is held, and announces no one."
     },
     {
       "from": "1.0.0.104",
@@ -114,7 +100,8 @@
       "command": 151,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "A client resumes the match at once where it is held, and announces no one."
     },
     {
       "from": "1.0.0.107",
@@ -123,7 +110,8 @@
       "command": 152,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "A client resumes the match at once where it is held, and announces no one."
     },
     {
       "from": "1.0.0.109",
@@ -132,7 +120,8 @@
       "command": 153,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "A client resumes the match at once where it is held, and announces no one."
     },
     {
       "from": "1.0.0.110",
@@ -196,8 +185,7 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "4294967295 announces no one."
+          "type": "u32"
         },
         {
           "name": "how",
@@ -217,7 +205,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
     },
     {
       "from": "1.0.0.132",
@@ -262,8 +250,7 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "4294967295 announces no one."
+          "type": "u32"
         },
         {
           "name": "how",
@@ -283,7 +270,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
     },
     {
       "from": "1.0.0.140",
@@ -328,8 +315,7 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "4294967295 announces no one."
+          "type": "u32"
         },
         {
           "name": "how",
@@ -349,274 +335,10 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
     },
     {
       "from": "1.0.0.150",
-      "until": "1.0.0.151",
-      "channel": "events",
-      "command": 10,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known; 4294967295 announces no one."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "afterCountdown",
-              "width": 1,
-              "note": "Set where the match starts again after a countdown rather than at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
-    },
-    {
-      "from": "1.0.0.151",
-      "until": "3.03.0.198",
-      "channel": "events",
-      "command": 10,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known. 4294967295 announces no one."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "afterCountdown",
-              "width": 1,
-              "note": "Set where the match starts again after a countdown rather than at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header has no effect."
-    },
-    {
-      "from": "3.03.0.198",
-      "until": "3.04.0.78",
-      "channel": "events",
-      "command": 10,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known; 4294967295 announces no one."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "afterCountdown",
-              "width": 1,
-              "note": "Set where the match starts again after a countdown rather than at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
-    },
-    {
-      "from": "3.04.0.78",
-      "until": "3.6.0.388",
-      "channel": "events",
-      "command": 10,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known. 4294967295 announces no one."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "afterCountdown",
-              "width": 1,
-              "note": "Set where the match starts again after a countdown rather than at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header has no effect."
-    },
-    {
-      "from": "3.6.0.388",
-      "until": "3.7.0.328",
-      "channel": "events",
-      "command": 10,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known; 4294967295 announces no one."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "afterCountdown",
-              "width": 1,
-              "note": "Set where the match starts again after a countdown rather than at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
-    },
-    {
-      "from": "3.7.0.328",
-      "until": "3.10.0.237",
-      "channel": "events",
-      "command": 10,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known. 4294967295 announces no one."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "afterCountdown",
-              "width": 1,
-              "note": "Set where the match starts again after a countdown rather than at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header has no effect."
-    },
-    {
-      "from": "3.10.0.237",
-      "until": "3.11.0.306",
-      "channel": "events",
-      "command": 10,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known; 4294967295 announces no one."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "afterCountdown",
-              "width": 1,
-              "note": "Set where the match starts again after a countdown rather than at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
-    },
-    {
-      "from": "3.11.0.306",
-      "until": "3.13.0.399",
-      "channel": "events",
-      "command": 10,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known. 4294967295 announces no one."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "afterCountdown",
-              "width": 1,
-              "note": "Set where the match starts again after a countdown rather than at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header has no effect."
-    },
-    {
-      "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "events",
       "command": 10,
@@ -659,7 +381,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known. 4294967295 announces no one."
+          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known; 4294967295 announces no one."
         },
         {
           "name": "how",
@@ -725,7 +447,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known. 4294967295 announces no one."
+          "note": "The client id of the player who resumed the match, announced in chat in their side's colour where their champion is known; 4294967295 announces no one."
         },
         {
           "name": "how",
