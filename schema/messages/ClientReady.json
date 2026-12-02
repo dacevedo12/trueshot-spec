@@ -1290,13 +1290,11 @@
         },
         {
           "name": "moduleTwo",
-          "type": "u32",
-          "note": "The second of the three."
+          "type": "u32"
         },
         {
           "name": "moduleThree",
-          "type": "u32",
-          "note": "The third."
+          "type": "u32"
         }
       ],
       "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
@@ -1448,8 +1446,7 @@
         },
         {
           "name": "moduleThree",
-          "type": "u32",
-          "note": "The third."
+          "type": "u32"
         }
       ]
     },

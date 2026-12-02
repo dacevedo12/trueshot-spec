@@ -138,8 +138,7 @@
           "note": "Which part of the screen. A client ignores any other value.",
           "values": {
             "1": {
-              "name": "hud",
-              "note": "The main controls, with element as in HudHighlighted."
+              "name": "hud"
             },
             "2": {
               "name": "shop"
@@ -486,6 +485,129 @@
     },
     {
       "from": "1.0.0.86",
+      "until": "1.0.0.87",
+      "channel": "events",
+      "command": 169,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "part",
+          "type": "u8",
+          "note": "Which part of the screen. A client ignores any other value.",
+          "values": {
+            "1": {
+              "name": "hud",
+              "note": "The main controls, with element as in HudHighlighted."
+            },
+            "2": {
+              "name": "shop",
+              "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger element has no defined effect."
+            },
+            "3": {
+              "name": "minimap",
+              "note": "The minimap; element 0 is its camera button, and any other element has no defined effect."
+            }
+          }
+        },
+        {
+          "name": "element",
+          "type": "u8",
+          "note": "What to light up, as in HudHighlighted. A value beyond those named has no defined effect."
+        },
+        {
+          "name": "number",
+          "type": "u8",
+          "note": "Which slot, as in HudHighlighted."
+        },
+        {
+          "name": "second",
+          "type": "u8",
+          "note": "A third value where part is 2; a server writes zero otherwise."
+        },
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "on",
+              "width": 1,
+              "note": "Set to light it up, clear to put it out."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "A client ignores these bits; a server writes zero."
+            }
+          ],
+          "note": "Whether it is lit."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 169,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "part",
+          "type": "u8",
+          "note": "Which part of the screen. A client ignores any other value.",
+          "values": {
+            "1": {
+              "name": "hud"
+            },
+            "2": {
+              "name": "shop",
+              "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger element has no defined effect."
+            },
+            "3": {
+              "name": "minimap",
+              "note": "The minimap; element 0 is its camera button, and any other element has no defined effect."
+            }
+          }
+        },
+        {
+          "name": "element",
+          "type": "u8",
+          "note": "What to light up, as in HudHighlighted. A value beyond those named has no defined effect."
+        },
+        {
+          "name": "number",
+          "type": "u8",
+          "note": "Which slot, as in HudHighlighted."
+        },
+        {
+          "name": "second",
+          "type": "u8",
+          "note": "A third value where part is 2; a server writes zero otherwise."
+        },
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "on",
+              "width": 1,
+              "note": "Set to light it up, clear to put it out."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "A client ignores these bits; a server writes zero."
+            }
+          ],
+          "note": "Whether it is lit."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 169,
@@ -560,8 +682,7 @@
           "note": "Which part of the screen. A client ignores any other value.",
           "values": {
             "1": {
-              "name": "hud",
-              "note": "The main controls, with element as in HudHighlighted."
+              "name": "hud"
             },
             "2": {
               "name": "shop",
@@ -622,8 +743,7 @@
           "note": "Which part of the screen. A client ignores any other value.",
           "values": {
             "1": {
-              "name": "hud",
-              "note": "The main controls, with element as in HudHighlighted."
+              "name": "hud"
             },
             "2": {
               "name": "shop",
@@ -684,8 +804,7 @@
           "note": "Which part of the screen. A client ignores any other value.",
           "values": {
             "1": {
-              "name": "hud",
-              "note": "The main controls, with element as in HudHighlighted."
+              "name": "hud"
             },
             "2": {
               "name": "shop",
@@ -746,8 +865,7 @@
           "note": "Which part of the screen. A client ignores any other value.",
           "values": {
             "1": {
-              "name": "hud",
-              "note": "The main controls, with element as in HudHighlighted."
+              "name": "hud"
             },
             "2": {
               "name": "shop",
@@ -808,8 +926,7 @@
           "note": "Which part of the screen. A client ignores any other value.",
           "values": {
             "1": {
-              "name": "hud",
-              "note": "The main controls, with element as in HudHighlighted."
+              "name": "hud"
             },
             "2": {
               "name": "shop",
@@ -870,8 +987,7 @@
           "note": "Which part of the screen. A client ignores any other value.",
           "values": {
             "1": {
-              "name": "hud",
-              "note": "The main controls, with element as in HudHighlighted."
+              "name": "hud"
             },
             "2": {
               "name": "shop",
@@ -1591,8 +1707,7 @@
           "note": "Which part of the screen. A client ignores any other value.",
           "values": {
             "1": {
-              "name": "hud",
-              "note": "The main controls, with element as in HudHighlighted."
+              "name": "hud"
             },
             "2": {
               "name": "shop",
@@ -1653,8 +1768,7 @@
           "note": "Which part of the screen. A client ignores any other value.",
           "values": {
             "1": {
-              "name": "hud",
-              "note": "The main controls, with element as in HudHighlighted."
+              "name": "hud"
             },
             "2": {
               "name": "shop",
@@ -2002,6 +2116,121 @@
     },
     {
       "from": "4.11.0.386",
+      "until": "4.18.0.271",
+      "channel": "events",
+      "command": 79,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "part",
+          "type": "u8",
+          "note": "Which part of the screen. A client ignores any other value.",
+          "values": {
+            "1": {
+              "name": "hud",
+              "note": "The main controls, with element as in HudHighlighted."
+            },
+            "3": {
+              "name": "minimap",
+              "note": "The minimap; a client acts on element 0 only, its camera button."
+            }
+          }
+        },
+        {
+          "name": "element",
+          "type": "u8",
+          "note": "What to light up, as in HudHighlighted. A value beyond those named does nothing."
+        },
+        {
+          "name": "number",
+          "type": "u8",
+          "note": "Which slot, as in HudHighlighted."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "on",
+              "width": 1,
+              "note": "Set to light it up, clear to put it out."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Whether it is lit."
+        }
+      ]
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 79,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "part",
+          "type": "u8",
+          "note": "Which part of the screen. A client ignores any other value.",
+          "values": {
+            "1": {
+              "name": "hud"
+            },
+            "3": {
+              "name": "minimap",
+              "note": "The minimap; a client acts on element 0 only, its camera button."
+            }
+          }
+        },
+        {
+          "name": "element",
+          "type": "u8",
+          "note": "What to light up, as in HudHighlighted. A value beyond those named does nothing."
+        },
+        {
+          "name": "number",
+          "type": "u8",
+          "note": "Which slot, as in HudHighlighted."
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "Unused; a server writes zero."
+        },
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "on",
+              "width": 1,
+              "note": "Set to light it up, clear to put it out."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Whether it is lit."
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 79,
