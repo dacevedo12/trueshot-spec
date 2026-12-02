@@ -392,12 +392,12 @@
         {
           "name": "duration",
           "type": "u32",
-          "note": "Seconds the chunk covers. A client reads it only from fragment 0, and uses it only for the match's last chunk: the match ends that many seconds after that chunk starts. A value too large holds a client that joins near the end on its loading screen."
+          "note": "Seconds the chunk covers. A value too large holds a client that joins near the end on its loading screen."
         },
         {
           "name": "nextChunk",
           "type": "u32",
-          "note": "For a key frame, the ordinary chunk to go on from. Where zero or less, a client takes key frame interval over chunk interval, times the key frame's id less one, plus the start-game chunk: the one StreamChunkRange names, or the last chunk of kind 4 to arrive."
+          "note": "For a key frame, the ordinary chunk to go on from."
         },
         {
           "name": "data",
@@ -463,12 +463,12 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "Seconds the chunk covers. A client reads it only from fragment 0, and uses it only for the match's last chunk: the match ends that many seconds after that chunk starts. A value too large holds a client that joins near the end on its loading screen."
+          "note": "Seconds the chunk covers. A value too large holds a client that joins near the end on its loading screen."
         },
         {
           "name": "nextChunk",
           "type": "u32",
-          "note": "For a key frame, the ordinary chunk to go on from. Where zero or less, a client takes key frame interval over chunk interval, times the key frame's id less one, plus the start-game chunk: the one StreamChunkRange names, or the last chunk of kind 4 to arrive."
+          "note": "For a key frame, the ordinary chunk to go on from."
         },
         {
           "name": "data",
@@ -606,12 +606,12 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "Seconds the chunk covers. A client reads it only from fragment 0, and uses it only for the match's last chunk: the match ends that many seconds after that chunk starts. A value too large holds a client that joins near the end on its loading screen."
+          "note": "Seconds the chunk covers. A value too large holds a client that joins near the end on its loading screen."
         },
         {
           "name": "nextChunk",
           "type": "u32",
-          "note": "For a key frame, the ordinary chunk to go on from. Where zero or less, a client takes key frame interval over chunk interval, times the key frame's id less one, plus the start-game chunk: the one StreamChunkRange names, or the last chunk of kind 4 to arrive."
+          "note": "For a key frame, the ordinary chunk to go on from."
         },
         {
           "name": "data",
@@ -678,12 +678,12 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "Seconds the chunk covers. A client reads it only from fragment 0, and uses it only for the match's last chunk: the match ends that many seconds after that chunk starts. A value too large holds a client that joins near the end on its loading screen."
+          "note": "Seconds the chunk covers. A value too large holds a client that joins near the end on its loading screen."
         },
         {
           "name": "nextChunk",
           "type": "u32",
-          "note": "For a key frame, the ordinary chunk to go on from. Where zero or less, a client takes key frame interval over chunk interval, times the key frame's id less one, plus the start-game chunk: the one StreamChunkRange names, or the last chunk of kind 4 to arrive."
+          "note": "For a key frame, the ordinary chunk to go on from."
         },
         {
           "name": "data",
@@ -750,12 +750,12 @@
         {
           "name": "duration",
           "type": "u32",
-          "note": "Seconds the chunk covers. A client reads it only from fragment 0, and uses it only for the match's last chunk: the match ends that many seconds after that chunk starts. A value too large holds a client that joins near the end on its loading screen."
+          "note": "Seconds the chunk covers. A value too large holds a client that joins near the end on its loading screen."
         },
         {
           "name": "nextChunk",
           "type": "u32",
-          "note": "For a key frame, the ordinary chunk to go on from. Where zero or less, a client takes key frame interval over chunk interval, times the key frame's id less one, plus the start-game chunk: the one StreamChunkRange names, or the last chunk of kind 4 to arrive."
+          "note": "For a key frame, the ordinary chunk to go on from."
         },
         {
           "name": "data",

@@ -450,7 +450,7 @@
         {
           "name": "flags",
           "type": "u8",
-          "note": "How the seat is treated. A client tests the whole byte: any nonzero value makes it a bot's seat, which the loading screen then shows from the bot fields below as already loaded. No bit is read on its own."
+          "note": "How the seat is treated. No bit is read on its own."
         },
         {
           "name": "side",
@@ -462,14 +462,13 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What the seat is called where nobody holds it, written and padded as above. A client reads nothing here."
+          "note": "What the seat is called where nobody holds it, written and padded as above."
         },
         {
           "name": "botAsset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "The name the client loads art for it under where nobody holds it, written and padded as above. A bot seat's loading card shows its name from this, looked up in the client's own text."
+          "size": 64
         },
         {
           "name": "botDifficulty",
@@ -1031,21 +1030,19 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What the seat is called where nobody holds it, written and padded as above. A client shows its own name for a bot of the champion instead."
+          "note": "What the seat is called where nobody holds it, written and padded as above."
         },
         {
           "name": "botAsset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "The name the client loads art for it under where nobody holds it, written and padded as above."
+          "size": 64
         },
         {
           "name": "standing",
           "type": "string",
           "encoding": "utf8",
-          "size": 16,
-          "note": "What the seat's standing across matches is called, written and padded as above."
+          "size": 16
         },
         {
           "name": "botSkin",

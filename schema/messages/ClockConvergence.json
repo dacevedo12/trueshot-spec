@@ -40,7 +40,7 @@
         {
           "name": "roundTrip",
           "type": "f32",
-          "note": "The round trip time the server measures, in seconds. A client blends it into a running value, keeping 0.8 of the old and adding 0.1 of this."
+          "note": "The round trip time the server measures, in seconds."
         }
       ]
     },
@@ -80,7 +80,7 @@
         {
           "name": "roundTrip",
           "type": "f32",
-          "note": "The round trip time the server measures, in seconds. A client blends it into a running value, keeping 0.8 of the old and adding 0.1 of this."
+          "note": "The round trip time the server measures, in seconds."
         }
       ]
     },

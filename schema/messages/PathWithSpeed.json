@@ -114,7 +114,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -229,7 +229,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -286,7 +286,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -401,7 +401,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -458,7 +458,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -573,7 +573,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -688,7 +688,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -745,7 +745,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -802,7 +802,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -874,7 +874,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -946,7 +946,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
       ]
     },
@@ -1126,10 +1126,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -1219,10 +1218,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -1312,10 +1310,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -1405,10 +1402,9 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
+          "note": "The path's points, to the end of the message."
         }
-      ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
+      ]
     },
     {
       "from": "1.0.0.126",

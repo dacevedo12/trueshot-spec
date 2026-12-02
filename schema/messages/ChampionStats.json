@@ -123,18 +123,16 @@
         },
         {
           "name": "minions",
-          "type": "i32",
-          "note": "One part of the count of minions a client shows."
+          "type": "i32"
         },
         {
           "name": "kills",
           "type": "i32",
-          "note": "How many champions it has killed. Above zero, for any champion, a client marks the match's first kill as made."
+          "note": "How many champions it has killed. Above zero, for any champion."
         },
         {
           "name": "buildings",
-          "type": "i32",
-          "note": "One part of the count of buildings a client shows."
+          "type": "i32"
         },
         {
           "name": "moreBuildings",
@@ -187,7 +185,7 @@
         {
           "name": "kills",
           "type": "i32",
-          "note": "How many champions it has killed. Above zero, for any champion, a client marks the match's first kill as made."
+          "note": "How many champions it has killed. Above zero, for any champion."
         },
         {
           "name": "keptB",
@@ -243,7 +241,7 @@
         {
           "name": "kills",
           "type": "i32",
-          "note": "How many champions it has killed. Above zero, for any champion, a client marks the match's first kill as made."
+          "note": "How many champions it has killed. Above zero, for any champion."
         },
         {
           "name": "keptB",
@@ -336,7 +334,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 20,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "kills",
@@ -347,7 +345,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 176,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -364,7 +362,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 20,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "kills",
@@ -375,7 +373,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 176,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -392,7 +390,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 20,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "kills",
@@ -403,7 +401,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 176,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -420,7 +418,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 20,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "kills",
@@ -431,7 +429,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 176,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -452,7 +450,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "deaths",
@@ -481,7 +479,7 @@
         {
           "name": "keptB",
           "type": "i32",
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "neutralKills",
@@ -501,7 +499,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "goldTotal",
@@ -516,7 +514,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "keptE",
@@ -586,7 +584,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "deaths",
@@ -615,7 +613,7 @@
         {
           "name": "keptB",
           "type": "i32",
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "neutralKills",
@@ -635,7 +633,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "goldTotal",
@@ -650,7 +648,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "Kept with the champion."
         },
         {
           "name": "keptE",

@@ -46,7 +46,7 @@
         {
           "name": "locked",
           "type": "u8",
-          "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
+          "note": "Nonzero to lock the camera, zero to free it."
         }
       ]
     },
@@ -109,7 +109,7 @@
         {
           "name": "locked",
           "type": "u8",
-          "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
+          "note": "Nonzero to lock the camera, zero to free it."
         }
       ]
     },
@@ -124,7 +124,7 @@
         {
           "name": "locked",
           "type": "u8",
-          "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
+          "note": "Nonzero to lock the camera, zero to free it."
         }
       ]
     },
@@ -155,7 +155,7 @@
         {
           "name": "locked",
           "type": "u8",
-          "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
+          "note": "Nonzero to lock the camera, zero to free it."
         }
       ]
     },
@@ -186,7 +186,7 @@
         {
           "name": "locked",
           "type": "u8",
-          "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
+          "note": "Nonzero to lock the camera, zero to free it."
         }
       ]
     },
@@ -201,7 +201,7 @@
         {
           "name": "locked",
           "type": "u8",
-          "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
+          "note": "Nonzero to lock the camera, zero to free it."
         }
       ]
     },
@@ -216,7 +216,7 @@
         {
           "name": "locked",
           "type": "u8",
-          "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
+          "note": "Nonzero to lock the camera, zero to free it."
         }
       ]
     },
@@ -231,7 +231,7 @@
         {
           "name": "locked",
           "type": "u8",
-          "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
+          "note": "Nonzero to lock the camera, zero to free it."
         }
       ]
     },
@@ -246,7 +246,7 @@
         {
           "name": "locked",
           "type": "u8",
-          "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
+          "note": "Nonzero to lock the camera, zero to free it."
         }
       ]
     },
@@ -457,7 +457,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "Whether the camera is locked."

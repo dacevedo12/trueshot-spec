@@ -113,7 +113,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client reads every set it names."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -356,7 +356,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -404,7 +404,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -443,7 +443,7 @@
     },
     {
       "from": "1.0.0.86",
-      "until": "1.0.0.96",
+      "until": "1.0.0.87",
       "channel": "events",
       "command": 171,
       "direction": "serverToClient",
@@ -453,6 +453,55 @@
           "name": "entryCount",
           "type": "u16",
           "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "entryCount",
+          "note": "The sets themselves.",
+          "items": {
+            "name": "entry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit whose spell this is."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which slot."
+              },
+              {
+                "name": "values",
+                "type": "array",
+                "count": 3,
+                "note": "The numbers themselves, one place each.",
+                "items": {
+                  "name": "value",
+                  "type": "f32",
+                  "note": "One number."
+                }
+              }
+            ],
+            "note": "The numbers for one spell, three places of them."
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 171,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "entryCount",
+          "type": "u16",
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -550,7 +599,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -598,7 +647,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -646,7 +695,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -694,7 +743,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -742,7 +791,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -790,7 +839,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -887,7 +936,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -936,7 +985,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -985,7 +1034,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -1034,7 +1083,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",
@@ -1132,7 +1181,7 @@
         {
           "name": "entryCount",
           "type": "u16",
-          "note": "How many sets of numbers follow. A client ignores the whole message where they do not all fit in it."
+          "note": "How many sets of numbers follow."
         },
         {
           "name": "entries",

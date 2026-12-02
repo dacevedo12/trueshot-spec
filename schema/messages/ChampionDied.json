@@ -20,7 +20,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused.",
+          "note": "Unused; a server writes zero.",
           "values": {
             "0": {
               "name": "physical"
@@ -36,7 +36,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7.",
+          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero.",
           "values": {
             "0": {
               "name": "raw"
@@ -207,7 +207,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -270,7 +270,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -301,7 +301,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -364,7 +364,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -395,7 +395,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -458,7 +458,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -489,7 +489,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -552,7 +552,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -680,7 +680,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -743,7 +743,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -870,7 +870,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -933,7 +933,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -964,7 +964,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1027,7 +1027,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1155,7 +1155,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1218,7 +1218,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1250,7 +1250,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1313,7 +1313,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1345,7 +1345,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1408,7 +1408,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1441,7 +1441,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1504,7 +1504,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1638,7 +1638,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1700,7 +1700,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1736,7 +1736,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1798,7 +1798,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",
@@ -1835,7 +1835,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+          "note": "The unit credited with the death."
         },
         {
           "name": "damageType",
@@ -1900,7 +1900,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+          "note": "How long the champion stays down, in seconds."
         },
         {
           "name": "how",

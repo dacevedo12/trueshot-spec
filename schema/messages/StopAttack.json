@@ -66,7 +66,7 @@
             {
               "name": "unused",
               "width": 3,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -146,12 +146,12 @@
             {
               "name": "forceStop",
               "width": 1,
-              "note": "Set to stop the current cast outright; clear, a client stops the attack the ordinary way."
+              "note": "Set to stop the current cast outright."
             },
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Picks which spells the stop applies to: set, the summoner spells; clear, the unit's own. A unit with no summoner spells, such as any unit that is not a champion, stops nothing when this is set."
+              "note": "Picks which spells the stop applies to: set, the summoner spells; clear, the unit's own."
             },
             {
               "name": "destroyMissile",
@@ -165,8 +165,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -643,8 +642,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -739,8 +737,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -787,8 +784,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -840,6 +836,53 @@
     },
     {
       "from": "1.0.0.151",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 51,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "keepAnimating",
+              "width": 1,
+              "note": "Set to let the attack's animation play on after the stop."
+            },
+            {
+              "name": "forceCast",
+              "width": 1,
+              "note": "Set to make the attack land first where it has not already."
+            },
+            {
+              "name": "forceStop",
+              "width": 1,
+              "note": "Set to stop the attack outright."
+            },
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where the slot stopped is a summoner spell's."
+            },
+            {
+              "name": "destroyMissile",
+              "width": 1,
+              "note": "Set to destroy the attack's missile, where it has one."
+            },
+            {
+              "name": "unused",
+              "width": 3,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
       "until": "3.7.0.328",
       "channel": "events",
       "command": 51,
@@ -912,7 +955,7 @@
             {
               "name": "forceStop",
               "width": 1,
-              "note": "Set to stop the attack outright; a client does so anyway where it cannot see the unit, and keepAnimating and forceCast then have no effect."
+              "note": "Set to stop the attack outright."
             },
             {
               "name": "summonerSpell",
@@ -930,8 +973,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "3.8.0.226",
@@ -964,7 +1006,7 @@
             {
               "name": "forceStop",
               "width": 1,
-              "note": "Set to stop the attack outright; a client does so anyway where it cannot see the unit, and keepAnimating and forceCast then have no effect."
+              "note": "Set to stop the attack outright."
             },
             {
               "name": "summonerSpell",
@@ -982,8 +1024,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "3.10.0.237",
@@ -1110,11 +1151,13 @@
             },
             {
               "name": "finishSwing",
-              "width": 1
+              "width": 1,
+              "note": "Set where a swing not yet let go is let go before it stops."
             },
             {
               "name": "forced",
-              "width": 1
+              "width": 1,
+              "note": "Set to stop what the unit is casting at once, whether or not it would otherwise stop."
             },
             {
               "name": "summonerSpell",

@@ -40,7 +40,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots. A client fails where it is above 31."
+          "note": "Which of the unit's effect slots."
         },
         {
           "name": "lasts",
@@ -49,7 +49,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
+          "note": "The unit that put it there."
         }
       ]
     },
@@ -64,7 +64,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots. A client fails where it is above 31."
+          "note": "Which of the unit's effect slots."
         },
         {
           "name": "runningFor",
@@ -78,7 +78,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
+          "note": "The unit that put it there."
         }
       ]
     },
@@ -163,7 +163,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it runs in total, in seconds. A client applies a value below zero as given; a server sends zero or more."
+          "note": "How long it runs in total, in seconds."
         },
         {
           "name": "caster",
@@ -193,7 +193,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it runs in total, in seconds. A client applies a value below zero as given; a server sends zero or more."
+          "note": "How long it runs in total, in seconds."
         },
         {
           "name": "caster",
@@ -223,7 +223,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it runs in total, in seconds. A client applies a value below zero as given; a server sends zero or more."
+          "note": "How long it runs in total, in seconds."
         },
         {
           "name": "caster",

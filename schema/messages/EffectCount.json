@@ -106,7 +106,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot. A client fails where it is above 31."
+          "note": "Which slot."
         },
         {
           "name": "count",
@@ -115,7 +115,8 @@
         },
         {
           "name": "timeLeft",
-          "type": "f32"
+          "type": "f32",
+          "note": "The whole run of the effect, in seconds, as EffectAdded's lasts."
         },
         {
           "name": "runningFor",
@@ -125,7 +126,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
+          "note": "The unit that put it there."
         }
       ]
     },
@@ -140,7 +141,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot. A client fails where it is above 31."
+          "note": "Which slot."
         },
         {
           "name": "count",
@@ -149,7 +150,8 @@
         },
         {
           "name": "timeLeft",
-          "type": "f32"
+          "type": "f32",
+          "note": "The whole run of the effect, in seconds, as EffectAdded's lasts."
         },
         {
           "name": "runningFor",
@@ -159,7 +161,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
+          "note": "The unit that put it there."
         }
       ]
     },
@@ -210,7 +212,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot. A client fails where it is above 31."
+          "note": "Which slot."
         },
         {
           "name": "count",
@@ -229,7 +231,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
+          "note": "The unit that put it there."
         }
       ]
     },
@@ -244,7 +246,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot. A client fails where it is above 31."
+          "note": "Which slot."
         },
         {
           "name": "count",
@@ -263,7 +265,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
+          "note": "The unit that put it there."
         }
       ]
     },

@@ -47,7 +47,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id playerId holds. Where playerId is the client's own, the client takes this client id as its own and goes on."
+          "note": "The client id playerId holds."
         },
         {
           "name": "playerId",
@@ -155,7 +155,7 @@
         {
           "name": "playerId",
           "type": "i64",
-          "note": "The player the answer is for. A client keeps the pair of clientId and playerId from every answer, and takes the answer as its own only where this is its own player id."
+          "note": "The player the answer is for."
         }
       ]
     },
@@ -248,7 +248,7 @@
           "name": "trailing",
           "type": "bytes",
           "size": 4,
-          "note": "Unused."
+          "note": "Unused; a server writes zero."
         }
       ]
     },
@@ -313,7 +313,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id playerId holds. Where playerId is the client's own, the client takes this client id as its own and goes on. A watching client takes the champion of the player holding this client id as its own, so a server answers one with a client id no player in the streamed match holds (see spec/spectating.md)."
+          "note": "The client id playerId holds."
         },
         {
           "name": "playerId",
@@ -395,7 +395,7 @@
           "name": "leading",
           "type": "bytes",
           "size": 3,
-          "note": "Unused."
+          "note": "Unused; a server writes zero."
         },
         {
           "name": "clientId",
@@ -409,13 +409,13 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. A client ignores it."
+          "note": "The build the client said it runs."
         },
         {
           "name": "proof",
           "type": "bytes",
           "size": 8,
-          "note": "The eight bytes a request fills with its proof. A client ignores them."
+          "note": "The eight bytes a request fills with its proof."
         },
         {
           "name": "trailing",

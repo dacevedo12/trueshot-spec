@@ -762,7 +762,8 @@
             },
             {
               "name": "speakWhenReady",
-              "width": 1
+              "width": 1,
+              "note": "Set where the champion says something once the wait is over."
             }
           ]
         },
@@ -882,8 +883,7 @@
         },
         {
           "name": "outOf",
-          "type": "f32",
-          "note": "The whole cooldown the time left is shown against, taken only where above zero and above timeLeft; otherwise, as for -1."
+          "type": "f32"
         }
       ]
     },
@@ -912,7 +912,8 @@
             },
             {
               "name": "speakWhenReady",
-              "width": 1
+              "width": 1,
+              "note": "Set where the champion says something once the wait is over."
             }
           ]
         },
@@ -923,8 +924,7 @@
         },
         {
           "name": "outOf",
-          "type": "f32",
-          "note": "The whole cooldown the time left is shown against, taken only where above zero and above timeLeft; otherwise, as for -1."
+          "type": "f32"
         }
       ]
     },
@@ -1043,7 +1043,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },

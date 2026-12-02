@@ -452,7 +452,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -460,48 +460,6 @@
     },
     {
       "from": "1.0.0.138",
-      "until": "1.0.0.140",
-      "channel": "events",
-      "command": 86,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "towardX",
-          "type": "f32",
-          "note": "The direction faced, along one ground axis."
-        },
-        {
-          "name": "towardY",
-          "type": "f32",
-          "note": "The direction faced, in height."
-        },
-        {
-          "name": "towardZ",
-          "type": "f32",
-          "note": "The direction faced, along the other ground axis."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "turnOverTime",
-              "width": 1,
-              "note": "Set to turn the unit toward the direction at its ordinary turning rate; clear to face the direction at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.140",
       "until": "1.0.0.141",
       "channel": "events",
       "command": 86,

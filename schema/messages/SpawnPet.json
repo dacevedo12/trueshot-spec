@@ -122,12 +122,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -158,14 +158,15 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
           "type": "u32",
-          "note": "The unit it copies, or zero. For a minion-like pet, a client only links the pet to that unit, where it holds it, and copies nothing of it."
+          "note": "The unit it copies, or zero. For a minion-like pet."
         }
-      ]
+      ],
+      "note": "The header names the owner."
     },
     {
       "from": "0.9.25.24",
@@ -285,12 +286,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -321,15 +322,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
           "type": "u32",
           "note": "The unit it copies, or zero."
         }
-      ],
-      "note": "The header names the owner, and every client that holds that unit handles the message. A client removes the owner's earlier pet, then makes the pet under pet and node with the owner's side, as the owner's pet. It deletes no object first; where one already holds pet, both answer to it."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -695,12 +695,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -731,7 +731,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -751,12 +751,13 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "How it behaves."
         }
-      ]
+      ],
+      "note": "The header names the owner."
     },
     {
       "from": "1.0.0.83",
@@ -794,12 +795,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -830,7 +831,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -850,7 +851,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "How it behaves."
@@ -862,7 +863,8 @@
           "size": 32,
           "note": "The script that drives it, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "The header names the owner."
     },
     {
       "from": "1.0.0.86",
@@ -1007,12 +1009,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -1048,7 +1050,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -1230,12 +1232,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -1271,7 +1273,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -1291,7 +1293,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "How it behaves."
@@ -1342,12 +1344,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -1383,7 +1385,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -1408,7 +1410,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "How it behaves."
@@ -1576,12 +1578,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -1617,7 +1619,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -1636,7 +1638,7 @@
             {
               "name": "clearOwnerTarget",
               "width": 1,
-              "note": "Set where its owner's target is cleared; a client acts on it only where the owner is its own champion."
+              "note": "Set where its owner's target is cleared."
             },
             {
               "name": "unused",
@@ -1692,12 +1694,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -1733,7 +1735,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -1752,7 +1754,7 @@
             {
               "name": "clearOwnerTarget",
               "width": 1,
-              "note": "Set where its owner's target is cleared; a client acts on it only where the owner is its own champion."
+              "note": "Set where its owner's target is cleared."
             },
             {
               "name": "unused",
@@ -1808,12 +1810,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -1849,7 +1851,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -1868,7 +1870,7 @@
             {
               "name": "clearOwnerTarget",
               "width": 1,
-              "note": "Set where its owner's target is cleared; a client acts on it only where the owner is its own champion."
+              "note": "Set where its owner's target is cleared."
             },
             {
               "name": "unused",
@@ -1924,12 +1926,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -1965,7 +1967,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -1984,7 +1986,7 @@
             {
               "name": "clearOwnerTarget",
               "width": 1,
-              "note": "Set where its owner's target is cleared; a client acts on it only where the owner is its own champion."
+              "note": "Set where its owner's target is cleared."
             },
             {
               "name": "unused",
@@ -2040,12 +2042,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -2081,7 +2083,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -2100,7 +2102,7 @@
             {
               "name": "clearOwnerTarget",
               "width": 1,
-              "note": "Set where its owner's target is cleared; a client acts on it only where the owner is its own champion."
+              "note": "Set where its owner's target is cleared."
             },
             {
               "name": "unused",
@@ -2282,12 +2284,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -2323,7 +2325,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -2400,12 +2402,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -2441,7 +2443,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
@@ -2615,7 +2617,8 @@
       "fields": [
         {
           "name": "pet",
-          "type": "u32"
+          "type": "u32",
+          "note": "The name the new pet answers to."
         },
         {
           "name": "node",
@@ -2645,7 +2648,7 @@
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -2733,7 +2736,8 @@
       "fields": [
         {
           "name": "owner",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit it belongs to."
         },
         {
           "name": "node",
@@ -2763,7 +2767,7 @@
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -3064,7 +3068,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "How it behaves."
@@ -3184,7 +3188,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "How it behaves."
@@ -3309,7 +3313,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "How it behaves."
@@ -5279,7 +5283,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "How it behaves."
@@ -5292,7 +5296,7 @@
           "note": "The script that drives it, padded with zero bytes."
         }
       ],
-      "note": "A client deletes any object holding the header's id; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. spellLevel, duration and effect have no effect. The header names the pet. A server sends it to clients watching a match."
+      "note": "spellLevel, duration and effect have no effect. The header names the pet."
     },
     {
       "from": "4.20.0.315",

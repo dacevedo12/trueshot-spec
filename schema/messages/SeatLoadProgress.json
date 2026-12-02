@@ -40,7 +40,7 @@
             {
               "name": "unusedLow",
               "width": 16,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             },
             {
               "name": "ping",
@@ -50,7 +50,7 @@
             {
               "name": "unusedHigh",
               "width": 1,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "Only ping is read."
@@ -67,7 +67,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -344,7 +344,8 @@
           "bits": [
             {
               "name": "unusedLow",
-              "width": 16
+              "width": 16,
+              "note": "Unused; a server writes zero."
             },
             {
               "name": "ping",
@@ -352,7 +353,8 @@
             },
             {
               "name": "unusedHigh",
-              "width": 1
+              "width": 1,
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -415,7 +417,8 @@
           "bits": [
             {
               "name": "count",
-              "width": 16
+              "width": 16,
+              "note": "It rises with each report, not always by one."
             },
             {
               "name": "ping",
@@ -423,7 +426,8 @@
             },
             {
               "name": "loaded",
-              "width": 1
+              "width": 1,
+              "note": "Set in every report whose progress stands at one hundred, and in no other."
             }
           ]
         },
@@ -1476,7 +1480,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -2312,63 +2316,6 @@
     },
     {
       "from": "4.18.0.271",
-      "until": "4.20.0.315",
-      "channel": "transient",
-      "command": 149,
-      "direction": "serverToClient",
-      "reliability": "unreliable",
-      "fields": [
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id this is about."
-        },
-        {
-          "name": "player",
-          "type": "i64",
-          "note": "Who occupies it."
-        },
-        {
-          "name": "progress",
-          "type": "f32",
-          "note": "How far through loading it is, from zero to one hundred."
-        },
-        {
-          "name": "secondsLeft",
-          "type": "f32",
-          "note": "How much longer it is expected to take, in seconds."
-        },
-        {
-          "name": "count",
-          "type": "u16",
-          "note": "How many times this has been reported for the seat."
-        },
-        {
-          "name": "ping",
-          "type": "u16",
-          "note": "How long a message takes to reach the seat and come back, in milliseconds."
-        },
-        {
-          "name": "state",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "ready",
-              "width": 1,
-              "note": "Set where the seat has finished loading."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "transient",
       "command": 149,

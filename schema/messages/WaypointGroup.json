@@ -711,7 +711,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "Names this group. A client returns it to say the group arrived."
+          "note": "Names this group."
         },
         {
           "name": "movementCount",
@@ -729,11 +729,42 @@
           }
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "3.01.0.1",
-      "until": "4.4.0.1858",
+      "until": "3.03.0.198",
+      "channel": "transient",
+      "command": 96,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this group."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units the group moves."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          }
+        }
+      ],
+      "note": "The header carries zero or names the object this is about."
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.14.0.700",
       "channel": "transient",
       "command": 96,
       "direction": "serverToClient",
@@ -761,6 +792,37 @@
         }
       ],
       "note": "The header carries zero or names the object this is about, and a client accepts either."
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "transient",
+      "command": 96,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this group."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units the group moves."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          }
+        }
+      ],
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "4.4.0.1858",
@@ -804,7 +866,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "Names this group. A client returns it to say the group arrived."
+          "note": "Names this group."
         },
         {
           "name": "movementCount",
@@ -822,10 +884,41 @@
           }
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "4.11.0.386",
+      "until": "4.17.0.233",
+      "channel": "transient",
+      "command": 97,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this group."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units the group moves."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          }
+        }
+      ],
+      "note": "The header carries zero or names the object this is about."
+    },
+    {
+      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "transient",
       "command": 97,
@@ -866,7 +959,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "Names this group. A client returns it to say the group arrived."
+          "note": "Names this group."
         },
         {
           "name": "movementCount",
@@ -883,7 +976,7 @@
           }
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "4.20.0.315",

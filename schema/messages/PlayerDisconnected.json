@@ -75,7 +75,8 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, matched against the client id CreateChampion gave each champion the client knows."
         }
       ]
     },
@@ -89,7 +90,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's champion, matched against the owner of each champion the client knows."
         }
       ]
     },
@@ -119,7 +121,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's champion, matched against the owner of each champion the client knows."
         }
       ]
     },
@@ -133,7 +136,8 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, matched against the client id CreateChampion gave each champion the client knows."
         }
       ]
     },
@@ -163,7 +167,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, which names the player in the notice."
         }
       ]
     },
@@ -177,7 +182,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, which names the player in the notice."
         }
       ]
     },
@@ -191,7 +197,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, which names the player in the notice."
         }
       ]
     },
@@ -205,7 +212,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, which names the player in the notice."
         }
       ]
     },
@@ -235,7 +243,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, which names the player in the notice."
         }
       ]
     },
@@ -249,7 +258,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, which names the player in the notice."
         }
       ]
     },
@@ -263,7 +273,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, which names the player in the notice."
         }
       ]
     },
@@ -277,7 +288,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, which names the player in the notice."
         }
       ]
     },
@@ -291,7 +303,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, which names the player in the notice."
         }
       ]
     },
@@ -321,7 +334,8 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id."
         }
       ]
     },
@@ -335,7 +349,8 @@
       "fields": [
         {
           "name": "champion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The player's client id, which names the player in the notice."
         }
       ]
     },
@@ -394,7 +409,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "Who is told."
@@ -426,7 +441,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "Who is told."
@@ -458,7 +473,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "Who is told."
@@ -490,7 +505,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "Who is told."
@@ -522,7 +537,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "Who is told."

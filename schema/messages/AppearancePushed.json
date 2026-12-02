@@ -351,7 +351,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin."
     },
     {
       "from": "1.0.0.103",
@@ -379,7 +379,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin."
     },
     {
       "from": "1.0.0.107",
@@ -407,7 +407,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin."
     },
     {
       "from": "1.0.0.109",
@@ -435,7 +435,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin."
     },
     {
       "from": "1.0.0.110",
@@ -491,7 +491,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin."
     },
     {
       "from": "1.0.0.117",
@@ -519,7 +519,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin."
     },
     {
       "from": "1.0.0.119",
@@ -547,7 +547,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin."
     },
     {
       "from": "1.0.0.124",
@@ -575,7 +575,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin."
     },
     {
       "from": "1.0.0.125",
@@ -603,7 +603,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin."
     },
     {
       "from": "1.0.0.126",
@@ -662,7 +662,7 @@
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
+      "until": "1.0.0.133",
       "channel": "events",
       "command": 160,
       "direction": "serverToClient",
@@ -687,6 +687,34 @@
         }
       ],
       "note": "A client stops a basic attack the unit is making first. Looks stack: the newest shows, and AppearancePopped takes away the one its entry names. A building ignores it."
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.135",
+      "channel": "events",
+      "command": 160,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "entry",
+          "type": "u32",
+          "note": "Names this look, so that AppearancePopped can name it."
+        },
+        {
+          "name": "overrideSpells",
+          "type": "u8",
+          "note": "Set where the unit's spells change with it. Any nonzero value sets it."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated",
+          "note": "The name the client loads it under, ended by a zero byte."
+        }
+      ],
+      "note": "Looks stack: the newest shows, and AppearancePopped takes away the one its entry names."
     },
     {
       "from": "1.0.0.135",
@@ -719,7 +747,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "A client stops a basic attack the unit is making first. Looks stack: the newest shows, and AppearancePopped takes away the one its entry names. A building ignores it."
+      "note": "Looks stack: the newest shows, and AppearancePopped takes away the one its entry names."
     },
     {
       "from": "1.0.0.136",
@@ -752,7 +780,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "A client stops a basic attack the unit is making first. Looks stack: the newest shows, and AppearancePopped takes away the one its entry names. A building ignores it."
+      "note": "Looks stack: the newest shows, and AppearancePopped takes away the one its entry names."
     },
     {
       "from": "1.0.0.138",
@@ -785,7 +813,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "A client stops a basic attack the unit is making first. Looks stack: the newest shows, and AppearancePopped takes away the one its entry names. A building ignores it."
+      "note": "Looks stack: the newest shows, and AppearancePopped takes away the one its entry names."
     },
     {
       "from": "1.0.0.139",
@@ -818,7 +846,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "A client stops a basic attack the unit is making first. Looks stack: the newest shows, and AppearancePopped takes away the one its entry names. A building ignores it."
+      "note": "Looks stack: the newest shows, and AppearancePopped takes away the one its entry names."
     },
     {
       "from": "1.0.0.140",
@@ -948,7 +976,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What the look changes."
@@ -1370,7 +1398,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What the look changes."
@@ -1423,7 +1451,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What the look changes."
@@ -1533,7 +1561,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What the look changes."
@@ -1583,7 +1611,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What the look changes."
@@ -1689,7 +1717,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What the look changes."
@@ -1707,7 +1735,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "A client stops a basic attack the unit is making first. Looks stack: the newest shows, and AppearancePopped takes away the one its entry names. An animated building instead looks for a look of the same name whose skin equals entry, adds the look under skin where it finds none, and how has no effect on it."
+      "note": "Looks stack: the newest shows, and AppearancePopped takes away the one its entry names."
     },
     {
       "from": "4.11.0.386",
@@ -1745,7 +1773,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What the look changes."
@@ -1763,7 +1791,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "A client stops a basic attack the unit is making first. Looks stack: the newest shows, and AppearancePopped takes away the one its entry names. An animated building instead looks for a look of the same name whose skin equals entry, adds the look under skin where it finds none, and how has no effect on it."
+      "note": "Looks stack: the newest shows, and AppearancePopped takes away the one its entry names."
     },
     {
       "from": "4.17.0.233",

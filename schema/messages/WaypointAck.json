@@ -81,7 +81,7 @@
           "type": "u32"
         }
       ],
-      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. A client sends it on taking each of them, before moving any unit; an answer to a Path or PathWithSpeed travels on the transient channel. The header names no object: it carries zero."
+      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. The header names no object: it carries zero."
     },
     {
       "from": "1.0.0.63",
@@ -96,7 +96,7 @@
           "type": "u32"
         }
       ],
-      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. A client sends it on taking each of them, before moving any unit; an answer to a Path or PathWithSpeed travels on the transient channel. The header names no object: it carries zero."
+      "note": "What a client sends for every WaypointGroup it receives, and for every WaypointGroupAtSpeed, Path and PathWithSpeed. The header names no object: it carries zero."
     },
     {
       "from": "1.0.0.74",
@@ -269,7 +269,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit."
         },
         {
           "name": "relocations",
@@ -355,7 +355,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit."
         },
         {
           "name": "relocations",
@@ -398,7 +398,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit."
         },
         {
           "name": "relocations",
@@ -441,7 +441,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit."
         },
         {
           "name": "relocations",
@@ -484,7 +484,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit."
         },
         {
           "name": "relocations",
@@ -570,7 +570,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit."
         },
         {
           "name": "relocations",
@@ -612,7 +612,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit."
         },
         {
           "name": "relocations",
@@ -654,7 +654,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit."
         },
         {
           "name": "relocations",
@@ -696,7 +696,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow: answering a group, how many of its paths carried a teleport token. Answering a path for one unit."
         },
         {
           "name": "relocations",
@@ -863,7 +863,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow. Answering WaypointGroup a client counts them; answering a path for one unit it sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow."
         },
         {
           "name": "relocations",
@@ -904,7 +904,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow. Answering WaypointGroup a client counts them; answering a path for one unit it sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow."
         },
         {
           "name": "relocations",
@@ -987,7 +987,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow. Answering WaypointGroup a client counts them; answering a path for one unit it sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow."
         },
         {
           "name": "relocations",
@@ -1028,7 +1028,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow. Answering WaypointGroup a client counts them; answering a path for one unit it sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow."
         },
         {
           "name": "relocations",
@@ -1069,7 +1069,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow. Answering WaypointGroup a client counts them; answering a path for one unit it sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow."
         },
         {
           "name": "relocations",
@@ -1111,7 +1111,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow. Answering WaypointGroup a client counts them; answering a path for one unit it sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
+          "note": "How many relocations follow."
         },
         {
           "name": "relocations",

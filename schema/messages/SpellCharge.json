@@ -682,7 +682,7 @@
           "note": "Where the cursor points on the ground, in world units."
         }
       ],
-      "note": "A spell charges where its cast answer (SpellCastAnswer) leaves the end-of-charge flag clear. A client sends updates at the spell's own interval, at least 0.1 seconds, where the spell has one; it ends the charge as the key is pressed again, or released where casting on release, or as the window loses focus."
+      "note": "A spell charges where its cast answer (SpellCastAnswer) leaves the end-of-charge flag clear."
     },
     {
       "from": "4.20.0.315",

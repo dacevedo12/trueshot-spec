@@ -208,10 +208,9 @@
           "name": "data",
           "type": "bytes",
           "size": 1024,
-          "note": "The data, in its first length bytes; a client leaves the rest unwritten."
+          "note": "The data, in its first length bytes."
         }
-      ],
-      "note": "A server need do nothing with it."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -261,8 +260,7 @@
           "type": "bytes",
           "size": 1024
         }
-      ],
-      "note": "A server need do nothing with it."
+      ]
     },
     {
       "from": "1.0.0.135",
@@ -285,8 +283,7 @@
           "type": "bytes",
           "size": 1024
         }
-      ],
-      "note": "A server need do nothing with it."
+      ]
     },
     {
       "from": "1.0.0.136",
@@ -309,8 +306,7 @@
           "type": "bytes",
           "size": 1024
         }
-      ],
-      "note": "A server need do nothing with it."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -333,8 +329,7 @@
           "type": "bytes",
           "size": 1024
         }
-      ],
-      "note": "A server need do nothing with it."
+      ]
     },
     {
       "from": "1.0.0.139",
@@ -357,8 +352,7 @@
           "type": "bytes",
           "size": 1024
         }
-      ],
-      "note": "A server need do nothing with it."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -416,8 +410,7 @@
           "size": "length",
           "note": "Data for a module of the client's own, which the message only carries."
         }
-      ],
-      "note": "A server need do nothing with it."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -443,8 +436,7 @@
           "size": "length",
           "note": "Data for a module of the client's own, which the message only carries."
         }
-      ],
-      "note": "A server need do nothing with it."
+      ]
     },
     {
       "from": "1.0.0.150",

@@ -74,7 +74,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "Its side and state."
@@ -156,7 +156,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "Its side and state."
@@ -243,7 +243,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "Its side and state."
@@ -408,7 +408,7 @@
             {
               "name": "unusedLow",
               "width": 1,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             },
             {
               "name": "invulnerable",
@@ -428,8 +428,7 @@
           "type": "u16",
           "note": "Its side."
         }
-      ],
-      "note": "A client first deletes any object it holds under the same id, and does nothing more where it cannot make the character."
+      ]
     },
     {
       "from": "4.20.0.315",

@@ -239,7 +239,7 @@
         {
           "name": "style",
           "type": "u8",
-          "note": "How the line looks, from 0 to 24. A client shows debug lines to nobody.",
+          "note": "How the line looks, from 0 to 24.",
           "values": {
             "0": {
               "name": "invulnerable"
@@ -458,7 +458,7 @@
         {
           "name": "style",
           "type": "u8",
-          "note": "How the line looks, from 0 to 24. A client shows debug lines to nobody.",
+          "note": "How the line looks, from 0 to 24.",
           "values": {
             "0": {
               "name": "invulnerable"
@@ -567,7 +567,7 @@
         {
           "name": "style",
           "type": "u8",
-          "note": "How the line looks, from 0 to 24. A client shows debug lines to nobody.",
+          "note": "How the line looks, from 0 to 24.",
           "values": {
             "0": {
               "name": "invulnerable"
@@ -1118,7 +1118,7 @@
         {
           "name": "style",
           "type": "u8",
-          "note": "How the line looks, from 0 to 25. A client shows debug lines to nobody.",
+          "note": "How the line looks, from 0 to 25.",
           "values": {
             "0": {
               "name": "invulnerable"
@@ -1436,8 +1436,7 @@
           "size": 128,
           "note": "A key into the client's own text. The text ends at its first zero byte, which falls within the field."
         }
-      ],
-      "note": "A client shows it only where the unit is in its sight, and not while playing a replay."
+      ]
     },
     {
       "from": "3.9.0.491",
@@ -1548,8 +1547,7 @@
           "size": 128,
           "note": "A key into the client's own text. The text ends at its first zero byte, which falls within the field."
         }
-      ],
-      "note": "A client shows it only where the unit is in its sight, and not while playing a replay."
+      ]
     },
     {
       "from": "3.10.0.237",
@@ -1773,8 +1771,7 @@
           "size": 128,
           "note": "A key into the client's own text. The text ends at its first zero byte, which falls within the field."
         }
-      ],
-      "note": "A client shows it only where the unit is in its sight, and not while playing a replay."
+      ]
     },
     {
       "from": "3.12.0.251",
@@ -1891,8 +1888,7 @@
           "size": 128,
           "note": "A key into the client's own text. The text ends at its first zero byte, which falls within the field."
         }
-      ],
-      "note": "A client shows it only where the unit is in its sight, and not while playing a replay."
+      ]
     },
     {
       "from": "3.13.0.399",
@@ -2128,8 +2124,7 @@
           "size": 128,
           "note": "A key into the client's own text. The text ends at its first zero byte, which falls within the field."
         }
-      ],
-      "note": "A client shows it only where the unit is in its sight, and not while playing a replay."
+      ]
     },
     {
       "from": "4.1.0.171",
@@ -2240,8 +2235,7 @@
           "size": 128,
           "note": "A key into the client's own text. The text ends at its first zero byte, which falls within the field."
         }
-      ],
-      "note": "A client shows it only where the unit is in its sight, and not while playing a replay."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -2465,8 +2459,7 @@
           "size": 128,
           "note": "A key into the client's own text. The text ends at its first zero byte, which falls within the field."
         }
-      ],
-      "note": "A client shows it only where the unit is in its sight, and not while playing a replay."
+      ]
     },
     {
       "from": "4.14.0.362",
@@ -2586,8 +2579,7 @@
           "size": 128,
           "note": "A key into the client's own text. The text ends at its first zero byte, which falls within the field."
         }
-      ],
-      "note": "A client shows it only where the unit is in its sight, and not while playing a replay."
+      ]
     },
     {
       "from": "4.17.0.233",

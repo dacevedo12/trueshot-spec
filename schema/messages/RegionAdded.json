@@ -94,12 +94,12 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -261,12 +261,12 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -306,13 +306,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -345,12 +344,12 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -390,13 +389,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -513,12 +511,12 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -543,7 +541,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
@@ -558,13 +556,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -597,12 +594,12 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -627,7 +624,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
@@ -642,13 +639,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -765,12 +761,12 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -795,7 +791,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
@@ -810,13 +806,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -849,12 +844,12 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -879,7 +874,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
@@ -894,13 +889,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -933,12 +927,12 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -963,7 +957,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
@@ -978,13 +972,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -1017,12 +1010,12 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other. A client takes the value as it stands, so 100 or 200 here matches no one, and draws the region only where it is 2 or names the player's own side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -1047,7 +1040,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less, so one that starts at zero or less goes at its first count."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
@@ -1062,13 +1055,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -1190,7 +1182,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -1230,13 +1222,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -1273,7 +1264,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -1313,13 +1304,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -1356,7 +1346,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -1396,13 +1386,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -1439,7 +1428,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -1479,13 +1468,12 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Where kind is 2 and this bit is set, a client also sets the bit after it."
+              "width": 1
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "Kept with the region."
             },
             {
               "name": "unused",
@@ -1605,7 +1593,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "sightRadius",
@@ -1810,12 +1798,12 @@
             {
               "name": "second",
               "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
+              "note": "A second choice a client keeps with the region."
             },
             {
               "name": "unused",
               "width": 30,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -1891,12 +1879,12 @@
             {
               "name": "second",
               "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
+              "note": "A second choice a client keeps with the region."
             },
             {
               "name": "unused",
               "width": 30,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -2062,7 +2050,7 @@
             {
               "name": "unused",
               "width": 30,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -2145,7 +2133,7 @@
             {
               "name": "unused",
               "width": 30,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -2228,7 +2216,7 @@
             {
               "name": "unused",
               "width": 30,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -2311,7 +2299,7 @@
             {
               "name": "unused",
               "width": 30,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -2893,7 +2881,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client."
+          "note": "The client the region belongs to where kind is 2."
         },
         {
           "name": "sightRadius",
@@ -3066,12 +3054,13 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1
+              "width": 1,
+              "note": "What this changes on a client is not recorded."
             },
             {
               "name": "unused",
               "width": 31,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -3159,7 +3148,8 @@
           "bits": [
             {
               "name": "lineOfSight",
-              "width": 1
+              "width": 1,
+              "note": "Set where walls and terrain cut the region's sight."
             },
             {
               "name": "grantSight",
@@ -3174,7 +3164,7 @@
             {
               "name": "unused",
               "width": 29,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -3315,7 +3305,7 @@
         {
           "name": "kind",
           "type": "i32",
-          "note": "What sort of region it is. A client makes one only for 0, a circle.",
+          "note": "What sort of region it is.",
           "values": {
             "0": {
               "name": "circle"
@@ -3547,7 +3537,8 @@
         },
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "The client id of the client the region answers to."
         },
         {
           "name": "otherUnit",

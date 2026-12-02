@@ -90,7 +90,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Which part of the minimap blinks."
+          "note": "Which part of the minimap blinks; a server sends 0, its camera button."
         }
       ]
     },
@@ -120,7 +120,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Which part of the minimap blinks."
+          "note": "Which part of the minimap blinks; a server sends 0, its camera button."
         }
       ]
     },
@@ -135,7 +135,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Which part of the minimap blinks."
+          "note": "Which part of the minimap blinks; a server sends 0, its camera button."
         }
       ]
     },

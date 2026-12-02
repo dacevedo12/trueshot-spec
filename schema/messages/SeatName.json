@@ -110,7 +110,7 @@
           "name": "padding",
           "type": "bytes",
           "size": 7,
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         },
         {
           "name": "player",
@@ -119,7 +119,7 @@
         {
           "name": "skin",
           "type": "i32",
-          "note": "Which look the seat's champion wears. A client reads nothing here."
+          "note": "Which look the seat's champion wears."
         },
         {
           "name": "nameLength",
@@ -217,7 +217,7 @@
         {
           "name": "nameLength",
           "type": "u32",
-          "note": "How many bytes the name below occupies, counting the byte that ends it. A client reads nothing here: it reads the name up to its zero byte."
+          "note": "How many bytes the name below occupies, counting the byte that ends it."
         },
         {
           "name": "name",
@@ -257,7 +257,7 @@
         {
           "name": "nameLength",
           "type": "u32",
-          "note": "How many bytes the name below occupies, counting the byte that ends it. A client reads nothing here: it reads the name up to its zero byte."
+          "note": "How many bytes the name below occupies, counting the byte that ends it."
         },
         {
           "name": "name",

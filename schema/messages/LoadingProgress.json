@@ -19,8 +19,7 @@
         },
         {
           "name": "playerId",
-          "type": "i64",
-          "note": "Zero."
+          "type": "i64"
         },
         {
           "name": "percent",
@@ -67,7 +66,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Carries nothing."
+              "note": "Carries nothing; a client never writes these bits."
             }
           ]
         },
@@ -529,7 +528,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "A text the client also keeps, at most 63 characters, ended by a zero byte. What it says is not recorded; a server ignores it."
+          "note": "A text the client also keeps, at most 63 characters, ended by a zero byte. What it says is not recorded."
         }
       ]
     },
@@ -604,7 +603,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "A text the client also keeps, at most 63 characters, ended by a zero byte. What it says is not recorded; a server ignores it."
+          "note": "A text the client also keeps, at most 63 characters, ended by a zero byte. What it says is not recorded."
         }
       ]
     },
@@ -1517,7 +1516,8 @@
             },
             {
               "name": "unused",
-              "width": 1
+              "width": 1,
+              "note": "Never written by a client."
             }
           ]
         },
@@ -1582,7 +1582,8 @@
             },
             {
               "name": "unused",
-              "width": 1
+              "width": 1,
+              "note": "Never written by a client."
             }
           ]
         },
@@ -1647,7 +1648,8 @@
             },
             {
               "name": "loaded",
-              "width": 1
+              "width": 1,
+              "note": "Set in every report whose progress stands at one hundred, and in no other."
             }
           ]
         }
@@ -1721,7 +1723,7 @@
         {
           "name": "playerId",
           "type": "i64",
-          "note": "Who is reporting. A client sends every bit set, which names nobody."
+          "note": "Who is reporting."
         },
         {
           "name": "percent",
@@ -1824,7 +1826,7 @@
         {
           "name": "playerId",
           "type": "i64",
-          "note": "Who is reporting. A client sends every bit set, which names nobody."
+          "note": "Who is reporting."
         },
         {
           "name": "percent",
@@ -1926,7 +1928,7 @@
         {
           "name": "playerId",
           "type": "i64",
-          "note": "Who is reporting. A client sends every bit set, which names nobody."
+          "note": "Who is reporting."
         },
         {
           "name": "percent",
@@ -2029,7 +2031,7 @@
         {
           "name": "playerId",
           "type": "i64",
-          "note": "Who is reporting. A client sends every bit set, which names nobody."
+          "note": "Who is reporting."
         },
         {
           "name": "percent",
@@ -2131,7 +2133,7 @@
         {
           "name": "playerId",
           "type": "i64",
-          "note": "Who is reporting. A client sends every bit set, which names nobody."
+          "note": "Who is reporting."
         },
         {
           "name": "percent",
