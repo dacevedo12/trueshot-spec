@@ -93,8 +93,7 @@
           "type": "f32",
           "note": "The circle's radius, in world units. Zero lifts the bounds; a negative radius counts as zero."
         }
-      ],
-      "note": "A client keeps its camera within the circle, and nothing else."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -155,8 +154,7 @@
           "type": "f32",
           "note": "The circle's radius, in world units. Zero lifts the bounds; a negative radius counts as zero."
         }
-      ],
-      "note": "A client keeps its camera within the circle, and nothing else."
+      ]
     },
     {
       "from": "1.0.0.63",
@@ -186,8 +184,7 @@
           "type": "f32",
           "note": "The circle's radius, in world units. Zero lifts the bounds; a negative radius counts as zero."
         }
-      ],
-      "note": "A client keeps its camera within the circle, and nothing else."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -469,8 +466,7 @@
           "name": "camera",
           "type": "u8"
         }
-      ],
-      "note": "A client pulls an order to a point outside onto the circle's edge before sending it, and drops an order at an object outside."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -540,8 +536,7 @@
           "name": "camera",
           "type": "u8"
         }
-      ],
-      "note": "A client pulls an order to a point outside onto the circle's edge before sending it, and drops an order at an object outside."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -612,8 +607,7 @@
           "type": "u8",
           "note": "Set to keep the camera within the circle too."
         }
-      ],
-      "note": "A client pulls an order to a point outside onto the circle's edge before sending it, and drops an order at an object outside."
+      ]
     },
     {
       "from": "1.0.0.147",
@@ -656,13 +650,12 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What else the circle holds."
         }
-      ],
-      "note": "A client pulls an order to a point outside onto the circle's edge before sending it, and drops an order at an object outside."
+      ]
     },
     {
       "from": "1.0.0.150",

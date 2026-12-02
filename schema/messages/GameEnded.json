@@ -31,7 +31,7 @@
         {
           "name": "result",
           "type": "u8",
-          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
+          "note": "Nonzero where side 100 won, zero where side 200 did."
         }
       ]
     },
@@ -62,7 +62,7 @@
         {
           "name": "result",
           "type": "u8",
-          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
+          "note": "Nonzero where side 100 won, zero where side 200 did."
         }
       ]
     },
@@ -109,7 +109,7 @@
         {
           "name": "result",
           "type": "u8",
-          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
+          "note": "Nonzero where side 100 won, zero where side 200 did."
         }
       ]
     },
@@ -140,7 +140,7 @@
         {
           "name": "result",
           "type": "u8",
-          "note": "Nonzero where side 100 won, zero where side 200 did; a client counts a win where its own side is the one that won."
+          "note": "Nonzero where side 100 won, zero where side 200 did."
         }
       ]
     },
@@ -847,7 +847,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -879,7 +879,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -970,7 +970,8 @@
             },
             {
               "name": "unused",
-              "width": 7
+              "width": 7,
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -1128,7 +1129,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }

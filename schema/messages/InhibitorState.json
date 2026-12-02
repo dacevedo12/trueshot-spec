@@ -194,7 +194,7 @@
         {
           "name": "state",
           "type": "u32",
-          "note": "What state the inhibitor takes. For any other value a client shows nothing but keeps it as the inhibitor's state, so a later 0 or 1 is applied even where it repeats the state before.",
+          "note": "What state the inhibitor takes.",
           "values": {
             "0": {
               "name": "down",
@@ -254,7 +254,7 @@
         {
           "name": "state",
           "type": "u32",
-          "note": "What state the inhibitor takes. For any other value a client shows nothing but keeps it as the inhibitor's state, so a later 0 or 1 is applied even where it repeats the state before.",
+          "note": "What state the inhibitor takes.",
           "values": {
             "0": {
               "name": "down"
@@ -283,7 +283,7 @@
         {
           "name": "state",
           "type": "u32",
-          "note": "What state the inhibitor takes. For any other value a client shows nothing but keeps it as the inhibitor's state, so a later 0 or 1 is applied even where it repeats the state before.",
+          "note": "What state the inhibitor takes.",
           "values": {
             "0": {
               "name": "down"
@@ -342,11 +342,10 @@
         {
           "name": "state",
           "type": "u32",
-          "note": "What state the inhibitor takes. For any other value a client shows nothing but keeps it as the inhibitor's state, so a later 0 or 1 is applied even where it repeats the state before.",
+          "note": "What state the inhibitor takes.",
           "values": {
             "0": {
-              "name": "down",
-              "note": "The inhibitor goes down."
+              "name": "down"
             },
             "1": {
               "name": "restored",
@@ -552,7 +551,8 @@
             },
             {
               "name": "duration",
-              "width": 31
+              "width": 31,
+              "note": "How long the state lasts, in seconds; zero where alive is set."
             }
           ]
         }
@@ -577,7 +577,8 @@
             },
             {
               "name": "duration",
-              "width": 31
+              "width": 31,
+              "note": "How long the state lasts, in seconds; zero where alive is set."
             }
           ]
         }
@@ -734,7 +735,8 @@
             },
             {
               "name": "unused",
-              "width": 1
+              "width": 1,
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -751,7 +753,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -776,7 +778,8 @@
             },
             {
               "name": "unused",
-              "width": 1
+              "width": 1,
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -793,7 +796,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -818,7 +821,8 @@
             },
             {
               "name": "alive",
-              "width": 1
+              "width": 1,
+              "note": "Set while the inhibitor stands, with duration zero; clear while a state lasts the duration given."
             }
           ]
         }
@@ -964,6 +968,33 @@
     },
     {
       "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 42,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 2,
+          "bits": [
+            {
+              "name": "duration",
+              "width": 15,
+              "note": "How long the state lasts, in seconds."
+            },
+            {
+              "name": "alive",
+              "width": 1,
+              "note": "Set while the inhibitor stands, with duration zero; clear while a state lasts the duration given."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
       "until": "4.5.0.260",
       "channel": "events",
       "command": 42,

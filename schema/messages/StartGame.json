@@ -230,8 +230,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         }
@@ -256,8 +255,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         }
@@ -282,8 +280,7 @@
             },
             {
               "name": "notice",
-              "width": 1,
-              "note": "Set to have a client post a notice in chat and from then on run its match clock in fixed steps of 0.0333433 seconds a frame, even past spawning and while playing back; a second StartGame with it set steps the clock on again."
+              "width": 1
             },
             {
               "name": "unused",
@@ -312,8 +309,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         }
@@ -371,8 +367,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         }
@@ -397,8 +392,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         }
@@ -451,13 +445,11 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "A client past spawning ignores it."
+      ]
     },
     {
       "from": "3.5.0.68",
@@ -478,8 +470,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         },
@@ -502,8 +493,7 @@
             }
           ]
         }
-      ],
-      "note": "A client past spawning ignores it."
+      ]
     },
     {
       "from": "3.6.0.388",
@@ -557,8 +547,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "The lowest of these, where set, has a client post a line in chat; the rest are unused."
+              "width": 7
             }
           ]
         }
@@ -611,8 +600,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "The lowest of these, where set, has a client post a line in chat; the rest are unused."
+              "width": 7
             }
           ]
         }
@@ -670,13 +658,11 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "Unused."
+              "width": 7
             }
           ]
         }
-      ],
-      "note": "A client past spawning ignores it."
+      ]
     },
     {
       "from": "4.1.0.171",
@@ -697,8 +683,7 @@
             },
             {
               "name": "notice",
-              "width": 1,
-              "note": "Set to have a client post a line in chat saying a fixed-step mode is on and switch into that mode, even while playing a replay."
+              "width": 1
             },
             {
               "name": "unused",
@@ -706,8 +691,7 @@
             }
           ]
         }
-      ],
-      "note": "A client past spawning ignores it."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -761,8 +745,7 @@
             }
           ]
         }
-      ],
-      "note": "A client past spawning ignores it."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -788,8 +771,7 @@
             }
           ]
         }
-      ],
-      "note": "A client past spawning ignores it."
+      ]
     },
     {
       "from": "4.17.0.233",

@@ -29,7 +29,7 @@
       "command": 0,
       "direction": "bidirectional",
       "reliability": "reliable",
-      "note": "A line of chat. A client sends one as its player says something, and shows one a server sends in its chat box.",
+      "note": "A line of chat.",
       "fields": [
         {
           "name": "speaker",
@@ -122,7 +122,7 @@
       "command": 0,
       "direction": "bidirectional",
       "reliability": "reliable",
-      "note": "A line of chat. A client sends one as its player says something, and shows one a server sends in its chat box.",
+      "note": "A line of chat.",
       "fields": [
         {
           "name": "speaker",
@@ -152,7 +152,7 @@
           "type": "string",
           "size": "textLength",
           "encoding": "utf8",
-          "note": "The line; a client sends at most 511 bytes of it, and reads it up to the zero byte that ends it."
+          "note": "The line."
         },
         {
           "name": "terminator",
@@ -216,7 +216,7 @@
       "command": 0,
       "direction": "bidirectional",
       "reliability": "reliable",
-      "note": "A line of chat. A client sends one as its player says something, and shows one a server sends in its chat box.",
+      "note": "A line of chat.",
       "fields": [
         {
           "name": "speaker",
@@ -246,7 +246,7 @@
           "type": "string",
           "size": "textLength",
           "encoding": "utf8",
-          "note": "The line; a client sends at most 511 bytes of it, and reads it up to the zero byte that ends it."
+          "note": "The line."
         },
         {
           "name": "terminator",
@@ -310,7 +310,7 @@
       "command": 0,
       "direction": "bidirectional",
       "reliability": "reliable",
-      "note": "A line of chat. A client sends one as its player says something, and shows one a server sends in its chat box.",
+      "note": "A line of chat.",
       "fields": [
         {
           "name": "speaker",
@@ -340,7 +340,7 @@
           "type": "string",
           "size": "textLength",
           "encoding": "utf8",
-          "note": "The line; a client sends at most 511 bytes of it, and reads it up to the zero byte that ends it."
+          "note": "The line."
         },
         {
           "name": "terminator",
@@ -407,7 +407,8 @@
       "fields": [
         {
           "name": "speaker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The client id the line is from."
         },
         {
           "name": "audience",
@@ -449,7 +450,8 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "The client id of the sender."
         },
         {
           "name": "netId",
@@ -501,7 +503,8 @@
       "fields": [
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "The client id of the sender."
         },
         {
           "name": "netId",

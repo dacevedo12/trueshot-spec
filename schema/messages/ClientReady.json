@@ -306,12 +306,11 @@
         {
           "name": "maskedStatus",
           "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "note": "It varies from client to client."
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         },
         {
           "name": "tipChosen",
@@ -360,8 +359,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -379,12 +377,11 @@
         {
           "name": "maskedStatus",
           "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "note": "It varies from client to client."
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         },
         {
           "name": "tipChosen",
@@ -433,8 +430,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -525,12 +521,11 @@
         {
           "name": "maskedStatus",
           "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "note": "It varies from client to client."
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         },
         {
           "name": "tipChosen",
@@ -579,8 +574,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -671,12 +665,11 @@
         {
           "name": "maskedStatus",
           "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "note": "It varies from client to client."
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         },
         {
           "name": "tipChosen",
@@ -725,8 +718,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -817,12 +809,11 @@
         {
           "name": "maskedStatus",
           "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "note": "It varies from client to client."
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         },
         {
           "name": "tipChosen",
@@ -871,8 +862,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -963,12 +953,11 @@
         {
           "name": "maskedStatus",
           "type": "u32",
-          "note": "It varies from client to client; a server ignores it."
+          "note": "It varies from client to client."
         },
         {
           "name": "mask",
-          "type": "u32",
-          "note": "A random value the client picks to mask the one above."
+          "type": "u32"
         },
         {
           "name": "tipChosen",
@@ -1017,8 +1006,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -1153,8 +1141,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -1216,8 +1203,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         }
@@ -1234,7 +1220,8 @@
       "fields": [
         {
           "name": "moduleOne",
-          "type": "u32"
+          "type": "u32",
+          "note": "One of three values a client reports about software it has detected alongside itself, zero where it detects none, playing a replay included."
         },
         {
           "name": "tipChosen",
@@ -1283,8 +1270,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "A client returns them as the server sent them."
+              "width": 3
             }
           ]
         },

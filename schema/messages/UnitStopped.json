@@ -56,7 +56,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the unit stands, in world units; a client keeps this height rather than the ground's."
+          "note": "Where the unit stands, in world units."
         },
         {
           "name": "y",
@@ -177,10 +177,9 @@
         {
           "name": "syncId",
           "type": "i32",
-          "note": "The unit's movement count. A client drops the message where it is behind the last the unit took by less than 1073741824."
+          "note": "The unit's movement count."
         }
-      ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, Path, PathWithSpeed, WaypointGroup and WaypointGroupAtSpeed share one count per unit, starting at -1, though a PathWithSpeed does not advance it."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -315,10 +314,9 @@
         {
           "name": "syncId",
           "type": "i32",
-          "note": "The unit's movement count. A client drops the message where it is behind the last the unit took by less than 1073741824."
+          "note": "The unit's movement count."
         }
-      ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, Path, PathWithSpeed, WaypointGroup and WaypointGroupAtSpeed share one count per unit, starting at -1."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -377,7 +375,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the unit stands, in world units; a client keeps this height rather than the ground's."
+          "note": "Where the unit stands, in world units."
         },
         {
           "name": "y",
@@ -467,7 +465,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the unit stands, in world units; a client keeps this height rather than the ground's."
+          "note": "Where the unit stands, in world units."
         },
         {
           "name": "y",
@@ -557,7 +555,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the unit stands, in world units; a client keeps this height rather than the ground's."
+          "note": "Where the unit stands, in world units."
         },
         {
           "name": "y",
@@ -587,7 +585,7 @@
         {
           "name": "syncId",
           "type": "i32",
-          "note": "The unit's movement count. A client drops the message where it is behind the last the unit took by less than 1073741824."
+          "note": "The unit's movement count."
         }
       ]
     },
@@ -602,7 +600,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the unit stands, in world units; a client keeps this height rather than the ground's."
+          "note": "Where the unit stands, in world units."
         },
         {
           "name": "y",
@@ -632,7 +630,7 @@
         {
           "name": "syncId",
           "type": "i32",
-          "note": "The unit's movement count. A client drops the message where it is behind the last the unit took by less than 1073741824."
+          "note": "The unit's movement count."
         }
       ]
     },
@@ -684,6 +682,51 @@
     },
     {
       "from": "1.0.0.127",
+      "until": "1.0.0.132",
+      "channel": "events",
+      "command": 51,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "Where the unit stands, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "Its height, in world units."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "Where it stands, in world units."
+        },
+        {
+          "name": "facingX",
+          "type": "f32",
+          "note": "The way it faces."
+        },
+        {
+          "name": "facingY",
+          "type": "f32",
+          "note": "The way it faces."
+        },
+        {
+          "name": "facingZ",
+          "type": "f32",
+          "note": "The way it faces."
+        },
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.132",
       "until": "1.0.0.144",
       "channel": "events",
       "command": 51,
@@ -776,7 +819,52 @@
     },
     {
       "from": "1.0.0.151",
-      "until": "3.6.0.388",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 48,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "Where the unit stands, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "Its height, in world units."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "Where it stands, in world units."
+        },
+        {
+          "name": "facingX",
+          "type": "f32",
+          "note": "The way it faces."
+        },
+        {
+          "name": "facingY",
+          "type": "f32",
+          "note": "The way it faces."
+        },
+        {
+          "name": "facingZ",
+          "type": "f32",
+          "note": "The way it faces."
+        },
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.04.0.78",
       "channel": "events",
       "command": 48,
       "direction": "serverToClient",
@@ -819,6 +907,51 @@
         }
       ],
       "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, PathWithSpeed and Path share one count per unit, starting at -1."
+    },
+    {
+      "from": "3.04.0.78",
+      "until": "3.6.0.388",
+      "channel": "events",
+      "command": 48,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "Where the unit stands, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "Its height, in world units."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "Where it stands, in world units."
+        },
+        {
+          "name": "facingX",
+          "type": "f32",
+          "note": "The way it faces."
+        },
+        {
+          "name": "facingY",
+          "type": "f32",
+          "note": "The way it faces."
+        },
+        {
+          "name": "facingZ",
+          "type": "f32",
+          "note": "The way it faces."
+        },
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The unit's movement count."
+        }
+      ]
     },
     {
       "from": "3.6.0.388",

@@ -1346,7 +1346,7 @@
     },
     {
       "from": "1.0.0.140",
-      "until": "1.0.0.144",
+      "until": "1.0.0.141",
       "channel": "events",
       "command": 68,
       "direction": "serverToClient",
@@ -1401,36 +1401,17 @@
       ]
     },
     {
-      "from": "1.0.0.144",
-      "until": "1.0.0.150",
+      "from": "1.0.0.141",
+      "until": "1.0.0.144",
       "channel": "events",
-      "command": 63,
+      "command": 68,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [
         {
-          "name": "part",
-          "type": "u8",
-          "note": "Which part of the screen.",
-          "values": {
-            "0": {
-              "name": "hud",
-              "note": "The main controls along the bottom."
-            },
-            "1": {
-              "name": "shop",
-              "note": "A shop element blinks once, where the shop window is open."
-            },
-            "2": {
-              "name": "minimap",
-              "note": "The minimap."
-            }
-          }
-        },
-        {
           "name": "element",
           "type": "u8",
-          "note": "What to light up on the main controls. A client ignores any value above 8.",
+          "note": "What to light up on the main controls.",
           "values": {
             "0": {
               "name": "spell",
@@ -1471,12 +1452,86 @@
         {
           "name": "number",
           "type": "u8",
-          "note": "Which slot, for a spell or a summoner spell; it has no effect otherwise. A client accepts any value, and a slot beyond those named has no defined effect."
+          "note": "Which slot, for a spell or a summoner spell; it has no effect otherwise."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.144",
+      "until": "1.0.0.150",
+      "channel": "events",
+      "command": 63,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "part",
+          "type": "u8",
+          "note": "Which part of the screen.",
+          "values": {
+            "0": {
+              "name": "hud",
+              "note": "The main controls along the bottom."
+            },
+            "1": {
+              "name": "shop",
+              "note": "A shop element blinks once, where the shop window is open."
+            },
+            "2": {
+              "name": "minimap",
+              "note": "The minimap."
+            }
+          }
+        },
+        {
+          "name": "element",
+          "type": "u8",
+          "note": "What to light up on the main controls.",
+          "values": {
+            "0": {
+              "name": "spell",
+              "note": "A spell's button; number names its slot, 0 to 3."
+            },
+            "1": {
+              "name": "spellUpgrade",
+              "note": "Nothing is shown."
+            },
+            "2": {
+              "name": "summonerSpell",
+              "note": "A summoner spell's button; number names its slot, 0 or 1."
+            },
+            "3": {
+              "name": "recall"
+            },
+            "4": {
+              "name": "shop",
+              "note": "Nothing is shown."
+            },
+            "5": {
+              "name": "gold"
+            },
+            "6": {
+              "name": "experience",
+              "note": "Sized to the progress through the level."
+            },
+            "7": {
+              "name": "health",
+              "note": "Sized to the health left."
+            },
+            "8": {
+              "name": "mana",
+              "note": "Nothing is shown."
+            }
+          }
+        },
+        {
+          "name": "number",
+          "type": "u8",
+          "note": "Which slot, for a spell or a summoner spell; it has no effect otherwise."
         },
         {
           "name": "second",
-          "type": "u8",
-          "note": "For the shop's element 3, which item within the category."
+          "type": "u8"
         }
       ]
     },
@@ -1571,7 +1626,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "0": {
               "name": "hud",
@@ -1583,14 +1638,14 @@
             },
             "2": {
               "name": "minimap",
-              "note": "The minimap; a client acts on element 0 only, its camera button, and only once it knows its own champion."
+              "note": "The minimap."
             }
           }
         },
         {
           "name": "element",
           "type": "u8",
-          "note": "What to light up on the main controls. A client ignores any value above 8.",
+          "note": "What to light up on the main controls.",
           "values": {
             "0": {
               "name": "spell",
@@ -1631,7 +1686,7 @@
         {
           "name": "number",
           "type": "u8",
-          "note": "Which slot, for a spell or a summoner spell; it has no effect otherwise. A client accepts any value, and a slot beyond those named has no defined effect."
+          "note": "Which slot, for a spell or a summoner spell; it has no effect otherwise."
         },
         {
           "name": "second",
@@ -1650,7 +1705,7 @@
         {
           "name": "part",
           "type": "u8",
-          "note": "Which part of the screen. A client ignores any other value.",
+          "note": "Which part of the screen.",
           "values": {
             "0": {
               "name": "hud",
@@ -1658,14 +1713,14 @@
             },
             "2": {
               "name": "minimap",
-              "note": "The minimap; a client acts on element 0 only, its camera button, and only once it knows its own champion."
+              "note": "The minimap."
             }
           }
         },
         {
           "name": "element",
           "type": "u8",
-          "note": "What to light up on the main controls. A client ignores any value above 8.",
+          "note": "What to light up on the main controls.",
           "values": {
             "0": {
               "name": "spell",
@@ -1706,11 +1761,12 @@
         {
           "name": "number",
           "type": "u8",
-          "note": "Which slot, for a spell or a summoner spell; it has no effect otherwise. A client accepts any value, and a slot beyond those named has no defined effect."
+          "note": "Which slot, for a spell or a summoner spell; it has no effect otherwise."
         },
         {
           "name": "unused",
-          "type": "u8"
+          "type": "u8",
+          "note": "Unused; a server writes zero."
         }
       ]
     },
@@ -1885,14 +1941,14 @@
             },
             "3": {
               "name": "minimap",
-              "note": "The minimap; a client acts on element 0 only, its camera button, and only once it knows its own champion."
+              "note": "The minimap."
             }
           }
         },
         {
           "name": "element",
           "type": "u8",
-          "note": "What to light up on the main controls. A client ignores any value above 8.",
+          "note": "What to light up on the main controls.",
           "values": {
             "0": {
               "name": "spell",
@@ -1933,7 +1989,7 @@
         {
           "name": "number",
           "type": "u8",
-          "note": "Which slot, for a spell or a summoner spell; it has no effect otherwise. A client accepts any value, and a slot beyond those named has no defined effect."
+          "note": "Which slot, for a spell or a summoner spell; it has no effect otherwise."
         },
         {
           "name": "unused",

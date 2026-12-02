@@ -595,7 +595,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
@@ -711,7 +711,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
@@ -827,7 +827,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
@@ -840,8 +840,7 @@
                 },
                 {
                   "name": "unusedHigh",
-                  "width": 9,
-                  "note": "Unused."
+                  "width": 9
                 }
               ]
             },
@@ -2123,22 +2122,22 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
                   "width": 15,
-                  "note": "Unused; a client reads nothing here."
+                  "note": "Unused."
                 },
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds."
                 },
                 {
                   "name": "unusedHigh",
                   "width": 9,
-                  "note": "Unused; a client reads nothing here."
+                  "note": "Unused."
                 }
               ]
             },
@@ -2491,7 +2490,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
@@ -2500,7 +2499,7 @@
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds."
                 },
                 {
                   "name": "unusedHigh",
@@ -2667,7 +2666,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+                  "note": "Set where a token sits beside the unit."
                 },
                 {
                   "name": "unused",
@@ -2676,7 +2675,7 @@
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds."
                 },
                 {
                   "name": "unusedHigh",

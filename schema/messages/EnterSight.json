@@ -366,7 +366,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -385,7 +385,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -592,7 +592,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -611,7 +611,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -803,7 +803,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind other than a turret, which a client reads past the end of the message without it. For a turret or any other unit a client reads nothing of it.",
+          "note": "Everything else a client needs to draw the unit.",
           "fields": [
             {
               "name": "movementState",
@@ -817,7 +817,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -836,7 +836,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -902,7 +902,7 @@
           }
         }
       ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a unit only once this has named it; whether it draws turrets regardless is not recorded. The header names the unit. It carries no other messages."
+      "note": "What a server sends to bring a unit into what a client can see. The header names the unit. It carries no other messages."
     },
     {
       "from": "1.0.0.81",
@@ -915,7 +915,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind other than a turret, which a client reads past the end of the message without it. For a turret or any other unit a client reads nothing of it.",
+          "note": "Everything else a client needs to draw the unit.",
           "fields": [
             {
               "name": "movementState",
@@ -929,7 +929,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -948,7 +948,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -1014,7 +1014,7 @@
           }
         }
       ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a unit only once this has named it; whether it draws turrets regardless is not recorded. The header names the unit. It carries no other messages."
+      "note": "What a server sends to bring a unit into what a client can see. The header names the unit. It carries no other messages."
     },
     {
       "from": "1.0.0.82",
@@ -1027,7 +1027,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind other than a turret, which a client reads past the end of the message without it. For a turret or any other unit a client reads nothing of it.",
+          "note": "Everything else a client needs to draw the unit.",
           "fields": [
             {
               "name": "movementState",
@@ -1041,7 +1041,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -1060,7 +1060,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -1126,7 +1126,7 @@
           }
         }
       ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a unit only once this has named it; whether it draws turrets regardless is not recorded. The header names the unit. It carries no other messages."
+      "note": "What a server sends to bring a unit into what a client can see. The header names the unit. It carries no other messages."
     },
     {
       "from": "1.0.0.83",
@@ -1139,7 +1139,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind other than a turret, which a client reads past the end of the message without it. For a turret or any other unit a client reads nothing of it.",
+          "note": "Everything else a client needs to draw the unit.",
           "fields": [
             {
               "name": "movementState",
@@ -1153,7 +1153,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -1172,7 +1172,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -1238,7 +1238,7 @@
           }
         }
       ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a unit only once this has named it; whether it draws turrets regardless is not recorded. The header names the unit. It carries no other messages."
+      "note": "What a server sends to bring a unit into what a client can see. The header names the unit. It carries no other messages."
     },
     {
       "from": "1.0.0.86",
@@ -1364,7 +1364,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind other than a turret, which a client reads past the end of the message without it. For a turret or any other unit a client reads nothing of it.",
+          "note": "Everything else a client needs to draw the unit.",
           "fields": [
             {
               "name": "movementState",
@@ -1378,7 +1378,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -1397,7 +1397,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -1618,7 +1618,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -1637,7 +1637,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -1745,7 +1745,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -1764,7 +1764,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -1872,7 +1872,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -1891,7 +1891,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -2100,7 +2100,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items follow. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop or a building it reads nothing at all."
+          "note": "How many items follow."
         },
         {
           "name": "items",
@@ -2148,7 +2148,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -2163,7 +2162,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -2182,7 +2181,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -2262,7 +2261,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items follow. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop or a building it reads nothing at all."
+          "note": "How many items follow."
         },
         {
           "name": "items",
@@ -2310,7 +2309,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -2325,7 +2323,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -2344,7 +2342,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -2424,7 +2422,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items follow. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop or a building it reads nothing at all."
+          "note": "How many items follow."
         },
         {
           "name": "items",
@@ -2472,7 +2470,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -2487,7 +2484,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -2506,7 +2503,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -2586,7 +2583,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items follow. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop or a building it reads nothing at all."
+          "note": "How many items follow."
         },
         {
           "name": "items",
@@ -2634,7 +2631,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -2649,7 +2645,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -2668,7 +2664,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -2748,7 +2744,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items follow. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop or a building it reads nothing at all."
+          "note": "How many items follow."
         },
         {
           "name": "items",
@@ -2796,7 +2792,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -2811,7 +2806,7 @@
                 {
                   "name": "movementKind",
                   "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
+                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
                   "values": {
                     "0": {
                       "name": "nothing"
@@ -2830,7 +2825,7 @@
                 {
                   "name": "syncId",
                   "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
+                  "note": "The number of this statement about the unit."
                 },
                 {
                   "name": "movement",
@@ -3119,7 +3114,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -3439,7 +3433,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -3600,7 +3593,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -3761,7 +3753,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -3885,7 +3876,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -3950,7 +3941,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -4100,7 +4090,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -4165,7 +4155,6 @@
             {
               "name": "shield",
               "type": "f32",
-              "note": "How much turns aside either.",
               "present": {
                 "when": "hasShields"
               }
@@ -4552,7 +4541,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items the unit holds. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop, a building or a missile it reads nothing after the carried messages."
+          "note": "How many items the unit holds."
         },
         {
           "name": "items",
@@ -4568,7 +4557,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind, which a client reads past the end of the message without it, and ends the message after the items for any other unit.",
+          "note": "Everything else a client needs to draw the unit.",
           "fields": [
             {
               "name": "hasShields",
@@ -4770,7 +4759,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items the unit holds. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop, a building or a missile it reads nothing after the carried messages."
+          "note": "How many items the unit holds."
         },
         {
           "name": "items",
@@ -4786,7 +4775,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind, which a client reads past the end of the message without it, and ends the message after the items for any other unit.",
+          "note": "Everything else a client needs to draw the unit.",
           "fields": [
             {
               "name": "hasShields",
@@ -4978,7 +4967,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items the unit holds. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop, a building or a missile it reads nothing after the carried messages."
+          "note": "How many items the unit holds."
         },
         {
           "name": "items",
@@ -4994,7 +4983,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind, which a client reads past the end of the message without it, and ends the message after the items for any other unit.",
+          "note": "Everything else a client needs to draw the unit.",
           "fields": [
             {
               "name": "hasShields",
@@ -6519,7 +6508,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A client reads it, whatever the message's length, for a champion or a minion; for any other unit the message ends before it.",
+              "note": "Where the unit is and what it is doing on the ground.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -7305,7 +7294,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -7342,7 +7331,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "Everything else a client needs to draw the unit. A server sends this message without it too, ending after the items.",
+          "note": "Everything else a client needs to draw the unit.",
           "fields": [
             {
               "name": "hasShields",
@@ -7428,7 +7417,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A server also sends this message ending before it.",
+              "note": "Where the unit is and what it is doing on the ground.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -7539,7 +7528,7 @@
             {
               "name": "unused",
               "width": 3,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -7576,7 +7565,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "Everything else a client needs to draw the unit. A server sends this message without it too, ending after the items.",
+          "note": "Everything else a client needs to draw the unit.",
           "fields": [
             {
               "name": "hasShields",
@@ -7691,7 +7680,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A server also sends this message ending before it.",
+              "note": "Where the unit is and what it is doing on the ground.",
               "fields": [
                 {
                   "name": "movementKind",

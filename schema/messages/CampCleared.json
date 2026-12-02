@@ -183,7 +183,7 @@
         {
           "name": "camp",
           "type": "u8",
-          "note": "Which camp. A client ignores the message for a camp it does not know."
+          "note": "Which camp."
         },
         {
           "name": "active",
@@ -202,7 +202,7 @@
         {
           "name": "camp",
           "type": "u8",
-          "note": "Which camp. A client ignores the message for a camp it does not know."
+          "note": "Which camp."
         },
         {
           "name": "active",
@@ -221,7 +221,7 @@
         {
           "name": "camp",
           "type": "u32",
-          "note": "Which camp. A client ignores the message for a camp it does not know."
+          "note": "Which camp."
         },
         {
           "name": "active",
@@ -240,7 +240,7 @@
         {
           "name": "camp",
           "type": "u32",
-          "note": "Which camp. A client ignores the message for a camp it does not know."
+          "note": "Which camp."
         },
         {
           "name": "active",
@@ -264,7 +264,7 @@
         {
           "name": "camp",
           "type": "u32",
-          "note": "Which camp. A client ignores the message for a camp it does not know."
+          "note": "Which camp."
         },
         {
           "name": "active",
@@ -356,7 +356,8 @@
       "fields": [
         {
           "name": "unit",
-          "type": "u32"
+          "type": "u32",
+          "note": "A unit whose side picks the marker: side 100 for one of side 100, side 200 otherwise."
         },
         {
           "name": "camp",
@@ -380,7 +381,8 @@
       "fields": [
         {
           "name": "unit",
-          "type": "u32"
+          "type": "u32",
+          "note": "A unit whose side picks the marker: side 100 for one of side 100, side 200 otherwise."
         },
         {
           "name": "camp",
@@ -414,8 +416,7 @@
           "bits": [
             {
               "name": "active",
-              "width": 1,
-              "note": "Set to have the client play the line for a camp revealed or a buff taken, to the client's own side."
+              "width": 1
             },
             {
               "name": "sideOrder",
@@ -425,7 +426,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -441,7 +442,8 @@
       "fields": [
         {
           "name": "killer",
-          "type": "u32"
+          "type": "u32",
+          "note": "Unused."
         },
         {
           "name": "camp",
@@ -466,7 +468,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -482,7 +484,8 @@
       "fields": [
         {
           "name": "killer",
-          "type": "u32"
+          "type": "u32",
+          "note": "Unused."
         },
         {
           "name": "camp",
@@ -507,7 +510,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -591,7 +594,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -627,7 +630,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -663,7 +666,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -718,7 +721,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The champion credited with emptying the camp, or zero for none. Where the camp has no buff side and no line of its own, a client has that champion speak a line for it, whatever speak says."
+          "note": "The champion credited with emptying the camp, or zero for none."
         },
         {
           "name": "camp",
@@ -742,8 +745,7 @@
             }
           ]
         }
-      ],
-      "note": "A client marks the camp empty, even one that had just filled."
+      ]
     },
     {
       "from": "3.01.0.1",
@@ -756,7 +758,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The champion credited with emptying the camp, or zero for none. Where the camp has no buff side and no line of its own, a client has that champion speak a line for it, whatever speak says."
+          "note": "The champion credited with emptying the camp, or zero for none."
         },
         {
           "name": "camp",
@@ -780,8 +782,7 @@
             }
           ]
         }
-      ],
-      "note": "A client marks the camp empty, even one that had just filled."
+      ]
     },
     {
       "from": "3.03.0.198",
@@ -832,7 +833,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The champion credited with emptying the camp, or zero for none. Where the camp has no buff side and no line of its own, a client has that champion speak a line for it, whatever speak says."
+          "note": "The champion credited with emptying the camp, or zero for none."
         },
         {
           "name": "camp",
@@ -856,8 +857,7 @@
             }
           ]
         }
-      ],
-      "note": "A client marks the camp empty, even one that had just filled."
+      ]
     },
     {
       "from": "3.6.0.388",
@@ -908,7 +908,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The champion credited with emptying the camp, or zero for none. Where the camp has no buff side and no line of its own, a client has that champion speak a line for it, whatever speak says."
+          "note": "The champion credited with emptying the camp, or zero for none."
         },
         {
           "name": "camp",
@@ -932,8 +932,7 @@
             }
           ]
         }
-      ],
-      "note": "A client marks the camp empty, even one that had just filled."
+      ]
     },
     {
       "from": "3.10.0.237",
@@ -984,12 +983,12 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The champion credited with emptying the camp, or zero for none. Where the camp has no buff side and no line of its own, a client has that champion speak a line for it, whatever speak says."
+          "note": "The champion credited with emptying the camp, or zero for none."
         },
         {
           "name": "camp",
           "type": "u32",
-          "note": "Which camp. A client ignores the whole message for a camp it does not know, and starts no timer for any camp."
+          "note": "Which camp."
         },
         {
           "name": "does",
@@ -1004,12 +1003,11 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
-      ],
-      "note": "A client marks the camp empty, even one that had just filled."
+      ]
     },
     {
       "from": "3.12.0.251",
@@ -1022,12 +1020,12 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The champion credited with emptying the camp, or zero for none. Where the camp has no buff side and no line of its own, a client has that champion speak a line for it, whatever speak says."
+          "note": "The champion credited with emptying the camp, or zero for none."
         },
         {
           "name": "camp",
           "type": "u32",
-          "note": "Which camp. A client ignores the whole message for a camp it does not know, and starts no timer for any camp."
+          "note": "Which camp."
         },
         {
           "name": "does",
@@ -1042,17 +1040,16 @@
             {
               "name": "firstSide",
               "width": 1,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             },
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
-      ],
-      "note": "A client marks the camp empty, even one that had just filled."
+      ]
     },
     {
       "from": "3.13.0.399",
@@ -1127,7 +1124,8 @@
             },
             {
               "name": "unused",
-              "width": 7
+              "width": 7,
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -1188,7 +1186,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The champion credited with emptying the camp, or zero for none. Where the camp has no buff side and no line of its own, a client has that champion speak a line for it, whatever speak says."
+          "note": "The champion credited with emptying the camp, or zero for none."
         },
         {
           "name": "camp",
@@ -1217,8 +1215,7 @@
             }
           ]
         }
-      ],
-      "note": "A client marks the camp empty, even one that had just filled."
+      ]
     },
     {
       "from": "4.9.0.239",
@@ -1231,7 +1228,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The champion credited with emptying the camp, or zero for none. Where the camp has no buff side and no line of its own, a client has that champion speak a line for it, whatever speak says."
+          "note": "The champion credited with emptying the camp, or zero for none."
         },
         {
           "name": "camp",
@@ -1270,8 +1267,7 @@
           "type": "f32",
           "note": "The game time, in seconds, when the camp fills again."
         }
-      ],
-      "note": "A client marks the camp empty, even one that had just filled."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -1284,7 +1280,7 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The champion credited with emptying the camp, or zero for none. Where the camp has no buff side and no line of its own, a client has that champion speak a line for it, whatever speak says."
+          "note": "The champion credited with emptying the camp, or zero for none."
         },
         {
           "name": "camp",
@@ -1323,8 +1319,7 @@
           "type": "f32",
           "note": "The game time, in seconds, when the camp fills again."
         }
-      ],
-      "note": "A client marks the camp empty, even one that had just filled."
+      ]
     },
     {
       "from": "4.17.0.233",
@@ -1416,12 +1411,11 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
-      ],
-      "note": "A client marks the camp empty, even one that had just filled."
+      ]
     },
     {
       "from": "4.20.0.315",

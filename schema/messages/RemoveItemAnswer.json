@@ -142,7 +142,7 @@
     },
     {
       "from": "1.0.0.110",
-      "until": "1.0.0.126",
+      "until": "1.0.0.111",
       "channel": "events",
       "command": 11,
       "direction": "serverToClient",
@@ -152,6 +152,26 @@
           "name": "slot",
           "type": "u8",
           "note": "Which slot, 0 to 37. A client drops the message from 38 up."
+        },
+        {
+          "name": "left",
+          "type": "u8",
+          "note": "How many are left in the slot; zero empties it, item and charges cleared."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.111",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 11,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "left",
@@ -203,7 +223,7 @@
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.140",
+      "until": "1.0.0.133",
       "channel": "events",
       "command": 11,
       "direction": "serverToClient",
@@ -213,6 +233,26 @@
           "name": "slot",
           "type": "u8",
           "note": "Which slot, 0 to 37. For a higher one a client does nothing at all; for 0 to 37 it updates the slot and tells its screens the inventory changed, whatever left is."
+        },
+        {
+          "name": "left",
+          "type": "u8",
+          "note": "How many are left in the slot; zero empties it, item and charges cleared."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.140",
+      "channel": "events",
+      "command": 11,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot, 0 to 37."
         },
         {
           "name": "left",
@@ -341,7 +381,7 @@
             {
               "name": "slot",
               "width": 7,
-              "note": "Which slot. A client changes nothing from 38 up."
+              "note": "Which slot."
             },
             {
               "name": "notify",
@@ -481,7 +521,7 @@
         {
           "name": "left",
           "type": "u8",
-          "note": "How many are left in the slot; zero empties it, item and charges cleared. Either way a client cancels any spell or action its player had picked."
+          "note": "How many are left in the slot; zero empties it, item and charges cleared."
         }
       ]
     },
@@ -547,7 +587,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }

@@ -96,7 +96,7 @@
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "command": 58,
       "direction": "serverToClient",
@@ -126,6 +126,37 @@
       "note": "It carries no other messages: the body is the unit's health alone, always present."
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "events",
+      "command": 58,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32",
+              "note": "What the unit's health tops out at."
+            },
+            {
+              "name": "health",
+              "type": "f32",
+              "note": "What its health stands at."
+            }
+          ]
+        }
+      ],
+      "note": "It carries no other messages: the body is the unit's health alone, always present."
+    },
+    {
       "from": "1.0.0.82",
       "until": "1.0.0.86",
       "channel": "events",
@@ -139,7 +170,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it only for a unit with a mind; for any other unit it reads nothing of the body.",
+          "note": "The unit's health.",
           "fields": [
             {
               "name": "maxHealth",
@@ -149,7 +180,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -211,7 +242,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -242,7 +273,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -273,7 +304,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -335,7 +366,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -366,7 +397,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -397,7 +428,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -428,7 +459,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -459,7 +490,7 @@
             {
               "name": "health",
               "type": "f32",
-              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+              "note": "What its health stands at."
             }
           ]
         }
@@ -668,7 +699,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -726,7 +757,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -1538,7 +1569,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -1596,7 +1627,7 @@
             {
               "name": "unused",
               "width": 3,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },

@@ -20,12 +20,11 @@
             {
               "name": "unused",
               "width": 1,
-              "note": "Applies only where side is the client's own: set shows caller voting yes, clear voting no, opening the menu or not."
+              "note": "Unused; a server writes zero."
             },
             {
               "name": "cast",
-              "width": 1,
-              "note": "Set where the vote opens."
+              "width": 1
             },
             {
               "name": "unusedHigh",
@@ -81,7 +80,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -201,7 +200,7 @@
             {
               "name": "openTheMenu",
               "width": 1,
-              "note": "Set where the vote opens: a client of side opens the vote's panel from seats and closesIn, which have no other effect; every client with a player of its own announces that a vote began, with caller, inFavour, against and side."
+              "note": "Set where the vote opens."
             },
             {
               "name": "unused",
@@ -1436,8 +1435,7 @@
           "type": "f32",
           "note": "How long the vote stays open, in seconds."
         }
-      ],
-      "note": "A client ignores it unless its menu and its own champion both exist."
+      ]
     },
     {
       "from": "1.0.0.132",

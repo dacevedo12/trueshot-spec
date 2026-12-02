@@ -19,8 +19,7 @@
         },
         {
           "name": "voter",
-          "type": "u32",
-          "note": "Zero."
+          "type": "u32"
         },
         {
           "name": "unset",
@@ -221,8 +220,7 @@
           },
           "note": "The rest of BalanceVote's layout. Unused; its bytes carry no meaning."
         }
-      ],
-      "note": "A client sends it only where the version answer's features have bit 0 set, outside the tutorial."
+      ]
     },
     {
       "from": "4.20.0.315",

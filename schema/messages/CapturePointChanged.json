@@ -204,7 +204,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -236,15 +236,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -361,15 +360,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -423,15 +421,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -485,15 +482,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -547,15 +543,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -609,15 +604,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -734,15 +728,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -796,15 +789,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -1201,7 +1193,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -1251,15 +1243,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -1281,7 +1272,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -1334,15 +1325,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -1364,7 +1354,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -1417,15 +1407,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -1531,7 +1520,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -1584,15 +1573,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -1614,7 +1602,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
@@ -1670,15 +1658,14 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }

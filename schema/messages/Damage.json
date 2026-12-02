@@ -115,8 +115,7 @@
             },
             {
               "name": "sound",
-              "width": 1,
-              "note": "Unused."
+              "width": 1
             }
           ]
         },
@@ -1059,7 +1058,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -1214,7 +1213,7 @@
             {
               "name": "unused",
               "width": 1,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -1246,7 +1245,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -1307,7 +1306,7 @@
             {
               "name": "unused",
               "width": 1,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -1339,7 +1338,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -1400,7 +1399,7 @@
             {
               "name": "unused1",
               "width": 1,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             },
             {
               "name": "kind",
@@ -1425,7 +1424,7 @@
             {
               "name": "unused",
               "width": 2,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -1742,7 +1741,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it. A client shows nothing, notices included, unless it holds both target and source; the figure drifts from source toward target, and a champion source has the amount added to its damage dealt."
+          "note": "The unit dealing it."
         },
         {
           "name": "amount",
@@ -1945,7 +1944,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it. A client shows nothing, notices included, unless it holds both target and source; the figure drifts from source toward target, and a champion source has the amount added to its damage dealt."
+          "note": "The unit dealing it."
         },
         {
           "name": "amount",
@@ -2147,7 +2146,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit dealing it. A client shows nothing, notices included, unless it holds both target and source; the figure drifts from source toward target, and a champion source has the amount added to its damage dealt."
+          "note": "The unit dealing it."
         },
         {
           "name": "amount",
@@ -2604,7 +2603,7 @@
         {
           "name": "unused",
           "type": "u8",
-          "note": "Unused."
+          "note": "Unused; a server writes zero."
         },
         {
           "name": "kind",

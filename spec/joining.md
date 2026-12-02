@@ -663,8 +663,8 @@ agree.
 > Straight after `VersionSync`, a client sends `JoinSide` on the roster
 > channel.
 
-A server answers with one `Roster`, then a `SeatName` and a `SeatChampion` for
-each seat a player holds.
+A server answers `JoinSide` with one `Roster`, then a `SeatName` and a
+`SeatChampion` for each seat a player holds.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -1821,8 +1821,8 @@ every client has sent `ClientReady`.
 > Just before `CharacterSelected`, a client sends a `LoadingProgress` at 100
 > with its loaded bit set.
 
-A server answers with `SpawnStart`, states everything on the field as play
-opens, and closes the run with `SpawnEnd`. A run carries:
+A server answers `CharacterSelected` with `SpawnStart`, states everything on
+the field as play opens, and closes the run with `SpawnEnd`. A run carries:
 
 - for each seat, `CreateChampion` followed by `Loadout`;
 - for each turret, a `CreateTurret` and a `Replication` batch of its values;

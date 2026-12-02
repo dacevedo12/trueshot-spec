@@ -102,7 +102,7 @@
         {
           "name": "inSlot",
           "type": "u8",
-          "note": "How many of the item the slot holds now; a client applies zero as well. The slot's charges come from the item's own data."
+          "note": "How many of the item the slot holds now. The slot's charges come from the item's own data."
         }
       ],
       "note": "There is no charges field."
@@ -175,7 +175,7 @@
         {
           "name": "item",
           "type": "u32",
-          "note": "Which item, by the number the client knows it as. For an item it does not know, a client empties the slot and still takes inSlot."
+          "note": "Which item, by the number the client knows it as."
         },
         {
           "name": "inSlot",
@@ -227,12 +227,12 @@
         {
           "name": "item",
           "type": "u32",
-          "note": "Which item, by the number the client knows it as. For an item it does not know, a client empties the slot and still takes inSlot."
+          "note": "Which item, by the number the client knows it as."
         },
         {
           "name": "inSlot",
           "type": "u8",
-          "note": "How many of the item the slot holds now; a client applies zero as well."
+          "note": "How many of the item the slot holds now."
         }
       ],
       "note": "There is no charges field."
@@ -253,12 +253,12 @@
         {
           "name": "item",
           "type": "u32",
-          "note": "Which item, by the number the client knows it as. For an item it does not know, a client empties the slot and still takes inSlot."
+          "note": "Which item, by the number the client knows it as."
         },
         {
           "name": "inSlot",
           "type": "u8",
-          "note": "How many of the item the slot holds now; a client applies zero as well."
+          "note": "How many of the item the slot holds now."
         }
       ],
       "note": "There is no charges field."
@@ -305,7 +305,7 @@
         {
           "name": "item",
           "type": "u32",
-          "note": "Which item, by the number the client knows it as. For an item it does not know, a client empties the slot and still takes inSlot."
+          "note": "Which item, by the number the client knows it as."
         },
         {
           "name": "inSlot",
@@ -498,7 +498,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to, 0 to 37. A client rejects the message from 38 up."
+          "note": "The slot it went to, 0 to 37."
         },
         {
           "name": "item",
@@ -513,7 +513,7 @@
         {
           "name": "activate",
           "type": "u8",
-          "note": "What this carries is not recorded. Where it is not zero, a client refreshes the slot and, where the slot holds an item, sends RemoveItem for it with sell clear; a server sends zero."
+          "note": "What this carries is not recorded."
         }
       ]
     },
@@ -528,7 +528,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to, 0 to 37. A client rejects the message from 38 up."
+          "note": "The slot it went to, 0 to 37."
         },
         {
           "name": "item",
@@ -543,7 +543,7 @@
         {
           "name": "activate",
           "type": "u8",
-          "note": "What this carries is not recorded. Where it is not zero, a client refreshes the slot and, where the slot holds an item, sends RemoveItem for it with sell clear; a server sends zero."
+          "note": "What this carries is not recorded."
         }
       ]
     },
@@ -558,7 +558,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to, 0 to 37. A client rejects the message from 38 up."
+          "note": "The slot it went to, 0 to 37."
         },
         {
           "name": "item",
@@ -573,7 +573,7 @@
         {
           "name": "activate",
           "type": "u8",
-          "note": "What this carries is not recorded. Where it is not zero, a client refreshes the slot and, where the slot holds an item, sends RemoveItem for it with sell clear; a server sends zero."
+          "note": "What this carries is not recorded."
         }
       ]
     },
@@ -588,7 +588,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to, 0 to 37. A client rejects the message from 38 up."
+          "note": "The slot it went to, 0 to 37."
         },
         {
           "name": "item",
@@ -603,7 +603,7 @@
         {
           "name": "activate",
           "type": "u8",
-          "note": "What this carries is not recorded. Where it is not zero, a client refreshes the slot and, where the slot holds an item, sends RemoveItem for it with sell clear; a server sends zero."
+          "note": "What this carries is not recorded."
         }
       ]
     },
@@ -667,7 +667,7 @@
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
+      "until": "1.0.0.133",
       "channel": "events",
       "command": 115,
       "direction": "serverToClient",
@@ -677,6 +677,36 @@
           "name": "slot",
           "type": "u8",
           "note": "The slot it went to. A client rejects the message from 38 up."
+        },
+        {
+          "name": "item",
+          "type": "u32",
+          "note": "Which item, by the number the client knows it as."
+        },
+        {
+          "name": "inSlot",
+          "type": "u8",
+          "note": "How many of the item the slot holds; zero leaves the slot as it was. The slot's charges come from the item's own data."
+        },
+        {
+          "name": "activate",
+          "type": "u8",
+          "note": "Nonzero readies the item's own spell, in the slot four past the item's, and has the client answer with RemoveItem for it."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.135",
+      "channel": "events",
+      "command": 115,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "The slot it went to."
         },
         {
           "name": "item",
@@ -711,7 +741,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to. A client rejects the message from 38 up."
+          "note": "The slot it went to."
         },
         {
           "name": "inSlot",
@@ -736,7 +766,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -758,7 +788,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to. A client rejects the message from 38 up."
+          "note": "The slot it went to."
         },
         {
           "name": "inSlot",
@@ -778,7 +808,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -842,7 +872,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to. A client rejects the message from 38 up."
+          "note": "The slot it went to."
         },
         {
           "name": "inSlot",
@@ -862,7 +892,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -884,7 +914,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to. A client rejects the message from 38 up."
+          "note": "The slot it went to."
         },
         {
           "name": "inSlot",
@@ -904,7 +934,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -926,7 +956,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to. A client rejects the message from 38 up."
+          "note": "The slot it went to."
         },
         {
           "name": "inSlot",
@@ -941,7 +971,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             },
             {
               "name": "announce",
@@ -951,7 +981,7 @@
             {
               "name": "unused7",
               "width": 1,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -1020,7 +1050,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to. A client rejects the message from 38 up."
+          "note": "The slot it went to."
         },
         {
           "name": "inSlot",
@@ -1067,7 +1097,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to. A client rejects the message from 38 up."
+          "note": "The slot it went to."
         },
         {
           "name": "inSlot",
@@ -1161,7 +1191,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to. A client rejects the message from 38 up."
+          "note": "The slot it went to."
         },
         {
           "name": "inSlot",
@@ -1260,7 +1290,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "The slot it went to. A client rejects the message from 38 up."
+          "note": "The slot it went to."
         },
         {
           "name": "inSlot",
@@ -1401,7 +1431,7 @@
           ]
         }
       ],
-      "note": "It answers no request: a client puts what follows in the slot named whether or not anything asked for it, and where inSlot is 0 leaves the slot as it was. A server sends it to units nobody is buying for."
+      "note": "It answers no request."
     },
     {
       "from": "4.4.0.1858",
@@ -1497,7 +1527,7 @@
             {
               "name": "announce",
               "width": 1,
-              "note": "Set to announce the purchase: a client shows it where the unit is on its side (or it plays a replay), the item's own data allows it, the player's setting asks for it, and the same item was not bought in the last 5 seconds, a repeat within them restarting the wait."
+              "note": "Set to announce the purchase."
             },
             {
               "name": "unused7",
@@ -1550,7 +1580,7 @@
             {
               "name": "announce",
               "width": 1,
-              "note": "Set to announce the purchase: a client shows it where the unit is on its side (or it plays a replay), the item's own data allows it, the player's setting asks for it, and the same item was not bought in the last 5 seconds, a repeat within them restarting the wait."
+              "note": "Set to announce the purchase."
             },
             {
               "name": "unused7",
@@ -1656,7 +1686,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }

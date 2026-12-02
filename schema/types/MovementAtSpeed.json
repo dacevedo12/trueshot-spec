@@ -131,7 +131,7 @@
             {
               "name": "pointCount",
               "width": 16,
-              "note": "How many points the path holds."
+              "note": "How many points the path holds; a server writes at least one."
             }
           ]
         },
@@ -154,7 +154,7 @@
               "name": "points",
               "type": "array",
               "count": "header.pointCount",
-              "note": "Every point of the path, each stated in world units. A client reads them even for a unit it does not hold, and takes each point's height from the ground.",
+              "note": "Every point of the path, each stated in world units.",
               "items": {
                 "name": "point",
                 "type": "record",
@@ -314,8 +314,7 @@
             },
             {
               "name": "pointCount",
-              "width": 15,
-              "note": "How many points the path holds."
+              "width": 15
             },
             {
               "name": "unusedHigh",
@@ -466,12 +465,12 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "unused",
               "width": 15,
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             },
             {
               "name": "pointCount",
@@ -545,12 +544,12 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "unused",
               "width": 15,
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             },
             {
               "name": "pointCount",
@@ -624,12 +623,12 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "unused",
               "width": 15,
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             },
             {
               "name": "pointCount",
@@ -898,12 +897,12 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "pointCount",
               "width": 7,
-              "note": "How many points the path holds."
+              "note": "How many points the path holds; a sending end writes at least one."
             }
           ]
         },
@@ -1155,12 +1154,12 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "pointCount",
               "width": 7,
-              "note": "How many points the path holds."
+              "note": "How many points the path holds; a sending end writes at least one."
             }
           ]
         },
@@ -1413,12 +1412,12 @@
             {
               "name": "hasTeleportToken",
               "width": 1,
-              "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
+              "note": "Set where a token sits beside the unit."
             },
             {
               "name": "pointCount",
               "width": 7,
-              "note": "How many points the path holds."
+              "note": "How many points the path holds; a sending end writes at least one."
             }
           ]
         },

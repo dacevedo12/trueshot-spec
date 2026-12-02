@@ -31,7 +31,7 @@
         {
           "name": "attacker",
           "type": "u32",
-          "note": "The unit that destroyed it. Only an inhibitor reads it; a client reads nothing here for any other building."
+          "note": "The unit that destroyed it."
         }
       ]
     },
@@ -459,7 +459,7 @@
         {
           "name": "lastChampion",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         }
       ]
     },
@@ -479,7 +479,7 @@
         {
           "name": "lastChampion",
           "type": "u32",
-          "note": "Unused; a client reads nothing here."
+          "note": "Unused."
         }
       ]
     },

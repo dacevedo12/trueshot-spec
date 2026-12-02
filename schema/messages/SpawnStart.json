@@ -35,7 +35,7 @@
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.97",
+      "until": "1.0.0.104",
       "channel": "events",
       "command": 5,
       "direction": "serverToClient",
@@ -49,20 +49,6 @@
       ]
     },
     {
-      "from": "1.0.0.97",
-      "until": "1.0.0.104",
-      "channel": "events",
-      "command": 5,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "u8"
-        }
-      ]
-    },
-    {
       "from": "1.0.0.104",
       "until": "1.0.0.110",
       "channel": "events",
@@ -72,7 +58,8 @@
       "fields": [
         {
           "name": "botsOnOneSide",
-          "type": "u8"
+          "type": "u8",
+          "note": "How many bots play on side 100."
         },
         {
           "name": "botsOnTheOther",
@@ -290,7 +277,8 @@
       "fields": [
         {
           "name": "firstCount",
-          "type": "u8"
+          "type": "u8",
+          "note": "Added to the count Roster gives as taken on side 100, it chooses the layout of the side's starting places."
         },
         {
           "name": "secondCount",

@@ -128,7 +128,7 @@
             {
               "name": "unused",
               "width": 23,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -145,7 +145,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -1773,7 +1773,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -1866,7 +1866,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -1959,7 +1959,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -2056,7 +2056,8 @@
             },
             {
               "name": "unused",
-              "width": 6
+              "width": 6,
+              "note": "Unused; a server writes zero."
             }
           ]
         }
@@ -2139,13 +2140,12 @@
             },
             {
               "name": "nameIsAsset",
-              "width": 1,
-              "note": "Set where it is driven by the client's own decisions."
+              "width": 1
             },
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -2248,7 +2248,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -2356,7 +2356,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -2573,7 +2573,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -2681,7 +2681,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -2918,14 +2918,14 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
         {
           "name": "targetableToTeam",
           "type": "u32",
-          "note": "Read, then overwritten; a client keeps nothing of it."
+          "note": "Read, then overwritten."
         },
         {
           "name": "visibilitySize",
@@ -3036,14 +3036,14 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
         {
           "name": "targetableToTeam",
           "type": "u32",
-          "note": "Read, then overwritten; a client keeps nothing of it."
+          "note": "Read, then overwritten."
         },
         {
           "name": "visibilitySize",
@@ -3246,7 +3246,7 @@
             {
               "name": "unused",
               "width": 23,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -3367,7 +3367,7 @@
             {
               "name": "unused",
               "width": 23,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -3397,7 +3397,8 @@
             },
             {
               "name": "unused",
-              "width": 4
+              "width": 4,
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -3482,7 +3483,7 @@
             {
               "name": "unused",
               "width": 23,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -3512,7 +3513,8 @@
             },
             {
               "name": "unused",
-              "width": 4
+              "width": 4,
+              "note": "Unused; a server writes zero."
             }
           ]
         },
@@ -3836,8 +3838,7 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "A client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "visibilitySize",
@@ -3943,8 +3944,7 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "A client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "visibilitySize",
@@ -4158,8 +4158,7 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "A client reads nothing here."
+          "type": "u32"
         },
         {
           "name": "visibilitySize",
@@ -4395,7 +4394,7 @@
           "note": "The name the client loads its art under, padded with zero bytes."
         }
       ],
-      "note": "A client deletes any object holding the new unit's id first, and does nothing more where it cannot make the unit. clone, where nonzero, is copied, state and inventory. The header names the unit that put it there."
+      "note": "clone, where nonzero, is copied, state and inventory. The header names the unit that put it there."
     },
     {
       "from": "3.10.0.237",
@@ -4965,7 +4964,7 @@
           "note": "The level it starts at."
         }
       ],
-      "note": "A client deletes any object holding the new unit's id first, and does nothing more where it cannot make the unit. owner is only who gets the gold the unit earns; clone, where nonzero, is copied, state and inventory. The header names the unit that put it there."
+      "note": "owner is only who gets the gold the unit earns; clone, where nonzero, is copied, state and inventory. The header names the unit that put it there."
     },
     {
       "from": "4.1.0.171",
@@ -5082,7 +5081,7 @@
           "note": "The level it starts at."
         }
       ],
-      "note": "A client deletes any object holding the new unit's id first, and does nothing more where it cannot make the unit. owner is only who gets the gold the unit earns; clone, where nonzero, is copied, state and inventory. The header names the unit that put it there."
+      "note": "owner is only who gets the gold the unit earns; clone, where nonzero, is copied, state and inventory. The header names the unit that put it there."
     },
     {
       "from": "4.4.0.1858",
@@ -5290,8 +5289,7 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "A client does not read it."
+          "type": "u32"
         },
         {
           "name": "visibilitySize",
@@ -5407,8 +5405,7 @@
         },
         {
           "name": "targetableToTeam",
-          "type": "u32",
-          "note": "A client does not read it."
+          "type": "u32"
         },
         {
           "name": "visibilitySize",
@@ -5641,14 +5638,14 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ]
         },
         {
           "name": "unused",
           "type": "u32",
-          "note": "Unused."
+          "note": "Unused; a server writes zero."
         },
         {
           "name": "visibilitySize",
@@ -5680,7 +5677,7 @@
           "note": "The unit that alone can see it, or zero."
         }
       ],
-      "note": "A client deletes any object holding the new unit's id first, and does nothing more where it cannot make the unit. owner is only who gets the gold the unit earns; clone, where nonzero, is copied, state and inventory; onlyVisibleTo, zero or unknown, restricts nothing. The header names the unit that put it there."
+      "note": "owner is only who gets the gold the unit earns; clone, where nonzero, is copied, state and inventory; onlyVisibleTo, zero or unknown, restricts nothing. The header names the unit that put it there."
     },
     {
       "from": "4.20.0.315",

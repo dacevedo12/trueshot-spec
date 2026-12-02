@@ -71,7 +71,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What a flag means depends on action."
@@ -151,7 +151,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What a flag means depends on action."
@@ -231,7 +231,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What a flag means depends on action."
@@ -362,7 +362,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -440,7 +440,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -518,7 +518,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -603,7 +603,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -774,7 +774,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -1296,7 +1296,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -1382,7 +1382,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -1555,7 +1555,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -1728,7 +1728,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -2110,7 +2110,8 @@
             },
             {
               "name": "unused",
-              "width": 6
+              "width": 6,
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What a flag means depends on action."
@@ -2261,7 +2262,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -2290,7 +2291,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What a flag means depends on action."
@@ -2358,7 +2359,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -2392,7 +2393,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What a flag means depends on action."
@@ -2460,7 +2461,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -2494,7 +2495,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What a flag means depends on action."
@@ -2663,7 +2664,7 @@
         {
           "name": "action",
           "type": "u8",
-          "note": "What to do. A client ignores any other value.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "activate",
@@ -2702,7 +2703,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused."
+              "note": "Unused; a server writes zero."
             }
           ],
           "note": "What a flag means depends on action."

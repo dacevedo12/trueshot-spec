@@ -172,7 +172,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "1.0.0.74",
@@ -257,7 +257,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "1.0.0.86",
@@ -342,7 +342,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "1.0.0.110",
@@ -427,7 +427,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "1.0.0.138",
@@ -463,7 +463,8 @@
         },
         {
           "name": "unusedToo",
-          "type": "u32"
+          "type": "u32",
+          "note": "Where a level script makes a unit speak, a client writes the third value that script gave; otherwise zero."
         },
         {
           "name": "text",
@@ -473,7 +474,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "1.0.0.140",
@@ -567,7 +568,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "1.0.0.144",
@@ -613,7 +614,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "1.0.0.150",
@@ -708,7 +709,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "3.12.0.251",
@@ -755,7 +756,7 @@
           "note": "What the unit says, ended by a zero byte; the two take at most 1024 bytes."
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "3.13.0.399",
@@ -850,7 +851,7 @@
           "size": "terminated"
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "3.15.0.244",
@@ -897,7 +898,7 @@
           "size": "length"
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking."
+      "note": "The header names the unit speaking."
     },
     {
       "from": "4.4.0.1858",

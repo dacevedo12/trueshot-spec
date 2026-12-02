@@ -229,7 +229,7 @@
         {
           "name": "hitCount",
           "type": "u8",
-          "note": "How many units the casting names as hit, at most 32. A client sets no bound of its own."
+          "note": "How many units the casting names as hit, at most 32."
         },
         {
           "name": "hits",
@@ -279,8 +279,7 @@
             },
             {
               "name": "unused",
-              "width": 6,
-              "note": "A client reads nothing here; a server writes zero."
+              "width": 6
             }
           ]
         },
@@ -537,7 +536,7 @@
         {
           "name": "hitCount",
           "type": "u8",
-          "note": "How many units the casting names as hit, at most 32. A client sets no bound of its own."
+          "note": "How many units the casting names as hit, at most 32."
         },
         {
           "name": "hits",
@@ -587,8 +586,7 @@
             },
             {
               "name": "unused",
-              "width": 6,
-              "note": "A client reads nothing here; a server writes zero."
+              "width": 6
             }
           ]
         },
@@ -1417,7 +1415,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -1580,7 +1578,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -1714,8 +1712,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "Unused."
+              "width": 3
             }
           ]
         },
@@ -1927,7 +1924,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -2273,7 +2270,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -2621,7 +2618,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -2795,7 +2792,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -3172,7 +3169,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -3308,7 +3305,7 @@
             {
               "name": "clicked",
               "width": 1,
-              "note": "Set where a click on the spell's own button started the casting. A client does nothing with it."
+              "note": "Set where a click on the spell's own button started the casting."
             },
             {
               "name": "unused",
@@ -3555,7 +3552,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -3695,7 +3692,7 @@
             {
               "name": "clicked",
               "width": 1,
-              "note": "Set where a click on the spell's own button started the casting. A client does nothing with it."
+              "note": "Set where a click on the spell's own button started the casting."
             },
             {
               "name": "unused",
@@ -3942,7 +3939,7 @@
         {
           "name": "size",
           "type": "u16",
-          "note": "How many bytes the casting takes, this field included. Where it differs from the bytes the casting takes, a client gives the cast no spell."
+          "note": "How many bytes the casting takes, this field included."
         },
         {
           "name": "spell",
@@ -4083,7 +4080,7 @@
             {
               "name": "clicked",
               "width": 1,
-              "note": "Set where a click on the spell's own button started the casting. A client does nothing with it."
+              "note": "Set where a click on the spell's own button started the casting."
             },
             {
               "name": "unused",
