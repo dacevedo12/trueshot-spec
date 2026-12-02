@@ -6,6 +6,37 @@
   "revisions": [
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 122,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this statement of movement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units follow."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "note": "What each unit is told to do.",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "MovementAtSpeed"
+          }
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "1.0.0.58",
       "channel": "events",
       "command": 122,
@@ -84,7 +115,7 @@
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
         },
         {
           "name": "movements",
@@ -115,7 +146,7 @@
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
         },
         {
           "name": "movements",
@@ -178,7 +209,7 @@
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
         },
         {
           "name": "movements",
@@ -209,7 +240,7 @@
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
         },
         {
           "name": "movements",
@@ -240,7 +271,7 @@
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
         },
         {
           "name": "movements",
@@ -271,7 +302,7 @@
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
         },
         {
           "name": "movements",
@@ -683,7 +714,7 @@
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 carries none."
         },
         {
           "name": "movements",
@@ -714,7 +745,7 @@
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 carries none."
         },
         {
           "name": "movements",

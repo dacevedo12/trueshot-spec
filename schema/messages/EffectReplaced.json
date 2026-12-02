@@ -40,7 +40,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots."
+          "note": "Which of the unit's effect slots. A client fails where it is above 31."
         },
         {
           "name": "lasts",
@@ -49,7 +49,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there."
+          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
         }
       ]
     },
@@ -64,7 +64,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots."
+          "note": "Which of the unit's effect slots. A client fails where it is above 31."
         },
         {
           "name": "runningFor",
@@ -78,7 +78,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit that put it there."
+          "note": "The unit that put it there. Where the client holds no such unit, it leaves the effect with no caster."
         }
       ]
     },
@@ -163,7 +163,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it runs in total, in seconds."
+          "note": "How long it runs in total, in seconds. A client applies a value below zero as given; a server sends zero or more."
         },
         {
           "name": "caster",
@@ -193,7 +193,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it runs in total, in seconds."
+          "note": "How long it runs in total, in seconds. A client applies a value below zero as given; a server sends zero or more."
         },
         {
           "name": "caster",
@@ -223,7 +223,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it runs in total, in seconds."
+          "note": "How long it runs in total, in seconds. A client applies a value below zero as given; a server sends zero or more."
         },
         {
           "name": "caster",
@@ -526,7 +526,8 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ]
+      ],
+      "note": "It names no effect."
     },
     {
       "from": "3.03.0.198",
@@ -586,7 +587,8 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ]
+      ],
+      "note": "It names no effect."
     },
     {
       "from": "3.6.0.388",
@@ -646,7 +648,8 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ]
+      ],
+      "note": "It names no effect."
     },
     {
       "from": "3.10.0.237",
@@ -707,7 +710,8 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ]
+      ],
+      "note": "It names no effect."
     },
     {
       "from": "3.13.0.399",
@@ -827,7 +831,8 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ]
+      ],
+      "note": "It names no effect and puts nothing new in the slot."
     },
     {
       "from": "4.11.0.386",
@@ -856,7 +861,8 @@
           "type": "u32",
           "note": "The unit that put it there."
         }
-      ]
+      ],
+      "note": "It names no effect and puts nothing new in the slot."
     },
     {
       "from": "4.17.0.233",

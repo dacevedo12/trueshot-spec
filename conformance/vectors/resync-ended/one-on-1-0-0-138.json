@@ -1,0 +1,12 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ResyncEnded",
+  "version": "1.0.0.138",
+  "note": "Laid out as a 1.0.0.138 client takes it: the bytes of the 1.0.0.142 vector one-on-1-0-0-142, which reads the same.",
+  "bytes": "4b00000000",
+  "fields": {
+    "command": 75,
+    "netId": 0
+  }
+}

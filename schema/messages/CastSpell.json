@@ -1334,7 +1334,8 @@
         },
         {
           "name": "endX",
-          "type": "f32"
+          "type": "f32",
+          "note": "The second point of what aims the spell."
         },
         {
           "name": "endY",
@@ -1726,7 +1727,7 @@
     },
     {
       "from": "1.0.0.140",
-      "until": "1.0.0.144",
+      "until": "1.0.0.141",
       "channel": "requests",
       "command": 164,
       "direction": "clientToServer",
@@ -1746,6 +1747,68 @@
               "name": "slot",
               "width": 7,
               "note": "Which slot is being cast from. Whichever slot is being aimed, 0 to 51, the champion's fourth spell included."
+            }
+          ]
+        },
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "A point on the ground the cast is described by, along one axis, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "The height of the place aimed at."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "The same point, along the other axis, in world units."
+        },
+        {
+          "name": "endX",
+          "type": "f32",
+          "note": "The second point of what aims the spell: the same as x and z for a point or a unit; for a line dragged out, its far end, cut to the spell's length; for a cone, its far point."
+        },
+        {
+          "name": "endY",
+          "type": "f32",
+          "note": "The height of where the cast ends."
+        },
+        {
+          "name": "endZ",
+          "type": "f32",
+          "note": "The second point, along the other axis, in world units."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit aimed at; for a spell that takes no aim, the caster itself, with its own position in both points. Zero only where no unit is aimed at."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.141",
+      "until": "1.0.0.144",
+      "channel": "requests",
+      "command": 164,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where the slot is a summoner spell's."
+            },
+            {
+              "name": "slot",
+              "width": 7,
+              "note": "Which slot is being cast from."
             }
           ]
         },
@@ -2723,8 +2786,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 6,
-              "note": "Which slots a player's controls send is undetermined."
+              "width": 6
             },
             {
               "name": "summonerSpell",
@@ -2780,8 +2842,7 @@
           "bits": [
             {
               "name": "slot",
-              "width": 6,
-              "note": "Which slots a player's controls send is undetermined."
+              "width": 6
             },
             {
               "name": "summonerSpell",
@@ -2904,14 +2965,15 @@
             },
             {
               "name": "unused",
-              "width": 6
+              "width": 6,
+              "note": "Unused."
             }
           ]
         },
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot is being cast from. It names slots for a unit's own spells and for items alike."
+          "note": "Which slot is being cast from."
         },
         {
           "name": "x",

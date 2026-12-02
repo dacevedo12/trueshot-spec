@@ -6,6 +6,49 @@
   "revisions": [
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 125,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "locks",
+          "type": "u32",
+          "note": "Each lock set flips.",
+          "values": {
+            "1": {
+              "name": "cameraLock",
+              "note": "Locking the camera."
+            },
+            "2": {
+              "name": "movement"
+            },
+            "4": {
+              "name": "spells"
+            },
+            "8": {
+              "name": "summonerSpells"
+            },
+            "16": {
+              "name": "shop"
+            },
+            "32": {
+              "name": "chat"
+            },
+            "64": {
+              "name": "minimapMovement",
+              "note": "Moving by the minimap."
+            },
+            "128": {
+              "name": "cameraMovement"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "0.9.25.36",
       "channel": "events",
       "command": 125,
@@ -1838,7 +1881,8 @@
             "128": {
               "name": "cameraMovement"
             }
-          }
+          },
+          "note": "Each lock set flips."
         }
       ]
     },
@@ -1880,7 +1924,8 @@
             "128": {
               "name": "cameraMovement"
             }
-          }
+          },
+          "note": "Each lock set flips."
         }
       ]
     },
@@ -1966,7 +2011,8 @@
             "128": {
               "name": "cameraMovement"
             }
-          }
+          },
+          "note": "Each lock set flips."
         }
       ]
     },
@@ -2008,7 +2054,8 @@
             "128": {
               "name": "cameraMovement"
             }
-          }
+          },
+          "note": "Each lock set flips."
         }
       ]
     },

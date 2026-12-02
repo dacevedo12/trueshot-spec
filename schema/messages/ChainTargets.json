@@ -47,12 +47,12 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32. 0 or less leaves the targets the client holds as they are."
+          "note": "How many of the slots are used, 0 to 32; 0 or less leaves the targets the client holds as they are. A client sets no bound, and more than 32 has no defined effect."
         },
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -115,7 +115,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -204,8 +204,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32",
-          "note": "A count above 32 has no defined effect."
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -220,7 +219,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -234,8 +234,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32",
-          "note": "A count above 32 has no defined effect."
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -250,7 +249,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -296,13 +296,12 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32",
-          "note": "A count above 32 has no defined effect."
+          "type": "i32"
         },
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -312,7 +311,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -326,13 +326,12 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32",
-          "note": "A count above 32 has no defined effect."
+          "type": "i32"
         },
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -342,7 +341,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -389,12 +389,12 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds; a negative value sets none and clears none. Any other count sets that many targets and leaves the rest as they were."
+          "note": "How many of the slots are used, 0 to 32."
         },
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -403,7 +403,7 @@
           "items": {
             "name": "target",
             "type": "u32",
-            "note": "A unit, in the order struck."
+            "note": "A unit, in the order struck. A client keeps a unit it does not know as no unit."
           },
           "note": "Always 32 slots; those past count have no effect."
         }
@@ -457,7 +457,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -467,7 +467,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -487,7 +488,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -497,7 +498,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -517,7 +519,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -527,7 +529,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -547,7 +550,7 @@
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -557,7 +560,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -604,12 +608,12 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds."
+          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
         },
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -619,7 +623,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -634,12 +639,12 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds."
+          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
         },
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -649,7 +654,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -664,12 +670,12 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds."
+          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
         },
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -679,7 +685,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -694,12 +701,12 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds."
+          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
         },
         {
           "name": "caster",
           "type": "u32",
-          "note": "The unit casting the missile."
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
         },
         {
           "name": "targets",
@@ -709,7 +716,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -770,7 +778,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -831,7 +840,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -860,7 +870,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -1015,7 +1026,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1045,7 +1057,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1107,7 +1120,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -1231,10 +1245,10 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
-      ],
-      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
+      ]
     },
     {
       "from": "3.13.0.399",
@@ -1296,8 +1310,7 @@
           },
           "note": "Always 32 slots; those past count keep what they held."
         }
-      ],
-      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -1357,7 +1370,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -1387,7 +1401,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },

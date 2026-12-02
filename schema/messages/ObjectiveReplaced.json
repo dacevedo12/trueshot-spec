@@ -6,6 +6,23 @@
   "revisions": [
     {
       "from": "0.9.22.16",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 153,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated",
+          "note": "The objective, ended by a zero byte."
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "0.9.25.36",
       "channel": "events",
       "command": 153,
@@ -54,7 +71,8 @@
           "encoding": "utf8",
           "size": "terminated"
         }
-      ]
+      ],
+      "note": "A client ignores it where it has no objective panel."
     },
     {
       "from": "1.0.0.74",
@@ -88,7 +106,8 @@
           "encoding": "utf8",
           "size": "terminated"
         }
-      ]
+      ],
+      "note": "A client ignores it where it has no objective panel."
     },
     {
       "from": "1.0.0.82",
@@ -104,7 +123,8 @@
           "encoding": "utf8",
           "size": "terminated"
         }
-      ]
+      ],
+      "note": "A client ignores it where it has no objective panel."
     },
     {
       "from": "1.0.0.86",
@@ -264,7 +284,8 @@
           "encoding": "utf8",
           "size": 128
         }
-      ]
+      ],
+      "note": "A client ignores it where it has no objective panel."
     },
     {
       "from": "1.0.0.126",

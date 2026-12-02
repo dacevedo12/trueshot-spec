@@ -6,6 +6,15 @@
   "revisions": [
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "requests",
+      "command": 115,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "0.9.25.24",
       "until": "0.9.25.36",
       "channel": "requests",
       "command": 115,
@@ -301,7 +310,6 @@
       "command": 140,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "The header names no object: it carries zero.",
       "fields": []
     },
     {
@@ -311,7 +319,6 @@
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "The header names no object: it carries zero.",
       "fields": []
     },
     {
@@ -331,7 +338,6 @@
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "The header names no object: it carries zero.",
       "fields": []
     },
     {

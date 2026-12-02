@@ -25,10 +25,10 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
-          "note": "Whether to reset. The whole byte is read, and a name follows any value other than 1, so a server sends only 0 or 1."
+          "note": "Whether to reset."
         },
         {
           "name": "voice",

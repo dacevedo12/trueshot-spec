@@ -109,7 +109,8 @@
           "encoding": "utf8",
           "size": 128
         }
-      ]
+      ],
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "0.9.25.21",
@@ -151,7 +152,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces."
         },
         {
           "name": "skin",
@@ -171,7 +172,8 @@
           "encoding": "utf8",
           "size": 128
         }
-      ]
+      ],
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "0.9.25.24",
@@ -254,7 +256,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -274,12 +276,12 @@
         {
           "name": "bot",
           "type": "u8",
-          "note": "Nonzero where a bot plays the seat and nobody holds it."
+          "note": "Nonzero where a bot plays the seat and nobody holds it. A client only keeps it; the shown name is name as sent."
         },
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces."
         },
         {
           "name": "skin",
@@ -300,7 +302,8 @@
           "size": 128,
           "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
         }
-      ]
+      ],
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.25",
@@ -448,7 +451,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -467,12 +470,13 @@
         },
         {
           "name": "bot",
-          "type": "u8"
+          "type": "u8",
+          "note": "Nonzero where a bot plays the seat and nobody holds it."
         },
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces."
         },
         {
           "name": "skin",
@@ -493,7 +497,8 @@
           "size": 128,
           "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
         }
-      ]
+      ],
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.74",
@@ -576,7 +581,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -622,7 +627,8 @@
           "size": 128,
           "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
         }
-      ]
+      ],
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.86",
@@ -705,7 +711,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -730,7 +736,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces."
         },
         {
           "name": "skin",
@@ -752,7 +758,7 @@
           "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.96",
@@ -835,7 +841,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -860,7 +866,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -882,7 +888,7 @@
           "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.105",
@@ -900,7 +906,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -930,7 +936,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -952,7 +958,7 @@
           "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.110",
@@ -1040,7 +1046,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -1070,7 +1076,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -1092,7 +1098,7 @@
           "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.117",
@@ -1110,7 +1116,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -1140,7 +1146,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -1162,7 +1168,7 @@
           "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.119",
@@ -1180,7 +1186,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -1210,7 +1216,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -1232,7 +1238,7 @@
           "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.124",
@@ -1250,7 +1256,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -1280,7 +1286,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -1302,7 +1308,7 @@
           "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.126",
@@ -1390,7 +1396,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -1419,7 +1425,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -1440,7 +1446,7 @@
           "size": 128
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.128",
@@ -1458,7 +1464,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -1487,7 +1493,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -1508,7 +1514,7 @@
           "size": 40
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.132",
@@ -1596,7 +1602,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -1626,7 +1632,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -1648,7 +1654,7 @@
           "note": "The name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.138",
@@ -1666,7 +1672,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -1696,7 +1702,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -1718,7 +1724,7 @@
           "note": "The name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.140",
@@ -1806,7 +1812,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -1836,7 +1842,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -1858,7 +1864,7 @@
           "note": "The name the client loads its art and sound under, written and padded as above."
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.143",
@@ -1876,7 +1882,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -1906,7 +1912,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -1950,12 +1956,12 @@
             {
               "name": "unused",
               "width": 29,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.144",
@@ -1973,7 +1979,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -2003,7 +2009,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -2047,12 +2053,12 @@
             {
               "name": "unused",
               "width": 29,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.147",
@@ -2070,7 +2076,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -2100,7 +2106,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -2144,12 +2150,12 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.150",
@@ -2264,7 +2270,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -2294,7 +2300,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -2333,7 +2339,7 @@
             {
               "name": "down",
               "width": 3,
-              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left."
+              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left. A client takes 3 to 7 as 0."
             },
             {
               "name": "unused",
@@ -2343,7 +2349,7 @@
           ]
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "3.01.0.1",
@@ -2361,7 +2367,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -2391,7 +2397,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -2430,7 +2436,7 @@
             {
               "name": "down",
               "width": 3,
-              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left."
+              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left. A client takes 3 to 7 as 0."
             },
             {
               "name": "unused",
@@ -2440,7 +2446,7 @@
           ]
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "3.03.0.198",
@@ -2555,7 +2561,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -2585,7 +2591,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -2624,530 +2630,20 @@
             {
               "name": "down",
               "width": 3,
-              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left."
+              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left. A client takes 3 to 7 as 0."
             },
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection. It arrives on its own and also inside EnterSight."
     },
     {
       "from": "3.10.0.237",
-      "until": "3.11.0.306",
-      "channel": "events",
-      "command": 75,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "champion",
-          "type": "u32",
-          "note": "The name the champion answers to, so later messages can name it."
-        },
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "Which network node the object belongs to, in a field of its own."
-        },
-        {
-          "name": "skillLevel",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "side",
-          "type": "u8",
-          "note": "Nonzero for side 100, zero for side 200."
-        },
-        {
-          "name": "bot",
-          "type": "u8",
-          "note": "Nonzero where a bot plays the seat; its shown name is then the client's own bot name for asset, and name has no effect."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "spawnIndex",
-          "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which look it wears."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 128,
-          "note": "What the seat holding it is called. Written out in full and padded with zero bytes to the width above."
-        },
-        {
-          "name": "asset",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
-        },
-        {
-          "name": "stayDown",
-          "type": "f32",
-          "note": "How long it stays down, in seconds, where it is already down."
-        },
-        {
-          "name": "downFor",
-          "type": "f32",
-          "note": "How long it has already been down, in seconds."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "down",
-              "width": 3,
-              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left. A client takes 3 to 7 as 0."
-            },
-            {
-              "name": "swap",
-              "width": 1,
-              "note": "Set where the champion replaces another. Of no effect otherwise."
-            },
-            {
-              "name": "unused",
-              "width": 4,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection. It arrives on its own and also inside EnterSight."
-    },
-    {
-      "from": "3.11.0.306",
-      "until": "3.13.0.399",
-      "channel": "events",
-      "command": 75,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "champion",
-          "type": "u32",
-          "note": "The name the champion answers to, so later messages can name it."
-        },
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "Which network node the object belongs to, in a field of its own."
-        },
-        {
-          "name": "skillLevel",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "side",
-          "type": "u8",
-          "note": "Nonzero for side 100, zero for side 200."
-        },
-        {
-          "name": "bot",
-          "type": "u8",
-          "note": "Nonzero where a bot plays the seat; its shown name is then the client's own bot name for asset, and name has no effect."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "spawnIndex",
-          "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which look it wears."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 128,
-          "note": "What the seat holding it is called. Written out in full and padded with zero bytes to the width above."
-        },
-        {
-          "name": "asset",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
-        },
-        {
-          "name": "stayDown",
-          "type": "f32",
-          "note": "How long it stays down, in seconds, where it is already down."
-        },
-        {
-          "name": "downFor",
-          "type": "f32",
-          "note": "How long it has already been down, in seconds."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "down",
-              "width": 3,
-              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left."
-            },
-            {
-              "name": "swap",
-              "width": 1,
-              "note": "Set where the champion replaces another. Of no effect otherwise."
-            },
-            {
-              "name": "unused",
-              "width": 4,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
-    },
-    {
-      "from": "3.13.0.399",
-      "until": "3.14.0.700",
-      "channel": "events",
-      "command": 75,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "champion",
-          "type": "u32",
-          "note": "The name the champion answers to, so later messages can name it."
-        },
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "Which network node the object belongs to, in a field of its own."
-        },
-        {
-          "name": "skillLevel",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "side",
-          "type": "u8",
-          "note": "Nonzero for side 100, zero for side 200."
-        },
-        {
-          "name": "bot",
-          "type": "u8",
-          "note": "Nonzero where a bot plays the seat; its shown name is then the client's own bot name for asset, and name has no effect."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "spawnIndex",
-          "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which look it wears."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 128,
-          "note": "What the seat holding it is called. Written out in full and padded with zero bytes to the width above."
-        },
-        {
-          "name": "asset",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
-        },
-        {
-          "name": "stayDown",
-          "type": "f32",
-          "note": "How long it stays down, in seconds, where it is already down."
-        },
-        {
-          "name": "downFor",
-          "type": "f32",
-          "note": "How long it has already been down, in seconds."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "down",
-              "width": 3,
-              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left. A client takes 3 to 7 as 0."
-            },
-            {
-              "name": "swap",
-              "width": 1,
-              "note": "Set where the champion replaces another. Of no effect otherwise."
-            },
-            {
-              "name": "unused",
-              "width": 4,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection. It arrives on its own and also inside EnterSight."
-    },
-    {
-      "from": "3.14.0.700",
-      "until": "4.4.0.1858",
-      "channel": "events",
-      "command": 75,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "champion",
-          "type": "u32",
-          "note": "The name the champion answers to, so later messages can name it."
-        },
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "Which network node the object belongs to, in a field of its own."
-        },
-        {
-          "name": "skillLevel",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "side",
-          "type": "u8",
-          "note": "Nonzero for side 100, zero for side 200."
-        },
-        {
-          "name": "bot",
-          "type": "u8",
-          "note": "Nonzero where a bot plays the seat; its shown name is then the client's own bot name for asset, and name has no effect."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "spawnIndex",
-          "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which look it wears."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 128,
-          "note": "What the seat holding it is called. Written out in full and padded with zero bytes to the width above."
-        },
-        {
-          "name": "asset",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
-        },
-        {
-          "name": "stayDown",
-          "type": "f32",
-          "note": "How long it stays down, in seconds, where it is already down."
-        },
-        {
-          "name": "downFor",
-          "type": "f32",
-          "note": "How long it has already been down, in seconds."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "down",
-              "width": 3,
-              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left."
-            },
-            {
-              "name": "swap",
-              "width": 1,
-              "note": "Set where the champion replaces another. Of no effect otherwise."
-            },
-            {
-              "name": "unused",
-              "width": 4,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
-    },
-    {
-      "from": "4.4.0.1858",
-      "until": "4.5.0.260",
-      "channel": "events",
-      "command": 75,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "champion",
-          "type": "u32",
-          "note": "The name the champion answers to, so later messages can name it."
-        },
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "Which network node the object belongs to, in a field of its own."
-        },
-        {
-          "name": "skillLevel",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "side",
-          "type": "u8",
-          "note": "Nonzero for side 100, zero for side 200."
-        },
-        {
-          "name": "bot",
-          "type": "u8",
-          "note": "Nonzero where a bot plays the seat; its shown name is then the client's own bot name for asset, and name has no effect."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "spawnIndex",
-          "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which look it wears."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 128,
-          "note": "What the seat holding it is called. Written out in full and padded with zero bytes to the width above."
-        },
-        {
-          "name": "asset",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
-        },
-        {
-          "name": "stayDown",
-          "type": "f32",
-          "note": "How long it stays down, in seconds, where it is already down."
-        },
-        {
-          "name": "downFor",
-          "type": "f32",
-          "note": "How long it has already been down, in seconds."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "down",
-              "width": 3,
-              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left. A client takes 3 to 7 as 0."
-            },
-            {
-              "name": "swap",
-              "width": 1,
-              "note": "Set where the champion replaces another. Of no effect otherwise."
-            },
-            {
-              "name": "unused",
-              "width": 4,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection. It arrives on its own and also inside EnterSight."
-    },
-    {
-      "from": "4.5.0.260",
       "until": "4.11.0.386",
       "channel": "events",
       "command": 75,
@@ -3162,7 +2658,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -3192,7 +2688,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",
@@ -3231,7 +2727,7 @@
             {
               "name": "down",
               "width": 3,
-              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left."
+              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left. A client takes 3 to 7 as 0."
             },
             {
               "name": "swap",
@@ -3246,112 +2742,10 @@
           ]
         }
       ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection. It arrives on its own and also inside EnterSight."
     },
     {
       "from": "4.11.0.386",
-      "until": "4.17.0.233",
-      "channel": "events",
-      "command": 76,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "champion",
-          "type": "u32",
-          "note": "The name the champion answers to, so later messages can name it."
-        },
-        {
-          "name": "clientId",
-          "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "Which network node the object belongs to, in a field of its own."
-        },
-        {
-          "name": "skillLevel",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "side",
-          "type": "u8",
-          "note": "Nonzero for side 100, zero for side 200."
-        },
-        {
-          "name": "bot",
-          "type": "u8",
-          "note": "Nonzero where a bot plays the seat; its shown name is then the client's own bot name for asset, and name has no effect."
-        },
-        {
-          "name": "rank",
-          "type": "u8",
-          "note": "It has no effect."
-        },
-        {
-          "name": "spawnIndex",
-          "type": "u8",
-          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
-        },
-        {
-          "name": "skin",
-          "type": "i32",
-          "note": "Which look it wears."
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 128,
-          "note": "What the seat holding it is called. Written out in full and padded with zero bytes to the width above."
-        },
-        {
-          "name": "asset",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
-        },
-        {
-          "name": "stayDown",
-          "type": "f32",
-          "note": "How long it stays down, in seconds, where it is already down."
-        },
-        {
-          "name": "downFor",
-          "type": "f32",
-          "note": "How long it has already been down, in seconds."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "down",
-              "width": 3,
-              "note": "0 alive; 1 dead but acting on (the state a champion that keeps acting after death is in), where stayDown and downFor have no effect; 2 down, having been down for downFor with stayDown left."
-            },
-            {
-              "name": "swap",
-              "width": 1,
-              "note": "Set where the champion replaces another. Of no effect otherwise."
-            },
-            {
-              "name": "unused",
-              "width": 4,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        }
-      ],
-      "note": "For the client's own seat, name also becomes its own player's name. It arrives on its own and also inside EnterSight."
-    },
-    {
-      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "events",
       "command": 76,
@@ -3468,7 +2862,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does."
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "node",
@@ -3497,7 +2891,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -3561,12 +2955,12 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
       ],
-      "note": "It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "4.20.0.315",

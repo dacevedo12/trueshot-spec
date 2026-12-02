@@ -6,6 +6,69 @@
   "revisions": [
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "roster",
+      "command": 103,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "padding",
+          "type": "bytes",
+          "size": 3,
+          "note": "Unused."
+        },
+        {
+          "name": "sideRoom",
+          "type": "u32",
+          "note": "How many seats side 100 has room for."
+        },
+        {
+          "name": "otherSideRoom",
+          "type": "u32",
+          "note": "How many side 200 has room for."
+        },
+        {
+          "name": "gap",
+          "type": "bytes",
+          "size": 4,
+          "note": "Unused."
+        },
+        {
+          "name": "side",
+          "type": "array",
+          "count": 24,
+          "note": "The players on side 100, twenty four places of a player identifier's width.",
+          "items": {
+            "name": "player",
+            "type": "i64",
+            "note": "One player."
+          }
+        },
+        {
+          "name": "otherSide",
+          "type": "array",
+          "count": 24,
+          "items": {
+            "name": "player",
+            "type": "i64",
+            "note": "One player."
+          }
+        },
+        {
+          "name": "sideTaken",
+          "type": "u32",
+          "note": "How many of side 100's places carry a player."
+        },
+        {
+          "name": "otherSideTaken",
+          "type": "u32",
+          "note": "How many on side 200."
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "1.0.0.61",
       "channel": "roster",
       "command": 103,
@@ -79,7 +142,8 @@
         {
           "name": "padding",
           "type": "bytes",
-          "size": 3
+          "size": 3,
+          "note": "Unused; a client reads nothing here."
         },
         {
           "name": "sideRoom",
@@ -94,7 +158,8 @@
         {
           "name": "gap",
           "type": "bytes",
-          "size": 4
+          "size": 4,
+          "note": "Unused; a client reads nothing here."
         },
         {
           "name": "side",
@@ -205,7 +270,8 @@
         {
           "name": "padding",
           "type": "bytes",
-          "size": 3
+          "size": 3,
+          "note": "Unused; a client reads nothing here."
         },
         {
           "name": "sideRoom",
@@ -220,7 +286,8 @@
         {
           "name": "gap",
           "type": "bytes",
-          "size": 4
+          "size": 4,
+          "note": "Unused; a client reads nothing here."
         },
         {
           "name": "side",
@@ -331,7 +398,8 @@
         {
           "name": "padding",
           "type": "bytes",
-          "size": 3
+          "size": 3,
+          "note": "Unused; a client reads nothing here."
         },
         {
           "name": "sideRoom",
@@ -346,7 +414,8 @@
         {
           "name": "gap",
           "type": "bytes",
-          "size": 4
+          "size": 4,
+          "note": "Unused; a client reads nothing here."
         },
         {
           "name": "side",
@@ -457,7 +526,8 @@
         {
           "name": "padding",
           "type": "bytes",
-          "size": 3
+          "size": 3,
+          "note": "Unused; a client reads nothing here."
         },
         {
           "name": "sideRoom",
@@ -470,7 +540,8 @@
         {
           "name": "gap",
           "type": "bytes",
-          "size": 4
+          "size": 4,
+          "note": "Unused; a client reads nothing here."
         },
         {
           "name": "side",
@@ -577,7 +648,8 @@
         {
           "name": "padding",
           "type": "bytes",
-          "size": 3
+          "size": 3,
+          "note": "Unused."
         },
         {
           "name": "sideRoom",
@@ -590,13 +662,14 @@
         {
           "name": "gap",
           "type": "bytes",
-          "size": 4
+          "size": 4,
+          "note": "Unused."
         },
         {
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
+          "note": "The players on one side, twenty four places.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -644,7 +717,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
+          "note": "The players on one side, twenty four places.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -744,7 +817,6 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -768,8 +840,7 @@
         },
         {
           "name": "otherSideTaken",
-          "type": "u32",
-          "note": "How many on the other."
+          "type": "u32"
         }
       ]
     },
@@ -845,7 +916,6 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -869,8 +939,7 @@
         },
         {
           "name": "otherSideTaken",
-          "type": "u32",
-          "note": "How many on the other."
+          "type": "u32"
         }
       ]
     },
@@ -946,7 +1015,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
+          "note": "The players on one side, twenty four places.",
           "items": {
             "name": "player",
             "type": "i64",

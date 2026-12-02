@@ -6,6 +6,62 @@
   "revisions": [
     {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 91,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "lasts",
+          "type": "f32",
+          "note": "The whole run of the effect, in seconds, counted from its start."
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long it has already run, in seconds."
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many units follow."
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "entriesEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit carrying the effect."
+              },
+              {
+                "name": "caster",
+                "type": "u32",
+                "note": "The unit that put it there."
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which of the unit's effect slots it sits in."
+              },
+              {
+                "name": "stacks",
+                "type": "u8"
+              }
+            ]
+          },
+          "note": "The units, one place each."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 91,
@@ -116,7 +172,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
     },
     {
       "from": "1.0.0.103",
@@ -172,7 +229,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
     },
     {
       "from": "1.0.0.107",
@@ -228,7 +286,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
     },
     {
       "from": "1.0.0.109",
@@ -284,7 +343,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
     },
     {
       "from": "1.0.0.110",
@@ -398,7 +458,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
     },
     {
       "from": "1.0.0.117",
@@ -454,7 +515,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
     },
     {
       "from": "1.0.0.119",
@@ -510,7 +572,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
     },
     {
       "from": "1.0.0.124",
@@ -566,7 +629,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
     },
     {
       "from": "1.0.0.125",
@@ -622,7 +686,8 @@
           },
           "note": "The units, one place each."
         }
-      ]
+      ],
+      "note": "A client takes each entry as it takes an EffectCount for that unit, with the two times above."
     },
     {
       "from": "1.0.0.126",

@@ -15,7 +15,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "The count of circles that follow. A client reads that many whatever the payload holds."
+          "note": "The count of circles that follow."
         },
         {
           "name": "syncId",
@@ -37,18 +37,17 @@
               },
               {
                 "name": "z",
-                "type": "f32",
-                "note": "The circle's centre, along the other ground axis, in world units."
+                "type": "f32"
               },
               {
                 "name": "radius",
                 "type": "f32",
-                "note": "Its radius, in world units. A circle of radius 1000 or more marks nothing."
+                "note": "Its radius, in world units."
               },
               {
                 "name": "flags",
                 "type": "u32",
-                "note": "The flags to add to each cell. Only the low 16 bits take effect."
+                "note": "The flags to add to each cell."
               }
             ]
           },
@@ -67,7 +66,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "The count of circles that follow. A client reads that many whatever the payload holds."
+          "note": "The count of circles that follow."
         },
         {
           "name": "syncId",
@@ -89,18 +88,17 @@
               },
               {
                 "name": "z",
-                "type": "f32",
-                "note": "The circle's centre, along the other ground axis, in world units."
+                "type": "f32"
               },
               {
                 "name": "radius",
                 "type": "f32",
-                "note": "Its radius, in world units. A circle of radius 1000 or more marks nothing."
+                "note": "Its radius, in world units."
               },
               {
                 "name": "flags",
                 "type": "u32",
-                "note": "The flags to add to each cell. Only the low 16 bits take effect."
+                "note": "The flags to add to each cell."
               }
             ]
           },

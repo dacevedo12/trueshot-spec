@@ -74,7 +74,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
       ]
     },
@@ -149,7 +149,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
       ]
     },
@@ -186,7 +186,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
       ]
     },
@@ -261,7 +261,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
       ]
     },
@@ -298,7 +298,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
       ]
     },
@@ -563,9 +563,10 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
-      ]
+      ],
+      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
     },
     {
       "from": "1.0.0.117",
@@ -600,9 +601,10 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
-      ]
+      ],
+      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
     },
     {
       "from": "1.0.0.119",
@@ -637,9 +639,10 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
-      ]
+      ],
+      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
     },
     {
       "from": "1.0.0.124",
@@ -674,9 +677,10 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
-      ]
+      ],
+      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
     },
     {
       "from": "1.0.0.125",
@@ -711,9 +715,10 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
-      ]
+      ],
+      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
     },
     {
       "from": "1.0.0.126",
@@ -1058,44 +1063,6 @@
     },
     {
       "from": "1.0.0.150",
-      "until": "1.0.0.151",
-      "channel": "events",
-      "command": 182,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "i32",
-          "note": "The unit's movement count."
-        },
-        {
-          "name": "points",
-          "type": "array",
-          "count": "remaining",
-          "items": {
-            "name": "pointsEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "x",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              },
-              {
-                "name": "z",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              }
-            ]
-          },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
-        }
-      ],
-      "note": "A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
-    },
-    {
-      "from": "1.0.0.151",
       "until": "3.01.0.1",
       "channel": "events",
       "command": 182,
@@ -1127,274 +1094,13 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
         }
-      ]
+      ],
+      "note": "A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
     },
     {
       "from": "3.01.0.1",
-      "until": "3.03.0.198",
-      "channel": "events",
-      "command": 185,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "i32",
-          "note": "The unit's movement count."
-        },
-        {
-          "name": "points",
-          "type": "array",
-          "count": "remaining",
-          "items": {
-            "name": "pointsEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "x",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              },
-              {
-                "name": "z",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              }
-            ]
-          },
-          "note": "The path's points, to the end of the message."
-        }
-      ]
-    },
-    {
-      "from": "3.03.0.198",
-      "until": "3.04.0.78",
-      "channel": "events",
-      "command": 185,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "i32",
-          "note": "The unit's movement count."
-        },
-        {
-          "name": "points",
-          "type": "array",
-          "count": "remaining",
-          "items": {
-            "name": "pointsEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "x",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              },
-              {
-                "name": "z",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              }
-            ]
-          },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
-        }
-      ],
-      "note": "A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
-    },
-    {
-      "from": "3.04.0.78",
-      "until": "3.6.0.388",
-      "channel": "events",
-      "command": 185,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "i32",
-          "note": "The unit's movement count."
-        },
-        {
-          "name": "points",
-          "type": "array",
-          "count": "remaining",
-          "items": {
-            "name": "pointsEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "x",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              },
-              {
-                "name": "z",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              }
-            ]
-          },
-          "note": "The path's points, to the end of the message."
-        }
-      ]
-    },
-    {
-      "from": "3.6.0.388",
-      "until": "3.7.0.328",
-      "channel": "events",
-      "command": 185,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "i32",
-          "note": "The unit's movement count."
-        },
-        {
-          "name": "points",
-          "type": "array",
-          "count": "remaining",
-          "items": {
-            "name": "pointsEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "x",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              },
-              {
-                "name": "z",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              }
-            ]
-          },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
-        }
-      ],
-      "note": "A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
-    },
-    {
-      "from": "3.7.0.328",
-      "until": "3.10.0.237",
-      "channel": "events",
-      "command": 185,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "i32",
-          "note": "The unit's movement count."
-        },
-        {
-          "name": "points",
-          "type": "array",
-          "count": "remaining",
-          "items": {
-            "name": "pointsEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "x",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              },
-              {
-                "name": "z",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              }
-            ]
-          },
-          "note": "The path's points, to the end of the message."
-        }
-      ]
-    },
-    {
-      "from": "3.10.0.237",
-      "until": "3.11.0.306",
-      "channel": "events",
-      "command": 185,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "i32",
-          "note": "The unit's movement count."
-        },
-        {
-          "name": "points",
-          "type": "array",
-          "count": "remaining",
-          "items": {
-            "name": "pointsEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "x",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              },
-              {
-                "name": "z",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              }
-            ]
-          },
-          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
-        }
-      ],
-      "note": "A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
-    },
-    {
-      "from": "3.11.0.306",
-      "until": "3.13.0.399",
-      "channel": "events",
-      "command": 185,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "i32",
-          "note": "The unit's movement count."
-        },
-        {
-          "name": "points",
-          "type": "array",
-          "count": "remaining",
-          "items": {
-            "name": "pointsEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "x",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              },
-              {
-                "name": "z",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              }
-            ]
-          },
-          "note": "The path's points, to the end of the message."
-        }
-      ]
-    },
-    {
-      "from": "3.13.0.399",
       "until": "4.1.0.171",
       "channel": "events",
       "command": 185,
@@ -1433,7 +1139,7 @@
     },
     {
       "from": "4.1.0.171",
-      "until": "4.5.0.260",
+      "until": "4.11.0.386",
       "channel": "events",
       "command": 184,
       "direction": "serverToClient",
@@ -1470,81 +1176,7 @@
       "note": "A client answers every one at once, unsequenced on the transient channel, with ten bytes: WaypointAck's command, a net id of zero, this sync id, and one byte that is arbitrary and carries no meaning. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
     },
     {
-      "from": "4.5.0.260",
-      "until": "4.11.0.386",
-      "channel": "events",
-      "command": 184,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "i32",
-          "note": "The unit's movement count."
-        },
-        {
-          "name": "points",
-          "type": "array",
-          "count": "remaining",
-          "items": {
-            "name": "pointsEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "x",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              },
-              {
-                "name": "z",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              }
-            ]
-          },
-          "note": "The path's points, to the end of the message."
-        }
-      ]
-    },
-    {
       "from": "4.11.0.386",
-      "until": "4.17.0.233",
-      "channel": "events",
-      "command": 185,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "i32",
-          "note": "The unit's movement count."
-        },
-        {
-          "name": "points",
-          "type": "array",
-          "count": "remaining",
-          "items": {
-            "name": "pointsEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "x",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              },
-              {
-                "name": "z",
-                "type": "f32",
-                "note": "A point on the path, in world units."
-              }
-            ]
-          },
-          "note": "The path's points, to the end of the message."
-        }
-      ]
-    },
-    {
-      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "events",
       "command": 185,
@@ -1614,7 +1246,7 @@
               }
             ]
           },
-          "note": "The path's points, to the end of the message."
+          "note": "The path's points, to the end of the message. A client takes the ground's height for each."
         }
       ]
     },

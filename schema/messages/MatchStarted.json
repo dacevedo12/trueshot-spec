@@ -15,7 +15,7 @@
         {
           "name": "startedAt",
           "type": "f32",
-          "note": "When the match began, as a moment on the match clock, in seconds; a client counts match time from it."
+          "note": "When the match began, as a moment on the match clock, in seconds."
         }
       ]
     },
@@ -30,7 +30,7 @@
         {
           "name": "startedAt",
           "type": "f32",
-          "note": "When the match began, as a moment on the match clock, in seconds; a client counts match time from it."
+          "note": "When the match began, as a moment on the match clock, in seconds."
         }
       ]
     },
@@ -59,7 +59,8 @@
       "fields": [
         {
           "name": "startedAt",
-          "type": "f32"
+          "type": "f32",
+          "note": "When the match began, as a moment on the match clock, in seconds."
         }
       ]
     },

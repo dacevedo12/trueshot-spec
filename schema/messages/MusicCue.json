@@ -15,7 +15,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do. A client takes any other value and does nothing.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "prepare"
@@ -33,7 +33,8 @@
           "type": "u32",
           "note": "Which cue or event."
         }
-      ]
+      ],
+      "note": "The header names a champion."
     },
     {
       "from": "1.0.0.125",
@@ -46,7 +47,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do. A client takes any other value and does nothing.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "prepare"
@@ -64,7 +65,8 @@
           "type": "u32",
           "note": "Which cue or event."
         }
-      ]
+      ],
+      "note": "The header names a champion."
     },
     {
       "from": "1.0.0.126",
@@ -109,37 +111,6 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
-          "values": {
-            "0": {
-              "name": "prepare"
-            },
-            "1": {
-              "name": "begin"
-            },
-            "2": {
-              "name": "end"
-            }
-          }
-        },
-        {
-          "name": "event",
-          "type": "u32",
-          "note": "Which cue or event."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.132",
-      "until": "1.0.0.133",
-      "channel": "events",
-      "command": 230,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "cue",
-          "type": "u8",
           "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
@@ -161,7 +132,7 @@
       ]
     },
     {
-      "from": "1.0.0.133",
+      "from": "1.0.0.132",
       "until": "1.0.0.135",
       "channel": "events",
       "command": 230,
@@ -171,7 +142,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"
@@ -202,7 +173,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"
@@ -233,7 +204,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"
@@ -264,7 +235,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"
@@ -295,7 +266,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"
@@ -358,7 +329,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"
@@ -376,7 +347,8 @@
           "type": "u32",
           "note": "Which cue or event."
         }
-      ]
+      ],
+      "note": "The header names a champion."
     },
     {
       "from": "1.0.0.144",
@@ -389,7 +361,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"
@@ -407,7 +379,8 @@
           "type": "u32",
           "note": "Which cue or event."
         }
-      ]
+      ],
+      "note": "The header names a champion."
     },
     {
       "from": "1.0.0.150",
@@ -443,7 +416,7 @@
     },
     {
       "from": "3.01.0.1",
-      "until": "3.04.0.78",
+      "until": "3.6.0.388",
       "channel": "events",
       "command": 220,
       "direction": "serverToClient",
@@ -472,37 +445,6 @@
         }
       ],
       "note": "The header names a champion; a client acts on it whichever champion that is, and does nothing where the header names none."
-    },
-    {
-      "from": "3.04.0.78",
-      "until": "3.6.0.388",
-      "channel": "events",
-      "command": 220,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "cue",
-          "type": "u8",
-          "note": "What to do.",
-          "values": {
-            "0": {
-              "name": "prepare"
-            },
-            "1": {
-              "name": "begin"
-            },
-            "2": {
-              "name": "end"
-            }
-          }
-        },
-        {
-          "name": "event",
-          "type": "u32",
-          "note": "Which cue or event."
-        }
-      ]
     },
     {
       "from": "3.6.0.388",
@@ -555,7 +497,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"
@@ -581,7 +523,8 @@
           "type": "u32",
           "note": "Which state, where the state changes."
         }
-      ]
+      ],
+      "note": "The header names a champion."
     },
     {
       "from": "3.10.0.237",
@@ -634,7 +577,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"
@@ -660,7 +603,8 @@
           "type": "u32",
           "note": "Which state, where the state changes."
         }
-      ]
+      ],
+      "note": "The header names a champion."
     },
     {
       "from": "3.13.0.399",
@@ -713,7 +657,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"
@@ -752,7 +696,7 @@
         {
           "name": "cue",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client takes any other value and does nothing.",
           "values": {
             "0": {
               "name": "prepare"

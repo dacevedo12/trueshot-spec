@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpellIconChanged",
+  "version": "1.0.0.124",
+  "note": "Laid out as a 1.0.0.124 client takes it: the bytes of the 1.0.0.126 vector one-on-1-0-0-126, which reads the same.",
+  "bytes": "36010000400001",
+  "fields": {
+    "command": 54,
+    "icon": 1,
+    "netId": 1073741825,
+    "which": {
+      "slot": 0,
+      "summonerSlots": 0
+    }
+  }
+}

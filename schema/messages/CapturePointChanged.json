@@ -11,7 +11,6 @@
       "command": 218,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its own loading is done, before it sends CharacterSelected; one that arrives earlier is dropped. The points exist only through this message: a map brings none, and a client makes point 0 to point n when it first meets n, whatever the change. Once a client knows one point, and only where the version answer named the mode ODIN, it shows the panel of each side's score and points held, and marks each point on the minimap. Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken. A server hands a point over by changing that unit's side (TeamChanged) and moves it toward capture by changing that unit's resource.",
       "fields": [
         {
           "name": "point",
@@ -21,12 +20,12 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
           "type": "u8",
-          "note": "The kind of resource whose fill shows how far the point is taken. Where it is not the bound unit's own kind, the point shows as not taken at all.",
+          "note": "The kind of resource whose fill shows how far the point is taken.",
           "values": {
             "0": {
               "name": "mana"
@@ -48,20 +47,19 @@
         {
           "name": "side",
           "type": "i32",
-          "note": "The side attacking the point. A client does nothing with it."
+          "note": "The side attacking the point."
         },
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -74,7 +72,6 @@
       "command": 219,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its own loading is done, before it sends CharacterSelected; one that arrives earlier is dropped. The points exist only through this message: a map brings none, and a client makes point 0 to point n when it first meets n, whatever the change. Once a client knows one point, and only where the version answer named the mode ODIN, it shows the panel of each side's score and points held, and marks each point on the minimap. Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken. A server hands a point over by changing that unit's side (TeamChanged) and moves it toward capture by changing that unit's resource.",
       "fields": [
         {
           "name": "point",
@@ -84,12 +81,12 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
+          "note": "The unit to bind to the point."
         },
         {
           "name": "resourceKind",
           "type": "u8",
-          "note": "The kind of resource whose fill shows how far the point is taken. Where it is not the bound unit's own kind, the point shows as not taken at all.",
+          "note": "The kind of resource whose fill shows how far the point is taken.",
           "values": {
             "0": {
               "name": "mana"
@@ -111,20 +108,19 @@
         {
           "name": "side",
           "type": "i32",
-          "note": "The side attacking the point. A client does nothing with it."
+          "note": "The side attacking the point."
         },
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
+          "note": "What to do.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored",
-              "note": "A client ignores it."
+              "name": "ignored"
             }
           }
         }
@@ -208,7 +204,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
@@ -240,19 +236,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "1.0.0.132",
@@ -365,19 +361,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "1.0.0.135",
@@ -427,19 +423,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "1.0.0.136",
@@ -489,19 +485,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "1.0.0.138",
@@ -551,19 +547,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "1.0.0.139",
@@ -613,19 +609,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "1.0.0.140",
@@ -738,19 +734,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "1.0.0.144",
@@ -800,19 +796,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "1.0.0.150",
@@ -1205,12 +1201,12 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
           "type": "u8",
-          "note": "The kind of resource whose fill shows how far the point is taken. Where it is not the bound unit's own kind, the point shows as not taken at all.",
+          "note": "The kind of resource whose fill shows how far the point is taken.",
           "values": {
             "0": {
               "name": "mana"
@@ -1255,19 +1251,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "3.15.0.244",
@@ -1285,12 +1281,12 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
           "type": "u8",
-          "note": "The kind of resource whose fill shows how far the point is taken. Where it is not the bound unit's own kind, the point shows as not taken at all.",
+          "note": "The kind of resource whose fill shows how far the point is taken.",
           "values": {
             "0": {
               "name": "mana"
@@ -1338,19 +1334,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "4.1.0.171",
@@ -1368,12 +1364,12 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
           "type": "u8",
-          "note": "The kind of resource whose fill shows how far the point is taken. Where it is not the bound unit's own kind, the point shows as not taken at all.",
+          "note": "The kind of resource whose fill shows how far the point is taken.",
           "values": {
             "0": {
               "name": "mana"
@@ -1421,19 +1417,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "4.4.0.1858",
@@ -1535,12 +1531,12 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
           "type": "u8",
-          "note": "The kind of resource whose fill shows how far the point is taken. Where it is not the bound unit's own kind, the point shows as not taken at all.",
+          "note": "The kind of resource whose fill shows how far the point is taken.",
           "values": {
             "0": {
               "name": "mana"
@@ -1588,19 +1584,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -1618,12 +1614,12 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit to bind to the point."
+          "note": "The unit to bind to the point. A client binds the unit only where it can be attacked and the client already holds it when this arrives; otherwise the point stays unbound, neutral and empty."
         },
         {
           "name": "resourceKind",
           "type": "u8",
-          "note": "The kind of resource whose fill shows how far the point is taken. Where it is not the bound unit's own kind, the point shows as not taken at all.",
+          "note": "The kind of resource whose fill shows how far the point is taken.",
           "values": {
             "0": {
               "name": "mana"
@@ -1674,19 +1670,19 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What to do.",
+          "note": "What to do. A client acts on 0 only; it ignores any other value, after making the points up to this one.",
           "values": {
             "0": {
               "name": "bind",
               "note": "Bind the point to the unit, with the resource kind."
             },
             "1": {
-              "name": "ignored"
+              "name": "ignored",
+              "note": "A client ignores it."
             }
           }
         }
-      ],
-      "note": "Everything shown of a point comes from the unit bound to it: its side holds the point (100 or 200; any other side leaves it neutral), its position places it, and its current resource over its maximum, where its resource kind matches the one bound, is how far the point is taken."
+      ]
     },
     {
       "from": "4.17.0.233",

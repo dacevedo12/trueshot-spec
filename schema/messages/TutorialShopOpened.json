@@ -6,6 +6,15 @@
   "revisions": [
     {
       "from": "0.9.22.16",
+      "until": "0.9.25.24",
+      "channel": "requests",
+      "command": 150,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "0.9.25.24",
       "until": "0.9.25.36",
       "channel": "requests",
       "command": 150,

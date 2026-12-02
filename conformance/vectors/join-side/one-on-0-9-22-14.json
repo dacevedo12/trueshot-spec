@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "JoinSide",
+  "version": "0.9.22.14",
+  "note": "Laid out as a 0.9.22.14 client sends it: the values of the 1.0.0.126 vector one-on-1-0-0-126.",
+  "bytes": "64bc9e000000000064000000",
+  "fields": {
+    "command": 100,
+    "padding": "bc9e00",
+    "clientId": 0,
+    "side": 100
+  }
+}

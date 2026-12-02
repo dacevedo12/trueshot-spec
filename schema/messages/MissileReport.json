@@ -24,28 +24,32 @@
         },
         {
           "name": "atZ",
-          "type": "f32",
-          "note": "Where the missile is, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "keptX",
-          "type": "f32"
+          "type": "f32",
+          "note": "What this holds is not recorded."
         },
         {
           "name": "keptY",
-          "type": "f32"
+          "type": "f32",
+          "note": "What this holds is not recorded."
         },
         {
           "name": "keptZ",
-          "type": "f32"
+          "type": "f32",
+          "note": "What this holds is not recorded."
         },
         {
           "name": "directionX",
-          "type": "f32"
+          "type": "f32",
+          "note": "Its end less its start, in world units, along one ground axis."
         },
         {
           "name": "directionY",
-          "type": "f32"
+          "type": "f32",
+          "note": "Its end less its start, in world units, in height."
         },
         {
           "name": "directionZ",
@@ -59,7 +63,8 @@
         {
           "name": "cast",
           "type": "bytes",
-          "size": 128
+          "size": 128,
+          "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ]
     },
@@ -83,8 +88,7 @@
         },
         {
           "name": "atZ",
-          "type": "f32",
-          "note": "Where the missile is, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "unknownAX",
@@ -113,8 +117,7 @@
         },
         {
           "name": "travelZ",
-          "type": "f32",
-          "note": "Its end less its start, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "velocityX",
@@ -128,8 +131,7 @@
         },
         {
           "name": "velocityZ",
-          "type": "f32",
-          "note": "How fast it travels, in world units a second, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "endX",
@@ -143,8 +145,7 @@
         },
         {
           "name": "endZ",
-          "type": "f32",
-          "note": "Where it ends, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "targetX",
@@ -158,8 +159,7 @@
         },
         {
           "name": "targetZ",
-          "type": "f32",
-          "note": "Where its target is, or the point it aims at, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "flag",
@@ -172,8 +172,7 @@
           "size": "remaining",
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
-      ],
-      "note": "A client never sends it, in either form."
+      ]
     },
     {
       "from": "0.9.25.24",
@@ -723,8 +722,7 @@
           "struct": "SpellCast",
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
-      ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      ]
     },
     {
       "from": "1.0.0.72",
@@ -831,8 +829,7 @@
           "struct": "SpellCast",
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
-      ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -1055,7 +1052,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.79",
@@ -1166,7 +1163,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.82",
@@ -1277,7 +1274,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.86",
@@ -1497,7 +1494,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.96",
@@ -1721,7 +1718,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.103",
@@ -1833,7 +1830,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.104",
@@ -1950,7 +1947,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.107",
@@ -2067,7 +2064,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.110",
@@ -2315,7 +2312,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.117",
@@ -2446,7 +2443,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.119",
@@ -2577,7 +2574,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.124",
@@ -2708,7 +2705,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.126",
@@ -2915,15 +2912,18 @@
         },
         {
           "name": "unknownBX",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "unknownBY",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "unknownBZ",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "endX",
@@ -2977,7 +2977,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.138",
@@ -3046,15 +3046,18 @@
         },
         {
           "name": "unknownBX",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "unknownBY",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "unknownBZ",
-          "type": "f32"
+          "type": "f32",
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "endX",
@@ -3113,7 +3116,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.140",
@@ -3396,7 +3399,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.144",
@@ -3536,7 +3539,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "1.0.0.150",
@@ -3819,7 +3822,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "3.9.0.491",
@@ -3949,11 +3952,13 @@
         },
         {
           "name": "unknownC",
-          "type": "f32"
+          "type": "f32",
+          "note": "What this holds is not recorded."
         },
         {
           "name": "unknownD",
-          "type": "f32"
+          "type": "f32",
+          "note": "What this holds is not recorded."
         },
         {
           "name": "flag",
@@ -3967,7 +3972,7 @@
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
       ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      "note": "A server need do nothing with it. What a client sends to report where a missile that flies straight is and where it is going."
     },
     {
       "from": "3.10.0.237",
@@ -4142,8 +4147,7 @@
         },
         {
           "name": "atZ",
-          "type": "f32",
-          "note": "Where the missile is, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "unknownAX",
@@ -4172,8 +4176,7 @@
         },
         {
           "name": "travelZ",
-          "type": "f32",
-          "note": "Its end less its start, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "velocityX",
@@ -4187,8 +4190,7 @@
         },
         {
           "name": "velocityZ",
-          "type": "f32",
-          "note": "How fast it travels, in world units a second, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "unknownBX",
@@ -4217,8 +4219,7 @@
         },
         {
           "name": "endZ",
-          "type": "f32",
-          "note": "Where it ends, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "targetX",
@@ -4232,8 +4233,7 @@
         },
         {
           "name": "targetZ",
-          "type": "f32",
-          "note": "Where its target is, or the point it aims at, in world units, along the other ground axis."
+          "type": "f32"
         },
         {
           "name": "age",
@@ -4254,12 +4254,12 @@
         {
           "name": "unknownC",
           "type": "f32",
-          "note": "What this holds is not recorded; a server ignores it."
+          "note": "What this holds is not recorded."
         },
         {
           "name": "unknownD",
           "type": "f32",
-          "note": "What this holds is not recorded; a server ignores it."
+          "note": "What this holds is not recorded."
         },
         {
           "name": "flag",
@@ -4272,8 +4272,7 @@
           "size": "remaining",
           "note": "A description of the cast the missile belongs to, at most 512 bytes."
         }
-      ],
-      "note": "What a client sends to report where a missile that flies straight is and where it is going."
+      ]
     }
   ]
 }

@@ -6,6 +6,21 @@
   "revisions": [
     {
       "from": "0.9.25.21",
+      "until": "0.9.25.24",
+      "command": 165,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "element",
+          "type": "u8",
+          "note": "Which part of the minimap blinks."
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "0.9.25.36",
       "command": 165,
       "channel": "events",
@@ -29,7 +44,8 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which part of the minimap blinks."
         }
       ]
     },
@@ -74,7 +90,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Which part of the minimap blinks; a server sends 0, its camera button."
+          "note": "Which part of the minimap blinks."
         }
       ]
     },
@@ -104,7 +120,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Which part of the minimap blinks; a server sends 0, its camera button."
+          "note": "Which part of the minimap blinks."
         }
       ]
     },
@@ -119,7 +135,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Which part of the minimap blinks; a server sends 0, its camera button."
+          "note": "Which part of the minimap blinks."
         }
       ]
     },
@@ -148,7 +164,8 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which part of the minimap blinks."
         }
       ]
     },
@@ -162,7 +179,8 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which part of the minimap blinks."
         }
       ]
     },
@@ -176,7 +194,8 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which part of the minimap blinks."
         }
       ]
     },
@@ -190,7 +209,8 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which part of the minimap blinks."
         }
       ]
     },
@@ -204,7 +224,8 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which part of the minimap blinks."
         }
       ]
     },
@@ -218,7 +239,8 @@
       "fields": [
         {
           "name": "element",
-          "type": "u8"
+          "type": "u8",
+          "note": "Which part of the minimap blinks."
         }
       ]
     },
@@ -283,7 +305,7 @@
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.144",
+      "until": "1.0.0.141",
       "command": 20,
       "channel": "events",
       "direction": "serverToClient",
@@ -293,6 +315,21 @@
           "name": "element",
           "type": "u8",
           "note": "The minimap; a client acts on element 0 only, its camera button, and only once it knows its own champion. Any other value is ignored."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.141",
+      "until": "1.0.0.144",
+      "command": 20,
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "element",
+          "type": "u8",
+          "note": "The minimap."
         }
       ]
     }

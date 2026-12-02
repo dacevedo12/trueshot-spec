@@ -212,14 +212,6 @@ The order in which a streamed match reaches a watching client.
 >      connection;
 >    - then the chunks from the one that key frame leads to.
 
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> 1. A client answered on registration sends `StreamRequest`.
-> 2. A server sends `StreamMetadata`, within 30 seconds: until it arrives the client waits.
-> 3. A server sends the chunks, each cut into `StreamChunk` fragments sent in order and not mixed with another chunk's.
-
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**

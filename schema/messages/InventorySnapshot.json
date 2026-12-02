@@ -200,7 +200,7 @@
             "type": "f32",
             "note": "How long until the slot's item can be used again, in seconds."
           },
-          "note": "One per slot."
+          "note": "One per slot. A client applies a slot's wait only where the slot holds an item and the value is not -1."
         }
       ],
       "note": "It carries each slot's cooldown."

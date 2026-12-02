@@ -103,7 +103,7 @@
     },
     {
       "from": "1.0.0.110",
-      "until": "1.0.0.111",
+      "until": "1.0.0.126",
       "channel": "requests",
       "command": 9,
       "direction": "clientToServer",
@@ -118,25 +118,6 @@
           "name": "sell",
           "type": "u8",
           "note": "A client sends 1 from the shop or a hotkey, and 0 after an answer to a purchase."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.111",
-      "until": "1.0.0.126",
-      "channel": "requests",
-      "command": 9,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "slot",
-          "type": "u8",
-          "note": "Which slot."
-        },
-        {
-          "name": "sell",
-          "type": "u8"
         }
       ]
     },
@@ -272,7 +253,8 @@
             },
             {
               "name": "unused",
-              "width": 7
+              "width": 7,
+              "note": "Unused."
             }
           ]
         }

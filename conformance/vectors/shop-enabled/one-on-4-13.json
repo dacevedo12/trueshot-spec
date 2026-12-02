@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ShopEnabled",
+  "version": "4.13.0.265",
+  "note": "Laid out as a 4.13.0.265 client takes it: the bytes of the 4.17.0.267 vector one-on-4-17, which reads the same.",
+  "bytes": "f0 22000040 01",
+  "fields": {
+    "command": 240,
+    "netId": 1073741858,
+    "extendedCommand": null,
+    "flags": {
+      "enabled": 1,
+      "force": 0,
+      "unused": 0
+    }
+  }
+}

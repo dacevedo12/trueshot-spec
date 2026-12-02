@@ -53,8 +53,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these; a server writes zero."
+              "width": 7
             }
           ],
           "note": "How it is shown."
@@ -64,8 +63,7 @@
           "type": "f32",
           "note": "How much is added."
         }
-      ],
-      "note": "A client ignores the message where champion names no champion it holds."
+      ]
     },
     {
       "from": "1.0.0.125",
@@ -116,8 +114,7 @@
             },
             {
               "name": "unused",
-              "width": 7,
-              "note": "A client ignores these; a server writes zero."
+              "width": 7
             }
           ],
           "note": "How it is shown."
@@ -127,8 +124,7 @@
           "type": "f32",
           "note": "How much is added."
         }
-      ],
-      "note": "A client ignores the message where champion names no champion it holds."
+      ]
     },
     {
       "from": "1.0.0.126",

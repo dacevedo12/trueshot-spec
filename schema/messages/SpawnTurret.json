@@ -32,7 +32,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The turret's object name. The text ends at its first zero byte, which falls within the field."
+          "note": "The turret's object name."
         },
         {
           "name": "character",
@@ -74,7 +74,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "Its side and state."
@@ -109,7 +109,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The turret's object name. The text ends at its first zero byte, which falls within the field."
+          "note": "The turret's object name."
         },
         {
           "name": "character",
@@ -156,7 +156,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "Its side and state."
@@ -191,7 +191,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The turret's object name. The text ends at its first zero byte, which falls within the field."
+          "note": "The turret's object name."
         },
         {
           "name": "character",
@@ -243,7 +243,7 @@
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "Its side and state."
@@ -408,7 +408,7 @@
             {
               "name": "unusedLow",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "invulnerable",
@@ -428,7 +428,8 @@
           "type": "u16",
           "note": "Its side."
         }
-      ]
+      ],
+      "note": "A client first deletes any object it holds under the same id, and does nothing more where it cannot make the character."
     },
     {
       "from": "4.20.0.315",

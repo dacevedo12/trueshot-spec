@@ -42,7 +42,7 @@
         {
           "name": "map",
           "type": "i32",
-          "note": "Which map to load. spec/space.md keys the path origins by the same maps."
+          "note": "Which map to load."
         },
         {
           "name": "seats",
@@ -117,7 +117,8 @@
         },
         {
           "name": "map",
-          "type": "i32"
+          "type": "i32",
+          "note": "Which map to load."
         },
         {
           "name": "seats",
@@ -135,7 +136,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -251,7 +252,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -310,7 +311,8 @@
         },
         {
           "name": "map",
-          "type": "i32"
+          "type": "i32",
+          "note": "Which map to load."
         },
         {
           "name": "seats",
@@ -328,7 +330,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -348,7 +350,8 @@
         },
         {
           "name": "map",
-          "type": "i32"
+          "type": "i32",
+          "note": "Which map to load."
         },
         {
           "name": "seats",
@@ -366,7 +369,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -444,7 +447,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         }
       ]
     },
@@ -521,7 +524,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         }
       ]
     },
@@ -559,7 +562,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         }
       ]
     },
@@ -597,7 +600,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         },
         {
           "name": "mode",
@@ -642,7 +645,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         },
         {
           "name": "mode",
@@ -733,7 +736,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         },
         {
           "name": "mode",
@@ -779,7 +782,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         },
         {
           "name": "mode",
@@ -825,7 +828,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         },
         {
           "name": "mode",
@@ -871,7 +874,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         },
         {
           "name": "mode",
@@ -967,8 +970,7 @@
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
-          "size": 128,
-          "note": "Which way the match is played, written and padded as above."
+          "size": 128
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -1011,29 +1013,25 @@
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
-          "size": 128,
-          "note": "Which way the match is played, written and padded as above."
+          "size": 128
         },
         {
           "name": "teamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 25,
-          "note": "What one side is called where it plays as a standing team, written and padded as above."
+          "size": 25
         },
         {
           "name": "teamTag",
           "type": "string",
           "encoding": "utf8",
-          "size": 7,
-          "note": "The short form of that name, written and padded as above."
+          "size": 7
         },
         {
           "name": "otherTeamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 25,
-          "note": "What the other side is called, under the same terms."
+          "size": 25
         },
         {
           "name": "otherTeamTag",
@@ -1046,15 +1044,13 @@
           "name": "metricsHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 1024,
-          "note": "Where a client reports figures about the match, written and padded as above."
+          "size": 1024
         },
         {
           "name": "metricsPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 1024,
-          "note": "What it asks for there, written and padded as above."
+          "size": 1024
         },
         {
           "name": "metricsPort",
@@ -1068,12 +1064,13 @@
           "bits": [
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -1118,29 +1115,25 @@
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
-          "size": 128,
-          "note": "Which way the match is played, written and padded as above."
+          "size": 128
         },
         {
           "name": "teamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 25,
-          "note": "What one side is called where it plays as a standing team, written and padded as above."
+          "size": 25
         },
         {
           "name": "teamTag",
           "type": "string",
           "encoding": "utf8",
-          "size": 7,
-          "note": "The short form of that name, written and padded as above."
+          "size": 7
         },
         {
           "name": "otherTeamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 25,
-          "note": "What the other side is called, under the same terms."
+          "size": 25
         },
         {
           "name": "otherTeamTag",
@@ -1153,15 +1146,13 @@
           "name": "metricsHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 1024,
-          "note": "Where a client reports figures about the match, written and padded as above."
+          "size": 1024
         },
         {
           "name": "metricsPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 1024,
-          "note": "What it asks for there, written and padded as above."
+          "size": 1024
         },
         {
           "name": "metricsPort",
@@ -1175,12 +1166,13 @@
           "bits": [
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -1399,7 +1391,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -1508,7 +1500,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -1726,16 +1718,18 @@
           "bits": [
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
-              "width": 1
+              "width": 1,
+              "note": "Set to hide all chat."
             },
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -1838,16 +1832,18 @@
           "bits": [
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
-              "width": 1
+              "width": 1,
+              "note": "Set to hide all chat."
             },
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -1950,16 +1946,18 @@
           "bits": [
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
-              "width": 1
+              "width": 1,
+              "note": "Set to hide all chat."
             },
             {
               "name": "unused",
               "width": 6,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -1975,7 +1973,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "loadingTips",
@@ -2008,7 +2007,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
@@ -2018,7 +2018,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -2111,7 +2111,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "loadingTips",
@@ -2144,7 +2145,8 @@
             },
             {
               "name": "reportsToFile",
-              "width": 1
+              "width": 1,
+              "note": "Set to have a client also write its reports to a file of its own."
             },
             {
               "name": "matched",
@@ -2154,7 +2156,7 @@
             {
               "name": "unused",
               "width": 5,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -2247,7 +2249,8 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "loadingTips",
@@ -2552,22 +2555,24 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -2718,22 +2723,24 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -2964,7 +2971,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -3056,8 +3063,7 @@
           "name": "reportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "reportingPort",
@@ -3068,15 +3074,13 @@
           "name": "altReportingHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "A second, test place to report to, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPort",
@@ -3095,22 +3099,24 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -3417,7 +3423,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -3548,22 +3554,24 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -3623,8 +3631,7 @@
             },
             {
               "name": "unused",
-              "width": 26,
-              "note": "Unused; a server writes zero."
+              "width": 26
             }
           ]
         }
@@ -3670,8 +3677,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "Unused; a server writes zero."
+              "width": 3
             }
           ]
         },
@@ -3802,22 +3808,24 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -3882,8 +3890,7 @@
             },
             {
               "name": "unused",
-              "width": 25,
-              "note": "Unused; a server writes zero."
+              "width": 25
             }
           ]
         }
@@ -3929,8 +3936,7 @@
             },
             {
               "name": "unused",
-              "width": 3,
-              "note": "Unused; a server writes zero."
+              "width": 3
             }
           ]
         },
@@ -4061,22 +4067,24 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -4153,7 +4161,7 @@
             {
               "name": "unused",
               "width": 23,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
@@ -4465,7 +4473,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -4596,22 +4604,24 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -4702,8 +4712,7 @@
             },
             {
               "name": "unused",
-              "width": 20,
-              "note": "Unused; a server writes zero."
+              "width": 20
             }
           ]
         }
@@ -4746,7 +4755,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -4877,22 +4886,24 @@
         },
         {
           "name": "tipDuration",
-          "type": "i8"
+          "type": "i8",
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -4989,8 +5000,7 @@
             },
             {
               "name": "unused",
-              "width": 19,
-              "note": "Unused; a server writes zero."
+              "width": 19
             }
           ]
         }
@@ -5342,7 +5352,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -5380,13 +5390,13 @@
           "name": "variants",
           "type": "array",
           "count": 2,
-          "note": "The variations the match is played under, one place each. A place stands empty where none applies.",
+          "note": "The variations the match is played under, one place each.",
           "items": {
             "name": "variant",
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation."
           }
         },
         {
@@ -5398,22 +5408,19 @@
           "name": "teamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 97,
-          "note": "What one side is called where it plays as a standing team, written and padded as above."
+          "size": 97
         },
         {
           "name": "teamTag",
           "type": "string",
           "encoding": "utf8",
-          "size": 25,
-          "note": "The short form of that name, written and padded as above."
+          "size": 25
         },
         {
           "name": "otherTeamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 97,
-          "note": "What the other side is called, under the same terms."
+          "size": 97
         },
         {
           "name": "otherTeamTag",
@@ -5426,15 +5433,13 @@
           "name": "metricsHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "Where a client reports figures about the match, written and padded as above."
+          "size": 256
         },
         {
           "name": "metricsPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "metricsPort",
@@ -5445,15 +5450,13 @@
           "name": "reportingHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "Where a client reports how the match went, written and padded as above."
+          "size": 256
         },
         {
           "name": "reportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "reportingPort",
@@ -5464,15 +5467,13 @@
           "name": "altReportingHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "A second, test place to report to, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPort",
@@ -5492,22 +5493,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -5615,7 +5617,7 @@
             {
               "name": "bit14",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "skinParticles",
@@ -5625,7 +5627,7 @@
             {
               "name": "bit16",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "hardwareMetrics",
@@ -5634,8 +5636,7 @@
             },
             {
               "name": "unused",
-              "width": 13,
-              "note": "Unused; a server writes zero."
+              "width": 13
             }
           ]
         },
@@ -5688,7 +5689,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -5726,13 +5727,13 @@
           "name": "variants",
           "type": "array",
           "count": 2,
-          "note": "The variations the match is played under, one place each. A place stands empty where none applies.",
+          "note": "The variations the match is played under, one place each.",
           "items": {
             "name": "variant",
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation."
           }
         },
         {
@@ -5744,22 +5745,19 @@
           "name": "teamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 97,
-          "note": "What one side is called where it plays as a standing team, written and padded as above."
+          "size": 97
         },
         {
           "name": "teamTag",
           "type": "string",
           "encoding": "utf8",
-          "size": 25,
-          "note": "The short form of that name, written and padded as above."
+          "size": 25
         },
         {
           "name": "otherTeamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 97,
-          "note": "What the other side is called, under the same terms."
+          "size": 97
         },
         {
           "name": "otherTeamTag",
@@ -5772,15 +5770,13 @@
           "name": "metricsHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "Where a client reports figures about the match, written and padded as above."
+          "size": 256
         },
         {
           "name": "metricsPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "metricsPort",
@@ -5791,15 +5787,13 @@
           "name": "reportingHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "Where a client reports how the match went, written and padded as above."
+          "size": 256
         },
         {
           "name": "reportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "reportingPort",
@@ -5810,15 +5804,13 @@
           "name": "altReportingHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "A second, test place to report to, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPort",
@@ -5838,22 +5830,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -5956,7 +5949,7 @@
             {
               "name": "bit14",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "skinParticles",
@@ -5966,7 +5959,7 @@
             {
               "name": "bit16",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "hardwareMetrics",
@@ -5975,8 +5968,7 @@
             },
             {
               "name": "unused",
-              "width": 14,
-              "note": "Unused; a server writes zero."
+              "width": 14
             }
           ]
         },
@@ -6029,7 +6021,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -6067,13 +6059,13 @@
           "name": "variants",
           "type": "array",
           "count": 8,
-          "note": "The variations the match is played under, one place each. A place stands empty where none applies.",
+          "note": "The variations the match is played under, one place each.",
           "items": {
             "name": "variant",
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation."
           }
         },
         {
@@ -6085,22 +6077,19 @@
           "name": "teamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 97,
-          "note": "What one side is called where it plays as a standing team, written and padded as above."
+          "size": 97
         },
         {
           "name": "teamTag",
           "type": "string",
           "encoding": "utf8",
-          "size": 25,
-          "note": "The short form of that name, written and padded as above."
+          "size": 25
         },
         {
           "name": "otherTeamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 97,
-          "note": "What the other side is called, under the same terms."
+          "size": 97
         },
         {
           "name": "otherTeamTag",
@@ -6113,15 +6102,13 @@
           "name": "metricsHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "Where a client reports figures about the match, written and padded as above."
+          "size": 256
         },
         {
           "name": "metricsPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "metricsPort",
@@ -6132,15 +6119,13 @@
           "name": "reportingHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "Where a client reports how the match went, written and padded as above."
+          "size": 256
         },
         {
           "name": "reportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "reportingPort",
@@ -6151,15 +6136,13 @@
           "name": "altReportingHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "A second, test place to report to, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPort",
@@ -6179,22 +6162,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -6297,7 +6281,7 @@
             {
               "name": "bit14",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "skinParticles",
@@ -6307,7 +6291,7 @@
             {
               "name": "bit16",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "hardwareMetrics",
@@ -6326,8 +6310,7 @@
             },
             {
               "name": "unused",
-              "width": 12,
-              "note": "Unused; a server writes zero."
+              "width": 12
             }
           ]
         },
@@ -6380,7 +6363,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -6418,13 +6401,13 @@
           "name": "variants",
           "type": "array",
           "count": 8,
-          "note": "The variations the match is played under, one place each. A place stands empty where none applies.",
+          "note": "The variations the match is played under, one place each.",
           "items": {
             "name": "variant",
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation."
           }
         },
         {
@@ -6436,22 +6419,19 @@
           "name": "teamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 97,
-          "note": "What one side is called where it plays as a standing team, written and padded as above."
+          "size": 97
         },
         {
           "name": "teamTag",
           "type": "string",
           "encoding": "utf8",
-          "size": 25,
-          "note": "The short form of that name, written and padded as above."
+          "size": 25
         },
         {
           "name": "otherTeamName",
           "type": "string",
           "encoding": "utf8",
-          "size": 97,
-          "note": "What the other side is called, under the same terms."
+          "size": 97
         },
         {
           "name": "otherTeamTag",
@@ -6464,15 +6444,13 @@
           "name": "metricsHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "Where a client reports figures about the match, written and padded as above."
+          "size": 256
         },
         {
           "name": "metricsPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "metricsPort",
@@ -6483,15 +6461,13 @@
           "name": "reportingHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "Where a client reports how the match went, written and padded as above."
+          "size": 256
         },
         {
           "name": "reportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "reportingPort",
@@ -6502,15 +6478,13 @@
           "name": "altReportingHost",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "A second, test place to report to, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPort",
@@ -6530,22 +6504,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -6648,7 +6623,7 @@
             {
               "name": "bit14",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "skinParticles",
@@ -6658,7 +6633,7 @@
             {
               "name": "bit16",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "hardwareMetrics",
@@ -6668,7 +6643,7 @@
             {
               "name": "bit18",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "lagMetrics",
@@ -6692,7 +6667,7 @@
             {
               "name": "unused",
               "width": 9,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -6711,7 +6686,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 8,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order: ping use, chat filter, damage figures, active item figures, network figures, hardware figures, server debugging, client debugging.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -7152,7 +7127,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -7302,22 +7277,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -7421,12 +7397,13 @@
             },
             {
               "name": "bit15",
-              "width": 1
+              "width": 1,
+              "note": "Skin-specific particle effects for units in a skin other than the first."
             },
             {
               "name": "bit16",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "networkMetrics",
@@ -7449,7 +7426,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -7462,8 +7440,7 @@
             },
             {
               "name": "unused",
-              "width": 8,
-              "note": "Unused; a server writes zero."
+              "width": 8
             }
           ]
         },
@@ -7482,7 +7459,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 10,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -7536,7 +7513,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -7686,22 +7663,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -7805,12 +7783,13 @@
             },
             {
               "name": "bit15",
-              "width": 1
+              "width": 1,
+              "note": "Skin-specific particle effects for units in a skin other than the first."
             },
             {
               "name": "bit16",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "networkMetrics",
@@ -7833,7 +7812,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -7846,8 +7826,7 @@
             },
             {
               "name": "unused",
-              "width": 8,
-              "note": "Unused; a server writes zero."
+              "width": 8
             }
           ]
         },
@@ -7866,7 +7845,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 11,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -7920,7 +7899,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -8070,22 +8049,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -8189,12 +8169,13 @@
             },
             {
               "name": "bit15",
-              "width": 1
+              "width": 1,
+              "note": "Skin-specific particle effects for units in a skin other than the first."
             },
             {
               "name": "bit16",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "networkMetrics",
@@ -8217,7 +8198,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -8227,7 +8209,7 @@
             {
               "name": "unused",
               "width": 9,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -8246,7 +8228,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 11,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -8300,7 +8282,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -8450,22 +8432,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -8567,7 +8550,7 @@
             {
               "name": "bit14",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "skinParticles",
@@ -8577,7 +8560,7 @@
             {
               "name": "bit16",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "hardwareMetrics",
@@ -8587,7 +8570,7 @@
             {
               "name": "bit18",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "lagMetrics",
@@ -8596,7 +8579,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -8605,8 +8589,7 @@
             },
             {
               "name": "unused",
-              "width": 10,
-              "note": "Unused; a server writes zero."
+              "width": 10
             }
           ]
         },
@@ -8625,7 +8608,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 13,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -8679,7 +8662,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -8829,22 +8812,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -8946,7 +8930,7 @@
             {
               "name": "bit14",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "skinParticles",
@@ -8969,7 +8953,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -8991,8 +8976,7 @@
             },
             {
               "name": "unused",
-              "width": 32,
-              "note": "Unused; a server writes zero."
+              "width": 32
             },
             {
               "name": "unusedHigh",
@@ -9015,7 +8999,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 14,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -9069,7 +9053,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -9219,22 +9203,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -9336,7 +9321,7 @@
             {
               "name": "bit14",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "skinParticles",
@@ -9359,7 +9344,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -9381,8 +9367,7 @@
             },
             {
               "name": "unused",
-              "width": 32,
-              "note": "Unused; a server writes zero."
+              "width": 32
             },
             {
               "name": "unusedHigh",
@@ -9405,7 +9390,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 14,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -9459,7 +9444,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -9609,22 +9594,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -9726,7 +9712,7 @@
             {
               "name": "bit14",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "skinParticles",
@@ -9749,7 +9735,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -9771,8 +9758,7 @@
             },
             {
               "name": "unused",
-              "width": 32,
-              "note": "Unused; a server writes zero."
+              "width": 32
             },
             {
               "name": "unusedHigh",
@@ -9795,7 +9781,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 14,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -9849,7 +9835,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -10006,22 +9992,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -10123,7 +10110,7 @@
             {
               "name": "bit14",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "skinParticles",
@@ -10146,7 +10133,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -10165,7 +10153,7 @@
             {
               "name": "unused",
               "width": 32,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "unusedHigh",
@@ -10188,7 +10176,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 18,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -10242,7 +10230,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -10399,22 +10387,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -10516,7 +10505,7 @@
             {
               "name": "bit14",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "skinParticles",
@@ -10539,7 +10528,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -10557,11 +10547,13 @@
             },
             {
               "name": "bit23",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "bit24",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "bit25",
@@ -10574,8 +10566,7 @@
             },
             {
               "name": "unused",
-              "width": 32,
-              "note": "Unused; a server writes zero."
+              "width": 32
             },
             {
               "name": "unusedHigh",
@@ -10598,7 +10589,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 18,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -10652,7 +10643,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -10809,22 +10800,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -10910,7 +10902,8 @@
             },
             {
               "name": "bit11",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "turretRange",
@@ -10919,7 +10912,8 @@
             },
             {
               "name": "bit13",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "skinParticles",
@@ -10943,7 +10937,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -10966,11 +10961,13 @@
             },
             {
               "name": "bit23",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "bit24",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "clockSync",
@@ -10979,8 +10976,7 @@
             },
             {
               "name": "unused",
-              "width": 32,
-              "note": "Unused; a server writes zero."
+              "width": 32
             },
             {
               "name": "unusedHigh",
@@ -11003,7 +10999,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 18,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -11057,7 +11053,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused; a server writes zero. A client takes the scripted voice-over setting from its own settings."
             }
           ]
         },
@@ -11214,22 +11210,23 @@
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes."
+          "note": "Which display time to hold the note up for, applying only where tips are enabled and shown somewhere. tip, tipColour and tipDuration each select one of the notes, colourings and display times a client defines, tip counted modulo the number of notes. Where a value selects none, or the time is not above zero, a client shows no note."
         },
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown.",
+          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
           "size": 1,
           "bits": [
             {
               "name": "enabled",
               "width": 1,
-              "note": "Set where there is a note."
+              "note": "Set where there is a note. A client shows the note only where this and loadingScreen or inGame are set, and shows none where tip, tipColour or tipDuration names nothing."
             },
             {
               "name": "replay",
-              "width": 1
+              "width": 1,
+              "note": "Of no effect; a client clears it, with enabled, while playing a replay."
             },
             {
               "name": "loadingScreen",
@@ -11315,7 +11312,8 @@
             },
             {
               "name": "bit11",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "turretRange",
@@ -11324,7 +11322,8 @@
             },
             {
               "name": "bit13",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "skinParticles",
@@ -11348,7 +11347,8 @@
             },
             {
               "name": "eventReports",
-              "width": 1
+              "width": 1,
+              "note": "Set, a client sends its reports as event reports; clear, it sends them otherwise, and agreement's reportsToFile applies."
             },
             {
               "name": "logServerAddress",
@@ -11371,11 +11371,13 @@
             },
             {
               "name": "bit23",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "bit24",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "clockSync",
@@ -11384,7 +11386,8 @@
             },
             {
               "name": "bit26",
-              "width": 1
+              "width": 1,
+              "note": "Changes only which options the menu shows."
             },
             {
               "name": "farmBounty",
@@ -11393,7 +11396,8 @@
             },
             {
               "name": "turretsPersist",
-              "width": 1
+              "width": 1,
+              "note": "Turrets stay as objects after they are destroyed."
             },
             {
               "name": "stateFlags",
@@ -11403,7 +11407,7 @@
             {
               "name": "unused",
               "width": 32,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             },
             {
               "name": "unusedHigh",
@@ -11426,7 +11430,7 @@
           "name": "reportingMessages",
           "type": "array",
           "count": 18,
-          "note": "Any nonzero byte marks a report wanted. Zero has no effect.",
+          "note": "Which of the reports a client sends are wanted, one place each, in this order.",
           "items": {
             "name": "wanted",
             "type": "u8",
@@ -11913,7 +11917,7 @@
             {
               "name": "unused",
               "width": 4,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         },
@@ -12048,8 +12052,7 @@
           "name": "altReportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, written and padded as above."
+          "size": 256
         },
         {
           "name": "altReportingPort",

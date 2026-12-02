@@ -15,7 +15,7 @@
         {
           "name": "wantsMetadata",
           "type": "u8",
-          "note": "One: the client wants StreamMetadata."
+          "note": "One."
         },
         {
           "name": "jumpToLatest",
@@ -45,7 +45,7 @@
         {
           "name": "wantsMetadata",
           "type": "u8",
-          "note": "One: the client wants StreamMetadata."
+          "note": "One."
         },
         {
           "name": "jumpToLatest",
@@ -75,7 +75,7 @@
         {
           "name": "wantsMetadata",
           "type": "u8",
-          "note": "One: the client wants StreamMetadata."
+          "note": "One."
         },
         {
           "name": "jumpToLatest",
@@ -96,7 +96,7 @@
     },
     {
       "from": "1.0.0.150",
-      "until": "1.0.0.151",
+      "until": "3.01.0.1",
       "channel": "requests",
       "command": 231,
       "direction": "clientToServer",
@@ -106,35 +106,6 @@
           "name": "wantsMetadata",
           "type": "u8",
           "note": "One: the client wants StreamMetadata."
-        },
-        {
-          "name": "jumpToLatest",
-          "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
-        },
-        {
-          "name": "fromChunk",
-          "type": "u32",
-          "note": "The first chunk wanted: one past the highest the client holds, 1 at first."
-        },
-        {
-          "name": "fromKeyFrame",
-          "type": "u32",
-          "note": "The first key frame wanted: one past the latest the client holds, 1 at first."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.151",
-      "until": "3.01.0.1",
-      "channel": "requests",
-      "command": 231,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "wantsMetadata",
-          "type": "u8"
         },
         {
           "name": "jumpToLatest",
@@ -163,7 +134,8 @@
       "fields": [
         {
           "name": "wantsMetadata",
-          "type": "u8"
+          "type": "u8",
+          "note": "One: the client wants StreamMetadata."
         },
         {
           "name": "jumpToLatest",
@@ -215,36 +187,7 @@
     },
     {
       "from": "3.04.0.78",
-      "until": "3.6.0.388",
-      "channel": "requests",
-      "command": 234,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "wantsMetadata",
-          "type": "u8"
-        },
-        {
-          "name": "jumpToLatest",
-          "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
-        },
-        {
-          "name": "fromChunk",
-          "type": "u32",
-          "note": "The first chunk wanted: one past the highest the client holds, 1 at first."
-        },
-        {
-          "name": "fromKeyFrame",
-          "type": "u32",
-          "note": "The first key frame wanted: one past the latest the client holds, 1 at first."
-        }
-      ]
-    },
-    {
-      "from": "3.6.0.388",
-      "until": "3.11.0.306",
+      "until": "3.13.0.399",
       "channel": "requests",
       "command": 234,
       "direction": "clientToServer",
@@ -254,35 +197,6 @@
           "name": "wantsMetadata",
           "type": "u8",
           "note": "One: the client wants StreamMetadata."
-        },
-        {
-          "name": "jumpToLatest",
-          "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
-        },
-        {
-          "name": "fromChunk",
-          "type": "u32",
-          "note": "The first chunk wanted: one past the highest the client holds, 1 at first."
-        },
-        {
-          "name": "fromKeyFrame",
-          "type": "u32",
-          "note": "The first key frame wanted: one past the latest the client holds, 1 at first."
-        }
-      ]
-    },
-    {
-      "from": "3.11.0.306",
-      "until": "3.13.0.399",
-      "channel": "requests",
-      "command": 234,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "wantsMetadata",
-          "type": "u8"
         },
         {
           "name": "jumpToLatest",
@@ -342,7 +256,8 @@
       "fields": [
         {
           "name": "wantsMetadata",
-          "type": "u8"
+          "type": "u8",
+          "note": "One: the client wants StreamMetadata."
         },
         {
           "name": "jumpToLatest",
@@ -363,36 +278,7 @@
     },
     {
       "from": "4.1.0.171",
-      "until": "4.4.0.1858",
-      "channel": "requests",
-      "command": 233,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "wantsMetadata",
-          "type": "u8"
-        },
-        {
-          "name": "jumpToLatest",
-          "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
-        },
-        {
-          "name": "fromChunk",
-          "type": "u32",
-          "note": "The first chunk wanted: one past the highest the client holds, 1 at first."
-        },
-        {
-          "name": "fromKeyFrame",
-          "type": "u32",
-          "note": "The first key frame wanted: one past the latest the client holds, 1 at first."
-        }
-      ]
-    },
-    {
-      "from": "4.4.0.1858",
-      "until": "4.5.0.260",
+      "until": "4.11.0.386",
       "channel": "requests",
       "command": 233,
       "direction": "clientToServer",
@@ -421,35 +307,6 @@
       ]
     },
     {
-      "from": "4.5.0.260",
-      "until": "4.11.0.386",
-      "channel": "requests",
-      "command": 233,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "wantsMetadata",
-          "type": "u8"
-        },
-        {
-          "name": "jumpToLatest",
-          "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
-        },
-        {
-          "name": "fromChunk",
-          "type": "u32",
-          "note": "The first chunk wanted: one past the highest the client holds, 1 at first."
-        },
-        {
-          "name": "fromKeyFrame",
-          "type": "u32",
-          "note": "The first key frame wanted: one past the latest the client holds, 1 at first."
-        }
-      ]
-    },
-    {
       "from": "4.11.0.386",
       "until": "4.17.0.233",
       "channel": "requests",
@@ -459,7 +316,8 @@
       "fields": [
         {
           "name": "wantsMetadata",
-          "type": "u8"
+          "type": "u8",
+          "note": "One: the client wants StreamMetadata."
         },
         {
           "name": "jumpToLatest",

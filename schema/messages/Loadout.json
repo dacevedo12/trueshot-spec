@@ -1457,7 +1457,6 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Whether it also says what the champion's wards look like is not recorded.",
       "fields": [
         {
           "name": "runes",
@@ -1565,7 +1564,6 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Whether it also says what the champion's wards look like is not recorded.",
       "fields": [
         {
           "name": "runes",
@@ -1672,7 +1670,6 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Whether it also says what the champion's wards look like is not recorded.",
       "fields": [
         {
           "name": "runes",
@@ -1965,7 +1962,7 @@
           "name": "summonersAgain",
           "type": "array",
           "count": 2,
-          "note": "The same two spells a second time. A server writes them twice, and both runs agree.",
+          "note": "The same two spells a second time.",
           "items": {
             "name": "summoner",
             "type": "u32",

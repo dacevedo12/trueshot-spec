@@ -6,6 +6,36 @@
   "revisions": [
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 127,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "The circle's centre, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "The centre's height, in world units."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "The circle's centre, in world units."
+        },
+        {
+          "name": "radius",
+          "type": "f32",
+          "note": "The circle's radius, in world units."
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "0.9.25.36",
       "channel": "events",
       "command": 127,
@@ -63,7 +93,8 @@
           "type": "f32",
           "note": "The circle's radius, in world units. Zero lifts the bounds; a negative radius counts as zero."
         }
-      ]
+      ],
+      "note": "A client keeps its camera within the circle, and nothing else."
     },
     {
       "from": "1.0.0.25",
@@ -124,7 +155,8 @@
           "type": "f32",
           "note": "The circle's radius, in world units. Zero lifts the bounds; a negative radius counts as zero."
         }
-      ]
+      ],
+      "note": "A client keeps its camera within the circle, and nothing else."
     },
     {
       "from": "1.0.0.63",
@@ -154,11 +186,12 @@
           "type": "f32",
           "note": "The circle's radius, in world units. Zero lifts the bounds; a negative radius counts as zero."
         }
-      ]
+      ],
+      "note": "A client keeps its camera within the circle, and nothing else."
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.75",
+      "until": "1.0.0.82",
       "channel": "events",
       "command": 130,
       "direction": "serverToClient",
@@ -188,67 +221,7 @@
       "note": "A client keeps its camera within the circle, and nothing else."
     },
     {
-      "from": "1.0.0.75",
-      "until": "1.0.0.82",
-      "channel": "events",
-      "command": 130,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "The circle's centre, in world units."
-        },
-        {
-          "name": "y",
-          "type": "f32",
-          "note": "The centre's height, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "The circle's centre, in world units."
-        },
-        {
-          "name": "radius",
-          "type": "f32",
-          "note": "The circle's radius, in world units. Zero lifts the bounds; a negative radius counts as zero."
-        }
-      ]
-    },
-    {
       "from": "1.0.0.82",
-      "until": "1.0.0.86",
-      "channel": "events",
-      "command": 134,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "The circle's centre, in world units."
-        },
-        {
-          "name": "y",
-          "type": "f32",
-          "note": "The centre's height, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "The circle's centre, in world units."
-        },
-        {
-          "name": "radius",
-          "type": "f32",
-          "note": "The circle's radius, in world units. Zero lifts the bounds; a negative radius counts as zero."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 134,
@@ -496,7 +469,8 @@
           "name": "camera",
           "type": "u8"
         }
-      ]
+      ],
+      "note": "A client pulls an order to a point outside onto the circle's edge before sending it, and drops an order at an object outside."
     },
     {
       "from": "1.0.0.126",
@@ -566,7 +540,8 @@
           "name": "camera",
           "type": "u8"
         }
-      ]
+      ],
+      "note": "A client pulls an order to a point outside onto the circle's edge before sending it, and drops an order at an object outside."
     },
     {
       "from": "1.0.0.132",
@@ -635,9 +610,10 @@
         {
           "name": "camera",
           "type": "u8",
-          "note": "Set to keep the camera within the circle too. Clear leaves the camera as it was, bound or not. Any nonzero value sets it."
+          "note": "Set to keep the camera within the circle too."
         }
-      ]
+      ],
+      "note": "A client pulls an order to a point outside onto the circle's edge before sending it, and drops an order at an object outside."
     },
     {
       "from": "1.0.0.147",
@@ -675,17 +651,18 @@
             {
               "name": "camera",
               "width": 1,
-              "note": "Set to keep the camera within the circle too. Clear leaves the camera as it was, bound or not."
+              "note": "Set to keep the camera within the circle too."
             },
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "What else the circle holds."
         }
-      ]
+      ],
+      "note": "A client pulls an order to a point outside onto the circle's edge before sending it, and drops an order at an object outside."
     },
     {
       "from": "1.0.0.150",

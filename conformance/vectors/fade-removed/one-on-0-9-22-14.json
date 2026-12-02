@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "FadeRemoved",
+  "version": "0.9.22.14",
+  "note": "Laid out as a 0.9.22.14 client takes it: the bytes of the 0.9.25.24 vector one-on-0-9-25-24, which reads the same.",
+  "bytes": "8a000000010000400700",
+  "fields": {
+    "command": 138,
+    "padding": "000000",
+    "netId": 1073741825,
+    "fade": 7
+  }
+}

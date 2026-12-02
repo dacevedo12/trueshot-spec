@@ -6,6 +6,26 @@
   "revisions": [
     {
       "from": "3.9.0.491",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 264,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "radius",
+          "type": "f32",
+          "note": "The ring's radius, in world units."
+        },
+        {
+          "name": "secondRadius",
+          "type": "f32",
+          "note": "A second ring's radius, in world units, drawn where above zero."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
       "until": "4.5.0.260",
       "channel": "events",
       "command": 264,

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpellOffsetTargetChanged",
+  "version": "1.0.0.124",
+  "note": "Laid out as a 1.0.0.124 client takes it: the bytes of the 1.0.0.126 vector one-on-1-0-0-126, which reads the same.",
+  "bytes": "37010000400102000040",
+  "fields": {
+    "command": 55,
+    "netId": 1073741825,
+    "target": 1073741826,
+    "which": {
+      "slot": 1,
+      "summonerSlots": 0
+    }
+  }
+}

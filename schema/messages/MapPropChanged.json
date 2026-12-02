@@ -494,13 +494,15 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What changes.",
+          "note": "What changes. A client does nothing for any other value, nor where prop names no prop it holds.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look"
@@ -608,7 +610,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name ends at its first zero byte; the bytes after it carry no meaning."
+          "note": "A name."
         },
         {
           "name": "first",
@@ -639,7 +641,8 @@
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look"
@@ -676,7 +679,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name ends at its first zero byte; the bytes after it carry no meaning."
+          "note": "A name."
         },
         {
           "name": "first",
@@ -707,7 +710,8 @@
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look"
@@ -744,7 +748,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name ends at its first zero byte; the bytes after it carry no meaning."
+          "note": "A name."
         },
         {
           "name": "first",
@@ -775,7 +779,8 @@
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look"
@@ -812,7 +817,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name ends at its first zero byte; the bytes after it carry no meaning."
+          "note": "A name."
         },
         {
           "name": "first",
@@ -843,7 +848,8 @@
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look"
@@ -880,7 +886,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name ends at its first zero byte; the bytes after it carry no meaning."
+          "note": "A name."
         },
         {
           "name": "first",
@@ -911,7 +917,8 @@
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look"
@@ -1019,7 +1026,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name ends at its first zero byte; the bytes after it carry no meaning."
+          "note": "A name."
         },
         {
           "name": "first",
@@ -1050,7 +1057,8 @@
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look"
@@ -1087,7 +1095,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name ends at its first zero byte; the bytes after it carry no meaning."
+          "note": "A name."
         },
         {
           "name": "first",
@@ -1118,7 +1126,8 @@
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look"
@@ -1250,13 +1259,15 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What changes.",
+          "note": "What changes. A client does nothing for any other value, nor where prop names no prop it holds.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look"
@@ -1317,13 +1328,15 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What changes.",
+          "note": "What changes. A client does nothing for any other value, nor where prop names no prop it holds.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look"
@@ -1456,13 +1469,15 @@
         {
           "name": "change",
           "type": "u8",
-          "note": "What changes.",
+          "note": "What changes. A client does nothing for any other value, nor where prop names no prop it holds.",
           "values": {
             "0": {
-              "name": "animate"
+              "name": "animate",
+              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look",
@@ -1589,19 +1604,21 @@
         },
         {
           "name": "value",
-          "type": "u32"
+          "type": "u32",
+          "note": "A value the change uses: for animate, the animation's flags."
         },
         {
           "name": "change",
           "type": "u8",
-          "note": "What changes.",
+          "note": "What changes. A client does nothing for any other value, nor where prop names no prop it holds.",
           "values": {
             "0": {
               "name": "animate",
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look",
@@ -1729,19 +1746,21 @@
         },
         {
           "name": "value",
-          "type": "u32"
+          "type": "u32",
+          "note": "A value the change uses: for animate, the animation's flags."
         },
         {
           "name": "change",
           "type": "u8",
-          "note": "What changes.",
+          "note": "What changes. A client does nothing for any other value, nor where prop names no prop it holds.",
           "values": {
             "0": {
               "name": "animate",
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look",
@@ -1798,19 +1817,21 @@
         },
         {
           "name": "value",
-          "type": "u32"
+          "type": "u32",
+          "note": "A value the change uses: for animate, the animation's flags."
         },
         {
           "name": "change",
           "type": "u8",
-          "note": "What changes.",
+          "note": "What changes. A client does nothing for any other value, nor where prop names no prop it holds.",
           "values": {
             "0": {
               "name": "animate",
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look",
@@ -1938,19 +1959,21 @@
         },
         {
           "name": "value",
-          "type": "u32"
+          "type": "u32",
+          "note": "A value the change uses: for animate, the animation's flags."
         },
         {
           "name": "change",
           "type": "u8",
-          "note": "What changes.",
+          "note": "What changes. A client does nothing for any other value, nor where prop names no prop it holds.",
           "values": {
             "0": {
               "name": "animate",
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look",
@@ -2007,19 +2030,21 @@
         },
         {
           "name": "value",
-          "type": "u32"
+          "type": "u32",
+          "note": "A value the change uses: for animate, the animation's flags."
         },
         {
           "name": "change",
           "type": "u8",
-          "note": "What changes.",
+          "note": "What changes. A client does nothing for any other value, nor where prop names no prop it holds.",
           "values": {
             "0": {
               "name": "animate",
               "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
             },
             "1": {
-              "name": "linkEffect"
+              "name": "linkEffect",
+              "note": "Drive the prop's particle value effect from capture point point; a client refuses the change where option is not zero. name, first, second and value have no effect."
             },
             "2": {
               "name": "look",
@@ -2167,17 +2192,17 @@
         {
           "name": "byteA",
           "type": "u8",
-          "note": "For kind 1, not zero to remove the prop once the movements end. For kind 2, the change applies only where it is zero."
+          "note": "For kind 1, not zero to remove the prop once the movements end."
         },
         {
           "name": "byteB",
           "type": "u8",
-          "note": "For kind 2, which of the prop's particle values to drive. Otherwise unused."
+          "note": "For kind 2, which of the prop's particle values to drive."
         },
         {
           "name": "byteC",
           "type": "u8",
-          "note": "For kind 2, the capture point whose state drives it. Otherwise unused."
+          "note": "For kind 2, the capture point whose state drives it."
         }
       ]
     },

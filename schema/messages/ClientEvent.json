@@ -496,7 +496,8 @@
         },
         {
           "name": "subject",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit the event is about."
         },
         {
           "name": "damage",
@@ -550,7 +551,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -599,7 +601,8 @@
           "present": {
             "when": "event",
             "equals": 20
-          }
+          },
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "critical",
@@ -688,11 +691,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -748,11 +753,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -782,12 +789,12 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -802,8 +809,7 @@
           "fields": [
             {
               "name": "unused",
-              "type": "f32",
-              "note": "A server writes zero."
+              "type": "f32"
             }
           ]
         }
@@ -951,7 +957,8 @@
         },
         {
           "name": "subject",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit the event is about."
         },
         {
           "name": "damage",
@@ -1005,7 +1012,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -1054,7 +1062,8 @@
           "present": {
             "when": "event",
             "equals": [20, 62]
-          }
+          },
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "critical",
@@ -1143,11 +1152,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -1203,11 +1214,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -1237,12 +1250,12 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -1257,8 +1270,7 @@
           "fields": [
             {
               "name": "unused",
-              "type": "f32",
-              "note": "A server writes zero."
+              "type": "f32"
             }
           ]
         }
@@ -1406,7 +1418,8 @@
         },
         {
           "name": "subject",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit the event is about."
         },
         {
           "name": "damage",
@@ -1460,7 +1473,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -1509,7 +1523,8 @@
           "present": {
             "when": "event",
             "equals": [20, 62]
-          }
+          },
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "critical",
@@ -1598,11 +1613,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -1658,11 +1675,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -1692,17 +1711,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -1717,8 +1736,7 @@
           "fields": [
             {
               "name": "unused",
-              "type": "f32",
-              "note": "A server writes zero."
+              "type": "f32"
             }
           ]
         }
@@ -2414,7 +2432,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -2434,7 +2453,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -2465,7 +2485,8 @@
           "present": {
             "when": "event",
             "equals": [20, 62]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -2561,11 +2582,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -2624,11 +2647,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -2690,7 +2715,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A server writes zero."
+              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
             }
           ]
         }
@@ -2901,7 +2926,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -2921,7 +2947,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -2952,7 +2979,8 @@
           "present": {
             "when": "event",
             "equals": [20, 62]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -3048,11 +3076,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -3111,11 +3141,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -3177,7 +3209,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A server writes zero."
+              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
             }
           ]
         }
@@ -4379,7 +4411,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -4399,7 +4432,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -4430,7 +4464,8 @@
           "present": {
             "when": "event",
             "equals": [20, 62]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -4526,11 +4561,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -4589,11 +4626,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -4654,8 +4693,7 @@
           "fields": [
             {
               "name": "unused",
-              "type": "f32",
-              "note": "A server writes zero."
+              "type": "f32"
             }
           ]
         }
@@ -5368,7 +5406,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -5388,7 +5427,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -5419,7 +5459,8 @@
           "present": {
             "when": "event",
             "equals": [20, 62]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -5515,11 +5556,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -5578,11 +5621,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -5645,7 +5690,7 @@
               "name": "unread",
               "type": "bytes",
               "size": 8,
-              "note": "A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             },
             {
               "name": "list",
@@ -5861,7 +5906,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -5881,7 +5927,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -5912,7 +5959,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -6008,11 +6056,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -6071,11 +6121,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -6138,7 +6190,7 @@
               "name": "unread",
               "type": "bytes",
               "size": 8,
-              "note": "A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             },
             {
               "name": "list",
@@ -6354,7 +6406,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -6374,7 +6427,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -6405,7 +6459,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -6501,11 +6556,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -6564,11 +6621,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -6631,7 +6690,7 @@
               "name": "unread",
               "type": "bytes",
               "size": 8,
-              "note": "A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             },
             {
               "name": "list",
@@ -6853,7 +6912,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -6873,7 +6933,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -6904,7 +6965,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -7000,11 +7062,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -7063,11 +7127,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -7130,7 +7196,7 @@
               "name": "unread",
               "type": "bytes",
               "size": 8,
-              "note": "A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             },
             {
               "name": "list",
@@ -7352,7 +7418,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -7372,7 +7439,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -7403,7 +7471,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -7499,11 +7568,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -7562,11 +7633,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -7629,7 +7702,7 @@
               "name": "unread",
               "type": "bytes",
               "size": 8,
-              "note": "A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             },
             {
               "name": "list",
@@ -7851,7 +7924,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -7871,7 +7945,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -7902,7 +7977,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -7998,11 +8074,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -8061,11 +8139,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -8128,7 +8208,7 @@
               "name": "unread",
               "type": "bytes",
               "size": 8,
-              "note": "A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             },
             {
               "name": "list",
@@ -8806,7 +8886,8 @@
         },
         {
           "name": "subject",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit the event is about."
         },
         {
           "name": "damage",
@@ -8868,7 +8949,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -8888,7 +8970,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -8919,7 +9002,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -9015,11 +9099,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -9078,11 +9164,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -9143,8 +9231,7 @@
             {
               "name": "unread",
               "type": "bytes",
-              "size": 8,
-              "note": "A server writes zero."
+              "size": 8
             },
             {
               "name": "list",
@@ -9309,7 +9396,8 @@
         },
         {
           "name": "subject",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit the event is about."
         },
         {
           "name": "damage",
@@ -9371,7 +9459,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -9391,7 +9480,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -9422,7 +9512,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -9518,11 +9609,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -9581,11 +9674,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -9646,8 +9741,7 @@
             {
               "name": "unread",
               "type": "bytes",
-              "size": 8,
-              "note": "A server writes zero."
+              "size": 8
             },
             {
               "name": "list",
@@ -9812,7 +9906,8 @@
         },
         {
           "name": "subject",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit the event is about."
         },
         {
           "name": "damage",
@@ -9874,7 +9969,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -9894,7 +9990,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -9925,7 +10022,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -10021,11 +10119,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -10084,11 +10184,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -10149,8 +10251,7 @@
             {
               "name": "unread",
               "type": "bytes",
-              "size": 8,
-              "note": "A server writes zero."
+              "size": 8
             },
             {
               "name": "list",
@@ -10339,7 +10440,8 @@
         },
         {
           "name": "subject",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit the event is about."
         },
         {
           "name": "damage",
@@ -10401,7 +10503,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -10421,7 +10524,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -10452,7 +10556,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -10548,11 +10653,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -10611,11 +10718,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -10876,7 +10985,8 @@
         },
         {
           "name": "subject",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit the event is about."
         },
         {
           "name": "damage",
@@ -10938,7 +11048,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -10958,7 +11069,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -10989,7 +11101,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -11085,11 +11198,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -11148,11 +11263,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -12023,7 +12140,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -12043,7 +12161,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -12074,7 +12193,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -12170,11 +12290,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -12233,11 +12355,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -12571,7 +12695,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -12591,7 +12716,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -12622,7 +12748,8 @@
           "present": {
             "when": "event",
             "equals": [20, 67]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -12718,11 +12845,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -12781,11 +12910,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -13074,7 +13205,7 @@
         {
           "name": "stageExtra",
           "type": "u8",
-          "note": "Read with the stage and shown nowhere; a server writes zero.",
+          "note": "Read with the stage and shown nowhere.",
           "present": {
             "when": "event",
             "equals": 3
@@ -13084,7 +13215,7 @@
           "name": "stagePadding",
           "type": "bytes",
           "size": 3,
-          "note": "Unused; a server writes zero.",
+          "note": "Unused.",
           "present": {
             "when": "event",
             "equals": 3
@@ -13150,7 +13281,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -13170,7 +13302,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -13201,7 +13334,8 @@
           "present": {
             "when": "event",
             "equals": [23, 75]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -13297,11 +13431,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -13360,11 +13496,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -14251,7 +14389,7 @@
         {
           "name": "stageExtra",
           "type": "u8",
-          "note": "Read with the stage and shown nowhere; a server writes zero.",
+          "note": "Read with the stage and shown nowhere.",
           "present": {
             "when": "event",
             "equals": [3, 4]
@@ -14261,7 +14399,7 @@
           "name": "stagePadding",
           "type": "bytes",
           "size": 3,
-          "note": "Unused; a server writes zero.",
+          "note": "Unused.",
           "present": {
             "when": "event",
             "equals": [3, 4]
@@ -14327,7 +14465,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -14347,7 +14486,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -14378,7 +14518,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -14474,11 +14615,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -14537,11 +14680,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -14895,7 +15040,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -14915,7 +15061,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -14946,7 +15093,8 @@
           "present": {
             "when": "event",
             "equals": [23, 75]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -15042,11 +15190,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -15105,11 +15255,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -15466,7 +15618,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -15486,7 +15639,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -15517,7 +15671,8 @@
           "present": {
             "when": "event",
             "equals": [23, 75]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -15613,11 +15768,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -15676,11 +15833,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -15784,12 +15943,14 @@
             {
               "name": "first",
               "type": "bytes",
-              "size": 28
+              "size": 28,
+              "note": "As a client lays a short text out: four bytes it ignores, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
             },
             {
               "name": "second",
               "type": "bytes",
-              "size": 28
+              "size": 28,
+              "note": "As a client lays a short text out: four bytes it ignores, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
             }
           ]
         }
@@ -16068,7 +16229,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -16088,7 +16250,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -16119,7 +16282,8 @@
           "present": {
             "when": "event",
             "equals": [23, 75]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -16215,11 +16379,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -16278,11 +16444,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -16386,12 +16554,14 @@
             {
               "name": "first",
               "type": "bytes",
-              "size": 28
+              "size": 28,
+              "note": "As a client lays a short text out: four bytes it ignores, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
             },
             {
               "name": "second",
               "type": "bytes",
-              "size": 28
+              "size": 28,
+              "note": "As a client lays a short text out: four bytes it ignores, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
             }
           ]
         }
@@ -16610,7 +16780,8 @@
         },
         {
           "name": "other",
-          "type": "u32"
+          "type": "u32",
+          "note": "A second unit the event names."
         },
         {
           "name": "stage",
@@ -16680,7 +16851,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -16700,7 +16872,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -16731,7 +16904,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -16827,11 +17001,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -16890,11 +17066,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -16998,12 +17176,14 @@
             {
               "name": "first",
               "type": "bytes",
-              "size": 28
+              "size": 28,
+              "note": "As a client lays a short text out: four bytes it ignores, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
             },
             {
               "name": "second",
               "type": "bytes",
-              "size": 28
+              "size": 28,
+              "note": "As a client lays a short text out: four bytes it ignores, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
             },
             {
               "name": "side",
@@ -17227,7 +17407,8 @@
         },
         {
           "name": "other",
-          "type": "u32"
+          "type": "u32",
+          "note": "A second unit the event names."
         },
         {
           "name": "stage",
@@ -17297,7 +17478,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "parent",
@@ -17317,7 +17499,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -17348,7 +17531,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -17444,11 +17628,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -17507,11 +17693,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused; a client reads nothing here."
             }
           ]
         },
@@ -17615,12 +17803,14 @@
             {
               "name": "first",
               "type": "bytes",
-              "size": 28
+              "size": 28,
+              "note": "As a client lays a short text out: four bytes it ignores, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
             },
             {
               "name": "second",
               "type": "bytes",
-              "size": 28
+              "size": 28,
+              "note": "As a client lays a short text out: four bytes it ignores, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
             },
             {
               "name": "side",
@@ -18473,7 +18663,8 @@
         },
         {
           "name": "other",
-          "type": "u32"
+          "type": "u32",
+          "note": "A second unit the event names."
         },
         {
           "name": "stage",
@@ -18481,7 +18672,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -18563,7 +18755,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -18594,7 +18787,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -18690,11 +18884,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -18753,11 +18949,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -19104,7 +19302,8 @@
         },
         {
           "name": "other",
-          "type": "u32"
+          "type": "u32",
+          "note": "A second unit the event names."
         },
         {
           "name": "stage",
@@ -19112,7 +19311,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -19194,7 +19394,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -19225,7 +19426,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -19321,11 +19523,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -19384,11 +19588,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -19760,7 +19966,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -19842,7 +20049,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -19873,7 +20081,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -19969,11 +20178,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -20032,11 +20243,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -20405,7 +20618,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -20487,7 +20701,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -20518,7 +20733,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -20614,11 +20830,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -20677,11 +20895,13 @@
             },
             {
               "name": "unused",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
-              "type": "u32"
+              "type": "u32",
+              "note": "Unused."
             }
           ]
         },
@@ -21050,7 +21270,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -21132,7 +21353,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -21163,7 +21385,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -21250,7 +21473,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "parent",
@@ -21266,7 +21489,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "What it means is not recorded for this range."
                 },
                 {
                   "name": "category",
@@ -21280,7 +21503,7 @@
                 {
                   "name": "unused",
                   "width": 1,
-                  "note": "Unused; a server writes zero."
+                  "note": "Unused."
                 }
               ]
             }
@@ -21332,7 +21555,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "parent",
@@ -21348,7 +21571,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "What it means is not recorded for this range."
                 },
                 {
                   "name": "category",
@@ -21362,7 +21585,7 @@
                 {
                   "name": "unused",
                   "width": 1,
-                  "note": "Unused; a server writes zero."
+                  "note": "Unused."
                 }
               ]
             }
@@ -21797,7 +22020,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -21879,7 +22103,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -21910,7 +22135,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -21997,7 +22223,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "parent",
@@ -22013,7 +22239,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "What it means is not recorded for this range."
                 },
                 {
                   "name": "category",
@@ -22027,7 +22253,7 @@
                 {
                   "name": "unused",
                   "width": 1,
-                  "note": "Unused; a server writes zero."
+                  "note": "Unused."
                 }
               ]
             }
@@ -22079,7 +22305,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "parent",
@@ -22095,7 +22321,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "What it means is not recorded for this range."
                 },
                 {
                   "name": "category",
@@ -22109,7 +22335,7 @@
                 {
                   "name": "unused",
                   "width": 1,
-                  "note": "Unused; a server writes zero."
+                  "note": "Unused."
                 }
               ]
             }
@@ -22550,7 +22776,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -22632,7 +22859,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -22663,7 +22891,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76, 122, 123]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -22750,7 +22979,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "parent",
@@ -22766,7 +22995,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "What it means is not recorded for this range."
                 },
                 {
                   "name": "category",
@@ -22780,7 +23009,7 @@
                 {
                   "name": "unused",
                   "width": 1,
-                  "note": "Unused; a server writes zero."
+                  "note": "Unused."
                 }
               ]
             }
@@ -22832,7 +23061,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "parent",
@@ -22848,7 +23077,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "What it means is not recorded for this range."
                 },
                 {
                   "name": "category",
@@ -22862,7 +23091,7 @@
                 {
                   "name": "unused",
                   "width": 1,
-                  "note": "Unused; a server writes zero."
+                  "note": "Unused."
                 }
               ]
             }
@@ -24063,7 +24292,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -24146,7 +24376,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -24177,7 +24408,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76, 122, 123]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -24284,7 +24516,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -24366,7 +24599,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -24817,7 +25051,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -24900,7 +25135,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -24931,7 +25167,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76, 78, 122, 123]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -25038,7 +25275,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -25120,7 +25358,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -25511,7 +25750,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -25594,7 +25834,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -25625,7 +25866,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76, 78, 122, 123]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -25732,7 +25974,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -25814,7 +26057,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -26147,7 +26391,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -26230,7 +26475,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -26261,7 +26507,8 @@
           "present": {
             "when": "event",
             "equals": [24, 76, 78, 131, 132]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -26368,7 +26615,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -26450,7 +26698,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -27434,7 +27683,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -27517,7 +27767,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -27548,7 +27799,8 @@
           "present": {
             "when": "event",
             "equals": [25, 77, 79, 132, 133]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -27655,7 +27907,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -27737,7 +27990,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -28768,7 +29022,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -28849,7 +29104,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -28880,7 +29136,8 @@
           "present": {
             "when": "event",
             "equals": [25, 78, 79, 80, 82, 135, 136]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -28990,7 +29247,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -29070,7 +29328,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -29436,7 +29695,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -29517,7 +29777,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -29548,7 +29809,8 @@
           "present": {
             "when": "event",
             "equals": [25, 78, 79, 80, 82, 137, 138]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -29658,7 +29920,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -29738,7 +30001,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -30107,7 +30371,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -30191,7 +30456,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -30222,7 +30488,8 @@
           "present": {
             "when": "event",
             "equals": [25, 78, 79, 80, 82, 83, 138, 139]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -30335,7 +30602,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -30418,7 +30686,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -31479,7 +31748,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -31563,7 +31833,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -31594,7 +31865,8 @@
           "present": {
             "when": "event",
             "equals": [26, 81, 82, 83, 85, 86, 141, 142]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -31707,7 +31979,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -31790,7 +32063,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -32163,7 +32437,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -32247,7 +32522,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -32278,7 +32554,8 @@
           "present": {
             "when": "event",
             "equals": [26, 85, 86, 87, 89, 90, 145, 146]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -32391,7 +32668,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -32474,7 +32752,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -33560,7 +33839,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -33644,7 +33924,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -33675,7 +33956,8 @@
           "present": {
             "when": "event",
             "equals": [25, 86, 87, 88, 90, 91, 149, 150]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -33717,7 +33999,7 @@
             {
               "name": "subDetail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -33793,7 +34075,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -33876,7 +34159,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -33895,7 +34179,7 @@
         {
           "name": "extra",
           "type": "bytes",
-          "note": "What it carries is not recorded for this range; a server writes zero.",
+          "note": "What it carries is not recorded for this range.",
           "size": 8,
           "present": {
             "when": "event",
@@ -34289,7 +34573,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -34373,7 +34658,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -34404,7 +34690,8 @@
           "present": {
             "when": "event",
             "equals": [25, 86, 87, 88, 90, 91, 151, 152]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -34446,7 +34733,7 @@
             {
               "name": "subDetail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -34522,7 +34809,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -34605,7 +34893,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -34624,7 +34913,7 @@
         {
           "name": "extra",
           "type": "bytes",
-          "note": "What it carries is not recorded for this range; a server writes zero.",
+          "note": "What it carries is not recorded for this range.",
           "size": 8,
           "present": {
             "when": "event",
@@ -35021,7 +35310,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -35105,7 +35395,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -35136,7 +35427,8 @@
           "present": {
             "when": "event",
             "equals": [25, 86, 87, 88, 90, 91, 151, 152]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -35178,7 +35470,7 @@
             {
               "name": "subDetail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -35254,7 +35546,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -35337,7 +35630,8 @@
                 },
                 {
                   "name": "category",
-                  "width": 4
+                  "width": 4,
+                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                 },
                 {
                   "name": "spellLevel",
@@ -36514,7 +36808,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -36625,7 +36920,8 @@
           "present": {
             "when": "event",
             "equals": [25, 86, 87, 88, 90, 91, 151, 152]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -37019,7 +37315,7 @@
             {
               "name": "substitute",
               "type": "u32",
-              "note": "The item shown in its place."
+              "note": "The item shown in its place. A client reads it only where enabled is nonzero; a server otherwise repeats original."
             }
           ]
         }
@@ -37246,7 +37542,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -37357,7 +37654,8 @@
           "present": {
             "when": "event",
             "equals": [25, 87, 88, 89, 91, 92, 152, 153]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -37751,7 +38049,7 @@
             {
               "name": "substitute",
               "type": "u32",
-              "note": "The item shown in its place."
+              "note": "The item shown in its place. A client reads it only where enabled is nonzero; a server otherwise repeats original."
             }
           ]
         }
@@ -37978,7 +38276,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -38089,7 +38388,8 @@
           "present": {
             "when": "event",
             "equals": [25, 87, 88, 89, 91, 92, 152, 153]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -38483,7 +38783,7 @@
             {
               "name": "substitute",
               "type": "u32",
-              "note": "The item shown in its place."
+              "note": "The item shown in its place. A client reads it only where enabled is nonzero; a server otherwise repeats original."
             }
           ]
         }
@@ -38710,7 +39010,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -38821,7 +39122,8 @@
           "present": {
             "when": "event",
             "equals": [25, 87, 88, 89, 91, 92, 153, 154]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -39215,7 +39517,7 @@
             {
               "name": "substitute",
               "type": "u32",
-              "note": "The item shown in its place."
+              "note": "The item shown in its place. A client reads it only where enabled is nonzero; a server otherwise repeats original."
             }
           ]
         }
@@ -39445,7 +39747,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -39556,7 +39859,8 @@
           "present": {
             "when": "event",
             "equals": [25, 87, 88, 89, 92, 93, 154, 155]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -39950,7 +40254,7 @@
             {
               "name": "substitute",
               "type": "u32",
-              "note": "The item shown in its place."
+              "note": "The item shown in its place. A client reads it only where enabled is nonzero; a server otherwise repeats original."
             }
           ]
         },
@@ -39965,7 +40269,8 @@
           "fields": [
             {
               "name": "item",
-              "type": "u32"
+              "type": "u32",
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "part",
@@ -40204,7 +40509,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -40315,7 +40621,8 @@
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 158, 159]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -40709,7 +41016,7 @@
             {
               "name": "substitute",
               "type": "u32",
-              "note": "The item shown in its place."
+              "note": "The item shown in its place. A client reads it only where enabled is nonzero; a server otherwise repeats original."
             }
           ]
         },
@@ -40724,7 +41031,8 @@
           "fields": [
             {
               "name": "item",
-              "type": "u32"
+              "type": "u32",
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "part",
@@ -40963,7 +41271,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -41074,7 +41383,8 @@
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 159, 160]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -41468,7 +41778,7 @@
             {
               "name": "substitute",
               "type": "u32",
-              "note": "The item shown in its place."
+              "note": "The item shown in its place. A client reads it only where enabled is nonzero; a server otherwise repeats original."
             }
           ]
         },
@@ -41483,7 +41793,8 @@
           "fields": [
             {
               "name": "item",
-              "type": "u32"
+              "type": "u32",
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "parts",
@@ -41493,7 +41804,8 @@
                 "name": "part",
                 "type": "u32",
                 "note": "What it carries is not recorded for this range."
-              }
+              },
+              "note": "What they carry is not recorded for this range."
             },
             {
               "name": "refund",
@@ -42536,7 +42848,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "A client reads it and shows nothing for it; a server writes zero."
         },
         {
           "name": "damage",
@@ -42629,7 +42942,7 @@
                 {
                   "name": "category",
                   "width": 4,
-                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown."
+                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown. A client sums two entries where this, the source kind and the spell match."
                 },
                 {
                   "name": "spellLevel",
@@ -42660,7 +42973,8 @@
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 159, 160]
-          }
+          },
+          "note": "What it carries is not recorded for this range; a client does not show it."
         },
         {
           "name": "critical",
@@ -42787,7 +43101,7 @@
                 {
                   "name": "category",
                   "width": 4,
-                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown."
+                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown. A client sums two entries where this, the source kind and the spell match."
                 },
                 {
                   "name": "spellLevel",
@@ -42879,7 +43193,7 @@
                 {
                   "name": "category",
                   "width": 4,
-                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown."
+                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown. A client sums two entries where this, the source kind and the spell match."
                 },
                 {
                   "name": "spellLevel",
@@ -43080,7 +43394,7 @@
             {
               "name": "substitute",
               "type": "u32",
-              "note": "The item shown in its place."
+              "note": "The item shown in its place. A client reads it only where enabled is nonzero; a server otherwise repeats original."
             }
           ]
         },
@@ -43095,7 +43409,8 @@
           "fields": [
             {
               "name": "item",
-              "type": "u32"
+              "type": "u32",
+              "note": "What it carries is not recorded for this range; a client does not show it."
             },
             {
               "name": "parts",
@@ -43105,12 +43420,13 @@
                 "name": "part",
                 "type": "u32",
                 "note": "What it carries is not recorded for this range."
-              }
+              },
+              "note": "What they carry is not recorded for this range; a client does not show them."
             },
             {
               "name": "refund",
               "type": "f32",
-              "note": "The gold given back."
+              "note": "The gold given back. A client takes it off the gold the unit is counted as having spent."
             }
           ]
         }

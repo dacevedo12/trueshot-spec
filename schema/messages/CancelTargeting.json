@@ -285,7 +285,7 @@
             {
               "name": "unused",
               "width": 1,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ],
           "note": "Which spell."
@@ -454,11 +454,12 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused; a server writes zero."
+              "note": "Unused."
             }
           ]
         }
-      ]
+      ],
+      "note": "A client cancels the aiming only where that slot is being aimed, and otherwise does nothing."
     },
     {
       "from": "4.20.0.315",

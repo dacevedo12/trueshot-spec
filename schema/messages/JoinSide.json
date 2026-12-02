@@ -6,6 +6,33 @@
   "revisions": [
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "roster",
+      "command": 100,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "padding",
+          "type": "bytes",
+          "size": 3,
+          "note": "Arbitrary; it carries no meaning."
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id the sender holds, that is, the id of the client asking."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "The side it asks for."
+        }
+      ],
+      "note": "It asks for a seat on one of the two sides."
+    },
+    {
+      "from": "0.9.25.24",
       "until": "1.0.0.127",
       "channel": "roster",
       "command": 100,
@@ -50,7 +77,8 @@
         },
         {
           "name": "side",
-          "type": "u32"
+          "type": "u32",
+          "note": "The side it asks for."
         }
       ],
       "note": "It asks for a seat on one of the two sides."
