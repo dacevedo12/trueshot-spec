@@ -822,9 +822,9 @@ height (see [Space](space.md)).
 >
 > `MovementAtSpeed` carries the same points as `Movement` with the terms of the travel stated before them, and `WaypointGroupAtSpeed` is what carries it.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.79 -->
+<!-- holds from 0.9.22.14 up to 1.0.0.79 -->
 
-> **In 0.8.13.26–1.0.0.78**
+> **In 0.9.22.14–1.0.0.78**
 >
 > Other messages carry their points as world floats.
 

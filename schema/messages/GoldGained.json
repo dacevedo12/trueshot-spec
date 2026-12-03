@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "GoldGained",
   "system": "replication",
-  "note": "What a server sends to show a unit gaining gold. The header names the unit whose death earned the gold, as source does.",
+  "note": "What a server sends to show a unit gaining gold. The header names what the gold came from, as source does.",
   "revisions": [
     {
       "from": "0.8.13.26",

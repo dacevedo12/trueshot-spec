@@ -101,10 +101,31 @@ Each kind of object has its own message:
 > - an unseen marker, `SpawnMarker`, which other messages can name and `MarkerMoved` moves;
 > - a prop, a thing that stands on the map and is looked at, `MapProp`, and a change to one, `MapPropChanged`.
 
-[Vision](vision.md) says which of these can arrive inside an `EnterSight`, and
-[Joining a match](joining.md#the-spawn-run) what a client drops before it sends
-`CharacterSelected`. [Leaving and coming back](match.md#leaving-and-coming-back)
-says which of them a client ignores while it resynchronises.
+[Vision](vision.md) says which of these can arrive inside an `EnterSight`, and [Joining a match](joining.md#the-spawn-run) what a client drops before it sends `CharacterSelected`.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 

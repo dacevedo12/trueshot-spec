@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "RegionRemoved",
   "system": "vision",
-  "note": "What a server sends to take away a region RegionAdded or RegionAttached placed. The header names no object: a server writes zero.",
+  "note": "What a server sends to take away a region. The header names no object: a server writes zero.",
   "revisions": [
     {
       "from": "0.8.13.26",
@@ -18,7 +18,7 @@
           "note": "The region to take away, by its id. A client takes away every region holding that id, and does nothing where none does."
         }
       ],
-      "note": "It takes away regions RegionAttached placed as well."
+      "note": "The region is one RegionAdded or RegionAttached placed. It takes away regions RegionAttached placed as well."
     },
     {
       "from": "0.9.22.14",
@@ -32,7 +32,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "0.9.25.24",
@@ -47,7 +48,8 @@
           "type": "u32",
           "note": "The region to take away, by the id RegionAdded or RegionAttached gave it. A client takes away every region it holds under that id."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.61",
@@ -62,7 +64,8 @@
           "type": "u32",
           "note": "The region to take away, by the id RegionAdded or RegionAttached gave it."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.63",
@@ -77,7 +80,8 @@
           "type": "u32",
           "note": "The region to take away, by the id RegionAdded or RegionAttached gave it."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.74",
@@ -92,7 +96,8 @@
           "type": "u32",
           "note": "The region to take away, by the id RegionAdded or RegionAttached gave it. A client removes every region holding that id."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.75",
@@ -107,7 +112,8 @@
           "type": "u32",
           "note": "The region to take away, by the id RegionAdded or RegionAttached gave it."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.82",
@@ -122,7 +128,8 @@
           "type": "u32",
           "note": "The region to take away, by the id RegionAdded or RegionAttached gave it."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.86",
@@ -137,7 +144,8 @@
           "type": "u32",
           "note": "The region to take away, by the id RegionAdded or RegionAttached gave it. A client removes every region holding that id."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.97",
@@ -151,7 +159,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.103",
@@ -165,7 +174,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.107",
@@ -179,7 +189,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.109",
@@ -193,7 +204,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.110",
@@ -208,7 +220,8 @@
           "type": "u32",
           "note": "The region to take away, by the name RegionAdded gave it."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.111",
@@ -222,7 +235,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.117",
@@ -236,7 +250,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.119",
@@ -250,7 +265,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.124",
@@ -264,7 +280,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.126",
@@ -279,7 +296,8 @@
           "type": "u32",
           "note": "The region to take away, by its id: a client removes every region holding it, placed by RegionAdded or RegionAttached."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.127",
@@ -293,7 +311,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.132",
@@ -308,7 +327,8 @@
           "type": "u32",
           "note": "The region to take away, by the name RegionAdded gave it."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.144",
@@ -323,7 +343,8 @@
           "type": "u32",
           "note": "The region to take away, by the name RegionAdded gave it."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "1.0.0.150",
@@ -338,7 +359,8 @@
           "type": "u32",
           "note": "The region to take away, by the name RegionAdded gave it."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "3.04.0.78",
@@ -352,7 +374,8 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "3.6.0.388",
@@ -367,7 +390,8 @@
           "type": "u32",
           "note": "The region to take away, by its id; a client removes every region it holds under that id."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "3.7.0.328",
@@ -381,11 +405,28 @@
           "name": "region",
           "type": "u32"
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
     },
     {
       "from": "3.10.0.237",
-      "until": "4.11.0.386",
+      "until": "3.14.0.700",
+      "channel": "events",
+      "command": 50,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "region",
+          "type": "u32",
+          "note": "The region to take away, by the name RegionAdded gave it."
+        }
+      ],
+      "note": "The region is one RegionAdded or RegionAttached placed."
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.4.0.1858",
       "channel": "events",
       "command": 50,
       "direction": "serverToClient",
@@ -397,6 +438,22 @@
           "note": "The region to take away, by the name RegionAdded gave it."
         }
       ]
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 50,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "region",
+          "type": "u32",
+          "note": "The region to take away, by the name RegionAdded gave it."
+        }
+      ],
+      "note": "The region is one RegionAdded placed."
     },
     {
       "from": "4.11.0.386",
@@ -411,7 +468,8 @@
           "type": "u32",
           "note": "The region to take away, by the name RegionAdded gave it."
         }
-      ]
+      ],
+      "note": "The region is one RegionAdded placed."
     }
   ]
 }

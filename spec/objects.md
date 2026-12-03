@@ -541,12 +541,21 @@ A net id names one object in a client's world: a unit, a missile, a particle,
 a marker, a prop. The header of every game message carries one, and fields
 naming a unit, an owner or a target carry one too.
 
-- A server MUST NOT give an object net id 0, which names nothing.
-- A server SHOULD NOT give an object a net id whose top byte is 0xFF, which the
-  identifiers of what a map holds use, nor one whose top byte is any client's
-  client id plus 1, which a client uses for objects of its own making.
-- A server MUST NOT give a new object a net id it has given another object in
-  the same match, except in a soft reconnect (see below).
+<!-- holds from 0.8.13.26 up to 1.0.0.143 -->
+
+> **In 0.8.13.26–1.0.0.142**
+>
+> - A server MUST NOT give an object net id 0, which names nothing.
+> - A server SHOULD NOT give an object a net id whose top byte is 0xFF, which the identifiers of what a map holds use, nor one whose top byte is any client's client id plus 1, which a client uses for objects of its own making.
+> - A server MUST NOT give a new object a net id it has given another object in the same match.
+
+<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
+
+> **In 1.0.0.143–4.20**
+>
+> - A server MUST NOT give an object net id 0, which names nothing.
+> - A server SHOULD NOT give an object a net id whose top byte is 0xFF, which the identifiers of what a map holds use, nor one whose top byte is any client's client id plus 1, which a client uses for objects of its own making.
+> - A server MUST NOT give a new object a net id it has given another object in the same match, except in a soft reconnect (see below).
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -2035,13 +2044,13 @@ what each message that takes a unit out of view does.
 
 ### A soft reconnect
 
+How a client's world is rebuilt without a new connection.
+
 <!-- holds from 1.0.0.143 up to 4.21.0.0 -->
 
 > **In 1.0.0.143–4.20**
 >
-> `SoftReconnect` rebuilds a client's world without a new connection, in two halves.
-
-The first marks every unit and every object kept until a checkpoint, inhibitors aside. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
+> `SoftReconnect` rebuilds a client's world without a new connection, in two halves. The first marks every unit and every object kept until a checkpoint, inhibitors aside. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
 
 <!-- holds from 1.0.0.143 up to 4.5.0.260 -->
 

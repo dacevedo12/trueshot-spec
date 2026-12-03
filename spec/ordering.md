@@ -503,13 +503,11 @@ for. Each family keeps its own numbers, and compares them in its own way.
 A statement a client does not take changes nothing; what follows it still
 applies.
 
-For replication, a server MUST give each batch carrying a unit a number greater than the last batch carrying that unit, and MUST NOT give one 0.
-
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
 > **In 0.9.22.14–4.20**
 >
-> A server SHOULD give every batch a number of its own, so that a `TransientAck` names one batch.
+> For replication, a server MUST give each batch carrying a unit a number greater than the last batch carrying that unit, and MUST NOT give one 0. A server SHOULD give every batch a number of its own, so that a `TransientAck` names one batch.
 
 ## What a client answers
 

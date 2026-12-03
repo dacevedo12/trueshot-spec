@@ -615,11 +615,17 @@ What a spell slot holds, and how it changes.
 >
 > `SpellInSlot` puts a spell in a slot. `SpellSlotChanged` changes one thing about a spell already there: how it is aimed, its name, its ranges, its icon, or the units it is cast from. `SpellNumbers` fills in the numbers a client shows beside a unit's spells, and `SpellCostChanged` changes what a spell costs. A server can also draw rings around its player's cursor with `CursorRings`.
 
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 3.13.0.399 up to 4.20.0.315 -->
 
-> **In 3.13–4.20**
+> **In 3.13–4.19**
 >
 > `SpellInSlot` puts a spell in a slot. `SpellSlotChanged` changes one thing about a spell already there: how it is aimed, its name, its ranges, its icon, or the units it is cast from. `SpellToggled` turns a spell on or off, `SpellNumbers` fills in the numbers a client shows beside a unit's spells, and `SpellCostChanged` changes what a spell costs. A server can also draw rings around its player's cursor with `CursorRings`.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> `SpellInSlot` puts a spell in a slot. `SpellSlotChanged` changes one thing about a spell already there: how it is aimed, its name, its ranges, its icon, or the units it is cast from. `SpellSlotChangedForOwner` changes a slot as `SpellSlotChanged` does, for the owner's client alone. `SpellToggled` turns a spell on or off, `SpellNumbers` fills in the numbers a client shows beside a unit's spells, and `SpellCostChanged` changes what a spell costs. A server can also draw rings around its player's cursor with `CursorRings`.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 

@@ -4,9 +4,7 @@
 
 > **In 0.9.22.14–4.20**
 >
-> With `Replication` a server states what has changed about the units a client can see: for each unit, the groups of values it carries and which values of each follow.
-
-What the values are follows from the unit.
+> With `Replication` a server states what has changed about the units a client can see: for each unit, the groups of values it carries and which values of each follow. What the values are follows from the unit.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
@@ -119,13 +117,13 @@ the building table.
 
 ## Which batches a client takes
 
+Which batches of values a client takes, and how it answers them.
+
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
 > **In 0.9.22.14–4.20**
 >
-> `TransientAck` carries a client's answer to a batch.
-
-A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
@@ -2166,7 +2164,11 @@ How the tables of a build's replicated values read.
 
 ## Values stated outside a batch
 
-Besides its batches, a server states some values with messages of their own.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> Besides its batches, a server states some values with messages of their own.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -2522,7 +2524,7 @@ A server can send the gold a unit earns to another with `GoldRedirect`. A level 
 
 > **In 1.0.0.103–1.0.0.110**
 >
-> A server sets a champion's tallies with `ChampionStats`. A server can also change how its health bar is shown (`HealthBar`).
+> A server sets a champion's tallies with `ChampionStats`. A server can also change how a unit's health bar is shown (`HealthBar`).
 
 <!-- holds from 1.0.0.111 up to 1.0.0.124 -->
 

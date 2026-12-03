@@ -4105,7 +4105,7 @@
         {
           "name": "camp",
           "type": "u32",
-          "note": "Which camp the unit belongs to. A client adds the unit to that camp where a CampMarker has placed it first, and to no camp otherwise."
+          "note": "Which camp the unit belongs to."
         },
         {
           "name": "effectSide",
@@ -5109,8 +5109,7 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32",
-          "note": "How long its arrival takes, in seconds."
+          "type": "f32"
         },
         {
           "name": "spawnElapsed",
@@ -5426,8 +5425,7 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32",
-          "note": "How long its arrival takes, in seconds."
+          "type": "f32"
         },
         {
           "name": "spawnElapsed",
@@ -5574,8 +5572,7 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32",
-          "note": "How long its arrival takes, in seconds."
+          "type": "f32"
         },
         {
           "name": "spawnAt",
@@ -5722,8 +5719,7 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32",
-          "note": "How long its arrival takes, in seconds."
+          "type": "f32"
         },
         {
           "name": "spawnAt",
@@ -5870,8 +5866,7 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32",
-          "note": "How long its arrival takes, in seconds."
+          "type": "f32"
         },
         {
           "name": "spawnAt",
@@ -6184,8 +6179,7 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32",
-          "note": "How long its arrival takes, in seconds."
+          "type": "f32"
         },
         {
           "name": "spawnAt",

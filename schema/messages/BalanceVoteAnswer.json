@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "BalanceVoteAnswer",
   "system": "votes",
-  "note": "What a client sends as its player answers a vote on evening out a match (BalanceVote). The header carries zero.",
+  "note": "What a client sends as its player answers a vote on evening out a match. The header carries zero.",
   "revisions": [
     {
       "from": "3.01.0.1",

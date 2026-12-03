@@ -227,7 +227,7 @@
           "name": "botName",
           "type": "bytes",
           "size": 28,
-          "note": "What the seat is called where nobody holds it, written and padded as above. A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
+          "note": "What the seat is called where nobody holds it. A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
         },
         {
           "name": "botAsset",
@@ -284,8 +284,7 @@
         {
           "name": "botName",
           "type": "bytes",
-          "size": 28,
-          "note": "What the seat is called where nobody holds it, written and padded as above."
+          "size": 28
         },
         {
           "name": "botAsset",
@@ -342,8 +341,7 @@
           "name": "botName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
-          "note": "What the seat is called where nobody holds it, written and padded as above."
+          "size": 64
         },
         {
           "name": "botAsset",
@@ -450,7 +448,7 @@
         {
           "name": "flags",
           "type": "u8",
-          "note": "How the seat is treated. No bit is read on its own."
+          "note": "How the seat is treated."
         },
         {
           "name": "side",

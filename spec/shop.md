@@ -1611,12 +1611,12 @@ A client never places an item itself: an item enters its inventory only as a ser
 
 ## Closing
 
+How the shop is closed.
+
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
 > **In 0.9.22.14–4.20**
 >
-> `CloseShop` closes the shop where it is open.
-
-Input locks close it too (see [The interface](interface.md#input)).
+> `CloseShop` closes the shop where it is open. Input locks close it too (see [The interface](interface.md#input)).
 
 <!-- messages -->
