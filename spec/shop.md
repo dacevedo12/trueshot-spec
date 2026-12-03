@@ -1609,9 +1609,13 @@ A client never places an item itself: an item enters its inventory only as a ser
 >
 > Where `VersionSync`'s features set shopUndo, the shop has an undo button, which is enabled while `ShopUndoCount` gives the champion undos to spend. Pressing it sends `ShopUndo`, whatever the count.
 
-## Closing
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-How the shop is closed.
+> **In 0.9.22.14–4.20**
+>
+> ## Closing
+>
+> How the shop is closed.
 
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 

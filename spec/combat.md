@@ -1604,9 +1604,13 @@ A server reports damage with `Damage`.
 > its health and mana. `Respawned` also acts on a living champion, first
 > stopping its movement, cast and attack.
 
-## Using a unit
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
 
-How a player uses a unit that can be used.
+> **In 1.0.0.124–4.20**
+>
+> ## Using a unit
+>
+> How a player uses a unit that can be used.
 
 <!-- holds from 1.0.0.124 up to 4.21.0.0 -->
 

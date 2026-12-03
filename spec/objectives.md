@@ -243,9 +243,13 @@ A camp is a group of units that belong to no side.
 >
 > `CampCleared` also sets when the camp fills again.
 
-## Capture points and score
+<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
 
-How a map won on score keeps its capture points and score.
+> **In 1.0.0.110–4.20**
+>
+> ## Capture points and score
+>
+> How a map won on score keeps its capture points and score.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.124 -->
 
@@ -326,9 +330,13 @@ How a map won on score keeps its capture points and score.
 > ends
 > as any match does (see [The match](match.md)).
 
-## Other map objectives
+<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
 
-Objectives a map has besides its camps and capture points.
+> **In 1.0.0.110–4.20**
+>
+> ## Other map objectives
+>
+> Objectives a map has besides its camps and capture points.
 
 <!-- holds from 1.0.0.110 up to 4.15.0.238 -->
 

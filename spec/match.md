@@ -475,9 +475,13 @@ against.
 >
 > No unit advances for `StatTick`.
 
-## Holding and resuming
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-How a match is held and resumed.
+> **In 0.9.22.14–4.20**
+>
+> ## Holding and resuming
+>
+> How a match is held and resumed.
 
 <!-- holds from 1.0.0.124 up to 4.21.0.0 -->
 
@@ -731,120 +735,6 @@ How a match is held and resumed.
 >
 > A client begins a hold only where the time `Paused` carries is above zero and
 > the match is not already held.
-
-<!-- holds from 3.9.0.491 up to 3.10.0.237 -->
-
-> **In 3.9**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 3.8.0.226 up to 3.9.0.491 -->
-
-> **In 3.8**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 3.7.0.328 up to 3.8.0.226 -->
-
-> **In 3.7**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 3.5.0.68 up to 3.6.0.388 -->
-
-> **In 3.5**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 3.04.0.78 up to 3.5.0.68 -->
-
-> **In 3.04**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 3.02.0.30 up to 3.03.0.198 -->
-
-> **In 3.02**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 3.01.0.1 up to 3.02.0.30 -->
-
-> **In 3.01**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.154 up to 3.01.0.1 -->
-
-> **In 1.0.0.154**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.152 up to 1.0.0.154 -->
-
-> **In 1.0.0.152–1.0.0.153**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.151 up to 1.0.0.152 -->
-
-> **In 1.0.0.151**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.149 up to 1.0.0.150 -->
-
-> **In 1.0.0.149**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.148 up to 1.0.0.149 -->
-
-> **In 1.0.0.148**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.147 up to 1.0.0.148 -->
-
-> **In 1.0.0.147**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.146 up to 1.0.0.147 -->
-
-> **In 1.0.0.146**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.145 up to 1.0.0.146 -->
-
-> **In 1.0.0.145**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.144 up to 1.0.0.145 -->
-
-> **In 1.0.0.144**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.143 up to 1.0.0.144 -->
-
-> **In 1.0.0.143**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.142 up to 1.0.0.143 -->
-
-> **In 1.0.0.142**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
-
-<!-- holds from 1.0.0.141 up to 1.0.0.142 -->
-
-> **In 1.0.0.141**
->
-> A tournament's hold also shows a box with the time left and locks input, and only such a hold locks it.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

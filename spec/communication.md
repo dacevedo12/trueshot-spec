@@ -73,9 +73,13 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 > chat that the player is pinging too often. `VoiceCommand` and `ContextEmote`
 > change nothing a client shows.
 
-## Sound and music
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-The sounds and music a client plays in a match.
+> **In 0.9.22.14–4.20**
+>
+> ## Sound and music
+>
+> The sounds and music a client plays in a match.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.21 -->
 

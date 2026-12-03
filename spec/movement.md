@@ -2558,9 +2558,13 @@ sends back.
 > toward the point it asked for. Whether it puts it back where it was if no path
 > arrives within 2 seconds is not recorded.
 
-## Marking the ground
+<!-- holds from 1.0.0.108 up to 4.21.0.0 -->
 
-How the ground is marked.
+> **In 1.0.0.108–4.20**
+>
+> ## Marking the ground
+>
+> How the ground is marked.
 
 <!-- holds from 1.0.0.108 up to 4.21.0.0 -->
 
