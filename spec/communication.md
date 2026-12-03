@@ -77,6 +77,12 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 
 The sounds and music a client plays in a match.
 
+<!-- holds from 0.9.22.14 up to 0.9.25.21 -->
+
+> **In 0.9.22.14–0.9.25.20**
+>
+> A server can play a voice event (`VoiceEvent`).
+
 <!-- holds from 0.9.25.21 up to 1.0.0.25 -->
 
 > **In 0.9.25.21–1.0.0.24**

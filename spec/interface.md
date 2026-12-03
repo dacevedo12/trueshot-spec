@@ -558,19 +558,19 @@ again. A client tells a server what it has selected with
 
 ## Input
 
+How a player's input is locked and unlocked.
+
 <!-- holds from 0.9.22.14 up to 0.9.22.16 -->
 
 > **In 0.9.22.14–0.9.22.15**
 >
-> A server locks or unlocks kinds of input, such as movement, spells or the shop, with `InputLockToggled`.
+> A server locks or unlocks kinds of input, such as movement, spells or the shop, with `InputLockToggled`. A message that locks the shop alone closes the shop and turns off its key.
 
 <!-- holds from 0.9.22.16 up to 4.21.0.0 -->
 
 > **In 0.9.22.16–4.20**
 >
-> A server locks or unlocks kinds of input, such as movement, spells or the shop, with `InputLock` or `InputLockToggled`.
-
-A message that locks the shop alone closes the shop and turns off its key.
+> A server locks or unlocks kinds of input, such as movement, spells or the shop, with `InputLock` or `InputLockToggled`. A message that locks the shop alone closes the shop and turns off its key.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 

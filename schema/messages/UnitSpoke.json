@@ -459,7 +459,7 @@
         {
           "name": "unusedToo",
           "type": "u32",
-          "note": "Where a level script makes a unit speak, a client writes the third value that script gave; otherwise zero."
+          "note": "Where no level script makes a unit speak, a client writes zero."
         },
         {
           "name": "text",
@@ -506,7 +506,7 @@
         {
           "name": "unusedToo",
           "type": "u32",
-          "note": "Where a level script makes a unit speak, a client writes the third value that script gave; otherwise zero."
+          "note": "Where no level script makes a unit speak, a client writes zero."
         },
         {
           "name": "text",

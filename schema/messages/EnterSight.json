@@ -64,7 +64,7 @@
                   "name": "movementAtSpeed",
                   "type": "struct",
                   "struct": "MovementAtSpeed",
-                  "note": "Where the unit is going, and how a server makes it travel. WaypointGroupAtSpeed carries the same shape.",
+                  "note": "Where the unit is going, and how a server makes it travel.",
                   "present": {
                     "when": "movementKind",
                     "equals": 1,
@@ -176,7 +176,7 @@
                   "name": "movementAtSpeed",
                   "type": "struct",
                   "struct": "MovementAtSpeed",
-                  "note": "Where the unit is going, and how a server makes it travel. WaypointGroupAtSpeed carries the same shape.",
+                  "note": "Where the unit is going, and how a server makes it travel.",
                   "present": {
                     "when": "movementKind",
                     "equals": 1,

@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "MatchIdentity",
   "system": "joining",
-  "note": "What a server sends to tell a client which match this is and what its player is called. The header carries zero.",
+  "note": "What a server sends to tell a client which match this is. The header carries zero.",
   "revisions": [
     {
       "from": "0.8.13.26",
@@ -24,7 +24,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "0.9.22.14",
@@ -46,7 +47,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "0.9.25.24",
@@ -68,7 +70,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.61",
@@ -90,7 +93,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.63",
@@ -112,7 +116,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.74",
@@ -134,7 +139,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.75",
@@ -156,7 +162,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.82",
@@ -178,7 +185,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.86",
@@ -200,7 +208,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.97",
@@ -222,7 +231,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.103",
@@ -244,7 +254,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.107",
@@ -266,7 +277,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.109",
@@ -288,7 +300,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.110",
@@ -310,7 +323,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.111",
@@ -332,7 +346,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.117",
@@ -354,7 +369,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.119",
@@ -376,7 +392,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.124",
@@ -398,7 +415,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.126",
@@ -420,7 +438,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes. A client reads nothing of it."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.127",
@@ -442,7 +461,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.132",
@@ -464,7 +484,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.135",
@@ -486,7 +507,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.136",
@@ -508,7 +530,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.138",
@@ -530,7 +553,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.139",
@@ -552,7 +576,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.144",
@@ -574,7 +599,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "1.0.0.150",
@@ -603,7 +629,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "3.01.0.1",
@@ -632,7 +659,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "4.1.0.171",
@@ -661,7 +689,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     },
     {
       "from": "4.11.0.386",
@@ -710,7 +739,8 @@
           "size": 128,
           "note": "The player's name, padded with zero bytes."
         }
-      ]
+      ],
+      "note": "It also says what its player is called."
     }
   ]
 }

@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "ClientEvent",
   "system": "objectives",
-  "note": "What a server sends to tell a client something happened. The sort is named first and settles what follows; unlike WorldEvent it carries no source apart from what the sort itself carries. The header names the unit the event is about.",
+  "note": "What a server sends to tell a client something happened. The sort is named first and settles what follows; it carries no source apart from what the sort itself carries. The header names the unit the event is about.",
   "revisions": [
     {
       "from": "0.8.13.26",
@@ -21749,7 +21749,7 @@
               88, 89, 90, 91, 92, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106
             ]
           },
-          "note": "A number the notice's text shows: for 89 to 93 the map's."
+          "note": "A number the notice's text shows."
         }
       ]
     },
@@ -22497,7 +22497,7 @@
               88, 89, 90, 91, 92, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106
             ]
           },
-          "note": "A number the notice's text shows: for 89 to 93 the map's."
+          "note": "A number the notice's text shows."
         }
       ]
     },
@@ -23251,7 +23251,7 @@
               88, 89, 90, 91, 92, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106
             ]
           },
-          "note": "A number the notice's text shows: for 89 to 93 the map's."
+          "note": "A number the notice's text shows."
         }
       ]
     },
@@ -24011,7 +24011,7 @@
               88, 89, 90, 91, 92, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106
             ]
           },
-          "note": "A number the notice's text shows: for 89 to 93 the map's."
+          "note": "A number the notice's text shows."
         }
       ]
     },
@@ -24766,7 +24766,7 @@
               88, 89, 90, 91, 92, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106
             ]
           },
-          "note": "A number the notice's text shows: for 89 to 93 the map's."
+          "note": "A number the notice's text shows."
         }
       ]
     },
@@ -25521,7 +25521,7 @@
               89, 90, 91, 92, 93, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107
             ]
           },
-          "note": "A number the notice's text shows: for 89 to 93 the map's."
+          "note": "A number the notice's text shows."
         }
       ]
     },

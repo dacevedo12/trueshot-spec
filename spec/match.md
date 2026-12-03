@@ -477,13 +477,13 @@ against.
 
 ## Holding and resuming
 
+How a match is held and resumed.
+
 <!-- holds from 1.0.0.124 up to 4.21.0.0 -->
 
 > **In 1.0.0.124–4.20**
 >
-> A client asks to hold the match with `Pause`, and to resume it with `Resume`.
-
-A server MUST attribute each to the connection it arrived on (see [Objects and identifiers](objects.md)).
+> A client asks to hold the match with `Pause`, and to resume it with `Resume`. A server MUST attribute each to the connection it arrived on (see [Objects and identifiers](objects.md)).
 
 <!-- holds from 1.0.0.126 up to 4.18.0.271 -->
 
@@ -1712,13 +1712,6 @@ A client that receives `GameEnded` in play shows the win or loss for its player'
 > **In 1.0.0.135–4.20**
 >
 > A client leaving as one abandoning the match sends `Exit` as its player quits. A client also leaves at once on `BotKick` with the action that means leave.
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
->
-> A client also leaves as one abandoning the match as its player closes the
-> window, and as an attempt to connect again does not succeed.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
