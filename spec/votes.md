@@ -2,9 +2,13 @@
 
 Surrender votes, and a vote on evening out a match.
 
-## Surrender
+<!-- holds from 0.9.22.16 up to 4.21.0.0 -->
 
-How a side votes to surrender.
+> **In 0.9.22.16–4.20**
+>
+> ## Surrender
+>
+> How a side votes to surrender.
 
 <!-- holds from 0.9.22.16 up to 3.9.0.491 -->
 
@@ -240,9 +244,13 @@ How a side votes to surrender.
 >
 > `SurrenderVoteCalled` shows the caller's vote to that side and, where it says the vote opens, opens the vote's panel for that side.
 
-## Evening out a match
+<!-- holds from 3.01.0.1 up to 4.21.0.0 -->
 
-How a match is evened out between the sides.
+> **In 3.01–4.20**
+>
+> ## Evening out a match
+>
+> How a match is evened out between the sides.
 
 <!-- holds from 3.01.0.1 up to 3.02.0.30 -->
 

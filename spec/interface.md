@@ -556,9 +556,13 @@ again. A client tells a server what it has selected with
 > A client ignores a `CameraLockSet` that arrives while it holds its camera
 > itself, and does not apply it later.
 
-## Input
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-How a player's input is locked and unlocked.
+> **In 0.9.22.14–4.20**
+>
+> ## Input
+>
+> How a player's input is locked and unlocked.
 
 <!-- holds from 0.9.22.14 up to 0.9.22.16 -->
 

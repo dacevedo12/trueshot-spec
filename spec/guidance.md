@@ -3,9 +3,13 @@
 What a server shows a player to lead them: tips, quests, objectives and text at
 the side of the screen, highlights, and the tutorial.
 
-## Highlights
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-How a player's eye is drawn to parts of the screen and to units.
+> **In 0.9.22.14–4.20**
+>
+> ## Highlights
+>
+> How a player's eye is drawn to parts of the screen and to units.
 
 <!-- holds from 0.9.22.14 up to 0.9.22.16 -->
 
@@ -44,9 +48,13 @@ How a player's eye is drawn to parts of the screen and to units.
 > `HudHighlighted` lights elements 0 to 8 for part 0 and element 0 alone for
 > part 2. A client lights nothing for any other part.
 
-## Tips, quests and objectives
+<!-- holds from 0.9.22.16 up to 4.21.0.0 -->
 
-How a player is guided with tips, quests and objectives.
+> **In 0.9.22.16–4.20**
+>
+> ## Tips, quests and objectives
+>
+> How a player is guided with tips, quests and objectives.
 
 <!-- holds from 0.9.22.16 up to 1.0.0.104 -->
 
@@ -66,9 +74,13 @@ How a player is guided with tips, quests and objectives.
 >
 > A server puts a tip in front of a player with `TipShown`, addressed to that player's champion, and `TipEvent` carries a client's report of a click on a tip or its closing. A server can add, complete and remove quests in the quest tracker with `QuestUpdated`, and `QuestEvent` carries a client's report of the pointer passing over a quest, or a click on it. A server can also show, change and hide an objective panel (`ObjectiveShown`, `ObjectiveReplaced`, `ObjectiveHidden`) and a box of text at the side of the screen (`SideTextShown`, `SideTextRefreshed`, `SideTextHidden`), and tell a champion something has come about (`Situation`).
 
-## The tutorial
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-What the tutorial adds to a match.
+> **In 0.9.22.14–4.20**
+>
+> ## The tutorial
+>
+> What the tutorial adds to a match.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 

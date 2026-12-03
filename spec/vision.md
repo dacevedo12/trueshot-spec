@@ -661,9 +661,13 @@ A region is a patch of ground with sight of its own.
 >
 > A client's regions see over walls or not as the region says.
 
-## Drawing the fog
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-How a client's fog of war is drawn.
+> **In 0.9.22.14–4.20**
+>
+> ## Drawing the fog
+>
+> How a client's fog of war is drawn.
 
 <!-- holds from 0.9.22.14 up to 1.0.0.98 -->
 

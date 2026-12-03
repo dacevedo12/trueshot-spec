@@ -545,9 +545,13 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 >
 > A request a server never answers leaves the level as it was and the point spent, until the next `SpellUpgraded` or `LevelUp`.
 
-## What a slot holds
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-What a spell slot holds, and how it changes.
+> **In 0.9.22.14–4.20**
+>
+> ## What a slot holds
+>
+> What a spell slot holds, and how it changes.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.21 -->
 
