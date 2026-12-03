@@ -78,6 +78,16 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 > **In 0.9.22.14–4.20**
 >
 > ## Sound and music
+
+<!-- holds from 0.9.22.14 up to 1.0.0.124 -->
+
+> **In 0.9.22.14–1.0.0.123**
+>
+> The sounds a client plays in a match.
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
 >
 > The sounds and music a client plays in a match.
 

@@ -1,12 +1,16 @@
 # Replication
 
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> How the values of the units a client can see reach it.
+
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
 > **In 0.9.22.14–4.20**
 >
-> With `Replication` a server states what has changed about the units a client can see: for each unit, the groups of values it carries and which values of each follow.
-
-What the values are follows from the unit.
+> With `Replication` a server states what has changed about the units a client can see: for each unit, the groups of values it carries and which values of each follow. What the values are follows from the unit.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
@@ -122,6 +126,10 @@ the building table.
 > **In 0.9.22.14–4.20**
 >
 > ## Which batches a client takes
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
 >
 > Which batches of values a client takes, and how it answers them.
 
@@ -224,6 +232,46 @@ the building table.
 > **In 0.8.13.26–0.9.22.13**
 >
 > ## Reading the tables
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> ## Reading the tables
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> ## Reading the tables
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
+>
+> ## Reading the tables
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> ## Reading the tables
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> ## Reading the tables
+
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> ## Reading the tables
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
 >
 > How the tables of a build's replicated values read.
 
@@ -231,15 +279,11 @@ the building table.
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> ## Reading the tables
->
 > How the tables of a build's replicated values read.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
->
-> ## Reading the tables
 >
 > How the tables of a build's replicated values read.
 
@@ -247,15 +291,11 @@ the building table.
 
 > **In 1.0.0.96–1.0.0.126**
 >
-> ## Reading the tables
->
 > How the tables of a build's replicated values read.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
->
-> ## Reading the tables
 >
 > How the tables of a build's replicated values read.
 
@@ -263,15 +303,11 @@ the building table.
 
 > **In 3.10**
 >
-> ## Reading the tables
->
 > How the tables of a build's replicated values read.
 
 <!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
 
 > **In 4.4–4.20**
->
-> ## Reading the tables
 >
 > How the tables of a build's replicated values read.
 

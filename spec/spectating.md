@@ -123,9 +123,29 @@ says.
 > platform name; a client started so takes the match over HTTP from that
 > service.
 
-## The order of the stream
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
 
-The order in which a streamed match reaches a watching client.
+> **In 1.0.0.97–1.0.0.109**
+>
+> ## The order of the stream
+
+<!-- holds from 1.0.0.111 up to 4.21.0.0 -->
+
+> **In 1.0.0.111–4.20**
+>
+> ## The order of the stream
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> The order in which a streamed match reaches a watching client.
+
+<!-- holds from 1.0.0.111 up to 4.21.0.0 -->
+
+> **In 1.0.0.111–4.20**
+>
+> The order in which a streamed match reaches a watching client.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 

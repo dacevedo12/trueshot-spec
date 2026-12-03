@@ -164,7 +164,11 @@ Each kind of object has its own message:
 >
 > `CharacterPreload` has a client load a character's art ahead of need.
 
-## Changing and removing
+<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+
+> **In 1.0.0.110–4.20**
+>
+> ## Changing and removing
 
 <!-- holds from 1.0.0.110 up to 3.10.0.237 -->
 
@@ -178,7 +182,11 @@ Each kind of object has its own message:
 >
 > `TeamChanged` moves a unit to another side, and `ChampionRemoved` takes a champion out of the world.
 
-A unit's death is in [Combat](combat.md).
+<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+
+> **In 1.0.0.110–4.20**
+>
+> A unit's death is in [Combat](combat.md).
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 

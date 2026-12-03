@@ -1614,6 +1614,10 @@ A client never places an item itself: an item enters its inventory only as a ser
 > **In 0.9.22.14–4.20**
 >
 > ## Closing
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
 >
 > How the shop is closed.
 
