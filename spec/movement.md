@@ -956,15 +956,15 @@ and facing while it stands.
 [Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold)
 says what a client does with a movement whose unit it does not hold.
 
-<!-- holds from 1.0.0.75 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.83 up to 4.21.0.0 -->
 
-> **In 1.0.0.75–4.20**
+> **In 1.0.0.83–4.20**
 >
 > ## The origin
 
-<!-- holds from 1.0.0.75 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.83 up to 4.21.0.0 -->
 
-> **In 1.0.0.75–4.20**
+> **In 1.0.0.83–4.20**
 >
 > The origin a map's compact paths count from.
 

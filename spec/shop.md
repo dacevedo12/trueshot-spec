@@ -1595,13 +1595,11 @@ A client never places an item itself: an item enters its inventory only as a ser
 > A purchase a server never answers still lists the item among recent
 > purchases.
 
-## Undo
+<!-- holds from 3.9.0.491 up to 4.21.0.0 -->
 
-<!-- holds from 0.8.13.26 up to 3.9.0.491 -->
-
-> **In 0.8.13.26–3.8**
+> **In 3.9–4.20**
 >
-> Where `VersionSync`'s features set shopUndo, the shop has an undo button.
+> ## Undo
 
 <!-- holds from 3.9.0.491 up to 4.21.0.0 -->
 

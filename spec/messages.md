@@ -422,9 +422,17 @@ another supersedes can be lost, and one that carries an account of what
 happened cannot. A server MUST send a message with the delivery its revision
 states.
 
-## Quick chat
+<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
 
-The quick chat feature.
+> **In 3.13–4.20**
+>
+> ## Quick chat
+
+<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+
+> **In 3.13–4.20**
+>
+> The quick chat feature.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
