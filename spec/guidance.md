@@ -1,7 +1,22 @@
 # Tutorial and guidance
 
-What a server shows a player to lead them: tips, quests, objectives and text at
-the side of the screen, highlights, and the tutorial.
+<!-- holds from 0.9.22.14 up to 0.9.22.16 -->
+
+> **In 0.9.22.14–0.9.22.15**
+>
+> What a server shows a player to lead them: highlights and the tutorial.
+
+<!-- holds from 0.9.22.16 up to 1.0.0.104 -->
+
+> **In 0.9.22.16–1.0.0.103**
+>
+> What a server shows a player to lead them: objectives and text at the side of the screen, highlights, and the tutorial.
+
+<!-- holds from 1.0.0.104 up to 4.21.0.0 -->
+
+> **In 1.0.0.104–4.20**
+>
+> What a server shows a player to lead them: tips, quests, objectives and text at the side of the screen, highlights, and the tutorial.
 
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
@@ -52,9 +67,15 @@ the side of the screen, highlights, and the tutorial.
 > `HudHighlighted` lights elements 0 to 8 for part 0 and element 0 alone for
 > part 2. A client lights nothing for any other part.
 
-<!-- holds from 0.9.22.16 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.16 up to 1.0.0.104 -->
 
-> **In 0.9.22.16–4.20**
+> **In 0.9.22.16–1.0.0.103**
+>
+> ## Objectives
+
+<!-- holds from 1.0.0.104 up to 4.21.0.0 -->
+
+> **In 1.0.0.104–4.20**
 >
 > ## Tips, quests and objectives
 

@@ -51,14 +51,22 @@ match reaches it.
 > A client can watch a match that a server streams to it over the same
 > connection a player uses, rather than playing in it.
 
-## What marks a watching client
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
-Nothing on the wire does. A watching client was started to watch, given the
-word `spectator` where a player's client is given its server's address. Its key
-can be given as more than 16 characters of base64: the first 24 bytes it
-encodes, deciphered as Blowfish ECB under the match number written out, give
-the key as their first 16 bytes. A player's key is as [Transport](transport.md)
-says.
+> **In 1.0.0.126–4.20**
+>
+> ## What marks a watching client
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> Nothing on the wire does. A watching client was started to watch, given the
+> word `spectator` where a player's client is given its server's address. Its key
+> can be given as more than 16 characters of base64: the first 24 bytes it
+> encodes, deciphered as Blowfish ECB under the match number written out, give
+> the key as their first 16 bytes. A player's key is as [Transport](transport.md)
+> says.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.141 -->
 
@@ -123,27 +131,15 @@ says.
 > platform name; a client started so takes the match over HTTP from that
 > service.
 
-<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
-> **In 1.0.0.97–1.0.0.109**
+> **In 1.0.0.126–4.20**
 >
 > ## The order of the stream
 
-<!-- holds from 1.0.0.111 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
-> **In 1.0.0.111–4.20**
->
-> ## The order of the stream
-
-<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
-
-> **In 1.0.0.97–1.0.0.109**
->
-> The order in which a streamed match reaches a watching client.
-
-<!-- holds from 1.0.0.111 up to 4.21.0.0 -->
-
-> **In 1.0.0.111–4.20**
+> **In 1.0.0.126–4.20**
 >
 > The order in which a streamed match reaches a watching client.
 
@@ -509,10 +505,18 @@ says.
 > The metadata also gives `clientBackFetchingEnabled` and
 > `clientBackFetchingFreq`.
 
-## What a chunk holds
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
-A chunk is the messages a server sent the players of the match, one record
-after another.
+> **In 1.0.0.126–4.20**
+>
+> ## What a chunk holds
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> A chunk is the messages a server sent the players of the match, one record
+> after another.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -599,14 +603,22 @@ after another.
 >
 > A record never holds a container.
 
-A client plays records as the stream's clock reaches their time, records of
-time zero at once, and the first record with a time above zero sets its clock.
-It skips a record of command 0 on the events channel.
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
-The chunks of setting up carry what a player's client is sent from its version
-answer on: `VersionSync` first. A client holds the stream back while it loads
-after `VersionSync`, and again while it builds the world after `SpawnStart`,
-and goes on by itself afterwards.
+> **In 1.0.0.126–4.20**
+>
+> A client plays records as the stream's clock reaches their time, records of
+> time zero at once, and the first record with a time above zero sets its clock.
+> It skips a record of command 0 on the events channel.
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> The chunks of setting up carry what a player's client is sent from its version
+> answer on: `VersionSync` first. A client holds the stream back while it loads
+> after `VersionSync`, and again while it builds the world after `SpawnStart`,
+> and goes on by itself afterwards.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -629,8 +641,12 @@ and goes on by itself afterwards.
 > its player the build `VersionSync` names. It does not compare that build with
 > its own.
 
-A key frame is laid out as a chunk is, and holds the whole world as it stands
-at that point.
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> A key frame is laid out as a chunk is, and holds the whole world as it stands
+> at that point.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 

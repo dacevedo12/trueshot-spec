@@ -827,12 +827,18 @@ Moments on the match clock include:
 
 > **In 0.8.13.26–1.0.0.109**
 >
-> - when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one);
 > - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 4.9.0.239 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.8**
+>
+> - when a prop's animation starts (`MapPropChanged`, where it carries one);
+> - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
+
+<!-- holds from 4.9.0.239 up to 4.21.0.0 -->
+
+> **In 4.9–4.20**
 >
 > - when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one);
 > - when a prop's animation starts (`MapPropChanged`, where it carries one);
@@ -956,7 +962,15 @@ Moments on the match clock include:
 > The limit of 0 to 10 holds in a match a client plays: while it plays back a
 > stream, it takes whatever speed `GameSpeed` gives.
 
-## A stream's clock
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
-A watching client plays a stream against a clock of the stream's own, which
-the stream's records set (see [Watching a match](spectating.md)).
+> **In 1.0.0.126–4.20**
+>
+> ## A stream's clock
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> A watching client plays a stream against a clock of the stream's own, which
+> the stream's records set (see [Watching a match](spectating.md)).
