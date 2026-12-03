@@ -8,6 +8,10 @@ the side of the screen, highlights, and the tutorial.
 > **In 0.9.22.14–4.20**
 >
 > ## Highlights
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
 >
 > How a player's eye is drawn to parts of the screen and to units.
 
@@ -53,6 +57,16 @@ the side of the screen, highlights, and the tutorial.
 > **In 0.9.22.16–4.20**
 >
 > ## Tips, quests and objectives
+
+<!-- holds from 0.9.22.16 up to 1.0.0.104 -->
+
+> **In 0.9.22.16–1.0.0.103**
+>
+> How a player is guided with objectives.
+
+<!-- holds from 1.0.0.104 up to 4.21.0.0 -->
+
+> **In 1.0.0.104–4.20**
 >
 > How a player is guided with tips, quests and objectives.
 
@@ -60,7 +74,7 @@ the side of the screen, highlights, and the tutorial.
 
 > **In 0.9.22.16–1.0.0.103**
 >
-> A server can also show, change and hide an objective panel (`ObjectiveShown`, `ObjectiveReplaced`, `ObjectiveHidden`) and a box of text at the side of the screen (`SideTextShown`, `SideTextRefreshed`, `SideTextHidden`).
+> A server can show, change and hide an objective panel (`ObjectiveShown`, `ObjectiveReplaced`, `ObjectiveHidden`) and a box of text at the side of the screen (`SideTextShown`, `SideTextRefreshed`, `SideTextHidden`).
 
 <!-- holds from 1.0.0.104 up to 4.7.0.296 -->
 
@@ -79,6 +93,10 @@ the side of the screen, highlights, and the tutorial.
 > **In 0.9.22.14–4.20**
 >
 > ## The tutorial
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
 >
 > What the tutorial adds to a match.
 

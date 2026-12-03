@@ -1609,6 +1609,10 @@ A server reports damage with `Damage`.
 > **In 1.0.0.124–4.20**
 >
 > ## Using a unit
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
 >
 > How a player uses a unit that can be used.
 

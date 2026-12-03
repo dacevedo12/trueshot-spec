@@ -956,15 +956,17 @@ and facing while it stands.
 [Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold)
 says what a client does with a movement whose unit it does not hold.
 
-## The origin
+<!-- holds from 1.0.0.75 up to 4.21.0.0 -->
 
-The origin a map's compact paths count from.
-
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
-
-> **In 0.8.13.26–1.0.0.60**
+> **In 1.0.0.75–4.20**
 >
-> A server needs no origin.
+> ## The origin
+
+<!-- holds from 1.0.0.75 up to 4.21.0.0 -->
+
+> **In 1.0.0.75–4.20**
+>
+> The origin a map's compact paths count from.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -2563,6 +2565,10 @@ sends back.
 > **In 1.0.0.108–4.20**
 >
 > ## Marking the ground
+
+<!-- holds from 1.0.0.108 up to 4.21.0.0 -->
+
+> **In 1.0.0.108–4.20**
 >
 > How the ground is marked.
 

@@ -16,7 +16,7 @@ again. A client tells a server what it has selected with
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> A server can also set a point for a player's view with `CameraBehaviour`.
+> A server can set a point for a player's view with `CameraBehaviour`.
 
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
@@ -561,6 +561,10 @@ again. A client tells a server what it has selected with
 > **In 0.9.22.14–4.20**
 >
 > ## Input
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
 >
 > How a player's input is locked and unlocked.
 

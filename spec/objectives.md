@@ -248,6 +248,16 @@ A camp is a group of units that belong to no side.
 > **In 1.0.0.110–4.20**
 >
 > ## Capture points and score
+
+<!-- holds from 1.0.0.110 up to 1.0.0.124 -->
+
+> **In 1.0.0.110–1.0.0.123**
+>
+> How a map won on score keeps its score.
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
 >
 > How a map won on score keeps its capture points and score.
 
@@ -335,6 +345,10 @@ A camp is a group of units that belong to no side.
 > **In 1.0.0.110–4.20**
 >
 > ## Other map objectives
+
+<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+
+> **In 1.0.0.110–4.20**
 >
 > Objectives a map has besides its camps and capture points.
 
@@ -358,12 +372,16 @@ A camp is a group of units that belong to no side.
 
 ## Events
 
+<!-- holds from 0.8.13.26 up to 0.9.25.24 -->
+
+> **In 0.8.13.26–0.9.25.23**
+>
+> `ClientEvent` tells one client something happened that concerns a unit. It names a sort, from one table of events, and the sort settles the rest of the message and what a client shows.
+
 <!-- holds from 0.9.25.24 up to 4.21.0.0 -->
 
 > **In 0.9.25.24–4.20**
 >
-> `WorldEvent` says something happened that the whole match is told about: the match's welcome and its first notices, minions coming out, an inhibitor or a great monster falling, a player leaving.
-
-`ClientEvent` tells one client something happened that concerns a unit. Each names a sort, from one table of events, and the sort settles the rest of the message and what a client shows.
+> `WorldEvent` says something happened that the whole match is told about: the match's welcome and its first notices, minions coming out, an inhibitor or a great monster falling, a player leaving. `ClientEvent` tells one client something happened that concerns a unit. Each names a sort, from one table of events, and the sort settles the rest of the message and what a client shows.
 
 <!-- messages -->

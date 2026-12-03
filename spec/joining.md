@@ -544,9 +544,17 @@ agree.
 > clear has none of the features. A server leaves the bits that report metrics
 > clear.
 
-## Taking a seat
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-How a client comes to hold a seat in the match.
+> **In 0.9.22.14–4.20**
+>
+> ## Taking a seat
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> How a client comes to hold a seat in the match.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.36 -->
 

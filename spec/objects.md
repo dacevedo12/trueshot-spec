@@ -22,15 +22,15 @@ enters and leaves a client's world.
 
 > **In 0.9.22.14–0.9.25.23**
 >
-> | Identifier | Width                  | Formed                                                                                | No one            |
-> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
-> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set |
-> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295        |
-> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place    |
-> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                 |
-> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                 |
-> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | not recorded      |
-> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
+> | Identifier | Width                  | Formed                                                                                | No one                       |
+> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ---------------------------- |
+> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set            |
+> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295                   |
+> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place               |
+> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                            |
+> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                            |
+> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | zero has the client pick one |
+> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                            |
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -50,15 +50,15 @@ enters and leaves a client's world.
 
 > **In 0.9.25.36–1.0.0.95**
 >
-> | Identifier | Width                  | Formed                                                                                | No one            |
-> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
-> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set |
-> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295        |
-> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place    |
-> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                 |
-> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                 |
-> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | not recorded      |
-> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
+> | Identifier | Width                  | Formed                                                                                | No one                       |
+> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ---------------------------- |
+> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set            |
+> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295                   |
+> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place               |
+> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                            |
+> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                            |
+> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | zero has the client pick one |
+> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                            |
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -78,15 +78,15 @@ enters and leaves a client's world.
 
 > **In 1.0.0.97–1.0.0.125**
 >
-> | Identifier | Width                  | Formed                                                                                | No one            |
-> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
-> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set |
-> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295        |
-> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place    |
-> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                 |
-> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                 |
-> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | not recorded      |
-> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
+> | Identifier | Width                  | Formed                                                                                | No one                       |
+> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ---------------------------- |
+> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set            |
+> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295                   |
+> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place               |
+> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                            |
+> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                            |
+> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | zero has the client pick one |
+> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                            |
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -102,9 +102,23 @@ enters and leaves a client's world.
 > | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | see below         |
 > | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
 
-<!-- holds from 1.0.0.127 up to 1.0.0.140 -->
+<!-- holds from 1.0.0.127 up to 1.0.0.133 -->
 
-> **In 1.0.0.127–1.0.0.139**
+> **In 1.0.0.127–1.0.0.132**
+>
+> | Identifier | Width                  | Formed                                                                                | No one                       |
+> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ---------------------------- |
+> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set            |
+> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295                   |
+> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place               |
+> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                            |
+> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                            |
+> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | zero has the client pick one |
+> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                            |
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
 >
 > | Identifier | Width                  | Formed                                                                                | No one            |
 > | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
@@ -130,9 +144,9 @@ enters and leaves a client's world.
 > | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | see below         |
 > | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
 
-<!-- holds from 1.0.0.141 up to 3.10.0.237 -->
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
 
-> **In 1.0.0.141–3.9**
+> **In 1.0.0.141–1.0.0.149**
 >
 > | Identifier | Width                  | Formed                                                                                | No one            |
 > | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
@@ -143,6 +157,20 @@ enters and leaves a client's world.
 > | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                 |
 > | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | not recorded      |
 > | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
+
+<!-- holds from 1.0.0.150 up to 3.10.0.237 -->
+
+> **In 1.0.0.150–3.9**
+>
+> | Identifier | Width                  | Formed                                                                                | No one                       |
+> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ---------------------------- |
+> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set            |
+> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295                   |
+> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place               |
+> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                            |
+> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                            |
+> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | zero has the client pick one |
+> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                            |
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -2201,6 +2229,10 @@ what each message that takes a unit out of view does.
 > **In 1.0.0.143–4.20**
 >
 > ### A soft reconnect
+
+<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
+
+> **In 1.0.0.143–4.20**
 >
 > How a client's world is rebuilt without a new connection.
 

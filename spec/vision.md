@@ -207,7 +207,7 @@ its name over it.
 
 > **In 0.8.13.26–1.0.0.119**
 >
-> `LeaveSight` takes a unit out of the matching view, and leaves it held (see [Objects and identifiers](objects.md)).
+> `LeaveSight` takes a unit out of view, and leaves it held (see [Objects and identifiers](objects.md)).
 
 <!-- holds from 1.0.0.120 up to 1.0.0.123 -->
 
@@ -666,6 +666,10 @@ A region is a patch of ground with sight of its own.
 > **In 0.9.22.14–4.20**
 >
 > ## Drawing the fog
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
 >
 > How a client's fog of war is drawn.
 

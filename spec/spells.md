@@ -550,6 +550,10 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 > **In 0.9.22.14–4.20**
 >
 > ## What a slot holds
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
 >
 > What a spell slot holds, and how it changes.
 

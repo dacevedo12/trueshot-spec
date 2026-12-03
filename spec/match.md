@@ -480,6 +480,10 @@ against.
 > **In 0.9.22.14–4.20**
 >
 > ## Holding and resuming
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
 >
 > How a match is held and resumed.
 
