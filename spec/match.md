@@ -9,8 +9,13 @@ A server states how long the match has run with `ClockSync`. [Time](time.md) say
 match clock is kept, and which clock each time on the wire is measured
 against.
 
-`GameSpeed` sets how fast the match runs. `StatTick` hands every unit a span of
-seconds.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> `GameSpeed` sets how fast the match runs.
+
+`StatTick` hands every unit a span of seconds.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -472,9 +477,13 @@ seconds.
 
 ## Holding and resuming
 
-A client asks to hold the match with `Pause`, and to resume it with `Resume`. A
-server MUST attribute each to the connection it arrived on (see [Objects and
-identifiers](objects.md)).
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> A client asks to hold the match with `Pause`, and to resume it with `Resume`.
+
+A server MUST attribute each to the connection it arrived on (see [Objects and identifiers](objects.md)).
 
 <!-- holds from 1.0.0.126 up to 4.18.0.271 -->
 
@@ -489,7 +498,11 @@ identifiers](objects.md)).
 > A client puts 0 in the client id of `Pause` and `Resume`, the same id as the
 > first seat's, so a server takes no seat from that field.
 
-A server holds the match with `Paused`.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> A server holds the match with `Paused`.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
@@ -953,7 +966,11 @@ A server holds the match with `Paused`.
 > the player whose client id it carries, unless that id is 4294967295. Where
 > the flag is clear, it holds without announcing.
 
-A server ends the hold with `Resumed`.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> A server ends the hold with `Resumed`.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
@@ -1330,9 +1347,19 @@ A server ends the hold with `Resumed`.
 
 ## The end
 
-A server ends the match with `GameEnded`, saying which side won, and sends
-`HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)). A client that receives
-`GameEnded` in play shows the win or loss for its player's side.
+<!-- holds from 0.8.13.26 up to 0.9.25.36 -->
+
+> **In 0.8.13.26–0.9.25.35**
+>
+> A server ends the match with `GameEnded`, saying which side won.
+
+<!-- holds from 0.9.25.36 up to 4.21.0.0 -->
+
+> **In 0.9.25.36–4.20**
+>
+> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+
+A client that receives `GameEnded` in play shows the win or loss for its player's side.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -1636,7 +1663,11 @@ A server ends the match with `GameEnded`, saying which side won, and sends
 >
 > A client sends `ClientFinished` for a `GameEnded` that arrives in play.
 
-`VictoryDance` sets units moving as winners or losers do. It ends nothing.
+<!-- holds from 1.0.0.123 up to 4.21.0.0 -->
+
+> **In 1.0.0.123–4.20**
+>
+> `VictoryDance` sets units moving as winners or losers do. It ends nothing.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -1670,8 +1701,17 @@ A server ends the match with `GameEnded`, saying which side won, and sends
 
 ## Leaving and coming back
 
-A client leaving as one abandoning the match sends `Exit` as its player quits.
-A client also leaves at once on `BotKick` with the action that means leave.
+<!-- holds from 0.9.22.14 up to 1.0.0.135 -->
+
+> **In 0.9.22.14–1.0.0.134**
+>
+> A client leaving as one abandoning the match sends `Exit` as its player quits.
+
+<!-- holds from 1.0.0.135 up to 4.21.0.0 -->
+
+> **In 1.0.0.135–4.20**
+>
+> A client leaving as one abandoning the match sends `Exit` as its player quits. A client also leaves at once on `BotKick` with the action that means leave.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -1978,8 +2018,11 @@ A client also leaves at once on `BotKick` with the action that means leave.
 >
 > The action of `BotKick` that means leave is 5.
 
-A server tells the others that a player's client dropped with
-`PlayerDisconnected`.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> A server tells the others that a player's client dropped with `PlayerDisconnected`.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -2899,8 +2942,11 @@ A server tells the others that a player's client dropped with
 > A client dropped during play connects again by itself, registers again, and
 > sends `ReconnectedInMatch` right after the registration answer.
 
-[Objects and identifiers](objects.md#a-soft-reconnect) says what `SoftReconnect`
-does.
+<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
+
+> **In 1.0.0.143–4.20**
+>
+> [Objects and identifiers](objects.md#a-soft-reconnect) says what `SoftReconnect` does.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 

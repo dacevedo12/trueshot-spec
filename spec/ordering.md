@@ -108,12 +108,11 @@ says. So:
 > so every later record in that group is read from the wrong place. The group's
 > `WaypointAck` is still sent.
 
-The messages creating a unit travel reliably on the events channel, while
-`Replication` and `WaypointGroup` travel unreliably on the transient channel,
-so either can overtake the message creating the unit it names. A `Replication`
-batch skips a unit the client does not hold, and goes unanswered (see below),
-so a server sends a newly created unit's values again until a batch naming it
-is answered.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
@@ -337,10 +336,22 @@ Several messages carry a `syncId`: a number that lets a client tell a newer
 statement from an older one, or a server tell which statement an answer is
 for. Each family keeps its own numbers, and compares them in its own way.
 
-| Family      | Carried by              | Counted                                   | A client takes a statement                                                                              |
-| ----------- | ----------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Replication | `Replication`           | per unit and per group of values, from 0  | whose number is greater than the last taken for that unit and group, with no wrapping: 0 is never taken |
-| View        | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)                                                                                 |
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> | Family | Carried by              | Counted                                   | A client takes a statement |
+> | ------ | ----------------------- | ----------------------------------------- | -------------------------- |
+> | View   | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)    |
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> | Family      | Carried by              | Counted                                   | A client takes a statement                                                                              |
+> | ----------- | ----------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+> | Replication | `Replication`           | per unit and per group of values, from 0  | whose number is greater than the last taken for that unit and group, with no wrapping: 0 is never taken |
+> | View        | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)                                                                                 |
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -492,19 +503,35 @@ for. Each family keeps its own numbers, and compares them in its own way.
 A statement a client does not take changes nothing; what follows it still
 applies.
 
-For replication, a server MUST give each batch carrying a unit a number greater
-than the last batch carrying that unit, and MUST NOT give one 0. A server
-SHOULD give every batch a number of its own, so that a `TransientAck` names one
-batch.
+For replication, a server MUST give each batch carrying a unit a number greater than the last batch carrying that unit, and MUST NOT give one 0.
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> A server SHOULD give every batch a number of its own, so that a `TransientAck` names one batch.
 
 ## What a client answers
 
-| A server sends                          | A client answers                                                         |
-| --------------------------------------- | ------------------------------------------------------------------------ |
-| `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
-| `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
-| `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
-| `ClockSync`                             | `ClockReply`, on the clock channel (see [Time](time.md))                 |
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> | A server sends      | A client answers                                                         |
+> | ------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer` | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `ClockSync`         | `ClockReply`, on the clock channel (see [Time](time.md))                 |
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel (see [Time](time.md))                 |
 
 A client sends the answers above when it plays a match, not while it plays back
 a stream.

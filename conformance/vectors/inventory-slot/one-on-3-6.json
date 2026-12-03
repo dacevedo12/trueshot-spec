@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "InventorySlot",
+  "version": "3.6.0.388",
+  "note": "Laid out as a 3.6.0.388 client takes it: the bytes of the 3.11.0.306 vector one-on-3-11, which reads the same.",
+  "bytes": "5201000040e9030000000100",
+  "fields": {
+    "command": 82,
+    "netId": 1073741825,
+    "extendedCommand": null,
+    "item": 1001,
+    "slot": 0,
+    "count": 1,
+    "charges": 0
+  }
+}

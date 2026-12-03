@@ -6,11 +6,37 @@ clients about.
 
 ## Camps
 
-A camp is a group of units that belong to no side. A server places a camp on the
-map and says how it is drawn with `CampMarker`, opens it with `CampOpened` as
-its monsters come, and marks it empty with `CampCleared`. The monsters
-themselves are units (see [Units](units.md)). A server tells clients watching a
-match when a camp is next due with `CampTimer`.
+A camp is a group of units that belong to no side.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.86 -->
+
+> **In 0.8.13.26–1.0.0.85**
+>
+> The monsters themselves are units (see [Units](units.md)).
+
+<!-- holds from 1.0.0.86 up to 1.0.0.138 -->
+
+> **In 1.0.0.86–1.0.0.137**
+>
+> A server marks a camp empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)).
+
+<!-- holds from 1.0.0.138 up to 3.11.0.306 -->
+
+> **In 1.0.0.138–3.10**
+>
+> A server opens a camp with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)).
+
+<!-- holds from 3.11.0.306 up to 4.9.0.239 -->
+
+> **In 3.11–4.8**
+>
+> A server opens a camp with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)). A server tells clients watching a match when a camp is next due with `CampTimer`.
+
+<!-- holds from 4.9.0.239 up to 4.21.0.0 -->
+
+> **In 4.9–4.20**
+>
+> A server places a camp on the map and says how it is drawn with `CampMarker`, opens it with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)). A server tells clients watching a match when a camp is next due with `CampTimer`.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -219,8 +245,19 @@ match when a camp is next due with `CampTimer`.
 
 ## Capture points and score
 
-On a map won on score, a server binds each capture point to a unit with
-`CapturePointChanged`, and `TeamScore` sets each side's score.
+How a map won on score keeps its capture points and score.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.124 -->
+
+> **In 1.0.0.110–1.0.0.123**
+>
+> On a map won on score, `TeamScore` sets each side's score.
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> On a map won on score, a server binds each capture point to a unit with `CapturePointChanged`, and `TeamScore` sets each side's score.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -291,8 +328,19 @@ On a map won on score, a server binds each capture point to a unit with
 
 ## Other map objectives
 
-A server can name the unit holding the Ascension with `AscendedUnit`, and send
-`RespawnPoint` about points a champion returns to life at.
+Objectives a map has besides its camps and capture points.
+
+<!-- holds from 1.0.0.110 up to 4.15.0.238 -->
+
+> **In 1.0.0.110–4.14**
+>
+> A server can send `RespawnPoint` about points a champion returns to life at.
+
+<!-- holds from 4.15.0.238 up to 4.21.0.0 -->
+
+> **In 4.15–4.20**
+>
+> A server can name the unit holding the Ascension with `AscendedUnit`, and send `RespawnPoint` about points a champion returns to life at.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -302,10 +350,12 @@ A server can name the unit holding the Ascension with `AscendedUnit`, and send
 
 ## Events
 
-`WorldEvent` says something happened that the whole match is told about: the
-match's welcome and its first notices, minions coming out, an inhibitor or a
-great monster falling, a player leaving. `ClientEvent` tells one client
-something happened that concerns a unit. Each names a sort, from one table of
-events, and the sort settles the rest of the message and what a client shows.
+<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+
+> **In 0.9.25.24–4.20**
+>
+> `WorldEvent` says something happened that the whole match is told about: the match's welcome and its first notices, minions coming out, an inhibitor or a great monster falling, a player leaving.
+
+`ClientEvent` tells one client something happened that concerns a unit. Each names a sort, from one table of events, and the sort settles the rest of the message and what a client shows.
 
 <!-- messages -->

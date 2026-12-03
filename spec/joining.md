@@ -156,11 +156,13 @@ proof under that key.
 
 ## Registering
 
-A client's first payload is `Register`, on the registration channel.
-[Objects and identifiers](objects.md#how-they-relate) says how a server answers
-it and what a client takes from the answers.
-[Leaving and coming back](match.md#leaving-and-coming-back) says when a client
-sends `ReconnectedInMatch`.
+A client's first payload is `Register`, on the registration channel. [Objects and identifiers](objects.md#how-they-relate) says how a server answers it and what a client takes from the answers.
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -702,9 +704,11 @@ How a client comes to hold a seat in the match.
 
 ## Loading
 
-`LoadingProgress` carries a client's report of how far loading has got. A
-server answers each report with `SeatLoadProgress`, carrying the report's
-figures under the seat that reported.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> `LoadingProgress` carries a client's report of how far loading has got. A server answers each report with `SeatLoadProgress`, carrying the report's figures under the seat that reported.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
@@ -1830,12 +1834,35 @@ every client has sent `ClientReady`.
 A server answers `CharacterSelected` with `SpawnStart`, states everything on
 the field as play opens, and closes the run with `SpawnEnd`. A run carries:
 
-- for each seat, `CreateChampion` followed by `Loadout`;
-- for each turret, a `CreateTurret` and a `Replication` batch of its values;
-- for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a
-  map whose buildings replicate (see [Replication](replication.md));
-- a `RegionAdded` for each region, and a `MapProp` for each prop;
-- at a server's choice, an `EnterLocalSight` for any of those units.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> - for each seat, `CreateChampion` followed by `Loadout`;
+> - for each turret, a `CreateTurret`;
+> - for each inhibitor and nexus, an `EnterSight`;
+> - a `RegionAdded` for each region;
+> - at a server's choice, an `EnterLocalSight` for any of those units.
+
+<!-- holds from 0.9.22.14 up to 1.0.0.110 -->
+
+> **In 0.9.22.14–1.0.0.109**
+>
+> - for each seat, `CreateChampion` followed by `Loadout`;
+> - for each turret, a `CreateTurret` and a `Replication` batch of its values;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate (see [Replication](replication.md));
+> - a `RegionAdded` for each region;
+> - at a server's choice, an `EnterLocalSight` for any of those units.
+
+<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+
+> **In 1.0.0.110–4.20**
+>
+> - for each seat, `CreateChampion` followed by `Loadout`;
+> - for each turret, a `CreateTurret` and a `Replication` batch of its values;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate (see [Replication](replication.md));
+> - a `RegionAdded` for each region, and a `MapProp` for each prop;
+> - at a server's choice, an `EnterLocalSight` for any of those units.
 
 [Vision](vision.md) says which of these can arrive inside an `EnterSight`, and
 [The shop](shop.md) what `Loadout` does for the shop. A client takes them in any
@@ -1853,17 +1880,29 @@ it draws the champion on the field.
 > When `SpawnEnd` arrives, a client destroys every turret of the map that no
 > `CreateTurret` named.
 
-A client answers `Replication` batches with `TransientAck` as
-[Replication](replication.md#which-batches-a-client-takes) says.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> A client answers `Replication` batches with `TransientAck` as [Replication](replication.md#which-batches-a-client-takes) says.
 
 ## Starting play
 
-A client sends `ClientReady` after `SpawnEnd` and after its answers to the
-run's batches, while it is still reporting its loading. A server MUST answer
-with `StartGame`, and later sends `MatchStarted`, with other messages
-free to come between them; `MatchStarted` carries 0 (see [Time](time.md)).
-[Leaving and coming back](match.md#leaving-and-coming-back) says what a client
-whose connection drops before play begins does.
+A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.124 -->
+
+> **In 0.8.13.26–1.0.0.123**
+>
+> A server MUST answer with `StartGame`.
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)).
+
+[Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 

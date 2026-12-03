@@ -12,9 +12,17 @@ again. A client tells a server what it has selected with
 `SelectObject`, and as it locks its view to its champion or releases it with
 `CameraLock`.
 
-A server carries a client's view from one place to another with `MoveCamera`. A
-server can also lock or free a client's camera with `CameraLockSet`, and set a
-point for a player's view with `CameraBehaviour`.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A server can also set a point for a player's view with `CameraBehaviour`.
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> A server carries a client's view from one place to another with `MoveCamera`. A server can also lock or free a client's camera with `CameraLockSet`, and set a point for a player's view with `CameraBehaviour`.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.36 -->
 
@@ -550,9 +558,19 @@ point for a player's view with `CameraBehaviour`.
 
 ## Input
 
-A server locks or unlocks kinds of input, such as movement, spells or the
-shop, with `InputLock` or `InputLockToggled`. A message that locks the shop
-alone closes the shop and turns off its key.
+<!-- holds from 0.9.22.14 up to 0.9.22.16 -->
+
+> **In 0.9.22.14–0.9.22.15**
+>
+> A server locks or unlocks kinds of input, such as movement, spells or the shop, with `InputLockToggled`.
+
+<!-- holds from 0.9.22.16 up to 4.21.0.0 -->
+
+> **In 0.9.22.16–4.20**
+>
+> A server locks or unlocks kinds of input, such as movement, spells or the shop, with `InputLock` or `InputLockToggled`.
+
+A message that locks the shop alone closes the shop and turns off its key.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -681,8 +699,34 @@ alone closes the shop and turns off its key.
 
 ## The minimap and text on screen
 
-`MinimapIcon` changes what a client draws for a unit on its map. A server can
-float text over a unit (`FloatingText`, `UnitText`), warn a player who seems
-to be away (`AfkWarning`), and take the interface down (`HudDisabled`).
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A server can float text over a unit (`FloatingText`).
+
+<!-- holds from 0.9.22.14 up to 0.9.25.36 -->
+
+> **In 0.9.22.14–0.9.25.35**
+>
+> A server can float text over a unit (`FloatingText`) and warn a player who seems to be away (`AfkWarning`).
+
+<!-- holds from 0.9.25.36 up to 1.0.0.110 -->
+
+> **In 0.9.25.36–1.0.0.109**
+>
+> A server can float text over a unit (`FloatingText`), warn a player who seems to be away (`AfkWarning`) and take the interface down (`HudDisabled`).
+
+<!-- holds from 1.0.0.110 up to 1.0.0.124 -->
+
+> **In 1.0.0.110–1.0.0.123**
+>
+> `MinimapIcon` changes what a client draws for a unit on its map. A server can float text over a unit (`FloatingText`), warn a player who seems to be away (`AfkWarning`) and take the interface down (`HudDisabled`).
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> `MinimapIcon` changes what a client draws for a unit on its map. A server can float text over a unit (`FloatingText`, `UnitText`), warn a player who seems to be away (`AfkWarning`), and take the interface down (`HudDisabled`).
 
 <!-- messages -->

@@ -823,10 +823,20 @@ which the match began.
 
 Moments on the match clock include:
 
-- when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one);
-- when a prop's animation starts (`MapPropChanged`, where it carries one);
-- when a champion's passive comes off cooldown, where a client is told it (see
-  [Replication](replication.md)).
+<!-- holds from 0.8.13.26 up to 1.0.0.110 -->
+
+> **In 0.8.13.26–1.0.0.109**
+>
+> - when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one);
+> - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
+
+<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+
+> **In 1.0.0.110–4.20**
+>
+> - when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one);
+> - when a prop's animation starts (`MapPropChanged`, where it carries one);
+> - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
 
 <!-- holds from 0.9.25.24 up to 4.21.0.0 -->
 

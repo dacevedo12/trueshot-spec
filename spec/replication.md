@@ -1,8 +1,12 @@
 # Replication
 
-With `Replication` a server states what has changed about the units a client
-can see: for each unit, the groups of values it carries and which values of
-each follow. What the values are follows from the unit.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> With `Replication` a server states what has changed about the units a client can see: for each unit, the groups of values it carries and which values of each follow.
+
+What the values are follows from the unit.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
@@ -115,10 +119,13 @@ the building table.
 
 ## Which batches a client takes
 
-`TransientAck` carries a client's answer to a batch. A client sends one answer
-for each batch it answers, in the order the batches came, including a batch
-that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says
-which batches a client takes, and what that requires of a server.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> `TransientAck` carries a client's answer to a batch.
+
+A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
@@ -209,6 +216,8 @@ which batches a client takes, and what that requires of a server.
 > A client answers a batch as soon as it arrives, within the spawn run or not.
 
 ## Reading the tables
+
+How the tables of a build's replicated values read.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -2501,13 +2510,54 @@ Besides its batches, a server states some values with messages of their own.
 > one naming a unit it does not hold. A client fails on an `ExperienceGained`
 > naming an object it holds that has no mind, and a server MUST NOT send one.
 
-A server can send the gold a unit earns to another with `GoldRedirect`. A level
-gained is `LevelUp` (see [Spells](spells.md#levelling)). A server sets a
-champion's tallies with `ChampionStats`. A server can also add to a unit's shield
-(`ShieldAdded`), change how its health bar or resource bar is shown
-(`HealthBar`, `ResourceDisplay`), change the sort of resource it has
-(`ResourceKindChanged`), set the highest level a champion reaches
-(`LevelCap`), and count minions killed, scores and deeds (`MinionKillCount`,
-`ScoreAdded`, `StatisticIncremented`).
+A server can send the gold a unit earns to another with `GoldRedirect`. A level gained is `LevelUp` (see [Spells](spells.md#levelling)).
+
+<!-- holds from 1.0.0.61 up to 1.0.0.103 -->
+
+> **In 1.0.0.61–1.0.0.102**
+>
+> A server sets a champion's tallies with `ChampionStats`.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.111 -->
+
+> **In 1.0.0.103–1.0.0.110**
+>
+> A server sets a champion's tallies with `ChampionStats`. A server can also change how its health bar is shown (`HealthBar`).
+
+<!-- holds from 1.0.0.111 up to 1.0.0.124 -->
+
+> **In 1.0.0.111–1.0.0.123**
+>
+> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`) and change how its health bar is shown (`HealthBar`).
+
+<!-- holds from 1.0.0.124 up to 3.01.0.1 -->
+
+> **In 1.0.0.124**
+>
+> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar is shown (`HealthBar`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
+
+<!-- holds from 3.01.0.1 up to 3.10.0.237 -->
+
+> **In 3.01–3.9**
+>
+> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), set the highest level a champion reaches (`LevelCap`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
+
+<!-- holds from 3.11.0.306 up to 4.3.0.495 -->
+
+> **In 3.11–4.2**
+>
+> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), change the sort of resource it has (`ResourceKindChanged`), set the highest level a champion reaches (`LevelCap`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
+
+<!-- holds from 4.3.0.495 up to 4.21.0.0 -->
+
+> **In 4.3–4.20**
+>
+> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), change the sort of resource it has (`ResourceKindChanged`), set the highest level a champion reaches (`LevelCap`), and count minions killed, scores and deeds (`MinionKillCount`, `ScoreAdded`, `StatisticIncremented`).
 
 <!-- messages -->
