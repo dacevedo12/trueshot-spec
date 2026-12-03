@@ -5,15 +5,32 @@ enters and leaves a client's world.
 
 ## The identifiers
 
-| Identifier | Width                  | Formed                                                                                | No one            |
-| ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
-| Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set |
-| Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295        |
-| Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place    |
-| Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                 |
-| Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                 |
-| Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | see below         |
-| Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> | Identifier | Width             | Formed                                                                                | No one            |
+> | ---------- | ----------------- | ------------------------------------------------------------------------------------- | ----------------- |
+> | Player id  | 64 bits, signed   | the player's account; a client is given its own when started                          | -1, every bit set |
+> | Client id  | 32 bits, unsigned | chosen by the server for each player at registration, counting from 0                 | 4294967295        |
+> | Net id     | 32 bits, unsigned | chosen by the server for what it creates; worked out from a name for what a map holds | 0                 |
+> | Node       | 8 bits, unsigned  | the owning client's client id plus 1, or 0 for an object no client owns               | 0                 |
+> | Region id  | 32 bits, unsigned | chosen by the server for each region, and carried by `RegionAdded`                    | see below         |
+> | Name hash  | 32 bits, unsigned | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> | Identifier | Width                  | Formed                                                                                | No one            |
+> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
+> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set |
+> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295        |
+> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place    |
+> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                 |
+> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                 |
+> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | see below         |
+> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
 
 A field's own definition gives its exact type. Where a field carries one of
 these, it carries it whole, at the width above.
@@ -355,9 +372,17 @@ gives the client its own client id.
 > A server MUST send that `Registered` before any create message, because a
 > client given a create message before it has its own client id stops.
 
-`Roster` lists each side's player ids in order, and a player's seat is their
-place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name
-a player by player id; `SeatLoadProgress` names both.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> The `VersionSync` seats name a player by player id.
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -1740,17 +1765,17 @@ what each message that takes a unit out of view does.
 >
 > How each kind leaves a client's world:
 >
-> | Kind                 | Removed                                                                                                                                                            | Its death                                                               |
-> | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
-> | Champion             | by `ChampionRemoved`, at once                                                                                                                                      | kills it; it is held, and comes back                                    |
-> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise                                                             | starts that wait                                                        |
-> | Turret               | by the client, 1.2 seconds after its death, or after the time its `SpawnTurret` gives; a lane turret is held where `VersionSync`'s features keep destroyed turrets | kills it                                                                |
-> | Inhibitor, nexus     | never                                                                                                                                                              | `BuildingDied` plays its death; it is held, and an inhibitor comes back |
-> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                                                                           |                                                                         |
-> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                                                                  |                                                                         |
-> | Follower             | once the unit it follows is removed                                                                                                                                |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                                                                           |                                                                         |
-> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed                                                |                                                                         |
+> | Kind                 | Removed                                                                                                                 | Its death                                                               |
+> | -------------------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+> | Champion             | by `ChampionRemoved`, at once                                                                                           | kills it; it is held, and comes back                                    |
+> | Minion, monster, pet | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise                  | starts that wait                                                        |
+> | Turret               | by the client, 1.2 seconds after its death; a lane turret is held where `VersionSync`'s features keep destroyed turrets | kills it                                                                |
+> | Inhibitor, nexus     | never                                                                                                                   | `BuildingDied` plays its death; it is held, and an inhibitor comes back |
+> | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                                |                                                                         |
+> | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                       |                                                                         |
+> | Follower             | once the unit it follows is removed                                                                                     |                                                                         |
+> | Marker               | only by a soft reconnect                                                                                                |                                                                         |
+> | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed     |                                                                         |
 
 <!-- holds from 4.10.0.369 up to 4.11.0.386 -->
 
@@ -2010,10 +2035,13 @@ what each message that takes a unit out of view does.
 
 ### A soft reconnect
 
-`SoftReconnect` rebuilds a client's world without a new connection, in two
-halves. The first marks every unit and every object kept until a checkpoint,
-inhibitors aside. The second removes every object still marked. In between, a server sends again each object the client is to keep.
-Each stage either marks or removes.
+<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
+
+> **In 1.0.0.143–4.20**
+>
+> `SoftReconnect` rebuilds a client's world without a new connection, in two halves.
+
+The first marks every unit and every object kept until a checkpoint, inhibitors aside. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
 
 <!-- holds from 1.0.0.143 up to 4.5.0.260 -->
 
@@ -2151,11 +2179,26 @@ A message whose header names a net id the client does not hold, or whose body
 names one it needs, does nothing, and the client answers nothing for it.
 Creating messages are the exception, and so are the messages below.
 
-- `CreateFollower` does nothing where the unit it follows is not held.
-- A `Replication` batch: [Ordering](ordering.md#across-channels) says what
-  becomes of one naming a unit the client does not hold.
-- `SoundPlayed` naming an owner the client does not hold plays the sound with
-  no place.
+<!-- holds from 0.9.22.14 up to 1.0.0.144 -->
+
+> **In 0.9.22.14–1.0.0.143**
+>
+> - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
+
+<!-- holds from 1.0.0.144 up to 3.01.0.1 -->
+
+> **In 1.0.0.144**
+>
+> - `CreateFollower` does nothing where the unit it follows is not held.
+> - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
+
+<!-- holds from 3.01.0.1 up to 4.21.0.0 -->
+
+> **In 3.01–4.20**
+>
+> - `CreateFollower` does nothing where the unit it follows is not held.
+> - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
+> - `SoundPlayed` naming an owner the client does not hold plays the sound with no place.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 

@@ -816,8 +816,11 @@ height (see [Space](space.md)).
 
 ## Other shapes
 
-`MovementAtSpeed` carries the same points as `Movement` with the terms of the
-travel stated before them, and `WaypointGroupAtSpeed` is what carries it.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> `MovementAtSpeed` carries the same points as `Movement` with the terms of the travel stated before them, and `WaypointGroupAtSpeed` is what carries it.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.79 -->
 
@@ -2557,7 +2560,13 @@ sends back.
 
 ## Marking the ground
 
-`NavigationFlags` marks the ground within circles.
+How the ground is marked.
+
+<!-- holds from 1.0.0.108 up to 4.21.0.0 -->
+
+> **In 1.0.0.108–4.20**
+>
+> `NavigationFlags` marks the ground within circles.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 

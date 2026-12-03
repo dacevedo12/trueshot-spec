@@ -5,10 +5,37 @@ the side of the screen, highlights, and the tutorial.
 
 ## Highlights
 
-A server lights up parts of the screen and units with `HudHighlighted`,
-`HudHighlightToggled`, `UiHighlight`, `UnitHighlighted` and
-`UnitHighlightRemoved`, and makes part of the minimap or of the shop blink with
-`MinimapHighlighted` and `ShopHighlighted`.
+How a player's eye is drawn to parts of the screen and to units.
+
+<!-- holds from 0.9.22.14 up to 0.9.22.16 -->
+
+> **In 0.9.22.14–0.9.22.15**
+>
+> A server lights up units with `UnitHighlighted` and `UnitHighlightRemoved`.
+
+<!-- holds from 0.9.22.16 up to 0.9.25.21 -->
+
+> **In 0.9.22.16–0.9.25.20**
+>
+> A server lights up parts of the screen and units with `HudHighlighted`, `UnitHighlighted` and `UnitHighlightRemoved`, and makes part of the shop blink with `ShopHighlighted`.
+
+<!-- holds from 0.9.25.21 up to 1.0.0.104 -->
+
+> **In 0.9.25.21–1.0.0.103**
+>
+> A server lights up parts of the screen and units with `HudHighlighted`, `HudHighlightToggled`, `UnitHighlighted` and `UnitHighlightRemoved`, and makes part of the minimap or of the shop blink with `MinimapHighlighted` and `ShopHighlighted`.
+
+<!-- holds from 1.0.0.104 up to 1.0.0.144 -->
+
+> **In 1.0.0.104–1.0.0.143**
+>
+> A server lights up parts of the screen and units with `HudHighlighted`, `HudHighlightToggled`, `UiHighlight`, `UnitHighlighted` and `UnitHighlightRemoved`, and makes part of the minimap or of the shop blink with `MinimapHighlighted` and `ShopHighlighted`.
+
+<!-- holds from 1.0.0.144 up to 4.21.0.0 -->
+
+> **In 1.0.0.144–4.20**
+>
+> A server lights up parts of the screen and units with `HudHighlighted`, `HudHighlightToggled`, `UiHighlight`, `UnitHighlighted` and `UnitHighlightRemoved`.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -19,17 +46,29 @@ A server lights up parts of the screen and units with `HudHighlighted`,
 
 ## Tips, quests and objectives
 
-A server puts a tip in front of a player with `TipShown`, addressed to that
-player's champion, and `TipEvent` carries a client's report of a click on a tip
-or its closing. A server can add, complete and remove quests in the quest
-tracker with `QuestUpdated`, and `QuestEvent` carries a client's report of the
-pointer passing over a quest, or a click on it. A server can also show, change
-and hide an objective panel (`ObjectiveShown`, `ObjectiveReplaced`,
-`ObjectiveHidden`) and a box of text at the side of the screen
-(`SideTextShown`, `SideTextRefreshed`, `SideTextHidden`), and tell a champion
-something has come about (`Situation`).
+How a player is guided with tips, quests and objectives.
+
+<!-- holds from 0.9.22.16 up to 1.0.0.104 -->
+
+> **In 0.9.22.16–1.0.0.103**
+>
+> A server can also show, change and hide an objective panel (`ObjectiveShown`, `ObjectiveReplaced`, `ObjectiveHidden`) and a box of text at the side of the screen (`SideTextShown`, `SideTextRefreshed`, `SideTextHidden`).
+
+<!-- holds from 1.0.0.104 up to 4.7.0.296 -->
+
+> **In 1.0.0.104–4.6**
+>
+> A server puts a tip in front of a player with `TipShown`, addressed to that player's champion, and `TipEvent` carries a client's report of a click on a tip or its closing. A server can add, complete and remove quests in the quest tracker with `QuestUpdated`, and `QuestEvent` carries a client's report of the pointer passing over a quest, or a click on it. A server can also show, change and hide an objective panel (`ObjectiveShown`, `ObjectiveReplaced`, `ObjectiveHidden`) and a box of text at the side of the screen (`SideTextShown`, `SideTextRefreshed`, `SideTextHidden`).
+
+<!-- holds from 4.7.0.296 up to 4.21.0.0 -->
+
+> **In 4.7–4.20**
+>
+> A server puts a tip in front of a player with `TipShown`, addressed to that player's champion, and `TipEvent` carries a client's report of a click on a tip or its closing. A server can add, complete and remove quests in the quest tracker with `QuestUpdated`, and `QuestEvent` carries a client's report of the pointer passing over a quest, or a click on it. A server can also show, change and hide an objective panel (`ObjectiveShown`, `ObjectiveReplaced`, `ObjectiveHidden`) and a box of text at the side of the screen (`SideTextShown`, `SideTextRefreshed`, `SideTextHidden`), and tell a champion something has come about (`Situation`).
 
 ## The tutorial
+
+What the tutorial adds to a match.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -74,9 +113,17 @@ something has come about (`Situation`).
 > any case, and the data the client installs for the map turns the tutorial
 > on. Of the maps, only map 12's data does.
 
-In the tutorial, a server can put lines of the client's own text in its chat
-(`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`), which the
-client answers with `TutorialPopupClosed`.
+<!-- holds from 0.9.22.14 up to 0.9.25.21 -->
+
+> **In 0.9.22.14–0.9.25.20**
+>
+> In the tutorial, a server can open the tutorial's popup (`TutorialPopup`), which the client answers with `TutorialPopupClosed`.
+
+<!-- holds from 0.9.25.21 up to 4.21.0.0 -->
+
+> **In 0.9.25.21–4.20**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`), which the client answers with `TutorialPopupClosed`.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 

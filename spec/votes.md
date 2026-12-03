@@ -4,11 +4,19 @@ Surrender votes, and a vote on evening out a match.
 
 ## Surrender
 
-A server tells a side a surrender vote has been called with
-`SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells
-the side where the vote stands with `SurrenderStatus`. `SurrenderAllowed` says
-whether a champion's player can call a vote, turning the choice in the client's
-menu on or off.
+How a side votes to surrender.
+
+<!-- holds from 0.9.22.16 up to 3.9.0.491 -->
+
+> **In 0.9.22.16–3.8**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 3.9.0.491 up to 4.21.0.0 -->
+
+> **In 3.9–4.20**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
 
 <!-- holds from 0.9.22.16 up to 0.9.25.21 -->
 
@@ -234,10 +242,19 @@ menu on or off.
 
 ## Evening out a match
 
-A server can hold a vote on giving the side behind gold, experience and
-turrets. Each `BalanceVote` adds one voter to the vote's panel for the voting
-side, and `BalanceVoteAnswer` carries a client's answer from the panel.
-`BalanceResult` says how the vote ended, or why it could not be held.
+A server can hold a vote on giving the side behind gold, experience and turrets.
+
+<!-- holds from 3.01.0.1 up to 3.02.0.30 -->
+
+> **In 3.01**
+>
+> `BalanceVoteAnswer` carries a client's answer from the vote's panel.
+
+<!-- holds from 3.02.0.30 up to 4.21.0.0 -->
+
+> **In 3.02–4.20**
+>
+> Each `BalanceVote` adds one voter to the vote's panel for the voting side, and `BalanceVoteAnswer` carries a client's answer from the panel. `BalanceResult` says how the vote ended, or why it could not be held.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
