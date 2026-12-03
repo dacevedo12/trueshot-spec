@@ -46,7 +46,7 @@
               "name": "yes"
             }
           },
-          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out."
+          "note": "Whether the server is ready. Any value but zero ends the client's wait."
         }
       ]
     },
@@ -92,7 +92,7 @@
               "name": "yes"
             }
           },
-          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out."
+          "note": "Whether the server is ready. Any value but zero ends the client's wait."
         }
       ]
     },
@@ -138,7 +138,7 @@
               "name": "yes"
             }
           },
-          "note": "Whether the server is ready. Any value but zero ends the client's wait. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out."
+          "note": "Whether the server is ready. Any value but zero ends the client's wait."
         }
       ]
     },
@@ -443,7 +443,7 @@
     },
     {
       "from": "3.01.0.1",
-      "until": "4.1.0.171",
+      "until": "3.7.0.328",
       "channel": "events",
       "command": 136,
       "direction": "serverToClient",
@@ -465,8 +465,146 @@
       ]
     },
     {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 136,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "ready",
+          "type": "u8",
+          "note": "Whether the server is ready.",
+          "values": {
+            "0": {
+              "name": "no"
+            },
+            "1": {
+              "name": "yes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 136,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "ready",
+          "type": "u8",
+          "note": "Whether the server is ready. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "values": {
+            "0": {
+              "name": "no"
+            },
+            "1": {
+              "name": "yes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 136,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "ready",
+          "type": "u8",
+          "note": "Whether the server is ready.",
+          "values": {
+            "0": {
+              "name": "no"
+            },
+            "1": {
+              "name": "yes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
+      "channel": "events",
+      "command": 136,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "ready",
+          "type": "u8",
+          "note": "Whether the server is ready. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
+          "values": {
+            "0": {
+              "name": "no"
+            },
+            "1": {
+              "name": "yes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.1.0.171",
+      "channel": "events",
+      "command": 136,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "ready",
+          "type": "u8",
+          "note": "Whether the server is ready.",
+          "values": {
+            "0": {
+              "name": "no"
+            },
+            "1": {
+              "name": "yes"
+            }
+          }
+        }
+      ]
+    },
+    {
       "from": "4.1.0.171",
-      "until": "4.11.0.386",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 135,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "ready",
+          "type": "u8",
+          "note": "Whether the server is ready.",
+          "values": {
+            "0": {
+              "name": "no"
+            },
+            "1": {
+              "name": "yes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 135,
       "direction": "serverToClient",
@@ -488,7 +626,53 @@
       ]
     },
     {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 135,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "ready",
+          "type": "u8",
+          "note": "Whether the server is ready.",
+          "values": {
+            "0": {
+              "name": "no"
+            },
+            "1": {
+              "name": "yes"
+            }
+          }
+        }
+      ]
+    },
+    {
       "from": "4.11.0.386",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 136,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "ready",
+          "type": "u8",
+          "note": "Whether the server is ready.",
+          "values": {
+            "0": {
+              "name": "no"
+            },
+            "1": {
+              "name": "yes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "4.17.0.233",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 136,

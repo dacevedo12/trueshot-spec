@@ -460,8 +460,7 @@
         },
         {
           "name": "localized",
-          "type": "u8",
-          "note": "Whether the text is a phrase to show as it stands, or a key naming one the receiving end looks up and fills in from the parameters."
+          "type": "u8"
         },
         {
           "name": "audience",
@@ -513,8 +512,7 @@
         },
         {
           "name": "localized",
-          "type": "u8",
-          "note": "Whether the text is a phrase to show as it stands, or a key naming one the receiving end looks up and fills in from the parameters."
+          "type": "u8"
         },
         {
           "name": "audience",
@@ -531,7 +529,7 @@
         {
           "name": "paramsLength",
           "type": "u32",
-          "note": "How many bytes of the run that follows carry meaning."
+          "note": "How many bytes of params carry meaning."
         },
         {
           "name": "textLength",
@@ -596,7 +594,7 @@
         {
           "name": "paramsLength",
           "type": "u32",
-          "note": "How many bytes of the run that follows carry meaning."
+          "note": "How many bytes of params carry meaning."
         },
         {
           "name": "textLength",
@@ -662,7 +660,7 @@
         {
           "name": "paramsLength",
           "type": "u32",
-          "note": "How many bytes of the run that follows carry meaning."
+          "note": "How many bytes of params carry meaning."
         },
         {
           "name": "textLength",
@@ -729,7 +727,7 @@
         {
           "name": "paramsLength",
           "type": "u32",
-          "note": "How many bytes of the run that follows carry meaning."
+          "note": "How many bytes of params carry meaning."
         },
         {
           "name": "textLength",
@@ -795,7 +793,7 @@
         {
           "name": "paramsLength",
           "type": "u32",
-          "note": "How many bytes of the run that follows carry meaning."
+          "note": "How many bytes of params carry meaning."
         },
         {
           "name": "textLength",
@@ -862,7 +860,7 @@
         {
           "name": "paramsLength",
           "type": "u32",
-          "note": "How many bytes of the run that follows carry meaning."
+          "note": "How many bytes of params carry meaning."
         },
         {
           "name": "textLength",
@@ -928,7 +926,7 @@
         {
           "name": "paramsLength",
           "type": "u32",
-          "note": "How many bytes of the run that follows carry meaning."
+          "note": "How many bytes of params carry meaning."
         },
         {
           "name": "textLength",
@@ -995,7 +993,7 @@
         {
           "name": "paramsLength",
           "type": "u32",
-          "note": "How many bytes of the run that follows carry meaning."
+          "note": "How many bytes of params carry meaning."
         },
         {
           "name": "textLength",

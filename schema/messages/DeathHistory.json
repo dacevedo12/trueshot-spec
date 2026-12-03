@@ -149,8 +149,7 @@
                   "62": {
                     "name": "itemBought"
                   }
-                },
-                "note": "Which event, from 0 to 73, and so which fields follow."
+                }
               },
               {
                 "name": "source",
@@ -548,7 +547,6 @@
               {
                 "name": "event",
                 "type": "u8",
-                "note": "Which event, from 0 to 73, and so which fields follow.",
                 "values": {
                   "0": {
                     "name": "died"
@@ -1053,7 +1051,6 @@
               {
                 "name": "event",
                 "type": "u8",
-                "note": "Which event, from 0 to 73, and so which fields follow.",
                 "values": {
                   "0": {
                     "name": "died"
@@ -1538,7 +1535,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries. An entry starting at or past the end of the bytes blobLength gives makes a client fail."
+          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries. An entry starting at or past the end of the bytes blobLength gives makes a client fail."
         },
         {
           "name": "entries",
@@ -2544,7 +2541,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries. A client parses that many from the bytes blobLength gives without checking they fit: an entry starting at or past their end makes it fail, and one running past it has no defined effect."
+          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries. A client parses that many from the bytes blobLength gives without checking they fit: an entry starting at or past their end makes it fail, and one running past it has no defined effect."
         },
         {
           "name": "entries",
@@ -3051,7 +3048,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries. A client parses that many from the bytes blobLength gives without checking they fit: an entry starting at or past their end makes it fail, and one running past it has no defined effect. Bytes left after the last entry are ignored."
+          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries. A client parses that many from the bytes blobLength gives without checking they fit: an entry starting at or past their end makes it fail, and one running past it has no defined effect. Bytes left after the last entry are ignored."
         },
         {
           "name": "entries",
@@ -4602,7 +4599,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
         },
         {
           "name": "entries",
@@ -5130,7 +5127,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -5657,7 +5654,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -6184,7 +6181,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
         },
         {
           "name": "entries",
@@ -7238,7 +7235,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries. A client fails where it claims more entries than blobLength holds."
+          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries. A client fails where it claims more entries than blobLength holds."
         },
         {
           "name": "entries",
@@ -10967,7 +10964,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
         },
         {
           "name": "entries",
@@ -11510,7 +11507,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -12049,7 +12046,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -12593,7 +12590,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
         },
         {
           "name": "entries",
@@ -13140,7 +13137,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -13684,7 +13681,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -14231,7 +14228,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -14809,7 +14806,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
         },
         {
           "name": "entries",
@@ -15390,7 +15387,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -15979,7 +15976,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -16546,7 +16543,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -17149,7 +17146,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed."
         },
         {
           "name": "entries",
@@ -17762,7 +17759,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up it parses no entries."
+          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
         },
         {
           "name": "entries",

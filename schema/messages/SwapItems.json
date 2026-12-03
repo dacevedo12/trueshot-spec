@@ -46,6 +46,46 @@
     },
     {
       "from": "1.0.0.82",
+      "until": "1.0.0.87",
+      "channel": "requests",
+      "command": 48,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "from",
+          "type": "u8",
+          "note": "The slot the item leaves, 0 to 5."
+        },
+        {
+          "name": "to",
+          "type": "u8",
+          "note": "The slot it goes to, 0 to 5. A client never sends the slot named by from."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "requests",
+      "command": 48,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "from",
+          "type": "u8",
+          "note": "The slot the item leaves, 0 to 5."
+        },
+        {
+          "name": "to",
+          "type": "u8",
+          "note": "The slot it goes to, 0 to 5."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "requests",
       "command": 48,

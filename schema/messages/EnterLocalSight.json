@@ -37,6 +37,34 @@
     },
     {
       "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "events",
+      "command": 57,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32"
+            },
+            {
+              "name": "health",
+              "type": "f32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "0.9.25.24",
       "until": "1.0.0.61",
       "channel": "events",
       "command": 57,
@@ -189,6 +217,68 @@
     },
     {
       "from": "1.0.0.86",
+      "until": "1.0.0.87",
+      "channel": "events",
+      "command": 61,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health. A client reads it only for a unit with a mind; for any other unit it reads nothing of the body.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32",
+              "note": "What the unit's health tops out at. A client keeps it at zero or above."
+            },
+            {
+              "name": "health",
+              "type": "f32",
+              "note": "What its health stands at. A client holds it to between zero and maxHealth."
+            }
+          ]
+        }
+      ],
+      "note": "It carries no other messages: the body is the unit's health alone, always present."
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 61,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "vitals",
+          "type": "record",
+          "present": {
+            "when": "remaining"
+          },
+          "note": "The unit's health.",
+          "fields": [
+            {
+              "name": "maxHealth",
+              "type": "f32",
+              "note": "What the unit's health tops out at."
+            },
+            {
+              "name": "health",
+              "type": "f32",
+              "note": "What its health stands at."
+            }
+          ]
+        }
+      ],
+      "note": "It carries no other messages: the body is the unit's health alone, always present."
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 61,
@@ -1474,7 +1564,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A server sends this message without it too, ending after the carried messages.",
+          "note": "The unit's health.",
           "fields": [
             {
               "name": "maxHealth",
@@ -1590,7 +1680,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A server sends this message without it too, ending after the carried messages.",
+          "note": "The unit's health.",
           "fields": [
             {
               "name": "maxHealth",
@@ -1648,7 +1738,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A server sends this message without it too, ending after the carried messages.",
+          "note": "The unit's health.",
           "fields": [
             {
               "name": "maxHealth",

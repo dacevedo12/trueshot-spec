@@ -405,12 +405,6 @@ names from the files.
 > champion
 > on the spawn point itself.
 
-<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
-
-> **In 0.9.25.36–1.0.0.24**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
-
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
@@ -422,12 +416,6 @@ names from the files.
 > `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
 > champion
 > on the spawn point itself.
-
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
-
-> **In 1.0.0.61–1.0.0.73**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
@@ -441,12 +429,6 @@ names from the files.
 > champion
 > on the spawn point itself.
 
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
-
-> **In 1.0.0.75–1.0.0.85**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
-
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
@@ -458,12 +440,6 @@ names from the files.
 > `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
 > champion
 > on the spawn point itself.
-
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -477,12 +453,6 @@ names from the files.
 > champion
 > on the spawn point itself.
 
-<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
-
-> **In 1.0.0.97–1.0.0.109**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
-
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
@@ -494,12 +464,6 @@ names from the files.
 > `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
 > champion
 > on the spawn point itself.
-
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -513,12 +477,6 @@ names from the files.
 > champion
 > on the spawn point itself.
 
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
-
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
@@ -530,12 +488,6 @@ names from the files.
 > `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
 > champion
 > on the spawn point itself.
-
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 1.0.0.133–1.0.0.139**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -549,12 +501,6 @@ names from the files.
 > champion
 > on the spawn point itself.
 
-<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
-
-> **In 1.0.0.141–1.0.0.149**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
-
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
@@ -567,15 +513,9 @@ names from the files.
 > champion
 > on the spawn point itself.
 
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
-> **In 1.0.0.151–3.02**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
-
-<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
-
-> **In 3.03–3.6**
+> **In 3.03**
 >
 > A champion begins at its side's spawn point moved by an offset from
 > `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
@@ -585,11 +525,17 @@ names from the files.
 > champion
 > on the spawn point itself.
 
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
-> **In 3.7–3.9**
+> **In 3.6**
 >
-> A spawn index of 6 or more begins the champion on the spawn point itself.
+> A champion begins at its side's spawn point moved by an offset from
+> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
+> or
+> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
+> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
+> champion
+> on the spawn point itself.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -603,12 +549,6 @@ names from the files.
 > champion
 > on the spawn point itself.
 
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
-
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
@@ -621,12 +561,6 @@ names from the files.
 > champion
 > on the spawn point itself.
 
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
-
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -638,12 +572,6 @@ names from the files.
 > `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
 > champion
 > on the spawn point itself.
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -670,12 +598,6 @@ names from the files.
 >
 > In the section's name, n is how many players and bots the side has. A
 > champion begun on the spawn point itself faces along +X.
-
-<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
-
-> **In 1.0.0.141–1.0.0.149**
->
-> In the section's name, n is how many players and bots the side has.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -712,24 +634,12 @@ names from the files.
 > In the section's name, n is how many players and bots the side has. A
 > champion begun on the spawn point itself faces along +X.
 
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> In the section's name, n is how many players and bots the side has.
-
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
 >
 > In the section's name, n is how many players and bots the side has. A
 > champion begun on the spawn point itself faces along +X.
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> In the section's name, n is how many players and bots the side has.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 

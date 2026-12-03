@@ -163,7 +163,7 @@
         {
           "name": "clone",
           "type": "u32",
-          "note": "The unit it copies, or zero. For a minion-like pet."
+          "note": "The unit it copies, or zero."
         }
       ],
       "note": "The header names the owner."
@@ -531,12 +531,12 @@
         {
           "name": "spellLevel",
           "type": "i32",
-          "note": "The level of the spell that summoned it, plus one. A client uses it only where the owner belongs to its own network node."
+          "note": "The level of the spell that summoned it, plus one."
         },
         {
           "name": "duration",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client reads nothing of it."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "damageBonus",
@@ -567,15 +567,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "An effect it carries, padded with zero bytes. A client uses it only where the owner belongs to its own network node."
+          "note": "An effect it carries, padded with zero bytes."
         },
         {
           "name": "clone",
           "type": "u32",
-          "note": "The unit it copies, or zero. Where a client holds that unit, it links the pet to it and copies its current state: health, resource, their maxima and its other stats; otherwise nothing is linked or copied."
+          "note": "The unit it copies, or zero."
         }
-      ],
-      "note": "The header names the owner, and every client that holds that unit handles the message. A client kills the owner's earlier pet if that lives, then makes the pet under pet and node with the owner's side, as the owner's pet. It deletes no object first; where one already holds pet, both answer to it."
+      ]
     },
     {
       "from": "1.0.0.74",

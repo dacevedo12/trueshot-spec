@@ -2352,12 +2352,6 @@ Creating messages are the exception, and so are the messages below.
 >
 > `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> A server MUST NOT name, in a group, a unit the client does not yet hold.
-
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
@@ -2404,7 +2398,7 @@ Creating messages are the exception, and so are the messages below.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> A server MUST NOT name, in a group, a unit the client does not yet hold. `RegionRemoved` for a region a client does not hold does nothing. `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
+> `RegionRemoved` for a region a client does not hold does nothing. `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 

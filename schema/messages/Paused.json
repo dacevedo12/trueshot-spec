@@ -25,7 +25,7 @@
     },
     {
       "from": "0.9.25.36",
-      "until": "1.0.0.63",
+      "until": "1.0.0.61",
       "channel": "events",
       "command": 133,
       "direction": "serverToClient",
@@ -34,18 +34,26 @@
       "note": "A client holds the match at once where it is not already held."
     },
     {
+      "from": "1.0.0.61",
+      "until": "1.0.0.63",
+      "channel": "events",
+      "command": 133,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
       "from": "1.0.0.63",
       "until": "1.0.0.74",
       "channel": "events",
       "command": 136,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client holds the match at once where it is not already held."
+      "fields": []
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "command": 137,
       "direction": "serverToClient",
@@ -54,7 +62,25 @@
       "note": "A client holds the match at once where it is not already held."
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "events",
+      "command": 137,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 141,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 141,
@@ -70,8 +96,7 @@
       "command": 142,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client holds the match at once where it is not already held."
+      "fields": []
     },
     {
       "from": "1.0.0.98",
@@ -80,8 +105,7 @@
       "command": 143,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client holds the match at once where it is not already held."
+      "fields": []
     },
     {
       "from": "1.0.0.103",
@@ -90,8 +114,7 @@
       "command": 145,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client holds the match at once where it is not already held."
+      "fields": []
     },
     {
       "from": "1.0.0.104",
@@ -100,8 +123,7 @@
       "command": 150,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client holds the match at once where it is not already held."
+      "fields": []
     },
     {
       "from": "1.0.0.107",
@@ -110,8 +132,7 @@
       "command": 151,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client holds the match at once where it is not already held."
+      "fields": []
     },
     {
       "from": "1.0.0.109",
@@ -120,8 +141,7 @@
       "command": 152,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "A client holds the match at once where it is not already held."
+      "fields": []
     },
     {
       "from": "1.0.0.110",
@@ -180,7 +200,7 @@
     },
     {
       "from": "1.0.0.126",
-      "until": "1.0.0.132",
+      "until": "1.0.0.127",
       "channel": "events",
       "command": 169,
       "direction": "serverToClient",
@@ -216,8 +236,45 @@
       ]
     },
     {
+      "from": "1.0.0.127",
+      "until": "1.0.0.132",
+      "channel": "events",
+      "command": 169,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the client that asked for the hold; it applies only to a tournament's hold."
+        },
+        {
+          "name": "timeLeft",
+          "type": "i32",
+          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "tournament",
+              "width": 1,
+              "note": "Set for a tournament's hold. A hold still needs timeLeft above zero."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
+      "until": "1.0.0.133",
       "channel": "events",
       "command": 170,
       "direction": "serverToClient",
@@ -242,6 +299,43 @@
               "name": "tournament",
               "width": 1,
               "note": "Set for a tournament's hold: as the hold begins, a client shows its tournament display, crediting seat. A hold still needs timeLeft above zero."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.135",
+      "channel": "events",
+      "command": 170,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the client that asked for the hold; it applies only to a tournament's hold."
+        },
+        {
+          "name": "timeLeft",
+          "type": "i32",
+          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "tournament",
+              "width": 1,
+              "note": "Set for a tournament's hold. A hold still needs timeLeft above zero."
             },
             {
               "name": "unused",
@@ -278,7 +372,7 @@
             {
               "name": "tournament",
               "width": 1,
-              "note": "Set for a tournament's hold: as the hold begins, a client shows its tournament display, crediting seat. A hold still needs timeLeft above zero."
+              "note": "Set for a tournament's hold. A hold still needs timeLeft above zero."
             },
             {
               "name": "unused",
@@ -315,7 +409,7 @@
             {
               "name": "tournament",
               "width": 1,
-              "note": "Set for a tournament's hold: as the hold begins, a client shows its tournament display, crediting seat. A hold still needs timeLeft above zero."
+              "note": "Set for a tournament's hold. A hold still needs timeLeft above zero."
             },
             {
               "name": "unused",
@@ -352,7 +446,7 @@
             {
               "name": "tournament",
               "width": 1,
-              "note": "Set for a tournament's hold: as the hold begins, a client shows its tournament display, crediting seat. A hold still needs timeLeft above zero."
+              "note": "Set for a tournament's hold. A hold still needs timeLeft above zero."
             },
             {
               "name": "unused",
@@ -365,6 +459,43 @@
     },
     {
       "from": "1.0.0.139",
+      "until": "1.0.0.140",
+      "channel": "events",
+      "command": 171,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the client that asked for the hold; it applies only to a tournament's hold."
+        },
+        {
+          "name": "timeLeft",
+          "type": "i32",
+          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "tournament",
+              "width": 1,
+              "note": "Set for a tournament's hold. A hold still needs timeLeft above zero."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
       "until": "1.0.0.144",
       "channel": "events",
       "command": 171,

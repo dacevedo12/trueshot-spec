@@ -2089,7 +2089,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             },
             {
               "name": "parent",
@@ -2109,8 +2109,7 @@
                 },
                 {
                   "name": "category",
-                  "width": 4,
-                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
+                  "width": 4
                 },
                 {
                   "name": "spellLevel",
@@ -2142,7 +2141,7 @@
             "when": "event",
             "equals": [20, 62]
           },
-          "note": "What it carries is not recorded for this range; a client does not show it."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "critical",
@@ -2239,12 +2238,12 @@
             {
               "name": "unused",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             }
           ]
         },
@@ -2304,12 +2303,12 @@
             {
               "name": "unused",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             }
           ]
         },
@@ -2371,7 +2370,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+              "note": "A server writes zero."
             }
           ]
         }
@@ -2568,7 +2567,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             },
             {
               "name": "parent",
@@ -2588,8 +2587,7 @@
                 },
                 {
                   "name": "category",
-                  "width": 4,
-                  "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
+                  "width": 4
                 },
                 {
                   "name": "spellLevel",
@@ -2621,7 +2619,7 @@
             "when": "event",
             "equals": [20, 62]
           },
-          "note": "What it carries is not recorded for this range; a client does not show it."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "critical",
@@ -2718,12 +2716,12 @@
             {
               "name": "unused",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             }
           ]
         },
@@ -2783,12 +2781,12 @@
             {
               "name": "unused",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             },
             {
               "name": "unusedToo",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "Unused."
             }
           ]
         },
@@ -2850,7 +2848,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+              "note": "A server writes zero."
             }
           ]
         }

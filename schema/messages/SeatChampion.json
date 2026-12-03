@@ -53,6 +53,288 @@
     },
     {
       "from": "0.9.25.24",
+      "until": "1.0.0.87",
+      "channel": "roster",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "padding",
+          "type": "bytes",
+          "size": 7,
+          "note": "Unused; a client reads nothing here."
+        },
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "Whose champion this is. It has a player identifier's width."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the champion wears."
+        },
+        {
+          "name": "assetLength",
+          "type": "u32",
+          "note": "How many bytes the name below occupies, counting the byte that ends it. A client reads nothing here, and takes the name up to its first zero byte."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": {
+            "field": "assetLength",
+            "minus": 1
+          },
+          "note": "The champion the seat plays, as the name the client loads the champion's data under. It ends with a zero byte and is not padded."
+        },
+        {
+          "name": "terminator",
+          "type": "bytes",
+          "size": 1,
+          "note": "A zero byte closing the text, which the length above counts."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "roster",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "padding",
+          "type": "bytes",
+          "size": 7,
+          "note": "Unused."
+        },
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "Whose champion this is. It has a player identifier's width."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the champion wears."
+        },
+        {
+          "name": "assetLength",
+          "type": "u32",
+          "note": "How many bytes the name below occupies, counting the byte that ends it."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": {
+            "field": "assetLength",
+            "minus": 1
+          },
+          "note": "The champion the seat plays, as the name the client loads the champion's data under. It ends with a zero byte and is not padded."
+        },
+        {
+          "name": "terminator",
+          "type": "bytes",
+          "size": 1,
+          "note": "A zero byte closing the text, which the length above counts."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.96",
+      "until": "1.0.0.97",
+      "channel": "roster",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "padding",
+          "type": "bytes",
+          "size": 7,
+          "note": "Unused; a client reads nothing here."
+        },
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "Whose champion this is. It has a player identifier's width."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the champion wears."
+        },
+        {
+          "name": "assetLength",
+          "type": "u32",
+          "note": "How many bytes the name below occupies, counting the byte that ends it. A client reads nothing here, and takes the name up to its first zero byte."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": {
+            "field": "assetLength",
+            "minus": 1
+          },
+          "note": "The champion the seat plays, as the name the client loads the champion's data under. It ends with a zero byte and is not padded."
+        },
+        {
+          "name": "terminator",
+          "type": "bytes",
+          "size": 1,
+          "note": "A zero byte closing the text, which the length above counts."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.97",
+      "until": "1.0.0.110",
+      "channel": "roster",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "padding",
+          "type": "bytes",
+          "size": 7,
+          "note": "Unused."
+        },
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "Whose champion this is. It has a player identifier's width."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the champion wears."
+        },
+        {
+          "name": "assetLength",
+          "type": "u32",
+          "note": "How many bytes the name below occupies, counting the byte that ends it."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": {
+            "field": "assetLength",
+            "minus": 1
+          },
+          "note": "The champion the seat plays, as the name the client loads the champion's data under. It ends with a zero byte and is not padded."
+        },
+        {
+          "name": "terminator",
+          "type": "bytes",
+          "size": 1,
+          "note": "A zero byte closing the text, which the length above counts."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.110",
+      "until": "1.0.0.111",
+      "channel": "roster",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "padding",
+          "type": "bytes",
+          "size": 7,
+          "note": "Unused; a client reads nothing here."
+        },
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "Whose champion this is. It has a player identifier's width."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the champion wears."
+        },
+        {
+          "name": "assetLength",
+          "type": "u32",
+          "note": "How many bytes the name below occupies, counting the byte that ends it. A client reads nothing here, and takes the name up to its first zero byte."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": {
+            "field": "assetLength",
+            "minus": 1
+          },
+          "note": "The champion the seat plays, as the name the client loads the champion's data under. It ends with a zero byte and is not padded."
+        },
+        {
+          "name": "terminator",
+          "type": "bytes",
+          "size": 1,
+          "note": "A zero byte closing the text, which the length above counts."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.111",
+      "until": "1.0.0.126",
+      "channel": "roster",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "padding",
+          "type": "bytes",
+          "size": 7,
+          "note": "Unused."
+        },
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "Whose champion this is. It has a player identifier's width."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the champion wears."
+        },
+        {
+          "name": "assetLength",
+          "type": "u32",
+          "note": "How many bytes the name below occupies, counting the byte that ends it."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": {
+            "field": "assetLength",
+            "minus": 1
+          },
+          "note": "The champion the seat plays, as the name the client loads the champion's data under. It ends with a zero byte and is not padded."
+        },
+        {
+          "name": "terminator",
+          "type": "bytes",
+          "size": 1,
+          "note": "A zero byte closing the text, which the length above counts."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.126",
       "until": "1.0.0.127",
       "channel": "roster",
       "command": 101,
@@ -538,6 +820,170 @@
     },
     {
       "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "roster",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "The player this is about. It has a player identifier's width."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the champion wears."
+        },
+        {
+          "name": "assetLength",
+          "type": "u32",
+          "note": "How many bytes the name below occupies, counting the byte that ends it. A client does not read it: it reads the name up to its first zero byte."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": {
+            "field": "assetLength",
+            "minus": 1
+          },
+          "note": "The name the client loads the champion's art and sound under. It is not padded."
+        },
+        {
+          "name": "terminator",
+          "type": "bytes",
+          "size": 1,
+          "note": "A zero byte closing the text, which the length above counts."
+        }
+      ]
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "roster",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "The player this is about. It has a player identifier's width."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the champion wears."
+        },
+        {
+          "name": "assetLength",
+          "type": "u32",
+          "note": "How many bytes the name below occupies, counting the byte that ends it."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": {
+            "field": "assetLength",
+            "minus": 1
+          },
+          "note": "The name the client loads the champion's art and sound under. It is not padded."
+        },
+        {
+          "name": "terminator",
+          "type": "bytes",
+          "size": 1,
+          "note": "A zero byte closing the text, which the length above counts."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
+      "channel": "roster",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "The player this is about. It has a player identifier's width."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the champion wears."
+        },
+        {
+          "name": "assetLength",
+          "type": "u32",
+          "note": "How many bytes the name below occupies, counting the byte that ends it. A client does not read it: it reads the name up to its first zero byte."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": {
+            "field": "assetLength",
+            "minus": 1
+          },
+          "note": "The name the client loads the champion's art and sound under. It is not padded."
+        },
+        {
+          "name": "terminator",
+          "type": "bytes",
+          "size": 1,
+          "note": "A zero byte closing the text, which the length above counts."
+        }
+      ]
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "roster",
+      "command": 101,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "player",
+          "type": "i64",
+          "note": "The player this is about. It has a player identifier's width."
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the champion wears."
+        },
+        {
+          "name": "assetLength",
+          "type": "u32",
+          "note": "How many bytes the name below occupies, counting the byte that ends it."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": {
+            "field": "assetLength",
+            "minus": 1
+          },
+          "note": "The name the client loads the champion's art and sound under. It is not padded."
+        },
+        {
+          "name": "terminator",
+          "type": "bytes",
+          "size": 1,
+          "note": "A zero byte closing the text, which the length above counts."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
       "until": "4.5.0.260",
       "channel": "roster",
       "command": 101,
