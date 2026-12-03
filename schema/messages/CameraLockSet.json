@@ -52,7 +52,7 @@
     },
     {
       "from": "1.0.0.25",
-      "until": "1.0.0.63",
+      "until": "1.0.0.61",
       "channel": "events",
       "command": 127,
       "direction": "serverToClient",
@@ -67,6 +67,21 @@
       "note": "A client answers at once with CameraLock, returning the state byte as it arrived. While the game forces the view free, a client ignores the message and sends nothing for it, then or later."
     },
     {
+      "from": "1.0.0.61",
+      "until": "1.0.0.63",
+      "channel": "events",
+      "command": 127,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "locked",
+          "type": "u8",
+          "note": "Nonzero to lock the camera, zero to free it."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.63",
       "until": "1.0.0.74",
       "channel": "events",
@@ -77,10 +92,9 @@
         {
           "name": "locked",
           "type": "u8",
-          "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
+          "note": "Nonzero to lock the camera, zero to free it."
         }
-      ],
-      "note": "A client answers at once with CameraLock, returning the state byte as it arrived. While the game forces the view free, a client ignores the message and sends nothing for it, then or later."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -608,6 +622,120 @@
     },
     {
       "from": "3.6.0.388",
+      "until": "3.7.0.328",
+      "channel": "events",
+      "command": 120,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "locked",
+              "width": 1,
+              "note": "Set to lock the camera, clear to free it."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Whether the camera is locked."
+        }
+      ],
+      "note": "A client answers with CameraLock. A client ignores the message while something of its own holds the camera. It sends no CameraLock while playing a replay."
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 120,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "locked",
+              "width": 1,
+              "note": "Set to lock the camera, clear to free it."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Whether the camera is locked."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 120,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "locked",
+              "width": 1,
+              "note": "Set to lock the camera, clear to free it."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Whether the camera is locked."
+        }
+      ],
+      "note": "A client answers with CameraLock. A client ignores the message while something of its own holds the camera. It sends no CameraLock while playing a replay."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 120,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "locked",
+              "width": 1,
+              "note": "Set to lock the camera, clear to free it."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Whether the camera is locked."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
       "until": "4.1.0.171",
       "channel": "events",
       "command": 120,
@@ -666,6 +794,63 @@
     },
     {
       "from": "4.11.0.386",
+      "until": "4.18.0.271",
+      "channel": "events",
+      "command": 120,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "locked",
+              "width": 1,
+              "note": "Set to lock the camera, clear to free it."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Whether the camera is locked."
+        }
+      ],
+      "note": "A client answers with CameraLock. A client ignores the message while something of its own holds the camera. It sends no CameraLock while playing a replay."
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 120,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "state",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "locked",
+              "width": 1,
+              "note": "Set to lock the camera, clear to free it."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Whether the camera is locked."
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 120,

@@ -306,7 +306,7 @@
     },
     {
       "from": "1.0.0.58",
-      "until": "1.0.0.74",
+      "until": "1.0.0.61",
       "channel": "events",
       "command": 158,
       "direction": "serverToClient",
@@ -368,8 +368,70 @@
       "note": "A client ignores it unless its menu and its own champion both exist."
     },
     {
+      "from": "1.0.0.61",
+      "until": "1.0.0.74",
+      "channel": "events",
+      "command": 158,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "countAsYes",
+              "width": 1,
+              "note": "Applies only where side is the client's own: set shows caller voting yes, clear voting no, opening the menu or not."
+            },
+            {
+              "name": "openTheMenu",
+              "width": 1,
+              "note": "Set where the vote opens."
+            },
+            {
+              "name": "unused",
+              "width": 6,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "caller",
+          "type": "u32",
+          "note": "The unit that called the vote."
+        },
+        {
+          "name": "inFavour",
+          "type": "u8",
+          "note": "How many have voted for."
+        },
+        {
+          "name": "against",
+          "type": "u8",
+          "note": "How many have voted against."
+        },
+        {
+          "name": "seats",
+          "type": "u8",
+          "note": "How many seats can vote."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "Which side is voting."
+        },
+        {
+          "name": "closesIn",
+          "type": "f32",
+          "note": "How long the vote stays open, in seconds."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "command": 159,
       "direction": "serverToClient",
@@ -431,7 +493,131 @@
       "note": "A client ignores it unless its menu and its own champion both exist."
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "events",
+      "command": 159,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "countAsYes",
+              "width": 1,
+              "note": "Applies only where side is the client's own: set shows caller voting yes, clear voting no, opening the menu or not."
+            },
+            {
+              "name": "openTheMenu",
+              "width": 1,
+              "note": "Set where the vote opens."
+            },
+            {
+              "name": "unused",
+              "width": 6,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "caller",
+          "type": "u32",
+          "note": "The unit that called the vote."
+        },
+        {
+          "name": "inFavour",
+          "type": "u8",
+          "note": "How many have voted for."
+        },
+        {
+          "name": "against",
+          "type": "u8",
+          "note": "How many have voted against."
+        },
+        {
+          "name": "seats",
+          "type": "u8",
+          "note": "How many seats can vote."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "Which side is voting."
+        },
+        {
+          "name": "closesIn",
+          "type": "f32",
+          "note": "How long the vote stays open, in seconds."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 163,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "countAsYes",
+              "width": 1,
+              "note": "Applies only where side is the client's own: set shows caller voting yes, clear voting no, opening the menu or not."
+            },
+            {
+              "name": "openTheMenu",
+              "width": 1,
+              "note": "Set where the vote opens."
+            },
+            {
+              "name": "unused",
+              "width": 6,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "caller",
+          "type": "u32",
+          "note": "The unit that called the vote."
+        },
+        {
+          "name": "inFavour",
+          "type": "u8",
+          "note": "How many have voted for."
+        },
+        {
+          "name": "against",
+          "type": "u8",
+          "note": "How many have voted against."
+        },
+        {
+          "name": "seats",
+          "type": "u8",
+          "note": "How many seats can vote."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "Which side is voting."
+        },
+        {
+          "name": "closesIn",
+          "type": "f32",
+          "note": "How long the vote stays open, in seconds."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 163,

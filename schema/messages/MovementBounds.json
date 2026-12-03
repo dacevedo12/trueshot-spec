@@ -15,7 +15,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -24,8 +24,7 @@
         },
         {
           "name": "z",
-          "type": "f32",
-          "note": "The circle's centre, in world units."
+          "type": "f32"
         },
         {
           "name": "radius",
@@ -45,7 +44,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -55,7 +54,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -76,7 +75,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -85,8 +84,7 @@
         },
         {
           "name": "z",
-          "type": "f32",
-          "note": "The circle's centre, in world units."
+          "type": "f32"
         },
         {
           "name": "radius",
@@ -106,7 +104,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -116,7 +114,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -137,7 +135,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -146,8 +144,7 @@
         },
         {
           "name": "z",
-          "type": "f32",
-          "note": "The circle's centre, in world units."
+          "type": "f32"
         },
         {
           "name": "radius",
@@ -167,7 +164,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -176,8 +173,7 @@
         },
         {
           "name": "z",
-          "type": "f32",
-          "note": "The circle's centre, in world units."
+          "type": "f32"
         },
         {
           "name": "radius",
@@ -188,7 +184,7 @@
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "events",
       "command": 130,
       "direction": "serverToClient",
@@ -197,7 +193,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -207,7 +203,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -218,17 +214,17 @@
       "note": "A client keeps its camera within the circle, and nothing else."
     },
     {
-      "from": "1.0.0.82",
-      "until": "1.0.0.97",
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
       "channel": "events",
-      "command": 134,
+      "command": 130,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -238,7 +234,67 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
+        },
+        {
+          "name": "radius",
+          "type": "f32",
+          "note": "The circle's radius, in world units. Zero lifts the bounds; a negative radius counts as zero."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 134,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "The circle's centre, along one ground axis, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "The centre's height, in world units."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "The circle's centre, along the other ground axis, in world units."
+        },
+        {
+          "name": "radius",
+          "type": "f32",
+          "note": "The circle's radius, in world units. Zero lifts the bounds; a negative radius counts as zero."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
+      "until": "1.0.0.97",
+      "channel": "events",
+      "command": 134,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "The circle's centre, along one ground axis, in world units."
+        },
+        {
+          "name": "y",
+          "type": "f32",
+          "note": "The centre's height, in world units."
+        },
+        {
+          "name": "z",
+          "type": "f32",
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -259,7 +315,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -269,7 +325,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -289,7 +345,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -299,7 +355,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -319,7 +375,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -329,7 +385,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -349,7 +405,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -359,7 +415,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -379,7 +435,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -389,7 +445,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -409,7 +465,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -419,7 +475,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -445,7 +501,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -455,7 +511,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -479,7 +535,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -489,7 +545,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -515,7 +571,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -525,7 +581,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -549,7 +605,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -559,7 +615,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -585,7 +641,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -595,7 +651,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -620,7 +676,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -630,7 +686,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",
@@ -668,7 +724,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along one ground axis, in world units."
         },
         {
           "name": "y",
@@ -678,7 +734,7 @@
         {
           "name": "z",
           "type": "f32",
-          "note": "The circle's centre, in world units."
+          "note": "The circle's centre, along the other ground axis, in world units."
         },
         {
           "name": "radius",

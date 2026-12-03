@@ -210,7 +210,47 @@ which batches a client takes, and what that requires of a server.
 
 ## Reading the tables
 
-Each row gives the group and bits that name a value and what the value is.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> Each row gives the group and bits that name a value and what the value is.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> Each row gives the group and bits that name a value and what the value is.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> Each row gives the group and bits that name a value and what the value is.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
+>
+> Each row gives the group and bits that name a value and what the value is.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> Each row gives the group and bits that name a value and what the value is.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> Each row gives the group and bits that name a value and what the value is.
+
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> Each row gives the group and bits that name a value and what the value is.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -273,9 +313,27 @@ Each row gives the group and bits that name a value and what the value is.
 >
 > The rest of a minion's values is not recorded.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.141 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–1.0.0.140**
+> **In 0.9.25.24–0.9.25.35**
+>
+> Each row also gives the type a value is written in.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> Each row also gives the type a value is written in.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
+>
+> Each row also gives the type a value is written in.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
 >
 > Each row also gives the type a value is written in.
 
@@ -1049,9 +1107,15 @@ Each row gives the group and bits that name a value and what the value is.
 > | 3     | 2      | How fast it moves                                | float |
 > | 3     | 3      | A value whose meaning is not recorded            | float |
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.10–4.20**
+> **In 3.10**
+>
+> Each row also gives the shape a sending end writes the value in.
+
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
 >
 > Each row also gives the shape a sending end writes the value in.
 

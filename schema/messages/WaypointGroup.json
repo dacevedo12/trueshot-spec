@@ -79,12 +79,12 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+          "note": "The number of this statement."
         },
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many paths follow, one for each unit. A client reads it as signed, so a count above 32767 counts as none, as zero does, and a client still answers."
+          "note": "How many paths follow, one for each unit."
         },
         {
           "name": "movements",
@@ -98,7 +98,7 @@
           "note": "One path for each unit."
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either. What a server sends to set units walking paths, which each walks at its own speed."
+      "note": "The header carries zero or names the object this is about. What a server sends to set units walking paths, which each walks at its own speed."
     },
     {
       "from": "1.0.0.63",
@@ -111,12 +111,12 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+          "note": "The number of this statement."
         },
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many paths follow, one for each unit. A client reads it as signed, so a count above 32767 counts as none, as zero does, and a client still answers."
+          "note": "How many paths follow, one for each unit."
         },
         {
           "name": "movements",
@@ -130,11 +130,11 @@
           "note": "One path for each unit."
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either. What a server sends to set units walking paths, which each walks at its own speed."
+      "note": "The header carries zero or names the object this is about. What a server sends to set units walking paths, which each walks at its own speed."
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.81",
+      "until": "1.0.0.75",
       "channel": "transient",
       "command": 125,
       "direction": "serverToClient",
@@ -163,6 +163,38 @@
         }
       ],
       "note": "The header carries zero or names the object this is about, and a client accepts either. What a server sends to set units walking paths, which each walks at its own speed."
+    },
+    {
+      "from": "1.0.0.75",
+      "until": "1.0.0.81",
+      "channel": "transient",
+      "command": 125,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "The number of this statement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many paths follow, one for each unit."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          },
+          "note": "One path for each unit."
+        }
+      ],
+      "note": "The header carries zero or names the object this is about. What a server sends to set units walking paths, which each walks at its own speed."
     },
     {
       "from": "1.0.0.81",
@@ -175,12 +207,12 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+          "note": "The number of this statement."
         },
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many paths follow, one for each unit. A client reads it as signed, so a count above 32767 counts as none, as zero does, and a client still answers."
+          "note": "How many paths follow, one for each unit."
         },
         {
           "name": "movements",
@@ -194,11 +226,75 @@
           "note": "One path for each unit."
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either. What a server sends to set units walking paths, which each walks at its own speed."
+      "note": "The header carries zero or names the object this is about. What a server sends to set units walking paths, which each walks at its own speed."
     },
     {
       "from": "1.0.0.82",
       "until": "1.0.0.83",
+      "channel": "transient",
+      "command": 129,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "The number of this statement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many paths follow, one for each unit."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          },
+          "note": "One path for each unit."
+        }
+      ],
+      "note": "The header carries zero or names the object this is about. What a server sends to set units walking paths, which each walks at its own speed."
+    },
+    {
+      "from": "1.0.0.83",
+      "until": "1.0.0.86",
+      "channel": "transient",
+      "command": 129,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "The number of this statement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many paths follow, one for each unit."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          },
+          "note": "One path for each unit."
+        }
+      ],
+      "note": "The header carries zero or names the object this is about. What a server sends to set units walking paths, which each walks at its own speed."
+    },
+    {
+      "from": "1.0.0.86",
+      "until": "1.0.0.87",
       "channel": "transient",
       "command": 129,
       "direction": "serverToClient",
@@ -229,7 +325,39 @@
       "note": "The header carries zero or names the object this is about, and a client accepts either. What a server sends to set units walking paths, which each walks at its own speed."
     },
     {
-      "from": "1.0.0.83",
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "transient",
+      "command": 129,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "The number of this statement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many paths follow, one for each unit."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          },
+          "note": "One path for each unit."
+        }
+      ],
+      "note": "The header carries zero or names the object this is about. What a server sends to set units walking paths, which each walks at its own speed."
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "transient",
       "command": 129,
@@ -618,12 +746,12 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "Names this group. A client returns it to say the group arrived."
+          "note": "Names this group."
         },
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many units the group moves. A client reads it as signed, so a count above 32767 carries none."
+          "note": "How many units the group moves."
         },
         {
           "name": "movements",
@@ -636,7 +764,7 @@
           }
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.144",
@@ -649,12 +777,12 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "Names this group. A client returns it to say the group arrived."
+          "note": "Names this group."
         },
         {
           "name": "movementCount",
           "type": "u16",
-          "note": "How many units the group moves. A client reads it as signed, so a count above 32767 carries none."
+          "note": "How many units the group moves."
         },
         {
           "name": "movements",
@@ -667,7 +795,7 @@
           }
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either."
+      "note": "The header carries zero or names the object this is about."
     },
     {
       "from": "1.0.0.150",
@@ -764,6 +892,130 @@
     },
     {
       "from": "3.03.0.198",
+      "until": "3.7.0.328",
+      "channel": "transient",
+      "command": 96,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this group. A client returns it to say the group arrived."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units the group moves."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          }
+        }
+      ],
+      "note": "The header carries zero or names the object this is about, and a client accepts either."
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "transient",
+      "command": 96,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this group."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units the group moves."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          }
+        }
+      ],
+      "note": "The header carries zero or names the object this is about."
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "transient",
+      "command": 96,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this group. A client returns it to say the group arrived."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units the group moves."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          }
+        }
+      ],
+      "note": "The header carries zero or names the object this is about, and a client accepts either."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "transient",
+      "command": 96,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this group."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units the group moves."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          }
+        }
+      ],
+      "note": "The header carries zero or names the object this is about."
+    },
+    {
+      "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "transient",
       "command": 96,

@@ -345,7 +345,7 @@ The order in which a streamed match reaches a watching client.
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> Key frames arrive compressed. The metadata gives `gameKey.gameId`, `gameEnded` and `chunkTimeInterval`; the last chunk's information gives `chunkId`, `nextChunkId`, `availableSince`, `nextAvailableChunk`, `endStartupChunkId` and `endGameChunkId`.
+> Key frames arrive compressed.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -368,7 +368,7 @@ The order in which a streamed match reaches a watching client.
 
 > **In 1.0.0.151–3.02**
 >
-> Key frames arrive compressed. The metadata gives `gameKey.gameId`, `gameEnded` and `chunkTimeInterval`; the last chunk's information gives `chunkId`, `nextChunkId`, `availableSince`, `nextAvailableChunk`, `endStartupChunkId` and `endGameChunkId`.
+> Key frames arrive compressed.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -391,7 +391,7 @@ The order in which a streamed match reaches a watching client.
 
 > **In 3.04–3.5**
 >
-> Key frames arrive compressed. The metadata gives `gameKey.gameId`, `gameEnded` and `chunkTimeInterval`; the last chunk's information gives `chunkId`, `nextChunkId`, `availableSince`, `nextAvailableChunk`, `endStartupChunkId` and `endGameChunkId`.
+> Key frames arrive compressed.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -414,7 +414,7 @@ The order in which a streamed match reaches a watching client.
 
 > **In 3.7–3.9**
 >
-> Key frames arrive compressed. The metadata gives `gameKey.gameId`, `gameEnded` and `chunkTimeInterval`; the last chunk's information gives `chunkId`, `nextChunkId`, `availableSince`, `nextAvailableChunk`, `endStartupChunkId` and `endGameChunkId`.
+> Key frames arrive compressed.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -452,12 +452,6 @@ The order in which a streamed match reaches a watching client.
 > of `chunkTimeInterval`, and `clientAddedLag`; the last chunk's information
 > also gives `keyFrameId`.
 
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
-
-> **In 1.0.0.151–3.02**
->
-> The metadata also gives `keyFrameTimeInterval`, a whole multiple of `chunkTimeInterval`, and `clientAddedLag`; the last chunk's information also gives `keyFrameId`.
-
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
@@ -467,12 +461,6 @@ The order in which a streamed match reaches a watching client.
 > of `chunkTimeInterval`, and `clientAddedLag`; the last chunk's information
 > also gives `keyFrameId`.
 
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> The metadata also gives `keyFrameTimeInterval`, a whole multiple of `chunkTimeInterval`, and `clientAddedLag`; the last chunk's information also gives `keyFrameId`.
-
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 3.6**
@@ -481,12 +469,6 @@ The order in which a streamed match reaches a watching client.
 > it to stop. The metadata also gives `keyFrameTimeInterval`, a whole multiple
 > of `chunkTimeInterval`, and `clientAddedLag`; the last chunk's information
 > also gives `keyFrameId`.
-
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
-
-> **In 3.7–3.9**
->
-> The metadata also gives `keyFrameTimeInterval`, a whole multiple of `chunkTimeInterval`, and `clientAddedLag`; the last chunk's information also gives `keyFrameId`.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 

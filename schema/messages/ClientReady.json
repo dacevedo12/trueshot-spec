@@ -293,7 +293,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
     },
     {
       "from": "1.0.0.151",
@@ -652,7 +652,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
     },
     {
       "from": "3.7.0.328",
@@ -796,7 +796,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes. Where settings.tips and either loadingTips or playingTips are set, a client reduces a tipChosen above the number of tips modulo that number and, where it has tips at all, negates a tipColour or tipDuration outside its valid range (0 as -128), clearing tips. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes. Where settings.tips and either loadingTips or playingTips are set, a client reduces a tipChosen above the number of tips modulo that number and, where it has tips at all, negates a tipColour or tipDuration outside its valid range (0 as -128), clearing tips. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
     },
     {
       "from": "3.11.0.306",
@@ -1084,7 +1084,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
     },
     {
       "from": "4.5.0.260",
@@ -1146,7 +1146,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is."
     },
     {
       "from": "4.11.0.386",
@@ -1208,7 +1208,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is."
     },
     {
       "from": "4.13.0.265",
@@ -1283,7 +1283,7 @@
           "type": "u32"
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is."
     },
     {
       "from": "4.17.0.233",
@@ -1361,7 +1361,7 @@
           "note": "The third."
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends all four as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
     },
     {
       "from": "4.18.0.271",

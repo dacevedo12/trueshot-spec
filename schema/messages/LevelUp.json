@@ -48,7 +48,7 @@
     },
     {
       "from": "0.9.25.24",
-      "until": "1.0.0.74",
+      "until": "1.0.0.61",
       "channel": "events",
       "command": 47,
       "direction": "serverToClient",
@@ -66,6 +66,27 @@
         }
       ],
       "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points. A client applies it only to a champion, and ignores it for any other unit."
+    },
+    {
+      "from": "1.0.0.61",
+      "until": "1.0.0.74",
+      "channel": "events",
+      "command": 47,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The level now reached."
+        },
+        {
+          "name": "pointsToSpend",
+          "type": "u8",
+          "note": "How many spell points are left unspent."
+        }
+      ],
+      "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points."
     },
     {
       "from": "1.0.0.74",
@@ -174,7 +195,7 @@
     },
     {
       "from": "1.0.0.110",
-      "until": "1.0.0.117",
+      "until": "1.0.0.111",
       "channel": "events",
       "command": 65,
       "direction": "serverToClient",
@@ -192,6 +213,27 @@
         }
       ],
       "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points. A client applies it only to a champion, and ignores it for any other unit."
+    },
+    {
+      "from": "1.0.0.111",
+      "until": "1.0.0.117",
+      "channel": "events",
+      "command": 65,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The level now reached."
+        },
+        {
+          "name": "pointsToSpend",
+          "type": "u8",
+          "note": "How many spell points are left unspent."
+        }
+      ],
+      "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points."
     },
     {
       "from": "1.0.0.117",
@@ -212,7 +254,7 @@
           "note": "How many spell points are left unspent."
         }
       ],
-      "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points. A client applies it only to a champion, and ignores it for any other unit."
+      "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points."
     },
     {
       "from": "1.0.0.119",
@@ -233,11 +275,32 @@
           "note": "How many spell points are left unspent."
         }
       ],
-      "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points. A client applies it only to a champion, and ignores it for any other unit."
+      "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points."
     },
     {
       "from": "1.0.0.124",
-      "until": "1.0.0.132",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 69,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The level now reached."
+        },
+        {
+          "name": "pointsToSpend",
+          "type": "u8",
+          "note": "How many spell points are left unspent."
+        }
+      ],
+      "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points."
+    },
+    {
+      "from": "1.0.0.126",
+      "until": "1.0.0.127",
       "channel": "events",
       "command": 69,
       "direction": "serverToClient",
@@ -255,6 +318,27 @@
         }
       ],
       "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points. A client applies it only to a champion, and ignores it for any other unit."
+    },
+    {
+      "from": "1.0.0.127",
+      "until": "1.0.0.132",
+      "channel": "events",
+      "command": 69,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The level now reached."
+        },
+        {
+          "name": "pointsToSpend",
+          "type": "u8",
+          "note": "How many spell points are left unspent."
+        }
+      ],
+      "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points."
     },
     {
       "from": "1.0.0.132",
@@ -300,6 +384,48 @@
     },
     {
       "from": "1.0.0.150",
+      "until": "3.7.0.328",
+      "channel": "events",
+      "command": 62,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The level now reached."
+        },
+        {
+          "name": "pointsToSpend",
+          "type": "u8",
+          "note": "How many spell points are left unspent."
+        }
+      ],
+      "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points. A client applies it only to a champion, and ignores it for any other unit."
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 62,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The level now reached."
+        },
+        {
+          "name": "pointsToSpend",
+          "type": "u8",
+          "note": "How many spell points are left unspent."
+        }
+      ],
+      "note": "On its own, with no replication behind it, it is enough for a client to show the new level on the champion's portrait and offer the unspent points."
+    },
+    {
+      "from": "3.10.0.237",
       "until": "3.11.0.306",
       "channel": "events",
       "command": 62,

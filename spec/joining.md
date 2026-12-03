@@ -544,6 +544,8 @@ agree.
 
 ## Taking a seat
 
+How a client comes to hold a seat in the match.
+
 <!-- holds from 0.9.22.14 up to 0.9.25.36 -->
 
 > **In 0.9.22.14–0.9.25.35**
@@ -663,8 +665,12 @@ agree.
 > Straight after `VersionSync`, a client sends `JoinSide` on the roster
 > channel.
 
-A server answers `JoinSide` with one `Roster`, then a `SeatName` and a
-`SeatChampion` for each seat a player holds.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> A server answers `JoinSide` with one `Roster`, then a `SeatName` and a
+> `SeatChampion` for each seat a player holds.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
