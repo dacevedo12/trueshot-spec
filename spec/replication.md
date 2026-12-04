@@ -2628,7 +2628,7 @@ A server can send the gold a unit earns to another with `GoldRedirect`. A level 
 
 <!-- holds from 1.0.0.124 up to 3.01.0.1 -->
 
-> **In 1.0.0.124**
+> **In 1.0.0.124–1.0.0.154**
 >
 > A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar is shown (`HealthBar`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
 

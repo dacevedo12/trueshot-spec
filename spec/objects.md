@@ -2358,7 +2358,7 @@ Creating messages are the exception, and so are the messages below.
 
 <!-- holds from 1.0.0.144 up to 3.01.0.1 -->
 
-> **In 1.0.0.144**
+> **In 1.0.0.144–1.0.0.154**
 >
 > - `CreateFollower` does nothing where the unit it follows is not held.
 > - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.

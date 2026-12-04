@@ -129,12 +129,20 @@ function spanName(some: readonly Ranged[], all: readonly Ranged[]): string {
       const last = run[run.length - 1];
       if (first === undefined || last === undefined) return "";
       if (first === last) return rangeName(first);
-      if (wholeBuilds(first.from) && wholeBuilds(last.from))
-        return boundsName(
-          last.until === undefined
-            ? { from: first.from }
-            : { from: first.from, until: last.until },
-        );
+      // A run is named from its first build to the last build of its last
+      // range, so it names every range it holds: where the last range's
+      // bound opens a line of builds (3.01.0.1), that range is named by its
+      // first build, and so is the run's end.
+      if (wholeBuilds(first.from) && wholeBuilds(last.from)) {
+        const end = lastBuild(last);
+        return end === undefined
+          ? boundsName(
+              last.until === undefined
+                ? { from: first.from }
+                : { from: first.from, until: last.until },
+            )
+          : `${first.from}–${end}`;
+      }
       const end = rangeName(last).split("–");
       return `${wholeBuilds(first.from) ? first.from : twoParts(first.from)}–${end[end.length - 1] ?? ""}`;
     })

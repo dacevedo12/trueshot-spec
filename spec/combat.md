@@ -643,7 +643,7 @@ A server reports damage with `Damage`.
 
 <!-- holds from 1.0.0.107 up to 3.01.0.1 -->
 
-> **In 1.0.0.107**
+> **In 1.0.0.107–1.0.0.154**
 >
 > A unit's death is `UnitDied`, a champion's `ChampionDied`, and a building's `BuildingDied`. `ForceDeath` puts a unit into its death.
 
