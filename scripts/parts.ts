@@ -1273,7 +1273,7 @@ function aboutPart(season: readonly Range[]): string[] {
     "",
     ...patchRows(season),
     "",
-    "What the chapters say of a message says nothing of a patch that has no layout for it. A message the chapters name with a link is one this book has; one named without a link is one no build of this book has. The [index of messages](#appendix-index) finds any message, and [the appendix on patches](#appendix-patches) gives each patch's checks, every message it carries, and how it differs from the one before it.",
+    "What the chapters say of a message says nothing of a patch that has no layout for it. A message the chapters name with a link is one the ranges that text holds for have; one named without a link is one they do not have. The [index of messages](#appendix-index) finds any message, and [the appendix on patches](#appendix-patches) gives each patch's checks, every message it carries, and how it differs from the one before it.",
   ];
 }
 

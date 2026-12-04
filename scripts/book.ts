@@ -21,7 +21,7 @@ import {
 } from "node:fs";
 import { join } from "node:path";
 import { chapters, holdsFor, passagesOf } from "./passages.ts";
-import { covers, ranges as coveredRanges } from "./schema.ts";
+import { compare, covers, ranges as coveredRanges } from "./schema.ts";
 import type { Ranged } from "./schema.ts";
 import { seasonOf, seasons } from "./seasons.ts";
 import { anchorOf, messages, spanName } from "./tables.ts";
@@ -138,6 +138,51 @@ function tagOf(here: readonly Ranged[]): string {
   return spans.map((x) => `${x.from}:${x.until}`).join(";");
 }
 
+// Whether a chapter says anything of its own at a range: text that holds
+// there past its title, its headings and its purpose lines, or, for a system,
+// a message the range has. A purpose line is the paragraph under the title,
+// and a paragraph under a heading that names a topic rather than saying
+// anything of it: one sentence opening with How, What, Which, Where, Whether
+// or The, with no comma, colon or semicolon in it.
+const PURPOSE = /^(?:How|What|Which|Where|Whether|The) [^,;:]*\.$/s;
+function saysAt(chapter: string, r: Range): boolean {
+  if (
+    systems.includes(chapter) &&
+    messages.some(
+      (m) =>
+        m.system === chapter && m.revisions.some((x) => covers(x, r.from)),
+    )
+  )
+    return true;
+  let text = read(`spec/${chapter}.md`);
+  for (const p of passagesOf(chapter))
+    text = text.replace(p.whole, holdsFor(p, r) ? `\n${p.body}\n` : "");
+  const paragraphs = text
+    .replace(/^# .+$/m, "")
+    .replace(/^<!--[\s\S]*?-->$/gm, "")
+    .split(/\n\s*\n/)
+    .map((x) => x.trim())
+    .filter((x) => x !== "");
+  let top = true;
+  let underHeading = true;
+  for (const x of paragraphs) {
+    if (/^#{2,6} /.test(x)) {
+      top = false;
+      underHeading = true;
+      continue;
+    }
+    const purpose = underHeading && (top || PURPOSE.test(x));
+    underHeading = false;
+    if (!purpose) return true;
+  }
+  return false;
+}
+
+// What a book shows at a range where nothing in a chapter holds, as it says
+// of messages another range of the book has and this one does not.
+const ABSENT =
+  "Other ranges of this book have this chapter, and this one does not: nothing in it holds here.";
+
 // A chapter as a season reads it: each passage that holds for some of its
 // ranges, headed with those, and none of the others, with what the
 // definitions give set at its marks: a system's messages, the channels and
@@ -171,8 +216,9 @@ function chapterFor(
             ].join("\n"),
     );
   }
-  // A message the book has is named by a link to its section; one no build of
-  // the book has is named in code alone.
+  // A message the text's ranges have is named by a link to its section; one
+  // they lack is named in code alone. Outside a passage, the text's ranges are
+  // the whole book's.
   const held = new Set(
     messages
       .filter((m) =>
@@ -180,18 +226,72 @@ function chapterFor(
       )
       .map((m) => m.message),
   );
+  // Within a passage, only a message the passage's ranges have is linked: one
+  // it names where the message does not exist leads nowhere at those ranges.
+  const heldAt = (tag: string): Set<string> => {
+    const at = own.filter((r) =>
+      tag.split(";").some((span) => {
+        const [from = "", until = ""] = span.split(":");
+        return (
+          compare(r.from, from) >= 0 &&
+          (until === "" || compare(r.from, until) < 0)
+        );
+      }),
+    );
+    return new Set(
+      messages
+        .filter((m) =>
+          m.revisions.some((x) => at.some((r) => covers(x, r.from))),
+        )
+        .map((m) => m.message),
+    );
+  };
+  const link = (piece: string, names: Set<string>): string =>
+    piece.replace(
+      /(?<![[`\w])`([A-Z][A-Za-z0-9]+)`(?![\]`(])/g,
+      (whole, name: string) =>
+        names.has(name) ? `[\`${name}\`](#${anchorOf(name)})` : whole,
+    );
   text = text
     .split(/(^```[\s\S]*?^```$)/m)
     .map((piece) =>
       piece.startsWith("```")
         ? piece
-        : piece.replace(
-            /(?<![[`\w])`([A-Z][A-Za-z0-9]+)`(?![\]`(])/g,
-            (whole, name: string) =>
-              held.has(name) ? `[\`${name}\`](#${anchorOf(name)})` : whole,
-          ),
+        : piece
+            .split(/(<div class="build" data-ranges="[^"]*">[\s\S]*?<\/div>)/)
+            .map((part) => {
+              const tag = /^<div class="build" data-ranges="([^"]*)">/.exec(
+                part,
+              )?.[1];
+              return link(part, tag === undefined ? held : heldAt(tag));
+            })
+            .join(""),
     )
     .join("");
+  // Where nothing in the chapter holds, the page says so for those ranges
+  // rather than showing an empty chapter.
+  const none = own.filter((r) => !saysAt(chapter, r));
+  if (none.length > 0)
+    text = text.replace(/^(# .+\n)/m, (title: string) =>
+      [
+        title,
+        `<div class="build" data-ranges="${tagOf(none)}">`,
+        "",
+        `> **In ${spanName(none, ranges)}**`,
+        ">",
+        `> ${ABSENT}`,
+        "",
+        "</div>",
+        "",
+      ].join("\n"),
+    );
+  // The messages' heading holds where the system has a message.
+  const withMessages = own.filter((r) =>
+    messages.some(
+      (m) =>
+        m.system === chapter && m.revisions.some((x) => covers(x, r.from)),
+    ),
+  );
   const marks: [RegExp, string, string][] = [
     [MESSAGES, "Messages", `messages/${chapter}`],
     [/^<!-- protocol -->$/m, "Packet headers and constants", "protocol"],
@@ -201,7 +301,23 @@ function chapterFor(
   for (const [mark, title, name] of marks)
     text = text.replace(mark, () => {
       const body = part(season, name).trim();
-      return body === "" ? "" : `## ${title}\n\n${body}`;
+      if (body === "") return "";
+      if (name !== `messages/${chapter}` || withMessages.length === own.length)
+        return `## ${title}\n\n${body}`;
+      // The heading and the sentence that opens the messages hold only where
+      // the system has a message; each message carries its own ranges.
+      const [lead = "", ...rest] = body.split(/\n\n(?=<div class="build")/);
+      return [
+        `<div class="build" data-ranges="${tagOf(withMessages)}">`,
+        "",
+        `## ${title}`,
+        "",
+        lead,
+        "",
+        "</div>",
+        "",
+        rest.join("\n\n"),
+      ].join("\n");
     });
   return relink(text.replace(/\n{3,}/g, "\n\n"), "spec");
 }
@@ -249,15 +365,9 @@ for (const season of seasons) {
       part(season.folder, "about"),
     ].join("\n"),
   );
-  // A system's chapter stays out of a book none of whose ranges carry any of
-  // its messages: there is nothing in it the book's builds do.
-  const shown = chapters.filter(
-    (c) =>
-      !(
-        systems.includes(c) &&
-        part(season.folder, `messages/${c}`).trim() === ""
-      ),
-  );
+  // A chapter stays out of a book where nothing in it holds for any of the
+  // book's ranges: neither its text nor, for a system, its messages.
+  const shown = chapters.filter((c) => own.some((r) => saysAt(c, r)));
   for (const c of shown)
     pages.set(`${c}.md`, chapterFor(c, season.folder, own));
   pages.set("structs.md", part(season.folder, "structs"));
@@ -280,16 +390,22 @@ for (const season of seasons) {
   ].join("\n");
   const dir = join(ROOT, "dist", "books", season.folder);
   mkdirSync(join(dir, "src"), { recursive: true });
-  // A link to a chapter the book leaves out keeps only its words.
+  // A see-reference to a chapter the book leaves out is dropped, and any
+  // other link to one keeps only its words.
   const left = chapters.filter((c) => !shown.includes(c));
   for (const [page, text] of pages)
     pages.set(
       page,
-      text.replace(
-        /\[([^\]]+)\]\(([a-z-]+)\.md(?:#[^)]*)?\)/g,
-        (whole, words: string, c: string) =>
-          left.includes(c) ? words : whole,
-      ),
+      text
+        .replace(
+          /\s*\(see \[[^\]]+\]\(([a-z-]+)\.md(?:#[^)]*)?\)\)/g,
+          (whole, c: string) => (left.includes(c) ? "" : whole),
+        )
+        .replace(
+          /\[([^\]]+)\]\(([a-z-]+)\.md(?:#[^)]*)?\)/g,
+          (whole, words: string, c: string) =>
+            left.includes(c) ? words : whole,
+        ),
     );
   for (const [page, text] of anchored(pages))
     writeFileSync(join(dir, "src", page), `${text.trim()}\n`);
