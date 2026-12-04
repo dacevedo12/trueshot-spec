@@ -34,7 +34,7 @@ A lasting effect sits in one of a unit's effect slots and shows on its icon row.
 
 <!-- holds from 1.0.0.124 up to 3.01.0.1 -->
 
-> **In 1.0.0.124**
+> **In 1.0.0.124–1.0.0.154**
 >
 > A server can also drive a value of a unit's lasting particles from something that changes, such as a capture point or the unit's resource, with `ParticleSource`.
 

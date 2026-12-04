@@ -111,7 +111,7 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 
 <!-- holds from 1.0.0.124 up to 3.01.0.1 -->
 
-> **In 1.0.0.124**
+> **In 1.0.0.124–1.0.0.154**
 >
 > A server can play a voice event (`VoiceEvent`), which a client can report done with `VoiceEventDone`. A server can also drive the music (`MusicCue`), mute or unmute a kind of sound (`VolumeMuted`) and fade sound effects out (`FadeSounds`).
 
