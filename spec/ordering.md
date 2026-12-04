@@ -531,56 +531,53 @@ applies.
 > | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
 > | `ClockSync`                             | `ClockReply`, on the clock channel (see [Time](time.md))                 |
 
-A client sends the answers above when it plays a match, not while it plays back
-a stream.
+<!-- holds from 0.8.13.26 up to 1.0.0.126 -->
+
+> **In 0.8.13.26–1.0.0.125**
+>
+> A client sends the answers above when it plays a match.
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> A client sends the answers above when it plays a match, not while it plays back a stream.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
-> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
-> plays a match, not while it plays back a stream.
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it plays a match.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
 >
-> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
-> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
-> plays a match, not while it plays back a stream.
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it plays a match.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
-> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
-> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
-> plays a match, not while it plays back a stream.
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it plays a match.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
 >
-> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
-> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
-> plays a match, not while it plays back a stream.
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it plays a match.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
-> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
-> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
-> plays a match, not while it plays back a stream.
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it plays a match.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
-> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
-> `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it
-> plays a match, not while it plays back a stream.
+> A client also answers each `Path` and `PathWithSpeed`, taken or not, with a `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), when it plays a match.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
