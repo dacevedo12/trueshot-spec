@@ -907,14 +907,7 @@ Among the identifiers with that top byte are these:
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> Map 1 holds the six `Barracks` names, `HQ_T1`, `HQ_T2`, the six spawn points
-> named `__P_Order_Spawn_Barracks__` and `__P_Chaos_Spawn_Barracks__` with
-> `C01`, `L01` or `R01`, and the shops `OrderShop01` and `ChaosShop`, whose
-> identifier is 4279618595. Its turret buildings carry the identifiers their
-> names give too: `Turret_T1_C_00` to `Turret_T1_C_07`, `Turret_T1_L_02`,
-> `Turret_T1_L_03`, `Turret_T1_R_02`, `Turret_T1_R_03`, `Turret_T2_C_00` to
-> `Turret_T2_C_05`, `Turret_T2_L_01` to `Turret_T2_L_03`, and `Turret_T2_R_01`
-> to `Turret_T2_R_03`.
+> Map 1 holds the six `Barracks` names, `HQ_T1`, `HQ_T2`, the six spawn points named `__P_Order_Spawn_Barracks__` and `__P_Chaos_Spawn_Barracks__` with `C01`, `L01` or `R01`. Its turret buildings carry the identifiers their names give too: `Turret_T1_C_00` to `Turret_T1_C_07`, `Turret_T1_L_02`, `Turret_T1_L_03`, `Turret_T1_R_02`, `Turret_T1_R_03`, `Turret_T2_C_00` to `Turret_T2_C_05`, `Turret_T2_L_01` to `Turret_T2_L_03`, and `Turret_T2_R_01` to `Turret_T2_R_03`.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -1852,10 +1845,21 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 ## What a client holds
 
-A client holds an object from the message that creates it until the message,
-or the end of its life, that removes it. Creating messages are listed in
-[Units](units.md), and [Vision](vision.md) says which can arrive inside
-`EnterSight`. What a map holds, a client holds from the moment it loads the map.
+A client holds an object from the message that creates it until the message, or the end of its life, that removes it.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.140 -->
+
+> **In 0.8.13.26–1.0.0.139**
+>
+> Creating messages are listed in [Units](units.md).
+
+<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+
+> **In 1.0.0.140–4.20**
+>
+> Creating messages are listed in [Units](units.md), and [Vision](vision.md) says which can arrive inside `EnterSight`.
+
+What a map holds, a client holds from the moment it loads the map.
 
 Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says
 what each message that takes a unit out of view does.

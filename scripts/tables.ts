@@ -92,12 +92,11 @@ const revisionAt = (m: MessageFile, build: string): Revision | undefined =>
 
 // A note's first sentence; "What a server sends to do something" becomes
 // "Do something", and any other opening is kept whole.
+// A note's first sentence, whole: cut down to its verb, a "What a server
+// sends to …" sentence leaves "or to" and "it" with nothing to lean on.
 const firstSentence = (note = ""): string => {
   const end = note.search(/\.(\s|$)/);
-  const t = end >= 0 ? note.slice(0, end) : note;
-  const m = /^What (?:a|the) (?:server|client) sends to (.*)$/.exec(t);
-  const rest = m?.[1];
-  return rest === undefined ? t : rest.charAt(0).toUpperCase() + rest.slice(1);
+  return end >= 0 ? note.slice(0, end) : note;
 };
 const by = (r: Revision | undefined): string =>
   r?.direction === "clientToServer"

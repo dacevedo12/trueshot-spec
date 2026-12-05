@@ -1018,7 +1018,7 @@
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds. A client sends none for an order that takes no path."
                 },
                 {
                   "name": "unusedHigh",
@@ -1132,8 +1132,7 @@
               ],
               "note": "Everything the movement carries beyond its first byte."
             }
-          ],
-          "note": "Every point after the first."
+          ]
         }
       ],
       "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
@@ -1318,8 +1317,7 @@
               ],
               "note": "Everything the movement carries beyond its first byte."
             }
-          ],
-          "note": "Every point after the first."
+          ]
         }
       ],
       "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
@@ -1390,7 +1388,7 @@
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds. A client sends none for an order that takes no path."
                 },
                 {
                   "name": "unusedHigh",
@@ -1504,8 +1502,7 @@
               ],
               "note": "Everything the movement carries beyond its first byte."
             }
-          ],
-          "note": "Every point after the first."
+          ]
         }
       ],
       "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
@@ -1576,7 +1573,7 @@
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds. A client sends none for an order that takes no path."
                 },
                 {
                   "name": "unusedHigh",
@@ -1690,8 +1687,7 @@
               ],
               "note": "Everything the movement carries beyond its first byte."
             }
-          ],
-          "note": "Every point after the first."
+          ]
         }
       ],
       "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
@@ -1762,7 +1758,7 @@
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds. A client sends none for an order that takes no path."
                 },
                 {
                   "name": "unusedHigh",
@@ -1876,8 +1872,7 @@
               ],
               "note": "Everything the movement carries beyond its first byte."
             }
-          ],
-          "note": "Every point after the first."
+          ]
         }
       ],
       "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
@@ -1948,7 +1943,7 @@
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds. A client sends none for an order that takes no path."
                 },
                 {
                   "name": "unusedHigh",
@@ -2062,8 +2057,7 @@
               ],
               "note": "Everything the movement carries beyond its first byte."
             }
-          ],
-          "note": "Every point after the first."
+          ]
         }
       ],
       "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
@@ -2134,7 +2128,7 @@
                 {
                   "name": "pointCount",
                   "width": 7,
-                  "note": "How many points the path holds. A client sends none for an order that takes no path, and then only the unit follows it."
+                  "note": "How many points the path holds. A client sends none for an order that takes no path."
                 },
                 {
                   "name": "unusedHigh",
@@ -2248,8 +2242,7 @@
               ],
               "note": "Everything the movement carries beyond its first byte."
             }
-          ],
-          "note": "Every point after the first."
+          ]
         }
       ],
       "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."

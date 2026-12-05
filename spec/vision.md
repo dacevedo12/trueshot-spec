@@ -1,8 +1,16 @@
 # Vision
 
-What a client can see, and how a server tells it. A client draws what a server
-says it sees and nothing else: the fog of war a client draws is only a picture,
-and what lies inside it is whatever the server has brought into view.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> What a client can see, and how a server tells it. A client draws what a server says it sees and nothing else.
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> What a client can see, and how a server tells it. A client draws what a server says it sees and nothing else: the fog of war a client draws is only a picture, and what lies inside it is whatever the server has brought into view.
 
 ## Bringing a unit into view
 

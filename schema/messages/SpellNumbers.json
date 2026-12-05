@@ -1798,7 +1798,6 @@
                 "name": "hidden",
                 "type": "array",
                 "count": 5,
-                "note": "Which of those places the other side is not shown, one for each.",
                 "items": {
                   "name": "fromEnemy",
                   "type": "u8",
@@ -1809,7 +1808,8 @@
                     "1": {
                       "name": "hidden"
                     }
-                  }
+                  },
+                  "note": "Whether that place is kept from the other side."
                 }
               }
             ],
@@ -1865,7 +1865,6 @@
                 "name": "hidden",
                 "type": "array",
                 "count": 5,
-                "note": "Which of those places the other side is not shown, one for each.",
                 "items": {
                   "name": "fromEnemy",
                   "type": "u8",
@@ -1876,7 +1875,8 @@
                     "1": {
                       "name": "hidden"
                     }
-                  }
+                  },
+                  "note": "Whether that place is kept from the other side."
                 }
               }
             ],
@@ -1932,7 +1932,6 @@
                 "name": "hidden",
                 "type": "array",
                 "count": 5,
-                "note": "Which of those places the other side is not shown, one for each.",
                 "items": {
                   "name": "fromEnemy",
                   "type": "u8",

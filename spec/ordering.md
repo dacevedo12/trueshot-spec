@@ -10,12 +10,91 @@ sent, and drops an unreliable message that arrives after a later one on the
 same channel (see [Transport](transport.md)). Nothing orders one channel
 against another.
 
-A client acts on game messages in the order they arrive, whichever channel
-they arrive on, and holds none back for later but the paths
-[Objects and identifiers](objects.md) names. A message that arrives before the
-message creating what it names is lost, but for what
-[Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold)
-says. So:
+<!-- holds from 0.8.13.26 up to 0.9.25.24 -->
+
+> **In 0.8.13.26–0.9.25.23**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.75 -->
+
+> **In 0.9.25.24–1.0.0.74**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on, and holds none back for later but the paths [Objects and identifiers](objects.md) names.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on, and holds none back for later but the paths [Objects and identifiers](objects.md) names.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on, and holds none back for later but the paths [Objects and identifiers](objects.md) names.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+
+> **In 1.0.0.132–1.0.0.140**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on, and holds none back for later but the paths [Objects and identifiers](objects.md) names.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on, and holds none back for later but the paths [Objects and identifiers](objects.md) names.
+
+<!-- holds from 1.0.0.151 up to 3.10.0.237 -->
+
+> **In 1.0.0.151–3.9**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on, and holds none back for later but the paths [Objects and identifiers](objects.md) names.
+
+<!-- holds from 3.11.0.306 up to 4.4.0.1858 -->
+
+> **In 3.11–4.3**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on.
+
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> A client acts on game messages in the order they arrive, whichever channel they arrive on, and holds none back for later but the paths [Objects and identifiers](objects.md) names.
+
+A message that arrives before the message creating what it names is lost, but for what [Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold) says. So:
 
 - A server MUST send the message creating an object before any message naming
   it.
@@ -520,9 +599,75 @@ applies.
 > | `QueryStatusAnswer` | nothing; it asks again with `QueryStatus` until told the server is ready |
 > | `ClockSync`         | `ClockReply`, on the clock channel (see [Time](time.md))                 |
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 3.11.0.306 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–3.10**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel (see [Time](time.md))                 |
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not                               |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel (see [Time](time.md))                 |
+
+<!-- holds from 3.13.0.399 up to 4.5.0.260 -->
+
+> **In 3.13–4.4**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel (see [Time](time.md))                 |
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not                               |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel (see [Time](time.md))                 |
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel (see [Time](time.md))                 |
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not                               |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel (see [Time](time.md))                 |
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > | A server sends                          | A client answers                                                         |
 > | --------------------------------------- | ------------------------------------------------------------------------ |

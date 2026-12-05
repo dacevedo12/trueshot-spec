@@ -35519,7 +35519,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero. Where it does not hold killer, it still lays out the entries, keeping the side and sourceType of the history before. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
+      "note": "A client lays it out. A client ignores the whole message where killer is zero. Where it does not hold killer, it still lays out the entries. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
     },
     {
       "from": "4.5.0.260",

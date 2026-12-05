@@ -42,14 +42,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "What the seat holding it is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What the seat holding it is called."
         },
         {
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "The champion it is, ended by a zero byte; the two take at most 64 bytes, and a client fails on a longer one."
+          "note": "The champion it is, ended by a zero byte."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion. A server sends it on its own. A client stands it at its side's one fixed spawn point, or at 6000, 0, 6000 where that point is not set."
@@ -101,7 +101,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "What the seat holding it is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What the seat holding it is called."
         },
         {
           "name": "asset",
@@ -164,7 +164,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "What the seat holding it is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What the seat holding it is called."
         },
         {
           "name": "asset",

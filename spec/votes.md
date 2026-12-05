@@ -1,6 +1,16 @@
 # Votes
 
-Surrender votes, and a vote on evening out a match.
+<!-- holds from 0.9.22.16 up to 3.01.0.1 -->
+
+> **In 0.9.22.16–1.0.0.154**
+>
+> Surrender votes.
+
+<!-- holds from 3.01.0.1 up to 4.21.0.0 -->
+
+> **In 3.01–4.20**
+>
+> Surrender votes, and a vote on evening out a match.
 
 <!-- holds from 0.9.22.16 up to 4.21.0.0 -->
 

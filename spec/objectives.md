@@ -1,8 +1,22 @@
 # Objectives
 
-The parts of a map players compete for besides each other: neutral camps,
-points a side can capture and a score, and the events a match tells its
-clients about.
+<!-- holds from 0.8.13.26 up to 1.0.0.110 -->
+
+> **In 0.8.13.26–1.0.0.109**
+>
+> The parts of a map players compete for besides each other: neutral camps and the events a match tells its clients about.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.124 -->
+
+> **In 1.0.0.110–1.0.0.123**
+>
+> The parts of a map players compete for besides each other: neutral camps, a score, and the events a match tells its clients about.
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> The parts of a map players compete for besides each other: neutral camps, points a side can capture and a score, and the events a match tells its clients about.
 
 ## Camps
 

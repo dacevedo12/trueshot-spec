@@ -1,7 +1,16 @@
 # The match
 
-How a match runs once play has begun, apart from the field: its clock, holds,
-its end, and players leaving and coming back.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> How a match runs once play has begun, apart from the field: its clock and its end.
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> How a match runs once play has begun, apart from the field: its clock, holds, its end, and players leaving and coming back.
 
 ## The clock
 
@@ -1723,105 +1732,79 @@ A client that receives `GameEnded` in play shows the win or loss for its player'
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 3.6**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
 >
-> A client also leaves as one abandoning as its player declines to reconnect or
-> cancels a reconnection under way, and as its player dismisses the notice that
-> it was dropped for being away.
+> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -2169,13 +2152,11 @@ A client that receives `GameEnded` in play shows the win or loss for its player'
 > `PlayerDisconnected` names, other than its own, and only on the side the
 > message's flags choose.
 
-<!-- holds from 1.0.0.150 up to 3.04.0.78 -->
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
 
-> **In 1.0.0.150–3.03**
+> **In 1.0.0.151–3.02**
 >
-> A client shows that notice only in play, only where it holds the champion
-> `PlayerDisconnected` names, other than its own, and only on the side the
-> message's flags choose.
+> A client shows that notice only in play, only where it holds the champion `PlayerDisconnected` names, other than its own, and only on the side the message's flags choose.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -2239,14 +2220,6 @@ A client that receives `GameEnded` in play shows the win or loss for its player'
 >
 > A client the server drops with the reason that means its player was away
 > shows that, and does not connect again.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A client shows that notice only in play, only where it holds the champion
-> `PlayerDisconnected` names, other than its own, and only on the side the
-> message's flags choose.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -2879,31 +2852,19 @@ A client that receives `GameEnded` in play shows the win or loss for its player'
 
 > **In 4.4**
 >
-> A client dropped during play connects again to the same address and port, and
-> shows its player that it is reconnecting until it is back. It goes on where
-> it
-> was: it asks for no status and no version, loads nothing, and keeps every
-> seat, name and identifier it held. A server answers with `SoftReconnect`.
+> A client dropped during play connects again to the same address and port, and shows its player that it is reconnecting until it is back. It goes on where it was: it asks for no status and no version, loads nothing, and keeps every seat, name and identifier it held. A server answers the reconnection with `SoftReconnect`.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> A client dropped during play connects again to the same address and port, and
-> shows its player that it is reconnecting until it is back. It goes on where
-> it
-> was: it asks for no status and no version, loads nothing, and keeps every
-> seat, name and identifier it held. A server answers with `SoftReconnect`.
+> A client dropped during play connects again to the same address and port, and shows its player that it is reconnecting until it is back. It goes on where it was: it asks for no status and no version, loads nothing, and keeps every seat, name and identifier it held. A server answers the reconnection with `SoftReconnect`.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
 >
-> A client dropped during play connects again to the same address and port, and
-> shows its player that it is reconnecting until it is back. It goes on where
-> it
-> was: it asks for no status and no version, loads nothing, and keeps every
-> seat, name and identifier it held. A server answers with `SoftReconnect`.
+> A client dropped during play connects again to the same address and port, and shows its player that it is reconnecting until it is back. It goes on where it was: it asks for no status and no version, loads nothing, and keeps every seat, name and identifier it held. A server answers the reconnection with `SoftReconnect`.
 
 ## Staying connected
 
