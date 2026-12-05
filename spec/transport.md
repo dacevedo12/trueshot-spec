@@ -49,6 +49,8 @@ Each range has its own header, below with the constants it is read under. A
 server MUST use the layout of the version it serves, because a client
 establishes no connection under any other layout.
 
+<!-- protocol -->
+
 A header built from the schema is necessary to reach a client, and not
 sufficient on its own.
 
@@ -57,8 +59,6 @@ without.
 
 A client discards any datagram shorter than the `minimumDatagram` constant of
 its range. A server MUST NOT send a shorter datagram.
-
-<!-- protocol -->
 
 ## The connect command
 

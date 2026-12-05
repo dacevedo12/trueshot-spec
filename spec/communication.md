@@ -1,32 +1,12 @@
 # Communication
 
-<!-- holds from 0.8.13.26 up to 1.0.0.124 -->
-
-> **In 0.8.13.26–1.0.0.123**
->
-> Chat, pings, emotes, and the sound a server can drive.
-
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
-
-> **In 1.0.0.124–4.20**
->
-> Chat, pings, emotes, and the sound and music a server can drive.
+Chat, pings, emotes, and the sound and music a server can drive.
 
 ## Chat
 
-Players chat with `Chat`, which carries a line to everyone or to a side.
-
-<!-- holds from 1.0.0.154 up to 3.02.0.30 -->
-
-> **In 1.0.0.154–3.01**
->
-> A server puts a line of its own in a client's chat with `SystemMessage`.
-
-<!-- holds from 3.02.0.30 up to 4.21.0.0 -->
-
-> **In 3.02–4.20**
->
-> A server puts a line of its own in a client's chat with `SystemMessage`. A server can limit how many more lines a player can send with `ChatAllowance`.
+Players chat with `Chat`, which carries a line to everyone or to a side. A
+server puts a line of its own in a client's chat with `SystemMessage`. A server
+can limit how many more lines a player can send with `ChatAllowance`.
 
 <!-- holds from 3.10.0.237 up to 3.14.0.700 -->
 
@@ -54,19 +34,11 @@ Players chat with `Chat`, which carries a line to everyone or to a side.
 
 ## Pings and emotes
 
-A client marks a point on the map with `MapPing`, and a server shows the ping to everyone meant to see it with `PingPlaced`. A client asks to play an emote with `PlayEmote`, and a server shows it with `EmotePlayed`.
-
-<!-- holds from 1.0.0.138 up to 1.0.0.154 -->
-
-> **In 1.0.0.138–1.0.0.153**
->
-> A server can also tell clients of a voice command a champion gave (`VoiceCommand`).
-
-<!-- holds from 1.0.0.154 up to 4.21.0.0 -->
-
-> **In 1.0.0.154–4.20**
->
-> A server can also tell clients of a voice command a champion gave (`VoiceCommand`) and of an emote a champion played for the moment (`ContextEmote`).
+A client marks a point on the map with `MapPing`, and a server shows the ping to
+everyone meant to see it with `PingPlaced`. A client asks to play an emote with
+`PlayEmote`, and a server shows it with `EmotePlayed`. A server can also tell
+clients of a voice command a champion gave (`VoiceCommand`) and of an emote a
+champion played for the moment (`ContextEmote`).
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -83,65 +55,13 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 > chat that the player is pinging too often. `VoiceCommand` and `ContextEmote`
 > change nothing a client shows.
 
-<!-- holds from 0.9.22.14 up to 1.0.0.124 -->
+## Sound and music
 
-> **In 0.9.22.14–1.0.0.123**
->
-> ## Sound
-
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
-
-> **In 1.0.0.124–4.20**
->
-> ## Sound and music
-
-<!-- holds from 0.9.22.14 up to 1.0.0.124 -->
-
-> **In 0.9.22.14–1.0.0.123**
->
-> The sounds a client plays in a match.
-
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
-
-> **In 1.0.0.124–4.20**
->
-> The sounds and music a client plays in a match.
-
-<!-- holds from 0.9.22.14 up to 0.9.25.21 -->
-
-> **In 0.9.22.14–0.9.25.20**
->
-> A server can play a voice event (`VoiceEvent`).
-
-<!-- holds from 0.9.25.21 up to 1.0.0.25 -->
-
-> **In 0.9.25.21–1.0.0.24**
->
-> A server can play a voice event (`VoiceEvent`), which a client can report done with `VoiceEventDone`. A server can also mute or unmute a kind of sound (`VolumeMuted`).
-
-<!-- holds from 1.0.0.25 up to 1.0.0.124 -->
-
-> **In 1.0.0.25–1.0.0.123**
->
-> A server can play a voice event (`VoiceEvent`), which a client can report done with `VoiceEventDone`. A server can also mute or unmute a kind of sound (`VolumeMuted`) and fade sound effects out (`FadeSounds`).
-
-<!-- holds from 1.0.0.124 up to 3.01.0.1 -->
-
-> **In 1.0.0.124–1.0.0.154**
->
-> A server can play a voice event (`VoiceEvent`), which a client can report done with `VoiceEventDone`. A server can also drive the music (`MusicCue`), mute or unmute a kind of sound (`VolumeMuted`) and fade sound effects out (`FadeSounds`).
-
-<!-- holds from 3.01.0.1 up to 4.17.0.233 -->
-
-> **In 3.01–4.16**
->
-> A server can play a sound once (`SoundPlayed`) or a voice event (`VoiceEvent`), which a client can report done with `VoiceEventDone`. A server can also drive the music (`MusicCue`), mute or unmute a kind of sound (`VolumeMuted`) and fade sound effects out (`FadeSounds`).
-
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
-
-> **In 4.17–4.20**
->
-> A server can play a sound once (`SoundPlayed`) or a voice event (`VoiceEvent`), which a client can report done with `VoiceEventDone`. A server can also set a champion's skin music (`ThemeMusic`), drive the music (`MusicCue`), mute or unmute a kind of sound (`VolumeMuted`) and fade sound effects out (`FadeSounds`).
+A server can play a sound once (`SoundPlayed`) or a voice event (`VoiceEvent`),
+which a client can report done with `VoiceEventDone`. A server can also set a
+champion's skin music (`ThemeMusic`), drive the music (`MusicCue`), mute or
+unmute a kind of sound (`VolumeMuted`) and fade sound effects out
+(`FadeSounds`).
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 

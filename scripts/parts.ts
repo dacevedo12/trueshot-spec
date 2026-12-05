@@ -654,10 +654,63 @@ function layoutsParts(season: readonly Range[]): Layouts {
     "",
     "The groups of fields messages hold, each with the layout it has across the book's patches.",
   ];
-  for (const name of [...held].sort()) {
+  // A struct is shown at a range where a message the range has holds it,
+  // directly or through another struct, and, where no message holds it, at
+  // the ranges it exists in if the chapters name it.
+  const named = chapters
+    .map((c) => readFileSync(join(ROOT, "spec", `${c}.md`), "utf8"))
+    .join("\n");
+  const heldAt = new Map<string, Set<string>>();
+  for (const r of season) {
+    const here = new Set<string>();
+    const walk = (fields: readonly Field[]): void => {
+      for (const f of fields) {
+        const name =
+          f.type === "struct"
+            ? f.struct
+            : f.type === "array" && f.items.type === "struct"
+              ? f.items.struct
+              : undefined;
+        if (name !== undefined && !here.has(name)) {
+          here.add(name);
+          const sr = structs
+            .find((x) => x.struct === name)
+            ?.revisions.find((x) => covers(x, r.from));
+          if (sr !== undefined) walk(sr.fields);
+        }
+        walk(children(f));
+        if (f.type === "array") walk([f.items]);
+      }
+    };
+    for (const m of messages) {
+      const mr = m.revisions.find((x) => covers(x, r.from));
+      if (mr !== undefined) walk(mr.fields);
+    }
+    heldAt.set(r.from, here);
+  }
+  const shownStructs = [
+    ...new Set([
+      ...held,
+      ...structs
+        .map((x) => x.struct)
+        .filter(
+          (x) => named.includes(`\`${x}\``) || named.includes(`/${x}.json`),
+        ),
+    ]),
+  ].sort();
+  for (const name of shownStructs) {
     const s = structs.find((x) => x.struct === name);
     if (s === undefined) continue;
-    const layouts = within(s.revisions, season);
+    const anyHeld = season.some((r) => heldAt.get(r.from)?.has(name));
+    const layouts = within(s.revisions, season)
+      .map(({ revision, here }) => ({
+        revision,
+        here: here.filter(
+          (r) =>
+            heldAt.get(r.from)?.has(name) || (!held.has(name) && !anyHeld),
+        ),
+      }))
+      .filter((x) => x.here.length > 0);
     if (layouts.length === 0) continue;
     structsShown.add(`${name}@${season[0]?.from ?? ""}`);
     // The picker shows a struct, and each of its layouts, only at the ranges
