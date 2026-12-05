@@ -2639,7 +2639,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees), offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
+              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -2666,7 +2666,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2765,23 +2765,25 @@
               "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset."
             },
             "1": {
-              "name": "scenery"
+              "name": "scenery",
+              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           },
-          "note": "What sort of prop it is."
+          "note": "What sort of prop it is; a client makes nothing for any other value. A client first deletes any object holding the prop's id, whatever the kind."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, written and padded as above."
         }
       ]
     },
@@ -3271,7 +3273,7 @@
           "values": {
             "0": {
               "name": "active",
-              "note": "Uses name, asset, skin, side, position, the three rotations and rank."
+              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset."
             },
             "1": {
               "name": "scenery"
@@ -3412,7 +3414,7 @@
           "values": {
             "0": {
               "name": "active",
-              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset."
             },
             "1": {
               "name": "scenery",
@@ -3555,7 +3557,7 @@
           "values": {
             "0": {
               "name": "active",
-              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset."
             },
             "1": {
               "name": "scenery",
@@ -3697,7 +3699,7 @@
           "values": {
             "0": {
               "name": "active",
-              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset."
             },
             "1": {
               "name": "scenery",
@@ -3839,7 +3841,7 @@
           "values": {
             "0": {
               "name": "active",
-              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset."
             },
             "1": {
               "name": "scenery",
@@ -3982,7 +3984,7 @@
           "values": {
             "0": {
               "name": "active",
-              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset or scale."
+              "note": "Uses name, asset, skin, side, position, the three rotations and rank; not offset."
             },
             "1": {
               "name": "scenery",

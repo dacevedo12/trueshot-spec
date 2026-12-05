@@ -242,24 +242,6 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.128",
-      "channel": "requests",
-      "command": 35,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "from",
-          "type": "u8"
-        },
-        {
-          "name": "to",
-          "type": "u8"
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.128",
       "until": "1.0.0.144",
       "channel": "requests",
       "command": 35,
@@ -268,13 +250,11 @@
       "fields": [
         {
           "name": "from",
-          "type": "u8",
-          "note": ""
+          "type": "u8"
         },
         {
           "name": "to",
-          "type": "u8",
-          "note": ""
+          "type": "u8"
         }
       ]
     },

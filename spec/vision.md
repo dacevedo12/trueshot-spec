@@ -1,8 +1,16 @@
 # Vision
 
-What a client can see, and how a server tells it. A client draws what a server
-says it sees and nothing else: the fog of war a client draws is only a picture,
-and what lies inside it is whatever the server has brought into view.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> What a client can see, and how a server tells it. A client draws what a server says it sees and nothing else.
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> What a client can see, and how a server tells it. A client draws what a server says it sees and nothing else: the fog of war a client draws is only a picture, and what lies inside it is whatever the server has brought into view.
 
 ## Bringing a unit into view
 
@@ -181,7 +189,12 @@ its name over it.
 > The `EnterSight` that draws a champion also puts its health bar over it.
 
 `EnterLocalSight` brings a unit into what one client alone can see.
-`EnterTeamSight` brings an object into the view of a whole side.
+
+<!-- holds from 1.0.0.120 up to 4.21.0.0 -->
+
+> **In 1.0.0.120–4.20**
+>
+> `EnterTeamSight` brings an object into the view of a whole side.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.61 -->
 
@@ -198,10 +211,29 @@ its name over it.
 
 ## Losing sight
 
-`LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and
-leave it held (see [Objects and identifiers](objects.md)). A server sends
-`ParticleEnterTeamSight` as a particle comes into a side's view and
-`ParticleLeaveTeamSight` as one leaves it.
+<!-- holds from 0.8.13.26 up to 1.0.0.120 -->
+
+> **In 0.8.13.26–1.0.0.119**
+>
+> `LeaveSight` takes a unit out of view, and leaves it held (see [Objects and identifiers](objects.md)).
+
+<!-- holds from 1.0.0.120 up to 1.0.0.123 -->
+
+> **In 1.0.0.120–1.0.0.122**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)).
+
+<!-- holds from 1.0.0.123 up to 1.0.0.139 -->
+
+> **In 1.0.0.123–1.0.0.138**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)). A server sends `ParticleLeaveTeamSight` as a particle leaves a side's view.
+
+<!-- holds from 1.0.0.139 up to 4.21.0.0 -->
+
+> **In 1.0.0.139–4.20**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)). A server sends `ParticleEnterTeamSight` as a particle comes into a side's view and `ParticleLeaveTeamSight` as one leaves it.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -430,11 +462,85 @@ leave it held (see [Objects and identifiers](objects.md)). A server sends
 
 ## Regions
 
-A region is a patch of ground with sight of its own. A server places one with
-`RegionAdded` or fastens one to a unit with `RegionAttached`, moves it with
-`RegionMoved` and takes it away with `RegionRemoved`;
-[Objects and identifiers](objects.md) says how regions are named and when one
-ends.
+A region is a patch of ground with sight of its own.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.96 -->
+
+> **In 0.8.13.26–1.0.0.95**
+>
+> A server places one with `RegionAdded` or fastens one to a unit with `RegionAttached`, and takes it away with `RegionRemoved`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A server places one with `RegionAdded` or fastens one to a unit with `RegionAttached`, and takes it away with `RegionRemoved`; [Objects and identifiers](objects.md) says how regions are named and when one ends.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A server places one with `RegionAdded` or fastens one to a unit with `RegionAttached`, and takes it away with `RegionRemoved`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A server places one with `RegionAdded` or fastens one to a unit with `RegionAttached`, and takes it away with `RegionRemoved`; [Objects and identifiers](objects.md) says how regions are named and when one ends.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> A server places one with `RegionAdded` or fastens one to a unit with `RegionAttached`, and takes it away with `RegionRemoved`.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A server places one with `RegionAdded` or fastens one to a unit with `RegionAttached`, and takes it away with `RegionRemoved`; [Objects and identifiers](objects.md) says how regions are named and when one ends.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A server places one with `RegionAdded` or fastens one to a unit with `RegionAttached`, and takes it away with `RegionRemoved`.
+
+<!-- holds from 1.0.0.132 up to 3.11.0.306 -->
+
+> **In 1.0.0.132–3.10**
+>
+> A server places one with `RegionAdded` or fastens one to a unit with `RegionAttached`, and takes it away with `RegionRemoved`; [Objects and identifiers](objects.md) says how regions are named and when one ends.
+
+<!-- holds from 3.11.0.306 up to 4.1.0.171 -->
+
+> **In 3.11–3.15**
+>
+> A server places one with `RegionAdded` or fastens one to a unit with `RegionAttached`, and takes it away with `RegionRemoved`.
+
+<!-- holds from 4.1.0.171 up to 4.4.0.1858 -->
+
+> **In 4.1–4.3**
+>
+> A server places one with `RegionAdded`, and takes it away with `RegionRemoved`.
+
+<!-- holds from 4.4.0.1858 up to 4.11.0.386 -->
+
+> **In 4.4–4.10**
+>
+> A server places one with `RegionAdded`, and takes it away with `RegionRemoved`; [Objects and identifiers](objects.md) says how regions are named and when one ends.
+
+<!-- holds from 4.11.0.386 up to 4.18.0.271 -->
+
+> **In 4.11–4.17**
+>
+> A server places one with `RegionAdded`, moves it with `RegionMoved` and takes it away with `RegionRemoved`; [Objects and identifiers](objects.md) says how regions are named and when one ends.
+
+<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
+
+> **In 4.18–4.20**
+>
+> A server places one with `RegionAdded`, moves it with `RegionMoved` and takes it away with `RegionRemoved`.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.111 -->
 
@@ -623,9 +729,29 @@ ends.
 >
 > A client's regions see over walls or not as the region says.
 
-## Drawing the fog
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-`FogSet` and `FogToggled` change how a client draws its fog of war.
+> **In 0.9.22.14–4.20**
+>
+> ## Drawing the fog
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> How a client's fog of war is drawn.
+
+<!-- holds from 0.9.22.14 up to 1.0.0.98 -->
+
+> **In 0.9.22.14–1.0.0.97**
+>
+> `FogToggled` changes how a client draws its fog of war.
+
+<!-- holds from 1.0.0.98 up to 4.21.0.0 -->
+
+> **In 1.0.0.98–4.20**
+>
+> `FogSet` and `FogToggled` change how a client draws its fog of war.
 
 ## Who is told what
 
@@ -636,118 +762,79 @@ another, so what a client knows is whatever a server sends it.
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of `UnitDied`, `FloatingText` and `SpellSlotChanged` under the one command each.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of `UnitDied`, `FloatingText` and `SpellSlotChanged` under the one command each.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 3.6**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
+> `UnitDiedOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of `UnitDied`, `FloatingText` and `SpellSlotChanged` under the one command each.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -901,8 +988,7 @@ of them only for its own champion.
 
 > **In 1.0.0.96**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's
-> purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -923,13 +1009,13 @@ of them only for its own champion.
 
 > **In 1.0.0.98**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.97 up to 1.0.0.98 -->
 
 > **In 1.0.0.97**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.109 up to 1.0.0.110 -->
 
@@ -1393,8 +1479,17 @@ of them only for its own champion.
 >
 > `LevelUp` shows its effect over any unit the client can see.
 
-A server SHOULD send `SpellCooldown`, `SpellCharges` and `GoldGained` about a
-champion only to the client whose champion it is.
+<!-- holds from 0.8.13.26 up to 3.8.0.226 -->
+
+> **In 0.8.13.26–3.7**
+>
+> A server SHOULD send `SpellCooldown` and `GoldGained` about a champion only to the client whose champion it is.
+
+<!-- holds from 3.8.0.226 up to 4.21.0.0 -->
+
+> **In 3.8–4.20**
+>
+> A server SHOULD send `SpellCooldown`, `SpellCharges` and `GoldGained` about a champion only to the client whose champion it is.
 
 A client also acts on what it is told about a unit it holds but cannot see:
 

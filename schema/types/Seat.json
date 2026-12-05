@@ -73,7 +73,7 @@
           "name": "botAsset",
           "type": "bytes",
           "size": 28,
-          "note": "The name the client loads art for it under where nobody holds it, written and padded as above. A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
+          "note": "The name the client loads art for it under where nobody holds it. A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
         },
         {
           "name": "botDifficulty",
@@ -124,7 +124,8 @@
         {
           "name": "botAsset",
           "type": "bytes",
-          "size": 28
+          "size": 28,
+          "note": "The name the client loads art for it under where nobody holds it. A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
         },
         {
           "name": "botDifficulty",
@@ -175,7 +176,8 @@
         {
           "name": "botAsset",
           "type": "bytes",
-          "size": 28
+          "size": 28,
+          "note": "The name the client loads art for it under where nobody holds it. A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
         },
         {
           "name": "botDifficulty",
@@ -233,7 +235,7 @@
           "name": "botAsset",
           "type": "bytes",
           "size": 28,
-          "note": "The name the client loads art for it under where nobody holds it, written and padded as above. A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
+          "note": "The name the client loads art for it under where nobody holds it. A 28-byte text the client takes as it stands in its own memory: bytes 4 to 19 hold the text, the u32 at 20 its length and the u32 at 24 a capacity, which a server writes as 15 or less, so the text holds at most 15 bytes; bytes 0 to 3 are not read."
         },
         {
           "name": "botDifficulty",
@@ -290,7 +292,8 @@
         {
           "name": "botAsset",
           "type": "bytes",
-          "size": 28
+          "size": 28,
+          "note": "The name the client loads art for it under where nobody holds it."
         },
         {
           "name": "botDifficulty",
@@ -349,7 +352,8 @@
           "name": "botAsset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads art for it under where nobody holds it."
         },
         {
           "name": "botDifficulty",
@@ -469,7 +473,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A bot seat's loading card shows its name from this, looked up in the client's own text."
+          "note": "The name the client loads art for it under where nobody holds it. A bot seat's loading card shows its name from this, looked up in the client's own text."
         },
         {
           "name": "botDifficulty",
@@ -588,7 +592,8 @@
           "name": "botAsset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads art for it under where nobody holds it."
         },
         {
           "name": "botDifficulty",
@@ -647,7 +652,8 @@
           "name": "botAsset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads art for it under where nobody holds it."
         },
         {
           "name": "botSkin",
@@ -739,8 +745,7 @@
         },
         {
           "name": "allyBadge",
-          "type": "u8",
-          "note": ""
+          "type": "u8"
         },
         {
           "name": "enemyBadge",
@@ -750,86 +755,7 @@
     },
     {
       "from": "1.0.0.151",
-      "until": "3.03.0.198",
-      "fields": [
-        {
-          "name": "player",
-          "type": "i64",
-          "note": "Which player holds the place, or a negative number where it stands empty. It has a player identifier's width."
-        },
-        {
-          "name": "level",
-          "type": "u16",
-          "note": "The level the seat holder has reached across matches."
-        },
-        {
-          "name": "summoner",
-          "type": "u32",
-          "note": "The spell in one of the seat's summoner slots, as the name hash of the spell; drawn as its icon on the loading screen. It has no effect on a bot's seat."
-        },
-        {
-          "name": "otherSummoner",
-          "type": "u32",
-          "note": "The spell in the other."
-        },
-        {
-          "name": "flags",
-          "type": "u8",
-          "note": "How the seat is treated."
-        },
-        {
-          "name": "side",
-          "type": "u32",
-          "note": "The side the seat is on, or zero where it stands empty."
-        },
-        {
-          "name": "botName",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "What the seat is called where nobody holds it."
-        },
-        {
-          "name": "botAsset",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64
-        },
-        {
-          "name": "standing",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 16,
-          "note": "What the seat's standing across matches is called."
-        },
-        {
-          "name": "botSkin",
-          "type": "i32",
-          "note": "Which look it wears where nobody holds it."
-        },
-        {
-          "name": "botDifficulty",
-          "type": "i32",
-          "note": "How well it plays where nobody holds it: 0 beginner, 1 intermediate, 2 advanced, 3 top, 4 tutorial, 5 intro."
-        },
-        {
-          "name": "icon",
-          "type": "i32",
-          "note": "Which profile icon the client shows on the seat's loading-screen card; a negative number, or one with no art, shows icon 0's."
-        },
-        {
-          "name": "allyBadge",
-          "type": "u8"
-        },
-        {
-          "name": "enemyBadge",
-          "type": "u8"
-        }
-      ]
-    },
-    {
-      "from": "3.03.0.198",
-      "until": "4.5.0.260",
+      "until": "4.17.0.233",
       "fields": [
         {
           "name": "player",
@@ -874,85 +800,6 @@
           "encoding": "utf8",
           "size": 64,
           "note": "The name the client loads art for it under where nobody holds it."
-        },
-        {
-          "name": "standing",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 16,
-          "note": "What the seat's standing across matches is called."
-        },
-        {
-          "name": "botSkin",
-          "type": "i32",
-          "note": "Which look it wears where nobody holds it."
-        },
-        {
-          "name": "botDifficulty",
-          "type": "i32",
-          "note": "How well it plays where nobody holds it: 0 beginner, 1 intermediate, 2 advanced, 3 top, 4 tutorial, 5 intro."
-        },
-        {
-          "name": "icon",
-          "type": "i32",
-          "note": "Which profile icon the client shows on the seat's loading-screen card; a negative number, or one with no art, shows icon 0's."
-        },
-        {
-          "name": "allyBadge",
-          "type": "u8"
-        },
-        {
-          "name": "enemyBadge",
-          "type": "u8"
-        }
-      ]
-    },
-    {
-      "from": "4.5.0.260",
-      "until": "4.17.0.233",
-      "fields": [
-        {
-          "name": "player",
-          "type": "i64",
-          "note": "Which player holds the place, or a negative number where it stands empty. It has a player identifier's width."
-        },
-        {
-          "name": "level",
-          "type": "u16",
-          "note": "The level the seat holder has reached across matches."
-        },
-        {
-          "name": "summoner",
-          "type": "u32",
-          "note": "The spell in one of the seat's summoner slots, as the name hash of the spell; drawn as its icon on the loading screen. It has no effect on a bot's seat."
-        },
-        {
-          "name": "otherSummoner",
-          "type": "u32",
-          "note": "The spell in the other."
-        },
-        {
-          "name": "flags",
-          "type": "u8",
-          "note": "How the seat is treated."
-        },
-        {
-          "name": "side",
-          "type": "u32",
-          "note": "The side the seat is on, or zero where it stands empty."
-        },
-        {
-          "name": "botName",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64,
-          "note": "What the seat is called where nobody holds it."
-        },
-        {
-          "name": "botAsset",
-          "type": "string",
-          "encoding": "utf8",
-          "size": 64
         },
         {
           "name": "standing",
@@ -1063,8 +910,7 @@
         },
         {
           "name": "enemyBadge",
-          "type": "u8",
-          "note": "The badge it shows where the ally badge is not shown and this is nonzero."
+          "type": "u8"
         }
       ]
     },
@@ -1113,7 +959,8 @@
           "name": "botAsset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads art for it under where nobody holds it."
         },
         {
           "name": "standing",

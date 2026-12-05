@@ -248,9 +248,7 @@ last slot.
 
 > **In 1.0.0.126**
 >
-> A champion's inventory ends at slot 37. A client ignores a
-> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
-> naming a slot above 37.
+> A champion's inventory ends at slot 37. A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded` or `ItemUsed` naming a slot above 37.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.132 -->
 
@@ -262,9 +260,7 @@ last slot.
 
 > **In 1.0.0.132**
 >
-> A champion's inventory ends at slot 37. A client ignores a
-> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
-> naming a slot above 37.
+> A champion's inventory ends at slot 37. A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded` or `ItemUsed` naming a slot above 37.
 
 <!-- holds from 1.0.0.133 up to 1.0.0.140 -->
 
@@ -276,9 +272,7 @@ last slot.
 
 > **In 1.0.0.140**
 >
-> A champion's inventory ends at slot 37. A client ignores a
-> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
-> naming a slot above 37.
+> A champion's inventory ends at slot 37. A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded` or `ItemUsed` naming a slot above 37.
 
 <!-- holds from 1.0.0.141 up to 1.0.0.150 -->
 
@@ -290,9 +284,7 @@ last slot.
 
 > **In 1.0.0.150**
 >
-> A champion's inventory ends at slot 37. A client ignores a
-> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
-> naming a slot above 37.
+> A champion's inventory ends at slot 37. A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded` or `ItemUsed` naming a slot above 37.
 
 <!-- holds from 1.0.0.151 up to 3.03.0.198 -->
 
@@ -304,9 +296,7 @@ last slot.
 
 > **In 3.03**
 >
-> A champion's inventory ends at slot 37. A client ignores a
-> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
-> naming a slot above 37.
+> A champion's inventory ends at slot 37. A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded` or `ItemUsed` naming a slot above 37.
 
 <!-- holds from 3.04.0.78 up to 3.6.0.388 -->
 
