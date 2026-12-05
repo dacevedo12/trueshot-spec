@@ -385,3 +385,73 @@ describe("layouts the books show", () => {
     expect(count.rows).toBeGreaterThan(0);
   }, 300_000);
 });
+
+// The structs appendix shows a struct at a range only where a message the range
+// has holds it, directly or through another struct; a struct the chapters name
+// that no message holds is shown at every range it exists in.
+describe("the structs appendix", () => {
+  test("shows each struct where it is held, and each struct the chapters name where it exists", () => {
+    const named = readdirSync(join(ROOT, "spec"))
+      .filter((f) => f.endsWith(".md"))
+      .map((f) => readFileSync(join(ROOT, "spec", f), "utf8"))
+      .join("\n");
+    const wrong: string[] = [];
+    for (const season of seasons) {
+      const own = ranges.filter((r) => seasonOf(r) === season);
+      if (own.length === 0) continue;
+      const ls = lines(join(ROOT, "dist/parts", season.folder, "structs.md"));
+      const shown = new Map<string, Set<string>>();
+      for (const l of ls) {
+        const m = /^## `([A-Za-z0-9]+)` \{#struct-/.exec(l.text);
+        if (!m) continue;
+        const at = own.filter((r) => l.tags.every((t) => holds(t, r)));
+        shown.set(m[1] ?? "", new Set(at.map((r) => r.from)));
+      }
+      const heldBy = new Map<string, Set<string>>();
+      for (const r of own) {
+        const held = new Set<string>();
+        const walk = (fields: readonly Field[] = []): void => {
+          for (const f of fields) {
+            const s = f.struct ?? (f.items?.struct as string | undefined);
+            if (s !== undefined && !held.has(s)) {
+              held.add(s);
+              walk(structFiles.get(s)?.find((x) => covers(x, r.from))?.fields);
+            }
+            walk(f.fields);
+            if (f.items !== undefined) walk(f.items.fields);
+          }
+        };
+        for (const m of messages)
+          walk(
+            (
+              m.revisions.find((x) => covers(x, r.from)) as
+                Revision | undefined
+            )?.fields,
+          );
+        heldBy.set(r.from, held);
+      }
+      for (const r of own) {
+        const held = heldBy.get(r.from) ?? new Set<string>();
+        for (const [name, revs] of structFiles) {
+          const exists = revs.some((x) => covers(x, r.from));
+          const isShown = shown.get(name)?.has(r.from) ?? false;
+          const heldAnywhere = own.some((x) => heldBy.get(x.from)?.has(name));
+          const want =
+            held.has(name) ||
+            (exists &&
+              !heldAnywhere &&
+              (named.includes(`\`${name}\``) ||
+                named.includes(`/${name}.json`)));
+          if (isShown && !held.has(name) && heldAnywhere)
+            wrong.push(
+              `${name} shown at ${r.from}, where no message holds it`,
+            );
+          if (want && exists && !isShown)
+            wrong.push(`${name} not shown at ${r.from}, where it holds`);
+        }
+      }
+    }
+    console.log(`structs appendix: ${wrong.length} struct×range faults`);
+    expect(wrong.slice(0, 40)).toEqual([]);
+  }, 300_000);
+});

@@ -55,11 +55,13 @@ revision claims that value both ways.
 
 Payloads that gather several messages.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.75 -->
 
-> **In 0.8.13.26–1.0.0.60**
+> **In 0.8.13.26–1.0.0.74**
 >
-> A client unwraps no container: a payload whose command is 255 does nothing, on any channel. A server MUST NOT send one, because nothing inside it reaches the client.
+> A client unwraps no container: a payload whose command is 255 does nothing,
+> on any channel. A server MUST NOT send one, because nothing inside it reaches
+> the client.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -420,17 +422,9 @@ another supersedes can be lost, and one that carries an account of what
 happened cannot. A server MUST send a message with the delivery its revision
 states.
 
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+## Quick chat
 
-> **In 3.6–4.20**
->
-> ## Quick chat
-
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
-
-> **In 3.6–4.20**
->
-> The quick chat feature.
+The quick chat feature.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
