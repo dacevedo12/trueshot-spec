@@ -26,7 +26,7 @@
         {
           "name": "playerId",
           "type": "i64",
-          "note": "Who the sender claims to be, as its launch line names the player. The proof is what settles the claim."
+          "note": "Who the sender claims to be. The proof is what settles the claim."
         },
         {
           "name": "proof",
@@ -57,7 +57,8 @@
         },
         {
           "name": "playerId",
-          "type": "i64"
+          "type": "i64",
+          "note": "Who the sender claims to be. The proof is what settles the claim."
         },
         {
           "name": "proof",
@@ -401,7 +402,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client runs, with each part written out and run together, so 4.17.0.233 arrives as 41700233 and 4.17.0.267 as 41700267. A client always carries it, and the answer a server carries back repeats the same number."
+          "note": "The build the client runs, with each part written out and run together. A client always carries it, and the answer a server carries back repeats the same number."
         },
         {
           "name": "proof",
@@ -661,7 +662,7 @@
           "name": "proof",
           "type": "i64",
           "enciphered": true,
-          "note": "The player identifier and nothing else, enciphered under the key both ends already hold. Deciphering it and finding the identifier beside it is what shows the sender holds the key. A client enciphers the player identifier the request carries where it holds a key; without one, these are the identifier as it stands."
+          "note": "The player identifier and nothing else, enciphered under the key both ends already hold. Deciphering it and finding the identifier beside it is what shows the sender holds the key. A client enciphers the player identifier the request carries where it holds a key."
         },
         {
           "name": "trailing",

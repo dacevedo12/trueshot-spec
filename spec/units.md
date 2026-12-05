@@ -1,9 +1,22 @@
 # Units
 
-How a server puts objects on the field and takes them away: champions, minions,
-neutral monsters, turrets, pets, markers and props. What a unit then does is in
-[Movement](movement.md), [Combat](combat.md) and [Spells](spells.md), and what
-it is worth in [Replication](replication.md).
+<!-- holds from 0.8.13.26 up to 1.0.0.110 -->
+
+> **In 0.8.13.26–1.0.0.109**
+>
+> How a server puts objects on the field and takes them away: champions, minions, neutral monsters, turrets and pets. What a unit then does is in [Movement](movement.md), [Combat](combat.md) and [Spells](spells.md), and what it is worth in [Replication](replication.md).
+
+<!-- holds from 1.0.0.110 up to 3.6.0.388 -->
+
+> **In 1.0.0.110–3.5**
+>
+> How a server puts objects on the field and takes them away: champions, minions, neutral monsters, turrets, pets and props. What a unit then does is in [Movement](movement.md), [Combat](combat.md) and [Spells](spells.md), and what it is worth in [Replication](replication.md).
+
+<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+
+> **In 3.6–4.20**
+>
+> How a server puts objects on the field and takes them away: champions, minions, neutral monsters, turrets, pets, markers and props. What a unit then does is in [Movement](movement.md), [Combat](combat.md) and [Spells](spells.md), and what it is worth in [Replication](replication.md).
 
 Every object is named by a net id, and
 [Objects and identifiers](objects.md) says what removes each kind of object.
@@ -12,9 +25,27 @@ Every object is named by a net id, and
 
 Each kind of object has its own message:
 
-<!-- holds from 0.8.13.26 up to 1.0.0.110 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.109**
+> **In 0.8.13.26–0.9.22.13**
+>
+> - a champion, `CreateChampion` ([Objects and identifiers](objects.md#how-they-relate) says which is the client's own); a bot's champion, the same `CreateChampion` naming no client;
+> - a minion sent out from a side's barracks, `SpawnFromBarracks`, and a unit like one, such as a ward, `SpawnUnit`;
+> - a monster of no side, `CreateNeutral`; a pet, `SpawnPet`;
+> - a turret, `CreateTurret` ([Objects and identifiers](objects.md#net-ids-of-what-a-map-holds) says how it names one).
+
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> - a champion, `CreateChampion` ([Objects and identifiers](objects.md#how-they-relate) says which is the client's own); a bot's champion, the same `CreateChampion` naming no client;
+> - a minion sent out from a side's barracks, `SpawnFromBarracks`, and a unit like one, such as a ward, `SpawnUnit`;
+> - a monster of no side, `CreateNeutral`; a pet, `SpawnPet`;
+> - a turret, `CreateTurret`.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.110 -->
+
+> **In 0.9.25.24–1.0.0.109**
 >
 > - a champion, `CreateChampion` ([Objects and identifiers](objects.md#how-they-relate) says which is the client's own); a bot's champion, the same `CreateChampion` naming no client;
 > - a minion sent out from a side's barracks, `SpawnFromBarracks`, and a unit like one, such as a ward, `SpawnUnit`;
@@ -101,31 +132,65 @@ Each kind of object has its own message:
 > - an unseen marker, `SpawnMarker`, which other messages can name and `MarkerMoved` moves;
 > - a prop, a thing that stands on the map and is looked at, `MapProp`, and a change to one, `MapPropChanged`.
 
-[Vision](vision.md) says which of these can arrive inside an `EnterSight`, and [Joining a match](joining.md#the-spawn-run) what a client drops before it sends `CharacterSelected`.
+<!-- holds from 0.8.13.26 up to 1.0.0.25 -->
+
+> **In 0.8.13.26–1.0.0.24**
+>
+> [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
 >
-> [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+> [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`. [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.96 -->
+
+> **In 1.0.0.61–1.0.0.95**
+>
+> [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
-> [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+> [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`. [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
-> [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+> [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`. [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
-> [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+> [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`. [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.140 -->
+
+> **In 1.0.0.127–1.0.0.139**
+>
+> [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`.
+
+<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+
+> **In 1.0.0.140–4.20**
+>
+> [Vision](vision.md) says which of these can arrive inside an `EnterSight`, and [Joining a match](joining.md#the-spawn-run) what a client drops before it sends `CharacterSelected`.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 

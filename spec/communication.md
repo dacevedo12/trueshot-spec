@@ -1,6 +1,16 @@
 # Communication
 
-Chat, pings, emotes, and the sound and music a server can drive.
+<!-- holds from 0.8.13.26 up to 1.0.0.124 -->
+
+> **In 0.8.13.26–1.0.0.123**
+>
+> Chat, pings, emotes, and the sound a server can drive.
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> Chat, pings, emotes, and the sound and music a server can drive.
 
 ## Chat
 
@@ -73,9 +83,15 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 > chat that the player is pinging too often. `VoiceCommand` and `ContextEmote`
 > change nothing a client shows.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 1.0.0.124 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–1.0.0.123**
+>
+> ## Sound
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
 >
 > ## Sound and music
 

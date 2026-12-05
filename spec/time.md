@@ -821,17 +821,34 @@ which the match began.
 > game loop runs, and a `MatchStarted` arriving later replaces it. While the
 > match clock is before that moment, a client shows a negative time.
 
-Moments on the match clock include:
+<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
 
-<!-- holds from 0.8.13.26 up to 1.0.0.110 -->
-
-> **In 0.8.13.26–1.0.0.109**
+> **In 1.0.0.110–4.20**
 >
+> Moments on the match clock include:
+
+<!-- holds from 1.0.0.110 up to 3.10.0.237 -->
+
+> **In 1.0.0.110–3.9**
+>
+> - when a prop's animation starts (`MapPropChanged`, where it carries one).
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> - when a prop's animation starts (`MapPropChanged`, where it carries one);
 > - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
 
-<!-- holds from 1.0.0.110 up to 4.9.0.239 -->
+<!-- holds from 3.11.0.306 up to 4.4.0.1858 -->
 
-> **In 1.0.0.110–4.8**
+> **In 3.11–4.3**
+>
+> - when a prop's animation starts (`MapPropChanged`, where it carries one).
+
+<!-- holds from 4.4.0.1858 up to 4.9.0.239 -->
+
+> **In 4.4–4.8**
 >
 > - when a prop's animation starts (`MapPropChanged`, where it carries one);
 > - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
@@ -850,36 +867,6 @@ Moments on the match clock include:
 >
 > When an assisting unit last dealt damage (`ClientEvent`) is a moment on the
 > match clock too.
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
->
-> A server MUST state each of these on the clock it sends in `ClockSync`.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
-
-> **In 0.9.25.24–1.0.0.60**
->
-> A server MUST state each of these on the clock it sends in `ClockSync`.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> A server MUST state each of these on the clock it sends in `ClockSync`.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
-
-> **In 1.0.0.86**
->
-> A server MUST state each of these on the clock it sends in `ClockSync`.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
-
-> **In 1.0.0.96**
->
-> A server MUST state each of these on the clock it sends in `ClockSync`.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 

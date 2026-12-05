@@ -594,7 +594,7 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast, 1 being normal. A client limits it only in a match it plays; while it watches a match, from a stream or a replay, it takes it as given."
+          "note": "How fast, 1 being normal."
         }
       ],
       "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."

@@ -338,7 +338,7 @@
               "present": {
                 "when": "header.hasTeleportToken"
               },
-              "note": "Tells one relocation from another, as in the compact shape (see spec/movement.md)."
+              "note": "Tells one relocation from another."
             },
             {
               "name": "terms",
@@ -418,7 +418,7 @@
               "present": {
                 "when": "header.hasTeleportToken"
               },
-              "note": "Tells one relocation from another, as in the compact shape (see spec/movement.md)."
+              "note": "Tells one relocation from another."
             },
             {
               "name": "terms",
@@ -498,8 +498,7 @@
               "type": "u8",
               "present": {
                 "when": "header.hasTeleportToken"
-              },
-              "note": "Tells one relocation from another, as in the compact shape (see spec/movement.md)."
+              }
             },
             {
               "name": "terms",
@@ -577,8 +576,7 @@
               "type": "u8",
               "present": {
                 "when": "header.hasTeleportToken"
-              },
-              "note": "Tells one relocation from another, as in the compact shape (see spec/movement.md)."
+              }
             },
             {
               "name": "terms",
@@ -656,8 +654,7 @@
               "type": "u8",
               "present": {
                 "when": "header.hasTeleportToken"
-              },
-              "note": "Tells one relocation from another, as in the compact shape (see spec/movement.md)."
+              }
             },
             {
               "name": "terms",

@@ -6,16 +6,23 @@ match from them, and figures from elsewhere disagree with what it shows.
 
 ## What a server reads
 
-- **The buildings of a map**: the names a client knows its turrets, inhibitors
-  and nexuses by, from which [Objects and identifiers](objects.md) works out
-  the identifier of each.
-- **The spawn points**: where each side's champions begin.
-- **The ground**: the grid a map's units walk on, which a server needs to find
-  paths, and from which a compact path takes its origin (see
-  [Movement](movement.md)).
-- **The figures**: each champion's base statistics, each item's price and what
-  it is built from, and each spell's cooldowns, costs and ranges, which a server
-  states through [replication](replication.md) and `SpellCast`.
+<!-- holds from 0.8.13.26 up to 1.0.0.83 -->
+
+> **In 0.8.13.26–1.0.0.82**
+>
+> - **The buildings of a map**: the names a client knows its turrets, inhibitors and nexuses by, from which [Objects and identifiers](objects.md) works out the identifier of each.
+> - **The spawn points**: where each side's champions begin.
+> - **The ground**: the grid a map's units walk on, which a server needs to find paths.
+> - **The figures**: each champion's base statistics, each item's price and what it is built from, and each spell's cooldowns, costs and ranges, which a server states through [replication](replication.md) and `SpellCast`.
+
+<!-- holds from 1.0.0.83 up to 4.21.0.0 -->
+
+> **In 1.0.0.83–4.20**
+>
+> - **The buildings of a map**: the names a client knows its turrets, inhibitors and nexuses by, from which [Objects and identifiers](objects.md) works out the identifier of each.
+> - **The spawn points**: where each side's champions begin.
+> - **The ground**: the grid a map's units walk on, which a server needs to find paths, and from which a compact path takes its origin (see [Movement](movement.md)).
+> - **The figures**: each champion's base statistics, each item's price and what it is built from, and each spell's cooldowns, costs and ranges, which a server states through [replication](replication.md) and `SpellCast`.
 
 A client installs its files under one root, with the paths below; an install
 that packs them into archives keeps the same paths inside.
@@ -330,8 +337,7 @@ names from the files.
 
 > **In 3.10**
 >
-> Each object's file is `.sco` as text or `.SCB` as binary, and gives its name
-> on its `Name=` line.
+> Each object's file is `.sco` as text or `.SCB` as binary.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -349,12 +355,6 @@ names from the files.
 > Each object's file is `.sco` as text, giving its name on its `Name=` line, or
 > `.SCB` as binary, holding its name in its header. Where both exist, a client
 > reads the `.SCB`, and the `.sco` only where there is no `.SCB`.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A client creates no object the map's object list below already holds.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -397,49 +397,25 @@ names from the files.
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
+> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
 >
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
+> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
+> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
 >
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
+> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -457,37 +433,19 @@ names from the files.
 
 > **In 1.0.0.110**
 >
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
+> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
+> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
 >
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
+> A spawn index of 6 or more begins the champion on the spawn point itself.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -528,18 +486,6 @@ names from the files.
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 3.6**
->
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
 >
 > A champion begins at its side's spawn point moved by an offset from
 > `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
@@ -666,9 +612,9 @@ names from the files.
 **The ground.** A client walks units on `LEVELS/Map1/AIPath.aimesh_ngrid`, a
 binary grid. Its layout is unspecified.
 
-<!-- holds from 0.8.13.26 up to 3.11.0.306 -->
+<!-- holds from 0.8.13.26 up to 3.10.0.237 -->
 
-> **In 0.8.13.26–3.10**
+> **In 0.8.13.26–3.9**
 >
 > No setting of the mode chooses the grid.
 

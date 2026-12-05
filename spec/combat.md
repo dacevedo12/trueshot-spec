@@ -117,9 +117,67 @@ A server says a unit is swinging at another with `Attack`, or with `AttackFrom`,
 > A client moves the attacker to the place `AttackFrom` gives only where it
 > stands more than 400 units from it.
 
-A client asks its champion to attack with a `MoveOrder` naming the unit (see
-[Movement](movement.md)). A server then plays the attack with `Attack`, and
-reports what each blow does with `Damage`.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit.
+
+<!-- holds from 0.9.22.14 up to 0.9.25.36 -->
+
+> **In 0.9.22.14–0.9.25.35**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit (see [Movement](movement.md)).
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit (see [Movement](movement.md)).
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit (see [Movement](movement.md)).
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit (see [Movement](movement.md)).
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit.
+
+<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+
+> **In 1.0.0.110–4.20**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit (see [Movement](movement.md)).
+
+A server then plays the attack with `Attack`, and reports what each blow does with `Damage`.
 
 <!-- holds from 0.8.13.26 up to 4.18.0.271 -->
 

@@ -55,13 +55,11 @@ revision claims that value both ways.
 
 Payloads that gather several messages.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.75 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
 
-> **In 0.8.13.26–1.0.0.74**
+> **In 0.8.13.26–1.0.0.60**
 >
-> A client unwraps no container: a payload whose command is 255 does nothing,
-> on any channel. A server MUST NOT send one, because nothing inside it reaches
-> the client.
+> A client unwraps no container: a payload whose command is 255 does nothing, on any channel. A server MUST NOT send one, because nothing inside it reaches the client.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 

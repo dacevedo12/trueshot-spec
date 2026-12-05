@@ -246,6 +246,22 @@ interface Row {
   readonly present: string;
   readonly what: string;
 }
+// A row for each value a field or bit run gives a note of its own, after the
+// row that lists the values' names.
+type Valued = {
+  readonly values?: Readonly<
+    Record<string, { readonly name: string; readonly note?: string }>
+  >;
+};
+const valueRows = (name: string, x: Valued): Row[] =>
+  Object.entries(x.values ?? {})
+    .filter(([, v]) => noted(v) !== "")
+    .map(([k, v]) => ({
+      name: `${name} = ${k}`,
+      type: `value ${v.name}`,
+      present: "",
+      what: noted(v),
+    }));
 const rows = (fields: readonly Field[], prefix = ""): Row[] =>
   fields.flatMap((f) => {
     const name = `${prefix}${f.name}`;
@@ -258,15 +274,33 @@ const rows = (fields: readonly Field[], prefix = ""): Row[] =>
         present: presence(f.present),
         what: `${noted(f)}${values === "" ? "" : ` Values: ${values}.`}`,
       },
-      ...runs(f).map((b) => {
+      ...valueRows(name, f),
+      // An array's item, where the item has a note of its own.
+      ...(f.type === "array" && noted(f.items) !== ""
+        ? [
+            {
+              name: `${name}[]`,
+              type:
+                f.items.type === "struct"
+                  ? structLink(f.items.struct)
+                  : f.items.type,
+              present: "",
+              what: noted(f.items),
+            },
+          ]
+        : []),
+      ...runs(f).flatMap((b) => {
+        const bitValues = Object.entries((b as Valued).values ?? {})
+          .map(([k, v]) => `${k} ${v.name}`)
+          .join(", ");
         const row = {
           name: `${name}.${b.name}`,
           type: `bit ${at}${b.width === 1 ? "" : ` to ${at + b.width - 1}`}`,
           present: "",
-          what: noted(b),
+          what: `${noted(b)}${bitValues === "" ? "" : ` Values: ${bitValues}.`}`,
         };
         at += b.width;
-        return row;
+        return [row, ...valueRows(`${name}.${b.name}`, b as Valued)];
       }),
       ...rows(children(f), `${name}${f.type === "array" ? "[]" : ""}.`),
     ];
@@ -294,23 +328,28 @@ const table = (fields: readonly Field[]): string[] => {
         ),
       ];
 };
-const vectorLinks = (shown: readonly Vector[]): string[] =>
+// Each vector is shown at the range its build is in, so the picker narrows
+// the list to that range's own.
+const vectorLinks = (
+  shown: readonly Vector[],
+  season: readonly Range[],
+): string[] =>
   shown.length === 0
     ? []
     : [
         "",
-        `<details><summary>Vectors (${shown.length})</summary>`,
+        "<details><summary>Vectors</summary>",
         "",
-        shown
-          .map(
-            (v) =>
-              `[${v.path
-                .split("/")
-                .pop()
-                ?.replace(/\.json$/, "")}](${repo}${v.path})`,
-          )
-          .join(", "),
-        "",
+        ...shown.flatMap((v) => {
+          const at = season.filter((r) => covers(r, v.version ?? ""));
+          const link = `[${v.path
+            .split("/")
+            .pop()
+            ?.replace(/\.json$/, "")}](${repo}${v.path})`;
+          return at.length === 0
+            ? [link, ""]
+            : [opened(at), "", link, "", "</div>", ""];
+        }),
         "</details>",
       ];
 
@@ -344,28 +383,30 @@ function carriage(
   const first = rs[0] as MessageRevision;
   const how = new Set(rs.map(carried));
   const commands = new Set(rs.map((r) => r.command));
+  // A second channel's own note follows the line that names it.
+  const also = (r: MessageRevision): string[] =>
+    (r.alsoOn ?? [])
+      .map((o) => noted(o))
+      .filter((n) => n !== "")
+      .flatMap((n) => ["", n]);
   if (how.size === 1 && commands.size === 1)
-    return [`Command ${first.command} ${carried(first)}.`];
-  // Where its numbering or carriage changes within the layout, a table gives
-  // each set of builds its own.
-  const where = (r: MessageRevision): string =>
-    spanName(
-      season.filter((x) => covers(r, x.from)),
-      ranges,
-    );
-  if (how.size === 1)
-    return [
-      `Carried ${carried(first)}, under these commands:`,
-      "",
-      "| Builds | Command |",
-      "| --- | --- |",
-      ...rs.map((r) => `| ${where(r)} | ${r.command} |`),
-    ];
-  return [
-    "| Builds | Command | Carried |",
-    "| --- | --- | --- |",
-    ...rs.map((r) => `| ${where(r)} | ${r.command} | ${cell(carried(r))} |`),
-  ];
+    return [`Command ${first.command} ${carried(first)}.`, ...also(first)];
+  // Where its numbering or carriage changes within the layout, each set of
+  // builds has a line of its own, which the picker shows at those builds.
+  return rs.flatMap((r) => {
+    const here = season.filter((x) => covers(r, x.from));
+    return here.length === 0
+      ? []
+      : [
+          opened(here),
+          "",
+          `In ${spanName(here, ranges)}: command ${r.command} ${carried(r)}.`,
+          ...also(r),
+          "",
+          "</div>",
+          "",
+        ];
+  });
 }
 
 // The parts of a book drawn from the definitions: the channels, for the
@@ -456,7 +497,16 @@ function layoutsParts(season: readonly Range[]): Layouts {
       ...revision.channels.map((c) => `| ${c.id} | ${c.name} | ${c.family} |`),
     ],
   ))
-    channels.push("", `### ${inRanges(here, season)}`, "", ...lines);
+    channels.push(
+      "",
+      opened(here),
+      "",
+      `### ${inRanges(here, season)}`,
+      "",
+      ...lines,
+      "",
+      "</div>",
+    );
   const protocol: string[] = [];
   for (const { here, lines } of rendered(protocolRevisions, season, (r) => [
     `${r.transport.base.name} ${r.transport.base.version} beneath; ${r.endian}-endian fields. ${r.cipher.name} in ${r.cipher.mode} mode over ${r.cipher.blockSize}-byte blocks, each read ${r.cipher.blockEndian}-endian, under a ${r.cipher.keySize}-byte key given ${r.cipher.keyForm === "text" ? "as text" : "in base64"}. ${(r.cipher.padded ?? []).includes("clientToServer") ? "A client pads what it sends to whole blocks." : "Neither end pads."}`,
@@ -469,7 +519,16 @@ function layoutsParts(season: readonly Range[]): Layouts {
       (c) => `| ${c.name} | ${c.value} | ${c.stock} | ${cell(c.note ?? "")} |`,
     ),
   ]))
-    protocol.push("", `### ${inRanges(here, season)}`, "", ...lines);
+    protocol.push(
+      "",
+      opened(here),
+      "",
+      `### ${inRanges(here, season)}`,
+      "",
+      ...lines,
+      "",
+      "</div>",
+    );
   const families: string[] = [
     "",
     "A field present when `remaining` is set is present exactly where the payload has bytes left at that point.",
@@ -482,7 +541,15 @@ function layoutsParts(season: readonly Range[]): Layouts {
       ...(f.header.length === 0 ? ["No header."] : table(f.header)),
     ]),
   ))
-    families.push("", `### ${inRanges(here, season)}`, ...lines);
+    families.push(
+      "",
+      opened(here),
+      "",
+      `### ${inRanges(here, season)}`,
+      ...lines,
+      "",
+      "</div>",
+    );
   const held = new Set<string>();
   const hold = (fields: readonly Field[]): void => {
     for (const f of fields) {
@@ -572,6 +639,7 @@ function layoutsParts(season: readonly Range[]): Layouts {
               .sort((a, b) =>
                 compare(a.version as string, b.version as string),
               ),
+            season,
           ),
           "",
           "</div>",
@@ -592,15 +660,24 @@ function layoutsParts(season: readonly Range[]): Layouts {
     const layouts = within(s.revisions, season);
     if (layouts.length === 0) continue;
     structsShown.add(`${name}@${season[0]?.from ?? ""}`);
+    // The picker shows a struct, and each of its layouts, only at the ranges
+    // that have it.
+    const all = layouts.flatMap((x) => x.here);
     structLines.push(
+      "",
+      opened(all),
       "",
       `## \`${name}\` {#${structAnchor(name)}}`,
       ...[noted(s)].filter((n) => n !== "").flatMap((n) => ["", n]),
       "",
       `[Definition](${repo}schema/types/${s.file}).`,
+      "",
+      "</div>",
     );
     for (const { revision, here } of layouts)
       structLines.push(
+        "",
+        opened(here),
         "",
         `### ${inRanges(here, season)}`,
         "",
@@ -610,9 +687,13 @@ function layoutsParts(season: readonly Range[]): Layouts {
             (v) =>
               v.struct === name &&
               v.version !== undefined &&
-              covers(revision, v.version),
+              covers(revision, v.version) &&
+              season.some((x) => covers(x, v.version as string)),
           ),
+          season,
         ),
+        "",
+        "</div>",
       );
   }
   return {
@@ -844,15 +925,15 @@ function changesPart(prev: Range, range: Range): string[] {
   // The header, the channels and the families.
   const header: string[] = [];
   for (const [file, what] of [
-    ["schema/protocol.json", "packet header"],
-    ["schema/families.json", "families"],
+    ["schema/protocol.json", "packet header differs"],
+    ["schema/families.json", "families differ"],
   ] as const) {
     const revs = json<{ revisions: Ranged[] }>(file).revisions;
     const a = revs.find((r) => covers(r, prev.from));
     const b = revs.find((r) => covers(r, range.from));
     if (a !== b)
       header.push(
-        `- The ${what} differ: see [${file.split("/")[1]}](${repo}${file}).`,
+        `- The ${what}: see [${file.split("/")[1]}](${repo}${file}).`,
       );
   }
   const ids = (cs: readonly Channel[]): Map<string, Channel> =>
@@ -1239,18 +1320,23 @@ function indexPart(season: readonly Range[]): string[] {
   const own = messages
     .filter((m) => within(m.revisions, season).length > 0)
     .sort((a, b) => a.message.localeCompare(b.message));
+  // Each message is a line of its own, which the picker shows only at the
+  // ranges that have it.
   return [
     "# Index of messages {#appendix-index}",
     "",
-    "| Message | Sent by | System | Ranges |",
-    "| --- | --- | --- | --- |",
-    ...own.map(
-      (m) =>
-        `| [\`${m.message}\`](#${anchorOf(m.message)}) | ${by(m.revisions.find((r) => within([r], season).length > 0))} | ${m.system} | ${spanName(
-          season.filter((r) => revisionAt(m, r.from) !== undefined),
-          ranges,
-        )} |`,
-    ),
+    "Each message of this book: who sends it, its system, and the ranges that have it.",
+    ...own.flatMap((m) => {
+      const here = season.filter((r) => revisionAt(m, r.from) !== undefined);
+      return [
+        "",
+        opened(here),
+        "",
+        `[\`${m.message}\`](#${anchorOf(m.message)}): ${((who) => (who === "both" ? "sent by either side" : `sent by the ${who}`))(by(m.revisions.find((r) => within([r], season).length > 0)))}, ${m.system}, in ${spanName(here, ranges)}.`,
+        "",
+        "</div>",
+      ];
+    }),
   ];
 }
 const patchRows = (season: readonly Range[]): string[] => [

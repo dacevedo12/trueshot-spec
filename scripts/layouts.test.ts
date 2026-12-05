@@ -1,0 +1,387 @@
+// Holds every layout the books show to the definitions, at each range the
+// picker shows it at: each command line, each row of a layout's table (its
+// field, type, when it is present, its note and the names of its values), and
+// each vector, which must be of a build in the range it is shown at. The
+// parts are written first, as the books take them.
+
+import { beforeAll, describe, expect, test } from "bun:test";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { compare, covers, ranges as coveredRanges } from "./schema.ts";
+import type { Ranged } from "./schema.ts";
+import { seasonOf, seasons } from "./seasons.ts";
+import { messages } from "./tables.ts";
+
+const ROOT = join(import.meta.dir, "..");
+const ranges = coveredRanges();
+
+interface Field {
+  readonly name: string;
+  readonly type: string;
+  readonly note?: string;
+  readonly size?: unknown;
+  readonly count?: unknown;
+  readonly struct?: string;
+  readonly endian?: string;
+  readonly width?: number;
+  readonly present?: { when: string; equals?: number | number[] };
+  readonly values?: Record<string, { name: string; note?: string }>;
+  readonly bits?: readonly Field[];
+  readonly fields?: readonly Field[];
+  readonly items?: Field;
+}
+interface Revision extends Ranged {
+  readonly fields?: readonly Field[];
+  readonly command?: number;
+}
+
+const titles = new Map(
+  readdirSync(join(ROOT, "spec"))
+    .filter((f) => f.endsWith(".md") && f !== "README.md")
+    .map((f) => [
+      f.replace(/\.md$/, ""),
+      /^# (.+)$/m.exec(readFileSync(join(ROOT, "spec", f), "utf8"))?.[1] ?? "",
+    ]),
+);
+const noted = (n: string | undefined): string =>
+  (n ?? "").replace(/`?spec\/([a-z-]+)\.md`?/g, (whole, c: string) =>
+    titles.has(c) ? `[${titles.get(c)}](${c}.md)` : whole,
+  );
+const cell = (s: string): string =>
+  s.replace(/\|/g, "\\|").replace(/\n/g, " ");
+const valuesOf = (x: { values?: Field["values"] }): string =>
+  Object.entries(x.values ?? {})
+    .map(([k, v]) => `${k} ${v.name}`)
+    .join(", ");
+
+// The rows a layout's table has, with what each cell must hold.
+interface Want {
+  readonly name: string;
+  readonly type: (cell: string) => boolean;
+  readonly present: string;
+  readonly what: string;
+}
+const presence = (p: Field["present"]): string =>
+  p === undefined
+    ? ""
+    : p.equals !== undefined
+      ? `${p.when} = ${([] as number[]).concat(p.equals).join(" or ")}`
+      : `${p.when} set`;
+// What a type cell names for a size or count: a number, a field, or how the
+// run ends.
+const sizeWord = (a: unknown, end: string): string =>
+  a === undefined || a === "remaining"
+    ? end
+    : typeof a === "number"
+      ? String(a)
+      : a === "terminated"
+        ? "zero byte"
+        : typeof a === "object" && a !== null && "field" in a
+          ? String((a as { field: string }).field)
+          : String(a);
+function typeTest(f: Field): (c: string) => boolean {
+  switch (f.type) {
+    case "bits":
+      return (c) => c === `${String(f.size)}-byte bits`;
+    case "string":
+      return (c) =>
+        c.startsWith("text, ") && c.includes(sizeWord(f.size, "remaining"));
+    case "bytes":
+      return (c) =>
+        c.startsWith("bytes, ") && c.includes(sizeWord(f.size, "remaining"));
+    case "bitArray":
+      return (c) => c.startsWith("bits, ");
+    case "array": {
+      const item = f.items?.type === "struct" ? f.items.struct : f.items?.type;
+      return (c) =>
+        c.includes(" × ") &&
+        c.includes(item ?? "") &&
+        c.includes(sizeWord(f.size ?? f.count, "to the end"));
+    }
+    case "struct":
+      return (c) => c.includes(f.struct ?? "");
+    default:
+      return (c) =>
+        c ===
+        f.type +
+          (f.type !== "record" && f.endian === "big" ? ", big-endian" : "");
+  }
+}
+function rowsOf(fields: readonly Field[] = [], prefix = ""): Want[] {
+  return fields.flatMap((f) => {
+    const name = `${prefix}${f.name}`;
+    const values = valuesOf(f);
+    const valueRows = (n: string, x: Field): Want[] =>
+      Object.entries(x.values ?? {})
+        .filter(([, v]) => noted(v.note) !== "")
+        .map(([k, v]) => ({
+          name: `${n} = ${k}`,
+          type: (c: string) => c === `value ${v.name}`,
+          present: "",
+          what: noted(v.note),
+        }));
+    let at = 0;
+    const kids =
+      f.type === "record"
+        ? f.fields
+        : f.type === "array" && f.items?.type === "record"
+          ? f.items.fields
+          : [];
+    return [
+      {
+        name,
+        type: typeTest(f),
+        present: presence(f.present),
+        what: `${noted(f.note)}${values === "" ? "" : ` Values: ${values}.`}`,
+      },
+      ...valueRows(name, f),
+      ...(f.type === "array" &&
+      f.items !== undefined &&
+      noted(f.items.note) !== ""
+        ? [
+            {
+              name: `${name}[]`,
+              type: (c: string) =>
+                c.includes(f.items?.struct ?? f.items?.type ?? ""),
+              present: "",
+              what: noted(f.items.note),
+            },
+          ]
+        : []),
+      ...(f.type === "bits" || f.type === "bitArray"
+        ? (f.bits ?? [])
+        : []
+      ).flatMap((b) => {
+        const from = at;
+        const width = b.width ?? 1;
+        at += width;
+        const bitValues = valuesOf(b);
+        return [
+          {
+            name: `${name}.${b.name}`,
+            type: (c: string) =>
+              c ===
+              `bit ${from}${width === 1 ? "" : ` to ${from + width - 1}`}`,
+            present: "",
+            what: `${noted(b.note)}${bitValues === "" ? "" : ` Values: ${bitValues}.`}`,
+          },
+          ...valueRows(`${name}.${b.name}`, b),
+        ];
+      }),
+      ...rowsOf(kids, `${name}${f.type === "array" ? "[]" : ""}.`),
+    ];
+  });
+}
+
+// A part file as the picker reads it: each line with the build tags of the
+// divisions around it.
+interface Line {
+  readonly text: string;
+  readonly tags: readonly string[];
+}
+function lines(path: string): Line[] {
+  const out: Line[] = [];
+  const stack: string[] = [];
+  for (const text of readFileSync(path, "utf8").split("\n")) {
+    const open = /^<div class="build" data-ranges="([^"]*)">$/.exec(text);
+    if (open) stack.push(open[1] ?? "");
+    else if (text === "</div>") stack.pop();
+    else out.push({ text, tags: [...stack] });
+  }
+  return out;
+}
+const holds = (tag: string, r: Ranged): boolean =>
+  tag.split(";").some((span) => {
+    const [from = "", until = ""] = span.split(":");
+    return (
+      compare(r.from, from) >= 0 &&
+      (until === "" || compare(r.from, until) < 0)
+    );
+  });
+const cells = (row: string): string[] =>
+  row
+    .slice(1, -1)
+    .split(/(?<!\\)\|/)
+    .map((c) => c.trim());
+
+const vectorVersion = new Map<string, string>();
+function walkVectors(dir: string): void {
+  for (const e of readdirSync(dir, { withFileTypes: true })) {
+    const p = join(dir, e.name);
+    if (e.isDirectory()) walkVectors(p);
+    else if (e.name.endsWith(".json")) {
+      const v = JSON.parse(readFileSync(p, "utf8")) as { version?: string };
+      if (v.version !== undefined)
+        vectorVersion.set(p.slice(ROOT.length + 1), v.version);
+    }
+  }
+}
+
+const structFiles = new Map(
+  readdirSync(join(ROOT, "schema/types"))
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => {
+      const d = JSON.parse(
+        readFileSync(join(ROOT, "schema/types", f), "utf8"),
+      ) as { revisions: Revision[] };
+      return [f.replace(/\.json$/, ""), d.revisions] as const;
+    }),
+);
+
+beforeAll(() => {
+  const run = Bun.spawnSync(["bun", "scripts/parts.ts"], { cwd: ROOT });
+  if (run.exitCode !== 0) throw new Error(run.stderr.toString());
+  walkVectors(join(ROOT, "conformance/vectors"));
+}, 300_000);
+
+// Checks one layout division at each range it is shown at.
+function checkLayout(
+  owner: string,
+  revisionsOf: (r: Ranged) => Revision | undefined,
+  body: readonly Line[],
+  depth: number,
+  own: readonly Ranged[],
+  wrong: string[],
+  count: { layouts: number; rows: number; commands: number; vectors: number },
+): void {
+  const shownAt = (l: Line): Ranged[] =>
+    own.filter((r) => l.tags.slice(depth - 1).every((t) => holds(t, r)));
+  const head = body[0];
+  if (head === undefined) return;
+  for (const r of shownAt(head)) {
+    count.layouts += 1;
+    const rev = revisionsOf(r);
+    if (rev === undefined) {
+      wrong.push(`${owner}: a layout is shown at ${r.from}, which has none`);
+      continue;
+    }
+    const want = rowsOf(rev.fields);
+    const rows = body
+      .filter((l) => l.text.startsWith("| ") && shownAt(l).includes(r))
+      .map((l) => cells(l.text))
+      .filter((c) => c[0] !== "Field" && !/^-+$/.test(c[0] ?? ""));
+    const ruled = rows.some((c) => c.length === 4);
+    if (rows.length !== want.length)
+      wrong.push(
+        `${owner} at ${r.from}: ${rows.length} rows shown, ${want.length} in the definition`,
+      );
+    rows.forEach((c, i) => {
+      const w = want[i];
+      if (w === undefined) return;
+      count.rows += 1;
+      const [name = "", type = "", a = "", b = ""] = c;
+      const present = ruled ? a : "";
+      const what = ruled ? b : a;
+      if (name !== w.name)
+        wrong.push(`${owner} at ${r.from}: row ${name}, not ${w.name}`);
+      else if (!w.type(type))
+        wrong.push(`${owner} at ${r.from}: ${name} typed "${type}"`);
+      else if (present !== w.present)
+        wrong.push(
+          `${owner} at ${r.from}: ${name} present "${present}", not "${w.present}"`,
+        );
+      else if (what !== cell(w.what).trim())
+        wrong.push(
+          `${owner} at ${r.from}: ${name} reads "${what.slice(0, 60)}"`,
+        );
+    });
+    for (const l of body) {
+      if (!shownAt(l).includes(r)) continue;
+      const m =
+        /^Command (\d+) on /.exec(l.text) ??
+        /^In [^:]+: command (\d+) on /.exec(l.text);
+      if (m) {
+        count.commands += 1;
+        if (Number(m[1]) !== rev.command)
+          wrong.push(
+            `${owner} at ${r.from}: command ${m[1]}, not ${String(rev.command)}`,
+          );
+      }
+      for (const v of l.text.matchAll(
+        /\]\([^)]*?blob\/main\/(conformance\/vectors\/[^)]+)\)/g,
+      )) {
+        count.vectors += 1;
+        const version = vectorVersion.get(v[1] ?? "");
+        if (version === undefined || seasonOfBuild(version) !== r)
+          wrong.push(
+            `${owner} at ${r.from}: vector ${v[1] ?? ""} of ${version ?? "no build"}`,
+          );
+      }
+    }
+  }
+}
+const seasonOfBuild = (build: string): Ranged | undefined =>
+  ranges.find((r) => covers(r, build));
+
+describe("layouts the books show", () => {
+  test("every command line, table cell and vector matches the definitions at each range it is shown at", () => {
+    const wrong: string[] = [];
+    const count = { layouts: 0, rows: 0, commands: 0, vectors: 0 };
+    for (const season of seasons) {
+      const own = ranges.filter((r) => seasonOf(r) === season);
+      if (own.length === 0) continue;
+      const dir = join(ROOT, "dist/parts", season.folder);
+      for (const f of readdirSync(join(dir, "messages"))) {
+        const ls = lines(join(dir, "messages", f));
+        let message: (typeof messages)[number] | undefined;
+        for (let i = 0; i < ls.length; i++) {
+          const t = ls[i]?.text ?? "";
+          const m = /^### `([A-Za-z0-9]+)` \{#message-/.exec(t);
+          if (m) message = messages.find((x) => x.message === m[1]);
+          if (!t.startsWith("#### In ") || message === undefined) continue;
+          const depth = ls[i]?.tags.length ?? 0;
+          let j = i + 1;
+          while (
+            j < ls.length &&
+            (ls[j]?.tags.length ?? 0) >= depth &&
+            !/^#{3,4} /.test(ls[j]?.text ?? "")
+          )
+            j++;
+          const msg = message;
+          checkLayout(
+            msg.message,
+            (r) =>
+              msg.revisions.find((x) => covers(x, r.from)) as
+                Revision | undefined,
+            ls.slice(i, j),
+            depth,
+            own,
+            wrong,
+            count,
+          );
+        }
+      }
+      const ls = lines(join(dir, "structs.md"));
+      let struct: string | undefined;
+      for (let i = 0; i < ls.length; i++) {
+        const t = ls[i]?.text ?? "";
+        const m = /^## `([A-Za-z0-9]+)` \{#struct-/.exec(t);
+        if (m) struct = m[1];
+        if (!t.startsWith("### In ") || struct === undefined) continue;
+        const depth = ls[i]?.tags.length ?? 0;
+        let j = i + 1;
+        while (
+          j < ls.length &&
+          (ls[j]?.tags.length ?? 0) >= depth &&
+          !/^#{2,3} /.test(ls[j]?.text ?? "")
+        )
+          j++;
+        const revs = structFiles.get(struct) ?? [];
+        checkLayout(
+          struct,
+          (r) => revs.find((x) => covers(x, r.from)),
+          ls.slice(i, j),
+          depth,
+          own,
+          wrong,
+          count,
+        );
+      }
+    }
+    console.log(
+      `layouts checked: ${count.layouts} layout×range, ${count.rows} rows, ${count.commands} command lines, ${count.vectors} vectors`,
+    );
+    expect(wrong.slice(0, 20)).toEqual([]);
+    expect(count.rows).toBeGreaterThan(0);
+  }, 300_000);
+});

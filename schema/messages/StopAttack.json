@@ -1067,7 +1067,7 @@
             {
               "name": "destroyMissile",
               "width": 1,
-              "note": "Set to destroy the missile named in missile, where it exists; forced, after the attack landed, the spell's cooldown is also refunded."
+              "note": "Set to destroy the missile named in missile, where it exists."
             },
             {
               "name": "unused",
@@ -1120,7 +1120,7 @@
             {
               "name": "destroyMissile",
               "width": 1,
-              "note": "Set to destroy the missile named in missile, where it exists; forced, after the attack landed, the spell's cooldown is also refunded."
+              "note": "Set to destroy the missile named in missile, where it exists."
             },
             {
               "name": "unused",
@@ -1196,8 +1196,7 @@
           "bits": [
             {
               "name": "keepAnimating",
-              "width": 1,
-              "note": "Set where the unit finishes what it was doing to look at."
+              "width": 1
             },
             {
               "name": "finishSwing",
