@@ -10,20 +10,49 @@ z, and y is height. A field that carries a position on the ground carries x and
 z; one that carries a point in the world carries x, y and z. Where a message
 leaves height out, a receiving end takes it from the ground beneath.
 
-A position travels as a 32-bit float on each axis unless its definition says
-otherwise. Where the paths of `Movement` and `MovementAtSpeed` are compact,
-they carry their points as integers measured from the map's origin, and
-[Movement](movement.md) says how those points are worked out.
+A position travels as a 32-bit float on each axis unless its definition says otherwise.
+
+<!-- holds from 1.0.0.83 up to 4.21.0.0 -->
+
+> **In 1.0.0.83–4.20**
+>
+> Where the paths of `Movement` and `MovementAtSpeed` are compact, they carry their points as integers measured from the map's origin, and [Movement](movement.md) says how those points are worked out.
 
 ## Directions
 
 A direction is carried as a vector, not as an angle:
 
-- A unit's facing in the movement state `EnterSight` carries is a pair along
-  the ground, x and z.
-- Where `UnitStopped`, `MissileState`, a particle or a view report in `Camera`
-  carries a direction, it carries x, y and z.
-- `FaceDirection` carries x, y and z.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> - A unit's facing in the movement state `EnterSight` carries is a pair along the ground, x and z.
+> - Where `UnitStopped`, a particle or a view report in `Camera` carries a direction, it carries x, y and z.
+> - `FaceDirection` carries x, y and z.
+
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> - A unit's facing in the movement state `EnterSight` carries is a pair along the ground, x and z.
+> - Where `UnitStopped`, `MissileState`, a particle or a view report in `Camera` carries a direction, it carries x, y and z.
+> - `FaceDirection` carries x, y and z.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.120 -->
+
+> **In 0.9.25.24–1.0.0.119**
+>
+> - A unit's facing in the movement state `EnterSight` carries is a pair along the ground, x and z.
+> - Where `UnitStopped`, `MissileState` or a particle carries a direction, it carries x, y and z.
+> - `FaceDirection` carries x, y and z.
+
+<!-- holds from 1.0.0.120 up to 4.21.0.0 -->
+
+> **In 1.0.0.120–4.20**
+>
+> - A unit's facing in the movement state `EnterSight` carries is a pair along the ground, x and z.
+> - Where `UnitStopped`, `MissileState`, a particle or a view report in `Camera` carries a direction, it carries x, y and z.
+> - `FaceDirection` carries x, y and z.
 
 <!-- holds from 0.8.13.26 up to 3.11.0.306 -->
 
@@ -38,13 +67,6 @@ A direction is carried as a vector, not as an angle:
 >
 > `Camera` carries no direction: it carries the point the view looks at, where
 > the view stands plus 2000 units the way it faces.
-
-<!-- holds from 1.0.0.140 up to 3.11.0.306 -->
-
-> **In 1.0.0.140–3.10**
->
-> `FaceDirection` turns the unit at once where bit 0 of its flags is clear, and
-> toward that direction at its own pace where it is set.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -87,8 +109,108 @@ A direction is carried as a vector, not as an angle:
 > where both are 0.
 
 A champion carries no facing of its own when created.
-[The client's data](data.md#what-a-server-reads) says where it begins, and
-which way it faces where it sets one.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.140 -->
+
+> **In 0.8.13.26–1.0.0.139**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins, and which way it faces where it sets one.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins, and which way it faces where it sets one.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins, and which way it faces where it sets one.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins, and which way it faces where it sets one.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins, and which way it faces where it sets one.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins, and which way it faces where it sets one.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins, and which way it faces where it sets one.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins, and which way it faces where it sets one.
+
+<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
+
+> **In 4.18–4.20**
+>
+> [The client's data](data.md#what-a-server-reads) says where it begins.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -224,10 +346,13 @@ which way it faces where it sets one.
 
 ## Maps
 
-A client takes a map's buildings (see [Objects and identifiers](objects.md)) and
-spawn positions from its own data (see [The client's data](data.md)), and can
-load only a map it has data for. A compact path takes its origin from the same
-data (see [Movement](movement.md)).
+A client takes a map's buildings (see [Objects and identifiers](objects.md)) and spawn positions from its own data (see [The client's data](data.md)), and can load only a map it has data for.
+
+<!-- holds from 1.0.0.83 up to 4.21.0.0 -->
+
+> **In 1.0.0.83–4.20**
+>
+> A compact path takes its origin from the same data (see [Movement](movement.md)).
 
 <!-- holds from 0.9.25.24 up to 1.0.0.87 -->
 

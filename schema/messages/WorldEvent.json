@@ -31450,7 +31450,7 @@
             },
             "30": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls, with that inhibitor as source and the unit credited with it as subject. A client calls out the kill, naming the killer and the inhibitor, where it holds the inhibitor as a building and knows the killer. Where it names the client's own champion, a client on map 1 shows a notice with no text of its own."
+              "note": "Sent as an inhibitor falls. A client calls out the kill, naming the killer and the inhibitor, where it holds the inhibitor as a building and knows the killer. Where it names the client's own champion, a client on map 1 shows a notice with no text of its own."
             },
             "31": {
               "name": "inhibitorRespawningSoon"
@@ -32214,7 +32214,8 @@
               "name": "inhibitorKilled"
             },
             "30": {
-              "name": "inhibitorDied"
+              "name": "inhibitorDied",
+              "note": "Sent as an inhibitor falls."
             },
             "31": {
               "name": "inhibitorRespawningSoon"
@@ -33002,7 +33003,8 @@
               "name": "inhibitorKilled"
             },
             "31": {
-              "name": "inhibitorDied"
+              "name": "inhibitorDied",
+              "note": "Sent as an inhibitor falls."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -33790,7 +33792,8 @@
               "name": "inhibitorKilled"
             },
             "31": {
-              "name": "inhibitorDied"
+              "name": "inhibitorDied",
+              "note": "Sent as an inhibitor falls."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -34578,7 +34581,8 @@
               "name": "inhibitorKilled"
             },
             "31": {
-              "name": "inhibitorDied"
+              "name": "inhibitorDied",
+              "note": "Sent as an inhibitor falls."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -35366,7 +35370,8 @@
               "name": "inhibitorKilled"
             },
             "31": {
-              "name": "inhibitorDied"
+              "name": "inhibitorDied",
+              "note": "Sent as an inhibitor falls."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -36182,7 +36187,8 @@
               "name": "inhibitorKilled"
             },
             "31": {
-              "name": "inhibitorDied"
+              "name": "inhibitorDied",
+              "note": "Sent as an inhibitor falls."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -36998,7 +37004,8 @@
               "name": "inhibitorKilled"
             },
             "31": {
-              "name": "inhibitorDied"
+              "name": "inhibitorDied",
+              "note": "Sent as an inhibitor falls."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -38642,7 +38649,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What sort of thing happened, and so which shape follows. Each name says what the sort is sent alongside, and each note what a client shows for it; the text of a notice that carries a map is the one that map gives it.",
+          "note": "What sort of thing happened, and so which shape follows. Each name says what the sort is sent alongside; the text of a notice that carries a map is the one that map gives it.",
           "values": {
             "0": {
               "name": "removed"
@@ -38687,7 +38694,8 @@
               "name": "inhibitorKilled"
             },
             "31": {
-              "name": "inhibitorDied"
+              "name": "inhibitorDied",
+              "note": "Sent as an inhibitor falls."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -39548,7 +39556,7 @@
             },
             "31": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls, with that inhibitor as source and the unit credited with it as subject. A client calls out the kill, naming the killer, the inhibitor and the assisters, where it holds the inhibitor as a building and knows the killer."
+              "note": "Sent as an inhibitor falls. A client calls out the kill, naming the killer, the inhibitor and the assisters, where it holds the inhibitor as a building and knows the killer."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -39660,7 +39668,7 @@
             },
             "120": {
               "name": "startNoticeTwo",
-              "note": "Sent once, after welcome. A client announces the second notice for the map carried; on map 1 that minions spawn in thirty seconds."
+              "note": "Sent once, after welcome. A client announces the second notice for the map carried."
             },
             "121": {
               "name": "startNoticeThree",

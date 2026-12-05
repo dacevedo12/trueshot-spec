@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "StreamChunk",
   "system": "spectating",
-  "note": "What a server streaming a match sends to carry one fragment of a chunk or key frame of recorded messages (see spec/spectating.md). The header carries zero.",
+  "note": "What a server streaming a match sends to carry one fragment of a chunk or key frame of recorded messages. The header carries zero.",
   "revisions": [
     {
       "from": "1.0.0.150",

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "StreamRequest",
+  "version": "3.7.0.328",
+  "note": "Laid out as a 3.7.0.328 client sends it: the bytes of the 3.6.0.388 vector one-on-3-6, which reads the same.",
+  "bytes": "ea0000000001010100000001000000",
+  "fields": {
+    "command": 234,
+    "netId": 0,
+    "extendedCommand": null,
+    "wantsMetadata": 1,
+    "jumpToLatest": 1,
+    "fromChunk": 1,
+    "fromKeyFrame": 1
+  }
+}

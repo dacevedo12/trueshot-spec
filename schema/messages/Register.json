@@ -572,7 +572,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client runs, as first × 10000000 + second × 100000 + third × 100 + fourth, so 4.17.0.233 arrives as 41700233 and 4.17.0.267 as 41700267. A client always carries it."
+          "note": "The build the client runs, as first × 10000000 + second × 100000 + third × 100 + fourth. A client always carries it."
         },
         {
           "name": "proof",

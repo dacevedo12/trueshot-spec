@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "StreamRequest",
   "system": "spectating",
-  "note": "What a client watching a match streamed over its connection (see spec/spectating.md) sends, asking for the stream from a point. The header carries zero.",
+  "note": "What a client watching a match streamed over its connection sends, asking for the stream from a point. The header carries zero.",
   "revisions": [
     {
       "from": "1.0.0.141",
@@ -19,7 +19,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -48,7 +48,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -77,7 +77,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -107,7 +107,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late."
         },
         {
           "name": "fromChunk",
@@ -136,7 +136,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -165,7 +165,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -195,7 +195,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late."
         },
         {
           "name": "fromChunk",
@@ -225,7 +225,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -255,7 +255,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late."
         },
         {
           "name": "fromChunk",
@@ -271,6 +271,64 @@
     },
     {
       "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "requests",
+      "command": 234,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "wantsMetadata",
+          "type": "u8"
+        },
+        {
+          "name": "jumpToLatest",
+          "type": "u8",
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
+        },
+        {
+          "name": "fromChunk",
+          "type": "u32",
+          "note": "The first chunk wanted: one past the highest the client holds, 1 at first."
+        },
+        {
+          "name": "fromKeyFrame",
+          "type": "u32",
+          "note": "The first key frame wanted: one past the latest the client holds, 1 at first."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "requests",
+      "command": 234,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "wantsMetadata",
+          "type": "u8"
+        },
+        {
+          "name": "jumpToLatest",
+          "type": "u8",
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late."
+        },
+        {
+          "name": "fromChunk",
+          "type": "u32",
+          "note": "The first chunk wanted: one past the highest the client holds, 1 at first."
+        },
+        {
+          "name": "fromKeyFrame",
+          "type": "u32",
+          "note": "The first key frame wanted: one past the latest the client holds, 1 at first."
+        }
+      ]
+    },
+    {
+      "from": "3.11.0.306",
       "until": "3.13.0.399",
       "channel": "requests",
       "command": 234,
@@ -284,7 +342,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -314,7 +372,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late."
         },
         {
           "name": "fromChunk",
@@ -344,7 +402,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -373,7 +431,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -403,7 +461,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late."
         },
         {
           "name": "fromChunk",
@@ -432,7 +490,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -461,7 +519,7 @@
         {
           "name": "jumpToLatest",
           "type": "u8",
-          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks."
         },
         {
           "name": "fromChunk",
@@ -477,6 +535,68 @@
     },
     {
       "from": "4.17.0.233",
+      "until": "4.18.0.271",
+      "channel": "requests",
+      "command": 234,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "wantsMetadata",
+          "type": "u8",
+          "note": "One: the client wants StreamMetadata."
+        },
+        {
+          "name": "jumpToLatest",
+          "type": "u8",
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late (see spec/spectating.md)."
+        },
+        {
+          "name": "fromChunk",
+          "type": "u32",
+          "note": "The first chunk wanted: one past the highest the client holds, 1 at first."
+        },
+        {
+          "name": "fromKeyFrame",
+          "type": "u32",
+          "note": "The first key frame wanted: one past the latest the client holds, 1 at first."
+        }
+      ],
+      "note": "A client sends it each time the server answers its registration."
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "requests",
+      "command": 234,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "wantsMetadata",
+          "type": "u8",
+          "note": "One: the client wants StreamMetadata."
+        },
+        {
+          "name": "jumpToLatest",
+          "type": "u8",
+          "note": "One where the client has no key frame yet and nothing past the end of the startup chunks: a client that can be joined late."
+        },
+        {
+          "name": "fromChunk",
+          "type": "u32",
+          "note": "The first chunk wanted: one past the highest the client holds, 1 at first."
+        },
+        {
+          "name": "fromKeyFrame",
+          "type": "u32",
+          "note": "The first key frame wanted: one past the latest the client holds, 1 at first."
+        }
+      ],
+      "note": "A client sends it each time the server answers its registration."
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "requests",
       "command": 234,

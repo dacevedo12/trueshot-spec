@@ -156,11 +156,109 @@ proof under that key.
 
 ## Registering
 
-A client's first payload is `Register`, on the registration channel.
-[Objects and identifiers](objects.md#how-they-relate) says how a server answers
-it and what a client takes from the answers.
-[Leaving and coming back](match.md#leaving-and-coming-back) says when a client
-sends `ReconnectedInMatch`.
+A client's first payload is `Register`, on the registration channel. [Objects and identifiers](objects.md#how-they-relate) says how a server answers it and what a client takes from the answers.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -542,9 +640,17 @@ agree.
 > clear has none of the features. A server leaves the bits that report metrics
 > clear.
 
-## Taking a seat
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-How a client comes to hold a seat in the match.
+> **In 0.9.22.14–4.20**
+>
+> ## Taking a seat
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> How a client comes to hold a seat in the match.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.36 -->
 
@@ -702,9 +808,11 @@ How a client comes to hold a seat in the match.
 
 ## Loading
 
-`LoadingProgress` carries a client's report of how far loading has got. A
-server answers each report with `SeatLoadProgress`, carrying the report's
-figures under the seat that reported.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> `LoadingProgress` carries a client's report of how far loading has got. A server answers each report with `SeatLoadProgress`, carrying the report's figures under the seat that reported.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
@@ -905,22 +1013,6 @@ every client has sent `ClientReady`.
 > **In 0.9.25.24–1.0.0.126**
 >
 > A client writes zero where its player id goes in `LoadingProgress`.
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
-
-> **In 0.9.25.24–0.9.25.35**
->
-> The loading screen picks the card a `SeatLoadProgress` updates by the client
-> id it carries. Its player id picks the `VersionSync` seat the card takes its
-> `level` and summoner spells from; where no seat has that player id, the card
-> still shows its progress, without them.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> The loading screen picks the card a `SeatLoadProgress` updates by the client
-> id it carries, not by its player id.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -1449,7 +1541,7 @@ every client has sent `ClientReady`.
 
 > **In 3.14–4.3**
 >
-> A client writes all ones where its player id goes in `LoadingProgress`. The loading screen picks the card a `SeatLoadProgress` updates by the client id it carries, not by its player id.
+> A client writes all ones where its player id goes in `LoadingProgress`.
 
 <!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
 
@@ -1457,12 +1549,11 @@ every client has sent `ClientReady`.
 >
 > A client writes all ones where its player id goes in `LoadingProgress`.
 
-<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+<!-- holds from 3.10.0.237 up to 3.13.0.399 -->
 
-> **In 3.10–3.13**
+> **In 3.10–3.12**
 >
-> The loading screen picks the card a `SeatLoadProgress` updates by the client
-> id it carries, not by its player id.
+> The loading screen picks the card a `SeatLoadProgress` updates by the client id it carries, not by its player id.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -1830,16 +1921,175 @@ every client has sent `ClientReady`.
 A server answers `CharacterSelected` with `SpawnStart`, states everything on
 the field as play opens, and closes the run with `SpawnEnd`. A run carries:
 
-- for each seat, `CreateChampion` followed by `Loadout`;
-- for each turret, a `CreateTurret` and a `Replication` batch of its values;
-- for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a
-  map whose buildings replicate (see [Replication](replication.md));
-- a `RegionAdded` for each region, and a `MapProp` for each prop;
-- at a server's choice, an `EnterLocalSight` for any of those units.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-[Vision](vision.md) says which of these can arrive inside an `EnterSight`, and
-[The shop](shop.md) what `Loadout` does for the shop. A client takes them in any
-order within the run.
+> **In 0.8.13.26–0.9.22.13**
+>
+> - for each seat, `CreateChampion` followed by `Loadout`;
+> - for each turret, a `CreateTurret`;
+> - for each inhibitor and nexus, an `EnterSight`;
+> - a `RegionAdded` for each region;
+> - at a server's choice, an `EnterLocalSight` for any of those units.
+
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> - for each seat, `CreateChampion` followed by `Loadout`;
+> - for each turret, a `CreateTurret` and a `Replication` batch of its values;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
+> - a `RegionAdded` for each region;
+> - at a server's choice, an `EnterLocalSight` for any of those units.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.110 -->
+
+> **In 0.9.25.24–1.0.0.109**
+>
+> - for each seat, `CreateChampion` followed by `Loadout`;
+> - for each turret, a `CreateTurret` and a `Replication` batch of its values;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate (see [Replication](replication.md));
+> - a `RegionAdded` for each region;
+> - at a server's choice, an `EnterLocalSight` for any of those units.
+
+<!-- holds from 1.0.0.110 up to 3.11.0.306 -->
+
+> **In 1.0.0.110–3.10**
+>
+> - for each seat, `CreateChampion` followed by `Loadout`;
+> - for each turret, a `CreateTurret` and a `Replication` batch of its values;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate (see [Replication](replication.md));
+> - a `RegionAdded` for each region, and a `MapProp` for each prop;
+> - at a server's choice, an `EnterLocalSight` for any of those units.
+
+<!-- holds from 3.11.0.306 up to 4.4.0.1858 -->
+
+> **In 3.11–4.3**
+>
+> - for each seat, `CreateChampion` followed by `Loadout`;
+> - for each turret, a `CreateTurret` and a `Replication` batch of its values;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
+> - a `RegionAdded` for each region, and a `MapProp` for each prop;
+> - at a server's choice, an `EnterLocalSight` for any of those units.
+
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> - for each seat, `CreateChampion` followed by `Loadout`;
+> - for each turret, a `CreateTurret` and a `Replication` batch of its values;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate (see [Replication](replication.md));
+> - a `RegionAdded` for each region, and a `MapProp` for each prop;
+> - at a server's choice, an `EnterLocalSight` for any of those units.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> [The shop](shop.md) says what `Loadout` does for the shop.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> [The shop](shop.md) says what `Loadout` does for the shop.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> [The shop](shop.md) says what `Loadout` does for the shop.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> [The shop](shop.md) says what `Loadout` does for the shop.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> [The shop](shop.md) says what `Loadout` does for the shop.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> [The shop](shop.md) says what `Loadout` does for the shop.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> [The shop](shop.md) says what `Loadout` does for the shop.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> [The shop](shop.md) says what `Loadout` does for the shop.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> [The shop](shop.md) says what `Loadout` does for the shop.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> [Vision](vision.md) says which of these can arrive inside an `EnterSight`, and [The shop](shop.md) what `Loadout` does for the shop.
+
+<!-- holds from 1.0.0.141 up to 3.03.0.198 -->
+
+> **In 1.0.0.141–3.02**
+>
+> [Vision](vision.md) says which of these can arrive inside an `EnterSight`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> [Vision](vision.md) says which of these can arrive inside an `EnterSight`, and [The shop](shop.md) what `Loadout` does for the shop.
+
+<!-- holds from 3.04.0.78 up to 3.13.0.399 -->
+
+> **In 3.04–3.12**
+>
+> [Vision](vision.md) says which of these can arrive inside an `EnterSight`.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> [Vision](vision.md) says which of these can arrive inside an `EnterSight`, and [The shop](shop.md) what `Loadout` does for the shop.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> [Vision](vision.md) says which of these can arrive inside an `EnterSight`.
+
+<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+
+> **In 4.4–4.17**
+>
+> [Vision](vision.md) says which of these can arrive inside an `EnterSight`, and [The shop](shop.md) what `Loadout` does for the shop.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> [Vision](vision.md) says which of these can arrive inside an `EnterSight`.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> [Vision](vision.md) says which of these can arrive inside an `EnterSight`, and [The shop](shop.md) what `Loadout` does for the shop.
+
+A client takes them in any order within the run.
 
 A run MUST carry at least the `CreateChampion` carrying the client's own client
 id, and `SpawnEnd`. Given only those, a client still enters play, showing its
@@ -1853,17 +2103,163 @@ it draws the champion on the field.
 > When `SpawnEnd` arrives, a client destroys every turret of the map that no
 > `CreateTurret` named.
 
-A client answers `Replication` batches with `TransientAck` as
-[Replication](replication.md#which-batches-a-client-takes) says.
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> A client answers `Replication` batches with `TransientAck` as [Replication](replication.md#which-batches-a-client-takes) says.
 
 ## Starting play
 
-A client sends `ClientReady` after `SpawnEnd` and after its answers to the
-run's batches, while it is still reporting its loading. A server MUST answer
-with `StartGame`, and later sends `MatchStarted`, with other messages
-free to come between them; `MatchStarted` carries 0 (see [Time](time.md)).
-[Leaving and coming back](match.md#leaving-and-coming-back) says what a client
-whose connection drops before play begins does.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client sends `ClientReady` after `SpawnEnd`. A server MUST answer with `StartGame`. [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`. [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`. [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`. [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`. [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`. [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`. [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.124 -->
+
+> **In 1.0.0.111–1.0.0.123**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`.
+
+<!-- holds from 1.0.0.124 up to 1.0.0.126 -->
+
+> **In 1.0.0.124–1.0.0.125**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)). [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 1.0.0.127 up to 3.10.0.237 -->
+
+> **In 1.0.0.127–3.9**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)).
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)). [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0. [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)). [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)).
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)). [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+
+<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
+
+> **In 4.18–4.20**
+>
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)).
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
