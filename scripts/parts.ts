@@ -491,6 +491,8 @@ const layoutAnchors = new Map<string, string>();
 // Which structs each book's appendix lays out, keyed by struct and the book's
 // first range.
 const structsShown = new Set<string>();
+// Which structs each range's view of the appendix shows, keyed by struct and range.
+const structShownAt = new Set<string>();
 function layoutsParts(season: readonly Range[]): Layouts {
   const channels: string[] = [];
   for (const { here, lines } of rendered(
@@ -724,6 +726,8 @@ function layoutsParts(season: readonly Range[]): Layouts {
       .filter((x) => x.here.length > 0);
     if (layouts.length === 0) continue;
     structsShown.add(`${name}@${season[0]?.from ?? ""}`);
+    for (const r of layouts.flatMap((x) => x.here))
+      structShownAt.add(`${name}@${r.from}`);
     // The picker shows a struct, and each of its layouts, only at the ranges
     // that have it.
     const all = layouts.flatMap((x) => x.here);
@@ -1039,10 +1043,19 @@ function changesPart(prev: Range, range: Range): string[] {
       .filter((m) => within(m.revisions, seasonRanges(range)).length > 0)
       .map((m) => m.file),
   );
+  // A patch is shown only at its own range, so a message the range lacks is
+  // named without a link: its section is hidden there.
+  const hereFiles = new Set(
+    messages
+      .filter((m) => revisionAt(m, range.from) !== undefined)
+      .map((m) => m.file),
+  );
   const def = (file: string, name: string): string =>
-    inBook.has(file)
-      ? `[\`${name}\`](#${anchorOf(name)})`
-      : `[\`${name}\`](${repo}schema/messages/${file})`;
+    !inBook.has(file)
+      ? `[\`${name}\`](${repo}schema/messages/${file})`
+      : hereFiles.has(file)
+        ? `[\`${name}\`](#${anchorOf(name)})`
+        : `\`${name}\``;
   for (const m of messages) {
     let a = revisionAt(m, prev.from);
     const b = revisionAt(m, range.from);
@@ -1197,11 +1210,15 @@ function changesPart(prev: Range, range: Range): string[] {
     const a = structAt(s, prev.from);
     const b = structAt(s, range.from);
     if (a === b) continue;
-    const name = structsShown.has(
+    // The patch shows only at its range, so a struct the appendix hides there
+    // is named without a link.
+    const name = !structsShown.has(
       `${s.struct}@${seasonRanges(range)[0]?.from ?? ""}`,
     )
-      ? `[\`${s.struct}\`](#${structAnchor(s.struct)})`
-      : `[\`${s.struct}\`](${repo}schema/types/${s.file})`;
+      ? `[\`${s.struct}\`](${repo}schema/types/${s.file})`
+      : structShownAt.has(`${s.struct}@${range.from}`)
+        ? `[\`${s.struct}\`](#${structAnchor(s.struct)})`
+        : `\`${s.struct}\``;
     if (a === undefined)
       structLines.push(`- ${name} is in ${C} and not in ${P}.`);
     else if (b === undefined)
@@ -1341,9 +1358,12 @@ function patchesPart(season: readonly Range[]): string[] {
     const list = (ms: readonly (typeof messages)[number][]): string =>
       ms
         .map((m) =>
-          within(m.revisions, season).length > 0
-            ? `[\`${m.message}\`](#${anchorOf(m.message)})`
-            : `[\`${m.message}\`](${repo}schema/messages/${m.file})`,
+          within(m.revisions, season).length === 0
+            ? `[\`${m.message}\`](${repo}schema/messages/${m.file})`
+            : revisionAt(m, range.from) !== undefined
+              ? `[\`${m.message}\`](#${anchorOf(m.message)})`
+              : // its section is hidden at this range, where the patch shows
+                `\`${m.message}\``,
         )
         .join(", ");
     if (season.indexOf(range) > 0) lines.push("", "</div>");
@@ -1437,18 +1457,22 @@ function indexPart(season: readonly Range[]): string[] {
     }),
   ];
 }
-const patchRows = (season: readonly Range[]): string[] => [
-  "| Patch | From | Up to | Patch notes | Builds checked |",
-  "| --- | --- | --- | --- | --- |",
-  ...season.map(
-    (r) =>
-      `| [${rangeName(r)}](#${rangeAnchor(r)}) | ${r.from} | ${r.until ?? "on"} | ${patchesOf(
-        r,
-      )
+// A book's patches, one line each. Each links to that patch's section of the
+// appendix, which shows only at its own range, so each line carries its range
+// and the picker shows it only there ("Every build" shows them all).
+const patchRows = (season: readonly Range[]): string[] =>
+  season.flatMap((r) => [
+    "",
+    opened([r]),
+    "",
+    `- [${rangeName(r)}](#${rangeAnchor(r)}): ${r.until === undefined ? `builds from ${r.from} on` : `builds ${r.from} up to ${r.until}`}; patch notes ${
+      patchesOf(r)
         .map((p) => `[V${p.name}](${p.url})`)
-        .join(", ")} | ${results.filter((x) => covers(r, x.build)).length} |`,
-  ),
-];
+        .join(", ") || "none"
+    }; builds checked: ${results.filter((x) => covers(r, x.build)).length}.`,
+    "",
+    "</div>",
+  ]);
 function aboutPart(season: readonly Range[]): string[] {
   const first = season[0];
   const last = season[season.length - 1];
