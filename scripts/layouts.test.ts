@@ -530,7 +530,7 @@ describe("the patches page names passages in words", () => {
             line,
           );
         if (m === null) continue;
-        const [, chapter = "", , not = "", named = ""] = m;
+        const [, chapter = "", holds = "", not = "", named = ""] = m;
         if (
           /^[#|]/.test(named) ||
           /(^|\s)[-–—]{3,}(\s|$)/.test(named) ||
@@ -538,24 +538,101 @@ describe("the patches page names passages in words", () => {
         )
           bad.push(`raw Markdown: ${line.slice(0, 120)}`);
         const other = byName.get(not);
-        if (other === undefined) continue;
+        const here = byName.get(holds);
+        if (other === undefined || here === undefined) continue;
         const units = heldUnits(chapter, other);
+        const ours = heldUnits(chapter, here);
         const heading = /^the section “(.*)”$/.exec(named);
+        // Review 30 (R30-4): a named row stands on the side that holds it,
+        // not on the other, and is never a table's head.
+        const row =
+          /^the row for “(.*?)” in the table under “.*?”, reading (“.*”)$/.exec(
+            named,
+          );
         const text = named.replace(/^… /, "");
+        const rowText = row
+          ? flat(
+              [
+                row[1] ?? "",
+                ...[...(row[2] ?? "").matchAll(/“(.*?)”(?:, |$)/g)].map(
+                  (c) => c[1] ?? "",
+                ),
+              ].join(" | "),
+            )
+          : "";
+        if (row) {
+          if (
+            ours.some(
+              (u) =>
+                u.kind === "head" &&
+                flat(u.text).startsWith(flat(row[1] ?? "")),
+            ) &&
+            !ours.some((u) => u.kind === "row" && flat(u.text) === rowText)
+          )
+            bad.push(`a table's head named as a row: ${line.slice(0, 120)}`);
+          if (!ours.some((u) => u.kind === "row" && flat(u.text) === rowText))
+            bad.push(`named row not on its own side: ${line.slice(0, 120)}`);
+        }
         const held = heading
           ? units.some(
               (u) =>
                 u.kind === "heading" &&
                 flat(u.text) === flat(heading[1] ?? ""),
             )
-          : !named.startsWith("the row for ") &&
-            units.some(
-              (u) => u.kind === "text" && flat(u.text) === flat(text),
-            );
+          : row
+            ? units.some((u) => u.kind === "row" && flat(u.text) === rowText)
+            : !named.startsWith("the table under ") &&
+              units.some(
+                (u) => u.kind === "text" && flat(u.text) === flat(text),
+              );
         if (held) bad.push(`held on the other side: ${line.slice(0, 120)}`);
       }
     }
     console.log(`patches lines naming held or raw text: ${bad.length}`);
+    expect(bad.slice(0, 20)).toEqual([]);
+  }, 300_000);
+});
+
+// Review 30 (R30-5): a note or layout line for a message names a range that
+// holds the message: for one recorded again, the last range before that holds
+// it, not the range just before.
+describe("the patches page compares a message with a range that holds it", () => {
+  test("every note and layout line names a range holding its message", () => {
+    const bad: string[] = [];
+    const byName = new Map(coveredRanges().map((r) => [rangeName(r), r]));
+    const byMessage = new Map(messages.map((m) => [m.message, m]));
+    const holdsIt = (name: string, at: string): boolean => {
+      const m = byMessage.get(name);
+      const r = byName.get(at);
+      return (
+        m === undefined ||
+        r === undefined ||
+        m.revisions.some((x) => covers(x, r.from))
+      );
+    };
+    for (const season of seasons) {
+      const f = join(ROOT, "dist/parts", season.folder, "patches.md");
+      if (!existsSync(f)) continue;
+      let current = "";
+      for (const line of readFileSync(f, "utf8").split("\n")) {
+        const note =
+          /^- \[`(\w+)`\][^,]*, .*, where (.+?) has (?:“|none)/.exec(line);
+        if (note !== null && !holdsIt(note[1] ?? "", note[2] ?? ""))
+          bad.push(`note: ${line.slice(0, 120)}`);
+        const head = /^- \[`(\w+)`\]/.exec(line);
+        if (head !== null) current = head[1] ?? "";
+        const layout = /^ {2}- .* in (.+?) and .* in (.+?)\.$/.exec(line);
+        if (
+          layout !== null &&
+          current !== "" &&
+          !holdsIt(current, layout[1] ?? "")
+        )
+          bad.push(`layout: ${current}: ${line.slice(0, 120)}`);
+      }
+    }
+    console.log(
+      `patches lines comparing with a range that lacks the message: ${bad.length}`,
+    );
     expect(bad.slice(0, 20)).toEqual([]);
   }, 300_000);
 });
