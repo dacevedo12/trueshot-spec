@@ -235,7 +235,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id is not removed. For the client's own seat, a client takes the champion as its own and copies name nowhere."
@@ -300,7 +300,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -365,7 +365,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. What a client does with an object already holding that id is not recorded. For the client's own seat, name also becomes its own player's name."
@@ -430,7 +430,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client deletes no object holding that id first. For the client's own seat, name also becomes its own player's name."
@@ -495,7 +495,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -560,7 +560,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id stays, and which of the two later messages reach is not recorded. Whether name also becomes its own player's name for the client's own seat is not recorded. A client drops the message while its map's navigation data is unloaded, as early in a reconnection."
@@ -625,7 +625,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -690,7 +690,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id stays, and which of the two later messages reach is not recorded. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection."
@@ -755,7 +755,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -820,7 +820,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client removes no object first. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection."
@@ -885,7 +885,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -955,7 +955,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -1025,7 +1025,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id is not removed, and later messages naming the id reach the champion. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection."
@@ -1095,7 +1095,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -1165,7 +1165,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -1235,7 +1235,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -1305,7 +1305,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -1375,7 +1375,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The champion it is: the name the client loads its art and sound under, written and padded as above."
+          "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. Whether a client first removes any object holding that id is not recorded. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection."
@@ -1581,7 +1581,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id is not removed. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection."
@@ -1651,7 +1651,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -1721,7 +1721,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -1791,7 +1791,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded, as early in a reconnection. It arrives on its own and also inside EnterSight."
@@ -1861,7 +1861,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -1931,7 +1931,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -2028,7 +2028,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -2125,7 +2125,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -2222,7 +2222,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -2319,7 +2319,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -2416,7 +2416,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -2513,7 +2513,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -2610,7 +2610,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -2707,7 +2707,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -2809,7 +2809,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -2911,7 +2911,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -3013,7 +3013,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -3115,7 +3115,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -3217,7 +3217,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -3319,7 +3319,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -3421,7 +3421,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -3532,7 +3532,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",
@@ -3651,7 +3651,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 40,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under."
         },
         {
           "name": "stayDown",

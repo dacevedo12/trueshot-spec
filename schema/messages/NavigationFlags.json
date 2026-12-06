@@ -374,7 +374,7 @@
       "command": 71,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Once its navigation grid exists, a client clears every circle it holds before marking these, and answers each with a message to the server under command 32 whose body is this sync id alone. Before then it neither marks nor answers.",
+      "note": "Once its navigation grid exists, a client clears every circle it holds before marking these, and answers with a message to the server under command 32 whose body is this sync id alone. Before then it neither marks nor answers.",
       "fields": [
         {
           "name": "count",
@@ -1056,7 +1056,7 @@
       "command": 64,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Once the map's ground grid is loaded, a client clears every circle it holds before marking these, and answers each with a message to the server whose body is this sync id; before then it takes nothing and does not answer.",
+      "note": "Once the map's ground grid is loaded, a client clears every circle it holds before marking these, and answers with a message to the server whose body is this sync id; before then it takes nothing and does not answer.",
       "fields": [
         {
           "name": "count",

@@ -1,20 +1,236 @@
 # The interface
 
-What a client shows its player besides the field: the view and camera, input
-locks, the minimap and text over the screen. Tips, quests, highlights and the
-tutorial are in [Tutorial and guidance](guidance.md).
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> What a client shows its player besides the field: the view and camera, the minimap and text over the screen.
+
+<!-- holds from 0.9.22.14 up to 1.0.0.104 -->
+
+> **In 0.9.22.14–1.0.0.103**
+>
+> What a client shows its player besides the field: the view and camera, input locks, the minimap and text over the screen. Highlights and the tutorial are in [Tutorial and guidance](guidance.md).
+
+<!-- holds from 1.0.0.104 up to 4.21.0.0 -->
+
+> **In 1.0.0.104–4.20**
+>
+> What a client shows its player besides the field: the view and camera, input locks, the minimap and text over the screen. Tips, quests, highlights and the tutorial are in [Tutorial and guidance](guidance.md).
 
 ## The view
 
-A client reports its view with `Camera`;
-[Ordering](ordering.md#what-a-server-answers) says when it sends a report
-again. A client tells a server what it has selected with
-`SelectObject`, and as it locks its view to its champion or releases it with
-`CameraLock`.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-A server carries a client's view from one place to another with `MoveCamera`. A
-server can also lock or free a client's camera with `CameraLockSet`, and set a
-point for a player's view with `CameraBehaviour`.
+> **In 0.8.13.26–0.9.22.13**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A client reports its view with `Camera`.
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
+>
+> A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again.
+
+A client tells a server what it has selected with `SelectObject`, and as it locks its view to its champion or releases it with `CameraLock`.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A server can set a point for a player's view with `CameraBehaviour`.
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> A server carries a client's view from one place to another with `MoveCamera`. A server can also lock or free a client's camera with `CameraLockSet`, and set a point for a player's view with `CameraBehaviour`.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.36 -->
 
@@ -394,13 +610,6 @@ point for a player's view with `CameraBehaviour`.
 > units, at most every tenth of a second, and never while its view is locked; a
 > report sent again until answered can come sooner.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> A client's view report, `Camera`, goes out as its view moves at least 200
-> units, at most every tenth of a second, and never while its view is locked.
-
 <!-- holds from 1.0.0.132 up to 1.0.0.141 -->
 
 > **In 1.0.0.132–1.0.0.140**
@@ -548,11 +757,29 @@ point for a player's view with `CameraBehaviour`.
 > A client ignores a `CameraLockSet` that arrives while it holds its camera
 > itself, and does not apply it later.
 
-## Input
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-A server locks or unlocks kinds of input, such as movement, spells or the
-shop, with `InputLock` or `InputLockToggled`. A message that locks the shop
-alone closes the shop and turns off its key.
+> **In 0.9.22.14–4.20**
+>
+> ## Input
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> How a player's input is locked and unlocked.
+
+<!-- holds from 0.9.22.14 up to 0.9.22.16 -->
+
+> **In 0.9.22.14–0.9.22.15**
+>
+> A server locks or unlocks kinds of input, such as movement, spells or the shop, with `InputLockToggled`. A message that locks the shop alone closes the shop and turns off its key.
+
+<!-- holds from 0.9.22.16 up to 4.21.0.0 -->
+
+> **In 0.9.22.16–4.20**
+>
+> A server locks or unlocks kinds of input, such as movement, spells or the shop, with `InputLock` or `InputLockToggled`. A message that locks the shop alone closes the shop and turns off its key.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -681,8 +908,34 @@ alone closes the shop and turns off its key.
 
 ## The minimap and text on screen
 
-`MinimapIcon` changes what a client draws for a unit on its map. A server can
-float text over a unit (`FloatingText`, `UnitText`), warn a player who seems
-to be away (`AfkWarning`), and take the interface down (`HudDisabled`).
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A server can float text over a unit (`FloatingText`).
+
+<!-- holds from 0.9.22.14 up to 0.9.25.36 -->
+
+> **In 0.9.22.14–0.9.25.35**
+>
+> A server can float text over a unit (`FloatingText`) and warn a player who seems to be away (`AfkWarning`).
+
+<!-- holds from 0.9.25.36 up to 1.0.0.110 -->
+
+> **In 0.9.25.36–1.0.0.109**
+>
+> A server can float text over a unit (`FloatingText`), warn a player who seems to be away (`AfkWarning`) and take the interface down (`HudDisabled`).
+
+<!-- holds from 1.0.0.110 up to 1.0.0.124 -->
+
+> **In 1.0.0.110–1.0.0.123**
+>
+> `MinimapIcon` changes what a client draws for a unit on its map. A server can float text over a unit (`FloatingText`), warn a player who seems to be away (`AfkWarning`) and take the interface down (`HudDisabled`).
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> `MinimapIcon` changes what a client draws for a unit on its map. A server can float text over a unit (`FloatingText`, `UnitText`), warn a player who seems to be away (`AfkWarning`), and take the interface down (`HudDisabled`).
 
 <!-- messages -->

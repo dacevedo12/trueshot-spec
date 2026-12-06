@@ -48,7 +48,7 @@
           "note": "What is added to the health it holds."
         }
       ],
-      "note": "A server sends it on its own. The unit stands at the barracks' own position, on the barracks' side."
+      "note": "A server sends it on its own. The unit stands at the spawn point's own position, on the spawn point's side."
     },
     {
       "from": "0.9.22.14",
@@ -129,7 +129,7 @@
           "note": "What is added to the health it holds."
         }
       ],
-      "note": "The header names the barracks, and a client handles the message only where it holds that barracks; the new unit's id is in unit."
+      "note": "The header names the spawn point, and a client handles the message only where it holds that spawn point; the new unit's id is in unit."
     },
     {
       "from": "0.9.25.36",
@@ -170,7 +170,7 @@
           "note": "What is added to the health it holds."
         }
       ],
-      "note": "The header names the barracks."
+      "note": "The header names the spawn point."
     },
     {
       "from": "1.0.0.25",
@@ -211,7 +211,7 @@
           "note": "What is added to the health it holds."
         }
       ],
-      "note": "The header names the barracks, and a client handles the message only where it holds that barracks; the new unit's id is in unit."
+      "note": "The header names the spawn point, and a client handles the message only where it holds that spawn point; the new unit's id is in unit."
     },
     {
       "from": "1.0.0.61",
@@ -572,7 +572,7 @@
           "note": "What is added to the health it holds."
         }
       ],
-      "note": "The header names the barracks the unit comes out of, and a client ignores the message under any other header; the new unit's id is unit. A client deletes no object first. While resynchronising, it drops a message naming an id it holds, or with kind above 4."
+      "note": "The header names the spawn point the unit comes out of, and a client ignores the message under any other header; the new unit's id is unit. A client deletes no object first. While resynchronising, it drops a message naming an id it holds, or with kind above 4."
     },
     {
       "from": "1.0.0.127",
@@ -652,7 +652,7 @@
           "note": "What is added to the health it holds."
         }
       ],
-      "note": "The header names the barracks sending the unit out: only a barracks acts on the message, and unit names the new unit."
+      "note": "The header names the spawn point sending the unit out: only a spawn point acts on the message, and unit names the new unit."
     },
     {
       "from": "1.0.0.133",
@@ -733,7 +733,7 @@
           "note": "What is added to the health it holds."
         }
       ],
-      "note": "It arrives on its own and also inside EnterSight. The header names the barracks sending the unit out: only a barracks acts on the message, and unit names the new unit."
+      "note": "It arrives on its own and also inside EnterSight. The header names the spawn point sending the unit out: only a spawn point acts on the message, and unit names the new unit."
     },
     {
       "from": "1.0.0.141",
@@ -1337,7 +1337,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is. A client ignores a kind the barracks does not send out."
+          "note": "What sort of unit it is. A client ignores a kind the spawn point does not send out."
         },
         {
           "name": "damageBonus",

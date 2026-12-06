@@ -134,6 +134,58 @@
     },
     {
       "from": "1.0.0.82",
+      "until": "1.0.0.87",
+      "channel": "events",
+      "command": 104,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "towardX",
+          "type": "f32",
+          "note": "The direction faced, along one ground axis."
+        },
+        {
+          "name": "towardY",
+          "type": "f32",
+          "note": "The direction faced, in height."
+        },
+        {
+          "name": "towardZ",
+          "type": "f32",
+          "note": "The direction faced, along the other ground axis."
+        }
+      ],
+      "note": "Where towardX and towardZ are both zero, a client does not turn the unit at once, but it still keeps the zero direction as the one the unit is to face. What follows from that is not recorded."
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 104,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "towardX",
+          "type": "f32",
+          "note": "The direction faced, along one ground axis."
+        },
+        {
+          "name": "towardY",
+          "type": "f32",
+          "note": "The direction faced, in height."
+        },
+        {
+          "name": "towardZ",
+          "type": "f32",
+          "note": "The direction faced, along the other ground axis."
+        }
+      ],
+      "note": "What follows from that is not recorded."
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 104,
@@ -182,7 +234,7 @@
           "note": "The direction faced, along the other ground axis."
         }
       ],
-      "note": "Where towardX and towardZ are both zero, a client does not turn the unit at once, but it still keeps the zero direction as the one the unit is to face. What follows from that is not recorded."
+      "note": "What follows from that is not recorded."
     },
     {
       "from": "1.0.0.103",
@@ -208,7 +260,7 @@
           "note": "The direction faced, along the other ground axis."
         }
       ],
-      "note": "Where towardX and towardZ are both zero, a client does not turn the unit at once, but it still keeps the zero direction as the one the unit is to face. What follows from that is not recorded."
+      "note": "What follows from that is not recorded."
     },
     {
       "from": "1.0.0.107",
@@ -234,7 +286,7 @@
           "note": "The direction faced, along the other ground axis."
         }
       ],
-      "note": "Where towardX and towardZ are both zero, a client does not turn the unit at once, but it still keeps the zero direction as the one the unit is to face. What follows from that is not recorded."
+      "note": "What follows from that is not recorded."
     },
     {
       "from": "1.0.0.109",
@@ -260,7 +312,7 @@
           "note": "The direction faced, along the other ground axis."
         }
       ],
-      "note": "Where towardX and towardZ are both zero, a client does not turn the unit at once, but it still keeps the zero direction as the one the unit is to face. What follows from that is not recorded."
+      "note": "What follows from that is not recorded."
     },
     {
       "from": "1.0.0.110",

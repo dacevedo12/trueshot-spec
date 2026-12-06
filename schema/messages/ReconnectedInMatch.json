@@ -622,7 +622,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it once it has connected again to a match it was playing. A client dropped while playing reconnects by itself; one dropped while loading leaves instead. It carries nothing of its own."
+      "note": "A client sends it once it has connected again to a match it was playing. A client dropped while playing reconnects by itself. It carries nothing of its own."
     },
     {
       "from": "3.14.0.700",

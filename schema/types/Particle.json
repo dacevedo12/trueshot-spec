@@ -289,7 +289,7 @@
     },
     {
       "from": "1.0.0.25",
-      "until": "1.0.0.97",
+      "until": "1.0.0.58",
       "fields": [
         {
           "name": "target",
@@ -305,6 +305,77 @@
           "name": "boundTo",
           "type": "u32",
           "note": "The unit the particle hangs off, or zero. Where it names a unit the client does not hold, the particle waits until it does, unless the group's flags say otherwise."
+        },
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the particle sits, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where it sits, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where it sits, along the other ground axis, in world units."
+        },
+        {
+          "name": "towardX",
+          "type": "f32",
+          "note": "Where the particle is aimed, along one ground axis, in world units."
+        },
+        {
+          "name": "towardY",
+          "type": "f32",
+          "note": "Where it is aimed, in height, in world units."
+        },
+        {
+          "name": "towardZ",
+          "type": "f32",
+          "note": "Where it is aimed, along the other ground axis, in world units."
+        },
+        {
+          "name": "ownerX",
+          "type": "f32",
+          "note": "Where the unit that made it stood, along one ground axis, in world units."
+        },
+        {
+          "name": "ownerY",
+          "type": "f32",
+          "note": "Where that unit stood, in height, in world units."
+        },
+        {
+          "name": "ownerZ",
+          "type": "f32",
+          "note": "Where that unit stood, along the other ground axis, in world units."
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How far into its run the particle already is, in seconds."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.58",
+      "until": "1.0.0.97",
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit the particle is aimed at, or zero."
+        },
+        {
+          "name": "particle",
+          "type": "u32",
+          "note": "The name this particle answers to, so later messages can name it."
+        },
+        {
+          "name": "boundTo",
+          "type": "u32",
+          "note": "The unit the particle hangs off, or zero."
         },
         {
           "name": "atX",
@@ -375,7 +446,7 @@
         {
           "name": "boundTo",
           "type": "u32",
-          "note": "The unit the particle hangs off, or zero. Where it names a unit the client does not hold, the particle waits until it does, unless the group's flags say otherwise."
+          "note": "The unit the particle hangs off, or zero."
         },
         {
           "name": "atX",
@@ -439,7 +510,7 @@
         {
           "name": "boundTo",
           "type": "u32",
-          "note": "The unit the particle hangs off, or zero. Where it names a unit the client does not hold, the particle waits until it does, unless the group's flags say otherwise."
+          "note": "The unit the particle hangs off, or zero."
         },
         {
           "name": "atX",
@@ -517,7 +588,7 @@
         {
           "name": "boundTo",
           "type": "u32",
-          "note": "The unit the particle hangs off, or zero. Where it names a unit the client does not hold, the particle waits until it does, unless the group's flags say otherwise."
+          "note": "The unit the particle hangs off, or zero."
         },
         {
           "name": "atX",
@@ -603,7 +674,7 @@
         {
           "name": "boundTo",
           "type": "u32",
-          "note": "The unit the particle hangs off, or zero. Where it names a unit the client does not hold, the particle waits until it does, unless the group's flags say otherwise."
+          "note": "The unit the particle hangs off, or zero."
         },
         {
           "name": "settingsFrom",

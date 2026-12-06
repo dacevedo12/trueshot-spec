@@ -891,7 +891,7 @@
         {
           "name": "agreement",
           "type": "u8",
-          "note": "A server writes 1. For 0 a client shows both versions and leaves; for any other value it leaves without a notice."
+          "note": "A server writes 1. For 0 a client shows both versions and leaves; for any value from 2 up it leaves without a notice."
         },
         {
           "name": "map",
@@ -2383,7 +2383,7 @@
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
+          "note": "How the note is shown.",
           "size": 1,
           "bits": [
             {
@@ -6875,7 +6875,7 @@
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
+          "note": "How the note is shown.",
           "size": 1,
           "bits": [
             {

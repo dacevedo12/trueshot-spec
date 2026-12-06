@@ -49,8 +49,6 @@ Each range has its own header, below with the constants it is read under. A
 server MUST use the layout of the version it serves, because a client
 establishes no connection under any other layout.
 
-<!-- protocol -->
-
 A header built from the schema is necessary to reach a client, and not
 sufficient on its own.
 
@@ -60,11 +58,15 @@ without.
 A client discards any datagram shorter than the `minimumDatagram` constant of
 its range. A server MUST NOT send a shorter datagram.
 
+<!-- protocol -->
+
 ## The connect command
 
-A server's verify connect MUST state the channel count, and the throttle
-interval, acceleration and deceleration, the connect command carried: a client
-abandons a connection whose verify connect states anything else.
+<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
+
+> **In 0.8.13.26–4.20**
+>
+> A server's verify connect MUST state the channel count, and the throttle interval, acceleration and deceleration that the connect command carried: a client abandons a connection whose verify connect states anything else.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.151 -->
 

@@ -906,27 +906,27 @@
         {
           "name": "side",
           "type": "i32",
-          "note": "The side holding it, 100 or 200. It takes effect only where action is owned."
+          "note": "The side holding it, 100 or 200."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player who chose it. It takes effect only where action is chosen."
+          "note": "The client id of the player who chose it."
         },
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the point stands, in world units. It takes effect only where action is owned."
+          "note": "Where the point stands, in world units."
         },
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height, in world units. It takes effect only where action is owned."
+          "note": "Its height, in world units."
         },
         {
           "name": "z",
           "type": "f32",
-          "note": "Where the point stands, in world units. It takes effect only where action is owned."
+          "note": "Where the point stands, in world units."
         }
       ]
     },
@@ -961,27 +961,27 @@
         {
           "name": "side",
           "type": "i32",
-          "note": "The side holding it, 100 or 200. It takes effect only where action is owned."
+          "note": "The side holding it, 100 or 200."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player who chose it. It takes effect only where action is chosen."
+          "note": "The client id of the player who chose it."
         },
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the point stands, in world units. It takes effect only where action is owned."
+          "note": "Where the point stands, in world units."
         },
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height, in world units. It takes effect only where action is owned."
+          "note": "Its height, in world units."
         },
         {
           "name": "z",
           "type": "f32",
-          "note": "Where the point stands, in world units. It takes effect only where action is owned."
+          "note": "Where the point stands, in world units."
         }
       ]
     },
@@ -1016,30 +1016,29 @@
         {
           "name": "side",
           "type": "i32",
-          "note": "The side holding it, 100 or 200. It takes effect only where action is owned."
+          "note": "The side holding it, 100 or 200."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player who chose it. It takes effect only where action is chosen."
+          "note": "The client id of the player who chose it."
         },
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the point stands, in world units. It takes effect only where action is owned."
+          "note": "Where the point stands, in world units."
         },
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height, in world units. It takes effect only where action is owned."
+          "note": "Its height, in world units."
         },
         {
           "name": "z",
           "type": "f32",
-          "note": "Where the point stands, in world units. It takes effect only where action is owned."
+          "note": "Where the point stands, in world units."
         }
-      ],
-      "note": "A client acts on it only where its screen has a panel of such points."
+      ]
     },
     {
       "from": "4.18.0.271",
@@ -1072,27 +1071,27 @@
         {
           "name": "side",
           "type": "i32",
-          "note": "The side holding it, 100 or 200. It takes effect only where action is owned."
+          "note": "The side holding it, 100 or 200."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player who chose it. It takes effect only where action is chosen."
+          "note": "The client id of the player who chose it."
         },
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the point stands, in world units. It takes effect only where action is owned."
+          "note": "Where the point stands, in world units."
         },
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height, in world units. It takes effect only where action is owned."
+          "note": "Its height, in world units."
         },
         {
           "name": "z",
           "type": "f32",
-          "note": "Where the point stands, in world units. It takes effect only where action is owned."
+          "note": "Where the point stands, in world units."
         }
       ]
     },

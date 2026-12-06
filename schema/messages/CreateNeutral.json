@@ -579,7 +579,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to."
         },
         {
           "name": "damageBonus",
@@ -681,8 +681,7 @@
         },
         {
           "name": "side",
-          "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "type": "u32"
         },
         {
           "name": "damageBonus",

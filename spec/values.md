@@ -5,10 +5,25 @@ item and effect slots are numbered.
 
 ## Sides
 
-A side is 100 or 200, for the two sides that play, or 300 for what belongs to
-neither, such as a monster of no side. Where a field takes 0, it names no
-side; its note says what that means. A few fields carry a side in another
-form, and their notes say which.
+<!-- holds from 0.8.13.26 up to 1.0.0.25 -->
+
+> **In 0.8.13.26–1.0.0.24**
+>
+> A side is 100 or 200, for the two sides that play, or 300 for what belongs to neither, such as a monster of no side.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A side is 100 or 200, for the two sides that play, or 300 for what belongs to neither.
+
+<!-- holds from 1.0.0.74 up to 4.21.0.0 -->
+
+> **In 1.0.0.74–4.20**
+>
+> A side is 100 or 200, for the two sides that play, or 300 for what belongs to neither, such as a monster of no side.
+
+Where a field takes 0, it names no side; its note says what that means. A few fields carry a side in another form, and their notes say which.
 
 ## Spell slots
 
@@ -89,7 +104,59 @@ says whether it is a summoner spell.
 >
 > A cast's slot also takes 255, for a cast from no slot.
 
-A server MUST NOT name a champion book slot beyond the book's last slot.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.97 -->
+
+> **In 1.0.0.25–1.0.0.96**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -248,9 +315,7 @@ last slot.
 
 > **In 1.0.0.126**
 >
-> A champion's inventory ends at slot 37. A client ignores a
-> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
-> naming a slot above 37.
+> A champion's inventory ends at slot 37. A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded` or `ItemUsed` naming a slot above 37.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.132 -->
 
@@ -262,9 +327,7 @@ last slot.
 
 > **In 1.0.0.132**
 >
-> A champion's inventory ends at slot 37. A client ignores a
-> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
-> naming a slot above 37.
+> A champion's inventory ends at slot 37. A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded` or `ItemUsed` naming a slot above 37.
 
 <!-- holds from 1.0.0.133 up to 1.0.0.140 -->
 
@@ -276,9 +339,7 @@ last slot.
 
 > **In 1.0.0.140**
 >
-> A champion's inventory ends at slot 37. A client ignores a
-> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
-> naming a slot above 37.
+> A champion's inventory ends at slot 37. A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded` or `ItemUsed` naming a slot above 37.
 
 <!-- holds from 1.0.0.141 up to 1.0.0.150 -->
 
@@ -290,9 +351,7 @@ last slot.
 
 > **In 1.0.0.150**
 >
-> A champion's inventory ends at slot 37. A client ignores a
-> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
-> naming a slot above 37.
+> A champion's inventory ends at slot 37. A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded` or `ItemUsed` naming a slot above 37.
 
 <!-- holds from 1.0.0.151 up to 3.03.0.198 -->
 
@@ -304,9 +363,7 @@ last slot.
 
 > **In 3.03**
 >
-> A champion's inventory ends at slot 37. A client ignores a
-> `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
-> naming a slot above 37.
+> A champion's inventory ends at slot 37. A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded` or `ItemUsed` naming a slot above 37.
 
 <!-- holds from 3.04.0.78 up to 3.6.0.388 -->
 
