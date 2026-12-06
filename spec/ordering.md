@@ -154,17 +154,68 @@ Several messages carry a `syncId`: a number that lets a client tell a newer
 statement from an older one, or a server tell which statement an answer is
 for. Each family keeps its own numbers, and compares them in its own way.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+<!-- holds from 0.8.13.26 up to 0.9.25.24 -->
 
-> **In 0.8.13.26–0.9.22.13**
+> **In 0.8.13.26–0.9.25.23**
 >
 > | Family | Carried by              | Counted                                   | A client takes a statement |
 > | ------ | ----------------------- | ----------------------------------------- | -------------------------- |
 > | View   | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)    |
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.25.24–1.0.0.60**
+>
+> | Family      | Carried by              | Counted                                   | A client takes a statement                                                                              |
+> | ----------- | ----------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+> | Replication | `Replication`           | per unit and per group of values, from 0  | whose number is greater than the last taken for that unit and group, with no wrapping: 0 is never taken |
+> | View        | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)                                                                                 |
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> | Family | Carried by              | Counted                                   | A client takes a statement |
+> | ------ | ----------------------- | ----------------------------------------- | -------------------------- |
+> | View   | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)    |
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> | Family      | Carried by              | Counted                                   | A client takes a statement                                                                              |
+> | ----------- | ----------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+> | Replication | `Replication`           | per unit and per group of values, from 0  | whose number is greater than the last taken for that unit and group, with no wrapping: 0 is never taken |
+> | View        | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)                                                                                 |
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> | Family | Carried by              | Counted                                   | A client takes a statement |
+> | ------ | ----------------------- | ----------------------------------------- | -------------------------- |
+> | View   | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)    |
+
+<!-- holds from 1.0.0.86 up to 4.18.0.271 -->
+
+> **In 1.0.0.86–4.17**
+>
+> | Family      | Carried by              | Counted                                   | A client takes a statement                                                                              |
+> | ----------- | ----------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+> | Replication | `Replication`           | per unit and per group of values, from 0  | whose number is greater than the last taken for that unit and group, with no wrapping: 0 is never taken |
+> | View        | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)                                                                                 |
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> | Family | Carried by              | Counted                                   | A client takes a statement |
+> | ------ | ----------------------- | ----------------------------------------- | -------------------------- |
+> | View   | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)    |
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > | Family      | Carried by              | Counted                                   | A client takes a statement                                                                              |
 > | ----------- | ----------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------- |
@@ -344,7 +395,65 @@ applies.
 >
 > For replication, a server MUST give each batch carrying a unit a number greater than the last batch carrying that unit, and MUST NOT give one 0. A server SHOULD give every batch a number of its own, so that a `TransientAck` names one batch.
 
-## What a client answers
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> ## What a client answers
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> ## What a client answers
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> ## What a client answers
+
+<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+
+> **In 1.0.0.86–1.0.0.126**
+>
+> ## What a client answers
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> ## What a client answers
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> ## What a client answers
+
+<!-- holds from 1.0.0.150 up to 3.11.0.306 -->
+
+> **In 1.0.0.150–3.10**
+>
+> ## What a client answers
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> ## What a client answers
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> ## What a client answers
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
+>
+> ## What a client answers
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -355,19 +464,9 @@ applies.
 > | `QueryStatusAnswer` | nothing; it asks again with `QueryStatus` until told the server is ready |
 > | `ClockSync`         | `ClockReply`, on the clock channel                                       |
 
-<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.22.14–0.9.25.23**
->
-> | A server sends      | A client answers                                                         |
-> | ------------------- | ------------------------------------------------------------------------ |
-> | `QueryStatusAnswer` | nothing; it asks again with `QueryStatus` until told the server is ready |
-> | `Replication`       | `TransientAck`, only where every unit the batch names is held            |
-> | `ClockSync`         | `ClockReply`, on the clock channel                                       |
-
-<!-- holds from 0.9.25.24 up to 3.11.0.306 -->
-
-> **In 0.9.25.24–3.10**
+> **In 0.9.25.24–0.9.25.35**
 >
 > | A server sends                          | A client answers                                                         |
 > | --------------------------------------- | ------------------------------------------------------------------------ |
@@ -376,14 +475,197 @@ applies.
 > | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
 > | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
 
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
-> **In 3.11–3.12**
+> **In 0.9.25.36–1.0.0.24**
+>
+> | A server sends      | A client answers                                                         |
+> | ------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer` | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `Replication`       | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`         | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
 >
 > | A server sends                          | A client answers                                                         |
 > | --------------------------------------- | ------------------------------------------------------------------------ |
 > | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
-> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not                               |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> | A server sends      | A client answers                                                         |
+> | ------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer` | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `Replication`       | `TransientAck`, only where every unit the batch names is held            |
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> | A server sends      | A client answers                                                         |
+> | ------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer` | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `Replication`       | `TransientAck`, only where every unit the batch names is held            |
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> | A server sends | A client answers                                              |
+> | -------------- | ------------------------------------------------------------- |
+> | `Replication`  | `TransientAck`, only where every unit the batch names is held |
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> | A server sends      | A client answers                                                         |
+> | ------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer` | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `ClockSync`         | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> | A server sends      | A client answers                                                         |
+> | ------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer` | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `ClockSync`         | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
+> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
+> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> | A server sends | A client answers                   |
+> | -------------- | ---------------------------------- |
+> | `ClockSync`    | `ClockReply`, on the clock channel |
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> | A server sends                          | A client answers                                                         |
+> | --------------------------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
+> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
 > | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
 > | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
 
@@ -398,17 +680,6 @@ applies.
 > | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
 > | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
 
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> | A server sends                          | A client answers                                                         |
-> | --------------------------------------- | ------------------------------------------------------------------------ |
-> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
-> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not                               |
-> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
-> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
-
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -417,17 +688,6 @@ applies.
 > | --------------------------------------- | ------------------------------------------------------------------------ |
 > | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
 > | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not (see [Movement](movement.md)) |
-> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
-> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> | A server sends                          | A client answers                                                         |
-> | --------------------------------------- | ------------------------------------------------------------------------ |
-> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
-> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not                               |
 > | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
 > | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
 
@@ -446,12 +706,9 @@ applies.
 
 > **In 4.18–4.19**
 >
-> | A server sends                          | A client answers                                                         |
-> | --------------------------------------- | ------------------------------------------------------------------------ |
-> | `QueryStatusAnswer`                     | nothing; it asks again with `QueryStatus` until told the server is ready |
-> | `WaypointGroup`, `WaypointGroupAtSpeed` | `WaypointAck` for each group, taken or not                               |
-> | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
-> | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
+> | A server sends      | A client answers                                                         |
+> | ------------------- | ------------------------------------------------------------------------ |
+> | `QueryStatusAnswer` | nothing; it asks again with `QueryStatus` until told the server is ready |
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -464,15 +721,69 @@ applies.
 > | `Replication`                           | `TransientAck`, only where every unit the batch names is held            |
 > | `ClockSync`                             | `ClockReply`, on the clock channel                                       |
 
-<!-- holds from 0.8.13.26 up to 1.0.0.126 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–1.0.0.125**
+> **In 0.8.13.26–0.9.22.13**
 >
 > A client sends the answers above when it plays a match.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 1.0.0.126–4.20**
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client sends the answers above when it plays a match.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client sends the answers above when it plays a match.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.126 -->
+
+> **In 1.0.0.86–1.0.0.125**
+>
+> A client sends the answers above when it plays a match.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client sends the answers above when it plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client sends the answers above when it plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client sends the answers above when it plays a match, not while it plays back a stream.
+
+<!-- holds from 1.0.0.150 up to 3.11.0.306 -->
+
+> **In 1.0.0.150–3.10**
+>
+> A client sends the answers above when it plays a match, not while it plays back a stream.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client sends the answers above when it plays a match, not while it plays back a stream.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client sends the answers above when it plays a match, not while it plays back a stream.
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
 >
 > A client sends the answers above when it plays a match, not while it plays back a stream.
 
