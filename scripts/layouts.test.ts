@@ -10,7 +10,8 @@ import { join } from "node:path";
 import { compare, covers, ranges as coveredRanges } from "./schema.ts";
 import type { Ranged } from "./schema.ts";
 import { seasonOf, seasons } from "./seasons.ts";
-import { messages } from "./tables.ts";
+import { heldUnits } from "./passages.ts";
+import { messages, rangeName } from "./tables.ts";
 
 const ROOT = join(import.meta.dir, "..");
 const ranges = coveredRanges();
@@ -504,6 +505,57 @@ describe("generated parts read as text", () => {
       }
     }
     console.log(`generated parts: ${bad.length} faults`);
+    expect(bad.slice(0, 20)).toEqual([]);
+  }, 300_000);
+});
+
+// Review 29 (D11, D14): a patches line names what the other side of the edge
+// does not hold, in words: no quoted heading or table source, no dash runs.
+describe("the patches page names passages in words", () => {
+  test("no quote the other side holds, and no raw Markdown", () => {
+    const bad: string[] = [];
+    const byName = new Map(coveredRanges().map((r) => [rangeName(r), r]));
+    const flat = (t: string): string =>
+      t
+        .replace(/\]\([^)]*\)/g, "]")
+        .replace(/\\\|/g, "|")
+        .replace(/\s+/g, " ")
+        .trim();
+    for (const season of seasons) {
+      const f = join(ROOT, "dist/parts", season.folder, "patches.md");
+      if (!existsSync(f)) continue;
+      for (const line of readFileSync(f, "utf8").split("\n")) {
+        const m =
+          /^- In the \[([a-z-]+)\]\([a-z-]+\.md\) chapter, a passage holds for (.+?) and not (.+?): (.*)$/.exec(
+            line,
+          );
+        if (m === null) continue;
+        const [, chapter = "", , not = "", named = ""] = m;
+        if (
+          /^[#|]/.test(named) ||
+          /(^|\s)[-–—]{3,}(\s|$)/.test(named) ||
+          /\s\\?\|\s/.test(named)
+        )
+          bad.push(`raw Markdown: ${line.slice(0, 120)}`);
+        const other = byName.get(not);
+        if (other === undefined) continue;
+        const units = heldUnits(chapter, other);
+        const heading = /^the section “(.*)”$/.exec(named);
+        const text = named.replace(/^… /, "");
+        const held = heading
+          ? units.some(
+              (u) =>
+                u.kind === "heading" &&
+                flat(u.text) === flat(heading[1] ?? ""),
+            )
+          : !named.startsWith("the row for ") &&
+            units.some(
+              (u) => u.kind === "text" && flat(u.text) === flat(text),
+            );
+        if (held) bad.push(`held on the other side: ${line.slice(0, 120)}`);
+      }
+    }
+    console.log(`patches lines naming held or raw text: ${bad.length}`);
     expect(bad.slice(0, 20)).toEqual([]);
   }, 300_000);
 });
