@@ -23,7 +23,14 @@ import {
   writeFileSync,
 } from "node:fs";
 import { dirname, join } from "node:path";
-import { chapters, holdsFor, passagesOf } from "./passages.ts";
+import {
+  chapters,
+  heldUnits,
+  holdsFor,
+  passagesOf,
+  sectionOf,
+  unitsOf,
+} from "./passages.ts";
 import { compare, covers, ranges as coveredRanges } from "./schema.ts";
 import type {
   Amount,
@@ -1232,7 +1239,7 @@ function changesPart(prev: Range, range: Range): string[] {
   section("Structs", structLines);
 
   // The passages of the chapters that hold for one of the two and not the
-  // other, each named by how it opens.
+  // other.
   // Quoted here, a passage's links to the repository point at it whole.
   const quote = (t: string): string =>
     cell(
@@ -1243,47 +1250,47 @@ function changesPart(prev: Range, range: Range): string[] {
           (_, path: string) => `](${repo}${path})`,
         ),
     );
-  // A passage's sentences, a list item's number not taken for one.
-  const sentencesOf = (body: string): string[] =>
-    body
-      .replace(/^\s*(?:\d+\.|-)\s+/, "")
-      .replace(/\s+/g, " ")
-      .trim()
-      .split(/(?<=\.)\s/);
-  const found: { chapter: string; is: boolean; body: string[] }[] = [];
-  for (const chapter of chapters)
-    for (const p of passagesOf(chapter)) {
-      const was = holdsFor(p, prev);
-      const is = holdsFor(p, range);
-      if (was !== is) found.push({ chapter, is, body: sentencesOf(p.body) });
-    }
-  // Each passage is named by its first sentence that the chapter does not
-  // hold on the other side of the edge, and one whose every sentence holds
-  // there too is not listed.
+  // Each passage is named by its first unit (a sentence, a heading or a table
+  // row) that the chapter does not hold on the other side of the edge, in
+  // words: a heading as the section, a row by its first cell and the section
+  // its table is in. A passage whose every unit holds there too is not listed.
   const heldAt = new Map<string, Set<string>>();
   const held = (chapter: string, r: Range): Set<string> => {
     const k = `${chapter}@${r.from}`;
     let s = heldAt.get(k);
     if (s === undefined) {
-      s = new Set(
-        passagesOf(chapter)
-          .filter((p) => holdsFor(p, r))
-          .flatMap((p) => sentencesOf(p.body)),
-      );
+      s = new Set(heldUnits(chapter, r).map((u) => `${u.kind}:${u.text}`));
       heldAt.set(k, s);
     }
     return s;
   };
   const passageLines: string[] = [];
-  for (const f of found) {
-    const there = held(f.chapter, f.is ? prev : range);
-    const k = f.body.findIndex((x) => !there.has(x));
-    if (k < 0) continue;
-    const named = k > 0 ? `… ${f.body[k] ?? ""}` : (f.body[0] ?? "");
-    passageLines.push(
-      `- In the [${f.chapter}](${f.chapter}.md) chapter, a passage holds for ${f.is ? C : P} and not ${f.is ? P : C}: ${quote(named)}`,
-    );
-  }
+  for (const chapter of chapters)
+    for (const p of passagesOf(chapter)) {
+      const is = holdsFor(p, range);
+      if (holdsFor(p, prev) === is) continue;
+      const units = unitsOf(p.body);
+      const there = held(chapter, is ? prev : range);
+      const k = units.findIndex((u) => !there.has(`${u.kind}:${u.text}`));
+      const u = units[k];
+      if (u === undefined) continue;
+      const section =
+        units
+          .slice(0, k)
+          .reverse()
+          .find((x) => x.kind === "heading")?.text ?? sectionOf(p);
+      const named =
+        u.kind === "heading"
+          ? `the section “${u.text}”`
+          : u.kind === "row"
+            ? `the row for “${u.text.split(" | ")[0] ?? ""}” in the table under “${section}”, reading “${u.text.split(" | ").slice(1).join("; ")}”`
+            : k > 0
+              ? `… ${u.text}`
+              : u.text;
+      passageLines.push(
+        `- In the [${chapter}](${chapter}.md) chapter, a passage holds for ${is ? C : P} and not ${is ? P : C}: ${quote(named)}`,
+      );
+    }
   section("Chapters", passageLines);
 
   section(

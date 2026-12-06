@@ -100,5 +100,73 @@ const holdsFor = (p: Passage, r: Ranged): boolean =>
   r.until !== undefined &&
   compare(r.until, p.until) <= 0;
 
-export { chapters, holdsFor, passagesOf };
-export type { Passage };
+// What a passage, or a chapter's own text, is made of as a reader meets it: its
+// headings, the rows of its tables (separator rows aside) and the sentences of
+// its paragraphs and list items.
+interface Unit {
+  readonly kind: "heading" | "row" | "text";
+  readonly text: string;
+}
+function unitsOf(body: string): Unit[] {
+  const out: Unit[] = [];
+  let para: string[] = [];
+  const flush = (): void => {
+    const t = para.join(" ").replace(/\s+/g, " ").trim();
+    para = [];
+    for (const s of t.split(/(?<=[.!?])\s+(?=\S)/))
+      if (s !== "") out.push({ kind: "text", text: s });
+  };
+  for (const raw of body.split("\n")) {
+    const l = raw.trim();
+    const heading = /^#{1,6}\s+(.+?)(?:\s*\{#[^}]*\})?$/.exec(l);
+    const item = /^(?:[-*]|\d+\.)\s+(.*)$/.exec(l);
+    if (l === "") flush();
+    else if (heading !== null) {
+      flush();
+      out.push({ kind: "heading", text: heading[1] ?? "" });
+    } else if (l.startsWith("|")) {
+      flush();
+      if (!/^\|[\s:|-]+\|?$/.test(l))
+        out.push({
+          kind: "row",
+          text: l
+            .replace(/^\||\|$/g, "")
+            .split("|")
+            .map((c) => c.trim())
+            .join(" | "),
+        });
+    } else if (item !== null) {
+      flush();
+      para.push(item[1] ?? "");
+    } else para.push(l);
+  }
+  flush();
+  return out;
+}
+
+// The units of a chapter that hold for a range: its own text and the passages
+// that hold there.
+function heldUnits(chapter: string, r: Ranged): Unit[] {
+  const ps = passagesOf(chapter);
+  const own = ps
+    .reduce(
+      (text, p) => text.replace(p.whole, ""),
+      read(`spec/${chapter}.md`).replace(/^```[\s\S]*?^```$/gm, ""),
+    )
+    .replace(/^<!--[\s\S]*?-->$/gm, "");
+  return [
+    ...unitsOf(own),
+    ...ps.filter((p) => holdsFor(p, r)).flatMap((p) => unitsOf(p.body)),
+  ];
+}
+
+// The heading of the chapter section a passage stands in.
+function sectionOf(p: Passage): string {
+  const text = read(`spec/${p.chapter}.md`);
+  const before = text.slice(0, Math.max(0, text.indexOf(p.whole)));
+  const heads = [...before.matchAll(/^(?:> ?)?#{2,6}\s+(.+?)\s*$/gm)];
+  return heads[heads.length - 1]?.[1] ?? "";
+}
+
+export { chapters, heldUnits, holdsFor, passagesOf, sectionOf, unitsOf };
+export type { Passage, Unit };
