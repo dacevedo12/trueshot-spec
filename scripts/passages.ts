@@ -104,12 +104,14 @@ const holdsFor = (p: Passage, r: Ranged): boolean =>
 // headings, the rows of its tables (separator rows aside) and the sentences of
 // its paragraphs and list items.
 interface Unit {
-  readonly kind: "heading" | "row" | "text";
+  readonly kind: "heading" | "head" | "row" | "text";
   readonly text: string;
 }
 function unitsOf(body: string): Unit[] {
   const out: Unit[] = [];
   let para: string[] = [];
+  // A table's first line is its head, named by its section, not as a row.
+  let inTable = false;
   const flush = (): void => {
     const t = para.join(" ").replace(/\s+/g, " ").trim();
     para = [];
@@ -118,6 +120,7 @@ function unitsOf(body: string): Unit[] {
   };
   for (const raw of body.split("\n")) {
     const l = raw.trim();
+    if (!l.startsWith("|")) inTable = false;
     const heading = /^#{1,6}\s+(.+?)(?:\s*\{#[^}]*\})?$/.exec(l);
     const item = /^(?:[-*]|\d+\.)\s+(.*)$/.exec(l);
     if (l === "") flush();
@@ -126,9 +129,11 @@ function unitsOf(body: string): Unit[] {
       out.push({ kind: "heading", text: heading[1] ?? "" });
     } else if (l.startsWith("|")) {
       flush();
+      const head = !inTable;
+      inTable = true;
       if (!/^\|[\s:|-]+\|?$/.test(l))
         out.push({
-          kind: "row",
+          kind: head ? "head" : "row",
           text: l
             .replace(/^\||\|$/g, "")
             .split("|")

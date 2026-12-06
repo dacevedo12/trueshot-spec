@@ -1065,14 +1065,18 @@ function changesPart(prev: Range, range: Range): string[] {
         : `\`${name}\``;
   for (const m of messages) {
     let a = revisionAt(m, prev.from);
+    let PA = P;
     const b = revisionAt(m, range.from);
     if (a === b) continue;
     // A message the range before did not record is measured from the
     // nearest range before that does.
     if (a === undefined && b !== undefined && gapAt(m, i - 1)) {
       again.push(def(m.file, m.message));
-      for (let k = i - 2; k >= 0 && a === undefined; k -= 1)
+      for (let k = i - 2; k >= 0 && a === undefined; k -= 1) {
         a = revisionAt(m, ranges[k]?.from ?? "");
+        // The lines below name the range compared, the last that holds it.
+        if (a !== undefined) PA = rangeName(ranges[k] as Range);
+      }
       if (a === b) continue;
     }
     if (b === undefined && a !== undefined && gapAt(m, i)) {
@@ -1102,16 +1106,17 @@ function changesPart(prev: Range, range: Range): string[] {
       for (const [path, note] of notesByPath(b))
         if (was.get(path) !== note)
           noteLines.push(
-            `- ${def(m.file, m.message)}, ${path === "" ? "its layout" : `\`${path}\``}: ${note === "" ? "no note" : `“${note}”`}, where ${P} has ${(was.get(path) ?? "") === "" ? "none" : `“${was.get(path)}”`}`,
+            `- ${def(m.file, m.message)}, ${path === "" ? "its layout" : `\`${path}\``}: ${note === "" ? "no note" : `“${note}”`}, where ${PA} has ${(was.get(path) ?? "") === "" ? "none" : `“${was.get(path)}”`}`,
           );
       for (const [path, note] of was)
         if (!notesByPath(b).has(path) && note !== "")
           noteLines.push(
-            `- ${def(m.file, m.message)}, \`${path}\`: no note, where ${P} has “${note}”`,
+            `- ${def(m.file, m.message)}, \`${path}\`: no note, where ${PA} has “${note}”`,
           );
       continue;
     }
     if (
+      PA === P &&
       a.command !== b.command &&
       same(strip(a), strip({ ...b, command: a.command }))
     ) {
@@ -1126,19 +1131,21 @@ function changesPart(prev: Range, range: Range): string[] {
     const out: string[] = [];
     if (a.command !== b.command)
       out.push(
-        `Its command is ${a.command} in ${P} and ${b.command} in ${C}.`,
+        `Its command is ${a.command} in ${PA} and ${b.command} in ${C}.`,
       );
     if (a.channel !== b.channel)
-      out.push(`It travels on ${a.channel} in ${P} and ${b.channel} in ${C}.`);
+      out.push(
+        `It travels on ${a.channel} in ${PA} and ${b.channel} in ${C}.`,
+      );
     if (a.direction !== b.direction)
-      out.push(`The ${by(a)} sends it in ${P}, and the ${by(b)} in ${C}.`);
+      out.push(`The ${by(a)} sends it in ${PA}, and the ${by(b)} in ${C}.`);
     if (a.reliability !== b.reliability)
       out.push(
-        `It is sent ${a.reliability} in ${P} and ${b.reliability} in ${C}.`,
+        `It is sent ${a.reliability} in ${PA} and ${b.reliability} in ${C}.`,
       );
     if (!same(a.alsoOn ?? [], b.alsoOn ?? []))
       out.push("The other channels it may come on change.");
-    out.push(...fieldChanges(a.fields, b.fields, P, C));
+    out.push(...fieldChanges(a.fields, b.fields, PA, C));
     if (out.length === 0) out.push("Its layout changes in a detail.");
     const backing = vectorsIn(range).filter((v) => v.message === m.message);
     changed.push({
@@ -1282,11 +1289,17 @@ function changesPart(prev: Range, range: Range): string[] {
       const named =
         u.kind === "heading"
           ? `the section “${u.text}”`
-          : u.kind === "row"
-            ? `the row for “${u.text.split(" | ")[0] ?? ""}” in the table under “${section}”, reading “${u.text.split(" | ").slice(1).join("; ")}”`
-            : k > 0
-              ? `… ${u.text}`
-              : u.text;
+          : u.kind === "head"
+            ? `the table under “${section}”`
+            : u.kind === "row"
+              ? `the row for “${u.text.split(" | ")[0] ?? ""}” in the table under “${section}”, reading ${u.text
+                  .split(" | ")
+                  .slice(1)
+                  .map((c) => `“${c}”`)
+                  .join(", ")}`
+              : k > 0
+                ? `… ${u.text}`
+                : u.text;
       passageLines.push(
         `- In the [${chapter}](${chapter}.md) chapter, a passage holds for ${is ? C : P} and not ${is ? P : C}: ${quote(named)}`,
       );
