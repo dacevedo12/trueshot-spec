@@ -620,7 +620,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 32,
-          "note": "Which platform the match belongs to, written and padded as above."
+          "note": "Which platform the match belongs to, padded with zero bytes."
         },
         {
           "name": "name",
@@ -650,7 +650,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 32,
-          "note": "Which platform the match belongs to, written and padded as above."
+          "note": "Which platform the match belongs to, padded with zero bytes."
         },
         {
           "name": "name",
@@ -680,7 +680,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 32,
-          "note": "Which platform the match belongs to, written and padded as above."
+          "note": "Which platform the match belongs to, padded with zero bytes."
         },
         {
           "name": "name",

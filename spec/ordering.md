@@ -142,9 +142,159 @@ A message that arrives before the message creating what it names is lost, but fo
 > so every later record in that group is read from the wrong place. The group's
 > `WaypointAck` is still sent.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–0.9.25.23**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+
+> **In 1.0.0.86–1.0.0.126**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
 
@@ -296,7 +446,7 @@ for. Each family keeps its own numbers, and compares them in its own way.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> A group of movements carries one `syncId` for every unit in it. A server MUST give each statement about a unit a number equal to or ahead of the last it gave that unit.
+> A group of movements carries one `syncId` for every unit in it.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -308,7 +458,7 @@ for. Each family keeps its own numbers, and compares them in its own way.
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> A group of movements carries one `syncId` for every unit in it. A server MUST give each statement about a unit a number equal to or ahead of the last it gave that unit.
+> A group of movements carries one `syncId` for every unit in it.
 
 <!-- holds from 1.0.0.140 up to 4.5.0.260 -->
 

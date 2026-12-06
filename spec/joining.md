@@ -1028,23 +1028,11 @@ A client waits on no other seat.
 >
 > A card shows the ping where its seat's `level` is below 120.
 
-<!-- holds from 1.0.0.99 up to 1.0.0.103 -->
-
-> **In 1.0.0.99–1.0.0.102**
->
-> A later `SeatChampion` does not change a card already set up.
-
 <!-- holds from 1.0.0.98 up to 1.0.0.99 -->
 
 > **In 1.0.0.98**
 >
 > A card shows the ping where its seat's `level` is below 120.
-
-<!-- holds from 1.0.0.98 up to 1.0.0.99 -->
-
-> **In 1.0.0.98**
->
-> A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.97 up to 1.0.0.98 -->
 
@@ -1052,23 +1040,11 @@ A client waits on no other seat.
 >
 > A card shows the ping where its seat's `level` is below 120.
 
-<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
-
-> **In 1.0.0.97**
->
-> A later `SeatChampion` does not change a card already set up.
-
 <!-- holds from 1.0.0.109 up to 1.0.0.110 -->
 
 > **In 1.0.0.109**
 >
 > A card shows the ping where its seat's `level` is below 120.
-
-<!-- holds from 1.0.0.109 up to 1.0.0.110 -->
-
-> **In 1.0.0.109**
->
-> A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.108 up to 1.0.0.109 -->
 
@@ -1076,23 +1052,11 @@ A client waits on no other seat.
 >
 > A card shows the ping where its seat's `level` is below 120.
 
-<!-- holds from 1.0.0.108 up to 1.0.0.109 -->
-
-> **In 1.0.0.108**
->
-> A later `SeatChampion` does not change a card already set up.
-
 <!-- holds from 1.0.0.107 up to 1.0.0.108 -->
 
 > **In 1.0.0.107**
 >
 > A card shows the ping where its seat's `level` is below 120.
-
-<!-- holds from 1.0.0.107 up to 1.0.0.108 -->
-
-> **In 1.0.0.107**
->
-> A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.106 up to 1.0.0.107 -->
 
@@ -1100,23 +1064,11 @@ A client waits on no other seat.
 >
 > A card shows the ping where its seat's `level` is below 120.
 
-<!-- holds from 1.0.0.106 up to 1.0.0.107 -->
-
-> **In 1.0.0.106**
->
-> A later `SeatChampion` does not change a card already set up.
-
 <!-- holds from 1.0.0.105 up to 1.0.0.106 -->
 
 > **In 1.0.0.105**
 >
 > A card shows the ping where its seat's `level` is below 120.
-
-<!-- holds from 1.0.0.105 up to 1.0.0.106 -->
-
-> **In 1.0.0.105**
->
-> A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.104 up to 1.0.0.105 -->
 
@@ -1124,23 +1076,11 @@ A client waits on no other seat.
 >
 > A card shows the ping where its seat's `level` is below 120.
 
-<!-- holds from 1.0.0.104 up to 1.0.0.105 -->
-
-> **In 1.0.0.104**
->
-> A later `SeatChampion` does not change a card already set up.
-
 <!-- holds from 1.0.0.103 up to 1.0.0.104 -->
 
 > **In 1.0.0.103**
 >
 > A card shows the ping where its seat's `level` is below 120.
-
-<!-- holds from 1.0.0.103 up to 1.0.0.104 -->
-
-> **In 1.0.0.103**
->
-> A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -1164,66 +1104,6 @@ A client waits on no other seat.
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
 
-<!-- holds from 1.0.0.125 up to 1.0.0.126 -->
-
-> **In 1.0.0.125**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.124 up to 1.0.0.125 -->
-
-> **In 1.0.0.124**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.123 up to 1.0.0.124 -->
-
-> **In 1.0.0.123**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.122 up to 1.0.0.123 -->
-
-> **In 1.0.0.122**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.120 up to 1.0.0.122 -->
-
-> **In 1.0.0.120–1.0.0.121**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.119 up to 1.0.0.120 -->
-
-> **In 1.0.0.119**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.117 up to 1.0.0.119 -->
-
-> **In 1.0.0.117–1.0.0.118**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.116 up to 1.0.0.117 -->
-
-> **In 1.0.0.116**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.113 up to 1.0.0.116 -->
-
-> **In 1.0.0.113–1.0.0.115**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.111 up to 1.0.0.113 -->
-
-> **In 1.0.0.111–1.0.0.112**
->
-> A later `SeatChampion` does not change a card already set up.
-
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -1246,36 +1126,6 @@ A client waits on no other seat.
 > **In 1.0.0.127–1.0.0.131**
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
-
-<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
-
-> **In 1.0.0.131**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
-
-> **In 1.0.0.130**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
-
-> **In 1.0.0.129**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
-
-> **In 1.0.0.128**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
-
-> **In 1.0.0.127**
->
-> A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -1307,42 +1157,6 @@ A client waits on no other seat.
 > **In 1.0.0.133–1.0.0.139**
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
-
-<!-- holds from 1.0.0.139 up to 1.0.0.140 -->
-
-> **In 1.0.0.139**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.138 up to 1.0.0.139 -->
-
-> **In 1.0.0.138**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.136 up to 1.0.0.138 -->
-
-> **In 1.0.0.136–1.0.0.137**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.135 up to 1.0.0.136 -->
-
-> **In 1.0.0.135**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.134 up to 1.0.0.135 -->
-
-> **In 1.0.0.134**
->
-> A later `SeatChampion` does not change a card already set up.
-
-<!-- holds from 1.0.0.133 up to 1.0.0.134 -->
-
-> **In 1.0.0.133**
->
-> A later `SeatChampion` does not change a card already set up.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1406,13 +1220,13 @@ A client waits on no other seat.
 
 > **In 3.5**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 3.04.0.78 up to 3.5.0.68 -->
 
 > **In 3.04**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1455,19 +1269,19 @@ A client waits on no other seat.
 
 > **In 3.9**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 3.8.0.226 up to 3.9.0.491 -->
 
 > **In 3.8**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 3.7.0.328 up to 3.8.0.226 -->
 
 > **In 3.7**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -1496,13 +1310,13 @@ A client waits on no other seat.
 
 > **In 3.12**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 3.11.0.306 up to 3.12.0.251 -->
 
 > **In 3.11**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 3.10.0.237 up to 3.14.0.700 -->
 
@@ -1552,31 +1366,31 @@ A client waits on no other seat.
 
 > **In 4.3**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
 
 > **In 4.2**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
 
 > **In 4.1**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 3.15.0.244 up to 4.1.0.171 -->
 
 > **In 3.15**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 3.14.0.700 up to 3.15.0.244 -->
 
 > **In 3.14**
 >
-> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
+> A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
