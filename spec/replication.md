@@ -107,15 +107,69 @@ unit it names answers to.
 
 Which table a unit answers to follows from the message that put it on the field (see [Units](units.md)).
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–0.9.25.35**
 >
 > A building, which no message creates, answers to the building table.
 
-<!-- holds from 0.9.25.24 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–3.10**
+> **In 1.0.0.25–1.0.0.60**
+>
+> A building, which no message creates, answers to the building table.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
+>
+> A building, which no message creates, answers to the building table.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A building, which no message creates, answers to the building table.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A building, which no message creates, answers to the building table.
+
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> A building, which no message creates, answers to the building table.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> The building table is the same on every map.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> The building table is the same on every map.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
+
+> **In 1.0.0.96–1.0.0.126**
+>
+> The building table is the same on every map.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> The building table is the same on every map.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
 >
 > The building table is the same on every map.
 

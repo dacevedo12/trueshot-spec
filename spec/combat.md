@@ -72,7 +72,7 @@ A server says a unit is swinging at another with `Attack`, or with `AttackFrom`,
 
 > **In 1.0.0.74**
 >
-> A client shows the attacker to the place `AttackFrom` gives only where it stands more than 400 units from it.
+> A client draws the attacker at the place `AttackFrom` gives only where it stands more than 400 units from it.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
