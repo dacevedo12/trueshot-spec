@@ -296,7 +296,7 @@ for. Each family keeps its own numbers, and compares them in its own way.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> A client takes a statement whose number is equal to the unit's or ahead of it; a number 2<sup>30</sup> or more behind counts as ahead, so the count can wrap. A group of movements carries one `syncId` for every unit in it. A server MUST give each statement about a unit a number equal to or ahead of the last it gave that unit.
+> A group of movements carries one `syncId` for every unit in it. A server MUST give each statement about a unit a number equal to or ahead of the last it gave that unit.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -308,7 +308,7 @@ for. Each family keeps its own numbers, and compares them in its own way.
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> A client takes a statement whose number is equal to the unit's or ahead of it; a number 2<sup>30</sup> or more behind counts as ahead, so the count can wrap. A group of movements carries one `syncId` for every unit in it. A server MUST give each statement about a unit a number equal to or ahead of the last it gave that unit.
+> A group of movements carries one `syncId` for every unit in it. A server MUST give each statement about a unit a number equal to or ahead of the last it gave that unit.
 
 <!-- holds from 1.0.0.140 up to 4.5.0.260 -->
 
