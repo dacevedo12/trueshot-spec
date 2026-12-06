@@ -2020,7 +2020,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero. For a killer it does not hold, it goes on and names no killer. Each entry's size after source follows from event alone."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. For a killer it does not hold, it goes on and names no killer. Each entry's size after source follows from event alone."
     },
     {
       "from": "0.9.25.36",
@@ -3533,7 +3533,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
     },
     {
       "from": "1.0.0.61",
@@ -5094,7 +5094,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
     },
     {
       "from": "1.0.0.75",
@@ -6676,7 +6676,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
     },
     {
       "from": "1.0.0.87",
@@ -7736,7 +7736,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
     },
     {
       "from": "1.0.0.97",
@@ -11474,7 +11474,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero; a killer it does not hold still lets the entries apply. Each entry's size after source follows from event alone."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero; a killer it does not hold still lets the entries apply. Each entry's size after source follows from event alone."
     },
     {
       "from": "1.0.0.111",
@@ -13104,7 +13104,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero; a killer it does not hold still lets the entries apply. Each entry's size after source follows from event alone."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero; a killer it does not hold still lets the entries apply. Each entry's size after source follows from event alone."
     },
     {
       "from": "1.0.0.127",
@@ -15354,7 +15354,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the message where killer is zero, and takes it for a killer it does not hold. A client fails where the entries entryCount counts run past blobLength. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
+      "note": "A client lays out what led to the death. A client ignores the message where killer is zero, and takes it where it does not hold the killer. A client fails where the entries entryCount counts run past blobLength. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
     },
     {
       "from": "1.0.0.133",
@@ -18344,7 +18344,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero. Where it does not hold killer, it still takes span and the entries, and records neither the killer's side nor sourceType. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Where it does not hold killer, it still takes span and the entries, and records neither the killer's side nor sourceType. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
     },
     {
       "from": "1.0.0.141",
@@ -22991,7 +22991,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the message where killer is zero; for a killer it does not hold, it lays the entries out but takes no sourceType. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
+      "note": "A client lays out what led to the death. A client ignores the message where killer is zero; for a killer it does not hold, it lays the entries out but takes no sourceType. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
     },
     {
       "from": "1.0.0.151",
@@ -25751,7 +25751,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the message where killer is zero; for a killer it does not hold, it lays the entries out but takes no sourceType. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
+      "note": "A client lays out what led to the death. A client ignores the message where killer is zero; for a killer it does not hold, it lays the entries out but takes no sourceType. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
     },
     {
       "from": "3.04.0.78",
@@ -27182,7 +27182,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the message where killer is zero; for a killer it does not hold, it lays the entries out but takes no sourceType. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
+      "note": "A client lays out what led to the death. A client ignores the message where killer is zero; for a killer it does not hold, it lays the entries out but takes no sourceType. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
     },
     {
       "from": "3.7.0.328",
@@ -30118,7 +30118,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero. Where it does not hold killer, it still lays out every entry, crediting no killer. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Where it does not hold killer, it still lays out every entry, crediting no killer. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
     },
     {
       "from": "3.11.0.306",
@@ -32351,7 +32351,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero. Where it does not hold killer, it still takes span, sourceType and every entry, crediting no killer. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Where it does not hold killer, it still takes span, sourceType and every entry, crediting no killer. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
     },
     {
       "from": "3.14.0.700",
@@ -35519,7 +35519,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message where killer is zero. Where it does not hold killer, it still lays out the entries. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Where it does not hold killer, it still lays out the entries. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
     },
     {
       "from": "4.5.0.260",
@@ -41176,7 +41176,7 @@
           }
         }
       ],
-      "note": "A client lays it out. A client ignores the whole message unless it holds killer. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
+      "note": "A client lays out what led to the death. A client ignores the whole message unless it holds killer. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out."
     },
     {
       "from": "4.18.0.271",
@@ -42892,7 +42892,7 @@
           }
         }
       ],
-      "note": "A client lays it out."
+      "note": "A client lays out what led to the death."
     }
   ]
 }

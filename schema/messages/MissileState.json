@@ -1079,7 +1079,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads neither a speed nor a part of the missile's life spent. Whether a client takes the ground's height for endY is not recorded. A client places the casting's second unit, where it holds that unit, where the thrower stood rather than with the casting unit. A missile that flies straight takes its velocity from its spell's own speed, so velocity matters only for other missiles. A client ignores the header; the casting inside names the unit casting."
+      "note": "A client reads neither a speed nor a part of the missile's life spent. Whether a client takes the ground's height for endY is not recorded. A missile that flies straight takes its velocity from its spell's own speed, so velocity matters only for other missiles. A client ignores the header; the casting inside names the unit casting."
     },
     {
       "from": "1.0.0.75",
@@ -1563,7 +1563,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads no single speed and no part of the missile's life spent. Whether a client moves a trail on by an age is not recorded. A client places the casting's second unit, where it holds that unit, where the thrower stood rather than with the casting unit. A client ignores the header; the casting inside names the unit casting."
+      "note": "A client reads no single speed and no part of the missile's life spent. Whether a client moves a trail on by an age is not recorded. A client ignores the header; the casting inside names the unit casting."
     },
     {
       "from": "1.0.0.87",

@@ -82,25 +82,6 @@
     },
     {
       "from": "1.0.0.82",
-      "until": "1.0.0.86",
-      "channel": "events",
-      "command": 62,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": []
-    },
-    {
-      "from": "1.0.0.86",
-      "until": "1.0.0.87",
-      "channel": "events",
-      "command": 62,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [],
-      "note": "Sent for the receiving client's own champion, it changes nothing the client shows."
-    },
-    {
-      "from": "1.0.0.87",
       "until": "1.0.0.96",
       "channel": "events",
       "command": 62,

@@ -269,9 +269,19 @@ shop by the champion's level.
 
 ## Buying and selling
 
-A client asks to buy with `BuyItem`, to sell or throw away an item with
-`RemoveItem`, and to swap two slots of its inventory with `SwapItems`. Closing
-the shop sends nothing.
+<!-- holds from 0.8.13.26 up to 1.0.0.70 -->
+
+> **In 0.8.13.26–1.0.0.69**
+>
+> A client asks to buy with `BuyItem`, and to sell or throw away an item with `RemoveItem`.
+
+<!-- holds from 1.0.0.70 up to 4.21.0.0 -->
+
+> **In 1.0.0.70–4.20**
+>
+> A client asks to buy with `BuyItem`, to sell or throw away an item with `RemoveItem`, and to swap two slots of its inventory with `SwapItems`.
+
+Closing the shop sends nothing.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -620,9 +630,7 @@ sells.
 
 > **In 1.0.0.74**
 >
-> A client asks for an item not built from others only where its price is
-> within the champion's gold and a slot is free or holds the same item below its
-> stack limit, an item that can be used in the shop as any other.
+> A client asks for an item not built from others only where its price is within the champion's gold and a slot is free or holds the same item below its stack limit.
 >
 > A client asks only with the champion dead or near a shop of its side.
 
@@ -630,9 +638,7 @@ sells.
 
 > **In 1.0.0.86**
 >
-> A client asks for an item not built from others only where its price is
-> within the champion's gold and a slot is free or holds the same item below its
-> stack limit, an item that can be used in the shop as any other.
+> A client asks for an item not built from others only where its price is within the champion's gold and a slot is free or holds the same item below its stack limit.
 >
 > A client asks only with the champion dead or near a shop of its side.
 
@@ -882,11 +888,31 @@ sells.
 > answered or not. In the tutorial, it does not ask while its shop is locked
 > ([The interface](interface.md)).
 
-A client never places an item itself: an item enters its inventory only as a
-server answers with `ItemAdded`, leaves it with `RemoveItemAnswer`, and moves
-with `SwapItemsAnswer`. A server can also set a slot (`InventorySlot`), set the
-whole inventory (`InventorySnapshot`), change an item's charges
-(`ItemCharges`), or report an item used (`ItemUsed`).
+A client never places an item itself: an item enters its inventory only as a server answers with `ItemAdded`, leaves it with `RemoveItemAnswer`, and moves with `SwapItemsAnswer`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.97 -->
+
+> **In 1.0.0.74–1.0.0.96**
+>
+> A server can also report an item used (`ItemUsed`).
+
+<!-- holds from 1.0.0.97 up to 3.6.0.388 -->
+
+> **In 1.0.0.97–3.5**
+>
+> A server can also set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
+
+<!-- holds from 3.6.0.388 up to 3.9.0.491 -->
+
+> **In 3.6–3.8**
+>
+> A server can also set a slot (`InventorySlot`), change an item's charges (`ItemCharges`) or report an item used (`ItemUsed`).
+
+<!-- holds from 3.9.0.491 up to 4.21.0.0 -->
+
+> **In 3.9–4.20**
+>
+> A server can also set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -1565,15 +1591,40 @@ whole inventory (`InventorySnapshot`), change an item's charges
 > A purchase a server never answers still lists the item among recent
 > purchases.
 
-## Undo
+<!-- holds from 3.9.0.491 up to 4.21.0.0 -->
 
-Where `VersionSync`'s features set shopUndo, the shop has an undo button, which
-is enabled while `ShopUndoCount` gives the champion undos to spend. Pressing it
-sends `ShopUndo`, whatever the count.
+> **In 3.9–4.20**
+>
+> ## Undo
 
-## Closing
+<!-- holds from 3.9.0.491 up to 4.21.0.0 -->
 
-`CloseShop` closes the shop where it is open. Input locks close it too (see
-[The interface](interface.md#input)).
+> **In 3.9–4.20**
+>
+> Where `VersionSync`'s features set shopUndo, the shop has an undo button, which is enabled while `ShopUndoCount` gives the champion undos to spend. Pressing it sends `ShopUndo`, whatever the count.
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> ## Closing
+
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+
+> **In 0.9.22.14–4.20**
+>
+> How the shop is closed.
+
+<!-- holds from 0.9.22.14 up to 4.4.0.1858 -->
+
+> **In 0.9.22.14–4.3**
+>
+> `CloseShop` closes the shop where it is open. Input locks close it too (see [The interface](interface.md#input)).
+
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> `CloseShop` closes the shop where it is open. A message that locks the shop alone closes it too (see [The interface](interface.md#input)).
 
 <!-- messages -->

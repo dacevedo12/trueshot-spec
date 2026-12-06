@@ -6,6 +6,26 @@
   "revisions": [
     {
       "from": "0.8.13.26",
+      "until": "0.9.22.14",
+      "channel": "requests",
+      "command": 16,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "What a client sends once it has loaded and is ready to play. The message is the header alone. A client sends it at once on SpawnEnd."
+    },
+    {
+      "from": "0.9.22.14",
+      "until": "0.9.25.24",
+      "channel": "requests",
+      "command": 16,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "What a client sends once it has loaded and is ready to play. The message is the header alone."
+    },
+    {
+      "from": "0.9.25.24",
       "until": "1.0.0.97",
       "channel": "requests",
       "command": 16,
@@ -267,8 +287,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -282,8 +301,7 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
@@ -293,7 +311,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes, each one outside its valid range negated (0 as -128), and tips cleared where any is. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
+      "note": "What a client sends once it has loaded and is ready to play. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
     },
     {
       "from": "1.0.0.151",
@@ -339,8 +357,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -354,8 +371,7 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
@@ -410,8 +426,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -425,8 +440,7 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
@@ -842,8 +856,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -857,8 +870,7 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
@@ -914,8 +926,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -929,8 +940,7 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",
@@ -986,8 +996,7 @@
             },
             {
               "name": "reporting",
-              "width": 1,
-              "note": "Set while the client reports on itself."
+              "width": 1
             },
             {
               "name": "loadingTips",
@@ -1001,8 +1010,7 @@
             },
             {
               "name": "debug",
-              "width": 1,
-              "note": "Set while the client runs in a debugging state."
+              "width": 1
             },
             {
               "name": "unused",

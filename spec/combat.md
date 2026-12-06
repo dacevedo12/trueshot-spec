@@ -4,10 +4,13 @@ Attacks, damage, death and coming back. Spells are in [Spells](spells.md).
 
 ## Attacking
 
-A server says a unit is swinging at another with `Attack`, or with
-`AttackFrom`, which also says where the swinging unit stands. `StopAttack`
-breaks an attack off. `AttackSpeedBounds` puts a ceiling or a floor on how fast a
-unit attacks.
+A server says a unit is swinging at another with `Attack`, or with `AttackFrom`, which also says where the swinging unit stands. `StopAttack` breaks an attack off.
+
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> `AttackSpeedBounds` puts a ceiling or a floor on how fast a unit attacks.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -26,13 +29,6 @@ unit attacks.
 <!-- holds from 1.0.0.74 up to 1.0.0.127 -->
 
 > **In 1.0.0.74–1.0.0.126**
->
-> After `StopAttack`, a client clears the unit's attack whatever the message's
-> flags ask besides.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
-
-> **In 1.0.0.132–1.0.0.140**
 >
 > After `StopAttack`, a client clears the unit's attack whatever the message's
 > flags ask besides.
@@ -76,8 +72,7 @@ unit attacks.
 
 > **In 1.0.0.74**
 >
-> A client moves the attacker to the place `AttackFrom` gives only where it
-> stands more than 400 units from it.
+> A client shows the attacker to the place `AttackFrom` gives only where it stands more than 400 units from it.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -114,9 +109,37 @@ unit attacks.
 > A client moves the attacker to the place `AttackFrom` gives only where it
 > stands more than 400 units from it.
 
-A client asks its champion to attack with a `MoveOrder` naming the unit (see
-[Movement](movement.md)). A server then plays the attack with `Attack`, and
-reports what each blow does with `Damage`.
+<!-- holds from 0.8.13.26 up to 1.0.0.133 -->
+
+> **In 0.8.13.26–1.0.0.132**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit (see [Movement](movement.md)).
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit (see [Movement](movement.md)).
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit.
+
+<!-- holds from 1.0.0.150 up to 4.21.0.0 -->
+
+> **In 1.0.0.150–4.20**
+>
+> A client asks its champion to attack with a `MoveOrder` naming the unit (see [Movement](movement.md)).
+
+A server then plays the attack with `Attack`, and reports what each blow does with `Damage`.
 
 <!-- holds from 0.8.13.26 up to 4.18.0.271 -->
 
@@ -398,11 +421,23 @@ target and the unit's own settings allow.
 > such
 > champion.
 
-`HoverTarget` and `HoverIndicator` set and show the unit a unit's hover
-indicator points at, and `AttackIndicators` shows or hides a unit's attack
-indicators.
+<!-- holds from 1.0.0.154 up to 3.6.0.388 -->
 
-A champion's clicks can be made to attack the ground with `GroundAttackMode`.
+> **In 1.0.0.154–3.5**
+>
+> `HoverTarget` and `HoverIndicator` set and show the unit a unit's hover indicator points at.
+
+<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+
+> **In 3.6–4.20**
+>
+> `HoverTarget` and `HoverIndicator` set and show the unit a unit's hover indicator points at, and `AttackIndicators` shows or hides a unit's attack indicators.
+
+<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+
+> **In 3.6–4.20**
+>
+> A champion's clicks can be made to attack the ground with `GroundAttackMode`.
 
 ## Damage
 
@@ -542,23 +577,23 @@ A server reports damage with `Damage`.
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> `Damage` shows a figure for the results that carry one, normal and critical; zero is the result that shows the unit as invulnerable, not a plain hit. The health bar moves as [replication](replication.md) states the health.
-
-<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
-
-> **In 1.0.0.150–3.6**
->
-> The health bar moves as [replication](replication.md) states the health.
+> `Damage` shows a figure for the results that carry one, normal and critical; zero is the result that shows the unit as invulnerable, not a plain hit.
 
 <!-- holds from 3.7.0.328 up to 3.10.0.237 -->
 
 > **In 3.7–3.9**
 >
-> `Damage` shows a figure for the results that carry one, normal and critical; zero is the result that shows the unit as invulnerable, not a plain hit. The health bar moves as [replication](replication.md) states the health. Of the other results of `Damage`, 1 shows nothing, 2 a dodge and 5 a miss; 3 is critical, and 4 and any above 5 are normal.
+> `Damage` shows a figure for the results that carry one, normal and critical; zero is the result that shows the unit as invulnerable, not a plain hit. Of the other results of `Damage`, 1 shows nothing, 2 a dodge and 5 a miss; 3 is critical, and 4 and any above 5 are normal.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.10–4.20**
+> **In 3.10**
+>
+> The health bar moves as [replication](replication.md) states the health.
+
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
 >
 > The health bar moves as [replication](replication.md) states the health.
 
@@ -614,51 +649,71 @@ A server reports damage with `Damage`.
 
 ## Death
 
-A unit's death is `UnitDied`, a champion's `ChampionDied`, a building's
-`BuildingDied`, and an inhibitor's `InhibitorDied`. `ForceDeath` puts a unit
-into its death.
+<!-- holds from 0.8.13.26 up to 1.0.0.103 -->
+
+> **In 0.8.13.26–1.0.0.102**
+>
+> A unit's death is `UnitDied`, and a building's `BuildingDied`.
+
+<!-- holds from 1.0.0.103 up to 1.0.0.107 -->
+
+> **In 1.0.0.103–1.0.0.106**
+>
+> A unit's death is `UnitDied`, and a building's `BuildingDied`. `ForceDeath` puts a unit into its death.
+
+<!-- holds from 1.0.0.107 up to 3.01.0.1 -->
+
+> **In 1.0.0.107–1.0.0.154**
+>
+> A unit's death is `UnitDied`, a champion's `ChampionDied`, and a building's `BuildingDied`. `ForceDeath` puts a unit into its death.
+
+<!-- holds from 3.01.0.1 up to 3.04.0.78 -->
+
+> **In 3.01–3.03**
+>
+> A unit's death is `UnitDied`, a champion's `ChampionDied`, a building's `BuildingDied`, and an inhibitor's `InhibitorDied`. `ForceDeath` puts a unit into its death.
+
+<!-- holds from 3.04.0.78 up to 4.21.0.0 -->
+
+> **In 3.04–4.20**
+>
+> A unit's death is `UnitDied`, a champion's `ChampionDied`, and a building's `BuildingDied`. `ForceDeath` puts a unit into its death.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
-> puts a unit down only where a killer is named.
+> A client ignores `UnitDied` naming a unit already dead, and puts a unit down only where a killer is named.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
-> puts a unit down only where a killer is named.
+> A client ignores `UnitDied` naming a unit already dead, and puts a unit down only where a killer is named.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
 >
-> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
-> puts a unit down only where a killer is named.
+> A client ignores `UnitDied` naming a unit already dead, and puts a unit down only where a killer is named.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
-> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
-> puts a unit down only where a killer is named.
+> A client ignores `UnitDied` naming a unit already dead, and puts a unit down only where a killer is named.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
 >
-> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
-> puts a unit down only where a killer is named.
+> A client ignores `UnitDied` naming a unit already dead, and puts a unit down only where a killer is named.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
-> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
-> puts a unit down only where a killer is named.
+> A client ignores `UnitDied` naming a unit already dead, and puts a unit down only where a killer is named.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -1201,68 +1256,37 @@ into its death.
 
 > **In 1.0.0.126**
 >
-> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
-> rather than dead, without its death animation or death screen.
+> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead.
 
 <!-- holds from 1.0.0.131 up to 1.0.0.132 -->
 
 > **In 1.0.0.131**
 >
-> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
-
-<!-- holds from 1.0.0.131 up to 1.0.0.132 -->
-
-> **In 1.0.0.131**
->
-> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+> A death that credits no killer still stops the unit's cast and attack.
 
 <!-- holds from 1.0.0.130 up to 1.0.0.131 -->
 
 > **In 1.0.0.130**
 >
-> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
-
-<!-- holds from 1.0.0.130 up to 1.0.0.131 -->
-
-> **In 1.0.0.130**
->
-> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+> A death that credits no killer still stops the unit's cast and attack.
 
 <!-- holds from 1.0.0.129 up to 1.0.0.130 -->
 
 > **In 1.0.0.129**
 >
-> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
-
-<!-- holds from 1.0.0.129 up to 1.0.0.130 -->
-
-> **In 1.0.0.129**
->
-> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+> A death that credits no killer still stops the unit's cast and attack.
 
 <!-- holds from 1.0.0.128 up to 1.0.0.129 -->
 
 > **In 1.0.0.128**
 >
-> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
-
-<!-- holds from 1.0.0.128 up to 1.0.0.129 -->
-
-> **In 1.0.0.128**
->
-> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+> A death that credits no killer still stops the unit's cast and attack.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.128 -->
 
 > **In 1.0.0.127**
 >
-> A killer a client does not hold still puts the unit down. A death that credits no killer still stops the unit's cast and attack.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.128 -->
-
-> **In 1.0.0.127**
->
-> Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead, without its death animation or death screen.
+> A death that credits no killer still stops the unit's cast and attack.
 
 <!-- holds from 3.04.0.78 up to 3.6.0.388 -->
 
@@ -1394,18 +1418,35 @@ into its death.
 > Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
 > rather than dead, without its death animation or death screen.
 
-How long a champion stays down is `DeathTimer`. A server asks a client to draw
-the world without colour while its champion is down with `GreyscaleWhenDead`.
-What led to a death is `DeathHistory`. An inhibitor's state, and how long it
-lasts, is `InhibitorState`. A server also reports a death for what a client
-draws on its map with `UnitDiedOnMap`.
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-<!-- holds from 1.0.0.25 up to 1.0.0.58 -->
-
-> **In 1.0.0.25–1.0.0.57**
+> **In 0.8.13.26–0.9.22.13**
 >
-> What led to a death is `DeathHistory`, which a client lays out for its
-> player.
+> An inhibitor's state, and how long it lasts, is `InhibitorState`.
+
+<!-- holds from 0.9.22.14 up to 0.9.25.36 -->
+
+> **In 0.9.22.14–0.9.25.35**
+>
+> What led to a death is `DeathHistory`. An inhibitor's state, and how long it lasts, is `InhibitorState`.
+
+<!-- holds from 0.9.25.36 up to 3.12.0.251 -->
+
+> **In 0.9.25.36–3.11**
+>
+> A server asks a client to draw the world without colour while its champion is down with `GreyscaleWhenDead`. What led to a death is `DeathHistory`. An inhibitor's state, and how long it lasts, is `InhibitorState`.
+
+<!-- holds from 3.12.0.251 up to 4.20.0.315 -->
+
+> **In 3.12–4.19**
+>
+> How long a champion stays down is `DeathTimer`. A server asks a client to draw the world without colour while its champion is down with `GreyscaleWhenDead`. What led to a death is `DeathHistory`. An inhibitor's state, and how long it lasts, is `InhibitorState`.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> How long a champion stays down is `DeathTimer`. A server asks a client to draw the world without colour while its champion is down with `GreyscaleWhenDead`. What led to a death is `DeathHistory`. An inhibitor's state, and how long it lasts, is `InhibitorState`. A server also reports a death for what a client draws on its map with `UnitDiedOnMap`.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1545,29 +1586,29 @@ draws on its map with `UnitDiedOnMap`.
 > its health and mana. `Respawned` also acts on a living champion, first
 > stopping its movement, cast and attack.
 
-## Using a unit
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
 
-A client sends `UseObject` as its player right-clicks a unit that can be used.
+> **In 1.0.0.124–4.20**
+>
+> ## Using a unit
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> How a player uses a unit that can be used.
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> A client sends `UseObject` as its player right-clicks a unit that can be used.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
 > A client sends `UseObject` at no other time.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A client also sends `UseObject` for a unit its champion is attacking, as that
-> unit changes side.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A client also sends `UseObject` for a unit its champion is attacking, as that
-> unit changes side.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -1576,23 +1617,9 @@ A client sends `UseObject` as its player right-clicks a unit that can be used.
 > A client also sends `UseObject` for a unit its champion is attacking, as that
 > unit changes side.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A client also sends `UseObject` for a unit its champion is attacking, as that
-> unit changes side.
-
 <!-- holds from 3.13.0.399 up to 4.5.0.260 -->
 
 > **In 3.13–4.4**
->
-> A client also sends `UseObject` for a unit its champion is attacking, as that
-> unit changes side.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
 >
 > A client also sends `UseObject` for a unit its champion is attacking, as that
 > unit changes side.

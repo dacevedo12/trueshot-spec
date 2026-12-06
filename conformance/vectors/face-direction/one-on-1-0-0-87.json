@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "FaceDirection",
+  "version": "1.0.0.87",
+  "note": "Laid out as a 1.0.0.87 client takes it: the bytes of the 1.0.0.82 vector one-on-1-0-0-82, which reads the same.",
+  "bytes": "68010000400000803f0000000000000000",
+  "fields": {
+    "command": 104,
+    "netId": 1073741825,
+    "towardX": 1,
+    "towardY": 0,
+    "towardZ": 0
+  }
+}

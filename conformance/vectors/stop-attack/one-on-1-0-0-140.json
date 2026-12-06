@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "StopAttack",
+  "version": "1.0.0.140",
+  "note": "Laid out as a 1.0.0.140 client takes it: the bytes of the 1.0.0.132 vector one-on-1-0-0-132, which reads the same.",
+  "bytes": "390100004014",
+  "fields": {
+    "command": 57,
+    "netId": 1073741825,
+    "how": {
+      "keepAnimating": 0,
+      "forceCast": 0,
+      "forceStop": 1,
+      "summonerSpell": 0,
+      "destroyMissile": 1,
+      "unused": 0
+    }
+  }
+}

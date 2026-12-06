@@ -497,8 +497,7 @@
       "fields": [
         {
           "name": "unit",
-          "type": "u32",
-          "note": "The unit granted it."
+          "type": "u32"
         },
         {
           "name": "source",
@@ -523,7 +522,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit granted it. A server names a champion: any other unit the client holds has no defined effect."
+          "note": " A server names a champion: any other unit the client holds has no defined effect."
         },
         {
           "name": "source",

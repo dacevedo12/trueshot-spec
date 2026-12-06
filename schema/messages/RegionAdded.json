@@ -2069,7 +2069,7 @@
           "note": "Kept the same way; a server writes zero."
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover. A region matching one the client holds in kind, sightRadius, the first three bits of does, extra, otherExtra and position only gives that one the new lifetime; any other is a region of its own, even under an id in use."
+      "note": "A region grants sight or grows cover. A region matching one the client holds in kind, sightRadius, the first three bits of does, extra, otherExtra and position only gives that one the new lifetime; any other is a region of its own, even under an id in use."
     },
     {
       "from": "1.0.0.133",
@@ -2150,7 +2150,7 @@
           "type": "u32"
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "1.0.0.138",
@@ -2231,7 +2231,7 @@
           "type": "u32"
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "1.0.0.140",
@@ -2315,7 +2315,7 @@
           "note": "Kept and compared the same way; a server writes zero."
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover. A region matching one the client holds in clientId (after taking 4294967294 as 4294967295), sightRadius, the first three bits of does, extra, otherExtra and position only resets that one's lifetime to the new one; its id is not compared, and nothing new is added."
+      "note": "A region grants sight or grows cover. A region matching one the client holds in clientId (after taking 4294967294 as 4294967295), sightRadius, the first three bits of does, extra, otherExtra and position only resets that one's lifetime to the new one; its id is not compared, and nothing new is added."
     },
     {
       "from": "1.0.0.141",
@@ -2398,7 +2398,7 @@
           "type": "u32"
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "1.0.0.144",
@@ -2481,7 +2481,7 @@
           "type": "u32"
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "1.0.0.147",
@@ -2564,7 +2564,7 @@
           "type": "u32"
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover. A region matching one the client holds only gives that one the new lifetime."
+      "note": "A region grants sight or grows cover. A region matching one the client holds only gives that one the new lifetime."
     },
     {
       "from": "1.0.0.148",
@@ -2647,7 +2647,7 @@
           "type": "u32"
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "1.0.0.150",
@@ -2716,7 +2716,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "1.0.0.151",
@@ -2785,7 +2785,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "3.01.0.1",
@@ -2854,7 +2854,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "3.03.0.198",
@@ -2923,7 +2923,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover. A region matching one the client holds in kind, sightRadius, does and position only gives that one the new lifetime."
+      "note": "A region grants sight or grows cover. A region matching one the client holds in kind, sightRadius, does and position only gives that one the new lifetime."
     },
     {
       "from": "3.04.0.78",
@@ -2991,7 +2991,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "3.6.0.388",
@@ -3060,7 +3060,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover. A region matching one the client holds in kind, sightRadius, does and position only gives that one the new lifetime, and keeps that one's id."
+      "note": "A region grants sight or grows cover. A region matching one the client holds in kind, sightRadius, does and position only gives that one the new lifetime, and keeps that one's id."
     },
     {
       "from": "3.7.0.328",
@@ -3128,7 +3128,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "3.10.0.237",
@@ -3197,7 +3197,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "3.11.0.306",
@@ -3266,7 +3266,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "3.13.0.399",
@@ -3335,7 +3335,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "3.14.0.700",
@@ -3399,7 +3399,7 @@
           ]
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "4.1.0.171",
@@ -3508,7 +3508,7 @@
           "note": "The region's radius, in world units."
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "4.4.0.1858",
@@ -3621,7 +3621,7 @@
           "note": "The region's radius, in world units."
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     },
     {
       "from": "4.5.0.260",
@@ -3844,8 +3844,7 @@
           "type": "f32",
           "note": "The region's radius, in world units."
         }
-      ],
-      "note": "A region grants sight."
+      ]
     },
     {
       "from": "4.18.0.271",
@@ -4065,7 +4064,7 @@
           "note": "The radius the size figures above are applied to, in world units."
         }
       ],
-      "note": "A region grants sight, blocks the way, or grows cover."
+      "note": "A region grants sight or grows cover."
     }
   ]
 }

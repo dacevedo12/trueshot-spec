@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "SelectObject",
   "system": "interface",
-  "note": "What a client sends naming the object it has selected. The header names no object: it carries zero.",
+  "note": "What a client sends about the object it has selected. The header names no object: it carries zero.",
   "revisions": [
     {
       "from": "0.8.13.26",

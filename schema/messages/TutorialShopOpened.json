@@ -106,7 +106,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it whenever its player opens the shop, in every mode and on every map."
+      "note": "A client sends it whenever its player opens the shop, in every mode and on every map, except while the shop is locked."
     },
     {
       "from": "1.0.0.97",

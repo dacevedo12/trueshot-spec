@@ -74,8 +74,7 @@
       "fields": [
         {
           "name": "announcement",
-          "type": "u32",
-          "note": "Which of the client's announcements, -1 to 27."
+          "type": "u32"
         },
         {
           "name": "unit",
@@ -95,7 +94,7 @@
         {
           "name": "announcement",
           "type": "u32",
-          "note": "Which of the client's announcements, -1 to 27. The text of each is the client's own and is not recorded here. -1 shows a text that is none of the 28, and 5, 6, 20, 21 and 25 show only a placeholder; any other value has no defined effect."
+          "note": "Which of the client's announcements, 0 to 27 or 4294967295. The text of each is the client's own and is not recorded here. 4294967295 shows a text that is none of the 28, and 5, 6, 20, 21 and 25 show only a placeholder; any other value has no defined effect."
         },
         {
           "name": "unit",
@@ -114,8 +113,7 @@
       "fields": [
         {
           "name": "announcement",
-          "type": "u32",
-          "note": "Which of the client's announcements, -1 to 27. The text of each is the client's own and is not recorded here. -1 shows a text that is none of the 28, and 5, 6, 20, 21 and 25 show only a placeholder; any other value has no defined effect."
+          "type": "u32"
         },
         {
           "name": "unit",
@@ -134,8 +132,7 @@
       "fields": [
         {
           "name": "announcement",
-          "type": "u32",
-          "note": "Which of the client's announcements, -1 to 27. The text of each is the client's own and is not recorded here. -1 shows a text that is none of the 28, and 5, 6, 20, 21 and 25 show only a placeholder; any other value has no defined effect."
+          "type": "u32"
         },
         {
           "name": "unit",
@@ -232,7 +229,7 @@
         {
           "name": "announcement",
           "type": "u32",
-          "note": "Which of the client's 28 announcements, 0 to 27. The text of each is the client's own and is not recorded here. 5, 6, 20, 21 and 25 show a placeholder of the client's own rather than an announcement, as 28 does. 4294967295 shows a word of the client's own that is none of them; any other value has no defined effect."
+          "note": "Which of the client's 28 announcements, 0 to 27. The text of each is the client's own and is not recorded here. 5, 6, 20, 21 and 25 show a placeholder of the client's own rather than an announcement. 4294967295 shows a word of the client's own that is none of them; any other value has no defined effect."
         },
         {
           "name": "unit",
@@ -332,7 +329,7 @@
         {
           "name": "announcement",
           "type": "u32",
-          "note": "Which of the client's 28 announcements, 0 to 27. The text of each is the client's own and is not recorded here. 5, 6, 20, 21 and 25 show the same placeholder text of the client's own, as 28 does. 4294967295 shows a fixed text of the client's own that is none of them; any other value has no defined effect."
+          "note": "Which of the client's 28 announcements, 0 to 27. The text of each is the client's own and is not recorded here. 5, 6, 20, 21 and 25 show the same placeholder text of the client's own. 4294967295 shows a fixed text of the client's own that is none of them; any other value has no defined effect."
         },
         {
           "name": "unit",
@@ -371,7 +368,7 @@
         {
           "name": "announcement",
           "type": "u32",
-          "note": "Which of the client's 28 announcements, 0 to 27. The text of each is the client's own and is not recorded here. 5, 6, 20, 21 and 25 show a placeholder of the client's own rather than an announcement, as 28 does; any other value has no defined effect."
+          "note": "Which of the client's 28 announcements, 0 to 27. The text of each is the client's own and is not recorded here. 5, 6, 20, 21 and 25 show a placeholder of the client's own rather than an announcement; any other value has no defined effect."
         },
         {
           "name": "unit",

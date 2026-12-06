@@ -71,7 +71,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. While any pushed look is in force, the newest shows with skin 0, and nothing changes where its name is that of the look already shown. Whether a client first stops a basic attack the unit is making is not recorded. Looks stack, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. While any pushed look is in force, the newest shows with skin 0, and nothing changes where its name is that of the look already shown. Whether a client first stops a basic attack the unit is making is not recorded. Looks stack."
     },
     {
       "from": "0.9.25.36",
@@ -323,7 +323,7 @@
           "note": "The name the client loads it under, ended by a zero byte. A client reads it up to that byte, whatever its length."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows."
     },
     {
       "from": "1.0.0.97",
@@ -463,7 +463,7 @@
           "note": "The name the client loads it under, ended by a zero byte. The name and its zero byte take at most 64 bytes."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows."
     },
     {
       "from": "1.0.0.111",
@@ -631,7 +631,7 @@
           "note": "The name the client loads it under, ended by a zero byte."
         }
       ],
-      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows, and AppearancePopped takes away the one its entry names."
+      "note": "No skin is carried. The look wears the unit's own skin. A client first stops a basic attack the unit is making; looks stack, the newest shows."
     },
     {
       "from": "1.0.0.127",
