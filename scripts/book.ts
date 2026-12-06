@@ -140,10 +140,10 @@ function tagOf(here: readonly Ranged[]): string {
 
 // Whether a chapter says anything of its own at a range: text that holds
 // there past its title, its headings and its purpose lines, or, for a system,
-// a message the range has. A purpose line is the paragraph under the title,
-// and a paragraph under a heading that names a topic rather than saying
-// anything of it: one sentence opening with How, What, Which, Where, Whether
-// or The, with no comma, colon or semicolon in it.
+// a message the range has. A purpose line is the paragraph under the title or
+// under a heading that names a topic rather than saying anything of it: one
+// sentence opening with How, What, Which, Where, Whether or The, with no
+// comma, colon or semicolon in it.
 const PURPOSE = /^(?:How|What|Which|Where|Whether|The) [^,;:]*\.$/s;
 function saysAt(chapter: string, r: Range): boolean {
   if (
@@ -163,15 +163,13 @@ function saysAt(chapter: string, r: Range): boolean {
     .split(/\n\s*\n/)
     .map((x) => x.trim())
     .filter((x) => x !== "");
-  let top = true;
   let underHeading = true;
   for (const x of paragraphs) {
     if (/^#{2,6} /.test(x)) {
-      top = false;
       underHeading = true;
       continue;
     }
-    const purpose = underHeading && (top || PURPOSE.test(x));
+    const purpose = underHeading && PURPOSE.test(x);
     underHeading = false;
     if (!purpose) return true;
   }

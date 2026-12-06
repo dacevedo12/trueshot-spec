@@ -88,8 +88,12 @@ const put = (path: string, lines: readonly string[]): void => {
 const rangeAnchor = (r: Ranged): string =>
   `patch-${rangeName(r).replace(/[.–]/g, "-")}`;
 const structAnchor = (s: string): string => `struct-${s.toLowerCase()}`;
+// A note names another value of its field as `#name`; a reader sees the name.
 const cell = (s: string): string =>
-  s.replace(/\|/g, "\\|").replace(/\n/g, " ");
+  s
+    .replace(/\|/g, "\\|")
+    .replace(/\n/g, " ")
+    .replace(/`#([A-Za-z0-9]+)`/g, "`$1`");
 
 // Structs, by name, with the revision that covers a build.
 interface StructFile {
@@ -374,8 +378,9 @@ type MessageRevision = (typeof messages)[number]["revisions"][number];
 // How a layout travels: its command, channel, sender and delivery. Where the
 // revisions sharing a layout number it differently, each number names its
 // ranges.
+// A second channel follows the first's own carriage, with its delivery.
 const carried = (r: MessageRevision): string =>
-  `on ${r.channel}${(r.alsoOn ?? []).map((o) => `, or on ${o.channel} ${o.reliability}`).join("")}, ${by(r) === "both" ? "sent by either side" : `sent by the ${by(r)}`}, ${r.reliability}`;
+  `on ${r.channel}, ${by(r) === "both" ? "sent by either side" : `sent by the ${by(r)}`}, ${r.reliability}${(r.alsoOn ?? []).map((o) => `; or on ${o.channel}, ${o.reliability}`).join("")}`;
 function carriage(
   rs: readonly MessageRevision[],
   season: readonly Range[],
@@ -529,10 +534,16 @@ function layoutsParts(season: readonly Range[]): Layouts {
       "",
       "</div>",
     );
-  const families: string[] = [
-    "",
-    "A field present when `remaining` is set is present exactly where the payload has bytes left at that point.",
-  ];
+  // The rule for a field present when `remaining` is set leads the family
+  // headers only where one of their fields is so present.
+  const families: string[] = familyRevisions.some((r) =>
+    JSON.stringify(r).includes('"remaining"'),
+  )
+    ? [
+        "",
+        "A field present when `remaining` is set is present exactly where the payload has bytes left at that point.",
+      ]
+    : [];
   for (const { here, lines } of rendered(familyRevisions, season, (revision) =>
     revision.families.flatMap((f) => [
       "",
@@ -733,6 +744,8 @@ function layoutsParts(season: readonly Range[]): Layouts {
         opened(here),
         "",
         `### ${inRanges(here, season)}`,
+        // A layout's own note, as a message's layout shows it.
+        ...[noted(revision)].filter((n) => n !== "").flatMap((n) => ["", n]),
         "",
         ...table(revision.fields),
         ...vectorLinks(
@@ -899,7 +912,7 @@ function notesByPath(r: {
   note?: string;
   fields: readonly Field[];
 }): Map<string, string> {
-  const out = new Map<string, string>([["", r.note ?? ""]]);
+  const out = new Map<string, string>([["", noted(r)]]);
   const walk = (fields: readonly Field[], prefix: string): void => {
     for (const f of fields) {
       const path = `${prefix}${f.name}`;
@@ -1203,25 +1216,57 @@ function changesPart(prev: Range, range: Range): string[] {
 
   // The passages of the chapters that hold for one of the two and not the
   // other, each named by how it opens.
-  const passageLines: string[] = [];
+  // Quoted here, a passage's links to the repository point at it whole.
+  const quote = (t: string): string =>
+    cell(
+      t
+        .replace(/\s+/g, " ")
+        .replace(
+          /\]\(\.\.\/([^)]+)\)/g,
+          (_, path: string) => `](${repo}${path})`,
+        ),
+    );
+  // A passage's sentences, a list item's number not taken for one.
+  const sentencesOf = (body: string): string[] =>
+    body
+      .replace(/^\s*(?:\d+\.|-)\s+/, "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .split(/(?<=\.)\s/);
+  const found: { chapter: string; is: boolean; body: string[] }[] = [];
   for (const chapter of chapters)
     for (const p of passagesOf(chapter)) {
       const was = holdsFor(p, prev);
       const is = holdsFor(p, range);
-      if (was === is) continue;
-      // Quoted here, a passage's links to the repository point at it whole.
-      const opening = cell(
-        (p.body.split(/(?<=\.)\s/)[0] ?? "")
-          .replace(/\s+/g, " ")
-          .replace(
-            /\]\(\.\.\/([^)]+)\)/g,
-            (_, path: string) => `](${repo}${path})`,
-          ),
-      );
-      passageLines.push(
-        `- In the [${chapter}](${chapter}.md) chapter, a passage holds for ${is ? C : P} and not ${is ? P : C}: ${opening}`,
-      );
+      if (was !== is) found.push({ chapter, is, body: sentencesOf(p.body) });
     }
+  // Each passage is named by its first sentence that the chapter does not
+  // hold on the other side of the edge, and one whose every sentence holds
+  // there too is not listed.
+  const heldAt = new Map<string, Set<string>>();
+  const held = (chapter: string, r: Range): Set<string> => {
+    const k = `${chapter}@${r.from}`;
+    let s = heldAt.get(k);
+    if (s === undefined) {
+      s = new Set(
+        passagesOf(chapter)
+          .filter((p) => holdsFor(p, r))
+          .flatMap((p) => sentencesOf(p.body)),
+      );
+      heldAt.set(k, s);
+    }
+    return s;
+  };
+  const passageLines: string[] = [];
+  for (const f of found) {
+    const there = held(f.chapter, f.is ? prev : range);
+    const k = f.body.findIndex((x) => !there.has(x));
+    if (k < 0) continue;
+    const named = k > 0 ? `… ${f.body[k] ?? ""}` : (f.body[0] ?? "");
+    passageLines.push(
+      `- In the [${f.chapter}](${f.chapter}.md) chapter, a passage holds for ${f.is ? C : P} and not ${f.is ? P : C}: ${quote(named)}`,
+    );
+  }
   section("Chapters", passageLines);
 
   section(

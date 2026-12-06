@@ -1,16 +1,8 @@
 # Replication
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
->
-> How the values of the units a client can see reach it.
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
->
-> With `Replication` a server states what has changed about the units a client can see: for each unit, the groups of values it carries and which values of each follow. What the values are follows from the unit.
+With `Replication` a server states what has changed about the units a client
+can see: for each unit, the groups of values it carries and which values of
+each follow. What the values are follows from the unit.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
@@ -121,23 +113,12 @@ the building table.
 >
 > The building table is the same on every map.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+## Which batches a client takes
 
-> **In 0.9.22.14–4.20**
->
-> ## Which batches a client takes
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
->
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+`TransientAck` carries a client's answer to a batch. A client sends one answer
+for each batch it answers, in the order the batches came, including a batch
+that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says
+which batches a client takes, and what that requires of a server.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
@@ -227,89 +208,7 @@ the building table.
 >
 > A client answers a batch as soon as it arrives, within the spawn run or not.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
->
-> ## Reading the tables
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
-
-> **In 0.9.25.24–0.9.25.35**
->
-> ## Reading the tables
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> ## Reading the tables
-
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
-
-> **In 1.0.0.96–1.0.0.126**
->
-> ## Reading the tables
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> ## Reading the tables
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> ## Reading the tables
-
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
-
-> **In 4.4–4.20**
->
-> ## Reading the tables
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
-
-> **In 0.9.25.24–0.9.25.35**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
-
-> **In 1.0.0.96–1.0.0.126**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
-
-> **In 4.4–4.20**
->
-> How the tables of a build's replicated values read.
+## Reading the tables
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -647,8 +546,6 @@ the building table.
 > what is not recorded either. A client sets the sides that can aim at a unit to
 > 33554432 where any can and 25165824 where none can.
 >
-> A champion's eight further slots are slots 41 to 48.
->
 > ## A turret
 >
 > | Group | Bits     | Value                                                                                                  | Type  |
@@ -838,9 +735,6 @@ the building table.
 > server writes zero in their costs. Which bit of what a champion is doing means
 > what is not recorded either. A client sets the sides that can aim at a unit to
 > 33554432 where any can and 25165824 where none can.
->
-> A champion's eight further slots are slots 42 to 49. Its group 3 bit 9 holds
-> the kills it has taken from no side, as a u32.
 >
 > ## A turret
 >
@@ -1032,22 +926,6 @@ the building table.
 > what is not recorded either. A client sets the sides that can aim at a unit to
 > 33554432 where any can and 25165824 where none can.
 >
-> A champion's eight further slots are slots 42 to 49, and bit n of either set
-> of slots that can be cast from stands for slot n. Its group 3 bit 9 holds the
-> kills it has taken from no side, as a u32.
->
-> ## A prop
->
-> | Group | Bits   | Value                                                | Type  |
-> | ----- | ------ | ---------------------------------------------------- | ----- |
-> | 1     | 0      | Health as it stands                                  | float |
-> | 1     | 1      | Health as it stands, again                           | float |
-> | 1     | 2 to 3 | Whether it is proof against all harm, and targetable | u32   |
-> | 1     | 4      | Which sides can aim at it, as a set of bits          | u32   |
-> | 3     | 0 to 1 | A flat and a percent addition to how far it sees     | float |
-> | 3     | 2      | How fast it moves                                    | float |
-> | 3     | 3      | A value whose meaning is not recorded                | float |
->
 > ## A turret
 >
 > | Group | Bits     | Value                                                                                                  | Type  |
@@ -1095,6 +973,39 @@ the building table.
 > | 1     | 0      | Health as it stands                                  | float |
 > | 1     | 1 to 2 | Whether it is proof against all harm, and targetable | u32   |
 > | 1     | 3      | Which sides can aim at it, as a set of bits          | u32   |
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A champion's eight further slots are slots 41 to 48.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A champion's eight further slots are slots 42 to 49. Its group 3 bit 9 holds
+> the kills it has taken from no side, as a u32.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A champion's eight further slots are slots 42 to 49, and bit n of either set
+> of slots that can be cast from stands for slot n. Its group 3 bit 9 holds the
+> kills it has taken from no side, as a u32.
+>
+> ## A prop
+>
+> | Group | Bits   | Value                                                | Type  |
+> | ----- | ------ | ---------------------------------------------------- | ----- |
+> | 1     | 0      | Health as it stands                                  | float |
+> | 1     | 1      | Health as it stands, again                           | float |
+> | 1     | 2 to 3 | Whether it is proof against all harm, and targetable | u32   |
+> | 1     | 4      | Which sides can aim at it, as a set of bits          | u32   |
+> | 3     | 0 to 1 | A flat and a percent addition to how far it sees     | float |
+> | 3     | 2      | How fast it moves                                    | float |
+> | 3     | 3      | A value whose meaning is not recorded                | float |
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -2097,6 +2008,11 @@ the building table.
 > | Group | Bits   | Value                                                                                 | Shape    |
 > | ----- | ------ | ------------------------------------------------------------------------------------- | -------- |
 > | 2     | 0 to 1 | How much more armour and spell resistance it cuts through, as the share left standing | measured |
+>
+> The panel shows what two percent penetration fields cut through together, as
+> 200 percent less both shares in percent: bit 25 of group 1 with bit 0 of
+> group 2
+> for armour, and bit 27 of group 1 with bit 1 of group 2 for spell resistance.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -2135,7 +2051,14 @@ the building table.
 > | 1     | 19 to 20 | How fast health and resource return                                                                    | measured |
 > | 1     | 21 to 22 | Flat and percent reduction of the spell damage it takes                                                | measured |
 >
-> Its bits 23 to 31 name nothing. A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes. A later unit of the other sort carries its resource values after the last row of the other group: as group 3 bits 6 and 7 where the first unit carried them in group 1.
+> Its bits 23 to 31 name nothing. A unit whose character's data sets
+> `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as
+> group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the
+> rest of group 3 up two. The first minion or unit of no side a client creates
+> sets which of the two layouts every one of them takes. A later unit of the
+> other sort carries its resource values after the last row of the other
+> group: as group 3 bits 6 and 7 where the first unit carried them in group 1,
+> and as group 1 bits 21 and 22 the other way round.
 >
 > A prop's group 1 also carries:
 >
@@ -2181,9 +2104,18 @@ the building table.
 > | 0     | 7       | Which spells have evolved, as a set of bits                                     | counted  |
 > | 0     | 8 to 27 | What the spell in one slot costs                                                | measured |
 >
-> Bit 2 holds which of slots 0 to 3 can be cast from, one bit for each slot, set as a champion learns the spell in it, and bit 4 holds which summoner spells can be cast from, as a mask in which a server sets its bits 4 and 5, one for each summoner slot. Bits 3 and 5 of the group carry zero. [Sides and slots](values.md) numbers the slots.
+> Bit 2 holds which of slots 0 to 3 can be cast from, one bit for each slot,
+> set as a champion learns the spell in it, and bit 4 holds which summoner
+> spells can be cast from, as a mask in which a server sets its bits 4 and 5,
+> one for each summoner slot. Bits 3 and 5 of the group carry zero.
+> [Sides and slots](values.md) numbers the slots.
 >
-> Bits 8 to 11 carry what the spells in slots 0 to 3 cost. A server sets bits 8 to 27 together and writes zero in bits 12 to 27. It leaves bits 6 and 7 clear.
+> Bits 8 to 11 carry what the spells in slots 0 to 3 cost. A server sets bits 8
+> to 27 together and writes zero in bits 12 to 27. It leaves bits 6 and 7
+> clear.
+>
+> On map 11, a server SHOULD send an inhibitor's health figure as 4000 and a
+> nexus's as 5500.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -2223,23 +2155,9 @@ the building table.
 >
 > Where both are set, the prop's health takes bit 1's value.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+## Values stated outside a batch
 
-> **In 0.8.13.26–0.9.22.13**
->
-> ## Values stated by messages of their own
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
->
-> ## Values stated outside a batch
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
->
-> Besides its batches, a server states some values with messages of their own.
+Besides its batches, a server states some values with messages of their own.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -2583,58 +2501,13 @@ the building table.
 > one naming a unit it does not hold. A client fails on an `ExperienceGained`
 > naming an object it holds that has no mind, and a server MUST NOT send one.
 
-<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–4.20**
->
-> A server can send the gold a unit earns to another with `GoldRedirect`. A level gained is `LevelUp` (see [Spells](spells.md#levelling)).
-
-<!-- holds from 1.0.0.61 up to 1.0.0.103 -->
-
-> **In 1.0.0.61–1.0.0.102**
->
-> A server sets a champion's tallies with `ChampionStats`.
-
-<!-- holds from 1.0.0.103 up to 1.0.0.111 -->
-
-> **In 1.0.0.103–1.0.0.110**
->
-> A server sets a champion's tallies with `ChampionStats`. A server can also change how a unit's health bar is shown (`HealthBar`).
-
-<!-- holds from 1.0.0.111 up to 1.0.0.124 -->
-
-> **In 1.0.0.111–1.0.0.123**
->
-> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`) and change how its health bar is shown (`HealthBar`).
-
-<!-- holds from 1.0.0.124 up to 3.01.0.1 -->
-
-> **In 1.0.0.124–1.0.0.154**
->
-> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar is shown (`HealthBar`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
-
-<!-- holds from 3.01.0.1 up to 3.10.0.237 -->
-
-> **In 3.01–3.9**
->
-> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), set the highest level a champion reaches (`LevelCap`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
-
-<!-- holds from 3.11.0.306 up to 4.3.0.495 -->
-
-> **In 3.11–4.2**
->
-> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), change the sort of resource it has (`ResourceKindChanged`), set the highest level a champion reaches (`LevelCap`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
-
-<!-- holds from 4.3.0.495 up to 4.21.0.0 -->
-
-> **In 4.3–4.20**
->
-> A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), change the sort of resource it has (`ResourceKindChanged`), set the highest level a champion reaches (`LevelCap`), and count minions killed, scores and deeds (`MinionKillCount`, `ScoreAdded`, `StatisticIncremented`).
+A server can send the gold a unit earns to another with `GoldRedirect`. A level
+gained is `LevelUp` (see [Spells](spells.md#levelling)). A server sets a
+champion's tallies with `ChampionStats`. A server can also add to a unit's shield
+(`ShieldAdded`), change how its health bar or resource bar is shown
+(`HealthBar`, `ResourceDisplay`), change the sort of resource it has
+(`ResourceKindChanged`), set the highest level a champion reaches
+(`LevelCap`), and count minions killed, scores and deeds (`MinionKillCount`,
+`ScoreAdded`, `StatisticIncremented`).
 
 <!-- messages -->
