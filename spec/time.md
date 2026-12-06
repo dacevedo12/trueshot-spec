@@ -239,11 +239,9 @@ the round trip it measured with `ClockConvergence`.
 > `ClockConvergence`, or each `ClockSync` sets a client's clock behind by the
 > time it took to arrive.
 
-<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–4.20**
->
-> A server sends `ClockSync` with 0 as play begins, and again whenever it means a client's clock to catch up with its own.
+A server sends `ClockSync` with 0 as play begins (see
+[Joining a match](joining.md)), and again whenever it means a client's clock to
+catch up with its own.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -823,51 +821,49 @@ which the match began.
 > game loop runs, and a `MatchStarted` arriving later replaces it. While the
 > match clock is before that moment, a client shows a negative time.
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+Moments on the match clock include:
 
-> **In 1.0.0.110–4.20**
+- when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one);
+- when a prop's animation starts (`MapPropChanged`, where it carries one);
+- when a champion's passive comes off cooldown, where a client is told it (see
+  [Replication](replication.md)).
+
+<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+
+> **In 0.9.25.24–4.20**
 >
-> Moments on the match clock include:
+> When an assisting unit last dealt damage (`ClientEvent`) is a moment on the
+> match clock too.
 
-<!-- holds from 1.0.0.110 up to 3.10.0.237 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 1.0.0.110–3.9**
+> **In 0.8.13.26–0.9.22.13**
 >
-> - when a prop's animation starts (`MapPropChanged`, where it carries one).
+> A server MUST state each of these on the clock it sends in `ClockSync`.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 3.10**
+> **In 0.9.25.24–1.0.0.60**
 >
-> - when a prop's animation starts (`MapPropChanged`, where it carries one);
-> - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
+> A server MUST state each of these on the clock it sends in `ClockSync`.
 
-<!-- holds from 3.11.0.306 up to 4.4.0.1858 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 3.11–4.3**
+> **In 1.0.0.74**
 >
-> - when a prop's animation starts (`MapPropChanged`, where it carries one).
+> A server MUST state each of these on the clock it sends in `ClockSync`.
 
-<!-- holds from 4.4.0.1858 up to 4.9.0.239 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 4.4–4.8**
+> **In 1.0.0.86**
 >
-> - when a prop's animation starts (`MapPropChanged`, where it carries one);
-> - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
+> A server MUST state each of these on the clock it sends in `ClockSync`.
 
-<!-- holds from 4.9.0.239 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 4.9–4.20**
+> **In 1.0.0.96**
 >
-> - when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one);
-> - when a prop's animation starts (`MapPropChanged`, where it carries one);
-> - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
-
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
-
-> **In 1.0.0.110–4.20**
->
-> When an assisting unit last dealt damage (`ClientEvent`) is a moment on the match clock too.
+> A server MUST state each of these on the clock it sends in `ClockSync`.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -950,15 +946,7 @@ which the match began.
 > The limit of 0 to 10 holds in a match a client plays: while it plays back a
 > stream, it takes whatever speed `GameSpeed` gives.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+## A stream's clock
 
-> **In 1.0.0.126–4.20**
->
-> ## A stream's clock
-
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
-
-> **In 1.0.0.126–4.20**
->
-> A watching client plays a stream against a clock of the stream's own, which
-> the stream's records set (see [Watching a match](spectating.md)).
+A watching client plays a stream against a clock of the stream's own, which
+the stream's records set (see [Watching a match](spectating.md)).

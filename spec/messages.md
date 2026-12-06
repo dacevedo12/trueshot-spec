@@ -18,11 +18,9 @@ records both. Two channels of one family share a numbering, so a value
 identifies at most one message across both, and the same value on channels of
 different families is two unrelated messages.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.152 -->
-
-> **In 0.8.13.26–1.0.0.151**
->
-> A family whose header carries no command field has one message each way on each channel it rides, read from the payload's first byte; its revisions number that message 0.
+A family whose header carries no command field has one message each way on
+each channel it rides, read from the payload's first byte; its revisions number
+that message 0.
 
 A revision names the channel it travels on, and names any others in `alsoOn`.
 Those channels carry the same family, so the command value means the same
@@ -40,13 +38,11 @@ where that value sits on the wire. That value is not a field of the message: it
 belongs to the header, along with anything else the family carries before a
 body begins.
 
-A family can keep some values of the leading byte for framing rather than for messages, and `schema/families.json` lists which.
-
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
-
-> **In 3.6–4.20**
->
-> Where a family names an escape, that value means the real identifier is wider than a byte and travels elsewhere in the header, which is how a family numbers more messages than a byte holds. A revision records the identifier either way, and never the escape.
+A family can keep some values of the leading byte for framing rather than for
+messages, and `schema/families.json` lists which. Where a family names an
+escape, that value means the real identifier is wider than a byte and travels
+elsewhere in the header, which is how a family numbers more messages than a
+byte holds. A revision records the identifier either way, and never the escape.
 
 ## Directions
 
@@ -55,53 +51,111 @@ A revision states whether it travels `clientToServer`, `serverToClient`, or
 serves two messages travelling opposite ways within a family. A bidirectional
 revision claims that value both ways.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
+## A container of several messages
 
-> **In 0.8.13.26–1.0.0.60**
+Payloads that gather several messages.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.75 -->
+
+> **In 0.8.13.26–1.0.0.74**
 >
-> ## A container of several messages
+> A client unwraps no container: a payload whose command is 255 does nothing,
+> on any channel. A server MUST NOT send one, because nothing inside it reaches
+> the client.
 
-<!-- holds from 1.0.0.96 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 1.0.0.96–4.20**
+> **In 1.0.0.86**
 >
-> ## A container of several messages
-
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
-
-> **In 0.8.13.26–1.0.0.60**
+> In the game family, 255 introduces a container rather than a message: a run
+> of several messages gathered into one payload, which a reading end unwraps
+> and reads one by one as though each had arrived on its own. A container
+> carries no header, so nothing in `schema/messages` describes one, and a
+> client never reads the value that introduces it as a command.
 >
-> Payloads that gather several messages.
-
-<!-- holds from 1.0.0.96 up to 4.21.0.0 -->
-
-> **In 1.0.0.96–4.20**
+> A container is the byte 255, then a count of entries in one byte, then the
+> entries one after another. The first entry is a length in one byte, the
+> command in one byte, the object identifier in four bytes, and then a body
+> whose size is the length less five. Every later entry opens with a byte of
+> flags and size:
 >
-> Payloads that gather several messages.
-
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
-
-> **In 0.8.13.26–1.0.0.60**
+> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set:
+>   this entry carries the command the entry before it carried;
+> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed
+>   byte follows, and this entry's object identifier is the one before it plus
+>   that byte;
+> - bits 2 to 7: the size of the body.
 >
-> A client unwraps no container: a payload whose command is 255 does nothing, on any channel. A server MUST NOT send one, because nothing inside it reaches the client.
+> The body follows. Each entry, given the command and object identifier it
+> carries as its header, is a message read as though it had arrived on its own.
+> Where an entry's size bits read 63, its size is one byte that follows the
+> command and object identifier, just before the body.
+>
+> A server MAY send a container on the events channel, and a client unwraps one
+> on any channel.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A container is the byte 255, then a count of entries in one byte, then the
+> entries one after another. The first entry is a length in one byte, the
+> command in one byte, the object identifier in four bytes, and then a body
+> whose size is the length less five. Every later entry opens with a byte of
+> flags and size:
+>
+> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set:
+>   this entry carries the command the entry before it carried;
+> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed
+>   byte follows, and this entry's object identifier is the one before it plus
+>   that byte;
+> - bits 2 to 7: the size of the body.
+>
+> The body follows. Each entry, given the command and object identifier it
+> carries as its header, is a message read as though it had arrived on its own.
+> Where an entry's size bits read 63, its size is one byte that follows the
+> command and object identifier, just before the body.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.111 -->
 
 > **In 1.0.0.96–1.0.0.110**
 >
-> In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own. A container carries no header, so nothing in `schema/messages` describes one, and a reading end MUST NOT read the value that introduces it as a command.
+> In the game family, 255 introduces a container rather than a message: a run
+> of several messages gathered into one payload, which a reading end unwraps
+> and reads one by one as though each had arrived on its own. A container carries no header, so nothing in `schema/messages`
+> describes one, and a reading end MUST NOT read the value that introduces it as
+> a command.
 >
-> A container is the byte 255, then a count of entries in one byte, then the entries one after another. The first entry is a length in one byte, the command in one byte, the object identifier in four bytes, and then a body whose size is the length less five. Every later entry opens with a byte of flags and size:
+> A container is the byte 255, then a count of entries in one byte, then the
+> entries one after another. The first entry is a length in one byte, the
+> command in one byte, the object identifier in four bytes, and then a body
+> whose size is the length less five. Every later entry opens with a byte of
+> flags and size:
 >
-> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set: this entry carries the command the entry before it carried;
-> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed byte follows, and this entry's object identifier is the one before it plus that byte;
+> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set:
+>   this entry carries the command the entry before it carried;
+> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed
+>   byte follows, and this entry's object identifier is the one before it plus
+>   that byte;
 > - bits 2 to 7: the size of the body.
 >
-> The body follows. Each entry, given the command and object identifier it carries as its header, is a message read as though it had arrived on its own.
+> The body follows. Each entry, given the command and object identifier it
+> carries as its header, is a message read as though it had arrived on its own.
+> Where the family's escape is 254, an entry whose command is 254 carries the
+> wider identifier in the first two bytes of its body, so that, with the command
+> and object identifier before it, it reads as the extended form of the header
+> does.
 >
 > A server MAY send a container on the events channel. A client sends none.
 >
-> Where an entry's size bits read 63, its size is one byte that follows the command and object identifier, just before the body.
+> Where an entry's size bits read 63, its size is one byte that follows the
+> command and object identifier, just before the body.
 
 <!-- holds from 1.0.0.111 up to 1.0.0.126 -->
 
@@ -113,51 +167,63 @@ revision claims that value both ways.
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> A container is the byte 255, then a count of entries in one byte, then the entries one after another. The first entry is a length in one byte, the command in one byte, the object identifier in four bytes, and then a body whose size is the length less five. Every later entry opens with a byte of flags and size:
+> A container is the byte 255, then a count of entries in one byte, then the
+> entries one after another. The first entry is a length in one byte, the
+> command in one byte, the object identifier in four bytes, and then a body
+> whose size is the length less five. Every later entry opens with a byte of
+> flags and size:
 >
-> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set: this entry carries the command the entry before it carried;
-> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed byte follows, and this entry's object identifier is the one before it plus that byte;
+> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set:
+>   this entry carries the command the entry before it carried;
+> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed
+>   byte follows, and this entry's object identifier is the one before it plus
+>   that byte;
 > - bits 2 to 7: the size of the body.
 >
-> The body follows. Each entry, given the command and object identifier it carries as its header, is a message read as though it had arrived on its own.
+> The body follows. Each entry, given the command and object identifier it
+> carries as its header, is a message read as though it had arrived on its own.
+> Where the family's escape is 254, an entry whose command is 254 carries the
+> wider identifier in the first two bytes of its body, so that, with the command
+> and object identifier before it, it reads as the extended form of the header
+> does.
 >
-> Where an entry's size bits read 63, its size is one byte that follows the command and object identifier, just before the body.
+> Where an entry's size bits read 63, its size is one byte that follows the
+> command and object identifier, just before the body.
 
-<!-- holds from 1.0.0.126 up to 3.6.0.388 -->
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
-> **In 1.0.0.126–3.5**
+> **In 1.0.0.126–4.20**
 >
-> In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own. A container carries no header, so nothing in `schema/messages` describes one, and a reading end MUST NOT read the value that introduces it as a command.
+> In the game family, 255 introduces a container rather than a message: a run
+> of several messages gathered into one payload, which a reading end unwraps
+> and reads one by one as though each had arrived on its own. A container carries no header, so nothing in `schema/messages`
+> describes one, and a reading end MUST NOT read the value that introduces it as
+> a command.
 >
-> A container is the byte 255, then a count of entries in one byte, then the entries one after another. The first entry is a length in one byte, the command in one byte, the object identifier in four bytes, and then a body whose size is the length less five. Every later entry opens with a byte of flags and size:
+> A container is the byte 255, then a count of entries in one byte, then the
+> entries one after another. The first entry is a length in one byte, the
+> command in one byte, the object identifier in four bytes, and then a body
+> whose size is the length less five. Every later entry opens with a byte of
+> flags and size:
 >
-> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set: this entry carries the command the entry before it carried;
-> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed byte follows, and this entry's object identifier is the one before it plus that byte;
+> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set:
+>   this entry carries the command the entry before it carried;
+> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed
+>   byte follows, and this entry's object identifier is the one before it plus
+>   that byte;
 > - bits 2 to 7: the size of the body.
 >
-> The body follows. Each entry, given the command and object identifier it carries as its header, is a message read as though it had arrived on its own.
+> The body follows. Each entry, given the command and object identifier it
+> carries as its header, is a message read as though it had arrived on its own.
+> Where the family's escape is 254, an entry whose command is 254 carries the
+> wider identifier in the first two bytes of its body, so that, with the command
+> and object identifier before it, it reads as the extended form of the header
+> does.
 >
 > A server MAY send a container on the events channel. A client sends none.
 >
-> Where an entry's size bits read 63, its size is one byte that follows the command and object identifier, just before the body.
-
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
-
-> **In 3.6–4.20**
->
-> In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own. A container carries no header, so nothing in `schema/messages` describes one, and a reading end MUST NOT read the value that introduces it as a command.
->
-> A container is the byte 255, then a count of entries in one byte, then the entries one after another. The first entry is a length in one byte, the command in one byte, the object identifier in four bytes, and then a body whose size is the length less five. Every later entry opens with a byte of flags and size:
->
-> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set: this entry carries the command the entry before it carried;
-> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed byte follows, and this entry's object identifier is the one before it plus that byte;
-> - bits 2 to 7: the size of the body.
->
-> The body follows. Each entry, given the command and object identifier it carries as its header, is a message read as though it had arrived on its own. Where the family's escape is 254, an entry whose command is 254 carries the wider identifier in the first two bytes of its body, so that, with the command and object identifier before it, it reads as the extended form of the header does.
->
-> A server MAY send a container on the events channel. A client sends none.
->
-> Where an entry's size bits read 63, its size is one byte that follows the command and object identifier, just before the body.
+> Where an entry's size bits read 63, its size is one byte that follows the
+> command and object identifier, just before the body.
 
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
@@ -356,17 +422,9 @@ another supersedes can be lost, and one that carries an account of what
 happened cannot. A server MUST send a message with the delivery its revision
 states.
 
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+## Quick chat
 
-> **In 3.13–4.20**
->
-> ## Quick chat
-
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
-
-> **In 3.13–4.20**
->
-> The quick chat feature.
+The quick chat feature.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 

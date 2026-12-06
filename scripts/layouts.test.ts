@@ -5,7 +5,7 @@
 // parts are written first, as the books take them.
 
 import { beforeAll, describe, expect, test } from "bun:test";
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { compare, covers, ranges as coveredRanges } from "./schema.ts";
 import type { Ranged } from "./schema.ts";
@@ -48,7 +48,10 @@ const noted = (n: string | undefined): string =>
     titles.has(c) ? `[${titles.get(c)}](${c}.md)` : whole,
   );
 const cell = (s: string): string =>
-  s.replace(/\|/g, "\\|").replace(/\n/g, " ");
+  s
+    .replace(/\|/g, "\\|")
+    .replace(/\n/g, " ")
+    .replace(/`#([A-Za-z0-9]+)`/g, "`$1`");
 const valuesOf = (x: { values?: Field["values"] }): string =>
   Object.entries(x.values ?? {})
     .map(([k, v]) => `${k} ${v.name}`)
@@ -321,6 +324,7 @@ describe("layouts the books show", () => {
       const own = ranges.filter((r) => seasonOf(r) === season);
       if (own.length === 0) continue;
       const dir = join(ROOT, "dist/parts", season.folder);
+      if (!existsSync(dir)) continue;
       for (const f of readdirSync(join(dir, "messages"))) {
         const ls = lines(join(dir, "messages", f));
         let message: (typeof messages)[number] | undefined;
@@ -453,5 +457,53 @@ describe("the structs appendix", () => {
     }
     console.log(`structs appendix: ${wrong.length} struct×range faults`);
     expect(wrong.slice(0, 40)).toEqual([]);
+  }, 300_000);
+});
+
+// Review 28: generated parts show a value a note names by its name, list no
+// passage on the patches page whose twin with the same text holds on the other
+// side of the edge, quote no bare list number as a passage's opening, and lead
+// the family headers with the `remaining` rule only where a header uses it.
+describe("generated parts read as text", () => {
+  test("no raw value references, mirrored passages, bare numbers or orphan leads", () => {
+    const bad: string[] = [];
+    const families = readFileSync(join(ROOT, "schema/families.json"), "utf8");
+    for (const season of seasons) {
+      const dir = join(ROOT, "dist/parts", season.folder);
+      if (!existsSync(dir)) continue;
+      for (const f of readdirSync(dir, { recursive: true }) as string[]) {
+        if (!f.endsWith(".md")) continue;
+        const text = readFileSync(join(dir, f), "utf8");
+        if (/`#[A-Za-z0-9]+`/.test(text))
+          bad.push(`${season.folder}/${f}: raw value reference`);
+        if (/a passage holds for [^:]+: \d+\.\s*$/m.test(text))
+          bad.push(`${season.folder}/${f}: bare list number quoted`);
+        const lines = new Set(text.split("\n"));
+        for (const l of lines) {
+          const m = / a passage holds for (.+?) and not (.+?): (.*)$/.exec(l);
+          if (
+            m &&
+            lines.has(
+              l.replace(
+                m[0],
+                ` a passage holds for ${m[2]} and not ${m[1]}: ${m[3]}`,
+              ),
+            )
+          )
+            bad.push(
+              `${season.folder}/${f}: mirrored passage ${l.slice(0, 80)}`,
+            );
+        }
+        if (
+          !families.includes('"remaining"') &&
+          text.includes("A field present when `remaining` is set")
+        )
+          bad.push(
+            `${season.folder}/${f}: remaining rule with no field using it`,
+          );
+      }
+    }
+    console.log(`generated parts: ${bad.length} faults`);
+    expect(bad.slice(0, 20)).toEqual([]);
   }, 300_000);
 });
