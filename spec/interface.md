@@ -232,12 +232,11 @@ A client tells a server what it has selected with `SelectObject`, and as it lock
 >
 > A server carries a client's view from one place to another with `MoveCamera`. A server can also lock or free a client's camera with `CameraLockSet`, and set a point for a player's view with `CameraBehaviour`.
 
-<!-- holds from 0.9.22.14 up to 0.9.25.36 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.22.14–0.9.25.35**
+> **In 0.9.25.24–0.9.25.35**
 >
-> A client answers `CameraLockSet` with `CameraLock` except while it holds its
-> camera itself.
+> A client answers `CameraLockSet` with `CameraLock` except while it holds its camera itself.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CameraLockSet",
+  "version": "4.4.0.1858",
+  "note": "Laid out as a 4.4.0.1858 client takes it: the bytes of the 4.1.0.171 vector one-on-4-1, which reads the same.",
+  "bytes": "770000000001",
+  "fields": {
+    "command": 119,
+    "netId": 0,
+    "extendedCommand": null,
+    "state": {
+      "locked": 1,
+      "unused": 0
+    }
+  }
+}

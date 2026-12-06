@@ -38,6 +38,70 @@
     },
     {
       "from": "0.9.25.24",
+      "until": "0.9.25.36",
+      "channel": "transient",
+      "command": 121,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many paths follow, one for each unit. A client reads it as signed, so a count above 32767 counts as none, as zero does, and a client still answers."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          },
+          "note": "One path for each unit."
+        }
+      ],
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A server sends it to set units walking paths, which each walks at its own speed."
+    },
+    {
+      "from": "0.9.25.36",
+      "until": "1.0.0.25",
+      "channel": "transient",
+      "command": 121,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many paths follow, one for each unit. A client reads it as signed, so a count above 32767 counts as none, as zero does, and a client still answers."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          },
+          "note": "One path for each unit."
+        }
+      ],
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A server sends it to set units walking paths, which each walks at its own speed."
+    },
+    {
+      "from": "1.0.0.25",
       "until": "1.0.0.61",
       "channel": "transient",
       "command": 121,
@@ -399,7 +463,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took."
         },
         {
           "name": "movementCount",
@@ -431,7 +495,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took."
         },
         {
           "name": "movementCount",
@@ -463,7 +527,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took."
         },
         {
           "name": "movementCount",
@@ -495,7 +559,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took."
         },
         {
           "name": "movementCount",
@@ -518,7 +582,7 @@
     },
     {
       "from": "1.0.0.110",
-      "until": "1.0.0.117",
+      "until": "1.0.0.111",
       "channel": "transient",
       "command": 95,
       "direction": "serverToClient",
@@ -528,6 +592,38 @@
           "name": "syncId",
           "type": "u32",
           "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many paths follow, one for each unit. A client reads it as signed, so a count above 32767 counts as none, as zero does, and a client still answers."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          },
+          "note": "One path for each unit."
+        }
+      ],
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A server sends it to set units walking paths, which each walks at its own speed."
+    },
+    {
+      "from": "1.0.0.111",
+      "until": "1.0.0.117",
+      "channel": "transient",
+      "command": 95,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took."
         },
         {
           "name": "movementCount",
@@ -559,7 +655,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took."
         },
         {
           "name": "movementCount",
@@ -591,7 +687,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took. A client returns it in WaypointAck to say the group arrived."
+          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took."
         },
         {
           "name": "movementCount",
@@ -614,6 +710,38 @@
     },
     {
       "from": "1.0.0.124",
+      "until": "1.0.0.126",
+      "channel": "transient",
+      "command": 100,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "The number of this statement; a client applies a path to a unit only where it is not behind the last the unit took."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many paths follow, one for each unit. A client reads it as signed, so a count above 32767 counts as none, as zero does, and a client still answers."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "Movement"
+          },
+          "note": "One path for each unit."
+        }
+      ],
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A server sends it to set units walking paths, which each walks at its own speed."
+    },
+    {
+      "from": "1.0.0.126",
       "until": "1.0.0.127",
       "channel": "transient",
       "command": 100,

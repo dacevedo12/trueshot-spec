@@ -24,15 +24,213 @@
 >
 > How a side votes to surrender.
 
-<!-- holds from 0.9.22.16 up to 3.9.0.491 -->
+<!-- holds from 0.9.22.16 up to 0.9.25.24 -->
 
-> **In 0.9.22.16–3.8**
+> **In 0.9.22.16–0.9.25.23**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
 >
 > A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
 
-<!-- holds from 3.9.0.491 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
-> **In 3.9–4.20**
+> **In 0.9.25.36–1.0.0.24**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+
+<!-- holds from 3.7.0.328 up to 3.9.0.491 -->
+
+> **In 3.7–3.8**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
+
+<!-- holds from 3.9.0.491 up to 3.10.0.237 -->
+
+> **In 3.9**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A server tells a side a surrender vote has been called with `SurrenderVoteCalled`. A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`. `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
 

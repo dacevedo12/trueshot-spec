@@ -67,6 +67,28 @@
     },
     {
       "from": "0.9.25.36",
+      "until": "1.0.0.25",
+      "channel": "events",
+      "command": 131,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "event",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The event's name."
+        },
+        {
+          "name": "callback",
+          "type": "u8",
+          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.25",
       "until": "1.0.0.61",
       "channel": "events",
       "command": 131,

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "TeamScore",
+  "version": "3.10.0.237",
+  "note": "Laid out as a 3.10.0.237 client takes it: the bytes of the 3.11.0.306 vector one-on-3-11, which reads the same.",
+  "bytes": "d400000000640000005e010000",
+  "fields": {
+    "command": 212,
+    "netId": 0,
+    "extendedCommand": null,
+    "side": 100,
+    "score": 350
+  }
+}

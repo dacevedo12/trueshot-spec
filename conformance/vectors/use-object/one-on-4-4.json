@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "UseObject",
+  "version": "4.4.0.1858",
+  "note": "Laid out as a 4.4.0.1858 client sends it: the bytes of the 4.10.0.379 vector one-on-4-10, which reads the same.",
+  "bytes": "390100004001400040",
+  "fields": {
+    "command": 57,
+    "netId": 1073741825,
+    "extendedCommand": null,
+    "target": 1073758209
+  }
+}

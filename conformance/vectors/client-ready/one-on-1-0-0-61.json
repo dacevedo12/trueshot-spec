@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ClientReady",
+  "version": "1.0.0.61",
+  "note": "Laid out as a 1.0.0.61 client sends it: the bytes of the 1.0.0.75 vector one-on-1-0-0-75, which reads the same.",
+  "bytes": "1000000000000000",
+  "fields": {
+    "command": 16,
+    "padding": "000000",
+    "netId": 0
+  }
+}
