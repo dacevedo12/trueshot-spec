@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpawnStart",
+  "version": "4.11.0.386",
+  "note": "Laid out as a 4.11.0.386 client takes it: the bytes of the 4.17.0.233 vector one-on-4-17, which reads the same.",
+  "bytes": "62 00000000 0000",
+  "fields": {
+    "command": 98,
+    "netId": 0,
+    "extendedCommand": null,
+    "botsOnOneSide": 0,
+    "botsOnTheOther": 0
+  }
+}

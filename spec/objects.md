@@ -382,9 +382,37 @@ enters and leaves a client's world.
 > | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | see below         |
 > | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
 
-<!-- holds from 3.11.0.306 up to 4.4.0.1858 -->
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
 
-> **In 3.11–4.3**
+> **In 3.11–3.12**
+>
+> | Identifier | Width                  | Formed                                                                                | No one            |
+> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
+> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set |
+> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295        |
+> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place    |
+> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                 |
+> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                 |
+> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | not recorded      |
+> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> | Identifier | Width                  | Formed                                                                                | No one                       |
+> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ---------------------------- |
+> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set            |
+> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295                   |
+> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place               |
+> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                            |
+> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                            |
+> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | zero has the client pick one |
+> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                            |
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
 >
 > | Identifier | Width                  | Formed                                                                                | No one            |
 > | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
@@ -468,9 +496,115 @@ these, it carries it whole, at the width above.
 
 ## How they relate
 
-A player is known by a player id. A server answers a client's `Register` with
-one `Registered` for every seat, and the one carrying the client's own player id
-gives the client its own client id.
+A player is known by a player id.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 

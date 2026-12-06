@@ -37,7 +37,7 @@
     },
     {
       "from": "0.9.25.36",
-      "until": "1.0.0.63",
+      "until": "1.0.0.61",
       "channel": "requests",
       "command": 129,
       "direction": "clientToServer",
@@ -52,6 +52,21 @@
       "note": "A client sends it for a Replication batch only where it holds every unit the batch names, or the batch names none."
     },
     {
+      "from": "1.0.0.61",
+      "until": "1.0.0.63",
+      "channel": "requests",
+      "command": 129,
+      "direction": "clientToServer",
+      "reliability": "unsequenced",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Which batch is being acknowledged, as the batch named itself."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.63",
       "until": "1.0.0.74",
       "channel": "requests",
@@ -64,12 +79,11 @@
           "type": "u32",
           "note": "Which batch is being acknowledged, as the batch named itself."
         }
-      ],
-      "note": "A client sends it for a Replication batch only where it holds every unit the batch names, or the batch names none."
+      ]
     },
     {
       "from": "1.0.0.74",
-      "until": "1.0.0.82",
+      "until": "1.0.0.75",
       "channel": "requests",
       "command": 133,
       "direction": "clientToServer",
@@ -84,7 +98,37 @@
       "note": "A client sends it for a Replication batch only where it holds every unit the batch names, or the batch names none."
     },
     {
+      "from": "1.0.0.75",
+      "until": "1.0.0.82",
+      "channel": "requests",
+      "command": 133,
+      "direction": "clientToServer",
+      "reliability": "unsequenced",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Which batch is being acknowledged, as the batch named itself."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "requests",
+      "command": 137,
+      "direction": "clientToServer",
+      "reliability": "unsequenced",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Which batch is being acknowledged, as the batch named itself."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "requests",
       "command": 137,

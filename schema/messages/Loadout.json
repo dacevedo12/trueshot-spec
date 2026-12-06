@@ -1611,6 +1611,114 @@
     },
     {
       "from": "3.6.0.388",
+      "until": "3.7.0.328",
+      "channel": "events",
+      "command": 41,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "Whether a client's shop is set up by the Loadout of its own champion, opening empty until that arrives, with no items, no suggested items and no builds, and drawn at a size that does not fit the screen, is not recorded. A server sends one for every champion at spawning, between SpawnStart and SpawnEnd. Whether it also says what the champion's wards look like is not recorded.",
+      "fields": [
+        {
+          "name": "runes",
+          "type": "array",
+          "count": 30,
+          "note": "The runes set before the match, thirty places in runs of nine, nine, nine and three. A place holds zero where nothing was set.",
+          "items": {
+            "name": "rune",
+            "type": "u32",
+            "note": "One rune, by the number the client knows it as."
+          }
+        },
+        {
+          "name": "summoners",
+          "type": "array",
+          "count": 2,
+          "note": "The spells in the champion's summoner slots, by the numbers their names give.",
+          "items": {
+            "name": "summoner",
+            "type": "u32",
+            "note": "One spell."
+          }
+        },
+        {
+          "name": "choices",
+          "type": "array",
+          "count": 80,
+          "note": "The choices made alongside them, one place each, and how far each was taken. A place stands empty where nothing was chosen.",
+          "items": {
+            "name": "choice",
+            "type": "struct",
+            "struct": "Choice"
+          }
+        },
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "Whether it is the player's account level is not recorded."
+        },
+        {
+          "name": "wardSkin",
+          "type": "u8",
+          "note": "Whether it says what the champion's wards look like is not recorded."
+        }
+      ]
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 41,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "Whether a client's shop is set up by the Loadout of its own champion, opening empty until that arrives, with no items, no suggested items and no builds, and drawn at a size that does not fit the screen, is not recorded. Whether it also says what the champion's wards look like is not recorded.",
+      "fields": [
+        {
+          "name": "runes",
+          "type": "array",
+          "count": 30,
+          "note": "The runes set before the match, thirty places in runs of nine, nine, nine and three. A place holds zero where nothing was set.",
+          "items": {
+            "name": "rune",
+            "type": "u32",
+            "note": "One rune, by the number the client knows it as."
+          }
+        },
+        {
+          "name": "summoners",
+          "type": "array",
+          "count": 2,
+          "note": "The spells in the champion's summoner slots, by the numbers their names give.",
+          "items": {
+            "name": "summoner",
+            "type": "u32",
+            "note": "One spell."
+          }
+        },
+        {
+          "name": "choices",
+          "type": "array",
+          "count": 80,
+          "note": "The choices made alongside them, one place each, and how far each was taken. A place stands empty where nothing was chosen.",
+          "items": {
+            "name": "choice",
+            "type": "struct",
+            "struct": "Choice"
+          }
+        },
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "Whether it is the player's account level is not recorded."
+        },
+        {
+          "name": "wardSkin",
+          "type": "u8",
+          "note": "Whether it says what the champion's wards look like is not recorded."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
       "until": "3.11.0.306",
       "channel": "events",
       "command": 41,
@@ -1823,7 +1931,7 @@
     },
     {
       "from": "4.4.0.1858",
-      "until": "4.11.0.386",
+      "until": "4.5.0.260",
       "channel": "events",
       "command": 41,
       "direction": "serverToClient",
@@ -1876,7 +1984,115 @@
       ]
     },
     {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 41,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "A client's shop is set up by the Loadout of its own champion: until that arrives the shop opens empty, with no items, no suggested items and no builds, and is drawn at a size that does not fit the screen. It also says what the champion's wards look like.",
+      "fields": [
+        {
+          "name": "runes",
+          "type": "array",
+          "count": 30,
+          "note": "The runes set before the match, thirty places in runs of nine, nine, nine and three. A place holds zero where nothing was set.",
+          "items": {
+            "name": "rune",
+            "type": "u32",
+            "note": "One rune, by the number the client knows it as."
+          }
+        },
+        {
+          "name": "summoners",
+          "type": "array",
+          "count": 2,
+          "note": "The spells in the champion's summoner slots, by the numbers their names give.",
+          "items": {
+            "name": "summoner",
+            "type": "u32",
+            "note": "One spell."
+          }
+        },
+        {
+          "name": "choices",
+          "type": "array",
+          "count": 80,
+          "note": "The choices made alongside them, one place each, and how far each was taken. A place stands empty where nothing was chosen.",
+          "items": {
+            "name": "choice",
+            "type": "struct",
+            "struct": "Choice"
+          }
+        },
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The player's account level."
+        },
+        {
+          "name": "wardSkin",
+          "type": "u8",
+          "note": "What the champion's wards look like."
+        }
+      ]
+    },
+    {
       "from": "4.11.0.386",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 42,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "note": "A client's shop is set up by the Loadout of its own champion: until that arrives the shop opens empty, with no items, no suggested items and no builds, and is drawn at a size that does not fit the screen. It also says what the champion's wards look like.",
+      "fields": [
+        {
+          "name": "runes",
+          "type": "array",
+          "count": 30,
+          "note": "The runes set before the match, thirty places in runs of nine, nine, nine and three. A place holds zero where nothing was set.",
+          "items": {
+            "name": "rune",
+            "type": "u32",
+            "note": "One rune, by the number the client knows it as."
+          }
+        },
+        {
+          "name": "summoners",
+          "type": "array",
+          "count": 2,
+          "note": "The spells in the champion's summoner slots, by the numbers their names give.",
+          "items": {
+            "name": "summoner",
+            "type": "u32",
+            "note": "One spell."
+          }
+        },
+        {
+          "name": "choices",
+          "type": "array",
+          "count": 80,
+          "note": "The choices made alongside them, one place each, and how far each was taken. A place stands empty where nothing was chosen.",
+          "items": {
+            "name": "choice",
+            "type": "struct",
+            "struct": "Choice"
+          }
+        },
+        {
+          "name": "level",
+          "type": "u8",
+          "note": "The player's account level."
+        },
+        {
+          "name": "wardSkin",
+          "type": "u8",
+          "note": "What the champion's wards look like."
+        }
+      ]
+    },
+    {
+      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "events",
       "command": 42,

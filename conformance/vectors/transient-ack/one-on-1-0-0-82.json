@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "TransientAck",
+  "version": "1.0.0.82",
+  "note": "Laid out as a 1.0.0.82 client sends it: the bytes of the 1.0.0.96 vector one-on-1-0-0-96, which reads the same.",
+  "bytes": "890000000007000000",
+  "fields": {
+    "command": 137,
+    "netId": 0,
+    "syncId": 7
+  }
+}

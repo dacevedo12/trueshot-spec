@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CapturePointChanged",
+  "version": "3.03.0.198",
+  "note": "Laid out as a 3.03.0.198 client takes it: the values of the 3.01.0.1 vector none-on-3-01.",
+  "bytes": "d3000000000001410040020000000000",
+  "fields": {
+    "command": 211,
+    "netId": 0,
+    "point": 0,
+    "unit": 1073758465,
+    "resourceKind": 2,
+    "side": 0,
+    "change": 0
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "WaypointGroup",
+  "version": "1.0.0.124",
+  "note": "Laid out as a 1.0.0.124 client takes it: the bytes of the 1.0.0.126 vector one-on-1-0-0-126, which reads the same.",
+  "bytes": "64000000000200000001000100020001000040010047f5d3f43bf7d3f4",
+  "fields": {
+    "command": 100,
+    "movementCount": 1,
+    "movements": [
+      {
+        "header": {
+          "hasTeleportToken": 1,
+          "pointCount": 2,
+          "unused": 0,
+          "unusedHigh": 0
+        },
+        "path": {
+          "firstX": -2745,
+          "firstZ": -2861,
+          "flags": [
+            {
+              "xIsStep": 0,
+              "zIsStep": 0
+            }
+          ],
+          "steps": [
+            {
+              "xStep": null,
+              "xWhole": -2245,
+              "zStep": null,
+              "zWhole": -2861
+            }
+          ],
+          "teleportToken": 1,
+          "unit": 1073741825
+        }
+      }
+    ],
+    "netId": 0,
+    "syncId": 2
+  }
+}

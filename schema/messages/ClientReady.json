@@ -26,6 +26,46 @@
     },
     {
       "from": "0.9.25.24",
+      "until": "1.0.0.61",
+      "channel": "requests",
+      "command": 16,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "What a client sends once it has loaded and is ready to play. The message is the header alone. A client sends it at once on SpawnEnd."
+    },
+    {
+      "from": "1.0.0.61",
+      "until": "1.0.0.74",
+      "channel": "requests",
+      "command": 16,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "What a client sends once it has loaded and is ready to play. The message is the header alone."
+    },
+    {
+      "from": "1.0.0.74",
+      "until": "1.0.0.75",
+      "channel": "requests",
+      "command": 16,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "What a client sends once it has loaded and is ready to play. The message is the header alone. A client sends it at once on SpawnEnd."
+    },
+    {
+      "from": "1.0.0.75",
+      "until": "1.0.0.86",
+      "channel": "requests",
+      "command": 16,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [],
+      "note": "What a client sends once it has loaded and is ready to play. The message is the header alone."
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "requests",
       "command": 16,

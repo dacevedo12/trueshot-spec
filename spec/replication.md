@@ -12,21 +12,55 @@
 >
 > With `Replication` a server states what has changed about the units a client can see: for each unit, the groups of values it carries and which values of each follow. What the values are follows from the unit.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–1.0.0.126**
+> **In 0.9.25.24–1.0.0.60**
 >
-> The groups follow in the order 0 to 4, and nothing gives a group's length:
-> each value is four bytes, so a group takes four bytes for its set of values and
-> four for each bit that set has set.
+> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
 >
-> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it
-> stands.
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
 >
-> A client passes over a set bit its table has no row for, and a group its table
-> has none of, by their four bytes each, without taking anything from them. It
-> passes over the values of a unit whose kind has no table the same way, and
-> still answers the batch.
+> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way, and still answers the batch.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
+>
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
+>
+> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
+>
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
+>
+> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way, and still answers the batch.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
+>
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
+>
+> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+
+> **In 1.0.0.86–1.0.0.126**
+>
+> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
+>
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
+>
+> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way, and still answers the batch.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.132 -->
 
@@ -39,21 +73,35 @@
 > Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it
 > stands.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 1.0.0.132–1.0.0.140**
+> **In 1.0.0.132**
 >
-> The groups follow in the order 0 to 4, and nothing gives a group's length:
-> each value is four bytes, so a group takes four bytes for its set of values and
-> four for each bit that set has set.
+> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
 >
-> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it
-> stands.
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
 >
-> A client passes over a set bit its table has no row for, and a group its table
-> has none of, by their four bytes each, without taking anything from them. It
-> passes over the values of a unit whose kind has no table the same way, and
-> still answers the batch.
+> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way, and still answers the batch.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
+>
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
+>
+> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
+>
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
+>
+> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way, and still answers the batch.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
@@ -191,18 +239,155 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > Which batches of values a client takes, and how it answers them.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.25.24–1.0.0.60**
 >
 > `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 0.9.25.24–1.0.0.126**
+> **In 1.0.0.74**
 >
-> A client answers a batch with `TransientAck` only where it holds every unit
-> the batch names, whether or not it took the values.
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+
+> **In 1.0.0.86–1.0.0.126**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> A client answers a batch with `TransientAck` only where it holds every unit the batch names, whether or not it took the values.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client answers a batch with `TransientAck` only where it holds every unit the batch names, whether or not it took the values.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+
+> **In 1.0.0.86–1.0.0.126**
+>
+> A client answers a batch with `TransientAck` only where it holds every unit the batch names, whether or not it took the values.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -218,15 +403,33 @@ Which table a unit answers to follows from the message that put it on the field 
 > A client answers a batch with `TransientAck` only where it holds every unit
 > the batch names, whether or not it took the values.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.25.24–1.0.0.126**
+> **In 0.9.25.24–1.0.0.60**
 >
 > A client answers a batch as soon as it arrives, within the spawn run or not.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 1.0.0.132–1.0.0.140**
+> **In 1.0.0.74**
+>
+> A client answers a batch as soon as it arrives, within the spawn run or not.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+
+> **In 1.0.0.86–1.0.0.126**
+>
+> A client answers a batch as soon as it arrives, within the spawn run or not.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> A client answers a batch as soon as it arrives, within the spawn run or not.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
 >
 > A client answers a batch as soon as it arrives, within the spawn run or not.
 
@@ -279,9 +482,15 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > A client takes a batch on the clock, events and transient channels alike.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.17–4.20**
+> **In 4.17**
+>
+> A client answers a batch as soon as it arrives, within the spawn run or not.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > A client answers a batch as soon as it arrives, within the spawn run or not.
 
