@@ -168,11 +168,89 @@
 
 > **In 0.9.22.14–0.9.25.20**
 >
-> In the tutorial, a server can open the tutorial's popup (`TutorialPopup`), which the client answers with `TutorialPopupClosed`.
+> In the tutorial, a server can open the tutorial's popup (`TutorialPopup`).
 
-<!-- holds from 0.9.25.21 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.21 up to 0.9.25.24 -->
 
-> **In 0.9.25.21–4.20**
+> **In 0.9.25.21–0.9.25.23**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`).
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`), which the client answers with `TutorialPopupClosed`.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`).
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`), which the client answers with `TutorialPopupClosed`.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`).
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`), which the client answers with `TutorialPopupClosed`.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`).
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`), which the client answers with `TutorialPopupClosed`.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`).
+
+<!-- holds from 1.0.0.110 up to 3.04.0.78 -->
+
+> **In 1.0.0.110–3.03**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`), which the client answers with `TutorialPopupClosed`.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`).
+
+<!-- holds from 3.6.0.388 up to 4.5.0.260 -->
+
+> **In 3.6–4.4**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`), which the client answers with `TutorialPopupClosed`.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`).
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
 >
 > In the tutorial, a server can put lines of the client's own text in its chat (`TutorialChatLine`) and open the tutorial's popup (`TutorialPopup`), which the client answers with `TutorialPopupClosed`.
 

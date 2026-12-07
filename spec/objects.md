@@ -884,9 +884,207 @@ A player is known by a player id.
 > A server MUST send that `Registered` before any create message, because a
 > client given a create message before it has its own client id stops.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–0.9.25.23**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names a player by player id and by client id.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
 
@@ -2362,8 +2560,11 @@ A client holds an object from the message that creates it until the message, or 
 
 What a map holds, a client holds from the moment it loads the map.
 
-Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says
-what each message that takes a unit out of view does.
+<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
+
+> **In 0.8.13.26–4.20**
+>
+> Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says what each message that takes a unit out of view does.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -2863,9 +3064,21 @@ A message whose header names a net id the client does not hold, or whose body
 names one it needs, does nothing, and the client answers nothing for it.
 Creating messages are the exception, and so are the messages below.
 
-<!-- holds from 0.9.22.14 up to 1.0.0.144 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
-> **In 0.9.22.14–1.0.0.143**
+> **In 0.9.25.24–1.0.0.60**
+>
+> - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.144 -->
+
+> **In 1.0.0.86–1.0.0.143**
 >
 > - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
 
@@ -2876,9 +3089,24 @@ Creating messages are the exception, and so are the messages below.
 > - `CreateFollower` does nothing where the unit it follows is not held.
 > - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
 
-<!-- holds from 3.01.0.1 up to 4.21.0.0 -->
+<!-- holds from 3.01.0.1 up to 4.18.0.271 -->
 
-> **In 3.01–4.20**
+> **In 3.01–4.17**
+>
+> - `CreateFollower` does nothing where the unit it follows is not held.
+> - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
+> - `SoundPlayed` naming an owner the client does not hold plays the sound with no place.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> - `CreateFollower` does nothing where the unit it follows is not held.
+> - `SoundPlayed` naming an owner the client does not hold plays the sound with no place.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > - `CreateFollower` does nothing where the unit it follows is not held.
 > - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.

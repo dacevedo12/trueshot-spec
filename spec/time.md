@@ -260,12 +260,6 @@ A server can report the round trip it measured with `ClockConvergence`.
 > Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
 > plus 0.1 times the round trip it reports.
 
-<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
-
-> **In 0.9.22.14–0.9.25.23**
->
-> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was plus 0.1 times the round trip it reports.
-
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
@@ -286,24 +280,12 @@ A server can report the round trip it measured with `ClockConvergence`.
 > Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
 > plus 0.1 times the round trip it reports.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
-
-> **In 1.0.0.61–1.0.0.73**
->
-> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was plus 0.1 times the round trip it reports.
-
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
 > Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
 > plus 0.1 times the round trip it reports.
-
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
-
-> **In 1.0.0.75–1.0.0.85**
->
-> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was plus 0.1 times the round trip it reports.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -312,24 +294,12 @@ A server can report the round trip it measured with `ClockConvergence`.
 > Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
 > plus 0.1 times the round trip it reports.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was plus 0.1 times the round trip it reports.
-
 <!-- holds from 1.0.0.96 up to 1.0.0.127 -->
 
 > **In 1.0.0.96–1.0.0.126**
 >
 > Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
 > plus 0.1 times the round trip it reports.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> Each `ClockConvergence` sets a client's allowance to 0.8 times what it was plus 0.1 times the round trip it reports.
 
 <!-- holds from 1.0.0.132 up to 3.11.0.306 -->
 

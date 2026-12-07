@@ -910,7 +910,7 @@ sells.
 
 > **In 1.0.0.75–1.0.0.85**
 >
-> A server can also report an item used (`ItemUsed`).
+> A server can report an item used (`ItemUsed`).
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -922,7 +922,7 @@ sells.
 
 > **In 1.0.0.87–1.0.0.95**
 >
-> A server can also report an item used (`ItemUsed`).
+> A server can report an item used (`ItemUsed`).
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -934,7 +934,7 @@ sells.
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> A server can also set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
+> A server can set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -946,7 +946,7 @@ sells.
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> A server can also set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
+> A server can set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -958,7 +958,7 @@ sells.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> A server can also set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
+> A server can set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -970,7 +970,7 @@ sells.
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> A server can also set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
+> A server can set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -982,7 +982,7 @@ sells.
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> A server can also set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
+> A server can set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -994,7 +994,7 @@ sells.
 
 > **In 1.0.0.151–3.02**
 >
-> A server can also set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
+> A server can set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -1006,7 +1006,7 @@ sells.
 
 > **In 3.04–3.5**
 >
-> A server can also set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
+> A server can set a slot (`InventorySlot`) or report an item used (`ItemUsed`).
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -1018,7 +1018,7 @@ sells.
 
 > **In 3.7–3.8**
 >
-> A server can also set a slot (`InventorySlot`), change an item's charges (`ItemCharges`) or report an item used (`ItemUsed`).
+> A server can set a slot (`InventorySlot`), change an item's charges (`ItemCharges`) or report an item used (`ItemUsed`).
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -1751,11 +1751,17 @@ sells.
 >
 > How the shop is closed.
 
-<!-- holds from 0.9.22.14 up to 4.4.0.1858 -->
+<!-- holds from 0.9.22.14 up to 3.14.0.700 -->
 
-> **In 0.9.22.14–4.3**
+> **In 0.9.22.14–3.13**
 >
 > `CloseShop` closes the shop where it is open. Input locks close it too (see [The interface](interface.md#input)).
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> `CloseShop` closes the shop where it is open.
 
 <!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
 

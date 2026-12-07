@@ -276,169 +276,247 @@ A client's first payload is `Register`, on the registration channel.
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> A client waits for the answer naming its own player id as long as it takes,
-> and offers its player no choice.
+> A client waits for the `Registered` naming its own player id as long as it takes, and offers its player no choice.
 
-<!-- holds from 0.9.25.24 up to 3.7.0.328 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
-> **In 0.9.25.24–3.6**
+> **In 0.9.25.24–0.9.25.35**
 >
-> A client waits 30 seconds for the answer naming its own player id. Then it
-> offers its player to wait another 30 seconds or to give up, and leaves on
-> giving up.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 3.10–3.13**
+> **In 1.0.0.25–1.0.0.60**
 >
-> A client waits 30 seconds for the answer naming its own player id. Then it
-> offers its player to wait another 30 seconds or to give up, and leaves on
-> giving up.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
-> **In 4.4–4.17**
+> **In 1.0.0.74**
 >
-> A client waits 30 seconds for the answer naming its own player id. Then it
-> offers its player to wait another 30 seconds or to give up, and leaves on
-> giving up.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
-> **In 4.20**
+> **In 1.0.0.86**
 >
-> Whether a client waits 30 seconds for the answer naming its own player id,
-> then offers its player to wait another 30 seconds or to give up, and leaves on
-> giving up, is not recorded.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 3.10–3.13**
+> **In 1.0.0.96**
 >
-> The first answer for a client id stands, and a later one for the same client
-> id changes nothing.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
-> **In 4.3**
+> **In 1.0.0.110**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 4.2**
+> **In 1.0.0.126**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 4.1**
+> **In 1.0.0.132**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 3.15**
+> **In 1.0.0.140**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 3.14**
+> **In 1.0.0.150**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
 >
-> The first answer for a client id stands, and a later one for the same client
-> id changes nothing.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> The first answer for a client id stands, and a later one for the same client
-> id changes nothing.
+> A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 4.4–4.17**
+> **In 4.20**
 >
-> A client uses which client id stands for which player for names, sides and loading cards. It takes an answer whenever it arrives, while loading or in play.
+> Whether a client waits 30 seconds for the `Registered` naming its own player id, then offers its player to wait another 30 seconds or to give up, and leaves on giving up, is not recorded.
+
+<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+
+> **In 3.10–3.13**
+>
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+
+> **In 4.3**
+>
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+
+> **In 4.1**
+>
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client uses which client id stands for which player for names, sides and loading cards. It takes a `Registered` whenever it arrives, while loading or in play.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A client uses which client id stands for which player for names, sides and loading cards.
 
 <!-- holds from 4.9.0.239 up to 4.10.0.369 -->
 
 > **In 4.9**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.8.0.189 up to 4.9.0.239 -->
 
 > **In 4.8**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.7.0.296 up to 4.8.0.189 -->
 
 > **In 4.7**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.6.0.193 up to 4.7.0.296 -->
 
 > **In 4.6**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.5.0.260 up to 4.6.0.193 -->
 
 > **In 4.5**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.16.0.238 up to 4.17.0.233 -->
 
 > **In 4.16**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.15.0.238 up to 4.16.0.238 -->
 
 > **In 4.15**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.14.0.362 up to 4.15.0.238 -->
 
 > **In 4.14**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.13.0.265 up to 4.14.0.362 -->
 
 > **In 4.13**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.12.0.356 up to 4.13.0.265 -->
 
 > **In 4.12**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.11.0.386 up to 4.12.0.356 -->
 
 > **In 4.11**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
 <!-- holds from 4.10.0.369 up to 4.11.0.386 -->
 
 > **In 4.10**
 >
-> The first answer for a client id stands, and a later one for the same client id changes nothing.
+> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client uses which client id stands for which player for names, sides and loading cards. It takes a `Registered` whenever it arrives, while loading or in play.
 
 ## Asking whether a server is ready
 
@@ -2699,10 +2777,217 @@ A run carries:
 
 A client takes them in any order within the run.
 
-A run MUST carry at least the `CreateChampion` carrying the client's own client
-id, and `SpawnEnd`. Given only those, a client still enters play, showing its
-champion's portrait, health, resource and spells; [Vision](vision.md) says when
-it draws the champion on the field.
+A run MUST carry at least the `CreateChampion` carrying the client's own client id, and `SpawnEnd`.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
