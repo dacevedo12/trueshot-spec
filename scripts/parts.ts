@@ -1300,8 +1300,13 @@ function changesPart(prev: Range, range: Range): string[] {
               : k > 0
                 ? `… ${u.text}`
                 : u.text;
+      // A passage that no longer holds can link to a section that shows only
+      // on the other side, so its links name the chapter alone.
+      const shown = is
+        ? named
+        : named.replace(/\]\(([a-z-]+\.md)#[a-z0-9-]+\)/g, "]($1)");
       passageLines.push(
-        `- In the [${chapter}](${chapter}.md) chapter, a passage holds for ${is ? C : P} and not ${is ? P : C}: ${quote(named)}`,
+        `- In the [${chapter}](${chapter}.md) chapter, a passage holds for ${is ? C : P} and not ${is ? P : C}: ${quote(shown)}`,
       );
     }
   section("Chapters", passageLines);
