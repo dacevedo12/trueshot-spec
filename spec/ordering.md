@@ -539,12 +539,6 @@ for. Each family keeps its own numbers, and compares them in its own way.
 A statement a client does not take changes nothing; what follows it still
 applies.
 
-<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
-
-> **In 0.9.22.14–0.9.25.23**
->
-> For replication, a server MUST give each batch carrying a unit a number greater than the last batch carrying that unit, and MUST NOT give one 0.
-
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
 > **In 0.9.25.24–1.0.0.60**

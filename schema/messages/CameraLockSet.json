@@ -293,8 +293,7 @@
           "type": "u8",
           "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
         }
-      ],
-      "note": "While the game holds a forced lock, it keeps the byte and sends it only as that lock lifts."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -309,8 +308,7 @@
           "type": "u8",
           "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
         }
-      ],
-      "note": "While the game holds a forced lock, it keeps the byte and sends it only as that lock lifts."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -325,8 +323,7 @@
           "type": "u8",
           "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
         }
-      ],
-      "note": "While the game holds a forced lock, it keeps the byte and sends it only as that lock lifts."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -341,8 +338,7 @@
           "type": "u8",
           "note": "Nonzero to lock the camera, zero to free it; a client tests the whole byte, so any set bit locks it."
         }
-      ],
-      "note": "While the game holds a forced lock, it keeps the byte and sends it only as that lock lifts."
+      ]
     },
     {
       "from": "1.0.0.126",

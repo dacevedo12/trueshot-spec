@@ -720,8 +720,7 @@
         },
         {
           "name": "activate",
-          "type": "u8",
-          "note": "Nonzero readies the item's own spell, in the slot four past the item's, and has the client answer with RemoveItem for it."
+          "type": "u8"
         }
       ]
     },
@@ -750,8 +749,7 @@
         },
         {
           "name": "activate",
-          "type": "u8",
-          "note": "Nonzero readies the item's own spell, in the slot four past the item's, and has the client answer with RemoveItem for it."
+          "type": "u8"
         },
         {
           "name": "how",

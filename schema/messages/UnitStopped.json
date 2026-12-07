@@ -407,7 +407,8 @@
           "type": "i32",
           "note": "The unit's movement count. A client drops the message where it is behind the last the unit took by less than 1073741824."
         }
-      ]
+      ],
+      "note": "This message, Path, PathWithSpeed, WaypointGroup and WaypointGroupAtSpeed share one count per unit, starting at -1."
     },
     {
       "from": "1.0.0.86",
@@ -1133,7 +1134,8 @@
           "type": "i32",
           "note": "The unit's movement count."
         }
-      ]
+      ],
+      "note": "This message, PathWithSpeed and Path share one count per unit, starting at -1."
     },
     {
       "from": "3.10.0.237",
@@ -1224,7 +1226,8 @@
           "type": "i32",
           "note": "The unit's movement count."
         }
-      ]
+      ],
+      "note": "This message, PathWithSpeed and Path share one count per unit, starting at -1."
     },
     {
       "from": "3.13.0.399",
@@ -1315,7 +1318,8 @@
           "type": "i32",
           "note": "The unit's movement count."
         }
-      ]
+      ],
+      "note": "This message, PathWithSpeed and Path share one count per unit, starting at -1."
     },
     {
       "from": "4.11.0.386",
@@ -1360,7 +1364,8 @@
           "type": "i32",
           "note": "The unit's movement count."
         }
-      ]
+      ],
+      "note": "This message, PathWithSpeed and Path share one count per unit, starting at -1."
     },
     {
       "from": "4.17.0.233",
@@ -1451,7 +1456,8 @@
           "type": "i32",
           "note": "The unit's movement count."
         }
-      ]
+      ],
+      "note": "This message, PathWithSpeed and Path share one count per unit, starting at -1."
     },
     {
       "from": "4.20.0.315",

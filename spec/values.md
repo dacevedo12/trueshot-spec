@@ -5,9 +5,9 @@ item and effect slots are numbered.
 
 ## Sides
 
-<!-- holds from 0.8.13.26 up to 1.0.0.25 -->
+<!-- holds from 0.8.13.26 up to 0.9.25.36 -->
 
-> **In 0.8.13.26–1.0.0.24**
+> **In 0.8.13.26–0.9.25.35**
 >
 > A side is 100 or 200, for the two sides that play, or 300 for what belongs to neither, such as a monster of no side.
 
