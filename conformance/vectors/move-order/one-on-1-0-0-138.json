@@ -4,12 +4,13 @@
   "message": "MoveOrder",
   "version": "1.0.0.138",
   "note": "Laid out as a 1.0.0.138 client sends it.",
-  "bytes": "78010000400100007a440080bb440000000001000100010000400000000000",
+  "bytes": "78010000400100007a44000000000080bb440000000001000100010000400000000000",
   "fields": {
     "command": 120,
     "netId": 1073741825,
     "kind": 1,
     "targetX": 1000,
+    "targetY": 0,
     "targetZ": 1500,
     "target": 0,
     "movement": {

@@ -1100,7 +1100,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it for a champion, a minion, a turret, a map prop or another unit with a mind, past the end of the message where it is missing, so a server sends it for those; for a building or a missile it ends after the carried messages.",
+          "note": "The unit's health. A server sends it for a champion, a minion, a turret, a map prop or another unit with a mind: for those, a message without it has no defined effect. For a building or a missile the message ends after the carried messages.",
           "fields": [
             {
               "name": "maxHealth",
@@ -1274,7 +1274,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it for every unit with a mind, taking what lies past the message's end where the message ends after the carried messages, and none for a building or a missile.",
+          "note": "The unit's health. A client reads it for every unit with a mind, and none for a building or a missile; for a unit with a mind, a message that ends after the carried messages has no defined effect.",
           "fields": [
             {
               "name": "maxHealth",
@@ -1390,7 +1390,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it for every unit with a mind, taking what lies past the message's end where the message ends after the carried messages, and none for a building.",
+          "note": "The unit's health. A client reads it for every unit with a mind, and none for a building; for a unit with a mind, a message that ends after the carried messages has no defined effect.",
           "fields": [
             {
               "name": "maxHealth",
@@ -2061,7 +2061,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. For a unit it holds, a client reads it after the carried messages whatever the message's length, so a message that ends early is read past its end. It skips it for a unit it does not hold.",
+          "note": "The unit's health. For a unit it holds, a client reads it after the carried messages; a message that ends before it has no defined effect. It skips it for a unit it does not hold.",
           "fields": [
             {
               "name": "maxHealth",
