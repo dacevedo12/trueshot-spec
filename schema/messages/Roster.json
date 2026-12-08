@@ -587,7 +587,7 @@
         {
           "name": "sideRoom",
           "type": "u32",
-          "note": "How many seats the first side has room for, and so how many leading places of side a client copies. A server sends at most 24: a client refuses a count above 48 and keeps the one before, and for 25 to 48 copies on past the side's places into the fields after them."
+          "note": "How many seats the first side has room for, and so how many leading places of side a client copies. A server sends at most 24: a client refuses a count above 48 and keeps the one before, and one from 25 to 48 has no defined effect."
         },
         {
           "name": "otherSideRoom",
@@ -1052,7 +1052,7 @@
         {
           "name": "sideRoom",
           "type": "u32",
-          "note": "How many seats the first side has room for. A client refuses a room above 48 and keeps the one it had; one from 25 to 48 has it read past the side's 24 places into what follows."
+          "note": "How many seats the first side has room for. A client refuses a room above 48 and keeps the one it had; one from 25 to 48 has no defined effect."
         },
         {
           "name": "otherSideRoom",

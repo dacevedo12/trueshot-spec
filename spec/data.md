@@ -15,9 +15,18 @@ match from them, and figures from elsewhere disagree with what it shows.
 > - **The ground**: the grid a map's units walk on, which a server needs to find paths.
 > - **The figures**: each champion's base statistics, each item's price and what it is built from, and each spell's cooldowns, costs and ranges, which a server states through [replication](replication.md) and `SpellCast`.
 
-<!-- holds from 1.0.0.83 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
 
-> **In 1.0.0.83–4.20**
+> **In 1.0.0.83–1.0.0.85**
+>
+> - **The buildings of a map**: the names a client knows its turrets, inhibitors and nexuses by, from which [Objects and identifiers](objects.md) works out the identifier of each.
+> - **The spawn points**: where each side's champions begin.
+> - **The ground**: the grid a map's units walk on, which a server needs to find paths, and from which a compact path takes its origin.
+> - **The figures**: each champion's base statistics, each item's price and what it is built from, and each spell's cooldowns, costs and ranges, which a server states through [replication](replication.md) and `SpellCast`.
+
+<!-- holds from 1.0.0.86 up to 4.21.0.0 -->
+
+> **In 1.0.0.86–4.20**
 >
 > - **The buildings of a map**: the names a client knows its turrets, inhibitors and nexuses by, from which [Objects and identifiers](objects.md) works out the identifier of each.
 > - **The spawn points**: where each side's champions begin.

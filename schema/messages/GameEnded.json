@@ -1031,8 +1031,13 @@
               "note": "Set where side 100 won, clear where side 200 did."
             },
             {
+              "name": "surrendered",
+              "width": 1,
+              "note": "Set aside for a match ended by surrender. It has no effect."
+            },
+            {
               "name": "unused",
-              "width": 7,
+              "width": 6,
               "note": "Unused; a server writes zero."
             }
           ]

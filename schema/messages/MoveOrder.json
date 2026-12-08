@@ -2828,6 +2828,11 @@
           "note": "Where the order points, along one ground axis. Carried in world units rather than in the units a path uses."
         },
         {
+          "name": "targetY",
+          "type": "f32",
+          "note": "The height of the place ordered."
+        },
+        {
           "name": "targetZ",
           "type": "f32",
           "note": "Where the order points, along the other."
@@ -3036,7 +3041,7 @@
                 {
                   "name": "unused",
                   "width": 15,
-                  "note": "A client sends whatever it held in these bits; they carry no meaning, and a server ignores them."
+                  "note": "A client sends anything in these bits; they carry no meaning, and a server ignores them."
                 },
                 {
                   "name": "pointCount",
@@ -3046,7 +3051,7 @@
                 {
                   "name": "unusedHigh",
                   "width": 9,
-                  "note": "A client sends whatever it held in these bits; they carry no meaning, and a server ignores them."
+                  "note": "A client sends anything in these bits; they carry no meaning, and a server ignores them."
                 }
               ]
             },
@@ -3190,6 +3195,11 @@
           "note": "Where the order points, along one ground axis. Carried in world units rather than in the units a path uses."
         },
         {
+          "name": "targetY",
+          "type": "f32",
+          "note": "The height of the place ordered."
+        },
+        {
           "name": "targetZ",
           "type": "f32",
           "note": "Where the order points, along the other."
@@ -3208,6 +3218,57 @@
     },
     {
       "from": "1.0.0.144",
+      "until": "1.0.0.148",
+      "channel": "requests",
+      "command": 114,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What is being asked for.",
+          "values": {
+            "2": {
+              "name": "moveToPosition"
+            },
+            "3": {
+              "name": "attack"
+            },
+            "10": {
+              "name": "stop"
+            }
+          }
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "Where the order points, along one ground axis. Carried in world units rather than in the units a path uses."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "The height of the place ordered."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "Where the order points, along the other."
+        },
+        {
+          "name": "target",
+          "type": "u32"
+        },
+        {
+          "name": "movement",
+          "type": "struct",
+          "struct": "Movement"
+        }
+      ],
+      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+    },
+    {
+      "from": "1.0.0.148",
       "until": "1.0.0.150",
       "channel": "requests",
       "command": 114,

@@ -379,7 +379,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "The count of circles that follow. Where it is larger than the circles carried, a client reads one more circle from past the end of the message."
+          "note": "The count of circles that follow. A count larger than the circles carried has no defined effect."
         },
         {
           "name": "syncId",

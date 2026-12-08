@@ -12,9 +12,27 @@ leaves height out, a receiving end takes it from the ground beneath.
 
 A position travels as a 32-bit float on each axis unless its definition says otherwise.
 
-<!-- holds from 1.0.0.83 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
 
-> **In 1.0.0.83–4.20**
+> **In 1.0.0.83–1.0.0.85**
+>
+> Where the paths of `Movement` and `MovementAtSpeed` are compact, they carry their points as integers measured from the map's origin.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> Where the paths of `Movement` and `MovementAtSpeed` are compact, they carry their points as integers measured from the map's origin, and [Movement](movement.md) says how those points are worked out.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> Where the paths of `Movement` and `MovementAtSpeed` are compact, they carry their points as integers measured from the map's origin.
+
+<!-- holds from 1.0.0.96 up to 4.21.0.0 -->
+
+> **In 1.0.0.96–4.20**
 >
 > Where the paths of `Movement` and `MovementAtSpeed` are compact, they carry their points as integers measured from the map's origin, and [Movement](movement.md) says how those points are worked out.
 
@@ -423,9 +441,15 @@ A champion carries no facing of its own when created.
 
 A client takes a map's buildings (see [Objects and identifiers](objects.md)) and spawn positions from its own data (see [The client's data](data.md)), and can load only a map it has data for.
 
-<!-- holds from 1.0.0.83 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
 
-> **In 1.0.0.83–4.20**
+> **In 1.0.0.83–1.0.0.85**
+>
+> A compact path takes its origin from the same data.
+
+<!-- holds from 1.0.0.86 up to 4.21.0.0 -->
+
+> **In 1.0.0.86–4.20**
 >
 > A compact path takes its origin from the same data (see [Movement](movement.md)).
 

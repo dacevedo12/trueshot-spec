@@ -6,47 +6,6 @@
   "revisions": [
     {
       "from": "3.11.0.306",
-      "until": "3.12.0.251",
-      "channel": "events",
-      "command": 275,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "kind",
-          "type": "u8",
-          "note": "The kind.",
-          "values": {
-            "0": {
-              "name": "mana"
-            },
-            "1": {
-              "name": "energy"
-            },
-            "2": {
-              "name": "none"
-            },
-            "3": {
-              "name": "shield"
-            },
-            "4": {
-              "name": "battleFury"
-            },
-            "5": {
-              "name": "dragonFury"
-            },
-            "6": {
-              "name": "rage"
-            },
-            "7": {
-              "name": "heat"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "from": "3.12.0.251",
       "until": "3.15.0.244",
       "channel": "events",
       "command": 275,
