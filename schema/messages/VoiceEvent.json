@@ -38,8 +38,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         }
       ]
     },
@@ -82,8 +81,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         }
       ]
     },
@@ -126,8 +124,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         }
       ]
     },
@@ -148,8 +145,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         }
       ]
     },
@@ -192,8 +188,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         }
       ]
     },
@@ -214,8 +209,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Bit 0 set asks the client to send VoiceEventDone once the event has finished playing."
+          "type": "u8"
         }
       ]
     },
@@ -461,8 +455,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "handle",
@@ -495,8 +488,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "handle",
@@ -529,8 +521,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "handle",
@@ -563,8 +554,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "Nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "handle",
@@ -793,8 +783,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
@@ -842,8 +831,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
@@ -989,8 +977,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
@@ -1087,8 +1074,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
@@ -1234,8 +1220,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
@@ -1283,8 +1268,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",
@@ -1381,8 +1365,7 @@
         },
         {
           "name": "callback",
-          "type": "u8",
-          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played."
+          "type": "u8"
         },
         {
           "name": "kind",

@@ -148,6 +148,37 @@
     },
     {
       "from": "1.0.0.110",
+      "until": "1.0.0.111",
+      "channel": "requests",
+      "command": 5,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "handle",
+          "type": "u32",
+          "note": "The number the VoiceEvent carried."
+        }
+      ],
+      "note": "A client sends it at once where it could not play the event."
+    },
+    {
+      "from": "1.0.0.111",
+      "until": "1.0.0.126",
+      "channel": "requests",
+      "command": 5,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "handle",
+          "type": "u32",
+          "note": "The number the VoiceEvent carried."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.126",
       "until": "1.0.0.133",
       "channel": "requests",
       "command": 5,

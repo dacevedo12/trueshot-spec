@@ -1269,7 +1269,7 @@ against.
 
 > **In 0.9.25.36–1.0.0.24**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
@@ -1281,7 +1281,7 @@ against.
 
 > **In 1.0.0.61–1.0.0.73**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
@@ -1293,7 +1293,7 @@ against.
 
 > **In 1.0.0.75–1.0.0.85**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -1305,7 +1305,7 @@ against.
 
 > **In 1.0.0.87–1.0.0.95**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -1317,7 +1317,7 @@ against.
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -1329,7 +1329,7 @@ against.
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -1341,7 +1341,7 @@ against.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -1353,7 +1353,7 @@ against.
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1365,7 +1365,7 @@ against.
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -1377,7 +1377,7 @@ against.
 
 > **In 1.0.0.151–3.02**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -1389,7 +1389,7 @@ against.
 
 > **In 3.04–3.5**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -1401,7 +1401,7 @@ against.
 
 > **In 3.7–3.9**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -1413,7 +1413,7 @@ against.
 
 > **In 3.11–3.12**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -1425,7 +1425,7 @@ against.
 
 > **In 3.14–4.3**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -1437,7 +1437,7 @@ against.
 
 > **In 4.5–4.16**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -1449,7 +1449,7 @@ against.
 
 > **In 4.18–4.19**
 >
-> A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)).
+> A server ends the match with `GameEnded`, saying which side won.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

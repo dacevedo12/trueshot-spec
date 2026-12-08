@@ -15,12 +15,24 @@ shop by the champion's level.
 > `Loadout` does nothing to the shop: a client fills its shop from its own data,
 > and takes the items it suggests from its champion's own data.
 
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> `Loadout` does nothing to the shop.
+
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
 >
 > `Loadout` does nothing to the shop: a client fills its shop from its own data,
 > and takes the items it suggests from its champion's own data.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> `Loadout` does nothing to the shop.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
@@ -29,12 +41,24 @@ shop by the champion's level.
 > `Loadout` does nothing to the shop: a client fills its shop from its own data,
 > and takes the items it suggests from its champion's own data.
 
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `Loadout` does nothing to the shop.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
 > `Loadout` does nothing to the shop: a client fills its shop from its own data,
 > and takes the items it suggests from its champion's own data.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> `Loadout` does nothing to the shop.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -43,12 +67,24 @@ shop by the champion's level.
 > `Loadout` does nothing to the shop: a client fills its shop from its own data,
 > and takes the items it suggests from its champion's own data.
 
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `Loadout` does nothing to the shop.
+
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
 > `Loadout` does nothing to the shop: a client fills its shop from its own data,
 > and takes the items it suggests from its champion's own data.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `Loadout` does nothing to the shop.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -57,6 +93,12 @@ shop by the champion's level.
 > `Loadout` does nothing to the shop: a client fills its shop from its own data,
 > and takes the items it suggests from its champion's own data.
 
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `Loadout` does nothing to the shop.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -64,12 +106,24 @@ shop by the champion's level.
 > `Loadout` does nothing to the shop: a client fills its shop from its own data,
 > and takes the items it suggests from its champion's own data.
 
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `Loadout` does nothing to the shop.
+
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
 >
 > `Loadout` does nothing to the shop: a client fills its shop from its own data,
 > and takes the items it suggests from its champion's own data.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> `Loadout` does nothing to the shop.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -414,6 +468,12 @@ Closing the shop sends nothing.
 >
 > Opening the shop sends nothing, except in the tutorial, where it sends
 > `TutorialShopOpened`.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> Opening the shop sends nothing, except in the tutorial, where it sends `TutorialShopOpened`.
 
 <!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
 
@@ -1059,6 +1119,12 @@ sells.
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> `ItemAdded` places the item and removes nothing.
+
 <!-- holds from 0.9.25.21 up to 0.9.25.24 -->
 
 > **In 0.9.25.21–0.9.25.23**
@@ -1090,6 +1156,12 @@ sells.
 
 > **In 0.9.25.36–1.0.0.24**
 >
+> `ItemAdded` places the item and removes nothing.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
 > Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
@@ -1101,6 +1173,12 @@ sells.
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `ItemAdded` places the item and removes nothing.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
@@ -1109,6 +1187,12 @@ sells.
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> `ItemAdded` places the item and removes nothing.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -1119,6 +1203,12 @@ sells.
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `ItemAdded` places the item and removes nothing.
+
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
@@ -1127,6 +1217,12 @@ sells.
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `ItemAdded` places the item and removes nothing.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -1137,6 +1233,12 @@ sells.
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `ItemAdded` places the item and removes nothing.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -1145,6 +1247,12 @@ sells.
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `ItemAdded` places the item and removes nothing.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -1155,6 +1263,12 @@ sells.
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> `ItemAdded` places the item and removes nothing.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
@@ -1163,6 +1277,12 @@ sells.
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> `ItemAdded` places the item and removes nothing.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -1173,6 +1293,12 @@ sells.
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> `ItemAdded` places the item and removes nothing.
+
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
@@ -1181,6 +1307,12 @@ sells.
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> `ItemAdded` places the item and removes nothing.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -1191,6 +1323,12 @@ sells.
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> `ItemAdded` places the item and removes nothing.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
@@ -1199,6 +1337,12 @@ sells.
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> `ItemAdded` places the item and removes nothing.
 
 <!-- holds from 3.11.0.306 up to 3.13.0.399 -->
 
@@ -1215,6 +1359,12 @@ sells.
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
 
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> `ItemAdded` places the item and removes nothing.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -1223,6 +1373,12 @@ sells.
 > `RemoveItemAnswer` for each part an item built from others takes up. Gold
 > falls only as replication states the champion's gold, and a purchase a server
 > never answers places nothing and spends nothing.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `ItemAdded` places the item and removes nothing.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 

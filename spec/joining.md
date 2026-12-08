@@ -890,15 +890,9 @@ further.
 >
 > ## Taking a seat
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
-> **In 4.4**
->
-> ## Taking a seat
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
+> **In 4.4–4.17**
 >
 > ## Taking a seat
 
@@ -980,15 +974,9 @@ further.
 >
 > How a client comes to hold a seat in the match.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
-> **In 4.4**
->
-> How a client comes to hold a seat in the match.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
+> **In 4.4–4.17**
 >
 > How a client comes to hold a seat in the match.
 
@@ -1209,6 +1197,18 @@ further.
 > leaves out knows no side for its player, and announcements meant for allies
 > do
 > not show.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> Every seat a player holds needs its place in `Roster`, its `SeatName` and its `SeatChampion`.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A later `SeatName` replaces the one before it.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -2667,57 +2667,9 @@ A run carries:
 > - a `RegionAdded` for each region, and a `MapProp` for each prop;
 > - at a server's choice, an `EnterLocalSight` for any of those units.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.140 -->
 
-> **In 0.8.13.26–0.9.22.13**
->
-> [The shop](shop.md) says what `Loadout` does for the shop.
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
-
-> **In 0.9.25.24–0.9.25.35**
->
-> [The shop](shop.md) says what `Loadout` does for the shop.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> [The shop](shop.md) says what `Loadout` does for the shop.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> [The shop](shop.md) says what `Loadout` does for the shop.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
-
-> **In 1.0.0.86**
->
-> [The shop](shop.md) says what `Loadout` does for the shop.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
-
-> **In 1.0.0.96**
->
-> [The shop](shop.md) says what `Loadout` does for the shop.
-
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
-
-> **In 1.0.0.110**
->
-> [The shop](shop.md) says what `Loadout` does for the shop.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> [The shop](shop.md) says what `Loadout` does for the shop.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
+> **In 0.8.13.26–1.0.0.139**
 >
 > [The shop](shop.md) says what `Loadout` does for the shop.
 
@@ -3180,7 +3132,7 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 0.9.25.36–1.0.0.24**
 >
-> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading.
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 

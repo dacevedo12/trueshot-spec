@@ -146,7 +146,7 @@ A message that arrives before the message creating what it names is lost, but fo
 
 > **In 0.9.22.14–0.9.25.23**
 >
-> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names.
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
@@ -158,7 +158,7 @@ A message that arrives before the message creating what it names is lost, but fo
 
 > **In 1.0.0.61–1.0.0.73**
 >
-> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names.
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
@@ -170,7 +170,7 @@ A message that arrives before the message creating what it names is lost, but fo
 
 > **In 1.0.0.75–1.0.0.85**
 >
-> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names.
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.127 -->
 
@@ -290,7 +290,7 @@ A message that arrives before the message creating what it names is lost, but fo
 
 > **In 4.18–4.19**
 >
-> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names.
+> The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

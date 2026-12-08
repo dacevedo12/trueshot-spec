@@ -151,8 +151,7 @@
           },
           "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
-      ],
-      "note": "A client answers every one at once, before applying it and whatever its sync id, unsequenced on the transient channel, with WaypointAck carrying this sync id."
+      ]
     },
     {
       "from": "1.0.0.25",

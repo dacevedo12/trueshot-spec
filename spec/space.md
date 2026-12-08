@@ -238,6 +238,12 @@ A champion carries no facing of its own when created.
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
 
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -245,6 +251,12 @@ A champion carries no facing of its own when created.
 > `CreateNeutral` carries a point to face rather than a direction: the monster
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -254,6 +266,12 @@ A champion carries no facing of its own when created.
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
 
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
@@ -261,6 +279,12 @@ A champion carries no facing of its own when created.
 > `CreateNeutral` carries a point to face rather than a direction: the monster
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -270,6 +294,12 @@ A champion carries no facing of its own when created.
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
 
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
+
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
@@ -277,6 +307,12 @@ A champion carries no facing of its own when created.
 > `CreateNeutral` carries a point to face rather than a direction: the monster
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -286,6 +322,12 @@ A champion carries no facing of its own when created.
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
 
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
@@ -293,6 +335,12 @@ A champion carries no facing of its own when created.
 > `CreateNeutral` carries a point to face rather than a direction: the monster
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -302,6 +350,12 @@ A champion carries no facing of its own when created.
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
 
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -310,6 +364,12 @@ A champion carries no facing of its own when created.
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
 
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
@@ -317,6 +377,12 @@ A champion carries no facing of its own when created.
 > `CreateNeutral` carries a point to face rather than a direction: the monster
 > faces from where it stands toward that point, or along +z where the two are
 > the same.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `CreateNeutral` carries a point to face rather than a direction.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

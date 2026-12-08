@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "VoiceEventDone",
+  "version": "1.0.0.111",
+  "note": "Laid out as a 1.0.0.111 client sends it: the values of the 1.0.0.110 vector one-on-1-0-0-110.",
+  "bytes": "0500000000d2040000",
+  "fields": {
+    "command": 5,
+    "netId": 0,
+    "handle": 1234
+  }
+}

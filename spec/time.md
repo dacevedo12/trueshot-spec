@@ -50,6 +50,12 @@ The match runs on a server's clock, which counts seconds from 0 as play begins.
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived. A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
 
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> `ClockSync` states where it stands.
+
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
@@ -68,11 +74,23 @@ The match runs on a server's clock, which counts seconds from 0 as play begins.
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived. A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
 
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `ClockSync` states where it stands.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived. A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> `ClockSync` states where it stands.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -80,11 +98,23 @@ The match runs on a server's clock, which counts seconds from 0 as play begins.
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived. A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
 
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `ClockSync` states where it stands.
+
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived. A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `ClockSync` states where it stands.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -92,11 +122,23 @@ The match runs on a server's clock, which counts seconds from 0 as play begins.
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived. A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
 
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `ClockSync` states where it stands.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived. A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `ClockSync` states where it stands.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -152,11 +194,23 @@ The match runs on a server's clock, which counts seconds from 0 as play begins.
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived. A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
 
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> `ClockSync` states where it stands.
+
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived. A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> `ClockSync` states where it stands.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -175,6 +229,12 @@ The match runs on a server's clock, which counts seconds from 0 as play begins.
 > **In 4.17**
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived. A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `ClockSync` states where it stands.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -317,6 +377,12 @@ A server can report the round trip it measured with `ClockConvergence`.
 > `ClockConvergence`, or each `ClockSync` sets a client's clock behind by the
 > time it took to arrive.
 
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> The allowance starts at 0, and nothing but `ClockConvergence` changes it.
+
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
@@ -325,6 +391,12 @@ A server can report the round trip it measured with `ClockConvergence`.
 > client that has had none takes `ClockSync` as it stands. A server SHOULD send
 > `ClockConvergence`, or each `ClockSync` sets a client's clock behind by the
 > time it took to arrive.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> The allowance starts at 0, and nothing but `ClockConvergence` changes it.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -473,7 +545,7 @@ A server can report the round trip it measured with `ClockConvergence`.
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -488,7 +560,7 @@ A server can report the round trip it measured with `ClockConvergence`.
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -557,7 +629,7 @@ A server can report the round trip it measured with `ClockConvergence`.
 
 > **In 3.11–3.12**
 >
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -572,7 +644,7 @@ A server can report the round trip it measured with `ClockConvergence`.
 
 > **In 3.14–4.3**
 >
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them.
 
 <!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
@@ -620,7 +692,7 @@ A server can report the round trip it measured with `ClockConvergence`.
 
 > **In 1.0.0.61–1.0.0.73**
 >
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them.
 
 <!-- holds from 1.0.0.61 up to 1.0.0.74 -->
 
@@ -642,7 +714,7 @@ A server can report the round trip it measured with `ClockConvergence`.
 
 > **In 1.0.0.75–1.0.0.85**
 >
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them.
 
 <!-- holds from 1.0.0.75 up to 1.0.0.86 -->
 
@@ -654,7 +726,7 @@ A server can report the round trip it measured with `ClockConvergence`.
 
 > **In 1.0.0.87–1.0.0.95**
 >
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.97 -->
 
@@ -702,7 +774,7 @@ A server can report the round trip it measured with `ClockConvergence`.
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> A client's match clock does not run until the first `ClockSync` arrives, which sets it.
+> A client's match clock does not run until the first `ClockSync` arrives, which sets it. After that it runs on the client's own timer, and a later `ClockSync` only corrects it, however long a server leaves between them.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.132 -->
 

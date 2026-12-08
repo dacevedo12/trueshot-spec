@@ -227,11 +227,17 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > The building table is the same on every map.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.22.14–4.20**
 >
 > ## Which batches a client takes
+
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> Which batches of values a client takes.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
@@ -383,17 +389,35 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > Which batches of values a client takes, and how it answers them.
 
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
 > **In 0.9.25.24–1.0.0.60**
 >
 > `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
 
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
 > `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.127 -->
 
@@ -508,6 +532,12 @@ Which table a unit answers to follows from the message that put it on the field 
 > **In 4.17**
 >
 > `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
