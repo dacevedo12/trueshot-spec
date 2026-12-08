@@ -358,7 +358,8 @@
                 },
                 {
                   "name": "unused",
-                  "width": 15
+                  "width": 15,
+                  "note": "A client leaves these bits unwritten, so they hold anything."
                 },
                 {
                   "name": "pointCount",
@@ -367,7 +368,8 @@
                 },
                 {
                   "name": "unusedHigh",
-                  "width": 1
+                  "width": 1,
+                  "note": "A client leaves this bit unwritten, so it holds anything."
                 }
               ]
             },
@@ -595,7 +597,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit."
+                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
                 },
                 {
                   "name": "unused",
@@ -711,7 +713,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit."
+                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
                 },
                 {
                   "name": "unused",
@@ -827,7 +829,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit."
+                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
                 },
                 {
                   "name": "unused",
@@ -1193,7 +1195,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit."
+                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
                 },
                 {
                   "name": "unused",
@@ -2301,7 +2303,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit."
+                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
                 },
                 {
                   "name": "unused",
@@ -2669,7 +2671,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit."
+                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
                 },
                 {
                   "name": "unused",
@@ -2846,7 +2848,7 @@
                 {
                   "name": "hasTeleportToken",
                   "width": 1,
-                  "note": "Set where a token sits beside the unit."
+                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
                 },
                 {
                   "name": "unused",

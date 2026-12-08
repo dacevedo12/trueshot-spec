@@ -133,7 +133,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "remaining",
-          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message."
+          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message. A server sends both."
         }
       ]
     },
@@ -155,7 +155,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "remaining",
-          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message."
+          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message. A server sends both."
         }
       ]
     },
@@ -200,7 +200,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "remaining",
-          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message."
+          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message. A server sends both."
         }
       ]
     },
@@ -222,7 +222,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "remaining",
-          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message."
+          "note": "A JSON object with integer members chunkTimeInterval and keyFrameTimeInterval, in milliseconds, to the end of the message. A server sends both."
         }
       ]
     },

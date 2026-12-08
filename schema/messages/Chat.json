@@ -152,7 +152,7 @@
           "type": "string",
           "size": "textLength",
           "encoding": "utf8",
-          "note": "The line."
+          "note": "The line; a client sends at most 511 bytes of it."
         },
         {
           "name": "terminator",
@@ -246,7 +246,7 @@
           "type": "string",
           "size": "textLength",
           "encoding": "utf8",
-          "note": "The line."
+          "note": "The line; a client sends at most 511 bytes of it."
         },
         {
           "name": "terminator",
@@ -340,7 +340,7 @@
           "type": "string",
           "size": "textLength",
           "encoding": "utf8",
-          "note": "The line."
+          "note": "The line; a client sends at most 511 bytes of it."
         },
         {
           "name": "terminator",
@@ -434,7 +434,7 @@
           "type": "string",
           "size": "textLength",
           "encoding": "utf8",
-          "note": "The line."
+          "note": "The line; a client sends at most 511 bytes of it."
         },
         {
           "name": "terminator",
