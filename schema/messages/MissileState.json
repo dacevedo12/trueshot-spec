@@ -5474,7 +5474,7 @@
         {
           "name": "speedChangeTime",
           "type": "f32",
-          "note": "When the speed changes, in seconds from when the client creates the missile."
+          "note": "When the speed changes, in seconds from when the client creates the missile. Where the speed never changes, a server sends the largest finite float, 340282346638528859811704183484516925440; zero or less takes effect at once."
         },
         {
           "name": "how",
@@ -5637,7 +5637,7 @@
         {
           "name": "speedChangeTime",
           "type": "f32",
-          "note": "When the speed changes, in seconds from when the client creates the missile."
+          "note": "When the speed changes, in seconds from when the client creates the missile. Where the speed never changes, a server sends the largest finite float, 340282346638528859811704183484516925440; zero or less takes effect at once."
         },
         {
           "name": "how",
@@ -5964,7 +5964,7 @@
         {
           "name": "speedChangeTime",
           "type": "f32",
-          "note": "When the speed changes, in seconds from when the client creates the missile."
+          "note": "When the speed changes, in seconds from when the client creates the missile. Where the speed never changes, a server sends the largest finite float, 340282346638528859811704183484516925440; zero or less takes effect at once."
         },
         {
           "name": "how",

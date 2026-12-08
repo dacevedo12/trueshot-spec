@@ -1080,11 +1080,23 @@ sells.
 >
 > A server can set a slot (`InventorySlot`), change an item's charges (`ItemCharges`) or report an item used (`ItemUsed`).
 
+<!-- holds from 3.9.0.491 up to 3.10.0.237 -->
+
+> **In 3.9**
+>
+> A server can set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
 >
 > A client never places an item itself: an item enters its inventory only as a server answers with `ItemAdded`, leaves it with `RemoveItemAnswer`, and moves with `SwapItemsAnswer`. A server can also set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A server can set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -1092,17 +1104,35 @@ sells.
 >
 > A client never places an item itself: an item enters its inventory only as a server answers with `ItemAdded`, leaves it with `RemoveItemAnswer`, and moves with `SwapItemsAnswer`. A server can also set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
 
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A server can set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
 >
 > A client never places an item itself: an item enters its inventory only as a server answers with `ItemAdded`, leaves it with `RemoveItemAnswer`, and moves with `SwapItemsAnswer`. A server can also set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
 
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A server can set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
 > A client never places an item itself: an item enters its inventory only as a server answers with `ItemAdded`, leaves it with `RemoveItemAnswer`, and moves with `SwapItemsAnswer`. A server can also set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A server can set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

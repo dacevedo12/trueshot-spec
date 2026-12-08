@@ -32,15 +32,9 @@ A lasting effect sits in one of a unit's effect slots and shows on its icon row.
 
 `ParticlesCreated` starts a client drawing particles, and `KillParticle` stops one.
 
-<!-- holds from 1.0.0.124 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.124 up to 3.04.0.78 -->
 
-> **In 1.0.0.124–1.0.0.150**
->
-> A server can also drive a value of a unit's lasting particles from something that changes, such as a capture point or the unit's resource, with `ParticleSource`.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
+> **In 1.0.0.124–3.03**
 >
 > A server can also drive a value of a unit's lasting particles from something that changes, such as a capture point or the unit's resource, with `ParticleSource`.
 
