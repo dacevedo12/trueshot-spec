@@ -274,6 +274,12 @@ target and the unit's own settings allow.
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion.
+
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
@@ -281,6 +287,12 @@ target and the unit's own settings allow.
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
@@ -290,6 +302,12 @@ target and the unit's own settings allow.
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion.
+
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
@@ -297,6 +315,12 @@ target and the unit's own settings allow.
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -306,6 +330,12 @@ target and the unit's own settings allow.
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion.
+
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
@@ -313,6 +343,12 @@ target and the unit's own settings allow.
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -322,6 +358,12 @@ target and the unit's own settings allow.
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion.
+
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
@@ -330,6 +372,12 @@ target and the unit's own settings allow.
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
 
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
@@ -337,6 +385,12 @@ target and the unit's own settings allow.
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -359,6 +413,12 @@ target and the unit's own settings allow.
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
 > client sets the mark only where the message names that champion, and clears
 > it for any other. A client takes it apart from `TargetUnit`.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> `TargetHeldChampion` marks a unit as attacking the client's own champion.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -1514,6 +1574,12 @@ A server reports damage with `Damage`.
 > with `Respawned`, which keeps the champion's level, gold and spell ranks and
 > restores its health.
 
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A server can also bring a dead champion back at a place of its choosing with `Respawned`, which keeps the champion's level, gold and spell ranks and restores its health.
+
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
@@ -1521,6 +1587,12 @@ A server reports damage with `Damage`.
 > A server can also bring a dead champion back at a place of its choosing
 > with `Respawned`, which keeps the champion's level, gold and spell ranks and
 > restores its health.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A server can also bring a dead champion back at a place of its choosing with `Respawned`, which keeps the champion's level, gold and spell ranks and restores its health.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1530,6 +1602,12 @@ A server reports damage with `Damage`.
 > with `Respawned`, which keeps the champion's level, gold and spell ranks and
 > restores its health.
 
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A server can also bring a dead champion back at a place of its choosing with `Respawned`, which keeps the champion's level, gold and spell ranks and restores its health.
+
 <!-- holds from 1.0.0.150 up to 3.04.0.78 -->
 
 > **In 1.0.0.150–3.03**
@@ -1537,6 +1615,12 @@ A server reports damage with `Damage`.
 > A server can also bring a dead champion back at a place of its choosing
 > with `Respawned`, which keeps the champion's level, gold and spell ranks and
 > restores its health.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> A server can also bring a dead champion back at a place of its choosing with `Respawned`, which keeps the champion's level, gold and spell ranks and restores its health.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -1546,6 +1630,12 @@ A server reports damage with `Damage`.
 > with `Respawned`, which keeps the champion's level, gold and spell ranks and
 > restores its health.
 
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A server can also bring a dead champion back at a place of its choosing with `Respawned`, which keeps the champion's level, gold and spell ranks and restores its health.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
@@ -1553,6 +1643,12 @@ A server reports damage with `Damage`.
 > A server can also bring a dead champion back at a place of its choosing
 > with `Respawned`, which keeps the champion's level, gold and spell ranks and
 > restores its health.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A server can also bring a dead champion back at a place of its choosing with `Respawned`, which keeps the champion's level, gold and spell ranks and restores its health.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -1562,6 +1658,12 @@ A server reports damage with `Damage`.
 > with `Respawned`, which keeps the champion's level, gold and spell ranks and
 > restores its health.
 
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> A server can also bring a dead champion back at a place of its choosing with `Respawned`, which keeps the champion's level, gold and spell ranks and restores its health.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -1569,6 +1671,12 @@ A server reports damage with `Damage`.
 > A server can also bring a dead champion back at a place of its choosing
 > with `Respawned`, which keeps the champion's level, gold and spell ranks and
 > restores its health.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A server can also bring a dead champion back at a place of its choosing with `Respawned`, which keeps the champion's level, gold and spell ranks and restores its health.
 
 <!-- holds from 4.17.0.233 up to 4.21.0.0 -->
 

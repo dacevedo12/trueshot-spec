@@ -1005,21 +1005,9 @@ height (see [Space](space.md)).
 >
 > [Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold) says what a client does with a movement whose unit it does not hold.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.141 -->
 
-> **In 1.0.0.86**
->
-> [Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold) says what a client does with a movement whose unit it does not hold.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
-
-> **In 1.0.0.96–1.0.0.126**
->
-> [Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold) says what a client does with a movement whose unit it does not hold.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
-
-> **In 1.0.0.132–1.0.0.140**
+> **In 1.0.0.86–1.0.0.140**
 >
 > [Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold) says what a client does with a movement whose unit it does not hold.
 
@@ -2197,6 +2185,12 @@ height (see [Space](space.md)).
 > units but leaves its count of units unset, so a server MUST NOT rely on the
 > count.
 
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no units but leaves its count of units unset.
+
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
@@ -2204,6 +2198,12 @@ height (see [Space](space.md)).
 > The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
 > units but leaves its count of units unset, so a server MUST NOT rely on the
 > count.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no units but leaves its count of units unset.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -2213,6 +2213,12 @@ height (see [Space](space.md)).
 > units but leaves its count of units unset, so a server MUST NOT rely on the
 > count.
 
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no units but leaves its count of units unset.
+
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
@@ -2220,6 +2226,12 @@ height (see [Space](space.md)).
 > The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
 > units but leaves its count of units unset, so a server MUST NOT rely on the
 > count.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no units but leaves its count of units unset.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -2229,6 +2241,12 @@ height (see [Space](space.md)).
 > units but leaves its count of units unset, so a server MUST NOT rely on the
 > count.
 
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no units but leaves its count of units unset.
+
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 3.6**
@@ -2236,6 +2254,12 @@ height (see [Space](space.md)).
 > The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
 > units but leaves its count of units unset, so a server MUST NOT rely on the
 > count.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no units but leaves its count of units unset.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 

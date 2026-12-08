@@ -309,21 +309,87 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > `LeaveSight` takes a unit out of view, and leaves it held (see [Objects and identifiers](objects.md)).
 
-<!-- holds from 1.0.0.120 up to 1.0.0.123 -->
+<!-- holds from 1.0.0.120 up to 1.0.0.126 -->
 
-> **In 1.0.0.120–1.0.0.122**
+> **In 1.0.0.120–1.0.0.125**
 >
 > `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)).
 
-<!-- holds from 1.0.0.123 up to 1.0.0.139 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.123–1.0.0.138**
+> **In 1.0.0.126**
 >
 > `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)). A server sends `ParticleLeaveTeamSight` as a particle leaves a side's view.
 
-<!-- holds from 1.0.0.139 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
 
-> **In 1.0.0.139–4.20**
+> **In 1.0.0.127–1.0.0.131**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)).
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)). A server sends `ParticleLeaveTeamSight` as a particle leaves a side's view.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)).
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)). A server sends `ParticleEnterTeamSight` as a particle comes into a side's view and `ParticleLeaveTeamSight` as one leaves it.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)).
+
+<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 1.0.0.150–3.6**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)). A server sends `ParticleEnterTeamSight` as a particle comes into a side's view and `ParticleLeaveTeamSight` as one leaves it.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)).
+
+<!-- holds from 3.10.0.237 up to 4.5.0.260 -->
+
+> **In 3.10–4.4**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)). A server sends `ParticleEnterTeamSight` as a particle comes into a side's view and `ParticleLeaveTeamSight` as one leaves it.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)).
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)). A server sends `ParticleEnterTeamSight` as a particle comes into a side's view and `ParticleLeaveTeamSight` as one leaves it.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)).
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
 >
 > `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)). A server sends `ParticleEnterTeamSight` as a particle comes into a side's view and `ParticleLeaveTeamSight` as one leaves it.
 
@@ -880,11 +946,23 @@ another, so what a client knows is whatever a server sends it.
 >
 > `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist.
+
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
 >
 > `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+
+> **In 0.9.25.36–1.0.0.24**
+>
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
@@ -892,11 +970,23 @@ another, so what a client knows is whatever a server sends it.
 >
 > `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
 > `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -904,11 +994,23 @@ another, so what a client knows is whatever a server sends it.
 >
 > `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist.
+
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
 > `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -916,17 +1018,35 @@ another, so what a client knows is whatever a server sends it.
 >
 > `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
 > `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
 
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist.
+
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
 >
 > `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
+
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -940,11 +1060,23 @@ another, so what a client knows is whatever a server sends it.
 >
 > `UnitDiedOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of `UnitDied`, `FloatingText` and `SpellSlotChanged` under the one command each.
 
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> `UnitDiedOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist.
+
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
 > `UnitDiedOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of `UnitDied`, `FloatingText` and `SpellSlotChanged` under the one command each.
+
+<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
+
+> **In 3.04–3.5**
+>
+> `UnitDiedOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -961,6 +1093,12 @@ another, so what a client knows is whatever a server sends it.
 > `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
 > the one command each.
 
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist.
+
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
@@ -970,6 +1108,12 @@ another, so what a client knows is whatever a server sends it.
 > `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
 > the one command each.
 
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -978,6 +1122,12 @@ another, so what a client knows is whatever a server sends it.
 > `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
 > `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
 > the one command each.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 

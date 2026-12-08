@@ -18,23 +18,9 @@ enters and leaves a client's world.
 > | Region id  | 32 bits, unsigned | chosen by the server for each region, and carried by `RegionAdded`                    | see below         |
 > | Name hash  | 32 bits, unsigned | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
 
-<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+<!-- holds from 0.9.22.14 up to 0.9.25.36 -->
 
-> **In 0.9.22.14–0.9.25.23**
->
-> | Identifier | Width                  | Formed                                                                                | No one            |
-> | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
-> | Player id  | 64 bits, signed        | the player's account; a client is given its own when started                          | -1, every bit set |
-> | Client id  | 32 bits, unsigned      | chosen by the server for each player at registration, counting from 0                 | 4294967295        |
-> | Seat       | a place in a side list | the order of a side's player ids in `Roster`                                          | an empty place    |
-> | Net id     | 32 bits, unsigned      | chosen by the server for what it creates; worked out from a name for what a map holds | 0                 |
-> | Node       | 8 bits, unsigned       | the owning client's client id plus 1, or 0 for an object no client owns               | 0                 |
-> | Region id  | 32 bits, unsigned      | chosen by the server for each region, and carried by `RegionAdded`                    | not recorded      |
-> | Name hash  | 32 bits, unsigned      | worked out from the name of a spell, an effect, a particle or a bone                  | 0                 |
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
-
-> **In 0.9.25.24–0.9.25.35**
+> **In 0.9.22.14–0.9.25.35**
 >
 > | Identifier | Width                  | Formed                                                                                | No one            |
 > | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
@@ -450,6 +436,12 @@ these, it carries it whole, at the width above.
 > one the client still holds: the earlier region then goes on showing the map
 > with no id left to take it away by, and what follows has no defined effect.
 
+<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
+
+> **In 0.9.22.14–0.9.25.23**
+>
+> A region id of 0 names no region.
+
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
@@ -855,6 +847,12 @@ A player is known by a player id.
 > that
 > range.
 
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> Registration pairs each player id with a client id.
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
@@ -865,6 +863,12 @@ A player is known by a player id.
 > and leaves on any other, so a server MUST give each player a client id in
 > that
 > range.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> Registration pairs each player id with a client id.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -3064,21 +3068,9 @@ A message whose header names a net id the client does not hold, or whose body
 names one it needs, does nothing, and the client answers nothing for it.
 Creating messages are the exception, and so are the messages below.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+<!-- holds from 0.9.22.14 up to 1.0.0.144 -->
 
-> **In 0.9.25.24–1.0.0.60**
->
-> - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.144 -->
-
-> **In 1.0.0.86–1.0.0.143**
+> **In 0.9.22.14–1.0.0.143**
 >
 > - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
 
@@ -3089,24 +3081,9 @@ Creating messages are the exception, and so are the messages below.
 > - `CreateFollower` does nothing where the unit it follows is not held.
 > - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
 
-<!-- holds from 3.01.0.1 up to 4.18.0.271 -->
+<!-- holds from 3.01.0.1 up to 4.21.0.0 -->
 
-> **In 3.01–4.17**
->
-> - `CreateFollower` does nothing where the unit it follows is not held.
-> - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
-> - `SoundPlayed` naming an owner the client does not hold plays the sound with no place.
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> - `CreateFollower` does nothing where the unit it follows is not held.
-> - `SoundPlayed` naming an owner the client does not hold plays the sound with no place.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
+> **In 3.01–4.20**
 >
 > - `CreateFollower` does nothing where the unit it follows is not held.
 > - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
@@ -3200,7 +3177,7 @@ Creating messages are the exception, and so are the messages below.
 
 > **In 0.9.25.36–1.0.0.24**
 >
-> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held. A path for a unit not held is read through and dropped, and is not applied once an object takes that net id. [Movement](movement.md) says when the `WaypointAck` is sent.
+> `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held. A path for a unit not held is read through and dropped, and is not applied once an object takes that net id.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
@@ -3305,6 +3282,12 @@ Creating messages are the exception, and so are the messages below.
 
 > **In 1.0.0.87–1.0.0.95**
 >
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
 > `SpawnPet` names the pet's owner in its header and carries the new pet's net id in its body, and does nothing where that owner is not held.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
@@ -3348,6 +3331,12 @@ Creating messages are the exception, and so are the messages below.
 > from inside the one it skipped, so every later path of that message comes out
 > wrong. The `WaypointAck` is sent as usual and lists that path. A server MUST
 > NOT name, in a group, a unit the client does not yet hold.
+
+<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+
+> **In 1.0.0.127–1.0.0.131**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.132 -->
 

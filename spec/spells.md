@@ -6,33 +6,9 @@ Casting, levelling spells, cooldowns, and the missiles casts send out.
 
 A client asks to cast from one of its champion's slots with `CastSpell`, at a point or at a unit.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
 
-> **In 0.8.13.26–0.9.22.13**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
-
-<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
-
-> **In 0.9.22.14–0.9.25.23**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A client reports a cooldown it sets by itself with `CooldownSet`.
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
-
-> **In 0.9.25.24–0.9.25.35**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
-
-<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
-
-> **In 0.9.25.36–1.0.0.24**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A client reports a cooldown it sets by itself with `CooldownSet`.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
+> **In 0.8.13.26–1.0.0.60**
 >
 > A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
 
@@ -40,7 +16,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 1.0.0.61–1.0.0.73**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A client reports a cooldown it sets by itself with `CooldownSet`.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
@@ -52,7 +28,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 1.0.0.75–1.0.0.85**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A client reports a cooldown it sets by itself with `CooldownSet`.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -64,7 +40,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 1.0.0.87–1.0.0.95**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A client reports a cooldown it sets by itself with `CooldownSet`.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -76,23 +52,11 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A client reports a cooldown it sets by itself with `CooldownSet`.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
 
-> **In 1.0.0.110**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
-
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A client reports a cooldown it sets by itself with `CooldownSet`.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
+> **In 1.0.0.110–1.0.0.126**
 >
 > A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
 
@@ -100,7 +64,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A client reports a cooldown it sets by itself with `CooldownSet`.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -112,7 +76,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A client reports a cooldown it sets by itself with `CooldownSet`.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -124,65 +88,23 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 1.0.0.141–1.0.0.146**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A client reports a cooldown it sets by itself with `CooldownSet`.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
 
 <!-- holds from 1.0.0.147 up to 1.0.0.150 -->
 
 > **In 1.0.0.147–1.0.0.149**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`.
 
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.150 up to 3.8.0.226 -->
 
-> **In 1.0.0.150**
+> **In 1.0.0.150–3.7**
 >
 > A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`.
 
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+<!-- holds from 3.8.0.226 up to 3.14.0.700 -->
 
-> **In 1.0.0.151–3.02**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`.
-
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`.
-
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
-
-> **In 3.7–3.9**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`, and, for a spell with uses, how many are left with `SpellCharges`.
-
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
+> **In 3.8–3.13**
 >
 > A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`, and, for a spell with uses, how many are left with `SpellCharges`.
 
@@ -190,23 +112,11 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 3.14–4.3**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`, and, for a spell with uses, how many are left with `SpellCharges`.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
-> **In 4.4**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`, and, for a spell with uses, how many are left with `SpellCharges`.
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
+> **In 4.4–4.17**
 >
 > A server answers with `SpellCastAnswer`, which says the unit is casting and carries the whole casting: the spell, its level, its target, its timings and the missile it will send. `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`, and, for a spell with uses, how many are left with `SpellCharges`.
 
@@ -214,7 +124,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 4.18–4.19**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`, and, for a spell with uses, how many are left with `SpellCharges`.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -454,6 +364,12 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 > casts
 > nothing for a spell it has not loaded.
 
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> The casting record names the spell by the hash of its name.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -461,6 +377,12 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 > The casting record names the spell by the hash of its name, and a client
 > casts
 > nothing for a spell it has not loaded.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> The casting record names the spell by the hash of its name.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -597,45 +519,9 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 >
 > The spell points a champion has to spend are what `LevelUp` carries.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.97 -->
 
-> **In 1.0.0.25–1.0.0.60**
->
-> A server answers with `SpellUpgraded`, which carries the new level. The spell points a champion has to spend are what `LevelUp` carries.
-
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
-
-> **In 1.0.0.61–1.0.0.73**
->
-> The spell points a champion has to spend are what `LevelUp` carries.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> A server answers with `SpellUpgraded`, which carries the new level. The spell points a champion has to spend are what `LevelUp` carries.
-
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
-
-> **In 1.0.0.75–1.0.0.85**
->
-> The spell points a champion has to spend are what `LevelUp` carries.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
-
-> **In 1.0.0.86**
->
-> A server answers with `SpellUpgraded`, which carries the new level. The spell points a champion has to spend are what `LevelUp` carries.
-
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> The spell points a champion has to spend are what `LevelUp` carries.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
-
-> **In 1.0.0.96**
+> **In 1.0.0.25–1.0.0.96**
 >
 > A server answers with `SpellUpgraded`, which carries the new level. The spell points a champion has to spend are what `LevelUp` carries.
 
@@ -873,6 +759,36 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 >
 > A client spends the point as it sends `UpgradeSpell`.
 
+<!-- holds from 4.3.0.495 up to 4.4.0.1858 -->
+
+> **In 4.3**
+>
+> A request a server never answers leaves the level as it was and the point spent, until the next `SpellUpgraded` or `LevelUp`.
+
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> A request a server never answers leaves the level as it was and the point spent, until the next `SpellUpgraded` or `LevelUp`.
+
+<!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
+
+> **In 4.1**
+>
+> A request a server never answers leaves the level as it was and the point spent, until the next `SpellUpgraded` or `LevelUp`.
+
+<!-- holds from 3.15.0.244 up to 4.1.0.171 -->
+
+> **In 3.15**
+>
+> A request a server never answers leaves the level as it was and the point spent, until the next `SpellUpgraded` or `LevelUp`.
+
+<!-- holds from 3.14.0.700 up to 3.15.0.244 -->
+
+> **In 3.14**
+>
+> A request a server never answers leaves the level as it was and the point spent, until the next `SpellUpgraded` or `LevelUp`.
+
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
 > **In 0.9.25.24–1.0.0.60**
@@ -934,7 +850,7 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 
 > **In 4.5–4.16**
 >
-> A client asks only where the champion has a point to spend, is of the level the slot requires, and the spell is below its highest level.
+> A client asks only where the champion has a point to spend, is of the level the slot requires, and the spell is below its highest level. A request a server never answers leaves the level as it was and the point spent, until the next `SpellUpgraded` or `LevelUp`.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -951,6 +867,18 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 >
 > A client also sends `UpgradeSpell` for a point of a separate kind the champion
 > holds, and spends no spell point for it.
+
+<!-- holds from 3.12.0.251 up to 3.13.0.399 -->
+
+> **In 3.12**
+>
+> A request a server never answers leaves the level as it was and the point spent, until the next `SpellUpgraded` or `LevelUp`.
+
+<!-- holds from 3.11.0.306 up to 3.12.0.251 -->
+
+> **In 3.11**
+>
+> A request a server never answers leaves the level as it was and the point spent, until the next `SpellUpgraded` or `LevelUp`.
 
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
@@ -1143,12 +1071,24 @@ A missile is named by its own id.
 > A client reports where a missile that flies straight is, and where it is
 > going, with `MissileReport`, which a server MAY ignore.
 
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
 > A client reports where a missile that flies straight is, and where it is
 > going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+
+> **In 1.0.0.75–1.0.0.85**
+>
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -1157,12 +1097,24 @@ A missile is named by its own id.
 > A client reports where a missile that flies straight is, and where it is
 > going, with `MissileReport`, which a server MAY ignore.
 
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`.
+
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
 > A client reports where a missile that flies straight is, and where it is
 > going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -1171,6 +1123,12 @@ A missile is named by its own id.
 > A client reports where a missile that flies straight is, and where it is
 > going, with `MissileReport`, which a server MAY ignore.
 
+<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+
+> **In 1.0.0.111–1.0.0.125**
+>
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.133 -->
 
 > **In 1.0.0.126–1.0.0.132**
@@ -1178,12 +1136,24 @@ A missile is named by its own id.
 > A client reports where a missile that flies straight is, and where it is
 > going, with `MissileReport`, which a server MAY ignore.
 
+<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
+
+> **In 1.0.0.133–1.0.0.139**
+>
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
 >
 > A client reports where a missile that flies straight is, and where it is
 > going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+
+> **In 1.0.0.141–1.0.0.149**
+>
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -1196,7 +1166,7 @@ A missile is named by its own id.
 
 > **In 1.0.0.151–3.02**
 >
-> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`, which a server MAY ignore. Only a scripted missile acts on `MissileCourse`.
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`, which a server MAY ignore.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -1209,7 +1179,7 @@ A missile is named by its own id.
 
 > **In 3.04–3.5**
 >
-> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`, which a server MAY ignore. Only a scripted missile acts on `MissileCourse`.
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`, which a server MAY ignore.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -1217,6 +1187,12 @@ A missile is named by its own id.
 >
 > A client reports where a missile that flies straight is, and where it is
 > going, with `MissileReport`, which a server MAY ignore.
+
+<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
+
+> **In 3.7–3.9**
+>
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -1229,7 +1205,7 @@ A missile is named by its own id.
 
 > **In 3.11–3.12**
 >
-> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`, which a server MAY ignore. Only a scripted missile acts on `MissileCourse`.
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`, which a server MAY ignore.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
@@ -1242,7 +1218,7 @@ A missile is named by its own id.
 
 > **In 3.14–4.3**
 >
-> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`, which a server MAY ignore. Only a scripted missile acts on `MissileCourse`.
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`, which a server MAY ignore.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -1250,9 +1226,21 @@ A missile is named by its own id.
 >
 > A client reports where a missile that flies straight is, and where it is going, with `MissileReport`, which a server MAY ignore.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+<!-- holds from 4.5.0.260 up to 4.10.0.369 -->
 
-> **In 0.9.25.24–1.0.0.96**
+> **In 4.5–4.9**
+>
+> A client reports where a missile that flies straight is, and where it is going, with `MissileReport`.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
+
+> **In 0.9.25.24–1.0.0.86**
+>
+> Only a missile that flies straight acts on `MissileHits`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
 >
 > Only a missile that flies straight acts on `MissileHits`.
 

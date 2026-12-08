@@ -37,6 +37,69 @@
     },
     {
       "from": "0.9.25.24",
+      "until": "0.9.25.36",
+      "channel": "events",
+      "command": 122,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this statement of movement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "note": "What each unit is told to do.",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "MovementAtSpeed"
+          }
+        }
+      ],
+      "note": "A client answers it with WaypointAck, naming this sync id alone, before it reads any movement and whatever movementCount is."
+    },
+    {
+      "from": "0.9.25.36",
+      "until": "1.0.0.25",
+      "channel": "events",
+      "command": 122,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this statement of movement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "note": "What each unit is told to do.",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "MovementAtSpeed"
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.25",
       "until": "1.0.0.58",
       "channel": "events",
       "command": 122,
@@ -319,6 +382,69 @@
     },
     {
       "from": "1.0.0.86",
+      "until": "1.0.0.87",
+      "channel": "events",
+      "command": 130,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this statement of movement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "note": "What each unit is told to do.",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "MovementAtSpeed"
+          }
+        }
+      ],
+      "note": "A client answers it with WaypointAck, naming this sync id and listing, in order, each unit whose path carried a teleport token with that token."
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 130,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this statement of movement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "note": "What each unit is told to do.",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "MovementAtSpeed"
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 130,
@@ -378,8 +504,7 @@
             "struct": "MovementAtSpeed"
           }
         }
-      ],
-      "note": "A client answers it with WaypointAck, naming this sync id and listing, in order, each unit whose path carried a teleport token with that token."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -410,8 +535,7 @@
             "struct": "MovementAtSpeed"
           }
         }
-      ],
-      "note": "A client answers it with WaypointAck, naming this sync id and listing, in order, each unit whose path carried a teleport token with that token."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -442,8 +566,7 @@
             "struct": "MovementAtSpeed"
           }
         }
-      ],
-      "note": "A client answers it with WaypointAck, naming this sync id and listing, in order, each unit whose path carried a teleport token with that token."
+      ]
     },
     {
       "from": "1.0.0.109",
@@ -474,12 +597,11 @@
             "struct": "MovementAtSpeed"
           }
         }
-      ],
-      "note": "A client answers it with WaypointAck, naming this sync id and listing, in order, each unit whose path carried a teleport token with that token."
+      ]
     },
     {
       "from": "1.0.0.110",
-      "until": "1.0.0.117",
+      "until": "1.0.0.111",
       "channel": "events",
       "command": 98,
       "direction": "serverToClient",
@@ -510,6 +632,37 @@
       "note": "A client answers it with WaypointAck, naming this sync id and listing, in order, each unit whose path carried a teleport token with that token."
     },
     {
+      "from": "1.0.0.111",
+      "until": "1.0.0.117",
+      "channel": "events",
+      "command": 98,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this statement of movement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "note": "What each unit is told to do.",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "MovementAtSpeed"
+          }
+        }
+      ]
+    },
+    {
       "from": "1.0.0.117",
       "until": "1.0.0.119",
       "channel": "events",
@@ -538,8 +691,7 @@
             "struct": "MovementAtSpeed"
           }
         }
-      ],
-      "note": "A client answers it with WaypointAck, naming this sync id and listing, in order, each unit whose path carried a teleport token with that token."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -570,11 +722,41 @@
             "struct": "MovementAtSpeed"
           }
         }
-      ],
-      "note": "A client answers it with WaypointAck, naming this sync id and listing, in order, each unit whose path carried a teleport token with that token."
+      ]
     },
     {
       "from": "1.0.0.124",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 103,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this statement of movement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units follow. A client reads it as signed, so a count above 32767 counts as none, as zero does."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "note": "What each unit is told to do.",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "MovementAtSpeed"
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.126",
       "until": "1.0.0.127",
       "channel": "events",
       "command": 103,
