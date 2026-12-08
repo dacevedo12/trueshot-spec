@@ -147,6 +147,7 @@ interface VectorDoc {
   readonly struct?: string | undefined;
   readonly channel?: string | undefined;
   readonly version?: string | undefined;
+  readonly note?: string | undefined;
   readonly key?: string | undefined;
   readonly bytes?: string | undefined;
   readonly fields?: Values | undefined;
@@ -1677,6 +1678,15 @@ if (existsSync(VECTOR_DIR)) {
           fail(path, `${key} has an odd number of hexadecimal digits`);
         } else if (pairs === 0) {
           fail(path, `${key} holds no bytes`);
+        }
+      }
+
+      // A note that names another vector names one that is there.
+      for (const [named] of (doc.note ?? "").matchAll(
+        /conformance\/vectors\/[\w/-]+\.json/g,
+      )) {
+        if (!existsSync(named)) {
+          fail(path, `has a note naming ${named}, which does not exist`);
         }
       }
 
