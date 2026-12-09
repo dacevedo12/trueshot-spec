@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ClientEvent",
+  "version": "4.11.0.386",
+  "note": "Laid out as a 4.11.0.386 client takes it.",
+  "bytes": "a310000040041300004000009643020000001a0000401b00004000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "fields": {
+    "command": 163,
+    "netId": 1073741840,
+    "extendedCommand": null,
+    "event": 4,
+    "subject": 1073741843,
+    "stage": null,
+    "damage": null,
+    "spent": null,
+    "value": null,
+    "critical": null,
+    "spree": null,
+    "earned": null,
+    "heal": null,
+    "effect": null,
+    "buff": null,
+    "assist": null,
+    "kill": {
+      "gold": 300,
+      "assistCount": 2,
+      "assists": [1073741850, 1073741851, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    },
+    "monster": null,
+    "callout": null,
+    "substitution": null
+  }
+}

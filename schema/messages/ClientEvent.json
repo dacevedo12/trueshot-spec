@@ -10772,7 +10772,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "fields": [
             {
@@ -11316,7 +11316,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "fields": [
             {
@@ -11862,7 +11862,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -12407,7 +12407,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -12961,7 +12961,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -13546,7 +13546,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -14133,7 +14133,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -14729,7 +14729,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -15303,7 +15303,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -15880,7 +15880,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -16490,7 +16490,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 0
+            "equals": [0, 2]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -17106,7 +17106,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -17726,7 +17726,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -18349,7 +18349,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -18969,7 +18969,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -19601,7 +19601,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -20251,7 +20251,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -20901,7 +20901,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -21585,7 +21585,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -22333,7 +22333,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -23087,7 +23087,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -23847,7 +23847,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -24602,7 +24602,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -25357,7 +25357,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -26052,7 +26052,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -26689,7 +26689,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -27331,7 +27331,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": 1
+            "equals": [1, 3]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -27977,7 +27977,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 34, 126, 127, 128, 129, 130, 131]
+            "equals": [1, 2, 4, 30, 34, 126, 127, 128, 129, 130, 131]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -28652,7 +28652,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 34, 37, 129, 130, 131, 132, 133, 134]
+            "equals": [1, 2, 4, 30, 34, 37, 129, 130, 131, 132, 133, 134]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -29327,7 +29327,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 34, 37, 129, 130, 131, 132, 133, 134]
+            "equals": [1, 2, 4, 30, 34, 37, 129, 130, 131, 132, 133, 134]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -30002,7 +30002,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 34, 37, 131, 132, 133, 134, 135, 136]
+            "equals": [1, 2, 4, 30, 34, 37, 131, 132, 133, 134, 135, 136]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -30689,7 +30689,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 34, 37, 132, 133, 134, 135, 136, 137]
+            "equals": [1, 2, 4, 30, 34, 37, 132, 133, 134, 135, 136, 137]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -31375,7 +31375,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 34, 37, 132, 133, 134, 135, 136, 137]
+            "equals": [1, 2, 4, 30, 34, 37, 132, 133, 134, 135, 136, 137]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -32062,7 +32062,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 40, 135, 136, 137, 138, 139, 140]
+            "equals": [1, 2, 4, 31, 36, 37, 40, 135, 136, 137, 138, 139, 140]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -32749,7 +32749,7 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 38, 40, 139, 140, 141, 142, 143, 144]
+            "equals": [1, 2, 4, 31, 36, 37, 38, 40, 139, 140, 141, 142, 143, 144]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -33450,7 +33450,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 35, 36, 37, 39, 140, 141, 142, 143, 144, 145, 146, 147]
+            "equals": [
+              1, 2, 4, 30, 35, 36, 37, 39, 140, 141, 142, 143, 144, 145, 146, 147
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -34154,7 +34156,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 35, 36, 37, 39, 141, 142, 143, 144, 145, 146, 147, 148]
+            "equals": [
+              1, 2, 4, 30, 35, 36, 37, 39, 141, 142, 143, 144, 145, 146, 147, 148
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -34884,7 +34888,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 35, 36, 37, 39, 143, 144, 145, 146, 147, 148, 149, 150]
+            "equals": [
+              1, 2, 4, 30, 35, 36, 37, 39, 143, 144, 145, 146, 147, 148, 149, 150
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -35628,7 +35634,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 35, 36, 37, 39, 143, 144, 145, 146, 147, 148, 149, 150]
+            "equals": [
+              1, 2, 4, 30, 35, 36, 37, 39, 143, 144, 145, 146, 147, 148, 149, 150
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -36377,7 +36385,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 35, 36, 37, 39, 143, 144, 145, 146, 147, 148, 149, 150]
+            "equals": [
+              1, 2, 4, 30, 35, 36, 37, 39, 143, 144, 145, 146, 147, 148, 149, 150
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -37110,7 +37120,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 35, 36, 37, 39, 143, 144, 145, 146, 147, 148, 149, 150]
+            "equals": [
+              1, 2, 4, 30, 35, 36, 37, 39, 143, 144, 145, 146, 147, 148, 149, 150
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -37843,7 +37855,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 38, 40, 144, 145, 146, 147, 148, 149, 150, 151]
+            "equals": [
+              1, 2, 4, 31, 36, 37, 38, 40, 144, 145, 146, 147, 148, 149, 150, 151
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -38576,7 +38590,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 38, 40, 144, 145, 146, 147, 148, 149, 150, 151]
+            "equals": [
+              1, 2, 4, 31, 36, 37, 38, 40, 144, 145, 146, 147, 148, 149, 150, 151
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -39309,7 +39325,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 38, 40, 145, 146, 147, 148, 149, 150, 151, 152]
+            "equals": [
+              1, 2, 4, 31, 36, 37, 38, 40, 145, 146, 147, 148, 149, 150, 151, 152
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -40045,7 +40063,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 38, 40, 146, 147, 148, 149, 150, 151, 152, 153]
+            "equals": [
+              1, 2, 4, 31, 36, 37, 38, 40, 146, 147, 148, 149, 150, 151, 152, 153
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -40806,7 +40826,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 38, 40, 150, 151, 152, 153, 154, 155, 156, 157]
+            "equals": [
+              1, 2, 4, 31, 36, 37, 38, 40, 150, 151, 152, 153, 154, 155, 156, 157
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -41567,7 +41589,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 38, 40, 151, 152, 153, 154, 155, 156, 157, 158]
+            "equals": [
+              1, 2, 4, 31, 36, 37, 38, 40, 151, 152, 153, 154, 155, 156, 157, 158
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -42375,7 +42399,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 38, 40, 151, 152, 153, 154, 155, 156, 157, 158]
+            "equals": [
+              1, 2, 4, 31, 36, 37, 38, 40, 151, 152, 153, 154, 155, 156, 157, 158
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -42387,7 +42413,7 @@
             {
               "name": "assistCount",
               "type": "u32",
-              "note": "How many of the twelve places below name a unit."
+              "note": "How many of the twelve places below name a unit. A client reads no ids for a count of 12 or more."
             },
             {
               "name": "assists",
@@ -43182,7 +43208,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 38, 40, 151, 152, 153, 154, 155, 156, 157, 158]
+            "equals": [
+              1, 2, 4, 31, 36, 37, 38, 40, 151, 152, 153, 154, 155, 156, 157, 158
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
@@ -44005,7 +44033,9 @@
           "type": "record",
           "present": {
             "when": "event",
-            "equals": [1, 2, 36, 37, 38, 40, 151, 152, 153, 154, 155, 156, 157, 158]
+            "equals": [
+              1, 2, 4, 31, 36, 37, 38, 40, 151, 152, 153, 154, 155, 156, 157, 158
+            ]
           },
           "note": "The reward, and who shared it.",
           "fields": [
