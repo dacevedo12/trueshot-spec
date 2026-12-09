@@ -4,16 +4,27 @@
   "message": "MissileCourse",
   "version": "1.0.0.149",
   "note": "Laid out as a 1.0.0.149 client takes it.",
-  "bytes": "3ea60000400000007a44000000000080bb44000000000000000000009644",
+  "bytes": "3ea60000400100007a44000000000080bb44000000000000000000009644010000000000000000000000000000000000000000000000000000000000000000000000000080bf00000000",
   "fields": {
     "command": 62,
     "netId": 1073741990,
-    "unused": 0,
+    "driver": 1,
     "fromX": 1000,
     "fromY": 0,
     "fromZ": 1500,
     "velocityX": 0,
     "velocityY": 0,
-    "velocityZ": 1200
+    "velocityZ": 1200,
+    "kind": 1,
+    "target": 0,
+    "height": 0,
+    "targetX": 0,
+    "targetY": 0,
+    "targetZ": 0,
+    "speed": 0,
+    "motionA": 0,
+    "motionB": 0,
+    "timeLeft": -1,
+    "last": 0
   }
 }

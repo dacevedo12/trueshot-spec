@@ -189,7 +189,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client runs, as first × 10000000 + second × 100000 + third × 100 + fourth, so 1.0.0.150 arrives as 10000150 and 3.6.0.388 as 30600388."
+          "note": "0 unless a client setting, off by default, is on; then the build the client runs, as first × 10000000 + second × 100000 + third × 100 + fourth, so 1.0.0.150 arrives as 10000150 and 3.6.0.388 as 30600388."
         },
         {
           "name": "proof",

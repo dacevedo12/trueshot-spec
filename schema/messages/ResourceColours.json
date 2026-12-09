@@ -185,7 +185,7 @@
     },
     {
       "from": "1.0.0.126",
-      "until": "1.0.0.132",
+      "until": "1.0.0.129",
       "channel": "events",
       "command": 153,
       "direction": "serverToClient",
@@ -214,6 +214,42 @@
       ]
     },
     {
+      "from": "1.0.0.129",
+      "until": "1.0.0.132",
+      "channel": "events",
+      "command": 153,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "u32",
+          "note": "Unused; its bytes carry no meaning. The header names the unit."
+        },
+        {
+          "name": "on",
+          "type": "u8",
+          "note": "Nonzero gives the bar the two colours below; zero takes them back, and a client reads neither."
+        },
+        {
+          "name": "fill",
+          "type": "u32",
+          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales.",
+          "present": {
+            "when": "on"
+          }
+        },
+        {
+          "name": "lost",
+          "type": "u32",
+          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above.",
+          "present": {
+            "when": "on"
+          }
+        }
+      ]
+    },
+    {
       "from": "1.0.0.132",
       "until": "1.0.0.135",
       "channel": "events",
@@ -234,12 +270,18 @@
         {
           "name": "fill",
           "type": "u32",
-          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales."
+          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales.",
+          "present": {
+            "when": "on"
+          }
         },
         {
           "name": "lost",
           "type": "u32",
-          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above."
+          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above.",
+          "present": {
+            "when": "on"
+          }
         }
       ]
     },
@@ -264,12 +306,18 @@
         {
           "name": "fill",
           "type": "u32",
-          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales."
+          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales.",
+          "present": {
+            "when": "on"
+          }
         },
         {
           "name": "lost",
           "type": "u32",
-          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above."
+          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above.",
+          "present": {
+            "when": "on"
+          }
         }
       ]
     },
@@ -294,12 +342,18 @@
         {
           "name": "fill",
           "type": "u32",
-          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales."
+          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales.",
+          "present": {
+            "when": "on"
+          }
         },
         {
           "name": "lost",
           "type": "u32",
-          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above."
+          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above.",
+          "present": {
+            "when": "on"
+          }
         }
       ]
     },
@@ -324,12 +378,18 @@
         {
           "name": "fill",
           "type": "u32",
-          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales."
+          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales.",
+          "present": {
+            "when": "on"
+          }
         },
         {
           "name": "lost",
           "type": "u32",
-          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above."
+          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above.",
+          "present": {
+            "when": "on"
+          }
         }
       ]
     },
@@ -354,12 +414,18 @@
         {
           "name": "fill",
           "type": "u32",
-          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales."
+          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales.",
+          "present": {
+            "when": "on"
+          }
         },
         {
           "name": "lost",
           "type": "u32",
-          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above."
+          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above.",
+          "present": {
+            "when": "on"
+          }
         }
       ]
     },
@@ -384,12 +450,18 @@
         {
           "name": "fill",
           "type": "u32",
-          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales."
+          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales.",
+          "present": {
+            "when": "on"
+          }
         },
         {
           "name": "lost",
           "type": "u32",
-          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above."
+          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above.",
+          "present": {
+            "when": "on"
+          }
         }
       ]
     },
@@ -414,17 +486,58 @@
         {
           "name": "fill",
           "type": "u32",
-          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales."
+          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales.",
+          "present": {
+            "when": "on"
+          }
         },
         {
           "name": "lost",
           "type": "u32",
-          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above."
+          "note": "The colour of what the unit has just lost, drawn from its current amount up to a mark that falls back toward it over time; alpha as above.",
+          "present": {
+            "when": "on"
+          }
         }
       ]
     },
     {
       "from": "1.0.0.151",
+      "until": "1.0.0.154",
+      "channel": "events",
+      "command": 144,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "u32",
+          "note": "Unused; its bytes carry no meaning."
+        },
+        {
+          "name": "on",
+          "type": "u8",
+          "note": "Nonzero gives the bar the two colours below."
+        },
+        {
+          "name": "fill",
+          "type": "u32",
+          "note": "The colour the bar fills with up to the unit's current amount, with its alpha in the top byte, which the bar's own fading scales.",
+          "present": {
+            "when": "on"
+          }
+        },
+        {
+          "name": "lost",
+          "type": "u32",
+          "present": {
+            "when": "on"
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.154",
       "until": "3.01.0.1",
       "channel": "events",
       "command": 144,

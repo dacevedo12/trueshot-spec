@@ -607,8 +607,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -623,8 +622,7 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
+          }
         }
       ]
     },
@@ -633,814 +631,6 @@
       "until": "1.0.0.119",
       "channel": "events",
       "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.119",
-      "until": "1.0.0.124",
-      "channel": "events",
-      "command": 108,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.124",
-      "until": "1.0.0.126",
-      "channel": "events",
-      "command": 111,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.126",
-      "until": "1.0.0.127",
-      "channel": "events",
-      "command": 111,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds. A client given more than 32 fails."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count have no effect."
-        }
-      ],
-      "note": "Where the client already holds the missile, the missile takes the list; otherwise, once StartGame has arrived, the list waits for the caster's next chain missile, and before then it is dropped."
-    },
-    {
-      "from": "1.0.0.127",
-      "until": "1.0.0.132",
-      "channel": "events",
-      "command": 111,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32"
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.132",
-      "until": "1.0.0.133",
-      "channel": "events",
-      "command": 112,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots this message fills; 0 clears every slot. A count above 32 has no defined effect."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots. Where count is above zero, a slot past it keeps the target it held before. A target the client does not hold leaves its slot empty."
-        }
-      ],
-      "note": "A chain missile a client holds under the header's net id takes the list itself. While the match is in play, a client that holds caster, where caster is casting, also keeps the list for the caster's next chain missile."
-    },
-    {
-      "from": "1.0.0.133",
-      "until": "1.0.0.138",
-      "channel": "events",
-      "command": 112,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32"
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.138",
-      "until": "1.0.0.140",
-      "channel": "events",
-      "command": 114,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32"
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.140",
-      "until": "1.0.0.141",
-      "channel": "events",
-      "command": 114,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count have no effect."
-        }
-      ],
-      "note": "A client drops the message unless the match is running, it holds caster, and caster has a cast in progress. It keeps the list for the caster's next chain missile, even where it already holds the missile."
-    },
-    {
-      "from": "1.0.0.141",
-      "until": "1.0.0.144",
-      "channel": "events",
-      "command": 114,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count have no effect."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.144",
-      "until": "1.0.0.150",
-      "channel": "events",
-      "command": 108,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count have no effect."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.150",
-      "until": "1.0.0.151",
-      "channel": "events",
-      "command": 105,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count have no effect."
-        }
-      ],
-      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
-    },
-    {
-      "from": "1.0.0.151",
-      "until": "3.01.0.1",
-      "channel": "events",
-      "command": 105,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32"
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "3.01.0.1",
-      "until": "3.03.0.198",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32"
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "3.03.0.198",
-      "until": "3.04.0.78",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, at most 32. Zero clears all 32 slots, a negative count changes nothing, and a positive count sets only that many, from the first."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count keep what they held."
-        }
-      ],
-      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
-    },
-    {
-      "from": "3.04.0.78",
-      "until": "3.6.0.388",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32"
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "3.6.0.388",
-      "until": "3.7.0.328",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count have no effect."
-        }
-      ],
-      "note": "A client drops it unless the match is in play and it holds caster. It hands the list to the cast caster is making, for the chain missile that cast makes; a missile the client already holds never takes it."
-    },
-    {
-      "from": "3.7.0.328",
-      "until": "3.10.0.237",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count have no effect."
-        }
-      ]
-    },
-    {
-      "from": "3.10.0.237",
-      "until": "3.11.0.306",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count have no effect."
-        }
-      ],
-      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
-    },
-    {
-      "from": "3.11.0.306",
-      "until": "3.13.0.399",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32"
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "3.13.0.399",
-      "until": "3.14.0.700",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, at most 32. Zero or less clears all 32 slots; a positive count sets only that many, from the first."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count keep what they held. A target the client does not hold leaves its slot empty."
-        }
-      ],
-      "note": "A client drops it unless the match is in play. Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
-    },
-    {
-      "from": "3.14.0.700",
-      "until": "4.4.0.1858",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32"
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count keep what they held."
-        }
-      ]
-    },
-    {
-      "from": "4.4.0.1858",
-      "until": "4.5.0.260",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32. Zero clears all 32 slots and a negative count changes nothing; a client does not cap it."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count keep what they held."
-        }
-      ],
-      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
-    },
-    {
-      "from": "4.5.0.260",
-      "until": "4.11.0.386",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "4.11.0.386",
-      "until": "4.17.0.233",
-      "channel": "events",
-      "command": 108,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots."
-        }
-      ]
-    },
-    {
-      "from": "4.17.0.233",
-      "until": "4.18.0.271",
-      "channel": "events",
-      "command": 108,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "count",
-          "type": "i32",
-          "note": "How many of the slots are used, 0 to 32. 0 empties the missile's list, and a negative count leaves it as it was. A client does not cap it."
-        },
-        {
-          "name": "caster",
-          "type": "u32",
-          "note": "The unit casting the missile."
-        },
-        {
-          "name": "targets",
-          "type": "array",
-          "count": 32,
-          "items": {
-            "name": "target",
-            "type": "u32",
-            "note": "A unit, in the order struck."
-          },
-          "note": "Always 32 slots; those past count have no effect."
-        }
-      ],
-      "note": "The list waits for the caster's next chain missile, while the match runs, whether or not the client already holds the missile; a missile it holds takes the list as well."
-    },
-    {
-      "from": "4.18.0.271",
-      "until": "4.20.0.315",
-      "channel": "events",
-      "command": 108,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [
@@ -1462,6 +652,809 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.119",
+      "until": "1.0.0.124",
+      "channel": "events",
+      "command": 108,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.124",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 111,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          }
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.126",
+      "until": "1.0.0.127",
+      "channel": "events",
+      "command": 111,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32. Zero clears every target the client holds. A client given more than 32 fails."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile. Where a client does not hold it, the client starts no missile, though a missile it already holds under the header's name still takes the targets."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+        }
+      ],
+      "note": "Where the client already holds the missile, the missile takes the list; otherwise, once StartGame has arrived, the list waits for the caster's next chain missile, and before then it is dropped."
+    },
+    {
+      "from": "1.0.0.127",
+      "until": "1.0.0.132",
+      "channel": "events",
+      "command": 111,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.132",
+      "until": "1.0.0.133",
+      "channel": "events",
+      "command": 112,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number. Zero clears every target. A count above 32 has no defined effect."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; where count is above zero, those past the count keep what they held. A target the client does not hold leaves its slot empty."
+        }
+      ],
+      "note": "A chain missile a client holds under the header's net id takes the list itself. While the match is in play, a client that holds caster, where caster is casting, also keeps the list for the caster's next chain missile."
+    },
+    {
+      "from": "1.0.0.133",
+      "until": "1.0.0.138",
+      "channel": "events",
+      "command": 112,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.138",
+      "until": "1.0.0.140",
+      "channel": "events",
+      "command": 114,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
+      "until": "1.0.0.141",
+      "channel": "events",
+      "command": 114,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+        }
+      ],
+      "note": "A client drops the message unless the match is running, it holds caster, and caster has a cast in progress. It keeps the list for the caster's next chain missile, even where it already holds the missile."
+    },
+    {
+      "from": "1.0.0.141",
+      "until": "1.0.0.144",
+      "channel": "events",
+      "command": 114,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.144",
+      "until": "1.0.0.150",
+      "channel": "events",
+      "command": 108,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.150",
+      "until": "1.0.0.151",
+      "channel": "events",
+      "command": 105,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+        }
+      ],
+      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
+    },
+    {
+      "from": "1.0.0.151",
+      "until": "3.01.0.1",
+      "channel": "events",
+      "command": 105,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
+        }
+      ]
+    },
+    {
+      "from": "3.01.0.1",
+      "until": "3.03.0.198",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
+      "until": "3.04.0.78",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, at most 32. Zero clears all 32 targets, a negative count changes nothing, and a positive count sets only that many, from the first."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count keep what they held."
+        }
+      ],
+      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
+    },
+    {
+      "from": "3.04.0.78",
+      "until": "3.6.0.388",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
+        }
+      ]
+    },
+    {
+      "from": "3.6.0.388",
+      "until": "3.7.0.328",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+        }
+      ],
+      "note": "A client drops it unless the match is in play and it holds caster. It hands the list to the cast caster is making, for the chain missile that cast makes; a missile the client already holds never takes it."
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+        }
+      ],
+      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, at most 32. Zero or a negative count clears all 32 targets; a positive count sets only that many, from the first."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count keep what they held. A target the client does not hold leaves its slot empty."
+        }
+      ],
+      "note": "A client drops it unless the match is in play. Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.5.0.260",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32. Zero clears all 32 targets and a negative count changes nothing; a client does not cap it."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count keep what they held."
+        }
+      ],
+      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
+    },
+    {
+      "from": "4.5.0.260",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 107,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
+        }
+      ]
+    },
+    {
+      "from": "4.11.0.386",
+      "until": "4.17.0.233",
+      "channel": "events",
+      "command": 108,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
+        }
+      ]
+    },
+    {
+      "from": "4.17.0.233",
+      "until": "4.18.0.271",
+      "channel": "events",
+      "command": 108,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32",
+          "note": "How many targets follow, as a signed number, from 0 to 32. Zero empties the missile's list, and a negative count changes nothing. A client does not cap it."
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+        }
+      ],
+      "note": "The list waits for the caster's next chain missile, while the match runs, whether or not the client already holds the missile; a missile it holds takes the list as well."
+    },
+    {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 108,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "count",
+          "type": "u32"
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile."
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "count",
+          "items": {
+            "name": "target",
+            "type": "u32",
+            "note": "A unit, in the order struck."
+          },
+          "note": "The units the missile chains to."
         }
       ]
     },

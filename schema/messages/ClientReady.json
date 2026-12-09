@@ -258,18 +258,18 @@
         },
         {
           "name": "tipChosen",
-          "type": "u8",
-          "note": "Which tip the client is set to show."
+          "type": "i8",
+          "note": "Which tip the client is set to show. Where the client's lookup of it fails, n arrives as −n, and 0 as −128."
         },
         {
           "name": "tipColour",
-          "type": "u8",
-          "note": "How it is coloured."
+          "type": "i8",
+          "note": "How it is coloured. Where the client's lookup of it fails, n arrives as −n, and 0 as −128."
         },
         {
           "name": "tipDuration",
-          "type": "u8",
-          "note": "How long it stays, as an entry among the display times in the client's own settings rather than a length of time."
+          "type": "i8",
+          "note": "How long it stays, as an entry among the display times in the client's own settings rather than a length of time. Where the client's lookup of it fails, n arrives as −n, and 0 as −128."
         },
         {
           "name": "loadingTips",
