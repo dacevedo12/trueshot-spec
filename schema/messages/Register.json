@@ -164,6 +164,49 @@
     },
     {
       "from": "1.0.0.142",
+      "until": "1.0.0.143",
+      "channel": "registration",
+      "command": 0,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "leading",
+          "type": "bytes",
+          "size": 3,
+          "note": "Arbitrary; it carries no meaning."
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "A client writes zero here."
+        },
+        {
+          "name": "playerId",
+          "type": "i64",
+          "note": "Who the sender claims to be. The proof is what settles the claim."
+        },
+        {
+          "name": "version",
+          "type": "u32",
+          "note": "0 unless a client setting, off by default, is on; then the build the client runs, as first × 10000000 + second × 100000 + third × 100 + fourth, so 1.0.0.150 arrives as 10000150 and 3.6.0.388 as 30600388."
+        },
+        {
+          "name": "proof",
+          "type": "i64",
+          "enciphered": true,
+          "note": "The player id enciphered with the 16-byte key; a plain copy where the client has no key."
+        },
+        {
+          "name": "trailing",
+          "type": "bytes",
+          "size": 4,
+          "note": "Arbitrary; it carries no meaning."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.143",
       "until": "1.0.0.150",
       "channel": "registration",
       "command": 0,

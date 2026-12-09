@@ -1423,61 +1423,61 @@ height (see [Space](space.md)).
 
 > **In 1.0.0.99–1.0.0.102**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.98 up to 1.0.0.99 -->
 
 > **In 1.0.0.98**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.97 up to 1.0.0.98 -->
 
 > **In 1.0.0.97**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.109 up to 1.0.0.110 -->
 
 > **In 1.0.0.109**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.108 up to 1.0.0.109 -->
 
 > **In 1.0.0.108**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.107 up to 1.0.0.108 -->
 
 > **In 1.0.0.107**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.106 up to 1.0.0.107 -->
 
 > **In 1.0.0.106**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.105 up to 1.0.0.106 -->
 
 > **In 1.0.0.105**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.104 up to 1.0.0.105 -->
 
 > **In 1.0.0.104**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.103 up to 1.0.0.104 -->
 
 > **In 1.0.0.103**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.99 up to 1.0.0.103 -->
 
@@ -1566,61 +1566,61 @@ height (see [Space](space.md)).
 
 > **In 1.0.0.125**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.124 up to 1.0.0.125 -->
 
 > **In 1.0.0.124**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.123 up to 1.0.0.124 -->
 
 > **In 1.0.0.123**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.122 up to 1.0.0.123 -->
 
 > **In 1.0.0.122**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.120 up to 1.0.0.122 -->
 
 > **In 1.0.0.120–1.0.0.121**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.119 up to 1.0.0.120 -->
 
 > **In 1.0.0.119**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.117 up to 1.0.0.119 -->
 
 > **In 1.0.0.117–1.0.0.118**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.116 up to 1.0.0.117 -->
 
 > **In 1.0.0.116**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.113 up to 1.0.0.116 -->
 
 > **In 1.0.0.113–1.0.0.115**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.111 up to 1.0.0.113 -->
 
 > **In 1.0.0.111–1.0.0.112**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -1649,31 +1649,31 @@ height (see [Space](space.md)).
 
 > **In 1.0.0.131**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.130 up to 1.0.0.131 -->
 
 > **In 1.0.0.130**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.129 up to 1.0.0.130 -->
 
 > **In 1.0.0.129**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.128 up to 1.0.0.129 -->
 
 > **In 1.0.0.128**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.128 -->
 
 > **In 1.0.0.127**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -1702,37 +1702,37 @@ height (see [Space](space.md)).
 
 > **In 1.0.0.139**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.138 up to 1.0.0.139 -->
 
 > **In 1.0.0.138**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.136 up to 1.0.0.138 -->
 
 > **In 1.0.0.136–1.0.0.137**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.135 up to 1.0.0.136 -->
 
 > **In 1.0.0.135**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.134 up to 1.0.0.135 -->
 
 > **In 1.0.0.134**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.133 up to 1.0.0.134 -->
 
 > **In 1.0.0.133**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1761,55 +1761,55 @@ height (see [Space](space.md)).
 
 > **In 1.0.0.149**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.148 up to 1.0.0.149 -->
 
 > **In 1.0.0.148**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.147 up to 1.0.0.148 -->
 
 > **In 1.0.0.147**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.146 up to 1.0.0.147 -->
 
 > **In 1.0.0.146**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.145 up to 1.0.0.146 -->
 
 > **In 1.0.0.145**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.144 up to 1.0.0.145 -->
 
 > **In 1.0.0.144**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.143 up to 1.0.0.144 -->
 
 > **In 1.0.0.143**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.142 up to 1.0.0.143 -->
 
 > **In 1.0.0.142**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.141 up to 1.0.0.142 -->
 
 > **In 1.0.0.141**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 1.0.0.150 up to 3.7.0.328 -->
 
@@ -1838,19 +1838,19 @@ height (see [Space](space.md)).
 
 > **In 3.9**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 3.8.0.226 up to 3.9.0.491 -->
 
 > **In 3.8**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 3.7.0.328 up to 3.8.0.226 -->
 
 > **In 3.7**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 3.9.0.491 up to 3.10.0.237 -->
 
@@ -1897,13 +1897,13 @@ height (see [Space](space.md)).
 
 > **In 3.12**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 3.11.0.306 up to 3.12.0.251 -->
 
 > **In 3.11**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 3.12.0.251 up to 3.13.0.399 -->
 
@@ -1944,73 +1944,73 @@ height (see [Space](space.md)).
 
 > **In 4.9**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.8.0.189 up to 4.9.0.239 -->
 
 > **In 4.8**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.7.0.296 up to 4.8.0.189 -->
 
 > **In 4.7**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.6.0.193 up to 4.7.0.296 -->
 
 > **In 4.6**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.5.0.260 up to 4.6.0.193 -->
 
 > **In 4.5**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.16.0.238 up to 4.17.0.233 -->
 
 > **In 4.16**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.15.0.238 up to 4.16.0.238 -->
 
 > **In 4.15**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.14.0.362 up to 4.15.0.238 -->
 
 > **In 4.14**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.13.0.265 up to 4.14.0.362 -->
 
 > **In 4.13**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.12.0.356 up to 4.13.0.265 -->
 
 > **In 4.12**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.11.0.386 up to 4.12.0.356 -->
 
 > **In 4.11**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.10.0.369 up to 4.11.0.386 -->
 
 > **In 4.10**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -2039,7 +2039,7 @@ height (see [Space](space.md)).
 
 > **In 4.18–4.19**
 >
-> A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
+> A token unlike the one remembered for a unit puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

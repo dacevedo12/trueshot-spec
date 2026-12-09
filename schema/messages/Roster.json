@@ -101,7 +101,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on side 100, twenty four places of a player identifier's width. A client copies as many as sideRoom says, reading past the list for 25 to 48; for a sideRoom above 48 it keeps the room it had for that side. A server keeps sideRoom at 24 or less. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
+          "note": "The players on side 100, twenty four places of a player identifier's width. A client copies as many as sideRoom says, taking the places past the 24th from the fields after them for 25 to 48; for a sideRoom above 48 it keeps the room it had for that side. A server keeps sideRoom at 24 or less. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -228,7 +228,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on side 100, twenty four places of a player identifier's width. The client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; a larger one has no defined effect. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
+          "note": "The players on side 100, twenty four places of a player identifier's width. The client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; for 25 to 48 a client takes the places past the 24th from the fields after them. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -355,7 +355,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on side 100, twenty four places of a player identifier's width. A client copies as many as sideRoom says, reading past the list for 25 to 48; for a sideRoom above 48 it keeps the room it had for that side. A server keeps sideRoom at 24 or less. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
+          "note": "The players on side 100, twenty four places of a player identifier's width. A client copies as many as sideRoom says, taking the places past the 24th from the fields after them for 25 to 48; for a sideRoom above 48 it keeps the room it had for that side. A server keeps sideRoom at 24 or less. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -482,7 +482,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on side 100, twenty four places of a player identifier's width. The client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; a larger one has no defined effect. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
+          "note": "The players on side 100, twenty four places of a player identifier's width. The client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; for 25 to 48 a client takes the places past the 24th from the fields after them. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -587,7 +587,7 @@
         {
           "name": "sideRoom",
           "type": "u32",
-          "note": "How many seats the first side has room for, and so how many leading places of side a client copies. A server sends at most 24: a client refuses a count above 48 and keeps the one before, and for 25 to 48 copies on past the side's places into the fields after them."
+          "note": "How many seats the first side has room for, and so how many leading places of side a client copies. A server sends at most 24: a client refuses a count above 48 and keeps the one before, and for one from 25 to 48 it takes the places past the 24th from the fields after them."
         },
         {
           "name": "otherSideRoom",
@@ -1052,7 +1052,7 @@
         {
           "name": "sideRoom",
           "type": "u32",
-          "note": "How many seats the first side has room for. A client refuses a room above 48 and keeps the one it had; one from 25 to 48 has it read past the side's 24 places into what follows."
+          "note": "How many seats the first side has room for. A client refuses a room above 48 and keeps the one it had, and for one from 25 to 48 it takes the places past the 24th from the fields after them."
         },
         {
           "name": "otherSideRoom",

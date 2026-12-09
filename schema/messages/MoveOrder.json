@@ -874,15 +874,16 @@
                       {
                         "name": "x",
                         "type": "i16",
-                        "note": "Along one ground axis, in world units."
+                        "note": "Along one ground axis: the coordinate less the map's centre on that axis, divided by a step that is 1 on any map under 32767 units."
                       },
                       {
                         "name": "z",
-                        "type": "i16"
+                        "type": "i16",
+                        "note": "Along the second ground axis, worked out as x is."
                       }
                     ]
                   },
-                  "note": "Every point of the path, each stated in world units."
+                  "note": "Every point of the path, each as integers measured from the map's centre."
                 }
               ]
             }
@@ -3157,7 +3158,7 @@
                 {
                   "name": "unused",
                   "width": 15,
-                  "note": "A client sends whatever it held in these bits; they carry no meaning, and a server ignores them."
+                  "note": "A client sends anything in these bits; they carry no meaning, and a server ignores them."
                 },
                 {
                   "name": "pointCount",
@@ -3167,7 +3168,7 @@
                 {
                   "name": "unusedHigh",
                   "width": 9,
-                  "note": "A client sends whatever it held in these bits; they carry no meaning, and a server ignores them."
+                  "note": "A client sends anything in these bits; they carry no meaning, and a server ignores them."
                 }
               ]
             },

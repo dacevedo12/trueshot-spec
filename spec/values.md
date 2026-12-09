@@ -60,8 +60,7 @@ says whether it is a summoner spell.
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> A cast's slot also takes 64, for a basic attack. A client reports any other
-> slot beyond the book as an error, and carries on.
+> A cast's slot also takes 64, for a basic attack. A client carries on after any other slot beyond the book.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
@@ -162,29 +161,26 @@ says whether it is a summoner spell.
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> A champion's own book ends at slot 22. A client reports an `Autocast` naming
-> a slot above 22 as an error, and keeps it all the same.
+> A champion's own book ends at slot 22. A client keeps an `Autocast` naming a slot above 22 all the same.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> A champion's own book ends at slot 44. A client reports an `Autocast` naming
-> a slot above 44 as an error, and keeps it all the same.
+> A champion's own book ends at slot 44. A client keeps an `Autocast` naming a slot above 44 all the same.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.97 -->
 
 > **In 1.0.0.25–1.0.0.96**
 >
-> A champion's own book ends at slot 48. A client reports an `Autocast` naming
-> a slot above 48 as an error, and keeps it all the same.
+> A champion's own book ends at slot 48. A client keeps an `Autocast` naming a slot above 48 all the same.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
 > A champion's own book ends at slot 51. A client applies an `Autocast` or a
-> `SpellInSlot` naming a slot above 51 while reporting it as an error.
+> `SpellInSlot` naming a slot above 51 all the same.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -198,16 +194,14 @@ says whether it is a summoner spell.
 > **In 3.10**
 >
 > A champion's own book ends at slot 59. A client ignores an `Autocast` naming
-> a slot above 59, and applies a `SpellInSlot` or a `SpellCostChanged` naming
-> one while reporting it as an error.
+> a slot above 59, and applies a `SpellInSlot` or a `SpellCostChanged` naming one all the same.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
 >
 > A champion's own book ends at slot 60. A client ignores an `Autocast` or a
-> `SpellToggled` naming a slot above 60, and applies a `SpellInSlot` naming one
-> to slot 0, reporting it as an error. It applies a `SpellCostChanged` naming a
+> `SpellToggled` naming a slot above 60, and applies a `SpellInSlot` naming one to slot 0. It applies a `SpellCostChanged` naming a
 > slot above 60, or -1, to slot 0.
 
 <!-- holds from 4.17.0.233 up to 4.21.0.0 -->
@@ -228,8 +222,7 @@ says whether it is a summoner spell.
 > **In 4.20**
 >
 > A champion's own book ends at slot 63. A client ignores an `Autocast` or a
-> `SpellToggled` naming a slot above 63, and reports a `SpellInSlot` or a
-> `SpellCostChanged` naming one as an error and carries on.
+> `SpellToggled` naming a slot above 63, and carries on after a `SpellInSlot` or a `SpellCostChanged` naming one.
 
 ## Inventory slots
 
@@ -243,31 +236,27 @@ last slot.
 > **In 0.8.13.26–0.9.22.13**
 >
 > A champion's inventory ends at slot 14, and holds neither a trinket nor an
-> item for recalling. A client takes an answer about an item naming a slot
-> above 14 all the same, reporting it as an error and writing past the end of
-> the inventory.
+> item for recalling. An answer about an item that names a slot above 14 has no defined effect.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.87 -->
 
 > **In 0.9.25.24–1.0.0.86**
 >
 > A champion's inventory ends at slot 36, and a player sees and uses only slots
-> 0 to 5. A client takes a `RemoveItemAnswer` naming a slot above 36 all the
-> same, reporting it as an error and writing past the end of the inventory.
+> 0 to 5. A `RemoveItemAnswer` naming a slot above 36 has no defined effect.
 
 <!-- holds from 1.0.0.87 up to 1.0.0.96 -->
 
 > **In 1.0.0.87–1.0.0.95**
 >
-> A champion's inventory ends at slot 36, and a player sees and uses only slots 0 to 5. A client takes a `RemoveItemAnswer` naming a slot above 36 all the same, reporting it as an error and writing past the end of the inventory.
+> A champion's inventory ends at slot 36, and a player sees and uses only slots 0 to 5. A `RemoveItemAnswer` naming a slot above 36 has no defined effect.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
 > A champion's inventory ends at slot 36, and a player sees and uses only slots
-> 0 to 5. A client takes a `RemoveItemAnswer` naming a slot above 36 all the
-> same, reporting it as an error and writing past the end of the inventory.
+> 0 to 5. A `RemoveItemAnswer` naming a slot above 36 has no defined effect.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.111 -->
 
@@ -444,9 +433,7 @@ the slot whatever its name.
 
 > **In 0.8.13.26–1.0.0.96**
 >
-> Each unit has 32 slots for the effects it carries, 0 to 31. A client uses a
-> slot above 31 all the same, past the end of the unit's slots, and fails. A
-> server MUST NOT name an effect slot above 31.
+> Each unit has 32 slots for the effects it carries, 0 to 31. A server MUST NOT name an effect slot above 31.
 
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
