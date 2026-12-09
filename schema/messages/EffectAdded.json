@@ -15,7 +15,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots it sits in. A client fails where it is above 31."
+          "note": "Which of the unit's effect slots it sits in. It is 0 to 31."
         },
         {
           "name": "kind",
@@ -55,7 +55,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots it sits in."
+          "note": "Which of the unit's effect slots it sits in. It is 0 to 31."
         },
         {
           "name": "kind",
@@ -100,7 +100,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots it sits in. A client fails where it is above 31."
+          "note": "Which of the unit's effect slots it sits in. It is 0 to 31."
         },
         {
           "name": "kind",

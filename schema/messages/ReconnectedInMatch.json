@@ -488,7 +488,7 @@
         {
           "name": "loading",
           "type": "u8",
-          "note": "Zero while the match is in play, 1 otherwise."
+          "note": "0 from a client that stayed running and came back into a match; a newly started client sends 1, even into a running match."
         }
       ]
     },

@@ -433,7 +433,7 @@ the slot whatever its name.
 
 > **In 0.8.13.26–1.0.0.96**
 >
-> Each unit has 32 slots for the effects it carries, 0 to 31. A server MUST NOT name an effect slot above 31: a client fails on one.
+> Each unit has 32 slots for the effects it carries, 0 to 31. A server MUST NOT name an effect slot above 31.
 
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 

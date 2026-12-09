@@ -15,7 +15,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots. A client fails where it is above 31."
+          "note": "Which of the unit's effect slots. It is 0 to 31."
         },
         {
           "name": "lasts",
@@ -40,7 +40,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots."
+          "note": "Which of the unit's effect slots. It is 0 to 31."
         },
         {
           "name": "lasts",
@@ -64,7 +64,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots."
+          "note": "Which of the unit's effect slots. It is 0 to 31."
         },
         {
           "name": "runningFor",
@@ -93,7 +93,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots. A client fails where it is above 31."
+          "note": "Which of the unit's effect slots. It is 0 to 31."
         },
         {
           "name": "runningFor",
@@ -123,7 +123,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which of the unit's effect slots. A client fails where it is above 31."
+          "note": "Which of the unit's effect slots. It is 0 to 31."
         },
         {
           "name": "runningFor",

@@ -260,31 +260,11 @@
     },
     {
       "from": "1.0.0.117",
-      "until": "1.0.0.119",
-      "channel": "events",
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "command": 128,
-      "fields": [
-        {
-          "name": "announcement",
-          "type": "u32",
-          "note": "Which of the client's 28 announcements, 0 to 27."
-        },
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.119",
       "until": "1.0.0.124",
       "channel": "events",
       "direction": "serverToClient",
       "reliability": "reliable",
-      "command": 129,
+      "command": 128,
       "fields": [
         {
           "name": "announcement",
@@ -304,7 +284,7 @@
       "channel": "events",
       "direction": "serverToClient",
       "reliability": "reliable",
-      "command": 133,
+      "command": 132,
       "fields": [
         {
           "name": "announcement",
@@ -324,7 +304,7 @@
       "channel": "events",
       "direction": "serverToClient",
       "reliability": "reliable",
-      "command": 133,
+      "command": 132,
       "fields": [
         {
           "name": "announcement",
@@ -344,7 +324,7 @@
       "channel": "events",
       "direction": "serverToClient",
       "reliability": "reliable",
-      "command": 133,
+      "command": 132,
       "fields": [
         {
           "name": "announcement",
@@ -376,7 +356,7 @@
           "note": "A unit whose name the announcement carries, or zero for an announcement that names none. A client shows nothing where it does not know the unit."
         }
       ],
-      "command": 134
+      "command": 133
     },
     {
       "from": "1.0.0.133",
@@ -396,7 +376,7 @@
           "note": "A unit whose name the announcement carries, or zero for an announcement that names none."
         }
       ],
-      "command": 134
+      "command": 133
     },
     {
       "channel": "events",
