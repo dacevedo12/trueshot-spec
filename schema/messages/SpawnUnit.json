@@ -2160,7 +2160,7 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64,
+          "size": "remaining",
           "note": "The name the client loads its art under, padded with zero bytes."
         }
       ]

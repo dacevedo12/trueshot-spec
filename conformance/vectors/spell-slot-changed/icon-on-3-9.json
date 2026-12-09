@@ -2,9 +2,9 @@
   "$schema": "../../../schema/meta/vector.json",
   "subject": "message",
   "message": "SpellSlotChanged",
-  "version": "3.8.0.226",
-  "note": "Laid out as a 3.8.0.226 client takes it.",
-  "bytes": "1721000040020300000000",
+  "version": "3.9.0.491",
+  "note": "Laid out as a 3.9.0.491 client takes it.",
+  "bytes": "1721000040020500",
   "fields": {
     "command": 23,
     "netId": 1073741857,
@@ -14,13 +14,13 @@
       "summonerSlots": 0,
       "unused": 0
     },
-    "kind": 3,
+    "kind": 5,
     "name": null,
     "targeting": null,
     "range": null,
-    "maxRange": 0,
+    "maxRange": null,
     "shownRange": null,
-    "icon": null,
+    "icon": 0,
     "targetCount": null,
     "targets": null
   }

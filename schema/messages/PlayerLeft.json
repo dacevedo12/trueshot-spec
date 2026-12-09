@@ -108,6 +108,67 @@
       ]
     },
     {
+      "from": "1.0.0.133",
+      "until": "1.0.0.140",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
+      "until": "1.0.0.141",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3,
+          "note": "A client reads none of it."
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.141",
+      "until": "1.0.0.150",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
+        }
+      ]
+    },
+    {
       "from": "1.0.0.150",
       "until": "1.0.0.151",
       "channel": "registration",
@@ -129,6 +190,26 @@
       ]
     },
     {
+      "from": "1.0.0.151",
+      "until": "3.03.0.198",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
+        }
+      ]
+    },
+    {
       "from": "3.03.0.198",
       "until": "3.7.0.328",
       "channel": "registration",
@@ -146,6 +227,149 @@
           "name": "clientId",
           "type": "u32",
           "note": "The client id of the player who left. A client marks the client holding it as gone in its list of players; it reads nothing after it."
+        }
+      ]
+    },
+    {
+      "from": "3.7.0.328",
+      "until": "3.10.0.237",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "3.11.0.306",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3,
+          "note": "A client reads none of it."
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
+        }
+      ]
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3,
+          "note": "A client reads none of it."
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
+        }
+      ]
+    },
+    {
+      "from": "3.14.0.700",
+      "until": "4.4.0.1858",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
+        }
+      ]
+    },
+    {
+      "from": "4.4.0.1858",
+      "until": "4.5.0.260",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3,
+          "note": "A client reads none of it."
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
+        }
+      ]
+    },
+    {
+      "from": "4.5.0.260",
+      "until": "4.16.0.238",
+      "channel": "registration",
+      "command": 1,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unused",
+          "type": "bytes",
+          "size": 3
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who left."
         }
       ]
     }

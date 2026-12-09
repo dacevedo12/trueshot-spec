@@ -394,11 +394,6 @@
           "name": "attacker",
           "type": "u32",
           "note": "The unit that destroyed it."
-        },
-        {
-          "name": "lastChampion",
-          "type": "u32",
-          "note": "Unused."
         }
       ]
     },
@@ -414,11 +409,6 @@
           "name": "attacker",
           "type": "u32",
           "note": "The unit that destroyed it."
-        },
-        {
-          "name": "lastChampion",
-          "type": "u32",
-          "note": "Unused."
         }
       ]
     },
@@ -434,11 +424,6 @@
           "name": "attacker",
           "type": "u32",
           "note": "The unit that destroyed it. A client reads nothing here."
-        },
-        {
-          "name": "lastChampion",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
         }
       ],
       "note": "A client reads nothing after the header. It plays the destruction once for each building and ignores any repeat."
@@ -455,11 +440,6 @@
           "name": "attacker",
           "type": "u32",
           "note": "The unit that destroyed it."
-        },
-        {
-          "name": "lastChampion",
-          "type": "u32",
-          "note": "Unused."
         }
       ]
     },
@@ -475,17 +455,12 @@
           "name": "attacker",
           "type": "u32",
           "note": "The unit that destroyed it."
-        },
-        {
-          "name": "lastChampion",
-          "type": "u32",
-          "note": "Unused."
         }
       ]
     },
     {
       "from": "1.0.0.150",
-      "until": "1.0.0.151",
+      "until": "1.0.0.154",
       "channel": "events",
       "command": 135,
       "direction": "serverToClient",
@@ -495,16 +470,11 @@
           "name": "attacker",
           "type": "u32",
           "note": "The unit that destroyed it."
-        },
-        {
-          "name": "lastChampion",
-          "type": "u32",
-          "note": "Unused; a client reads nothing here."
         }
       ]
     },
     {
-      "from": "1.0.0.151",
+      "from": "1.0.0.154",
       "until": "3.01.0.1",
       "channel": "events",
       "command": 135,
@@ -518,7 +488,8 @@
         },
         {
           "name": "lastChampion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The last champion to have harmed it."
         }
       ]
     },
@@ -537,7 +508,8 @@
         },
         {
           "name": "lastChampion",
-          "type": "u32"
+          "type": "u32",
+          "note": "The last champion to have harmed it."
         }
       ]
     },

@@ -875,7 +875,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's.",
+          "present": {
+            "when": "remaining"
+          }
         }
       ]
     },
@@ -914,7 +917,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's.",
+          "present": {
+            "when": "remaining"
+          }
         }
       ]
     },
@@ -954,7 +960,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's.",
+          "present": {
+            "when": "remaining"
+          }
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill, which kind picks."
@@ -995,7 +1004,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's.",
+          "present": {
+            "when": "remaining"
+          }
         }
       ]
     },
@@ -1035,7 +1047,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's.",
+          "present": {
+            "when": "remaining"
+          }
         }
       ]
     },
@@ -1087,7 +1102,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's.",
+          "present": {
+            "when": "remaining"
+          }
         }
       ],
       "note": "Where killer names a unit it knows, a client announces the kill for that unit, then the one kind picks. Where the unit is not already dead, it cancels the unit's cast and attack, and only where killer is nonzero puts the unit down, by stayDown and standing."
@@ -1140,7 +1158,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's.",
+          "present": {
+            "when": "remaining"
+          }
         }
       ]
     },
