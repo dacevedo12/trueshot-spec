@@ -479,6 +479,21 @@
     },
     {
       "from": "1.0.0.141",
+      "until": "1.0.0.142",
+      "channel": "requests",
+      "command": 166,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "loading",
+          "type": "u8",
+          "note": "Zero while the match is in play, 1 otherwise."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.142",
       "until": "1.0.0.143",
       "channel": "requests",
       "command": 166,
