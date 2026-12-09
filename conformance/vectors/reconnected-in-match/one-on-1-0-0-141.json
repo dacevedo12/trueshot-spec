@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ReconnectedInMatch",
+  "version": "1.0.0.141",
+  "note": "Laid out as a 1.0.0.141 client sends it: the bytes of the 1.0.0.140 vector one-on-1-0-0-140, which reads the same.",
+  "bytes": "a60000000000",
+  "fields": {
+    "command": 166,
+    "netId": 0,
+    "loading": 0
+  }
+}

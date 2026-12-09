@@ -242,6 +242,90 @@
     },
     {
       "from": "1.0.0.145",
+      "until": "1.0.0.146",
+      "channel": "requests",
+      "command": 82,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "maskedStatus",
+          "type": "u32"
+        },
+        {
+          "name": "mask",
+          "type": "u32"
+        },
+        {
+          "name": "tipChosen",
+          "type": "i8",
+          "note": "Which tip the client is set to show. Where tips are switched on and the client cannot look it up, a positive n arrives as −n and 0 as −128; a negative value stays as it is."
+        },
+        {
+          "name": "tipColour",
+          "type": "i8",
+          "note": "How it is coloured. Where tips are switched on and the client cannot look it up, a positive n arrives as −n and 0 as −128; a negative value stays as it is."
+        },
+        {
+          "name": "tipDuration",
+          "type": "i8",
+          "note": "How long it stays, as an entry among the display times in the client's own settings rather than a length of time. Where tips are switched on and the client cannot look it up, a positive n arrives as −n and 0 as −128; a negative value stays as it is."
+        },
+        {
+          "name": "loadingTips",
+          "type": "u8"
+        },
+        {
+          "name": "playingTips",
+          "type": "u8"
+        }
+      ],
+      "note": "What a client sends once it has loaded and is ready to play."
+    },
+    {
+      "from": "1.0.0.146",
+      "until": "1.0.0.149",
+      "channel": "requests",
+      "command": 82,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "maskedStatus",
+          "type": "u32"
+        },
+        {
+          "name": "mask",
+          "type": "u32"
+        },
+        {
+          "name": "tipChosen",
+          "type": "i8",
+          "note": "Which tip the client is set to show."
+        },
+        {
+          "name": "tipColour",
+          "type": "i8",
+          "note": "How it is coloured."
+        },
+        {
+          "name": "tipDuration",
+          "type": "i8",
+          "note": "How long it stays, as an entry among the display times in the client's own settings rather than a length of time."
+        },
+        {
+          "name": "loadingTips",
+          "type": "u8"
+        },
+        {
+          "name": "playingTips",
+          "type": "u8"
+        }
+      ],
+      "note": "What a client sends once it has loaded and is ready to play."
+    },
+    {
+      "from": "1.0.0.149",
       "until": "1.0.0.150",
       "channel": "requests",
       "command": 82,
@@ -259,17 +343,17 @@
         {
           "name": "tipChosen",
           "type": "i8",
-          "note": "Which tip the client is set to show. Where the client's lookup of it fails, n arrives as −n, and 0 as −128."
+          "note": "Which tip the client is set to show. Where tips are switched on and the client cannot look it up, a positive n arrives as −n and 0 as −128; a negative value stays as it is."
         },
         {
           "name": "tipColour",
           "type": "i8",
-          "note": "How it is coloured. Where the client's lookup of it fails, n arrives as −n, and 0 as −128."
+          "note": "How it is coloured. Where tips are switched on and the client cannot look it up, a positive n arrives as −n and 0 as −128; a negative value stays as it is."
         },
         {
           "name": "tipDuration",
           "type": "i8",
-          "note": "How long it stays, as an entry among the display times in the client's own settings rather than a length of time. Where the client's lookup of it fails, n arrives as −n, and 0 as −128."
+          "note": "How long it stays, as an entry among the display times in the client's own settings rather than a length of time. Where tips are switched on and the client cannot look it up, a positive n arrives as −n and 0 as −128; a negative value stays as it is."
         },
         {
           "name": "loadingTips",
