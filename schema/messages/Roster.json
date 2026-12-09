@@ -228,7 +228,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on side 100, twenty four places of a player identifier's width. The client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; for 25 to 48 it takes the places past the 24th from the fields after them. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
+          "note": "The players on side 100, twenty four places of a player identifier's width. The client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; for 25 to 48 a client takes the places past the 24th from the fields after them. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -482,7 +482,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on side 100, twenty four places of a player identifier's width. The client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; for 25 to 48 it takes the places past the 24th from the fields after them. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
+          "note": "The players on side 100, twenty four places of a player identifier's width. The client copies as many as sideRoom says, so a server keeps sideRoom at 24 or less; for 25 to 48 a client takes the places past the 24th from the fields after them. sideTaken says how many of the leading places carry a player, and the rest hold zero.",
           "items": {
             "name": "player",
             "type": "i64",
