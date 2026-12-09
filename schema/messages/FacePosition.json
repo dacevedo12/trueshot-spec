@@ -617,7 +617,7 @@
         {
           "name": "unknown",
           "type": "f32",
-          "note": "A client never writes these bytes, so they hold anything."
+          "note": "A client never writes these bytes, so they carry whatever it held there."
         }
       ]
     },
@@ -652,7 +652,7 @@
         {
           "name": "unknown",
           "type": "f32",
-          "note": "A client never writes these bytes, so they hold anything; a server ignores them."
+          "note": "A client never writes these bytes, so they carry whatever it held there; a server ignores them."
         }
       ],
       "note": "A server need do nothing with it."
@@ -688,7 +688,7 @@
         {
           "name": "unknown",
           "type": "f32",
-          "note": "A client never writes these bytes, so they hold anything; a server ignores them."
+          "note": "A client never writes these bytes, so they carry whatever it held there; a server ignores them."
         }
       ],
       "note": "A server need do nothing with it."

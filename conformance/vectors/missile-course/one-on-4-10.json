@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MissileCourse",
+  "version": "4.10.0.369",
+  "note": "Laid out as a 4.10.0.369 client takes it: the bytes of the 4.5.0.260 vector one-on-4-5, which reads the same.",
+  "bytes": "3ba60000400100007a44000000000080bb44000000000000000000009644010000000000000000000000000000000000000000000000000000000000000000000000000080bf00000000",
+  "fields": {
+    "command": 59,
+    "netId": 1073741990,
+    "extendedCommand": null,
+    "driver": 1,
+    "fromX": 1000,
+    "fromY": 0,
+    "fromZ": 1500,
+    "velocityX": 0,
+    "velocityY": 0,
+    "velocityZ": 1200,
+    "kind": 1,
+    "target": 0,
+    "height": 0,
+    "targetX": 0,
+    "targetY": 0,
+    "targetZ": 0,
+    "speed": 0,
+    "motionA": 0,
+    "motionB": 0,
+    "timeLeft": -1,
+    "last": 0
+  }
+}

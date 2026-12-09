@@ -33,7 +33,7 @@
           "note": "Zero while the client is playing, in the state StartGame puts it in; 1 at any other time, including after GameEnded."
         }
       ],
-      "note": "A client sends it as each connection is made, the first included, just after Register and without waiting for the registration answer. A client dropped while playing, with its game screen up, asks its player whether to reconnect for the reason 0; for the reason 6, which means its player was away, it says it was dropped for being away, and for any other it says the reconnection failed, each with one button, which leaves the match. One dropped at any other time closes once it has its own client id."
+      "note": "A client sends it as each connection is made, the first included, just after Register and without waiting for the registration answer. A client dropped while playing, with its game screen up, asks its player whether to reconnect for the reason 0; for the reason that means its player was away it says it was dropped for being away, and for any other it says the reconnection failed, each with one button, which leaves the match. One dropped at any other time closes once it has its own client id."
     },
     {
       "from": "0.9.25.36",
@@ -80,7 +80,7 @@
           "note": "Zero while the client is playing, in the state StartGame puts it in; 1 at any other time, including after GameEnded."
         }
       ],
-      "note": "A client sends it right after the server answers its registration. A client dropped while playing, with its interface up, asks its player whether to reconnect for the reason 0; for the reason 6, which means its player was away, it says so, and for any other it says it cannot reconnect, each with one button to acknowledge. One dropped at any other time closes once it has its own client id."
+      "note": "A client sends it right after the server answers its registration. A client dropped while playing, with its interface up, asks its player whether to reconnect for the reason 0; for the reason that means its player was away it says so, and for any other it says it cannot reconnect, each with one button to acknowledge. One dropped at any other time closes once it has its own client id."
     },
     {
       "from": "1.0.0.61",
@@ -479,21 +479,6 @@
     },
     {
       "from": "1.0.0.141",
-      "until": "1.0.0.142",
-      "channel": "requests",
-      "command": 166,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "loading",
-          "type": "u8",
-          "note": "Zero while the match is in play, 1 otherwise."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.142",
       "until": "1.0.0.143",
       "channel": "requests",
       "command": 166,
@@ -503,7 +488,7 @@
         {
           "name": "loading",
           "type": "u8",
-          "note": "0 from a client that stayed running and came back into a match; a newly started client sends 1, even into a running match."
+          "note": "Zero while the match is in play, 1 otherwise."
         }
       ]
     },

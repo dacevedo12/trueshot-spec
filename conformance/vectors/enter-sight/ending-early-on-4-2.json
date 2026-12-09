@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EnterSight",
+  "version": "4.2.0.2718",
+  "note": "Laid out as a 4.2.0.2718 client takes it: the bytes of the 4.1.0.171 vector ending-early-on-4-1, which reads the same.",
+  "bytes": "b90e17a6ff000000",
+  "fields": {
+    "command": 185,
+    "netId": 4289074958,
+    "extendedCommand": null,
+    "carried": {
+      "size": 0,
+      "unused": 0
+    },
+    "messages": [],
+    "itemCount": 0,
+    "items": [],
+    "view": null
+  }
+}

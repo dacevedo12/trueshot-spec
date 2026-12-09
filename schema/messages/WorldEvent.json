@@ -9645,6 +9645,15 @@
               "size": 12
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on.",
+          "present": {
+            "when": "event",
+            "equals": [77, 78]
+          }
         }
       ]
     },
@@ -10140,6 +10149,15 @@
               }
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on.",
+          "present": {
+            "when": "event",
+            "equals": [77, 78]
+          }
         }
       ]
     },
@@ -10638,6 +10656,15 @@
               }
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [79, 80]
+          }
         }
       ]
     },
@@ -11134,6 +11161,15 @@
               }
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [79, 80]
+          }
         }
       ]
     },
@@ -11633,6 +11669,15 @@
               }
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [79, 80]
+          }
         }
       ]
     },
@@ -12163,6 +12208,15 @@
               }
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [87, 88]
+          }
         }
       ]
     },
@@ -12695,6 +12749,15 @@
               }
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [87, 88]
+          }
         }
       ]
     },
@@ -13236,6 +13299,15 @@
               }
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [88, 89]
+          }
         }
       ]
     },
@@ -13755,6 +13827,15 @@
               }
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [87, 88]
+          }
         }
       ]
     },
@@ -14310,6 +14391,15 @@
               "note": "A short text: four bytes of no effect, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [88, 89]
+          }
         }
       ]
     },
@@ -14875,6 +14965,15 @@
               "type": "u32"
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [89, 90]
+          }
         }
       ]
     },
@@ -15444,6 +15543,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [89, 90]
+          }
         }
       ]
     },
@@ -16009,6 +16117,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [89, 90]
+          }
         }
       ]
     },
@@ -16607,6 +16724,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [89, 90]
+          }
         }
       ]
     },
@@ -17202,6 +17328,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [88, 89]
+          }
         }
       ]
     },
@@ -17831,6 +17966,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [88, 89]
+          }
         }
       ]
     },
@@ -18466,6 +18610,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [88, 89]
+          }
         }
       ]
     },
@@ -19107,6 +19260,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [88, 89]
+          }
         }
       ]
     },
@@ -19754,6 +19916,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [88, 89]
+          }
         }
       ]
     },
@@ -20396,6 +20567,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [88, 89]
+          }
         }
       ]
     },
@@ -21038,6 +21218,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [89, 90]
+          }
         }
       ]
     },
@@ -21680,6 +21869,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [89, 90]
+          }
         }
       ]
     },
@@ -22322,6 +22520,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [98, 99]
+          }
         }
       ]
     },
@@ -22969,6 +23176,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [98, 99]
+          }
         }
       ]
     },
@@ -23620,6 +23836,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [99, 100, 101]
+          }
         }
       ]
     },
@@ -24305,6 +24530,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [102, 103]
+          }
         }
       ]
     },
@@ -24985,6 +25219,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [102, 103]
+          }
         }
       ]
     },
@@ -25665,6 +25908,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [102, 103]
+          }
         }
       ]
     },
@@ -26357,6 +26609,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [103, 104]
+          }
         }
       ]
     },
@@ -27048,6 +27309,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [103, 104]
+          }
         }
       ]
     },
@@ -27740,6 +28010,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [106, 107, 108]
+          }
         }
       ]
     },
@@ -28432,6 +28711,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [110, 111]
+          }
         }
       ]
     },
@@ -29138,6 +29426,15 @@
               "note": "The side of the player who pointed it out."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [111, 112]
+          }
         }
       ]
     },
@@ -29873,6 +30170,15 @@
               "note": "The item shown in its place."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [112, 113]
+          }
         }
       ]
     },
@@ -30608,6 +30914,15 @@
               "note": "The item shown in its place."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [112, 113]
+          }
         }
       ]
     },
@@ -31364,7 +31679,8 @@
           "present": {
             "when": "event",
             "equals": [112, 113, 114, 115, 116]
-          }
+          },
+          "note": "Which map it happened on. It travels only with the sorts that carry it."
         },
         {
           "name": "inhibitorGold",
@@ -32159,6 +32475,15 @@
               "note": "The item shown in its place. A client reads it only where enabled is nonzero; a server otherwise repeats original."
             }
           ]
+        },
+        {
+          "name": "map",
+          "type": "u32",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
+          "present": {
+            "when": "event",
+            "equals": [112, 113]
+          }
         }
       ]
     },
@@ -32910,7 +33235,7 @@
         {
           "name": "map",
           "type": "u32",
-          "note": "Which map it happened on.",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
             "equals": [112, 113, 114, 115, 116]
@@ -33699,7 +34024,7 @@
         {
           "name": "map",
           "type": "u32",
-          "note": "Which map it happened on.",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
             "equals": [113, 114, 115, 116, 117]
@@ -34488,7 +34813,7 @@
         {
           "name": "map",
           "type": "u32",
-          "note": "Which map it happened on.",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
             "equals": [113, 114, 115, 116, 117]
@@ -35277,7 +35602,7 @@
         {
           "name": "map",
           "type": "u32",
-          "note": "Which map it happened on.",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
             "equals": [113, 114, 115, 116, 117]
@@ -36094,7 +36419,7 @@
         {
           "name": "map",
           "type": "u32",
-          "note": "Which map it happened on.",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
             "equals": [114, 115, 116, 117, 118]
@@ -36911,7 +37236,7 @@
         {
           "name": "map",
           "type": "u32",
-          "note": "Which map it happened on.",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
             "equals": [118, 119, 120, 121, 122]
@@ -37735,7 +38060,7 @@
         {
           "name": "map",
           "type": "u32",
-          "note": "Which map it happened on.",
+          "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
             "equals": [119, 120, 121, 122, 123]

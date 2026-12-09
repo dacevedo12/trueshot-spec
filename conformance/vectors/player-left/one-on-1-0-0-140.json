@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "PlayerLeft",
+  "version": "1.0.0.140",
+  "note": "Laid out as a 1.0.0.140 client takes it: the bytes of the 1.0.0.133 vector one-on-1-0-0-133, which reads the same.",
+  "bytes": "0100000000000000",
+  "fields": {
+    "command": 1,
+    "unused": "000000",
+    "clientId": 0
+  }
+}

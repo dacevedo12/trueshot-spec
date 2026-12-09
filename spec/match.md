@@ -2264,7 +2264,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
@@ -2284,7 +2285,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
@@ -2295,7 +2297,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -2318,7 +2321,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -2329,7 +2333,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -2340,7 +2345,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -2351,7 +2357,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -2362,7 +2369,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -2397,7 +2405,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -2408,7 +2417,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 1.0.0.151 up to 3.03.0.198 -->
 
@@ -2433,7 +2443,8 @@ against.
 > registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client dropped during play with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client dropped during play with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -2444,7 +2455,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -2455,7 +2467,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -2466,7 +2479,8 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason that means its player was away
+> shows that, and does not connect again.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 

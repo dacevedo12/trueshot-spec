@@ -1222,16 +1222,16 @@
     },
     {
       "from": "3.14.0.700",
-      "until": "4.4.0.1858",
+      "until": "3.15.0.244",
       "channel": "events",
       "command": 59,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [
         {
-          "name": "unused",
+          "name": "driver",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "How the missile is driven; only 1, homing, exists."
         },
         {
           "name": "fromX",
@@ -1262,6 +1262,161 @@
           "name": "velocityZ",
           "type": "f32",
           "note": "How fast it travels, in world units a second, along the other ground axis."
+        },
+        {
+          "name": "kind",
+          "type": "u32",
+          "note": "A server writes 1; a client reads nothing after it otherwise."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit it follows; zero, or a unit the client does not hold, names none."
+        },
+        {
+          "name": "height",
+          "type": "f32",
+          "note": "Added to the followed unit's height."
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "The height of the point it heads for."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "The point it heads for, along the second ground axis."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast it moves toward that point."
+        },
+        {
+          "name": "motionA",
+          "type": "f32",
+          "note": "A vertical term of its arc; 0 adds none."
+        },
+        {
+          "name": "motionB",
+          "type": "f32",
+          "note": "A limit on how fast it turns."
+        },
+        {
+          "name": "timeLeft",
+          "type": "f32",
+          "note": "How long it has left, in seconds; a negative value sets no limit."
+        },
+        {
+          "name": "last",
+          "type": "u32",
+          "note": "Kept, with no effect."
+        }
+      ],
+      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
+    },
+    {
+      "from": "3.15.0.244",
+      "until": "4.4.0.1858",
+      "channel": "events",
+      "command": 59,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "driver",
+          "type": "u8"
+        },
+        {
+          "name": "fromX",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along one ground axis."
+        },
+        {
+          "name": "fromY",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, in height."
+        },
+        {
+          "name": "fromZ",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along the other ground axis."
+        },
+        {
+          "name": "velocityX",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along one ground axis."
+        },
+        {
+          "name": "velocityY",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, in height."
+        },
+        {
+          "name": "velocityZ",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along the other ground axis."
+        },
+        {
+          "name": "kind",
+          "type": "u32",
+          "note": "A server writes 1."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit it follows."
+        },
+        {
+          "name": "height",
+          "type": "f32",
+          "note": "Added to the followed unit's height."
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "The point it heads for, along one ground axis."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "The height of the point it heads for."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "The point it heads for, along the second ground axis."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast it moves toward that point."
+        },
+        {
+          "name": "motionA",
+          "type": "f32",
+          "note": "A vertical term of its arc; 0 adds none."
+        },
+        {
+          "name": "motionB",
+          "type": "f32",
+          "note": "A limit on how fast it turns."
+        },
+        {
+          "name": "timeLeft",
+          "type": "f32",
+          "note": "How long it has left, in seconds; a negative value sets no limit."
+        },
+        {
+          "name": "last",
+          "type": "u32",
+          "note": "Kept, with no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
@@ -1275,9 +1430,9 @@
       "reliability": "reliable",
       "fields": [
         {
-          "name": "unused",
+          "name": "driver",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "How the missile is driven; only 1, homing, exists."
         },
         {
           "name": "fromX",
@@ -1308,22 +1463,77 @@
           "name": "velocityZ",
           "type": "f32",
           "note": "How fast it travels, in world units a second, along the other ground axis."
+        },
+        {
+          "name": "kind",
+          "type": "u32",
+          "note": "A server writes 1; a client reads nothing after it otherwise."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit it follows; zero, or a unit the client does not hold, names none."
+        },
+        {
+          "name": "height",
+          "type": "f32",
+          "note": "Added to the followed unit's height."
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "The height of the point it heads for."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "The point it heads for, along the second ground axis."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast it moves toward that point."
+        },
+        {
+          "name": "motionA",
+          "type": "f32",
+          "note": "A vertical term of its arc; 0 adds none."
+        },
+        {
+          "name": "motionB",
+          "type": "f32",
+          "note": "A limit on how fast it turns."
+        },
+        {
+          "name": "timeLeft",
+          "type": "f32",
+          "note": "How long it has left, in seconds; a negative value sets no limit."
+        },
+        {
+          "name": "last",
+          "type": "u32",
+          "note": "Kept, with no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile acts on it; any other missile ignores it."
     },
     {
       "from": "4.5.0.260",
-      "until": "4.11.0.386",
+      "until": "4.10.0.369",
       "channel": "events",
       "command": 59,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [
         {
-          "name": "unused",
+          "name": "driver",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "How the missile is driven; only 1, homing, exists."
         },
         {
           "name": "fromX",
@@ -1352,6 +1562,160 @@
         {
           "name": "velocityZ",
           "type": "f32"
+        },
+        {
+          "name": "kind",
+          "type": "u32",
+          "note": "A server writes 1."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit it follows."
+        },
+        {
+          "name": "height",
+          "type": "f32",
+          "note": "Added to the followed unit's height."
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "The point it heads for, along one ground axis."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "The height of the point it heads for."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "The point it heads for, along the second ground axis."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast it moves toward that point."
+        },
+        {
+          "name": "motionA",
+          "type": "f32",
+          "note": "A vertical term of its arc; 0 adds none."
+        },
+        {
+          "name": "motionB",
+          "type": "f32",
+          "note": "A limit on how fast it turns."
+        },
+        {
+          "name": "timeLeft",
+          "type": "f32",
+          "note": "How long it has left, in seconds; a negative value sets no limit."
+        },
+        {
+          "name": "last",
+          "type": "u32",
+          "note": "Kept, with no effect."
+        }
+      ],
+      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
+    },
+    {
+      "from": "4.10.0.369",
+      "until": "4.11.0.386",
+      "channel": "events",
+      "command": 59,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "driver",
+          "type": "u8",
+          "note": "How the missile is driven; only 1, homing, exists."
+        },
+        {
+          "name": "fromX",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along one ground axis."
+        },
+        {
+          "name": "fromY",
+          "type": "f32",
+          "note": "Where the missile starts, in world units, in height."
+        },
+        {
+          "name": "fromZ",
+          "type": "f32"
+        },
+        {
+          "name": "velocityX",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along one ground axis."
+        },
+        {
+          "name": "velocityY",
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, in height."
+        },
+        {
+          "name": "velocityZ",
+          "type": "f32"
+        },
+        {
+          "name": "kind",
+          "type": "u32",
+          "note": "A server writes 1; a client reads nothing after it otherwise."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit it follows; zero, or a unit the client does not hold, names none."
+        },
+        {
+          "name": "height",
+          "type": "f32",
+          "note": "Added to the followed unit's height."
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+        },
+        {
+          "name": "targetY",
+          "type": "f32",
+          "note": "The height of the point it heads for."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "The point it heads for, along the second ground axis."
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast it moves toward that point."
+        },
+        {
+          "name": "motionA",
+          "type": "f32",
+          "note": "A vertical term of its arc; 0 adds none."
+        },
+        {
+          "name": "motionB",
+          "type": "f32",
+          "note": "A limit on how fast it turns."
+        },
+        {
+          "name": "timeLeft",
+          "type": "f32",
+          "note": "How long it has left, in seconds; a negative value sets no limit."
+        },
+        {
+          "name": "last",
+          "type": "u32",
+          "note": "Kept, with no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."

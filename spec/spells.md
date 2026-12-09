@@ -637,61 +637,61 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.141 -->
 
 > **In 1.0.0.132–1.0.0.140**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -715,7 +715,7 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 
 > **In 1.0.0.75–1.0.0.85**
 >
-> A client shows the new level `SpellUpgraded` carries. A client spends the point as it sends `UpgradeSpell`.
+> A server answers with `SpellUpgraded`, and a client shows the new level. A client spends the point as it sends `UpgradeSpell`.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -727,7 +727,7 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 
 > **In 1.0.0.87–1.0.0.95**
 >
-> A client shows the new level `SpellUpgraded` carries. A client spends the point as it sends `UpgradeSpell`.
+> A server answers with `SpellUpgraded`, and a client shows the new level. A client spends the point as it sends `UpgradeSpell`.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.127 -->
 
@@ -799,25 +799,25 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 
 > **In 1.0.0.72–1.0.0.73**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 1.0.0.70 up to 1.0.0.72 -->
 
 > **In 1.0.0.70–1.0.0.71**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 1.0.0.63 up to 1.0.0.70 -->
 
 > **In 1.0.0.63–1.0.0.69**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 1.0.0.61 up to 1.0.0.63 -->
 
 > **In 1.0.0.61–1.0.0.62**
 >
-> A client shows the new level `SpellUpgraded` carries.
+> A server answers with `SpellUpgraded`, and a client shows the new level.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
