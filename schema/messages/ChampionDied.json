@@ -1086,7 +1086,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has an effect only for a minion a champion killed: where it is 7, a client shows the kill another way.",
+          "note": "Where it is 7 and a champion killed a minion, a client shows the kill another way.",
           "values": {
             "0": {
               "name": "raw"
@@ -1568,7 +1568,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "What it does is not recorded for this range.",
+          "note": "It has an effect only where the unit that died is a minion or a monster: where it is 7 and the client's own champion made the kill, that champion reacts to it.",
           "values": {
             "0": {
               "name": "raw"
