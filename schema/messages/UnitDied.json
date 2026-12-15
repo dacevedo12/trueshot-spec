@@ -955,7 +955,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has an effect only for a minion a champion killed: where it is 7, a client shows the kill another way."
+          "note": "Where it is 7 and a champion killed a minion, a client shows the kill another way."
         },
         {
           "name": "stayDown",
@@ -996,7 +996,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has an effect only for a minion a champion killed."
+          "note": "It has an effect where a champion killed a minion."
         },
         {
           "name": "stayDown",
@@ -1076,7 +1076,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has an effect only for a minion a champion killed."
+          "note": "It has an effect where a champion killed a minion."
         },
         {
           "name": "stayDown",
@@ -1129,7 +1129,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has an effect only for a minion a champion killed."
+          "note": "It has an effect where a champion killed a minion."
         },
         {
           "name": "stayDown",
@@ -1181,7 +1181,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has an effect only for a minion a champion killed: where it is 7, a client shows the kill another way."
+          "note": "Where it is 7 and a champion killed a minion, a client shows the kill another way."
         },
         {
           "name": "stayDown",
@@ -1896,12 +1896,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
