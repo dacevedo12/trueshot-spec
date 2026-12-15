@@ -55,7 +55,7 @@
           "note": "Data for a module of the client's own, which the message only carries."
         }
       ],
-      "note": "A server need send none. A client takes it even before it is ready to play. Kind 4 has a client act on what the data carries as on a message that had arrived, where its module is present; kind 1 has it keep the data's first byte, module or not; it drops any kind but 1, 2 and 4. What kind 2 does is not shown."
+      "note": "A server need send none. A client takes it even before it is ready to play. Kind 4 has a client act on what the data carries as on a message that had arrived, where its module is present; kind 1 has it keep the data's first byte, module or not; it drops any kind but 1, 2 and 4. What kind 2 does is not recorded."
     },
     {
       "from": "3.04.0.78",
@@ -108,7 +108,7 @@
           "note": "Data for a module of the client's own, which the message only carries."
         }
       ],
-      "note": "A server need send none. A client drops it until it is ready to play. Kind 4 has a client act on what the data carries as on a message that had arrived, and it drops any kind but 1, 2 and 4. What kinds 1 and 2 do is not shown."
+      "note": "A server need send none. A client drops it until it is ready to play. Kind 4 has a client act on what the data carries as on a message that had arrived, and it drops any kind but 1, 2 and 4. What kinds 1 and 2 do is not recorded."
     },
     {
       "from": "3.7.0.328",
@@ -293,7 +293,7 @@
           "note": "Data for a module of the client's own, which the message only carries."
         }
       ],
-      "note": "A server need send none. A client takes it even before it is ready to play. With kind 4, and only once a module is loaded, a client acts on what the data carries as on a message that had arrived. Until a module is loaded only kind 1 does anything, and a client ignores every kind but 1, 2 and 4. What kinds 1 and 2 do is not shown."
+      "note": "A server need send none. A client takes it even before it is ready to play. With kind 4, and only once a module is loaded, a client acts on what the data carries as on a message that had arrived. Until a module is loaded only kind 1 does anything, and a client ignores every kind but 1, 2 and 4. What kinds 1 and 2 do is not recorded."
     }
   ]
 }

@@ -854,6 +854,8 @@ A server reports damage with `Damage`.
 >
 > A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
 > puts a unit down only where a killer is named.
+>
+> A client counts a champion's kill from the `UnitDied` or `ChampionDied` that puts the champion down. A `ClientEvent` `died` or `championKillCounted` about the same death counts it again, so a server SHOULD NOT send either. `ChampionStats` replaces the count of kills, but not the count of kills in a row.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 

@@ -223,7 +223,7 @@
             {
               "name": "pointCount",
               "width": 16,
-              "note": "How many points the path holds, read as signed. A client takes zero or less, or more than 2048, as no path and reads nothing more of the message."
+              "note": "How many points the path holds, as a signed number. A client takes zero or less, or more than 2048, as no path and reads nothing more of the message."
             }
           ]
         },

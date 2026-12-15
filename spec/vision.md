@@ -1664,15 +1664,7 @@ another, so what a client knows is whatever a server sends it.
 
 > **In 4.17–4.20**
 >
-> `GoldGained` shows floating gold only for the client's own champion.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> `GoldGained` naming the client's own champion, with an amount above 0.5 and a
-> source the client holds, shows the gold over the source, or over the champion
-> where the source cannot show text.
+> `GoldGained` naming the client's own champion, with an amount above 0.5 and a source in the client's view, shows the gold over the source. Any other `GoldGained` naming a unit the client holds floats over it, where the player's floating-text settings allow, the gold gained, or lost where the amount is below 0, and nothing for 0. With those settings at their defaults, a client shows only gold that involves its own champion, except in a replay, where it shows all of it.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 

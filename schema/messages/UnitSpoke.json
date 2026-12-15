@@ -440,7 +440,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "A value the client takes from the unit that speaks; what it names is not recorded."
+          "note": "The client's own id for the unit, not its net id."
         },
         {
           "name": "unknown",
@@ -454,7 +454,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "1 where the text reports a script's error, otherwise zero."
         },
         {
           "name": "unused",
@@ -462,9 +463,9 @@
           "note": "A client writes zero."
         },
         {
-          "name": "unusedToo",
+          "name": "scriptNumber",
           "type": "u32",
-          "note": "Where no level script makes a unit speak, a client writes zero."
+          "note": "A number the script that makes the unit speak gives; zero where none does."
         },
         {
           "name": "text",
@@ -510,7 +511,7 @@
           "note": "A client writes zero."
         },
         {
-          "name": "unusedToo",
+          "name": "scriptNumber",
           "type": "u32",
           "note": "Where no level script makes a unit speak, a client writes zero."
         },
@@ -557,8 +558,9 @@
           "note": "A client writes zero."
         },
         {
-          "name": "unusedToo",
-          "type": "u32"
+          "name": "scriptNumber",
+          "type": "u32",
+          "note": "Where no level script makes a unit speak, a client writes zero."
         },
         {
           "name": "text",
@@ -603,8 +605,9 @@
           "note": "A client writes zero."
         },
         {
-          "name": "unusedToo",
-          "type": "u32"
+          "name": "scriptNumber",
+          "type": "u32",
+          "note": "Where no level script makes a unit speak, a client writes zero."
         },
         {
           "name": "text",

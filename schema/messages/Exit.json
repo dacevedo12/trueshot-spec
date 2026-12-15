@@ -422,7 +422,7 @@
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it only as it quits by abandoning the match; a match that reaches its end sends none. The header carries a value that is not zero, the same one ClientFinished's header carries; what it names is undetermined.",
+      "note": "A client sends it only as it quits by abandoning the match; a match that reaches its end sends none. The header carries a value that is not zero, the same one ClientFinished's header carries; what it names is not recorded.",
       "fields": []
     },
     {

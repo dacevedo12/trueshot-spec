@@ -15,12 +15,12 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the unit stands, in world units; a client keeps this height rather than the ground's."
+          "note": "Where the unit stands, in world units."
         },
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height, in world units."
+          "note": "Its height, in world units; a client keeps this height rather than the ground's."
         },
         {
           "name": "z",
@@ -496,7 +496,8 @@
         },
         {
           "name": "syncId",
-          "type": "i32"
+          "type": "i32",
+          "note": "The unit's movement count."
         }
       ]
     },
@@ -541,7 +542,7 @@
         {
           "name": "syncId",
           "type": "i32",
-          "note": "The unit's movement count, read as signed. A client applies the message where it is not less than the last the unit took; otherwise it drops it where the last less this, as a signed 32-bit number, is 1073741823 or less, and applies it where it is more. So a count passing from 2147483647 to -2147483648 is dropped."
+          "note": "The unit's movement count. A client applies the message where it is not less than the last the unit took; otherwise it drops it where the last less this, as a signed 32-bit number, is 1073741823 or less, and applies it where it is more. So a count passing from 2147483647 to -2147483648 is dropped."
         }
       ],
       "note": "A client applies it only where its sync id is not older than the last the unit took: this message, Path, PathWithSpeed, WaypointGroup and WaypointGroupAtSpeed share one count per unit, starting at -1."
@@ -586,7 +587,8 @@
         },
         {
           "name": "syncId",
-          "type": "i32"
+          "type": "i32",
+          "note": "The unit's movement count."
         }
       ]
     },

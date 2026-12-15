@@ -1530,12 +1530,12 @@
         {
           "name": "blobLength",
           "type": "u32",
-          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries. A client reads it as signed: from 2147483648 up it reads nothing more."
+          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries."
         },
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries. An entry starting at or past the end of the bytes blobLength gives makes a client fail."
+          "note": "How many entries follow. A value above 2147483647 carries no entries. An entry starting at or past the end of the bytes blobLength gives makes a client fail."
         },
         {
           "name": "entries",
@@ -2536,12 +2536,12 @@
         {
           "name": "blobLength",
           "type": "u32",
-          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries. A client reads it as signed: from 2147483648 up it reads nothing more."
+          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries."
         },
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries. A client parses that many from the bytes blobLength gives without checking they fit: an entry starting at or past their end makes it fail, and one running past it has no defined effect."
+          "note": "How many entries follow. A value above 2147483647 carries no entries. A client parses that many from the bytes blobLength gives without checking they fit: an entry starting at or past their end makes it fail, and one running past it has no defined effect."
         },
         {
           "name": "entries",
@@ -3033,22 +3033,22 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. A client ignores the whole message where this is zero; a killer it does not hold is shown with no name."
+          "note": "The unit credited with the death. A client ignores the whole message where this is zero."
         },
         {
           "name": "sourceType",
           "type": "u32",
-          "note": "What sort of source the killer was. A client keeps only the low 4 bits, signed: 1 names the killer as a minion, 2 as a turret, and any other value by the killer's own name."
+          "note": "What sort of source the killer was. Only the low 4 bits count, as a signed number: 1 a minion, 2 a turret, and any other value another unit."
         },
         {
           "name": "blobLength",
           "type": "u32",
-          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries. A client reads it as signed: from 2147483648 up it reads nothing more."
+          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries."
         },
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries. A client parses that many from the bytes blobLength gives without checking they fit: an entry starting at or past their end makes it fail, and one running past it has no defined effect. Bytes left after the last entry are ignored."
+          "note": "How many entries follow. A value above 2147483647 carries no entries. A client parses that many from the bytes blobLength gives without checking they fit: an entry starting at or past their end makes it fail, and one running past it has no defined effect. Bytes left after the last entry are ignored."
         },
         {
           "name": "entries",
@@ -3238,12 +3238,12 @@
                   {
                     "name": "script",
                     "type": "u32",
-                    "note": "The spell or effect, by the number its name gives, shown by name."
+                    "note": "The spell or effect, by the number its name gives."
                   },
                   {
                     "name": "parentScript",
                     "type": "u32",
-                    "note": "The spell or effect it came from, by the number its name gives, shown by name."
+                    "note": "The spell or effect it came from, by the number its name gives."
                   },
                   {
                     "name": "parentCaster",
@@ -3264,17 +3264,17 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range. A client compares it with the target's side, 0 for side 100 and 1 for side 200, to sort the entry into one of two groups in its death summary."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
                       },
                       {
                         "name": "category",
                         "width": 4,
-                        "note": "A client sums the physical and magical damage of two damageDealt entries where this, sourceKind and both spells match, and, where this is zero, the subjects match too."
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
                       },
                       {
                         "name": "spellLevel",
                         "width": 3,
-                        "note": "The rank of the spell, as shown."
+                        "note": "The rank of the spell."
                       },
                       {
                         "name": "unused",
@@ -3288,7 +3288,7 @@
               {
                 "name": "spent",
                 "type": "u32",
-                "note": "How much gold, as shown.",
+                "note": "How much gold.",
                 "present": {
                   "when": "event",
                   "equals": 18
@@ -3306,7 +3306,7 @@
               {
                 "name": "critical",
                 "type": "f32",
-                "note": "The critical strike's damage, as shown.",
+                "note": "The critical strike's damage.",
                 "present": {
                   "when": "event",
                   "equals": 21
@@ -3315,7 +3315,7 @@
               {
                 "name": "spree",
                 "type": "u32",
-                "note": "How many kills in a row, as shown.",
+                "note": "How many kills in a row.",
                 "present": {
                   "when": "event",
                   "equals": 39
@@ -3333,7 +3333,7 @@
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "How much gold, as shown."
+                    "note": "How much gold."
                   }
                 ]
               },
@@ -3349,7 +3349,7 @@
                   {
                     "name": "amount",
                     "type": "f32",
-                    "note": "How much health; a client shows it for healCast alone."
+                    "note": "How much health."
                   },
                   {
                     "name": "sourceKind",
@@ -3378,7 +3378,7 @@
                   {
                     "name": "script",
                     "type": "u32",
-                    "note": "The spell or effect, by the number its name gives; a client shows it by name for healCast alone."
+                    "note": "The spell or effect, by the number its name gives."
                   },
                   {
                     "name": "spellLevel",
@@ -3393,7 +3393,7 @@
                   {
                     "name": "parentScript",
                     "type": "u32",
-                    "note": "The spell or effect it came from, by the number its name gives; a client shows it by name for healCast alone."
+                    "note": "The spell or effect it came from, by the number its name gives."
                   },
                   {
                     "name": "unused",
@@ -3401,9 +3401,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "What it means is not recorded for this range. A client compares its low four bits with the target's side, as it does damage's parent side, and takes its next four bits as a category, as it does damage's parent category."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -3458,7 +3476,7 @@
                   {
                     "name": "parentScript",
                     "type": "u32",
-                    "note": "The spell or effect it came from, by the number its name gives. With parentSource, it names the group of the death summary the entry goes in."
+                    "note": "The spell or effect it came from, by the number its name gives."
                   },
                   {
                     "name": "unused",
@@ -3466,9 +3484,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "What it means is not recorded for this range. A client compares its low four bits with the target's side, as it does damage's parent side, and takes its next four bits as a category, as it does damage's parent category."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -3533,7 +3569,7 @@
           }
         }
       ],
-      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
+      "note": "A client shows nothing for it. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
     },
     {
       "from": "1.0.0.61",
@@ -3754,13 +3790,11 @@
                   },
                   {
                     "name": "script",
-                    "type": "u32",
-                    "note": "The spell or effect, by the number its name gives, shown by name."
+                    "type": "u32"
                   },
                   {
                     "name": "parentScript",
-                    "type": "u32",
-                    "note": "The spell or effect it came from, by the number its name gives, shown by name."
+                    "type": "u32"
                   },
                   {
                     "name": "parentCaster",
@@ -3780,8 +3814,7 @@
                       },
                       {
                         "name": "side",
-                        "width": 4,
-                        "note": "What it means is not recorded for this range."
+                        "width": 4
                       },
                       {
                         "name": "category",
@@ -3789,8 +3822,7 @@
                       },
                       {
                         "name": "spellLevel",
-                        "width": 3,
-                        "note": "The rank of the spell, as shown."
+                        "width": 3
                       },
                       {
                         "name": "unused",
@@ -3804,7 +3836,6 @@
               {
                 "name": "spent",
                 "type": "u32",
-                "note": "How much gold, as shown.",
                 "present": {
                   "when": "event",
                   "equals": 18
@@ -3822,7 +3853,6 @@
               {
                 "name": "critical",
                 "type": "f32",
-                "note": "The critical strike's damage, as shown.",
                 "present": {
                   "when": "event",
                   "equals": 21
@@ -3831,7 +3861,6 @@
               {
                 "name": "spree",
                 "type": "u32",
-                "note": "How many kills in a row, as shown.",
                 "present": {
                   "when": "event",
                   "equals": 39
@@ -3848,8 +3877,7 @@
                 "fields": [
                   {
                     "name": "gold",
-                    "type": "f32",
-                    "note": "How much gold, as shown."
+                    "type": "f32"
                   }
                 ]
               },
@@ -3915,7 +3943,8 @@
                   },
                   {
                     "name": "unusedToo",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "Unused."
                   }
                 ]
               },
@@ -3977,7 +4006,8 @@
                   },
                   {
                     "name": "unusedToo",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "Unused."
                   }
                 ]
               },
@@ -4046,8 +4076,7 @@
             ]
           }
         }
-      ],
-      "note": "Each entry's size after source follows from event alone."
+      ]
     },
     {
       "from": "1.0.0.63",
@@ -4273,13 +4302,11 @@
                   },
                   {
                     "name": "script",
-                    "type": "u32",
-                    "note": "The spell or effect, by the number its name gives, shown by name."
+                    "type": "u32"
                   },
                   {
                     "name": "parentScript",
-                    "type": "u32",
-                    "note": "The spell or effect it came from, by the number its name gives, shown by name."
+                    "type": "u32"
                   },
                   {
                     "name": "parentCaster",
@@ -4299,8 +4326,7 @@
                       },
                       {
                         "name": "side",
-                        "width": 4,
-                        "note": "What it means is not recorded for this range."
+                        "width": 4
                       },
                       {
                         "name": "category",
@@ -4308,8 +4334,7 @@
                       },
                       {
                         "name": "spellLevel",
-                        "width": 3,
-                        "note": "The rank of the spell, as shown."
+                        "width": 3
                       },
                       {
                         "name": "unused",
@@ -4323,7 +4348,6 @@
               {
                 "name": "spent",
                 "type": "u32",
-                "note": "How much gold, as shown.",
                 "present": {
                   "when": "event",
                   "equals": 18
@@ -4341,7 +4365,6 @@
               {
                 "name": "critical",
                 "type": "f32",
-                "note": "The critical strike's damage, as shown.",
                 "present": {
                   "when": "event",
                   "equals": 21
@@ -4350,7 +4373,6 @@
               {
                 "name": "spree",
                 "type": "u32",
-                "note": "How many kills in a row, as shown.",
                 "present": {
                   "when": "event",
                   "equals": 39
@@ -4367,8 +4389,7 @@
                 "fields": [
                   {
                     "name": "gold",
-                    "type": "f32",
-                    "note": "How much gold, as shown."
+                    "type": "f32"
                   }
                 ]
               },
@@ -4434,7 +4455,8 @@
                   },
                   {
                     "name": "unusedToo",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "Unused."
                   }
                 ]
               },
@@ -4496,7 +4518,8 @@
                   },
                   {
                     "name": "unusedToo",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "Unused."
                   }
                 ]
               },
@@ -4565,8 +4588,7 @@
             ]
           }
         }
-      ],
-      "note": "Each entry's size after source follows from event alone."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -4594,12 +4616,12 @@
         {
           "name": "blobLength",
           "type": "u32",
-          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries. A client reads it as signed: from 2147483648 up it reads nothing more."
+          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries."
         },
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -5127,7 +5149,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -5654,7 +5676,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -6176,12 +6198,12 @@
         {
           "name": "blobLength",
           "type": "u32",
-          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries. A client reads it as signed: from 2147483648 up it reads nothing more."
+          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries."
         },
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -7230,12 +7252,12 @@
         {
           "name": "blobLength",
           "type": "u32",
-          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries. A client reads it as signed: from 2147483648 up it reads nothing more. A client does not check it against the message's own length, so a server keeps it within the message and starts every entry inside these bytes."
+          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries. A client does not check it against the message's own length, so a server keeps it within the message and starts every entry inside these bytes."
         },
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries. A client fails where it claims more entries than blobLength holds."
+          "note": "How many entries follow. A value above 2147483647 carries no entries. A client fails where it claims more entries than blobLength holds."
         },
         {
           "name": "entries",
@@ -10959,12 +10981,12 @@
         {
           "name": "blobLength",
           "type": "u32",
-          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries. A client reads it as signed: from 2147483648 up it reads nothing more."
+          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries."
         },
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -11507,7 +11529,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -11736,7 +11758,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -12046,7 +12068,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -12269,7 +12291,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -12585,12 +12607,12 @@
         {
           "name": "blobLength",
           "type": "u32",
-          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries. A client reads it as signed: from 2147483648 up it reads nothing more."
+          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries."
         },
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -12814,7 +12836,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -13137,7 +13159,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -13360,7 +13382,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -13681,7 +13703,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -13907,7 +13929,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -14228,7 +14250,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -14392,7 +14414,7 @@
               {
                 "name": "stageExtra",
                 "type": "u8",
-                "note": "Read with the stage and shown nowhere; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 3
@@ -14485,7 +14507,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -14801,12 +14823,12 @@
         {
           "name": "blobLength",
           "type": "u32",
-          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries. A client reads it as signed: from 2147483648 up it reads nothing more."
+          "note": "How many bytes the entries below take together. A client reads exactly that many; zero, or a value above 2147483647, carries no entries."
         },
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -14971,7 +14993,7 @@
               {
                 "name": "stageExtra",
                 "type": "u8",
-                "note": "Read with the stage and shown nowhere; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 3
@@ -15064,7 +15086,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -15387,7 +15409,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -15418,9 +15440,6 @@
                   },
                   "2": {
                     "name": "championDied"
-                  },
-                  "4": {
-                    "name": "championKillHandler"
                   },
                   "5": {
                     "name": "championKill"
@@ -15557,12 +15576,13 @@
                 "present": {
                   "when": "event",
                   "equals": [3, 4]
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "stageExtra",
                 "type": "u8",
-                "note": "Read with the stage and shown nowhere; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": [3, 4]
@@ -15655,7 +15675,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -15976,7 +15996,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -16143,7 +16163,8 @@
                 "present": {
                   "when": "event",
                   "equals": 3
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -16222,7 +16243,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -16543,7 +16564,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -16713,7 +16734,8 @@
                 "present": {
                   "when": "event",
                   "equals": 3
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -16792,7 +16814,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -17146,7 +17168,7 @@
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -17322,7 +17344,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -17401,7 +17424,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -17754,12 +17777,12 @@
         {
           "name": "blobLength",
           "type": "u32",
-          "note": "How many bytes the entries below take together. A client reads exactly that many, and fails where entryCount calls for an entry starting at or past their end; zero, or a value above 2147483647, carries no entries. A client reads it as signed: from 2147483648 up it reads nothing more."
+          "note": "How many bytes the entries below take together. A client reads exactly that many, and fails where entryCount calls for an entry starting at or past their end; zero, or a value above 2147483647, carries no entries."
         },
         {
           "name": "entryCount",
           "type": "u32",
-          "note": "How many entries follow. Read as signed: from 2147483648 up, a client parses no entries."
+          "note": "How many entries follow. A value above 2147483647 carries no entries."
         },
         {
           "name": "entries",
@@ -17933,7 +17956,7 @@
               {
                 "name": "stage",
                 "type": "u32",
-                "note": "A client reads it and shows nothing for it; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 4
@@ -18016,7 +18039,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -18553,7 +18576,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -18631,7 +18655,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -19178,7 +19202,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -19256,7 +19281,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -19824,7 +19849,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -19902,7 +19928,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -20467,7 +20493,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -20545,7 +20572,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -21110,7 +21137,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -21188,7 +21216,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -21753,7 +21781,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -21831,7 +21860,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -21954,7 +21983,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -21970,7 +21999,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -22036,7 +22065,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -22052,7 +22081,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -22436,7 +22465,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -22514,7 +22544,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -22637,7 +22667,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -22653,7 +22683,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -22719,7 +22749,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -22735,7 +22765,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -23125,7 +23155,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -23203,7 +23234,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -23326,7 +23357,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -23342,7 +23373,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -23408,7 +23439,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -23424,7 +23455,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -23812,7 +23843,7 @@
               {
                 "name": "stage",
                 "type": "u8",
-                "note": "A client reads it and shows nothing for it; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 4
@@ -23879,7 +23910,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -23895,7 +23926,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -24019,7 +24050,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -24035,7 +24066,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -24102,7 +24133,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -24118,7 +24149,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -24510,7 +24541,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -24588,7 +24620,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -24726,7 +24758,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -24807,7 +24839,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -25198,7 +25230,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -25276,7 +25309,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -25414,7 +25447,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -25495,7 +25528,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -25886,7 +25919,8 @@
                 "present": {
                   "when": "event",
                   "equals": 4
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -25964,7 +25998,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -26102,7 +26136,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -26183,7 +26217,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -26572,7 +26606,7 @@
               {
                 "name": "stage",
                 "type": "u8",
-                "note": "A client reads it and shows nothing for it; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 4
@@ -26655,7 +26689,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -26795,7 +26829,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -26878,7 +26912,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -27279,7 +27313,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -27357,7 +27392,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -27495,7 +27530,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -27576,7 +27611,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -27983,7 +28018,7 @@
               {
                 "name": "stage",
                 "type": "u8",
-                "note": "A client reads it and shows nothing for it; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 5
@@ -28050,7 +28085,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -28066,7 +28101,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -28195,7 +28230,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -28211,7 +28246,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -28278,7 +28313,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -28294,7 +28329,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -28719,7 +28754,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -28782,7 +28818,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -28798,7 +28834,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -28926,7 +28962,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -28942,7 +28978,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -29008,7 +29044,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -29024,7 +29060,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -29447,7 +29483,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -29510,7 +29547,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -29526,7 +29563,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -29654,7 +29691,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -29670,7 +29707,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -29736,7 +29773,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -29752,7 +29789,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -30178,7 +30215,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -30244,7 +30282,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -30260,7 +30298,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -30391,7 +30429,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -30407,7 +30445,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -30476,7 +30514,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -30492,7 +30530,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -30916,7 +30954,7 @@
               {
                 "name": "stage",
                 "type": "u8",
-                "note": "A client reads it and shows nothing for it; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 5
@@ -30984,7 +31022,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -31000,7 +31038,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -31130,7 +31168,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -31146,7 +31184,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -31214,7 +31252,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -31230,7 +31268,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -31664,7 +31702,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -31728,7 +31767,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -31744,7 +31783,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -31873,7 +31912,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -31889,7 +31928,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -31956,7 +31995,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -31972,7 +32011,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -32404,7 +32443,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -32468,7 +32508,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -32484,7 +32524,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -32613,7 +32653,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -32629,7 +32669,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -32696,7 +32736,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -32712,7 +32752,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -33151,7 +33191,7 @@
               {
                 "name": "stage",
                 "type": "u8",
-                "note": "A client reads it and shows nothing for it; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 5
@@ -33219,7 +33259,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -33235,7 +33275,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -33365,7 +33405,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -33381,7 +33421,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -33424,7 +33464,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -33440,7 +33480,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -33913,7 +33953,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -33977,7 +34018,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -33993,7 +34034,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -34127,7 +34168,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -34143,7 +34184,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -34210,7 +34251,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -34226,7 +34267,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -34698,7 +34739,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -34762,7 +34804,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -34778,7 +34820,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -34912,7 +34954,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -34928,7 +34970,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -34995,7 +35037,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -35011,7 +35053,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -35483,7 +35525,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -35547,7 +35590,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -35563,7 +35606,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -35697,7 +35740,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -35713,7 +35756,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -35780,7 +35823,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -35796,7 +35839,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -36277,7 +36320,7 @@
               {
                 "name": "stage",
                 "type": "u8",
-                "note": "A client reads it and shows nothing for it; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 5
@@ -36345,7 +36388,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -36361,7 +36404,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -36496,7 +36539,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -36512,7 +36555,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -36580,7 +36623,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "What it carries is not recorded for this range."
                   },
                   {
                     "name": "parent",
@@ -36596,7 +36639,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "What it means is not recorded for this range."
                       },
                       {
                         "name": "category",
@@ -37082,7 +37125,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -37867,7 +37911,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -38652,7 +38697,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -39440,7 +39486,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -40253,7 +40300,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -41066,7 +41114,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -41878,7 +41927,7 @@
               {
                 "name": "stage",
                 "type": "u8",
-                "note": "A client reads it and shows nothing for it; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 5
@@ -42736,7 +42785,8 @@
                 "present": {
                   "when": "event",
                   "equals": 5
-                }
+                },
+                "note": "It has no effect; a server writes zero."
               },
               {
                 "name": "damage",
@@ -43579,7 +43629,7 @@
               {
                 "name": "stage",
                 "type": "u8",
-                "note": "A client reads it and shows nothing for it; a server writes zero.",
+                "note": "It has no effect; a server writes zero.",
                 "present": {
                   "when": "event",
                   "equals": 5

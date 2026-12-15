@@ -553,7 +553,7 @@
           "note": "How much."
         }
       ],
-      "note": "It changes no unit's experience: a client floats the amount as experience over a unit with a mind it holds, and ignores one naming a unit it does not hold. A client fails on one naming an object it holds that has no mind."
+      "note": "It changes no unit's experience: a client floats the amount as experience over the champion it names, and ignores one naming a unit it does not hold. Don't send it naming anything else the client holds: a client fails on it."
     }
   ]
 }

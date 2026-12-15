@@ -20,7 +20,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -36,7 +36,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -115,7 +115,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -131,7 +131,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -212,7 +212,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "What it does is not recorded for this range.",
           "values": {
             "0": {
               "name": "physical"
@@ -265,7 +265,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -306,7 +307,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "What it does is not recorded for this range.",
           "values": {
             "0": {
               "name": "physical"
@@ -359,7 +360,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -400,7 +402,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "What it does is not recorded for this range.",
           "values": {
             "0": {
               "name": "physical"
@@ -453,7 +455,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -494,7 +497,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "What it does is not recorded for this range.",
           "values": {
             "0": {
               "name": "physical"
@@ -547,7 +550,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -588,7 +592,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -604,7 +608,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -685,7 +689,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "What it does is not recorded for this range.",
           "values": {
             "0": {
               "name": "physical"
@@ -738,7 +742,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -778,7 +783,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -794,7 +799,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has no effect; a server writes zero.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -886,7 +891,7 @@
               "name": "true"
             }
           },
-          "note": "Unused."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
@@ -928,7 +933,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -980,7 +986,7 @@
               "name": "true"
             }
           },
-          "note": "Unused."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
@@ -1022,7 +1028,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -1063,7 +1070,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a client reads nothing here.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -1079,7 +1086,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a client reads nothing here.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -1171,7 +1178,7 @@
               "name": "true"
             }
           },
-          "note": "Unused."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
@@ -1213,7 +1220,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -1266,7 +1274,7 @@
               "name": "true"
             }
           },
-          "note": "Unused."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
@@ -1308,7 +1316,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -1361,7 +1370,7 @@
               "name": "true"
             }
           },
-          "note": "Unused."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
@@ -1403,7 +1412,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -1457,7 +1467,7 @@
               "name": "true"
             }
           },
-          "note": "Unused."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
@@ -1499,7 +1509,8 @@
             "11": {
               "name": "pet"
             }
-          }
+          },
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -1541,7 +1552,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -1557,7 +1568,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -1622,7 +1633,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Unused; a client reads it for nothing in this message."
+          "note": "It has no effect."
         }
       ],
       "note": "A client ignores it where the champion is already dead. Otherwise it cancels the champion's cast and attack, and only where killer is nonzero puts it down, a killer it does not hold included."

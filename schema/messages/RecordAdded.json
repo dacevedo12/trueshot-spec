@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "RecordAdded",
   "system": "objectives",
-  "note": "What a server sends to add a record, keyed by an id, to a client's list of records. A client keeps these records in a list that nothing else in the build uses, so nothing visible results.",
+  "note": "What a server sends to add a record, keyed by an id, to a client's list of records. A client keeps these records; nothing it shows changes.",
   "revisions": [
     {
       "from": "1.0.0.125",
@@ -20,12 +20,12 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit the record goes with. Where the client knows the unit, it reads none of x, y and z."
+          "note": "The unit the record goes with."
         },
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the record is placed, read only where unit names no unit the client knows."
+          "note": "Where the record is placed. It counts only where the client does not hold unit."
         },
         {
           "name": "y",
