@@ -1,0 +1,28 @@
+{
+  "$schema": "../meta/message.json",
+  "message": "RecordValueChanged",
+  "system": "objectives",
+  "note": "What a server sends to change the value of a record in a client's list of records. A client keeps these records in a list that nothing else in the build uses, so nothing visible results.",
+  "revisions": [
+    {
+      "from": "1.0.0.125",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 47,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "record",
+          "type": "u32",
+          "note": "The record's id."
+        },
+        {
+          "name": "value",
+          "type": "f32",
+          "note": "The new value. A client stores it only where it holds the record, the value differs from the one it holds, and it is above 0."
+        }
+      ]
+    }
+  ]
+}

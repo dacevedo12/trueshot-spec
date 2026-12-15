@@ -10438,6 +10438,15 @@
           "note": "The unit the event is about."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [83, 84, 85, 86, 87, 88, 89, 90, 91, 92]
+          }
+        },
+        {
           "name": "damage",
           "type": "record",
           "present": {
@@ -10980,6 +10989,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [83, 84, 85, 86, 87, 88, 89, 90, 91, 92]
+          }
         },
         {
           "name": "damage",
@@ -11527,6 +11545,15 @@
           "note": "The unit the event is about."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
+          }
+        },
+        {
           "name": "damage",
           "type": "record",
           "present": {
@@ -12071,6 +12098,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
+          }
         },
         {
           "name": "damage",
@@ -12625,6 +12661,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [88, 89, 90, 91, 92, 93, 94, 95, 96, 97]
+          }
         },
         {
           "name": "damage",
@@ -13191,6 +13236,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [96, 97, 98, 99, 100, 101, 102, 103, 104, 105]
+          }
         },
         {
           "name": "stageExtra",
@@ -13777,6 +13831,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [96, 97, 98, 99, 100, 101, 102, 103, 104, 105]
+          }
         },
         {
           "name": "stageExtra",
@@ -14366,6 +14429,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [97, 98, 99, 100, 101, 102, 103, 104, 105, 106]
+          }
         },
         {
           "name": "stage",
@@ -14961,6 +15033,15 @@
           "note": "The unit the event is about."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [96, 97, 98, 99, 100, 101, 102, 103, 104, 105]
+          }
+        },
+        {
           "name": "stage",
           "type": "u32",
           "present": {
@@ -15536,6 +15617,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [97, 98, 99, 100, 101, 102, 103, 104, 105, 106]
+          }
         },
         {
           "name": "stage",
@@ -16146,6 +16236,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [97, 98, 99, 100, 101, 102, 103, 104, 105, 106]
+          }
         },
         {
           "name": "stage",
@@ -16762,6 +16861,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [98, 99, 100, 101, 102, 103, 104, 105, 106, 107]
+          }
         },
         {
           "name": "stage",
@@ -17382,6 +17490,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [98, 99, 100, 101, 102, 103, 104, 105, 106, 107]
+          }
         },
         {
           "name": "stage",
@@ -18005,6 +18122,15 @@
           "note": "The unit the event is about."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [98, 99, 100, 101, 102, 103, 104, 105, 106, 107]
+          }
+        },
+        {
           "name": "stage",
           "type": "u32",
           "note": "A client reads it and shows nothing for it; a server writes zero.",
@@ -18626,6 +18752,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [98, 99, 100, 101, 102, 103, 104, 105, 106, 107]
+          }
         },
         {
           "name": "stage",
@@ -19258,6 +19393,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [98, 99, 100, 101, 102, 103, 104, 105, 106, 107]
+          }
         },
         {
           "name": "stage",
@@ -19908,6 +20052,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [97, 98, 99, 100, 101, 102, 103, 104, 105, 106]
+          }
         },
         {
           "name": "stage",
@@ -25017,6 +25170,36 @@
             },
             "123": {
               "name": "altarCapturedWatched"
+            },
+            "98": {
+              "name": "pointANeutralized"
+            },
+            "99": {
+              "name": "pointBNeutralized"
+            },
+            "100": {
+              "name": "pointCNeutralized"
+            },
+            "101": {
+              "name": "pointDNeutralized"
+            },
+            "102": {
+              "name": "pointENeutralized"
+            },
+            "103": {
+              "name": "pointACaptured"
+            },
+            "104": {
+              "name": "pointBCaptured"
+            },
+            "105": {
+              "name": "pointCCaptured"
+            },
+            "106": {
+              "name": "pointDCaptured"
+            },
+            "107": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -25024,6 +25207,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [98, 99, 100, 101, 102, 103, 104, 105, 106, 107]
+          }
         },
         {
           "name": "stage",
@@ -25654,6 +25846,36 @@
             },
             "132": {
               "name": "altarCapturedWatched"
+            },
+            "107": {
+              "name": "pointANeutralized"
+            },
+            "108": {
+              "name": "pointBNeutralized"
+            },
+            "109": {
+              "name": "pointCNeutralized"
+            },
+            "110": {
+              "name": "pointDNeutralized"
+            },
+            "111": {
+              "name": "pointENeutralized"
+            },
+            "112": {
+              "name": "pointACaptured"
+            },
+            "113": {
+              "name": "pointBCaptured"
+            },
+            "114": {
+              "name": "pointCCaptured"
+            },
+            "115": {
+              "name": "pointDCaptured"
+            },
+            "116": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -25661,6 +25883,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [107, 108, 109, 110, 111, 112, 113, 114, 115, 116]
+          }
         },
         {
           "name": "stage",
@@ -26292,6 +26523,36 @@
             },
             "132": {
               "name": "altarCapturedWatched"
+            },
+            "107": {
+              "name": "pointANeutralized"
+            },
+            "108": {
+              "name": "pointBNeutralized"
+            },
+            "109": {
+              "name": "pointCNeutralized"
+            },
+            "110": {
+              "name": "pointDNeutralized"
+            },
+            "111": {
+              "name": "pointENeutralized"
+            },
+            "112": {
+              "name": "pointACaptured"
+            },
+            "113": {
+              "name": "pointBCaptured"
+            },
+            "114": {
+              "name": "pointCCaptured"
+            },
+            "115": {
+              "name": "pointDCaptured"
+            },
+            "116": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -26299,6 +26560,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [107, 108, 109, 110, 111, 112, 113, 114, 115, 116]
+          }
         },
         {
           "name": "stage",
@@ -26942,6 +27212,36 @@
             },
             "135": {
               "name": "wardKilled"
+            },
+            "108": {
+              "name": "pointANeutralized"
+            },
+            "109": {
+              "name": "pointBNeutralized"
+            },
+            "110": {
+              "name": "pointCNeutralized"
+            },
+            "111": {
+              "name": "pointDNeutralized"
+            },
+            "112": {
+              "name": "pointENeutralized"
+            },
+            "113": {
+              "name": "pointACaptured"
+            },
+            "114": {
+              "name": "pointBCaptured"
+            },
+            "115": {
+              "name": "pointCCaptured"
+            },
+            "116": {
+              "name": "pointDCaptured"
+            },
+            "117": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -26949,6 +27249,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [108, 109, 110, 111, 112, 113, 114, 115, 116, 117]
+          }
         },
         {
           "name": "stage",
@@ -27598,6 +27907,36 @@
             },
             "138": {
               "name": "wardKilled"
+            },
+            "111": {
+              "name": "pointANeutralized"
+            },
+            "112": {
+              "name": "pointBNeutralized"
+            },
+            "113": {
+              "name": "pointCNeutralized"
+            },
+            "114": {
+              "name": "pointDNeutralized"
+            },
+            "115": {
+              "name": "pointENeutralized"
+            },
+            "116": {
+              "name": "pointACaptured"
+            },
+            "117": {
+              "name": "pointBCaptured"
+            },
+            "118": {
+              "name": "pointCCaptured"
+            },
+            "119": {
+              "name": "pointDCaptured"
+            },
+            "120": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -27605,6 +27944,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+          }
         },
         {
           "name": "stage",
@@ -28277,6 +28625,36 @@
             },
             "138": {
               "name": "wardKilled"
+            },
+            "111": {
+              "name": "pointANeutralized"
+            },
+            "112": {
+              "name": "pointBNeutralized"
+            },
+            "113": {
+              "name": "pointCNeutralized"
+            },
+            "114": {
+              "name": "pointDNeutralized"
+            },
+            "115": {
+              "name": "pointENeutralized"
+            },
+            "116": {
+              "name": "pointACaptured"
+            },
+            "117": {
+              "name": "pointBCaptured"
+            },
+            "118": {
+              "name": "pointCCaptured"
+            },
+            "119": {
+              "name": "pointDCaptured"
+            },
+            "120": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -28284,6 +28662,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+          }
         },
         {
           "name": "stage",
@@ -28952,6 +29339,36 @@
             },
             "140": {
               "name": "wardKilled"
+            },
+            "111": {
+              "name": "pointANeutralized"
+            },
+            "112": {
+              "name": "pointBNeutralized"
+            },
+            "113": {
+              "name": "pointCNeutralized"
+            },
+            "114": {
+              "name": "pointDNeutralized"
+            },
+            "115": {
+              "name": "pointENeutralized"
+            },
+            "116": {
+              "name": "pointACaptured"
+            },
+            "117": {
+              "name": "pointBCaptured"
+            },
+            "118": {
+              "name": "pointCCaptured"
+            },
+            "119": {
+              "name": "pointDCaptured"
+            },
+            "120": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -28959,6 +29376,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+          }
         },
         {
           "name": "stage",
@@ -29630,6 +30056,36 @@
             },
             "141": {
               "name": "wardKilled"
+            },
+            "112": {
+              "name": "pointANeutralized"
+            },
+            "113": {
+              "name": "pointBNeutralized"
+            },
+            "114": {
+              "name": "pointCNeutralized"
+            },
+            "115": {
+              "name": "pointDNeutralized"
+            },
+            "116": {
+              "name": "pointENeutralized"
+            },
+            "117": {
+              "name": "pointACaptured"
+            },
+            "118": {
+              "name": "pointBCaptured"
+            },
+            "119": {
+              "name": "pointCCaptured"
+            },
+            "120": {
+              "name": "pointDCaptured"
+            },
+            "121": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -29637,6 +30093,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [112, 113, 114, 115, 116, 117, 118, 119, 120, 121]
+          }
         },
         {
           "name": "stage",
@@ -30318,6 +30783,36 @@
             },
             "141": {
               "name": "wardKilled"
+            },
+            "112": {
+              "name": "pointANeutralized"
+            },
+            "113": {
+              "name": "pointBNeutralized"
+            },
+            "114": {
+              "name": "pointCNeutralized"
+            },
+            "115": {
+              "name": "pointDNeutralized"
+            },
+            "116": {
+              "name": "pointENeutralized"
+            },
+            "117": {
+              "name": "pointACaptured"
+            },
+            "118": {
+              "name": "pointBCaptured"
+            },
+            "119": {
+              "name": "pointCCaptured"
+            },
+            "120": {
+              "name": "pointDCaptured"
+            },
+            "121": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -30325,6 +30820,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [112, 113, 114, 115, 116, 117, 118, 119, 120, 121]
+          }
         },
         {
           "name": "stage",
@@ -31009,6 +31513,36 @@
             },
             "144": {
               "name": "wardKilled"
+            },
+            "115": {
+              "name": "pointANeutralized"
+            },
+            "116": {
+              "name": "pointBNeutralized"
+            },
+            "117": {
+              "name": "pointCNeutralized"
+            },
+            "118": {
+              "name": "pointDNeutralized"
+            },
+            "119": {
+              "name": "pointENeutralized"
+            },
+            "120": {
+              "name": "pointACaptured"
+            },
+            "121": {
+              "name": "pointBCaptured"
+            },
+            "122": {
+              "name": "pointCCaptured"
+            },
+            "123": {
+              "name": "pointDCaptured"
+            },
+            "124": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -31016,6 +31550,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [115, 116, 117, 118, 119, 120, 121, 122, 123, 124]
+          }
         },
         {
           "name": "stage",
@@ -31696,6 +32239,36 @@
             },
             "148": {
               "name": "wardKilled"
+            },
+            "119": {
+              "name": "pointANeutralized"
+            },
+            "120": {
+              "name": "pointBNeutralized"
+            },
+            "121": {
+              "name": "pointCNeutralized"
+            },
+            "122": {
+              "name": "pointDNeutralized"
+            },
+            "123": {
+              "name": "pointENeutralized"
+            },
+            "124": {
+              "name": "pointACaptured"
+            },
+            "125": {
+              "name": "pointBCaptured"
+            },
+            "126": {
+              "name": "pointCCaptured"
+            },
+            "127": {
+              "name": "pointDCaptured"
+            },
+            "128": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -31703,6 +32276,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [119, 120, 121, 122, 123, 124, 125, 126, 127, 128]
+          }
         },
         {
           "name": "stage",
@@ -32393,6 +32975,36 @@
             },
             "151": {
               "name": "wardKilled"
+            },
+            "120": {
+              "name": "pointANeutralized"
+            },
+            "121": {
+              "name": "pointBNeutralized"
+            },
+            "122": {
+              "name": "pointCNeutralized"
+            },
+            "123": {
+              "name": "pointDNeutralized"
+            },
+            "124": {
+              "name": "pointENeutralized"
+            },
+            "125": {
+              "name": "pointACaptured"
+            },
+            "126": {
+              "name": "pointBCaptured"
+            },
+            "127": {
+              "name": "pointCCaptured"
+            },
+            "128": {
+              "name": "pointDCaptured"
+            },
+            "129": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -32400,6 +33012,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [120, 121, 122, 123, 124, 125, 126, 127, 128, 129]
+          }
         },
         {
           "name": "stage",
@@ -33098,6 +33719,36 @@
             },
             "152": {
               "name": "wardKilled"
+            },
+            "121": {
+              "name": "pointANeutralized"
+            },
+            "122": {
+              "name": "pointBNeutralized"
+            },
+            "123": {
+              "name": "pointCNeutralized"
+            },
+            "124": {
+              "name": "pointDNeutralized"
+            },
+            "125": {
+              "name": "pointENeutralized"
+            },
+            "126": {
+              "name": "pointACaptured"
+            },
+            "127": {
+              "name": "pointBCaptured"
+            },
+            "128": {
+              "name": "pointCCaptured"
+            },
+            "129": {
+              "name": "pointDCaptured"
+            },
+            "130": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -33105,6 +33756,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+          }
         },
         {
           "name": "stage",
@@ -33830,6 +34490,36 @@
             },
             "154": {
               "name": "wardKilled"
+            },
+            "121": {
+              "name": "pointANeutralized"
+            },
+            "122": {
+              "name": "pointBNeutralized"
+            },
+            "123": {
+              "name": "pointCNeutralized"
+            },
+            "124": {
+              "name": "pointDNeutralized"
+            },
+            "125": {
+              "name": "pointENeutralized"
+            },
+            "126": {
+              "name": "pointACaptured"
+            },
+            "127": {
+              "name": "pointBCaptured"
+            },
+            "128": {
+              "name": "pointCCaptured"
+            },
+            "129": {
+              "name": "pointDCaptured"
+            },
+            "130": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -33837,6 +34527,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+          }
         },
         {
           "name": "stage",
@@ -34565,6 +35264,36 @@
             },
             "154": {
               "name": "wardKilled"
+            },
+            "121": {
+              "name": "pointANeutralized"
+            },
+            "122": {
+              "name": "pointBNeutralized"
+            },
+            "123": {
+              "name": "pointCNeutralized"
+            },
+            "124": {
+              "name": "pointDNeutralized"
+            },
+            "125": {
+              "name": "pointENeutralized"
+            },
+            "126": {
+              "name": "pointACaptured"
+            },
+            "127": {
+              "name": "pointBCaptured"
+            },
+            "128": {
+              "name": "pointCCaptured"
+            },
+            "129": {
+              "name": "pointDCaptured"
+            },
+            "130": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -34572,6 +35301,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+          }
         },
         {
           "name": "stage",
@@ -35312,6 +36050,36 @@
             },
             "154": {
               "name": "wardKilled"
+            },
+            "121": {
+              "name": "pointANeutralized"
+            },
+            "122": {
+              "name": "pointBNeutralized"
+            },
+            "123": {
+              "name": "pointCNeutralized"
+            },
+            "124": {
+              "name": "pointDNeutralized"
+            },
+            "125": {
+              "name": "pointENeutralized"
+            },
+            "126": {
+              "name": "pointACaptured"
+            },
+            "127": {
+              "name": "pointBCaptured"
+            },
+            "128": {
+              "name": "pointCCaptured"
+            },
+            "129": {
+              "name": "pointDCaptured"
+            },
+            "130": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -35319,6 +36087,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+          }
         },
         {
           "name": "stage",
@@ -36063,6 +36840,36 @@
             },
             "154": {
               "name": "wardKilled"
+            },
+            "121": {
+              "name": "pointANeutralized"
+            },
+            "122": {
+              "name": "pointBNeutralized"
+            },
+            "123": {
+              "name": "pointCNeutralized"
+            },
+            "124": {
+              "name": "pointDNeutralized"
+            },
+            "125": {
+              "name": "pointENeutralized"
+            },
+            "126": {
+              "name": "pointACaptured"
+            },
+            "127": {
+              "name": "pointBCaptured"
+            },
+            "128": {
+              "name": "pointCCaptured"
+            },
+            "129": {
+              "name": "pointDCaptured"
+            },
+            "130": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -36070,6 +36877,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+          }
         },
         {
           "name": "stage",
@@ -36798,6 +37614,36 @@
             },
             "155": {
               "name": "wardKilled"
+            },
+            "122": {
+              "name": "pointANeutralized"
+            },
+            "123": {
+              "name": "pointBNeutralized"
+            },
+            "124": {
+              "name": "pointCNeutralized"
+            },
+            "125": {
+              "name": "pointDNeutralized"
+            },
+            "126": {
+              "name": "pointENeutralized"
+            },
+            "127": {
+              "name": "pointACaptured"
+            },
+            "128": {
+              "name": "pointBCaptured"
+            },
+            "129": {
+              "name": "pointCCaptured"
+            },
+            "130": {
+              "name": "pointDCaptured"
+            },
+            "131": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -36805,6 +37651,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [122, 123, 124, 125, 126, 127, 128, 129, 130, 131]
+          }
         },
         {
           "name": "stage",
@@ -37533,6 +38388,36 @@
             },
             "155": {
               "name": "wardKilled"
+            },
+            "122": {
+              "name": "pointANeutralized"
+            },
+            "123": {
+              "name": "pointBNeutralized"
+            },
+            "124": {
+              "name": "pointCNeutralized"
+            },
+            "125": {
+              "name": "pointDNeutralized"
+            },
+            "126": {
+              "name": "pointENeutralized"
+            },
+            "127": {
+              "name": "pointACaptured"
+            },
+            "128": {
+              "name": "pointBCaptured"
+            },
+            "129": {
+              "name": "pointCCaptured"
+            },
+            "130": {
+              "name": "pointDCaptured"
+            },
+            "131": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -37540,6 +38425,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [122, 123, 124, 125, 126, 127, 128, 129, 130, 131]
+          }
         },
         {
           "name": "stage",
@@ -38268,6 +39162,36 @@
             },
             "156": {
               "name": "wardKilled"
+            },
+            "122": {
+              "name": "pointANeutralized"
+            },
+            "123": {
+              "name": "pointBNeutralized"
+            },
+            "124": {
+              "name": "pointCNeutralized"
+            },
+            "125": {
+              "name": "pointDNeutralized"
+            },
+            "126": {
+              "name": "pointENeutralized"
+            },
+            "127": {
+              "name": "pointACaptured"
+            },
+            "128": {
+              "name": "pointBCaptured"
+            },
+            "129": {
+              "name": "pointCCaptured"
+            },
+            "130": {
+              "name": "pointDCaptured"
+            },
+            "131": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -38275,6 +39199,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [122, 123, 124, 125, 126, 127, 128, 129, 130, 131]
+          }
         },
         {
           "name": "stage",
@@ -39006,6 +39939,36 @@
             },
             "157": {
               "name": "wardKilled"
+            },
+            "123": {
+              "name": "pointANeutralized"
+            },
+            "124": {
+              "name": "pointBNeutralized"
+            },
+            "125": {
+              "name": "pointCNeutralized"
+            },
+            "126": {
+              "name": "pointDNeutralized"
+            },
+            "127": {
+              "name": "pointENeutralized"
+            },
+            "128": {
+              "name": "pointACaptured"
+            },
+            "129": {
+              "name": "pointBCaptured"
+            },
+            "130": {
+              "name": "pointCCaptured"
+            },
+            "131": {
+              "name": "pointDCaptured"
+            },
+            "132": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -39013,6 +39976,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [123, 124, 125, 126, 127, 128, 129, 130, 131, 132]
+          }
         },
         {
           "name": "stage",
@@ -39769,6 +40741,36 @@
             },
             "161": {
               "name": "wardKilled"
+            },
+            "127": {
+              "name": "pointANeutralized"
+            },
+            "128": {
+              "name": "pointBNeutralized"
+            },
+            "129": {
+              "name": "pointCNeutralized"
+            },
+            "130": {
+              "name": "pointDNeutralized"
+            },
+            "131": {
+              "name": "pointENeutralized"
+            },
+            "132": {
+              "name": "pointACaptured"
+            },
+            "133": {
+              "name": "pointBCaptured"
+            },
+            "134": {
+              "name": "pointCCaptured"
+            },
+            "135": {
+              "name": "pointDCaptured"
+            },
+            "136": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -39776,6 +40778,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [127, 128, 129, 130, 131, 132, 133, 134, 135, 136]
+          }
         },
         {
           "name": "stage",
@@ -40532,6 +41543,36 @@
             },
             "162": {
               "name": "wardKilled"
+            },
+            "128": {
+              "name": "pointANeutralized"
+            },
+            "129": {
+              "name": "pointBNeutralized"
+            },
+            "130": {
+              "name": "pointCNeutralized"
+            },
+            "131": {
+              "name": "pointDNeutralized"
+            },
+            "132": {
+              "name": "pointENeutralized"
+            },
+            "133": {
+              "name": "pointACaptured"
+            },
+            "134": {
+              "name": "pointBCaptured"
+            },
+            "135": {
+              "name": "pointCCaptured"
+            },
+            "136": {
+              "name": "pointDCaptured"
+            },
+            "137": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -40539,6 +41580,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [128, 129, 130, 131, 132, 133, 134, 135, 136, 137]
+          }
         },
         {
           "name": "stage",
@@ -41302,6 +42352,36 @@
             },
             "162": {
               "name": "wardKilled"
+            },
+            "128": {
+              "name": "pointANeutralized"
+            },
+            "129": {
+              "name": "pointBNeutralized"
+            },
+            "130": {
+              "name": "pointCNeutralized"
+            },
+            "131": {
+              "name": "pointDNeutralized"
+            },
+            "132": {
+              "name": "pointENeutralized"
+            },
+            "133": {
+              "name": "pointACaptured"
+            },
+            "134": {
+              "name": "pointBCaptured"
+            },
+            "135": {
+              "name": "pointCCaptured"
+            },
+            "136": {
+              "name": "pointDCaptured"
+            },
+            "137": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -41309,6 +42389,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [128, 129, 130, 131, 132, 133, 134, 135, 136, 137]
+          }
         },
         {
           "name": "stage",
@@ -42112,6 +43201,36 @@
             },
             "162": {
               "name": "wardKilled"
+            },
+            "128": {
+              "name": "pointANeutralized"
+            },
+            "129": {
+              "name": "pointBNeutralized"
+            },
+            "130": {
+              "name": "pointCNeutralized"
+            },
+            "131": {
+              "name": "pointDNeutralized"
+            },
+            "132": {
+              "name": "pointENeutralized"
+            },
+            "133": {
+              "name": "pointACaptured"
+            },
+            "134": {
+              "name": "pointBCaptured"
+            },
+            "135": {
+              "name": "pointCCaptured"
+            },
+            "136": {
+              "name": "pointDCaptured"
+            },
+            "137": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -42119,6 +43238,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [128, 129, 130, 131, 132, 133, 134, 135, 136, 137]
+          }
         },
         {
           "name": "stage",
@@ -42921,6 +44049,36 @@
             },
             "162": {
               "name": "wardKilled"
+            },
+            "128": {
+              "name": "pointANeutralized"
+            },
+            "129": {
+              "name": "pointBNeutralized"
+            },
+            "130": {
+              "name": "pointCNeutralized"
+            },
+            "131": {
+              "name": "pointDNeutralized"
+            },
+            "132": {
+              "name": "pointENeutralized"
+            },
+            "133": {
+              "name": "pointACaptured"
+            },
+            "134": {
+              "name": "pointBCaptured"
+            },
+            "135": {
+              "name": "pointCCaptured"
+            },
+            "136": {
+              "name": "pointDCaptured"
+            },
+            "137": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -42928,6 +44086,15 @@
           "name": "subject",
           "type": "u32",
           "note": "The unit the event is about."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [128, 129, 130, 131, 132, 133, 134, 135, 136, 137]
+          }
         },
         {
           "name": "stage",
