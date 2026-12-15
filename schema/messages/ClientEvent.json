@@ -32226,7 +32226,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed. For minionKilled, monsterKilled and largeMonsterKilled, what it names is not recorded."
         },
         {
           "name": "point",
@@ -42970,7 +42970,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed. For championKillCounted, championKill and 151 to 158, the header names the killer. For spawned, this is the unit that spawned."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed. For championKillCounted, championKill and 151 to 158, the header names the killer. For spawned, this is the unit that spawned. For monsterKilled, what it names is not recorded."
         },
         {
           "name": "point",
