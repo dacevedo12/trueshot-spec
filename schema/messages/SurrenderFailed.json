@@ -1,6 +1,7 @@
 {
-  "$schema": "../meta/message.json",
   "message": "SurrenderFailed",
+  "note": "What a server sends to say a surrender failed, with the time left.",
+  "$schema": "../meta/message.json",
   "system": "votes",
   "revisions": [
     {
@@ -13,7 +14,8 @@
       "fields": [
         {
           "name": "secondsLeft",
-          "type": "f32"
+          "type": "f32",
+          "note": "The time left."
         }
       ]
     }

@@ -173,7 +173,7 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, 0 to 32, read as signed. 0 clears every target the client holds, and a count below zero names no targets and clears nothing. From 1 up, a client overwrites only that many slots, in order, and leaves the targets of an earlier list in the rest. A count above 32 has no defined effect."
+          "note": "How many of the slots are used, 0 to 32. 0 clears every target the client holds, and a count below zero names no targets and clears nothing. From 1 up, a client overwrites only that many slots, in order, and leaves the targets of an earlier list in the rest. A count above 32 has no defined effect."
         },
         {
           "name": "caster",
@@ -265,7 +265,7 @@
         {
           "name": "count",
           "type": "i32",
-          "note": "How many of the slots are used, read as signed. 0 clears every target the client holds, and a count below zero changes nothing. From 1 up, a client overwrites only that many slots, in order, and leaves the targets of an earlier list in the rest. A count above 32 has no defined effect."
+          "note": "How many of the slots are used. 0 clears every target the client holds, and a count below zero changes nothing. From 1 up, a client overwrites only that many slots, in order, and leaves the targets of an earlier list in the rest. A count above 32 has no defined effect."
         },
         {
           "name": "caster",
@@ -1446,7 +1446,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32"
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32. 0 empties the missile's list, and a negative count leaves it as it was."
         },
         {
           "name": "caster",
@@ -1476,8 +1477,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number. Zero clears the missile's list; a client sets no upper limit. A list that waits keeps 32 targets, whatever this says."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32. 0 empties the missile's list, and a negative count leaves it as it was. A client does not cap it."
         },
         {
           "name": "caster",
@@ -1487,16 +1488,16 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots; those past count have no effect."
         }
       ],
-      "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile, and only where the client holds the caster and it is casting."
+      "note": "The list waits for the caster's next chain missile, while the match runs, whether or not the client already holds the missile; a missile it holds takes the list as well. It waits only where the client holds the caster and it is casting."
     }
   ]
 }

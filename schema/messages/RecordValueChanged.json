@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "RecordValueChanged",
   "system": "objectives",
-  "note": "What a server sends to change the value of a record in a client's list of records. A client keeps these records in a list that nothing else in the build uses, so nothing visible results.",
+  "note": "What a server sends to change the value of a record in a client's list of records. A client keeps these records; nothing it shows changes.",
   "revisions": [
     {
       "from": "1.0.0.125",
@@ -20,7 +20,7 @@
         {
           "name": "value",
           "type": "f32",
-          "note": "The new value. A client stores it only where it holds the record, the value differs from the one it holds, and it is above 0."
+          "note": "The new value. It counts only where it is above 0 and the client holds the record."
         }
       ]
     }

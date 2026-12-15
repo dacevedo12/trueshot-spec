@@ -20,12 +20,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -51,12 +51,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -81,12 +81,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -112,12 +112,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -142,12 +142,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -173,12 +173,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -204,12 +204,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -234,12 +234,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -265,12 +265,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -295,12 +295,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -326,12 +326,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -356,12 +356,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -414,11 +414,13 @@
         },
         {
           "name": "damageType",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -448,12 +450,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "It has no effect; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has no effect; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -483,11 +485,13 @@
         },
         {
           "name": "damageType",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -516,11 +520,13 @@
         },
         {
           "name": "damageType",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -549,11 +555,13 @@
         },
         {
           "name": "damageType",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -582,11 +590,13 @@
         },
         {
           "name": "damageType",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -615,11 +625,13 @@
         },
         {
           "name": "damageType",
-          "type": "u8"
+          "type": "u8",
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -649,12 +661,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -685,11 +697,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -718,12 +731,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has no effect; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -754,11 +767,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -788,11 +802,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -822,11 +837,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -856,7 +872,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
@@ -895,7 +911,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
@@ -934,12 +950,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
+          "note": "It has an effect only for a minion a champion killed: where it is 7, a client shows the kill another way."
         },
         {
           "name": "stayDown",
@@ -954,7 +970,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's. A unit that takes the message itself reads bytes 0 to 15 only; the fallback path, for anything else the header names, reads this."
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names no unit the client holds and the client holds killer."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill, which kind picks."
@@ -975,12 +991,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
+          "note": "It has an effect only for a minion a champion killed."
         },
         {
           "name": "stayDown",
@@ -1015,12 +1031,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
+          "note": "Where the killing blow came from. Where it is 7, the client's own champion can speak a line for a minion or monster of another side it killed; no other value has an effect."
         },
         {
           "name": "stayDown",
@@ -1035,7 +1051,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Where the header names no unit the client holds, which kill it counts for killer: zero a neutral monster's, nonzero a minion's. It has no effect where the client holds that unit, or does not hold killer."
         }
       ]
     },
@@ -1055,12 +1071,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
+          "note": "It has an effect only for a minion a champion killed."
         },
         {
           "name": "stayDown",
@@ -1087,7 +1103,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's. A unit that takes the message itself reads bytes 0 to 15 only; the fallback path, for anything else the header names, reads this."
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names no unit the client holds and the client holds killer."
         }
       ],
       "note": "Where killer names a unit it knows, a client announces the kill for that unit, then the one kind picks. Where the unit is not already dead, it cancels the unit's cast and attack, and only where killer is nonzero puts the unit down, by stayDown and standing."
@@ -1108,12 +1124,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
+          "note": "It has an effect only for a minion a champion killed."
         },
         {
           "name": "stayDown",
@@ -1160,12 +1176,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Read only for a minion a champion killed, whose kill a client shows another way where it is 7; a server writes zero."
+          "note": "It has an effect only for a minion a champion killed: where it is 7, a client shows the kill another way."
         },
         {
           "name": "stayDown",
@@ -1213,7 +1229,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
@@ -1263,7 +1279,7 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
@@ -1314,7 +1330,7 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
@@ -1364,12 +1380,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "A client reads it only where a minion dies."
+          "note": "It has an effect only where a minion dies."
         },
         {
           "name": "stayDown",
@@ -1417,11 +1433,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has an effect only where a minion dies."
         },
         {
           "name": "stayDown",
@@ -1467,12 +1484,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "A client reads it only where a minion dies, telling 7 from any other value to choose how it announces the kill."
+          "note": "It has an effect only where a minion dies: 7 picks one announcement of the kill, and any other value another."
         },
         {
           "name": "stayDown",
@@ -1520,7 +1537,7 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
@@ -1570,12 +1587,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -1623,12 +1640,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -1674,12 +1691,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -1725,12 +1742,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -1777,12 +1794,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -1828,12 +1845,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "What it does is not recorded for this range."
         },
         {
           "name": "stayDown",
@@ -1879,12 +1896,12 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Unused; a server writes zero."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",

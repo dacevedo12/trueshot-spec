@@ -41,7 +41,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow. A client reads it as signed, so a count of zero or above 32767 carries no units, and a server sends at most 32767."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -67,7 +67,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow. A client reads it as signed, so a count of zero or above 32767 carries no units, and a server sends at most 32767."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -93,7 +93,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow. A client reads it as signed, so a count of zero or above 32767 carries no units, and a server sends at most 32767."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -119,7 +119,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow. A client reads it as signed, so a count of zero or above 32767 carries no units, and a server sends at most 32767."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -145,7 +145,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -171,7 +171,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow. A client reads it as signed, so a count of zero or above 32767 carries no units, and a server sends at most 32767."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -198,7 +198,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -224,7 +224,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -250,7 +250,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -276,7 +276,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -302,7 +302,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -328,7 +328,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -354,7 +354,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow. A client reads it as signed, so a count of zero or above 32767 carries no units, and a server sends at most 32767."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -380,7 +380,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -406,7 +406,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -432,7 +432,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow. A client reads it as signed, so a count of zero or above 32767 carries no units, and a server sends at most 32767."
+          "note": "How many units follow. A count of zero or above 32767 carries no units, and a server sends at most 32767."
         },
         {
           "name": "targets",
@@ -485,7 +485,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow. A client reads it as signed, so a count above 32767 carries none."
+          "note": "How many units follow. A count above 32767 carries none."
         },
         {
           "name": "targets",
@@ -511,7 +511,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow. A client reads it as signed, so a count above 32767 carries none."
+          "note": "How many units follow. A count above 32767 carries none."
         },
         {
           "name": "targets",
@@ -537,7 +537,7 @@
         {
           "name": "count",
           "type": "u16",
-          "note": "How many units follow. A client reads it as signed, so a count above 32767 carries none."
+          "note": "How many units follow. A count above 32767 carries none."
         },
         {
           "name": "targets",

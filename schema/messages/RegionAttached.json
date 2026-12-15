@@ -1697,7 +1697,7 @@
         {
           "name": "marker",
           "type": "u32",
-          "note": "The region's id, which RegionRemoved names; 4294967295 has the client pick one of its own."
+          "note": "The region's id, which RegionRemoved names; 0 has the client pick one of its own."
         },
         {
           "name": "does",

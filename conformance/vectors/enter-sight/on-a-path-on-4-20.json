@@ -4,7 +4,7 @@
   "message": "EnterSight",
   "version": "4.20.0.315",
   "note": "Laid out as a 4.20.0.315 client takes it.",
-  "bytes": "ba 4d180040 0000000100000000000000000000000001000000100000005352555f4d75726b776f6c664d696e6900000000000000000000000000000000803f0000000000000000000000000002dba7ff110b4d18004000fd67f91cfe615bfdb5009c644e5d",
+  "bytes": "ba4d1800400000000100000000000000000000000001000000100000005352555f4d75726b776f6c664d696e6900000000000000000000000000000000803f0000000000000000000000000002dba7ff110b4d18004000fd67f91cfe615bfdb5009c644e5d",
   "fields": {
     "command": 186,
     "netId": 1073748045,
@@ -27,7 +27,6 @@
           "how": {
             "overrideSpells": 0,
             "modelOnly": 0,
-            "replacePackage": 0,
             "unused": 0
           },
           "layer": 0
@@ -40,7 +39,7 @@
       "lookZ": 0,
       "effectStackCount": 0,
       "effectStacks": [],
-      "isChampion": 0,
+      "targetsClient": 0,
       "movementState": {
         "movementKind": 2,
         "syncId": 301967323,

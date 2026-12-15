@@ -436,7 +436,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "It is sent each time GameEnded arrives in play, and not while playing a replay. The header carries a value that is not zero, the same one Exit's header carries; what it names is undetermined."
+      "note": "It is sent each time GameEnded arrives in play, and not while playing a replay. The header carries a value that is not zero, the same one Exit's header carries; what it names is not recorded."
     },
     {
       "from": "4.18.0.271",

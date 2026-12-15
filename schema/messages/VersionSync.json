@@ -2876,7 +2876,7 @@
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
+          "note": "How the note is shown.",
           "size": 1,
           "bits": [
             {
@@ -2912,7 +2912,7 @@
           ]
         }
       ],
-      "note": "It also says which map to load, who is at the match, and everything else settled before play."
+      "note": "It also says which map to load, who is at the match, and everything else settled before play. A client sends tip, tipColour, tipDuration and tipFlags back in ClientReady, as it has corrected them."
     },
     {
       "from": "3.04.0.78",
@@ -3292,7 +3292,7 @@
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
+          "note": "How the note is shown.",
           "size": 1,
           "bits": [
             {
@@ -3361,7 +3361,7 @@
           ]
         }
       ],
-      "note": "It also says which map to load, who is at the match, and everything else settled before play."
+      "note": "It also says which map to load, who is at the match, and everything else settled before play. A client sends tip, tipColour, tipDuration and tipFlags back in ClientReady, as it has corrected them."
     },
     {
       "from": "3.7.0.328",
@@ -4318,7 +4318,7 @@
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
+          "note": "How the note is shown.",
           "size": 1,
           "bits": [
             {
@@ -4412,7 +4412,7 @@
           ]
         }
       ],
-      "note": "It also says which map to load, who is at the match, and everything else settled before play."
+      "note": "It also says which map to load, who is at the match, and everything else settled before play. A client sends tip, tipColour, tipDuration and tipFlags back in ClientReady, as it has corrected them."
     },
     {
       "from": "3.11.0.306",
@@ -5157,7 +5157,7 @@
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
+          "note": "How the note is shown.",
           "size": 1,
           "bits": [
             {
@@ -5292,7 +5292,7 @@
           }
         }
       ],
-      "note": "It also says which map to load, who is at the match, and everything else settled before play."
+      "note": "It also says which map to load, who is at the match, and everything else settled before play. A client sends tip, tipColour, tipDuration and tipFlags back in ClientReady, as it has corrected them."
     },
     {
       "from": "3.14.0.700",
@@ -11599,7 +11599,7 @@
         {
           "name": "tipFlags",
           "type": "bits",
-          "note": "How the note is shown. A client sends these four bytes back in ClientReady, as it has corrected them.",
+          "note": "How the note is shown.",
           "size": 1,
           "bits": [
             {
@@ -11833,7 +11833,7 @@
           }
         }
       ],
-      "note": "It also says which map to load, who is at the match, and everything else settled before play."
+      "note": "It also says which map to load, who is at the match, and everything else settled before play. A client sends tip, tipColour, tipDuration and tipFlags back in ClientReady, as it has corrected them."
     },
     {
       "from": "4.18.0.271",

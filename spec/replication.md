@@ -2983,10 +2983,7 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 4.20**
 >
-> `ExperienceGained` grants nothing: it shows the amount as experience over the
-> unit it names, any unit with a mind the client holds, and a client ignores
-> one naming a unit it does not hold. A client fails on an `ExperienceGained`
-> naming an object it holds that has no mind, and a server MUST NOT send one.
+> `ExperienceGained` grants nothing: it shows the amount as experience over the champion it names, and a client ignores one naming a unit it does not hold. A client fails on an `ExperienceGained` naming anything else it holds, and a server MUST NOT send one.
 
 <!-- holds from 0.8.13.26 up to 4.21.0.0 -->
 

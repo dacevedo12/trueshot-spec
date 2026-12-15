@@ -768,7 +768,7 @@
     },
     {
       "from": "3.14.0.700",
-      "until": "4.18.0.271",
+      "until": "4.20.0.315",
       "channel": "events",
       "command": 34,
       "direction": "serverToClient",
@@ -793,30 +793,6 @@
       "note": "It grants no gold."
     },
     {
-      "from": "4.18.0.271",
-      "until": "4.20.0.315",
-      "channel": "events",
-      "command": 34,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32"
-        },
-        {
-          "name": "source",
-          "type": "u32",
-          "note": "What it came from, or zero where nothing did."
-        },
-        {
-          "name": "amount",
-          "type": "f32",
-          "note": "How much."
-        }
-      ]
-    },
-    {
       "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
@@ -827,7 +803,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit granted it."
+          "note": "The unit it is shown for."
         },
         {
           "name": "source",
@@ -840,7 +816,7 @@
           "note": "How much."
         }
       ],
-      "note": "Where unit is the client's own champion, amount is above 0.5 and source names a unit the client holds, its own champion included, it grants nothing."
+      "note": "It grants no gold. A client shows amount over unit, or over source where unit is its own champion, amount is above 0.5 and source is in its view. A negative amount shows over unit as a negative one; zero, or a unit the client does not hold, shows nothing."
     }
   ]
 }

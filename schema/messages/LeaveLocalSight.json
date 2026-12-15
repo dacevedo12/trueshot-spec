@@ -359,7 +359,7 @@
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client takes the unit named out of its local sight, whichever unit it is, and drops FloatingText, UnitText and the healing numbers over that unit until EnterLocalSight brings it back. In one mode of the client, which is undetermined, it ignores the message."
+      "note": "A client takes the unit named out of its local sight, whichever unit it is, and drops FloatingText, UnitText and the healing numbers over that unit until EnterLocalSight brings it back. In one mode of the client, which is not recorded, it ignores the message."
     },
     {
       "from": "4.18.0.271",

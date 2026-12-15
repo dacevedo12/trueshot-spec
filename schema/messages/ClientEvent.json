@@ -268,7 +268,7 @@
                 },
                 "1": {
                   "name": "item",
-                  "note": "An item, named by script. Whether it is one the killer holds is not recorded."
+                  "note": "An item, named by script."
                 },
                 "2": {
                   "name": "buff",
@@ -323,7 +323,7 @@
                 },
                 "1": {
                   "name": "item",
-                  "note": "An item, named by script. Whether it is one the killer holds is not recorded."
+                  "note": "An item, named by script."
                 },
                 "2": {
                   "name": "buff",
@@ -496,8 +496,7 @@
         },
         {
           "name": "subject",
-          "type": "u32",
-          "note": "The unit the event is about."
+          "type": "u32"
         },
         {
           "name": "damage",
@@ -959,8 +958,7 @@
         },
         {
           "name": "subject",
-          "type": "u32",
-          "note": "The unit the event is about."
+          "type": "u32"
         },
         {
           "name": "damage",
@@ -1422,8 +1420,7 @@
         },
         {
           "name": "subject",
-          "type": "u32",
-          "note": "The unit the event is about."
+          "type": "u32"
         },
         {
           "name": "damage",
@@ -1892,7 +1889,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -2376,7 +2373,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -2869,7 +2866,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -3363,7 +3360,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -3858,7 +3855,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -4353,7 +4350,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -4846,7 +4843,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -5347,7 +5344,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -5846,7 +5843,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -6345,7 +6342,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -6850,7 +6847,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -7355,7 +7352,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -7860,7 +7857,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -8372,7 +8369,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about; for a death, the unit that made the kill."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -8884,7 +8881,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -9202,17 +9199,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -9393,7 +9390,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -9711,17 +9708,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -9902,7 +9899,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "damage",
@@ -10220,17 +10217,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -10435,7 +10432,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -10762,17 +10759,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -10988,7 +10985,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -11315,17 +11312,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -11542,7 +11539,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -11870,17 +11867,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -12097,7 +12094,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -12424,17 +12421,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -12660,7 +12657,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -12987,17 +12984,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -13235,7 +13232,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -13249,7 +13246,7 @@
         {
           "name": "stageExtra",
           "type": "u8",
-          "note": "Read with the stage and shown nowhere; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 3
@@ -13581,17 +13578,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -13830,7 +13827,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -13844,7 +13841,7 @@
         {
           "name": "stageExtra",
           "type": "u8",
-          "note": "Read with the stage and shown nowhere; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 3
@@ -14177,17 +14174,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -14242,9 +14239,6 @@
             },
             "2": {
               "name": "championDied"
-            },
-            "4": {
-              "name": "championKillHandler"
             },
             "5": {
               "name": "championKill"
@@ -14428,7 +14422,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -14445,12 +14439,13 @@
           "present": {
             "when": "event",
             "equals": [3, 4]
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "stageExtra",
           "type": "u8",
-          "note": "Read with the stage and shown nowhere; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": [3, 4]
@@ -14782,17 +14777,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -15030,7 +15025,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -15047,7 +15042,8 @@
           "present": {
             "when": "event",
             "equals": 3
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -15365,17 +15361,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -15616,7 +15612,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -15633,7 +15629,8 @@
           "present": {
             "when": "event",
             "equals": 3
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -15951,17 +15948,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -16235,7 +16232,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -16252,7 +16249,8 @@
           "present": {
             "when": "event",
             "equals": 3
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -16570,17 +16568,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -16860,7 +16858,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -16877,7 +16875,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -17195,17 +17194,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -17489,7 +17488,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -17506,7 +17505,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -17824,17 +17824,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -18119,7 +18119,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -18133,7 +18133,7 @@
         {
           "name": "stage",
           "type": "u32",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 4
@@ -18456,17 +18456,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -18751,7 +18751,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -18768,7 +18768,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -19085,17 +19086,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -19173,6 +19174,669 @@
     },
     {
       "from": "1.0.0.142",
+      "until": "1.0.0.143",
+      "channel": "events",
+      "command": 173,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "event",
+          "type": "u8",
+          "values": {
+            "0": {
+              "name": "removed"
+            },
+            "1": {
+              "name": "died"
+            },
+            "3": {
+              "name": "championDied"
+            },
+            "5": {
+              "name": "championKill"
+            },
+            "7": {
+              "name": "singleKill"
+            },
+            "8": {
+              "name": "doubleKill"
+            },
+            "14": {
+              "name": "damageTaken"
+            },
+            "15": {
+              "name": "damageDealt"
+            },
+            "22": {
+              "name": "goldSpent"
+            },
+            "23": {
+              "name": "goldEarned"
+            },
+            "24": {
+              "name": "consumableBought"
+            },
+            "25": {
+              "name": "criticalStrike"
+            },
+            "28": {
+              "name": "inhibitorKilled"
+            },
+            "29": {
+              "name": "inhibitorDied"
+            },
+            "30": {
+              "name": "inhibitorRespawningSoon"
+            },
+            "32": {
+              "name": "turretKilled"
+            },
+            "33": {
+              "name": "turretDied"
+            },
+            "34": {
+              "name": "minionKilled"
+            },
+            "35": {
+              "name": "minionDenied"
+            },
+            "36": {
+              "name": "monsterKilled"
+            },
+            "37": {
+              "name": "largeMonsterKilled"
+            },
+            "38": {
+              "name": "nexusKilled"
+            },
+            "39": {
+              "name": "nexusDied"
+            },
+            "40": {
+              "name": "heal"
+            },
+            "41": {
+              "name": "healCast"
+            },
+            "42": {
+              "name": "buff"
+            },
+            "43": {
+              "name": "killingSpree"
+            },
+            "50": {
+              "name": "killDuringSpree"
+            },
+            "57": {
+              "name": "doubleKillDuringSpree"
+            },
+            "58": {
+              "name": "tripleKillDuringSpree"
+            },
+            "59": {
+              "name": "quadraKillDuringSpree"
+            },
+            "62": {
+              "name": "deathAssist"
+            },
+            "63": {
+              "name": "playerQuit"
+            },
+            "64": {
+              "name": "playerLeft"
+            },
+            "65": {
+              "name": "playerReconnected"
+            },
+            "76": {
+              "name": "itemBought"
+            },
+            "77": {
+              "name": "itemCallout"
+            },
+            "78": {
+              "name": "surrenderVoteStarted"
+            },
+            "79": {
+              "name": "surrenderVoteCast"
+            },
+            "80": {
+              "name": "surrenderAlreadyVoted"
+            },
+            "81": {
+              "name": "surrenderCountdown"
+            },
+            "82": {
+              "name": "surrenderFailed"
+            },
+            "83": {
+              "name": "surrenderTooEarly"
+            },
+            "84": {
+              "name": "surrenderAgreed"
+            },
+            "85": {
+              "name": "surrenderVoteSpam"
+            },
+            "88": {
+              "name": "minionsSpawned"
+            },
+            "89": {
+              "name": "welcome"
+            },
+            "90": {
+              "name": "startNoticeTwo"
+            },
+            "91": {
+              "name": "startNoticeThree"
+            },
+            "92": {
+              "name": "startNoticeFour"
+            },
+            "93": {
+              "name": "startNoticeFive"
+            },
+            "94": {
+              "name": "alert"
+            },
+            "95": {
+              "name": "scoreboardOpened"
+            },
+            "98": {
+              "name": "pointANeutralized"
+            },
+            "99": {
+              "name": "pointBNeutralized"
+            },
+            "100": {
+              "name": "pointCNeutralized"
+            },
+            "101": {
+              "name": "pointDNeutralized"
+            },
+            "102": {
+              "name": "pointENeutralized"
+            },
+            "103": {
+              "name": "pointACaptured"
+            },
+            "104": {
+              "name": "pointBCaptured"
+            },
+            "105": {
+              "name": "pointCCaptured"
+            },
+            "106": {
+              "name": "pointDCaptured"
+            },
+            "107": {
+              "name": "pointECaptured"
+            },
+            "116": {
+              "name": "particleLimit"
+            },
+            "117": {
+              "name": "dragonKilled"
+            },
+            "118": {
+              "name": "dragonKilledWatched"
+            },
+            "119": {
+              "name": "baronKilled"
+            },
+            "120": {
+              "name": "baronKilledWatched"
+            }
+          }
+        },
+        {
+          "name": "subject",
+          "type": "u32",
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed. For 117 to 120, the header names the killer."
+        },
+        {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [98, 99, 100, 101, 102, 103, 104, 105, 106, 107]
+          }
+        },
+        {
+          "name": "stage",
+          "type": "u32",
+          "present": {
+            "when": "event",
+            "equals": 4
+          },
+          "note": "It has no effect; a server writes zero."
+        },
+        {
+          "name": "damage",
+          "type": "record",
+          "present": {
+            "when": "event",
+            "equals": [14, 15]
+          },
+          "note": "How much harm, and from what.",
+          "fields": [
+            {
+              "name": "physical",
+              "type": "f32",
+              "note": "Physical damage."
+            },
+            {
+              "name": "magical",
+              "type": "f32",
+              "note": "Magical damage."
+            },
+            {
+              "name": "true",
+              "type": "f32",
+              "note": "True damage."
+            },
+            {
+              "name": "sourceKind",
+              "type": "u32",
+              "note": "What sort of source it was.",
+              "values": {
+                "0": {
+                  "name": "spell"
+                },
+                "1": {
+                  "name": "item",
+                  "note": "An item, named by script."
+                },
+                "2": {
+                  "name": "buff",
+                  "note": "An effect, named by script."
+                },
+                "3": {
+                  "name": "passive"
+                },
+                "4": {
+                  "name": "basicAttack"
+                }
+              }
+            },
+            {
+              "name": "script",
+              "type": "u32",
+              "note": "The spell or effect, by the number its name gives, shown by name."
+            },
+            {
+              "name": "parentScript",
+              "type": "u32",
+              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+            },
+            {
+              "name": "parentCaster",
+              "type": "u32"
+            },
+            {
+              "name": "parent",
+              "type": "bits",
+              "size": 4,
+              "note": "Where the spell or effect came from.",
+              "bits": [
+                {
+                  "name": "source",
+                  "width": 4,
+                  "note": "What sort of source the parent spell or effect is, numbered as sourceKind is."
+                },
+                {
+                  "name": "side",
+                  "width": 4,
+                  "note": "What it means is not recorded for this range; a server writes zero."
+                },
+                {
+                  "name": "category",
+                  "width": 4
+                },
+                {
+                  "name": "spellLevel",
+                  "width": 3,
+                  "note": "The rank of the spell, as shown."
+                },
+                {
+                  "name": "unused",
+                  "width": 17,
+                  "note": "Unused; a server writes zero."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "spent",
+          "type": "u32",
+          "note": "How much gold, as shown.",
+          "present": {
+            "when": "event",
+            "equals": 22
+          }
+        },
+        {
+          "name": "value",
+          "type": "u32",
+          "present": {
+            "when": "event",
+            "equals": [24, 76]
+          },
+          "note": "What it carries is not recorded for this range."
+        },
+        {
+          "name": "critical",
+          "type": "f32",
+          "note": "The critical strike's damage, as shown.",
+          "present": {
+            "when": "event",
+            "equals": 25
+          }
+        },
+        {
+          "name": "spree",
+          "type": "u32",
+          "note": "How many kills in a row, as shown.",
+          "present": {
+            "when": "event",
+            "equals": 43
+          }
+        },
+        {
+          "name": "earned",
+          "type": "record",
+          "present": {
+            "when": "event",
+            "equals": 23
+          },
+          "note": "Gold earned.",
+          "fields": [
+            {
+              "name": "gold",
+              "type": "f32",
+              "note": "How much gold, as shown."
+            }
+          ]
+        },
+        {
+          "name": "heal",
+          "type": "record",
+          "present": {
+            "when": "event",
+            "equals": [40, 41]
+          },
+          "note": "How much health, and from what.",
+          "fields": [
+            {
+              "name": "amount",
+              "type": "f32",
+              "note": "How much health, as shown."
+            },
+            {
+              "name": "sourceKind",
+              "type": "u32",
+              "note": "What sort of source it was.",
+              "values": {
+                "0": {
+                  "name": "spell"
+                },
+                "1": {
+                  "name": "item",
+                  "note": "An item, named by script."
+                },
+                "2": {
+                  "name": "buff",
+                  "note": "An effect, named by script."
+                },
+                "3": {
+                  "name": "passive"
+                },
+                "4": {
+                  "name": "basicAttack"
+                }
+              }
+            },
+            {
+              "name": "script",
+              "type": "u32",
+              "note": "The spell or effect, by the number its name gives, shown by name."
+            },
+            {
+              "name": "spellLevel",
+              "type": "u32",
+              "note": "The level of the spell it came from."
+            },
+            {
+              "name": "parentSource",
+              "type": "u32",
+              "note": "What sort of source the parent script is, as sourceKind."
+            },
+            {
+              "name": "parentScript",
+              "type": "u32",
+              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+            },
+            {
+              "name": "credited",
+              "type": "u32",
+              "note": "The unit it is credited to: the one that caused it."
+            },
+            {
+              "name": "creditedKind",
+              "type": "u32",
+              "note": "A side in bits 0 to 3, and a unit class in bits 4 to 7."
+            }
+          ]
+        },
+        {
+          "name": "effect",
+          "type": "record",
+          "present": {
+            "when": "event",
+            "equals": 42
+          },
+          "note": "The effect, and where it came from.",
+          "fields": [
+            {
+              "name": "sourceKind",
+              "type": "u32",
+              "note": "What sort of source it was.",
+              "values": {
+                "0": {
+                  "name": "spell"
+                },
+                "1": {
+                  "name": "item",
+                  "note": "An item, named by script."
+                },
+                "2": {
+                  "name": "buff",
+                  "note": "An effect, named by script."
+                },
+                "3": {
+                  "name": "passive"
+                },
+                "4": {
+                  "name": "basicAttack"
+                }
+              }
+            },
+            {
+              "name": "script",
+              "type": "u32",
+              "note": "The spell or effect, by the number its name gives, shown by name."
+            },
+            {
+              "name": "spellLevel",
+              "type": "u32",
+              "note": "The level of the spell it came from."
+            },
+            {
+              "name": "parentSource",
+              "type": "u32",
+              "note": "What sort of source the parent script is, as sourceKind."
+            },
+            {
+              "name": "parentScript",
+              "type": "u32",
+              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+            },
+            {
+              "name": "credited",
+              "type": "u32",
+              "note": "The unit it is credited to: the one that caused it."
+            },
+            {
+              "name": "creditedKind",
+              "type": "u32",
+              "note": "A side in bits 0 to 3, and a unit class in bits 4 to 7."
+            }
+          ]
+        },
+        {
+          "name": "assist",
+          "type": "record",
+          "present": {
+            "when": "event",
+            "equals": 62
+          },
+          "note": "What one unit did toward a death.",
+          "fields": [
+            {
+              "name": "lastHit",
+              "type": "f32",
+              "note": "When it last dealt damage, in match seconds."
+            },
+            {
+              "name": "physical",
+              "type": "f32",
+              "note": "Physical damage it dealt."
+            },
+            {
+              "name": "magical",
+              "type": "f32",
+              "note": "Magical damage it dealt."
+            },
+            {
+              "name": "true",
+              "type": "f32",
+              "note": "True damage it dealt."
+            },
+            {
+              "name": "share",
+              "type": "f32",
+              "note": "What it carries is not recorded for this range."
+            },
+            {
+              "name": "gold",
+              "type": "f32",
+              "note": "What it carries is not recorded for this range."
+            },
+            {
+              "name": "credited",
+              "type": "u32",
+              "note": "What it carries is not recorded for this range."
+            }
+          ]
+        },
+        {
+          "name": "kill",
+          "type": "record",
+          "present": {
+            "when": "event",
+            "equals": [1, 3]
+          },
+          "note": "The reward, and who shared it.",
+          "fields": [
+            {
+              "name": "gold",
+              "type": "f32",
+              "note": "The gold the kill gave."
+            },
+            {
+              "name": "assistCount",
+              "type": "u32",
+              "note": "How many of the twelve places below name a unit."
+            },
+            {
+              "name": "assists",
+              "type": "array",
+              "count": 12,
+              "note": "The units that helped, then zeros.",
+              "items": {
+                "name": "helper",
+                "type": "u32",
+                "note": "A unit that helped, or zero."
+              }
+            }
+          ]
+        },
+        {
+          "name": "monster",
+          "type": "record",
+          "present": {
+            "when": "event",
+            "equals": [117, 118, 119, 120]
+          },
+          "note": "The monster, and the side that took it.",
+          "fields": [
+            {
+              "name": "skinHash",
+              "type": "u32",
+              "note": "The monster, by the number its name gives. It is used where a client does not hold the monster."
+            },
+            {
+              "name": "skin",
+              "type": "i32",
+              "note": "Which look the monster wears. It is used where a client does not hold the monster."
+            }
+          ]
+        },
+        {
+          "name": "callout",
+          "type": "record",
+          "present": {
+            "when": "event",
+            "equals": 77
+          },
+          "note": "The item a player pointed out, shown as the second name followed by the first in brackets.",
+          "fields": [
+            {
+              "name": "item",
+              "type": "u32",
+              "note": "The item, shown by name and number."
+            },
+            {
+              "name": "quantity",
+              "type": "u32",
+              "note": "How many, shown as two digits."
+            },
+            {
+              "name": "first",
+              "type": "bytes",
+              "size": 28,
+              "note": "A short text: four bytes of no effect, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
+            },
+            {
+              "name": "second",
+              "type": "bytes",
+              "size": 28,
+              "note": "A short text: four bytes of no effect, up to fifteen characters ended by a zero byte in the next sixteen, the length as a u32, then 15 as a u32."
+            },
+            {
+              "name": "side",
+              "type": "u32",
+              "note": "The side of the player who pointed it out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.143",
       "until": "1.0.0.144",
       "channel": "events",
       "command": 173,
@@ -19392,7 +20056,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -19409,7 +20073,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -19726,17 +20391,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -19779,17 +20444,17 @@
             "when": "event",
             "equals": [117, 118, 119, 120]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives. It is used where a client does not hold the monster."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears. It is used where a client does not hold the monster."
             }
           ]
         },
@@ -20051,7 +20716,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -20068,7 +20733,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -20385,17 +21051,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -20438,17 +21104,17 @@
             "when": "event",
             "equals": [116, 117, 118, 119]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -20710,7 +21376,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "stage",
@@ -20718,7 +21384,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -21069,17 +21736,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -21122,17 +21789,17 @@
             "when": "event",
             "equals": [116, 117, 118, 119]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -21458,7 +22125,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "stage",
@@ -21466,7 +22133,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -21817,17 +22485,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -21870,17 +22538,17 @@
             "when": "event",
             "equals": [116, 117, 118, 119, 120, 121]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -22212,7 +22880,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "stage",
@@ -22220,7 +22888,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -22571,17 +23240,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -22624,17 +23293,17 @@
             "when": "event",
             "equals": [116, 117, 118, 119, 120, 121]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -22967,12 +23636,12 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 4
@@ -23331,17 +24000,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -23384,17 +24053,17 @@
             "when": "event",
             "equals": [116, 117, 118, 119, 120, 121]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -23726,7 +24395,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "stage",
@@ -23734,7 +24403,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -24086,17 +24756,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -24139,17 +24809,17 @@
             "when": "event",
             "equals": [116, 117, 118, 119, 120, 121]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -24481,7 +25151,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "stage",
@@ -24489,7 +25159,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -24841,17 +25512,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -24894,17 +25565,17 @@
             "when": "event",
             "equals": [116, 117, 118, 119, 120, 121]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -25206,7 +25877,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -25223,7 +25894,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -25575,17 +26247,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -25628,17 +26300,17 @@
             "when": "event",
             "equals": [116, 117, 118, 119, 120, 121]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -25882,7 +26554,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -25899,7 +26571,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -26251,17 +26924,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -26304,17 +26977,17 @@
             "when": "event",
             "equals": [125, 126, 127, 128, 129, 130]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -26559,7 +27232,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -26573,7 +27246,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 4
@@ -26932,17 +27605,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -26985,17 +27658,17 @@
             "when": "event",
             "equals": [125, 126, 127, 128, 129, 130]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -27248,7 +27921,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -27265,7 +27938,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -27617,17 +28291,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -27670,17 +28344,17 @@
             "when": "event",
             "equals": [126, 127, 128, 129, 130, 131]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             }
           ]
         },
@@ -27943,7 +28617,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -27957,7 +28631,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
@@ -28331,17 +29005,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -28384,17 +29058,17 @@
             "when": "event",
             "equals": [37, 129, 130, 131, 132, 133, 134]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -28661,7 +29335,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -28678,7 +29352,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -29045,17 +29720,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -29098,17 +29773,17 @@
             "when": "event",
             "equals": [37, 129, 130, 131, 132, 133, 134]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -29375,7 +30050,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -29392,7 +30067,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -29759,17 +30435,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -29812,17 +30488,17 @@
             "when": "event",
             "equals": [37, 131, 132, 133, 134, 135, 136]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -30092,7 +30768,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -30109,7 +30785,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -30485,17 +31162,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -30538,17 +31215,17 @@
             "when": "event",
             "equals": [37, 132, 133, 134, 135, 136, 137]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -30819,7 +31496,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -30833,7 +31510,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
@@ -31210,17 +31887,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -31263,17 +31940,17 @@
             "when": "event",
             "equals": [37, 132, 133, 134, 135, 136, 137]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -31549,7 +32226,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -31566,7 +32243,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -31936,17 +32614,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -31989,17 +32667,17 @@
             "when": "event",
             "equals": [40, 135, 136, 137, 138, 139, 140]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -32275,7 +32953,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -32292,7 +32970,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -32662,17 +33341,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -32715,17 +33394,17 @@
             "when": "event",
             "equals": [40, 139, 140, 141, 142, 143, 144]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -33011,7 +33690,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -33025,7 +33704,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
@@ -33402,17 +34081,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -33457,17 +34136,17 @@
             "when": "event",
             "equals": [39, 140, 141, 142, 143, 144, 145, 146, 147]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -33755,7 +34434,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -33772,7 +34451,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -34147,17 +34827,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -34202,17 +34882,17 @@
             "when": "event",
             "equals": [39, 141, 142, 143, 144, 145, 146, 147, 148]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -34526,7 +35206,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -34543,7 +35223,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -34918,17 +35599,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -34973,17 +35654,17 @@
             "when": "event",
             "equals": [39, 143, 144, 145, 146, 147, 148, 149, 150]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -35300,7 +35981,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -35317,7 +35998,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -35703,17 +36385,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -35758,17 +36440,17 @@
             "when": "event",
             "equals": [39, 143, 144, 145, 146, 147, 148, 149, 150]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -36086,7 +36768,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -36100,7 +36782,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
@@ -36493,17 +37175,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -36548,17 +37230,17 @@
             "when": "event",
             "equals": [39, 143, 144, 145, 146, 147, 148, 149, 150]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -36876,7 +37558,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -36950,8 +37632,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -36977,8 +37658,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -36992,7 +37672,6 @@
         {
           "name": "spent",
           "type": "u32",
-          "note": "How much gold, as shown.",
           "present": {
             "when": "event",
             "equals": 23
@@ -37004,13 +37683,11 @@
           "present": {
             "when": "event",
             "equals": [25, 86, 87, 88, 90, 91, 151, 152]
-          },
-          "note": "What it carries is not recorded for this range."
+          }
         },
         {
           "name": "critical",
           "type": "f32",
-          "note": "The critical strike's damage, as shown.",
           "present": {
             "when": "event",
             "equals": 26
@@ -37019,7 +37696,6 @@
         {
           "name": "spree",
           "type": "u32",
-          "note": "How many kills in a row, as shown.",
           "present": {
             "when": "event",
             "equals": 49
@@ -37036,8 +37712,7 @@
           "fields": [
             {
               "name": "gold",
-              "type": "f32",
-              "note": "How much gold, as shown."
+              "type": "f32"
             },
             {
               "name": "detail",
@@ -37062,8 +37737,7 @@
           "fields": [
             {
               "name": "amount",
-              "type": "f32",
-              "note": "How much health, as shown."
+              "type": "f32"
             },
             {
               "name": "sourceKind",
@@ -37096,8 +37770,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -37123,8 +37796,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -37175,8 +37847,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -37202,8 +37873,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -37266,18 +37936,15 @@
             },
             {
               "name": "share",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "gold",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "credited",
-              "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "u32"
             }
           ]
         },
@@ -37322,17 +37989,17 @@
             "when": "event",
             "equals": [39, 143, 144, 145, 146, 147, 148, 149, 150]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -37650,7 +38317,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -37724,8 +38391,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -37751,8 +38417,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -37766,7 +38431,6 @@
         {
           "name": "spent",
           "type": "u32",
-          "note": "How much gold, as shown.",
           "present": {
             "when": "event",
             "equals": 23
@@ -37778,13 +38442,11 @@
           "present": {
             "when": "event",
             "equals": [25, 87, 88, 89, 91, 92, 152, 153]
-          },
-          "note": "What it carries is not recorded for this range."
+          }
         },
         {
           "name": "critical",
           "type": "f32",
-          "note": "The critical strike's damage, as shown.",
           "present": {
             "when": "event",
             "equals": 26
@@ -37793,7 +38455,6 @@
         {
           "name": "spree",
           "type": "u32",
-          "note": "How many kills in a row, as shown.",
           "present": {
             "when": "event",
             "equals": 50
@@ -37810,8 +38471,7 @@
           "fields": [
             {
               "name": "gold",
-              "type": "f32",
-              "note": "How much gold, as shown."
+              "type": "f32"
             },
             {
               "name": "detail",
@@ -37836,8 +38496,7 @@
           "fields": [
             {
               "name": "amount",
-              "type": "f32",
-              "note": "How much health, as shown."
+              "type": "f32"
             },
             {
               "name": "sourceKind",
@@ -37870,8 +38529,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -37897,8 +38555,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -37949,8 +38606,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -37976,8 +38632,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -38040,18 +38695,15 @@
             },
             {
               "name": "share",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "gold",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "credited",
-              "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "u32"
             }
           ]
         },
@@ -38096,17 +38748,17 @@
             "when": "event",
             "equals": [40, 144, 145, 146, 147, 148, 149, 150, 151]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -38424,7 +39076,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -38498,8 +39150,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -38525,8 +39176,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -38540,7 +39190,6 @@
         {
           "name": "spent",
           "type": "u32",
-          "note": "How much gold, as shown.",
           "present": {
             "when": "event",
             "equals": 23
@@ -38552,13 +39201,11 @@
           "present": {
             "when": "event",
             "equals": [25, 87, 88, 89, 91, 92, 152, 153]
-          },
-          "note": "What it carries is not recorded for this range."
+          }
         },
         {
           "name": "critical",
           "type": "f32",
-          "note": "The critical strike's damage, as shown.",
           "present": {
             "when": "event",
             "equals": 26
@@ -38567,7 +39214,6 @@
         {
           "name": "spree",
           "type": "u32",
-          "note": "How many kills in a row, as shown.",
           "present": {
             "when": "event",
             "equals": 50
@@ -38584,8 +39230,7 @@
           "fields": [
             {
               "name": "gold",
-              "type": "f32",
-              "note": "How much gold, as shown."
+              "type": "f32"
             },
             {
               "name": "detail",
@@ -38610,8 +39255,7 @@
           "fields": [
             {
               "name": "amount",
-              "type": "f32",
-              "note": "How much health, as shown."
+              "type": "f32"
             },
             {
               "name": "sourceKind",
@@ -38644,8 +39288,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -38671,8 +39314,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -38723,8 +39365,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -38750,8 +39391,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -38814,18 +39454,15 @@
             },
             {
               "name": "share",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "gold",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "credited",
-              "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "u32"
             }
           ]
         },
@@ -38870,17 +39507,17 @@
             "when": "event",
             "equals": [40, 144, 145, 146, 147, 148, 149, 150, 151]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -39198,7 +39835,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -39272,8 +39909,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -39299,8 +39935,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -39314,7 +39949,6 @@
         {
           "name": "spent",
           "type": "u32",
-          "note": "How much gold, as shown.",
           "present": {
             "when": "event",
             "equals": 23
@@ -39326,13 +39960,11 @@
           "present": {
             "when": "event",
             "equals": [25, 87, 88, 89, 91, 92, 153, 154]
-          },
-          "note": "What it carries is not recorded for this range."
+          }
         },
         {
           "name": "critical",
           "type": "f32",
-          "note": "The critical strike's damage, as shown.",
           "present": {
             "when": "event",
             "equals": 26
@@ -39341,7 +39973,6 @@
         {
           "name": "spree",
           "type": "u32",
-          "note": "How many kills in a row, as shown.",
           "present": {
             "when": "event",
             "equals": 50
@@ -39358,8 +39989,7 @@
           "fields": [
             {
               "name": "gold",
-              "type": "f32",
-              "note": "How much gold, as shown."
+              "type": "f32"
             },
             {
               "name": "detail",
@@ -39384,8 +40014,7 @@
           "fields": [
             {
               "name": "amount",
-              "type": "f32",
-              "note": "How much health, as shown."
+              "type": "f32"
             },
             {
               "name": "sourceKind",
@@ -39418,8 +40047,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -39445,8 +40073,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -39497,8 +40124,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -39524,8 +40150,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -39588,18 +40213,15 @@
             },
             {
               "name": "share",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "gold",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "credited",
-              "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "u32"
             }
           ]
         },
@@ -39644,17 +40266,17 @@
             "when": "event",
             "equals": [40, 145, 146, 147, 148, 149, 150, 151, 152]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -39975,7 +40597,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -40049,8 +40671,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -40076,8 +40697,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -40091,7 +40711,6 @@
         {
           "name": "spent",
           "type": "u32",
-          "note": "How much gold, as shown.",
           "present": {
             "when": "event",
             "equals": 23
@@ -40103,13 +40722,11 @@
           "present": {
             "when": "event",
             "equals": [25, 87, 88, 89, 92, 93, 154, 155]
-          },
-          "note": "What it carries is not recorded for this range."
+          }
         },
         {
           "name": "critical",
           "type": "f32",
-          "note": "The critical strike's damage, as shown.",
           "present": {
             "when": "event",
             "equals": 26
@@ -40118,7 +40735,6 @@
         {
           "name": "spree",
           "type": "u32",
-          "note": "How many kills in a row, as shown.",
           "present": {
             "when": "event",
             "equals": 50
@@ -40135,8 +40751,7 @@
           "fields": [
             {
               "name": "gold",
-              "type": "f32",
-              "note": "How much gold, as shown."
+              "type": "f32"
             },
             {
               "name": "detail",
@@ -40161,8 +40776,7 @@
           "fields": [
             {
               "name": "amount",
-              "type": "f32",
-              "note": "How much health, as shown."
+              "type": "f32"
             },
             {
               "name": "sourceKind",
@@ -40195,8 +40809,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -40222,8 +40835,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -40274,8 +40886,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -40301,8 +40912,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -40365,18 +40975,15 @@
             },
             {
               "name": "share",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "gold",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "credited",
-              "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "u32"
             }
           ]
         },
@@ -40421,17 +41028,17 @@
             "when": "event",
             "equals": [40, 146, 147, 148, 149, 150, 151, 152, 153]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -40777,7 +41384,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -40851,8 +41458,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -40878,8 +41484,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -40893,7 +41498,6 @@
         {
           "name": "spent",
           "type": "u32",
-          "note": "How much gold, as shown.",
           "present": {
             "when": "event",
             "equals": 23
@@ -40905,13 +41509,11 @@
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 158, 159]
-          },
-          "note": "What it carries is not recorded for this range."
+          }
         },
         {
           "name": "critical",
           "type": "f32",
-          "note": "The critical strike's damage, as shown.",
           "present": {
             "when": "event",
             "equals": 26
@@ -40920,7 +41522,6 @@
         {
           "name": "spree",
           "type": "u32",
-          "note": "How many kills in a row, as shown.",
           "present": {
             "when": "event",
             "equals": 50
@@ -40937,8 +41538,7 @@
           "fields": [
             {
               "name": "gold",
-              "type": "f32",
-              "note": "How much gold, as shown."
+              "type": "f32"
             },
             {
               "name": "detail",
@@ -40963,8 +41563,7 @@
           "fields": [
             {
               "name": "amount",
-              "type": "f32",
-              "note": "How much health, as shown."
+              "type": "f32"
             },
             {
               "name": "sourceKind",
@@ -40997,8 +41596,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -41024,8 +41622,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -41076,8 +41673,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -41103,8 +41699,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -41167,18 +41762,15 @@
             },
             {
               "name": "share",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "gold",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "credited",
-              "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "u32"
             }
           ]
         },
@@ -41223,17 +41815,17 @@
             "when": "event",
             "equals": [40, 150, 151, 152, 153, 154, 155, 156, 157]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -41579,7 +42171,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -41653,8 +42245,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -41680,8 +42271,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -41695,7 +42285,6 @@
         {
           "name": "spent",
           "type": "u32",
-          "note": "How much gold, as shown.",
           "present": {
             "when": "event",
             "equals": 23
@@ -41707,13 +42296,11 @@
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 159, 160]
-          },
-          "note": "What it carries is not recorded for this range."
+          }
         },
         {
           "name": "critical",
           "type": "f32",
-          "note": "The critical strike's damage, as shown.",
           "present": {
             "when": "event",
             "equals": 26
@@ -41722,7 +42309,6 @@
         {
           "name": "spree",
           "type": "u32",
-          "note": "How many kills in a row, as shown.",
           "present": {
             "when": "event",
             "equals": 50
@@ -41739,8 +42325,7 @@
           "fields": [
             {
               "name": "gold",
-              "type": "f32",
-              "note": "How much gold, as shown."
+              "type": "f32"
             },
             {
               "name": "detail",
@@ -41765,8 +42350,7 @@
           "fields": [
             {
               "name": "amount",
-              "type": "f32",
-              "note": "How much health, as shown."
+              "type": "f32"
             },
             {
               "name": "sourceKind",
@@ -41799,8 +42383,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -41826,8 +42409,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -41878,8 +42460,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -41905,8 +42486,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -41969,18 +42549,15 @@
             },
             {
               "name": "share",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "gold",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "credited",
-              "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "u32"
             }
           ]
         },
@@ -42025,17 +42602,17 @@
             "when": "event",
             "equals": [40, 151, 152, 153, 154, 155, 156, 157, 158]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -42167,8 +42744,13 @@
             "4": {
               "name": "championDied"
             },
+            "5": {
+              "name": "championKillCounted",
+              "note": "A champion killed a champion. Where the two are on different sides, it adds one to the killer's kills and to its kills in a row."
+            },
             "6": {
-              "name": "championKill"
+              "name": "championKill",
+              "note": "It announces a kill and changes no count."
             },
             "8": {
               "name": "singleKill"
@@ -42317,6 +42899,36 @@
             "125": {
               "name": "scoreboardOpened"
             },
+            "128": {
+              "name": "pointANeutralized"
+            },
+            "129": {
+              "name": "pointBNeutralized"
+            },
+            "130": {
+              "name": "pointCNeutralized"
+            },
+            "131": {
+              "name": "pointDNeutralized"
+            },
+            "132": {
+              "name": "pointENeutralized"
+            },
+            "133": {
+              "name": "pointACaptured"
+            },
+            "134": {
+              "name": "pointBCaptured"
+            },
+            "135": {
+              "name": "pointCCaptured"
+            },
+            "136": {
+              "name": "pointDCaptured"
+            },
+            "137": {
+              "name": "pointECaptured"
+            },
             "151": {
               "name": "dragonKilled"
             },
@@ -42352,43 +42964,13 @@
             },
             "162": {
               "name": "wardKilled"
-            },
-            "128": {
-              "name": "pointANeutralized"
-            },
-            "129": {
-              "name": "pointBNeutralized"
-            },
-            "130": {
-              "name": "pointCNeutralized"
-            },
-            "131": {
-              "name": "pointDNeutralized"
-            },
-            "132": {
-              "name": "pointENeutralized"
-            },
-            "133": {
-              "name": "pointACaptured"
-            },
-            "134": {
-              "name": "pointBCaptured"
-            },
-            "135": {
-              "name": "pointCCaptured"
-            },
-            "136": {
-              "name": "pointDCaptured"
-            },
-            "137": {
-              "name": "pointECaptured"
             }
           }
         },
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed. For championKillCounted, championKill and 151 to 158, the header names the killer. For spawned, this is the unit that spawned."
         },
         {
           "name": "point",
@@ -42402,7 +42984,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "Bit 0 marks that the champion killed was on a run of kills, which this ends. A client ignores it.",
           "present": {
             "when": "event",
             "equals": 5
@@ -42420,7 +43002,7 @@
             {
               "name": "script",
               "type": "u32",
-              "note": "The spell, item or effect, by the number its name gives, shown by name."
+              "note": "The spell, item or effect, by the number its name gives."
             },
             {
               "name": "sourceKind",
@@ -42458,12 +43040,12 @@
             {
               "name": "physical",
               "type": "f32",
-              "note": "Physical damage."
+              "note": "Physical damage. It adds to a total the scoreboard shows."
             },
             {
               "name": "magical",
               "type": "f32",
-              "note": "Magical damage."
+              "note": "Magical damage. It adds to a total the scoreboard shows."
             },
             {
               "name": "true",
@@ -42473,7 +43055,7 @@
             {
               "name": "parentScript",
               "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "note": "The spell or effect it came from, by the number its name gives."
             },
             {
               "name": "parentCaster",
@@ -42499,12 +43081,12 @@
                 {
                   "name": "category",
                   "width": 4,
-                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown. A client sums two entries where this, the source kind and the spell match."
+                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown."
                 },
                 {
                   "name": "spellLevel",
                   "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "note": "The rank of the spell."
                 },
                 {
                   "name": "unused",
@@ -42517,8 +43099,8 @@
         },
         {
           "name": "spent",
-          "type": "u32",
-          "note": "How much gold, as shown.",
+          "type": "i32",
+          "note": "How much gold. It shows nothing.",
           "present": {
             "when": "event",
             "equals": 23
@@ -42527,16 +43109,25 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For itemBought, the item bought; for altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. What it carries for any other event is not recorded.",
           "present": {
             "when": "event",
-            "equals": [25, 91, 92, 93, 96, 97, 159, 160]
+            "equals": [25, 91, 92, 93, 96, 159, 160]
+          }
+        },
+        {
+          "name": "undoDepth",
+          "type": "i32",
+          "note": "The undo depth.",
+          "present": {
+            "when": "event",
+            "equals": 97
           }
         },
         {
           "name": "critical",
           "type": "f32",
-          "note": "The critical strike's damage, as shown.",
+          "note": "The critical strike's damage. It shows nothing.",
           "present": {
             "when": "event",
             "equals": 26
@@ -42544,8 +43135,8 @@
         },
         {
           "name": "spree",
-          "type": "u32",
-          "note": "How many kills in a row, as shown.",
+          "type": "i32",
+          "note": "How many kills in a row.",
           "present": {
             "when": "event",
             "equals": 50
@@ -42563,7 +43154,7 @@
             {
               "name": "gold",
               "type": "f32",
-              "note": "How much gold, as shown."
+              "note": "How much gold. It adds to a total the scoreboard shows."
             },
             {
               "name": "detail",
@@ -42589,7 +43180,7 @@
             {
               "name": "script",
               "type": "u32",
-              "note": "The spell, item or effect, by the number its name gives, shown by name."
+              "note": "The spell, item or effect, by the number its name gives."
             },
             {
               "name": "sourceKind",
@@ -42627,12 +43218,12 @@
             {
               "name": "amount",
               "type": "f32",
-              "note": "How much health, as shown."
+              "note": "How much health. For healCast it adds to a total the scoreboard shows."
             },
             {
               "name": "parentScript",
               "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "note": "The spell or effect it came from, by the number its name gives."
             },
             {
               "name": "parentCaster",
@@ -42658,12 +43249,12 @@
                 {
                   "name": "category",
                   "width": 4,
-                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown. A client sums two entries where this, the source kind and the spell match."
+                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown."
                 },
                 {
                   "name": "spellLevel",
                   "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "note": "The rank of the spell."
                 },
                 {
                   "name": "unused",
@@ -42686,7 +43277,7 @@
             {
               "name": "script",
               "type": "u32",
-              "note": "The spell, item or effect, by the number its name gives, shown by name."
+              "note": "The spell, item or effect, by the number its name gives."
             },
             {
               "name": "sourceKind",
@@ -42724,7 +43315,7 @@
             {
               "name": "parentScript",
               "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "note": "The spell or effect it came from, by the number its name gives."
             },
             {
               "name": "parentCaster",
@@ -42750,12 +43341,12 @@
                 {
                   "name": "category",
                   "width": 4,
-                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown. A client sums two entries where this, the source kind and the spell match."
+                  "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone, 5 unknown."
                 },
                 {
                   "name": "spellLevel",
                   "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "note": "The rank of the spell."
                 },
                 {
                   "name": "unused",
@@ -42819,17 +43410,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The share of the assist. It has no effect."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The original gold reward. It has no effect."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that made the kill. It picks the line the assisting champion speaks."
             }
           ]
         },
@@ -42874,17 +43465,17 @@
             "when": "event",
             "equals": [40, 151, 152, 153, 154, 155, 156, 157, 158]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives. It is used where a client does not hold the monster."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears. It is used where a client does not hold the monster."
             },
             {
               "name": "side",
@@ -43237,7 +43828,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -43267,8 +43858,7 @@
           "fields": [
             {
               "name": "script",
-              "type": "u32",
-              "note": "The spell, item or effect, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "sourceKind",
@@ -43320,8 +43910,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -43351,8 +43940,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -43366,7 +43954,6 @@
         {
           "name": "spent",
           "type": "u32",
-          "note": "How much gold, as shown.",
           "present": {
             "when": "event",
             "equals": 23
@@ -43378,13 +43965,11 @@
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 159, 160]
-          },
-          "note": "What it carries is not recorded for this range."
+          }
         },
         {
           "name": "critical",
           "type": "f32",
-          "note": "The critical strike's damage, as shown.",
           "present": {
             "when": "event",
             "equals": 26
@@ -43393,7 +43978,6 @@
         {
           "name": "spree",
           "type": "u32",
-          "note": "How many kills in a row, as shown.",
           "present": {
             "when": "event",
             "equals": 50
@@ -43410,8 +43994,7 @@
           "fields": [
             {
               "name": "gold",
-              "type": "f32",
-              "note": "How much gold, as shown."
+              "type": "f32"
             },
             {
               "name": "detail",
@@ -43436,8 +44019,7 @@
           "fields": [
             {
               "name": "script",
-              "type": "u32",
-              "note": "The spell, item or effect, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "sourceKind",
@@ -43474,13 +44056,11 @@
             },
             {
               "name": "amount",
-              "type": "f32",
-              "note": "How much health, as shown."
+              "type": "f32"
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -43510,8 +44090,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -43533,8 +44112,7 @@
           "fields": [
             {
               "name": "script",
-              "type": "u32",
-              "note": "The spell, item or effect, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "sourceKind",
@@ -43571,8 +44149,7 @@
             },
             {
               "name": "parentScript",
-              "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives, shown by name."
+              "type": "u32"
             },
             {
               "name": "parentCaster",
@@ -43602,8 +44179,7 @@
                 },
                 {
                   "name": "spellLevel",
-                  "width": 3,
-                  "note": "The rank of the spell, as shown."
+                  "width": 3
                 },
                 {
                   "name": "unused",
@@ -43666,18 +44242,15 @@
             },
             {
               "name": "share",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "gold",
-              "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "f32"
             },
             {
               "name": "credited",
-              "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "type": "u32"
             }
           ]
         },
@@ -43722,17 +44295,17 @@
             "when": "event",
             "equals": [40, 151, 152, 153, 154, 155, 156, 157, 158]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",
@@ -44085,7 +44658,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about."
+          "note": "The other unit in the event. Where the header names the unit that died, this is the unit that made the kill; where it names the killer, this is the unit killed."
         },
         {
           "name": "point",
@@ -44099,7 +44672,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
@@ -44531,17 +45104,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -44586,17 +45159,17 @@
             "when": "event",
             "equals": [40, 151, 152, 153, 154, 155, 156, 157, 158]
           },
-          "note": "Who took the monster.",
+          "note": "The monster, and the side that took it.",
           "fields": [
             {
               "name": "skinHash",
               "type": "u32",
-              "note": "The number the name of the killer's look gives."
+              "note": "The monster, by the number its name gives."
             },
             {
               "name": "skin",
               "type": "i32",
-              "note": "Which look the killer wears."
+              "note": "Which look the monster wears."
             },
             {
               "name": "side",

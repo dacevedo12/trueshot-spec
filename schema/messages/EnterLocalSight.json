@@ -77,17 +77,15 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads nothing here.",
+          "note": "The unit's health.",
           "fields": [
             {
               "name": "maxHealth",
-              "type": "f32",
-              "note": "A client reads nothing here."
+              "type": "f32"
             },
             {
               "name": "health",
-              "type": "f32",
-              "note": "A client reads nothing here."
+              "type": "f32"
             }
           ]
         }
@@ -1970,7 +1968,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it, whatever the message's length, for every unit it holds but an inhibitor or a nexus; for those, and for a unit it does not hold, it reads nothing after the carried messages.",
+          "note": "The unit's health. A client reads it for a champion, a minion, a turret, a map prop or another unit with a mind: for those, a message without it has no defined effect. For a building, a missile or a camp marker, or a unit it does not hold, it reads nothing here.",
           "fields": [
             {
               "name": "maxHealth",
@@ -2061,7 +2059,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. For a unit it holds, a client reads it after the carried messages; a message that ends before it has no defined effect. It skips it for a unit it does not hold.",
+          "note": "The unit's health. A client reads it for a champion, a minion, a turret, a map prop or another unit with a mind: for those, a message without it has no defined effect. For a building or a missile, or a unit it does not hold, it reads nothing here.",
           "fields": [
             {
               "name": "maxHealth",

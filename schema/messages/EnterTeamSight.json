@@ -319,7 +319,7 @@
         {
           "name": "side",
           "type": "u8",
-          "note": "The bit for the side the unit came into the view of, as an index below 4, not a side number; which index names which side is undetermined."
+          "note": "The bit for the side the unit came into the view of, as an index below 4, not a side number; which index names which side is not recorded."
         }
       ]
     },
@@ -362,7 +362,7 @@
         {
           "name": "side",
           "type": "u8",
-          "note": "Which side the unit came into or out of the view of, as an index below 4 rather than a side number; which index names which side is undetermined. A client ignores 4 and above."
+          "note": "Which side the unit came into or out of the view of, as an index below 4 rather than a side number; which index names which side is not recorded. A client ignores 4 and above."
         }
       ],
       "note": "A client playing a match shows nothing different for it: only a client playing back a match, watching from a side, uses it."
@@ -392,7 +392,7 @@
         {
           "name": "side",
           "type": "u8",
-          "note": "Which side the unit came into the view of, as an index below 4 rather than a side number; which index names which side is undetermined. The message only adds sight; it takes none away."
+          "note": "Which side the unit came into the view of: 0 for side 100, 1 for side 200; what 2 and 3 name is not recorded. It shows only in a replay or for a spectator. The message only adds sight; it takes none away."
         }
       ]
     }

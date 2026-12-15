@@ -11855,7 +11855,7 @@
         {
           "name": "stageExtra",
           "type": "u8",
-          "note": "Read with the stage and shown nowhere; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 3
@@ -12401,7 +12401,7 @@
         {
           "name": "stageExtra",
           "type": "u8",
-          "note": "Read with the stage and shown nowhere; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 3
@@ -12809,9 +12809,6 @@
             "2": {
               "name": "championDied"
             },
-            "4": {
-              "name": "championKillHandler"
-            },
             "5": {
               "name": "championKill"
             },
@@ -12953,12 +12950,13 @@
           "present": {
             "when": "event",
             "equals": [3, 4]
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "stageExtra",
           "type": "u8",
-          "note": "Read with the stage and shown nowhere; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": [3, 4]
@@ -13506,7 +13504,8 @@
           "present": {
             "when": "event",
             "equals": 3
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -14043,7 +14042,8 @@
           "present": {
             "when": "event",
             "equals": 3
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -14619,7 +14619,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -15197,7 +15198,7 @@
         {
           "name": "stage",
           "type": "u32",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 4
@@ -15783,7 +15784,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -16375,7 +16377,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -16985,7 +16988,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -17595,7 +17599,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -18245,7 +18250,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -18901,7 +18907,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -19555,7 +19562,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 4
@@ -20219,7 +20226,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -20876,7 +20884,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -21514,6 +21523,36 @@
             },
             "93": {
               "name": "startNoticeFive"
+            },
+            "98": {
+              "name": "pointANeutralized"
+            },
+            "99": {
+              "name": "pointBNeutralized"
+            },
+            "100": {
+              "name": "pointCNeutralized"
+            },
+            "101": {
+              "name": "pointDNeutralized"
+            },
+            "102": {
+              "name": "pointENeutralized"
+            },
+            "103": {
+              "name": "pointACaptured"
+            },
+            "104": {
+              "name": "pointBCaptured"
+            },
+            "105": {
+              "name": "pointCCaptured"
+            },
+            "106": {
+              "name": "pointDCaptured"
+            },
+            "107": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -21528,12 +21567,21 @@
           "note": "The unit the thing happened to, or zero where none is named."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "present": {
+            "when": "event",
+            "equals": [98, 99, 100, 101, 102, 103, 104, 105, 106, 107]
+          }
+        },
+        {
           "name": "stage",
           "type": "u8",
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -22190,7 +22238,8 @@
           "present": {
             "when": "event",
             "equals": 4
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -22845,7 +22894,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 4
@@ -23518,7 +23567,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -24175,6 +24225,36 @@
             },
             "106": {
               "name": "startNoticeFive"
+            },
+            "111": {
+              "name": "pointANeutralized"
+            },
+            "112": {
+              "name": "pointBNeutralized"
+            },
+            "113": {
+              "name": "pointCNeutralized"
+            },
+            "114": {
+              "name": "pointDNeutralized"
+            },
+            "115": {
+              "name": "pointENeutralized"
+            },
+            "116": {
+              "name": "pointACaptured"
+            },
+            "117": {
+              "name": "pointBCaptured"
+            },
+            "118": {
+              "name": "pointCCaptured"
+            },
+            "119": {
+              "name": "pointDCaptured"
+            },
+            "120": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -24189,9 +24269,18 @@
           "note": "The unit the thing happened to, or zero where none is named."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+          }
+        },
+        {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
@@ -24874,6 +24963,36 @@
             },
             "106": {
               "name": "startNoticeFive"
+            },
+            "111": {
+              "name": "pointANeutralized"
+            },
+            "112": {
+              "name": "pointBNeutralized"
+            },
+            "113": {
+              "name": "pointCNeutralized"
+            },
+            "114": {
+              "name": "pointDNeutralized"
+            },
+            "115": {
+              "name": "pointENeutralized"
+            },
+            "116": {
+              "name": "pointACaptured"
+            },
+            "117": {
+              "name": "pointBCaptured"
+            },
+            "118": {
+              "name": "pointCCaptured"
+            },
+            "119": {
+              "name": "pointDCaptured"
+            },
+            "120": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -24888,12 +25007,22 @@
           "note": "The unit the thing happened to, or zero where none is named."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+          }
+        },
+        {
           "name": "stage",
           "type": "u8",
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -25569,6 +25698,36 @@
             },
             "106": {
               "name": "startNoticeFive"
+            },
+            "111": {
+              "name": "pointANeutralized"
+            },
+            "112": {
+              "name": "pointBNeutralized"
+            },
+            "113": {
+              "name": "pointCNeutralized"
+            },
+            "114": {
+              "name": "pointDNeutralized"
+            },
+            "115": {
+              "name": "pointENeutralized"
+            },
+            "116": {
+              "name": "pointACaptured"
+            },
+            "117": {
+              "name": "pointBCaptured"
+            },
+            "118": {
+              "name": "pointCCaptured"
+            },
+            "119": {
+              "name": "pointDCaptured"
+            },
+            "120": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -25583,12 +25742,22 @@
           "note": "The unit the thing happened to, or zero where none is named."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "note": "Which capture point: 0 for A to 4 for E.",
+          "present": {
+            "when": "event",
+            "equals": [111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+          }
+        },
+        {
           "name": "stage",
           "type": "u8",
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -26286,7 +26455,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -26991,7 +27161,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
@@ -27705,7 +27875,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -28412,7 +28583,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -29126,7 +29298,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
@@ -29852,7 +30024,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -30583,6 +30756,36 @@
             },
             "116": {
               "name": "startNoticeFive"
+            },
+            "121": {
+              "name": "pointANeutralized"
+            },
+            "122": {
+              "name": "pointBNeutralized"
+            },
+            "123": {
+              "name": "pointCNeutralized"
+            },
+            "124": {
+              "name": "pointDNeutralized"
+            },
+            "125": {
+              "name": "pointENeutralized"
+            },
+            "126": {
+              "name": "pointACaptured"
+            },
+            "127": {
+              "name": "pointBCaptured"
+            },
+            "128": {
+              "name": "pointCCaptured"
+            },
+            "129": {
+              "name": "pointDCaptured"
+            },
+            "130": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -30597,12 +30800,21 @@
           "note": "The unit the thing happened to, or zero where none is named."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "present": {
+            "when": "event",
+            "equals": [121, 122, 123, 124, 125, 126, 127, 128, 129, 130]
+          }
+        },
+        {
           "name": "stage",
           "type": "u8",
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -31355,7 +31567,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -32157,7 +32370,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
@@ -32938,7 +33151,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -33733,7 +33947,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -34509,6 +34724,36 @@
             },
             "117": {
               "name": "startNoticeFive"
+            },
+            "122": {
+              "name": "pointANeutralized"
+            },
+            "123": {
+              "name": "pointBNeutralized"
+            },
+            "124": {
+              "name": "pointCNeutralized"
+            },
+            "125": {
+              "name": "pointDNeutralized"
+            },
+            "126": {
+              "name": "pointENeutralized"
+            },
+            "127": {
+              "name": "pointACaptured"
+            },
+            "128": {
+              "name": "pointBCaptured"
+            },
+            "129": {
+              "name": "pointCCaptured"
+            },
+            "130": {
+              "name": "pointDCaptured"
+            },
+            "131": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -34523,12 +34768,21 @@
           "note": "The unit the thing happened to, or zero where none is named."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "present": {
+            "when": "event",
+            "equals": [122, 123, 124, 125, 126, 127, 128, 129, 130, 131]
+          }
+        },
+        {
           "name": "stage",
           "type": "u8",
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -35323,7 +35577,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -36121,7 +36376,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -36925,6 +37181,36 @@
             },
             "122": {
               "name": "startNoticeFive"
+            },
+            "127": {
+              "name": "pointANeutralized"
+            },
+            "128": {
+              "name": "pointBNeutralized"
+            },
+            "129": {
+              "name": "pointCNeutralized"
+            },
+            "130": {
+              "name": "pointDNeutralized"
+            },
+            "131": {
+              "name": "pointENeutralized"
+            },
+            "132": {
+              "name": "pointACaptured"
+            },
+            "133": {
+              "name": "pointBCaptured"
+            },
+            "134": {
+              "name": "pointCCaptured"
+            },
+            "135": {
+              "name": "pointDCaptured"
+            },
+            "136": {
+              "name": "pointECaptured"
             }
           }
         },
@@ -36939,12 +37225,21 @@
           "note": "The unit the thing happened to, or zero where none is named."
         },
         {
+          "name": "point",
+          "type": "i32",
+          "present": {
+            "when": "event",
+            "equals": [127, 128, 129, 130, 131, 132, 133, 134, 135, 136]
+          }
+        },
+        {
           "name": "stage",
           "type": "u8",
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -37767,7 +38062,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -38596,7 +38892,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
@@ -39467,7 +39763,8 @@
           "present": {
             "when": "event",
             "equals": 5
-          }
+          },
+          "note": "It has no effect; a server writes zero."
         },
         {
           "name": "damage",
@@ -40335,7 +40632,7 @@
         {
           "name": "stage",
           "type": "u8",
-          "note": "A client reads it and shows nothing for it; a server writes zero.",
+          "note": "It has no effect; a server writes zero.",
           "present": {
             "when": "event",
             "equals": 5
