@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "RecordValueChanged",
+  "version": "1.0.0.125",
+  "note": "Laid out as a 1.0.0.125 client takes it.",
+  "bytes": "2f000000000700000000002040",
+  "fields": {
+    "command": 47,
+    "netId": 0,
+    "record": 7,
+    "value": 2.5
+  }
+}

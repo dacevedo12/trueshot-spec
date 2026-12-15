@@ -1,0 +1,23 @@
+{
+  "$schema": "../meta/message.json",
+  "message": "RecordRemoved",
+  "system": "objectives",
+  "note": "What a server sends to take a record out of a client's list of records. A client keeps these records in a list that nothing else in the build uses, so nothing visible results.",
+  "revisions": [
+    {
+      "from": "1.0.0.125",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 91,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "record",
+          "type": "u32",
+          "note": "The record's id; a client erases the record where it holds one."
+        }
+      ]
+    }
+  ]
+}

@@ -277,10 +277,7 @@
         {
           "name": "entry",
           "type": "u32",
-          "note": "The look, by the name AppearancePushed gave it.",
-          "present": {
-            "when": "remaining"
-          }
+          "note": "The look, by the name AppearancePushed gave it."
         }
       ]
     },
@@ -295,10 +292,7 @@
         {
           "name": "entry",
           "type": "u32",
-          "note": "The look, by the name AppearancePushed gave it. Where the message ends before it, a client removes every pushed look.",
-          "present": {
-            "when": "remaining"
-          }
+          "note": "The look, by the name AppearancePushed gave it. Whatever it names, a client removes every pushed look."
         }
       ]
     },
@@ -313,10 +307,7 @@
         {
           "name": "entry",
           "type": "u32",
-          "note": "The look, by the name AppearancePushed gave it.",
-          "present": {
-            "when": "remaining"
-          }
+          "note": "The look, by the name AppearancePushed gave it."
         }
       ]
     },
@@ -331,10 +322,7 @@
         {
           "name": "entry",
           "type": "u32",
-          "note": "The look, by the name AppearancePushed gave it.",
-          "present": {
-            "when": "remaining"
-          }
+          "note": "The look, by the name AppearancePushed gave it."
         }
       ]
     },
@@ -349,10 +337,7 @@
         {
           "name": "entry",
           "type": "u32",
-          "note": "The look, by the name AppearancePushed gave it.",
-          "present": {
-            "when": "remaining"
-          }
+          "note": "The look, by the name AppearancePushed gave it."
         }
       ],
       "note": "A client also takes away every look laid over the unit on this command, and does so before it looks for the one entry names, so the unit is left with no look laid over it."
@@ -368,33 +353,12 @@
         {
           "name": "entry",
           "type": "u32",
-          "note": "The look, by the name AppearancePushed gave it.",
-          "present": {
-            "when": "remaining"
-          }
+          "note": "The look, by the name AppearancePushed gave it."
         }
       ]
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.135",
-      "channel": "events",
-      "command": 107,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "entry",
-          "type": "u32",
-          "note": "The look, by the name AppearancePushed gave it.",
-          "present": {
-            "when": "remaining"
-          }
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.135",
       "until": "1.0.0.138",
       "channel": "events",
       "command": 107,

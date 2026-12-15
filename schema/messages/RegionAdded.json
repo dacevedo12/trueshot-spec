@@ -1573,12 +1573,11 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows."
+          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
-          "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "type": "u32"
         }
       ],
       "note": "On this range a region stands where the message places it; RegionAttached places one that follows a unit."
@@ -1656,12 +1655,11 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows."
+          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
-          "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "type": "u32"
         }
       ],
       "note": "On this range a region stands where the message places it; RegionAttached places one that follows a unit."
@@ -1735,6 +1733,15 @@
               "note": "Its value has no effect; a server writes zero."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32",
+          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32"
         }
       ],
       "note": "On this range a region stands where the message places it; RegionAttached places one that follows a unit."
@@ -1808,6 +1815,15 @@
               "note": "Its value has no effect; a server writes zero."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32",
+          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32"
         }
       ],
       "note": "On this range a region stands where the message places it; RegionAttached places one that follows a unit."
@@ -1882,9 +1898,19 @@
               "note": "Its value has no effect; a server writes zero."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32",
+          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32",
+          "note": "A region sent again with the same value is taken as the one already shown; what else it names is not recorded. A server sends zero."
         }
       ],
-      "note": "On this range a region stands where the message places it; RegionAttached places one that follows a unit. A region matching one the client holds in kind, sightRadius, the first three bits of does and position only gives that one the new lifetime."
+      "note": "On this range a region stands where the message places it; RegionAttached places one that follows a unit. A region matching one the client holds in kind, sightRadius, the first three bits of does, extra, otherExtra and position only gives that one the new lifetime."
     },
     {
       "from": "1.0.0.127",
@@ -1950,6 +1976,14 @@
               "width": 30
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32"
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32"
         }
       ]
     },
@@ -2023,9 +2057,19 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32",
+          "note": "Kept with the region as it stands; what it does is not recorded. A server writes zero."
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32",
+          "note": "Kept the same way; a server writes zero."
         }
       ],
-      "note": "A region grants sight or grows cover. A region matching one the client holds in kind, sightRadius, the first three bits of does and position only gives that one the new lifetime; any other is a region of its own, even under an id in use."
+      "note": "A region grants sight or grows cover. A region matching one the client holds in kind, sightRadius, the first three bits of does, extra, otherExtra and position only gives that one the new lifetime; any other is a region of its own, even under an id in use."
     },
     {
       "from": "1.0.0.133",
@@ -2095,6 +2139,14 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32"
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32"
         }
       ],
       "note": "A region grants sight or grows cover."
@@ -2167,6 +2219,14 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32"
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32"
         }
       ],
       "note": "A region grants sight or grows cover."
@@ -2241,9 +2301,19 @@
               "note": "Unused; a server writes zero. A client reads none of it."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32",
+          "note": "Kept with the region as it stands, and compared in matching a region already held; what else it does is not recorded. A server writes zero."
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32",
+          "note": "Kept and compared the same way; a server writes zero."
         }
       ],
-      "note": "A region grants sight or grows cover. A region matching one the client holds in kind, sightRadius, the first three bits of does and position only resets that one's lifetime to the new one; its id is not compared, and nothing new is added."
+      "note": "A region grants sight or grows cover. A region matching one the client holds in kind, sightRadius, the first three bits of does, extra, otherExtra and position only resets that one's lifetime to the new one; its id is not compared, and nothing new is added."
     },
     {
       "from": "1.0.0.141",
@@ -2313,6 +2383,15 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32",
+          "note": "Kept with the region as it stands, and compared in matching a region already held; what else it does is not recorded."
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32"
         }
       ],
       "note": "A region grants sight or grows cover."
@@ -2385,6 +2464,15 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32",
+          "note": "Kept with the region as it stands, and compared in matching a region already held; what else it does is not recorded."
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32"
         }
       ],
       "note": "A region grants sight or grows cover."
@@ -2457,6 +2545,15 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32",
+          "note": "Kept with the region as it stands, and compared in matching a region already held; what else it does is not recorded."
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32"
         }
       ],
       "note": "A region grants sight or grows cover. A region matching one the client holds only gives that one the new lifetime."
@@ -2529,6 +2626,15 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        },
+        {
+          "name": "extra",
+          "type": "u32",
+          "note": "Kept with the region as it stands, and compared in matching a region already held; what else it does is not recorded."
+        },
+        {
+          "name": "otherExtra",
+          "type": "u32"
         }
       ],
       "note": "A region grants sight or grows cover."

@@ -1,0 +1,51 @@
+{
+  "$schema": "../meta/message.json",
+  "message": "RecordAdded",
+  "system": "objectives",
+  "note": "What a server sends to add a record, keyed by an id, to a client's list of records. A client keeps these records in a list that nothing else in the build uses, so nothing visible results.",
+  "revisions": [
+    {
+      "from": "1.0.0.125",
+      "until": "1.0.0.126",
+      "channel": "events",
+      "command": 194,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "record",
+          "type": "u32",
+          "note": "The record's id. Where the client already holds a record under it, the record stays as it is."
+        },
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit the record goes with. Where the client knows the unit, it reads none of x, y and z."
+        },
+        {
+          "name": "x",
+          "type": "f32",
+          "note": "Where the record is placed, read only where unit names no unit the client knows."
+        },
+        {
+          "name": "y",
+          "type": "f32"
+        },
+        {
+          "name": "z",
+          "type": "f32"
+        },
+        {
+          "name": "value",
+          "type": "f32",
+          "note": "The record's value."
+        },
+        {
+          "name": "stored",
+          "type": "u32",
+          "note": "Kept with the record; what it holds is not recorded."
+        }
+      ]
+    }
+  ]
+}

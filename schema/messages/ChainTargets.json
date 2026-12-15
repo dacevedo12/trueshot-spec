@@ -607,7 +607,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32"
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
         },
         {
           "name": "caster",
@@ -622,7 +623,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -636,7 +638,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "i32"
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
         },
         {
           "name": "caster",
@@ -651,7 +654,8 @@
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -665,7 +669,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
         },
         {
           "name": "caster",
@@ -675,12 +680,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -694,7 +700,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds."
         },
         {
           "name": "caster",
@@ -704,12 +711,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
-          }
+          },
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -723,8 +731,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32. Zero clears every target the client holds. A client given more than 32 fails."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32; 0 clears every target the client holds. A client given more than 32 fails."
         },
         {
           "name": "caster",
@@ -734,13 +742,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise, once StartGame has arrived, the list waits for the caster's next chain missile, and before then it is dropped."
@@ -755,7 +763,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -765,13 +773,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -785,8 +793,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number. Zero clears every target. A count above 32 has no defined effect."
+          "type": "i32",
+          "note": "How many of the slots this message fills; 0 clears every slot. A count above 32 has no defined effect."
         },
         {
           "name": "caster",
@@ -796,13 +804,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; where count is above zero, those past the count keep what they held. A target the client does not hold leaves its slot empty."
+          "note": "Always 32 slots. Where count is above zero, a slot past it keeps the target it held before. A target the client does not hold leaves its slot empty. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
       "note": "A chain missile a client holds under the header's net id takes the list itself. While the match is in play, a client that holds caster, where caster is casting, also keeps the list for the caster's next chain missile."
@@ -817,7 +825,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -827,13 +835,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -847,7 +855,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -857,13 +865,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -877,8 +885,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32."
         },
         {
           "name": "caster",
@@ -888,13 +896,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
       "note": "A client drops the message unless the match is running, it holds caster, and caster has a cast in progress. It keeps the list for the caster's next chain missile, even where it already holds the missile."
@@ -909,8 +917,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32."
         },
         {
           "name": "caster",
@@ -920,13 +928,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -940,8 +948,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32."
         },
         {
           "name": "caster",
@@ -951,13 +959,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -971,8 +979,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32."
         },
         {
           "name": "caster",
@@ -982,13 +990,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1003,7 +1011,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -1013,13 +1021,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -1033,7 +1041,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -1043,13 +1051,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -1063,8 +1071,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, at most 32. Zero clears all 32 targets, a negative count changes nothing, and a positive count sets only that many, from the first."
+          "type": "i32",
+          "note": "How many of the slots are used, at most 32. Zero clears all 32 slots, a negative count changes nothing, and a positive count sets only that many, from the first."
         },
         {
           "name": "caster",
@@ -1074,13 +1082,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count keep what they held."
+          "note": "Always 32 slots; those past count keep what they held. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1095,7 +1103,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -1105,13 +1113,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -1125,8 +1133,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32."
         },
         {
           "name": "caster",
@@ -1136,13 +1144,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
       "note": "A client drops it unless the match is in play and it holds caster. It hands the list to the cast caster is making, for the chain missile that cast makes; a missile the client already holds never takes it."
@@ -1157,8 +1165,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32."
         },
         {
           "name": "caster",
@@ -1168,13 +1176,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -1188,8 +1196,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32."
         },
         {
           "name": "caster",
@@ -1199,13 +1207,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1220,7 +1228,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -1230,13 +1238,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -1250,8 +1258,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, at most 32. Zero or a negative count clears all 32 targets; a positive count sets only that many, from the first."
+          "type": "i32",
+          "note": "How many of the slots are used, at most 32. Zero or less clears all 32 slots; a positive count sets only that many, from the first."
         },
         {
           "name": "caster",
@@ -1261,13 +1269,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count keep what they held. A target the client does not hold leaves its slot empty."
+          "note": "Always 32 slots; those past count keep what they held. A target the client does not hold leaves its slot empty. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
       "note": "A client drops it unless the match is in play. Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1282,7 +1290,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -1292,13 +1300,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots; those past count keep what they held. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -1312,8 +1320,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32. Zero clears all 32 targets and a negative count changes nothing; a client does not cap it."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32. Zero clears all 32 slots and a negative count changes nothing; a client does not cap it."
         },
         {
           "name": "caster",
@@ -1323,13 +1331,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count keep what they held."
+          "note": "Always 32 slots; those past count keep what they held. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1344,8 +1352,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32."
         },
         {
           "name": "caster",
@@ -1355,13 +1363,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -1375,8 +1383,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32."
         },
         {
           "name": "caster",
@@ -1386,13 +1394,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },
@@ -1406,8 +1414,8 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32",
-          "note": "How many targets follow, as a signed number, from 0 to 32. Zero empties the missile's list, and a negative count changes nothing. A client does not cap it."
+          "type": "i32",
+          "note": "How many of the slots are used, 0 to 32. 0 empties the missile's list, and a negative count leaves it as it was. A client does not cap it."
         },
         {
           "name": "caster",
@@ -1417,13 +1425,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to. A list that waits keeps 32 targets; those past the count have no effect."
+          "note": "Always 32 slots; those past count have no effect. A missile already in flight reads only the first count of them. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
       "note": "The list waits for the caster's next chain missile, while the match runs, whether or not the client already holds the missile; a missile it holds takes the list as well."
@@ -1438,7 +1446,7 @@
       "fields": [
         {
           "name": "count",
-          "type": "u32"
+          "type": "i32"
         },
         {
           "name": "caster",
@@ -1448,13 +1456,13 @@
         {
           "name": "targets",
           "type": "array",
-          "count": "count",
+          "count": 32,
           "items": {
             "name": "target",
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "The units the missile chains to."
+          "note": "Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ]
     },

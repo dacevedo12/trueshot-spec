@@ -9283,6 +9283,9 @@
             },
             "84": {
               "name": "pointCaptured"
+            },
+            "79": {
+              "name": "startNoticeThree"
             }
           }
         },
@@ -9652,7 +9655,7 @@
           "note": "Which map it happened on.",
           "present": {
             "when": "event",
-            "equals": [77, 78]
+            "equals": [77, 78, 79]
           }
         }
       ]
@@ -9776,6 +9779,9 @@
             },
             "80": {
               "name": "scoreboardOpened"
+            },
+            "79": {
+              "name": "startNoticeThree"
             }
           }
         },
@@ -10156,7 +10162,7 @@
           "note": "Which map it happened on.",
           "present": {
             "when": "event",
-            "equals": [77, 78]
+            "equals": [77, 78, 79]
           }
         }
       ]
@@ -10281,6 +10287,9 @@
             },
             "82": {
               "name": "scoreboardOpened"
+            },
+            "81": {
+              "name": "startNoticeThree"
             }
           }
         },
@@ -10663,7 +10672,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [79, 80]
+            "equals": [79, 80, 81]
           }
         }
       ]
@@ -10787,6 +10796,9 @@
             },
             "82": {
               "name": "scoreboardOpened"
+            },
+            "81": {
+              "name": "startNoticeThree"
             }
           }
         },
@@ -11168,7 +11180,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [79, 80]
+            "equals": [79, 80, 81]
           }
         }
       ]
@@ -11295,6 +11307,12 @@
             },
             "85": {
               "name": "scoreboardOpened"
+            },
+            "82": {
+              "name": "startNoticeFour"
+            },
+            "83": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -11676,7 +11694,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [79, 80]
+            "equals": [79, 80, 81, 82, 83]
           }
         }
       ]
@@ -11815,6 +11833,12 @@
             },
             "93": {
               "name": "scoreboardOpened"
+            },
+            "90": {
+              "name": "startNoticeFour"
+            },
+            "91": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -12215,7 +12239,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [87, 88]
+            "equals": [87, 88, 89, 90, 91]
           }
         }
       ]
@@ -12355,6 +12379,12 @@
             },
             "93": {
               "name": "scoreboardOpened"
+            },
+            "90": {
+              "name": "startNoticeFour"
+            },
+            "91": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -12756,7 +12786,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [87, 88]
+            "equals": [87, 88, 89, 90, 91]
           }
         }
       ]
@@ -12898,6 +12928,12 @@
             },
             "94": {
               "name": "scoreboardOpened"
+            },
+            "91": {
+              "name": "startNoticeFour"
+            },
+            "92": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -13306,7 +13342,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [88, 89]
+            "equals": [88, 89, 90, 91, 92]
           }
         }
       ]
@@ -13445,6 +13481,12 @@
             },
             "93": {
               "name": "scoreboardOpened"
+            },
+            "90": {
+              "name": "startNoticeFour"
+            },
+            "91": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -13834,7 +13876,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [87, 88]
+            "equals": [87, 88, 89, 90, 91]
           }
         }
       ]
@@ -13976,6 +14018,12 @@
             },
             "94": {
               "name": "scoreboardOpened"
+            },
+            "91": {
+              "name": "startNoticeFour"
+            },
+            "92": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -14398,7 +14446,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [88, 89]
+            "equals": [88, 89, 90, 91, 92]
           }
         }
       ]
@@ -14546,6 +14594,12 @@
             },
             "113": {
               "name": "particleLimit"
+            },
+            "92": {
+              "name": "startNoticeFour"
+            },
+            "93": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -14972,7 +15026,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [89, 90]
+            "equals": [89, 90, 91, 92, 93]
           }
         }
       ]
@@ -15121,6 +15175,12 @@
             },
             "116": {
               "name": "particleLimit"
+            },
+            "92": {
+              "name": "startNoticeFour"
+            },
+            "93": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -15550,7 +15610,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [89, 90]
+            "equals": [89, 90, 91, 92, 93]
           }
         }
       ]
@@ -15698,6 +15758,12 @@
             },
             "116": {
               "name": "particleLimit"
+            },
+            "92": {
+              "name": "startNoticeFour"
+            },
+            "93": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -16124,7 +16190,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [89, 90]
+            "equals": [89, 90, 91, 92, 93]
           }
         }
       ]
@@ -16284,6 +16350,12 @@
             },
             "120": {
               "name": "baronKilledWatched"
+            },
+            "92": {
+              "name": "startNoticeFour"
+            },
+            "93": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -16731,7 +16803,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [89, 90]
+            "equals": [89, 90, 91, 92, 93]
           }
         }
       ]
@@ -16888,6 +16960,12 @@
             },
             "119": {
               "name": "baronKilledWatched"
+            },
+            "91": {
+              "name": "startNoticeFour"
+            },
+            "92": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -17335,7 +17413,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [88, 89]
+            "equals": [88, 89, 90, 91, 92]
           }
         }
       ]
@@ -17492,6 +17570,12 @@
             },
             "119": {
               "name": "baronKilledWatched"
+            },
+            "91": {
+              "name": "startNoticeFour"
+            },
+            "92": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -17973,7 +18057,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [88, 89]
+            "equals": [88, 89, 90, 91, 92]
           }
         }
       ]
@@ -18136,6 +18220,12 @@
             },
             "121": {
               "name": "spiderKilledWatched"
+            },
+            "91": {
+              "name": "startNoticeFour"
+            },
+            "92": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -18617,7 +18707,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [88, 89]
+            "equals": [88, 89, 90, 91, 92]
           }
         }
       ]
@@ -18786,6 +18876,12 @@
             },
             "123": {
               "name": "altarCapturedWatched"
+            },
+            "91": {
+              "name": "startNoticeFour"
+            },
+            "92": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -19267,7 +19363,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [88, 89]
+            "equals": [88, 89, 90, 91, 92]
           }
         }
       ]
@@ -19437,6 +19533,12 @@
             },
             "123": {
               "name": "altarCapturedWatched"
+            },
+            "91": {
+              "name": "startNoticeFour"
+            },
+            "92": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -19923,7 +20025,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [88, 89]
+            "equals": [88, 89, 90, 91, 92]
           }
         }
       ]
@@ -20092,6 +20194,12 @@
             },
             "123": {
               "name": "altarCapturedWatched"
+            },
+            "91": {
+              "name": "startNoticeFour"
+            },
+            "92": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -20574,7 +20682,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [88, 89]
+            "equals": [88, 89, 90, 91, 92]
           }
         }
       ]
@@ -20743,6 +20851,12 @@
             },
             "123": {
               "name": "altarCapturedWatched"
+            },
+            "92": {
+              "name": "startNoticeFour"
+            },
+            "93": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -21225,7 +21339,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [89, 90]
+            "equals": [89, 90, 91, 92, 93]
           }
         }
       ]
@@ -21394,6 +21508,12 @@
             },
             "123": {
               "name": "altarCapturedWatched"
+            },
+            "92": {
+              "name": "startNoticeFour"
+            },
+            "93": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -21876,7 +21996,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [89, 90]
+            "equals": [89, 90, 91, 92, 93]
           }
         }
       ]
@@ -22045,6 +22165,12 @@
             },
             "132": {
               "name": "altarCapturedWatched"
+            },
+            "101": {
+              "name": "startNoticeFour"
+            },
+            "102": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -22527,7 +22653,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [98, 99]
+            "equals": [98, 99, 100, 101, 102]
           }
         }
       ]
@@ -22697,6 +22823,12 @@
             },
             "132": {
               "name": "altarCapturedWatched"
+            },
+            "101": {
+              "name": "startNoticeFour"
+            },
+            "102": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -23183,7 +23315,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [98, 99]
+            "equals": [98, 99, 100, 101, 102]
           }
         }
       ]
@@ -23361,6 +23493,12 @@
             },
             "135": {
               "name": "wardKilled"
+            },
+            "102": {
+              "name": "startNoticeFour"
+            },
+            "103": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -23843,7 +23981,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [99, 100, 101]
+            "equals": [99, 100, 101, 102, 103]
           }
         }
       ]
@@ -24031,6 +24169,12 @@
             },
             "138": {
               "name": "wardKilled"
+            },
+            "105": {
+              "name": "startNoticeFour"
+            },
+            "106": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -24537,7 +24681,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [102, 103]
+            "equals": [102, 103, 104, 105, 106]
           }
         }
       ]
@@ -24724,6 +24868,12 @@
             },
             "138": {
               "name": "wardKilled"
+            },
+            "105": {
+              "name": "startNoticeFour"
+            },
+            "106": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -25226,7 +25376,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [102, 103]
+            "equals": [102, 103, 104, 105, 106]
           }
         }
       ]
@@ -25413,6 +25563,12 @@
             },
             "140": {
               "name": "wardKilled"
+            },
+            "105": {
+              "name": "startNoticeFour"
+            },
+            "106": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -25915,7 +26071,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [102, 103]
+            "equals": [102, 103, 104, 105, 106]
           }
         }
       ]
@@ -26105,6 +26261,12 @@
             },
             "141": {
               "name": "wardKilled"
+            },
+            "106": {
+              "name": "startNoticeFour"
+            },
+            "107": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -26616,7 +26778,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [103, 104]
+            "equals": [103, 104, 105, 106, 107]
           }
         }
       ]
@@ -26807,6 +26969,12 @@
             },
             "141": {
               "name": "wardKilled"
+            },
+            "106": {
+              "name": "startNoticeFour"
+            },
+            "107": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -27316,7 +27484,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [103, 104]
+            "equals": [103, 104, 105, 106, 107]
           }
         }
       ]
@@ -27512,6 +27680,12 @@
             },
             "144": {
               "name": "wardKilled"
+            },
+            "109": {
+              "name": "startNoticeFour"
+            },
+            "110": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -28017,7 +28191,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [106, 107, 108]
+            "equals": [106, 107, 108, 109, 110]
           }
         }
       ]
@@ -28213,6 +28387,12 @@
             },
             "148": {
               "name": "wardKilled"
+            },
+            "113": {
+              "name": "startNoticeFour"
+            },
+            "114": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -28718,7 +28898,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [110, 111]
+            "equals": [110, 111, 112, 113, 114]
           }
         }
       ]
@@ -28924,6 +29104,12 @@
             },
             "151": {
               "name": "wardKilled"
+            },
+            "114": {
+              "name": "startNoticeFour"
+            },
+            "115": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -29433,7 +29619,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [111, 112]
+            "equals": [111, 112, 113, 114, 115]
           }
         }
       ]
@@ -29641,6 +29827,12 @@
             },
             "152": {
               "name": "wardKilled"
+            },
+            "115": {
+              "name": "startNoticeFour"
+            },
+            "116": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -30177,7 +30369,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [112, 113]
+            "equals": [112, 113, 114, 115, 116]
           }
         }
       ]
@@ -30385,6 +30577,12 @@
             },
             "154": {
               "name": "wardKilled"
+            },
+            "115": {
+              "name": "startNoticeFour"
+            },
+            "116": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -30921,7 +31119,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [112, 113]
+            "equals": [112, 113, 114, 115, 116]
           }
         }
       ]
@@ -31132,6 +31330,12 @@
             },
             "154": {
               "name": "wardKilled"
+            },
+            "115": {
+              "name": "startNoticeFour"
+            },
+            "116": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -31931,6 +32135,12 @@
             },
             "154": {
               "name": "wardKilled"
+            },
+            "115": {
+              "name": "startNoticeFour"
+            },
+            "116": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -32482,7 +32692,7 @@
           "note": "Which map it happened on. It travels only with the sorts that carry it.",
           "present": {
             "when": "event",
-            "equals": [112, 113]
+            "equals": [112, 113, 114, 115, 116]
           }
         }
       ]
@@ -32703,6 +32913,12 @@
             },
             "154": {
               "name": "wardKilled"
+            },
+            "115": {
+              "name": "startNoticeFour"
+            },
+            "116": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -33492,6 +33708,12 @@
             },
             "155": {
               "name": "wardKilled"
+            },
+            "116": {
+              "name": "startNoticeFour"
+            },
+            "117": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -34281,6 +34503,12 @@
             },
             "155": {
               "name": "wardKilled"
+            },
+            "116": {
+              "name": "startNoticeFour"
+            },
+            "117": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -35070,6 +35298,12 @@
             },
             "156": {
               "name": "wardKilled"
+            },
+            "116": {
+              "name": "startNoticeFour"
+            },
+            "117": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -35862,6 +36096,12 @@
             },
             "157": {
               "name": "wardKilled"
+            },
+            "117": {
+              "name": "startNoticeFour"
+            },
+            "118": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -36679,6 +36919,12 @@
             },
             "161": {
               "name": "wardKilled"
+            },
+            "121": {
+              "name": "startNoticeFour"
+            },
+            "122": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -37496,6 +37742,12 @@
             },
             "162": {
               "name": "wardKilled"
+            },
+            "122": {
+              "name": "startNoticeFour"
+            },
+            "123": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -38322,6 +38574,12 @@
             },
             "162": {
               "name": "wardKilled"
+            },
+            "122": {
+              "name": "startNoticeFour"
+            },
+            "123": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -39184,6 +39442,12 @@
             },
             "162": {
               "name": "wardKilled"
+            },
+            "122": {
+              "name": "startNoticeFour"
+            },
+            "123": {
+              "name": "startNoticeFive"
             }
           }
         },
@@ -40049,6 +40313,12 @@
             },
             "162": {
               "name": "wardKilled"
+            },
+            "122": {
+              "name": "startNoticeFour"
+            },
+            "123": {
+              "name": "startNoticeFive"
             }
           }
         },
