@@ -3012,6 +3012,12 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
 
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 1 of its batches alone.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**

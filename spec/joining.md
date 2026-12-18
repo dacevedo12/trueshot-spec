@@ -762,9 +762,9 @@ further.
 > Once an answer says the server is ready, a client sends `ClientVersion`
 > once.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 4.4.0.1858 up to 4.17.0.233 -->
 
-> **In 4.4**
+> **In 4.4–4.16**
 >
 > Once an answer says the server is ready, a client sends `ClientVersion`
 > once.

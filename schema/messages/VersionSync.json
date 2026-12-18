@@ -1054,8 +1054,7 @@
           "name": "metricsPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 1024,
-          "note": "What it asks for there, padded with zero bytes to its width."
+          "size": 1024
         },
         {
           "name": "metricsPort",
@@ -1158,8 +1157,7 @@
           "name": "metricsPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 1024,
-          "note": "What it asks for there, padded with zero bytes to its width."
+          "size": 1024
         },
         {
           "name": "metricsPort",
@@ -3058,8 +3056,7 @@
           "name": "reportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, padded with zero bytes to its width."
+          "size": 256
         },
         {
           "name": "reportingPort",
@@ -3076,8 +3073,7 @@
           "name": "altReportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, padded with zero bytes to its width."
+          "size": 256
         },
         {
           "name": "altReportingPort",
@@ -12077,13 +12073,11 @@
           "name": "altReportingPath",
           "type": "string",
           "encoding": "utf8",
-          "size": 256,
-          "note": "What it asks for there, padded with zero bytes to its width."
+          "size": 256
         },
         {
           "name": "altReportingPort",
-          "type": "u16",
-          "note": "Which port it reaches that at."
+          "type": "u16"
         },
         {
           "name": "tip",

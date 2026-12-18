@@ -2102,15 +2102,15 @@ height (see [Space](space.md)).
 >
 > The token a receiving end remembers for a unit begins at zero.
 
-<!-- holds from 3.13.0.399 up to 4.5.0.260 -->
+<!-- holds from 3.13.0.399 up to 4.17.0.233 -->
 
-> **In 3.13–4.4**
+> **In 3.13–4.16**
 >
 > The token a receiving end remembers for a unit begins at zero.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.20.0.315 -->
 
-> **In 4.17**
+> **In 4.17–4.19**
 >
 > The token a receiving end remembers for a unit begins at zero.
 
