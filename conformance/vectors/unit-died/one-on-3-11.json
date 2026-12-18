@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "UnitDied",
+  "version": "3.11.0.306",
+  "note": "Laid out as a 3.11.0.306 client takes it: the bytes of the 3.10.0.237 vector one-on-3-10, which reads the same.",
+  "bytes": "9e01100040010000400000000000000000000000000000",
+  "fields": {
+    "command": 158,
+    "netId": 1073745921,
+    "extendedCommand": null,
+    "killer": 1073741825,
+    "damageType": 0,
+    "damageSource": 0,
+    "stayDown": 0,
+    "how": {
+      "standing": 0,
+      "unused": 0
+    },
+    "kind": 0
+  }
+}

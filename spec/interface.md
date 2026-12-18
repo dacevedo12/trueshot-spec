@@ -820,9 +820,7 @@
 
 > **In 1.0.0.58–1.0.0.60**
 >
-> A client keeps every lock a message sets or clears, and later input obeys
-> them, but it acts on a lock at once only where the message's mask is exactly
-> one of 1, 4, 8, 16, 32 or 128.
+> A client keeps every lock a message sets or clears, but acts on a lock at once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128. Only the locks on movement and minimap movement hold in full when set along with others, so a server SHOULD send every other lock in a message of its own.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.111 -->
 
@@ -831,44 +829,45 @@
 > A client keeps every lock a message sets or clears, but acts on a lock at once
 > only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
 
+<!-- holds from 1.0.0.86 up to 1.0.0.111 -->
+
+> **In 1.0.0.86–1.0.0.110**
+>
+> Locks on movement, abilities, summoner spells and minimap movement hold however they are set. A server SHOULD send the camera, shop and chat locks each in a message of its own, as one set along with another lock takes effect only in part, or not at all.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
 > A client keeps every lock a message sets or clears, and later input obeys
-> them, but it acts on a lock at once only where the message's mask is exactly
-> one of 1, 4, 8, 16, 32 or 128.
+> them, but it acts on a lock at once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128. Locks on movement, abilities, summoner spells and minimap movement hold however they are set. A server SHOULD send the camera, shop and chat locks each in a message of its own, as one set along with another lock takes effect only in part, or not at all.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
 >
-> A client keeps every lock a message sets or clears, but acts on a lock at once
-> only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
+> A client keeps every lock a message sets or clears, but acts on a lock at once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128. Locks on movement, abilities, summoner spells and minimap movement hold however they are set. A server SHOULD send the camera, shop and chat locks each in a message of its own, as one set along with another lock takes effect only in part, or not at all. The lock on abilities stops summoner spells and items too; the one on movement leaves the stop and hold keys working. A `Resumed` that unlocks input clears every lock but the chat lock, so a server SHOULD send again any it means to last.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
 >
 > A client keeps every lock a message sets or clears, and later input obeys
-> them, but it acts on a lock at once only where the message's mask is exactly
-> one of 1, 4, 8, 16, 32 or 128.
+> them, but it acts on a lock at once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128. A `Resumed` that unlocks input clears every lock but the chat lock, so a server SHOULD send again any it means to last.
 
 <!-- holds from 1.0.0.147 up to 1.0.0.148 -->
 
 > **In 1.0.0.147**
 >
 > A client acts on a lock at once only where the message's mask is exactly one
-> of 1, 4, 8, 16, 32 or 128, and changes the chat lock only then. It keeps every
-> other lock a message sets or clears, and later input obeys them, but for the
+> of 1, 4, 8, 16, 32 or 128, and changes the chat lock only then, so a server SHOULD send the chat lock in a message of its own. A client keeps every other lock a message sets or clears, and later input obeys them, but for the
 > shop lock only in the tutorial.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
 >
-> A client keeps every lock a message sets or clears, but acts on a lock at
-> once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
+> A client keeps every lock a message sets or clears, but acts on a lock at once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128. Locks on movement, abilities, summoner spells and minimap movement hold however they are set. A server SHOULD send the camera, shop and chat locks each in a message of its own, as one set along with another lock takes effect only in part, or not at all. A `Resumed` that unlocks input clears every lock but the chat lock, so a server SHOULD send again any it means to last.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -900,6 +899,24 @@
 > A message that locks other input along with the shop stops the shop opening,
 > but leaves an open shop open and its key on.
 
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A lock on chat takes effect only where a message sets it alone, so a server SHOULD send it in a message of its own.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A lock on chat takes effect only where a message sets it alone, so a server SHOULD send it in a message of its own.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A lock on chat takes effect only where a message sets it alone, so a server SHOULD send it in a message of its own.
+
 <!-- holds from 4.18.0.271 up to 4.20.0.315 -->
 
 > **In 4.18–4.19**
@@ -910,8 +927,7 @@
 
 > **In 4.20**
 >
-> A client acts on a lock at once only where the message's mask is exactly one
-> of 1, 4, 8, 16, 32 or 128. A message that locks other input along with the
+> A client acts on a lock at once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128, and locks the chat only then, so a server SHOULD send the chat lock in a message of its own. A `Resumed` that ends the hold at once clears every lock but the chat lock, so a server SHOULD send again any it means to last. A message that locks other input along with the
 > shop stops the shop opening, but leaves an open shop open and its key on. A
 > watching client ignores `InputLock`.
 

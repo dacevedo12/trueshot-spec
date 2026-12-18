@@ -1434,7 +1434,7 @@
           "note": "Always 32 slots; those past count have no effect. A missile already in flight reads only the first count of them. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
         }
       ],
-      "note": "The list waits for the caster's next chain missile, while the match runs, whether or not the client already holds the missile; a missile it holds takes the list as well."
+      "note": "Where the caster has a cast in progress and count is above 0, the list goes to that cast, and the chain missile it throws takes it, whether or not the client already holds the missile; without one, it is dropped. A missile the client holds takes the list as well."
     },
     {
       "from": "4.18.0.271",

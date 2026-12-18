@@ -212,7 +212,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "What it does is not recorded for this range.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -266,7 +266,7 @@
               "name": "pet"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -307,7 +307,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "What it does is not recorded for this range.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -361,7 +361,7 @@
               "name": "pet"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -402,7 +402,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "What it does is not recorded for this range.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -456,7 +456,7 @@
               "name": "pet"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -497,7 +497,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "What it does is not recorded for this range.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -551,7 +551,7 @@
               "name": "pet"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -689,7 +689,7 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "What it does is not recorded for this range.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -743,7 +743,7 @@
               "name": "pet"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -891,7 +891,7 @@
               "name": "true"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
@@ -934,7 +934,7 @@
               "name": "pet"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -986,7 +986,7 @@
               "name": "true"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
@@ -1029,7 +1029,7 @@
               "name": "pet"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -1086,7 +1086,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Where it is 7 and a champion killed a minion, a client shows the kill another way.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -1178,7 +1178,7 @@
               "name": "true"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "damageSource",
@@ -1221,7 +1221,7 @@
               "name": "pet"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -1317,7 +1317,7 @@
               "name": "pet"
             }
           },
-          "note": "What it does is not recorded for this range."
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -1568,7 +1568,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has an effect only where the unit that died is a minion or a monster: where it is 7 and the client's own champion made the kill, that champion reacts to it.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -1938,7 +1938,7 @@
     },
     {
       "from": "3.03.0.198",
-      "until": "3.14.0.700",
+      "until": "3.11.0.306",
       "channel": "events",
       "command": 93,
       "direction": "serverToClient",
@@ -1972,6 +1972,213 @@
           "name": "damageSource",
           "type": "u32",
           "note": "Where the killing blow came from. A client shows nothing for it.",
+          "values": {
+            "0": {
+              "name": "raw"
+            },
+            "1": {
+              "name": "internalRaw"
+            },
+            "2": {
+              "name": "periodic"
+            },
+            "3": {
+              "name": "proc"
+            },
+            "4": {
+              "name": "reactive"
+            },
+            "5": {
+              "name": "onDeath"
+            },
+            "6": {
+              "name": "spell"
+            },
+            "7": {
+              "name": "attack"
+            },
+            "8": {
+              "name": "default"
+            },
+            "9": {
+              "name": "areaSpell"
+            },
+            "10": {
+              "name": "persistentSpell"
+            },
+            "11": {
+              "name": "pet"
+            }
+          }
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the champion stays down, in seconds. A client counts its respawn timer down from it."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "zombie",
+              "width": 1,
+              "note": "Set to leave the champion standing in a zombie state rather than dead: no death animation and no death screen."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "It has no effect in this message."
+        }
+      ],
+      "note": "A client ignores it where the champion is already dead. Otherwise it stops the champion's cast and attack, and puts it down only where killer is nonzero."
+    },
+    {
+      "from": "3.11.0.306",
+      "until": "3.13.0.399",
+      "channel": "events",
+      "command": 93,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with the death."
+        },
+        {
+          "name": "damageType",
+          "type": "u32",
+          "values": {
+            "0": {
+              "name": "physical"
+            },
+            "1": {
+              "name": "magic"
+            },
+            "2": {
+              "name": "true"
+            },
+            "3": {
+              "name": "mixed"
+            }
+          }
+        },
+        {
+          "name": "damageSource",
+          "type": "u32",
+          "values": {
+            "0": {
+              "name": "raw"
+            },
+            "1": {
+              "name": "internalRaw"
+            },
+            "2": {
+              "name": "periodic"
+            },
+            "3": {
+              "name": "proc"
+            },
+            "4": {
+              "name": "reactive"
+            },
+            "5": {
+              "name": "onDeath"
+            },
+            "6": {
+              "name": "spell"
+            },
+            "7": {
+              "name": "attack"
+            },
+            "8": {
+              "name": "default"
+            },
+            "9": {
+              "name": "areaSpell"
+            },
+            "10": {
+              "name": "persistentSpell"
+            },
+            "11": {
+              "name": "pet"
+            }
+          }
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the champion stays down, in seconds."
+        },
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "zombie",
+              "width": 1,
+              "note": "Set to leave the champion standing in a zombie state rather than dead: no death animation and no death screen."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "It has no effect in this message."
+        }
+      ]
+    },
+    {
+      "from": "3.13.0.399",
+      "until": "3.14.0.700",
+      "channel": "events",
+      "command": 93,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with the death. Where it names the champion that died, a client still plays the death."
+        },
+        {
+          "name": "damageType",
+          "type": "u32",
+          "note": "It has no effect.",
+          "values": {
+            "0": {
+              "name": "physical"
+            },
+            "1": {
+              "name": "magic"
+            },
+            "2": {
+              "name": "true"
+            },
+            "3": {
+              "name": "mixed"
+            }
+          }
+        },
+        {
+          "name": "damageSource",
+          "type": "u32",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -2057,7 +2264,7 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "The kind of the killing blow.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -2076,7 +2283,7 @@
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Where the killing blow came from.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -2161,7 +2368,7 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "The kind of the killing blow. A client shows nothing for it.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -2180,7 +2387,7 @@
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Where the killing blow came from. A client shows nothing for it.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -2266,7 +2473,7 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "The kind of the killing blow.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -2285,7 +2492,7 @@
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Where the killing blow came from.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -2370,7 +2577,7 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "The kind of the killing blow.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -2389,7 +2596,7 @@
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Where the killing blow came from.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -2474,7 +2681,7 @@
         {
           "name": "damageType",
           "type": "u32",
-          "note": "The kind of the killing blow. A client shows nothing for it.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "physical"
@@ -2493,7 +2700,7 @@
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "Where the killing blow came from. A client shows nothing for it.",
+          "note": "It has no effect.",
           "values": {
             "0": {
               "name": "raw"
@@ -2561,11 +2768,11 @@
           "note": "It has no effect in this message."
         }
       ],
-      "note": "A client ignores it where the champion is already dead. Otherwise it stops the champion's cast and attack, and puts it down only where killer is nonzero."
+      "note": "A client ignores it where the champion is already dead. Otherwise it stops the champion's cast and attack, and puts it down only where killer is nonzero. It does nothing where the header names a building or no unit the client holds."
     },
     {
       "from": "4.18.0.271",
-      "until": "4.21.0.0",
+      "until": "4.20.0.315",
       "channel": "events",
       "command": 94,
       "direction": "serverToClient",
@@ -2578,6 +2785,23 @@
           "note": "How it died."
         }
       ]
+    },
+    {
+      "from": "4.20.0.315",
+      "until": "4.21.0.0",
+      "channel": "events",
+      "command": 94,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "death",
+          "type": "struct",
+          "struct": "Death",
+          "note": "How it died."
+        }
+      ],
+      "note": "It has no effect where the header names a building or a unit the client does not hold."
     }
   ]
 }

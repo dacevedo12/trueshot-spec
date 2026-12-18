@@ -94,6 +94,35 @@
     },
     {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 126,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "client",
+          "type": "u32"
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
+      "until": "1.0.0.87",
+      "channel": "events",
+      "command": 126,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "client",
+          "type": "u32",
+          "note": "The client id of the player who came back."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.87",
       "until": "1.0.0.96",
       "channel": "events",
       "command": 126,

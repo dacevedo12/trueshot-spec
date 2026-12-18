@@ -56,7 +56,7 @@
         {
           "name": "keepFacing",
           "type": "u8",
-          "note": "0 to face the way the unit travels, 1 to keep its facing.",
+          "note": "0 to face the way the unit travels, 1 to keep its facing. A server sends 0 or 1.",
           "values": {
             "0": {
               "name": "faceTheWayItGoes"
@@ -110,7 +110,7 @@
         {
           "name": "keepFacing",
           "type": "u8",
-          "note": "0 to face the way the unit travels, 1 to keep its facing.",
+          "note": "0 to face the way the unit travels, 1 to keep its facing. A server sends 0 or 1.",
           "values": {
             "0": {
               "name": "faceTheWayItGoes"
@@ -149,7 +149,7 @@
         {
           "name": "keepFacing",
           "type": "u8",
-          "note": "0 to face the way the unit travels, 1 to keep its facing.",
+          "note": "0 to face the way the unit travels, 1 to keep its facing. A server sends 0 or 1.",
           "values": {
             "0": {
               "name": "faceTheWayItGoes"
@@ -208,7 +208,7 @@
         {
           "name": "keepFacing",
           "type": "u8",
-          "note": "0 to face the way the unit travels, 1 to keep its facing.",
+          "note": "0 to face the way the unit travels, 1 to keep its facing. A server sends 0 or 1.",
           "values": {
             "0": {
               "name": "faceTheWayItGoes"

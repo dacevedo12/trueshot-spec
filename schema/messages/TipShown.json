@@ -23,13 +23,15 @@
           "name": "heading",
           "type": "string",
           "encoding": "utf8",
-          "size": 128
+          "size": 128,
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
-          "size": 128
+          "size": 128,
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -62,13 +64,15 @@
           "name": "heading",
           "type": "string",
           "encoding": "utf8",
-          "size": 128
+          "size": 128,
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
-          "size": 128
+          "size": 128,
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -101,13 +105,15 @@
           "name": "heading",
           "type": "string",
           "encoding": "utf8",
-          "size": 128
+          "size": 128,
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
-          "size": 128
+          "size": 128,
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -141,14 +147,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "What the note is headed with, written and padded as above."
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The name the client loads a picture for the note under, written and padded as above."
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -182,14 +188,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "What the note is headed with, written and padded as above."
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The name the client loads a picture for the note under, written and padded as above."
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -223,14 +229,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "What the note is headed with, written and padded as above."
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The name the client loads a picture for the note under, written and padded as above."
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -264,14 +270,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "What the note is headed with, written and padded as above."
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The name the client loads a picture for the note under, written and padded as above."
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -305,14 +311,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "What the note is headed with, written and padded as above."
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The name the client loads a picture for the note under, written and padded as above."
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -346,14 +352,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "What the note is headed with, written and padded as above."
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The name the client loads a picture for the note under, written and padded as above."
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -387,14 +393,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "What the note is headed with, written and padded as above."
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The name the client loads a picture for the note under, written and padded as above."
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -428,14 +434,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "What the note is headed with, written and padded as above."
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The name the client loads a picture for the note under, written and padded as above."
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -469,14 +475,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "What the note is headed with, written and padded as above."
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The name the client loads a picture for the note under, written and padded as above."
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",
@@ -510,14 +516,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "What the note is headed with, written and padded as above."
+          "note": "What the note is headed with, padded with zero bytes to its width."
         },
         {
           "name": "image",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "The name the client loads a picture for the note under, written and padded as above."
+          "note": "The name the client loads a picture for the note under, padded with zero bytes to its width."
         },
         {
           "name": "what",

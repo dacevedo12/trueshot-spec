@@ -40,7 +40,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it every time its player opens the shop, in any game. Where a script of the client's has locked the shop, the shop does not open and nothing is sent."
+      "note": "A client sends it every time its player opens the shop, in any game."
     },
     {
       "from": "1.0.0.61",
@@ -106,7 +106,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it whenever its player opens the shop, in every mode and on every map, except while the shop is locked."
+      "note": "A client sends it whenever its player opens the shop, in every mode and on every map."
     },
     {
       "from": "1.0.0.97",
@@ -170,7 +170,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it as its player opens the shop, in any match. While the shop is locked, the shop does not open and nothing is sent."
+      "note": "A client sends it as its player opens the shop, in any match."
     },
     {
       "from": "1.0.0.111",

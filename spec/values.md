@@ -15,7 +15,7 @@ item and effect slots are numbered.
 
 > **In 1.0.0.25–1.0.0.60**
 >
-> A side is 100 or 200, for the two sides that play, or 300 for what belongs to neither.
+> A side is 100 or 200, for the two sides that play, or 300 for what belongs to neither, such as a monster of no side.
 
 <!-- holds from 1.0.0.74 up to 4.21.0.0 -->
 
@@ -133,9 +133,27 @@ says whether it is a summoner spell.
 >
 > A server MUST NOT name a champion book slot beyond the book's last slot.
 
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
+<!-- holds from 3.03.0.198 up to 3.10.0.237 -->
+
+> **In 3.03–3.9**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
+>
+> A server MUST NOT name a champion book slot beyond the book's last slot.
+
+<!-- holds from 3.11.0.306 up to 3.14.0.700 -->
+
+> **In 3.11–3.13**
 >
 > A server MUST NOT name a champion book slot beyond the book's last slot.
 
@@ -189,12 +207,36 @@ says whether it is a summoner spell.
 > A champion's own book ends at slot 51. A client ignores the whole of an
 > `Autocast` naming a slot above 51 in either of its slots.
 
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A champion's own book ends at slot 51. A client ignores the whole of an `Autocast` naming a slot above 51 in either of its slots, and applies a `SpellInSlot` naming one all the same.
+
+<!-- holds from 3.03.0.198 up to 3.10.0.237 -->
+
+> **In 3.03–3.9**
+>
+> A champion's own book ends at slot 59. A client ignores an `Autocast` naming a slot above 59.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
 >
 > A champion's own book ends at slot 59. A client ignores an `Autocast` naming
 > a slot above 59, and applies a `SpellInSlot` or a `SpellCostChanged` naming one all the same.
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> A champion's own book ends at slot 59. A client ignores an `Autocast` naming a slot above 59.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A champion's own book ends at slot 59. A client ignores an `Autocast` or a `SpellToggled` naming a slot above 59, and applies a `SpellInSlot` naming one to slot 0.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 

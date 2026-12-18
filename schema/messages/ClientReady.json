@@ -411,7 +411,8 @@
             },
             {
               "name": "reporting",
-              "width": 1
+              "width": 1,
+              "note": "A client returns it as the server sent it."
             },
             {
               "name": "loadingTips",
@@ -425,7 +426,8 @@
             },
             {
               "name": "debug",
-              "width": 1
+              "width": 1,
+              "note": "A client returns it as the server sent it."
             },
             {
               "name": "unused",
@@ -435,7 +437,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes; where tips and either loadingTips or playingTips are set, one that names nothing the client has is negated (0 as -128), and tips is cleared. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
     },
     {
       "from": "1.0.0.151",

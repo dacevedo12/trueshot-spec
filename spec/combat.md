@@ -47,12 +47,23 @@ A server says a unit is swinging at another with `Attack`, or with `AttackFrom`,
 > After `StopAttack`, a client clears the unit's attack whatever the message's
 > flags ask besides.
 
-<!-- holds from 3.10.0.237 up to 4.18.0.271 -->
+<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
 
-> **In 3.10–4.17**
+> **In 3.10–3.13**
 >
-> After `StopAttack`, a client clears the unit's attack whatever the message's
-> flags ask besides.
+> After `StopAttack`, a client clears the unit's attack whatever the message's flags ask besides.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> After `StopAttack`, a client clears the unit's attack whatever the message's flags ask besides, except that with `forceStop` clear, a spell of a unit the client can see can go on where its own data forbids the stop.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> After `StopAttack`, a client clears the unit's attack whatever the message's flags ask besides.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -453,11 +464,17 @@ target and the unit's own settings allow.
 >
 > Any unit takes `TargetUnit`, whatever it is attacking.
 
-<!-- holds from 3.13.0.399 up to 4.18.0.271 -->
+<!-- holds from 3.13.0.399 up to 4.5.0.260 -->
 
-> **In 3.13–4.17**
+> **In 3.13–4.4**
 >
 > Any unit takes `TargetUnit`, whatever it is attacking.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A champion, a minion, a monster, a pet, a prop or a turret takes `TargetUnit`, whatever it is attacking; a nexus or an inhibitor does not.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -834,12 +851,17 @@ A server reports damage with `Damage`.
 > A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
 > puts a unit down only where a killer is named.
 
-<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.10–3.13**
+> **In 3.10**
 >
-> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
-> puts a unit down only where a killer is named.
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and puts a unit down only where a killer is named.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and puts a unit down only where a killer is named.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -852,8 +874,7 @@ A server reports damage with `Damage`.
 
 > **In 4.17**
 >
-> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
-> puts a unit down only where a killer is named.
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and puts a unit down only where a killer is named. For a champion's death that nobody caused, a server names as the killer the champion itself or an id the client does not hold: a client then counts the death and credits no one with the kill.
 >
 > A client counts a champion's kill from the `UnitDied` or `ChampionDied` that puts the champion down. A `ClientEvent` `died` or `championKillCounted` about the same death counts it again, so a server SHOULD NOT send either. `ChampionStats` replaces the count of kills, but not the count of kills in a row.
 
@@ -1514,8 +1535,7 @@ A server reports damage with `Damage`.
 
 > **In 1.0.0.140**
 >
-> Whether a client draws the world without colour for `GreyscaleWhenDead` only
-> under one of its display settings, and otherwise ignores it, is not recorded.
+> A client honours `GreyscaleWhenDead` whatever its display settings are.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 

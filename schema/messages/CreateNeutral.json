@@ -49,14 +49,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above. The name and its zero byte fit in the 64 bytes; a client fails on a longer one."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width. The name and its zero byte fit in the 64 bytes; a client fails on a longer one."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above. The name and its zero byte fit in the 64 bytes; a client fails on a longer one."
+          "note": "A further name the unit answers to, padded with zero bytes to its width. The name and its zero byte fit in the 64 bytes; a client fails on a longer one."
         },
         {
           "name": "side",
@@ -153,13 +153,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -255,14 +257,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -359,18 +361,19 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
-          "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "type": "u32"
         },
         {
           "name": "damageBonus",
@@ -462,19 +465,19 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side. A client lets its player attack no monster of side 0, and a side of 400 or more has no defined effect."
         },
         {
           "name": "damageBonus",
@@ -567,19 +570,19 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to."
+          "note": "The side it belongs to, or 300 for a monster of no side. A client lets its player attack no monster of side 0, and a side of 400 or more has no defined effect."
         },
         {
           "name": "damageBonus",
@@ -671,13 +674,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -773,14 +778,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -877,13 +882,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -980,14 +987,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -1084,13 +1091,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -1187,14 +1196,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -1291,13 +1300,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -1393,13 +1404,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -1514,13 +1527,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -1637,14 +1652,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -1761,13 +1776,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -1883,13 +1900,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -2005,13 +2024,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -2058,6 +2079,132 @@
     },
     {
       "from": "1.0.0.124",
+      "until": "1.0.0.125",
+      "channel": "events",
+      "command": 102,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The name the unit answers to, so later messages can name it."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to, in a field of its own."
+        },
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the unit stands, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where the unit stands, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where the unit stands, along the other ground axis, in world units."
+        },
+        {
+          "name": "campAtX",
+          "type": "f32"
+        },
+        {
+          "name": "campAtY",
+          "type": "f32"
+        },
+        {
+          "name": "campAtZ",
+          "type": "f32"
+        },
+        {
+          "name": "facingX",
+          "type": "f32",
+          "note": "A point the unit faces toward, along one ground axis, in world units."
+        },
+        {
+          "name": "facingY",
+          "type": "f32",
+          "note": "That point, in height."
+        },
+        {
+          "name": "facingZ",
+          "type": "f32",
+          "note": "That point, along the other ground axis."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
+        },
+        {
+          "name": "uniqueName",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
+        },
+        {
+          "name": "campIcon",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "A name the client gives the camp it sets up for the unit where it holds no camp of that number yet; it has no effect where the camp already exists."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "The side it belongs to, or 300 for a monster of no side."
+        },
+        {
+          "name": "damageBonus",
+          "type": "i32",
+          "note": "What is added to the damage it deals."
+        },
+        {
+          "name": "healthBonus",
+          "type": "i32",
+          "note": "What is added to its maximum health, twice over: the unit stands at full health, at its base maximum plus twice this, and not below 0."
+        },
+        {
+          "name": "roaming",
+          "type": "u32",
+          "note": "How the monster wanders. It has no effect.",
+          "values": {
+            "0": {
+              "name": "inactive"
+            },
+            "1": {
+              "name": "hostile"
+            },
+            "2": {
+              "name": "fleeing"
+            }
+          }
+        },
+        {
+          "name": "camp",
+          "type": "u32",
+          "note": "Which camp the unit belongs to."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.125",
       "until": "1.0.0.126",
       "channel": "events",
       "command": 102,
@@ -2127,13 +2274,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -2252,14 +2401,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -2378,13 +2527,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -2502,14 +2653,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -2628,13 +2779,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -2752,13 +2905,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -2887,14 +3042,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -3023,13 +3178,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -3157,13 +3314,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -3295,14 +3454,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -3434,13 +3593,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -3570,13 +3731,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -3707,14 +3870,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -3846,13 +4009,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -3983,14 +4148,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -4122,13 +4287,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -4260,14 +4427,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -4399,13 +4566,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -4541,14 +4710,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -4682,13 +4851,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -4820,13 +4991,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -4964,13 +5137,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -4983,7 +5158,8 @@
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5118,14 +5294,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -5139,7 +5315,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, written and padded as above."
+          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5276,13 +5452,15 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "campIcon",
@@ -5295,7 +5473,8 @@
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5350,7 +5529,8 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long its arrival takes, in seconds."
         },
         {
           "name": "spawnElapsed",
@@ -5430,19 +5610,22 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5497,7 +5680,8 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long its arrival takes, in seconds."
         },
         {
           "name": "spawnAt",
@@ -5577,19 +5761,22 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5644,7 +5831,8 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long its arrival takes, in seconds."
         },
         {
           "name": "spawnAt",
@@ -5724,19 +5912,22 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5791,7 +5982,8 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long its arrival takes, in seconds."
         },
         {
           "name": "spawnAt",
@@ -5880,21 +6072,21 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, written and padded as above."
+          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -6039,19 +6231,22 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -6104,7 +6299,8 @@
         },
         {
           "name": "spawnDuration",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long its arrival takes, in seconds."
         },
         {
           "name": "spawnAt",
@@ -6188,21 +6384,21 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "uniqueName",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A further name the unit answers to, written and padded as above."
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
         },
         {
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, written and padded as above."
+          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
         },
         {
           "name": "side",

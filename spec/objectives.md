@@ -449,9 +449,15 @@ A camp is a group of units that belong to no side.
 >
 > A client acts on `TeamScore` once its game screen is up, whatever the mode.
 
-<!-- holds from 3.03.0.198 up to 3.11.0.306 -->
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
 
-> **In 3.03–3.10**
+> **In 3.03–3.6**
+>
+> A client takes `TeamScore` once its game screen is up, whatever the mode.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
 >
 > A client takes `TeamScore` once its game screen is up, whatever the mode.
 
@@ -541,5 +547,11 @@ A camp is a group of units that belong to no side.
 > **In 0.9.25.24–4.20**
 >
 > `WorldEvent` says something happened that the whole match is told about: the match's welcome and its first notices, minions coming out, an inhibitor or a great monster falling, a player leaving. `ClientEvent` tells one client something happened that concerns a unit. Each names a sort, from one table of events, and the sort settles the rest of the message and what a client shows.
+
+<!-- holds from 1.0.0.148 up to 3.02.0.30 -->
+
+> **In 1.0.0.148–3.01**
+>
+> For events 116 to 121, a server MUST name as the source a unit the client holds.
 
 <!-- messages -->

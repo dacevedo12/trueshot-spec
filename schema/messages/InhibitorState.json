@@ -19,11 +19,11 @@
           "values": {
             "0": {
               "name": "down",
-              "note": "The inhibitor goes down 1.2 seconds after the message, whatever duration says."
+              "note": "The inhibitor goes down 1.2 seconds after the message, whatever duration says. Sent again, it sets once more the warning due 15 seconds before duration runs out."
             },
             "1": {
               "name": "restored",
-              "note": "The inhibitor stands again."
+              "note": "The inhibitor stands again. Sent again, it announces the inhibitor restored once more."
             }
           }
         },

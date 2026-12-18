@@ -33,7 +33,7 @@
           "note": "Zero while the client is playing, in the state StartGame puts it in; 1 at any other time, including after GameEnded."
         }
       ],
-      "note": "A client sends it as each connection is made, the first included, just after Register and without waiting for the registration answer. A client dropped while playing, with its game screen up, asks its player whether to reconnect for the reason 0; for the reason 6, which means its player was away, it says it was dropped for being away, and for any other it says the reconnection failed, each with one button, which leaves the match. One dropped at any other time closes once it has its own client id."
+      "note": "A client sends it on every connection it makes, the first included. A client dropped while playing, with its game screen up, asks its player whether to reconnect for the reason 0; for the reason 6, which means its player was away, it says it was dropped for being away, and for any other it says the reconnection failed, each with one button, which leaves the match. One dropped at any other time closes once it has its own client id."
     },
     {
       "from": "0.9.25.36",
@@ -124,7 +124,7 @@
           "note": "Zero while the match StartGame began is running, 1 otherwise: before StartGame, and once the match has ended."
         }
       ],
-      "note": "A client sends it as a connection comes up, right after its registration request and without waiting for the answer, on every connection, the first included. A client dropped while playing connects again only where its player agrees; one dropped while loading leaves, once it has its own client id."
+      "note": "A client sends it on every connection it makes, the first included. A client dropped while playing connects again only where its player agrees; one dropped while loading leaves, once it has its own client id."
     },
     {
       "from": "1.0.0.75",
@@ -359,7 +359,7 @@
           "note": "Zero while the match is in play, 1 otherwise."
         }
       ],
-      "note": "A client sends it each time a connection is made, right after its registration request, without waiting for the answer."
+      "note": "A client sends it on every connection it makes, the first included."
     },
     {
       "from": "1.0.0.127",
@@ -475,7 +475,7 @@
           "note": "Zero while the match is in play, 1 otherwise."
         }
       ],
-      "note": "A client sends it on every connection it makes, the first included, without waiting for the registration answer."
+      "note": "A client sends it on every connection it makes, the first included."
     },
     {
       "from": "1.0.0.141",
@@ -533,7 +533,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it as a connection comes up, without waiting for the registration answer, and only while the match is in play, so none on its first connection."
+      "note": "A client sends it only while the match is in play. It carries nothing of its own."
     },
     {
       "from": "1.0.0.148",
@@ -552,7 +552,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it as a connection comes up, straight after its Register and without waiting for the answer, and only while the match is in play, so none on its first connection. A client dropped while playing reconnects by itself; one dropped while loading leaves instead. It carries nothing of its own."
+      "note": "A client sends it as the Registered naming its own player id arrives, and only while the match is in play; a watching client sends none. A client dropped while playing reconnects by itself; one dropped while loading leaves instead. It carries nothing of its own."
     },
     {
       "from": "1.0.0.151",
@@ -618,7 +618,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it only on a connection made after it took StartGame, so never on its first connection (see spec/match.md). It carries nothing of its own."
+      "note": "A client sends it as the Registered naming its own player id arrives, and only while the match is in play; a watching client sends none. It carries nothing of its own."
     },
     {
       "from": "3.11.0.306",
@@ -637,7 +637,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it once it has connected again to a match it was playing. A client dropped while playing reconnects by itself. It carries nothing of its own."
+      "note": "A client sends it as the Registered naming its own player id arrives, and only while the match is in play; a watching client sends none. A client dropped while playing reconnects by itself. It carries nothing of its own."
     },
     {
       "from": "3.14.0.700",
@@ -665,7 +665,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it as the connection is made, before any Registered, on every connection made while the match is in play, and none while it watches a match. A client sends it once it has connected again to a match it was playing. It carries nothing of its own."
+      "note": "A client sends it as the Registered naming its own player id arrives, and only while the match is in play; a watching client sends none. It carries nothing of its own."
     },
     {
       "from": "4.5.0.260",
@@ -693,7 +693,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it as soon as its connection is made, straight after its Register, without waiting for the answer. A client sends it on the connections it makes in play, and not while playing a recording. A client dropped while playing connects again by itself, unless dropped for being away; one dropped while loading leaves once it knows its own client id, and connects again before then; one dropped once the match has ended does nothing. It carries nothing of its own."
+      "note": "A client sends it, during play, for each Registered naming its own player id that arrives, and not before one does. A client playing a recording sends none. A client dropped while playing connects again by itself, unless dropped for being away; one dropped before StartGame connects again only where it does not yet know its own client id, and otherwise closes, sending nothing; one dropped once the match has ended does nothing. It carries nothing of its own."
     },
     {
       "from": "4.18.0.271",

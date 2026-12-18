@@ -1308,12 +1308,6 @@ naming a unit, an owner or a target carry one too.
 
 > **In 1.0.0.126**
 >
-> Whether `CreateChampion`, and a `CreateTurret` naming a turret the map holds,
-> first remove any object holding the net id is not recorded. For any other
-> creating message, a client that
-> still holds the earlier object creates the new one but keeps the net id on the
-> old one, so messages naming it reach the old object, and removing either
-> leaves the id naming neither.
 > [Leaving and coming back](match.md#leaving-and-coming-back) says what a client
 > drops while it resynchronises.
 
@@ -1329,22 +1323,16 @@ naming a unit, an owner or a target carry one too.
 
 > **In 4.4**
 >
-> `SpawnPet` first removes any object holding the net id, even where it makes no
-> pet for want of its owner, and the new pet takes the id. For any other
-> creating message, a client that still holds the earlier object creates the
-> new one but keeps the net id on the old one, so messages naming it reach the
-> old object, and removing either leaves the id naming neither.
+> `SpawnFromBarracks`, `CreateChampion`, `CreateNeutral`, `CreateTurret` and `SpawnPet` first remove an object holding the net id that `SoftReconnect` has marked, and the new object takes it. `SpawnFromBarracks` does so only where the client knows the spawn point it names, `SpawnPet` even where it makes no pet for want of its owner.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
 > `SpawnPet`, `CreateChampion`, `CreateNeutral`, `SpawnUnit`, `CreateTurret`,
-> `SpawnBot`, `MapProp`, `SpawnMarker` and `SpawnTurret` first remove any object
-> holding the net id, and the new object takes it. `SpawnFromBarracks` does so
+> `SpawnBot`, `MapProp`, `SpawnMarker` and `SpawnTurret` first remove an object holding the net id that `SoftReconnect` has marked, and the new object takes it. `SpawnFromBarracks` does so
 > only where it names a spawn point and a kind of minion the client knows, and
-> `CreateFollower` only where its header names a unit the client holds;
-> otherwise each removes and creates nothing.
+> `CreateFollower` only where its header names a unit the client holds; otherwise neither removes or creates anything. A create message naming a spawn point, a kind of minion or a turret the client does not know leaves no object under its net id once the second half of `SoftReconnect` is done.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -2448,8 +2436,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.96**
 >
-> `CreateTurret` matches a turret's name without regard to case, and does
-> nothing where the map holds no turret of that name.
+> `CreateTurret` matches a turret's name without regard to case, and does nothing where the map holds no turret of that name or has not loaded it yet, so a server MUST NOT send one before the client has loaded its map.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -2500,13 +2487,18 @@ A server MUST name each object a map holds by the identifier its name gives.
 >
 > `CreateTurret` names a turret by its building's name with `_A` after it.
 
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> Given a `CreateTurret` naming none of the map's turrets, a client rebuilds the turret of the last of the map's turret buildings under the net id. On a map with no turrets it fails, and a server MUST NOT send one there.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
 >
 > Given a `CreateTurret` naming none of the map's turrets, a client rebuilds the
-> turret of the last of the map's turret buildings under the net id. On a map
-> with no turrets it fails, and a server MUST NOT send one there.
+> turret of the last of the map's turret buildings under the net id. On a map with no turrets, or before it has loaded them, it fails, so a server MUST NOT send one there, nor before the client has loaded its map.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -2531,8 +2523,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 4.17**
 >
-> `CreateTurret` matches a turret's name exactly, case included. One naming no
-> turret removes any object holding its net id, and nothing takes the id.
+> `CreateTurret` matches a turret's name exactly, case included. One naming no turret removes an object holding its net id that `SoftReconnect` has marked, and nothing takes the id.
 >
 > Of a turret's two ids, the first still names it in every message, and the
 > second in every message but `LevelUp`, `Path`, `PathWithSpeed`,
@@ -2640,7 +2631,7 @@ What a map holds, a client holds from the moment it loads the map.
 
 > **In 1.0.0.126**
 >
-> No message removes a champion.
+> A server removes no champion.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -2656,7 +2647,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by the client as it dies, or by a soft reconnect                                                                    |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.10.0.369 up to 4.11.0.386 -->
@@ -2683,7 +2674,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.6.0.193 up to 4.7.0.296 -->
@@ -2704,7 +2695,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.7.0.296 up to 4.8.0.189 -->
@@ -2725,7 +2716,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.8.0.189 up to 4.9.0.239 -->
@@ -2746,7 +2737,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.9.0.239 up to 4.10.0.369 -->
@@ -2767,7 +2758,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.11.0.386 up to 4.12.0.356 -->
@@ -2788,7 +2779,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.12.0.356 up to 4.13.0.265 -->
@@ -2810,7 +2801,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.13.0.265 up to 4.14.0.362 -->
@@ -2832,7 +2823,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.14.0.362 up to 4.15.0.238 -->
@@ -2854,7 +2845,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.15.0.238 up to 4.16.0.238 -->
@@ -2876,7 +2867,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.16.0.238 up to 4.17.0.233 -->
@@ -2897,7 +2888,7 @@ What a map holds, a client holds from the moment it loads the map.
 > | Missile              | by `DestroyMissile`, by its flight ending, or once its caster is removed                                            |                                                                         |
 > | Particle             | by `KillParticle`, naming it in its body, or once its effect ends                                                   |                                                                         |
 > | Follower             | once the unit it follows is removed                                                                                 |                                                                         |
-> | Marker               | only by a soft reconnect                                                                                            |                                                                         |
+> | Marker               | by a soft reconnect                                                                                                 |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed |                                                                         |
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
@@ -2977,7 +2968,7 @@ What a map holds, a client holds from the moment it loads the map.
 
 > **In 4.17**
 >
-> The stage of `SoftReconnect` that marks is 0.
+> The stage of `SoftReconnect` that marks is 0. It also empties the client's list of monster camps, so a server MUST send each `CampMarker` again before the `CreateNeutral` of its monsters, or they belong to no camp.
 
 <!-- holds from 4.1.0.171 up to 4.2.0.2718 -->
 
@@ -3064,7 +3055,7 @@ What a map holds, a client holds from the moment it loads the map.
 
 > **In 4.20**
 >
-> The stage of `SoftReconnect` that marks is 1.
+> The stage of `SoftReconnect` that marks is 1. It also empties the client's list of monster camps, so a server MUST send each `CampMarker` again before the `CreateNeutral` of its monsters, or they belong to no camp.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -3551,16 +3542,13 @@ Creating messages are the exception, and so are the messages below.
 > applied once an object takes that net id, and its `WaypointAck` is sent as
 > usual.
 >
-> `EnterSight` and `EnterLocalSight` act on the messages they carry whether or
-> not the client holds the unit they name.
+> `EnterSight` and `EnterLocalSight` act on the messages they carry whether or not the client holds the unit they name. Where it still does not hold the unit after them, what follows them, a path included, is lost.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
 >
-> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is
-> applied once an object takes that net id, and its `WaypointAck` is sent as
-> usual.
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is applied once an object takes that net id, and its `WaypointAck` is sent as usual. Where several wait for one net id, the unit can end on an older one, so a server SHOULD send only one before the unit exists.
 >
 > `EnterSight` and `EnterLocalSight` act on the messages they carry whether or
 > not the client holds the unit they name.
@@ -3577,8 +3565,7 @@ Creating messages are the exception, and so are the messages below.
 > **In 4.17**
 >
 > `SpawnPet` takes the net id in its header for the new pet. Where the owner its
-> body names is not held it creates nothing, but still removes any object
-> holding that net id.
+> body names is not held it creates nothing, but still removes an object holding that net id where `SoftReconnect` has marked it.
 
 <!-- holds from 4.18.0.271 up to 4.20.0.315 -->
 

@@ -61,9 +61,9 @@ revision claims that value both ways.
 >
 > ## A container of several messages
 
-<!-- holds from 1.0.0.86 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.81 up to 4.21.0.0 -->
 
-> **In 1.0.0.86–4.20**
+> **In 1.0.0.81–4.20**
 >
 > ## A container of several messages
 
@@ -73,9 +73,9 @@ revision claims that value both ways.
 >
 > Payloads that gather several messages.
 
-<!-- holds from 1.0.0.86 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.81 up to 4.21.0.0 -->
 
-> **In 1.0.0.86–4.20**
+> **In 1.0.0.81–4.20**
 >
 > Payloads that gather several messages.
 
@@ -87,9 +87,9 @@ revision claims that value both ways.
 > on any channel. A server MUST NOT send one, because nothing inside it reaches
 > the client.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+<!-- holds from 1.0.0.81 up to 1.0.0.87 -->
 
-> **In 1.0.0.86**
+> **In 1.0.0.81–1.0.0.86**
 >
 > In the game family, 255 introduces a container rather than a message: a run
 > of several messages gathered into one payload, which a reading end unwraps

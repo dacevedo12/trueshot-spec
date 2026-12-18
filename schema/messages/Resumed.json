@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "Resumed",
   "system": "match",
-  "note": "What a server sends to take the match off hold. The header names a champion: that of the player who resumed the match.",
+  "note": "What a server sends to take the match off hold.",
   "revisions": [
     {
       "from": "0.9.22.14",
@@ -193,7 +193,7 @@
           ]
         }
       ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming at once, it unlocks input and closes the pause panel, after a countdown has ended too. Resuming after the countdown, it keeps input locked while the countdown runs and leaves the panel open, even once the countdown ends, so a server sends another, resuming at once, when it does."
     },
     {
       "from": "1.0.0.127",
@@ -225,7 +225,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header names the champion of the player who resumed the match, and has no effect."
     },
     {
       "from": "1.0.0.132",
@@ -258,7 +258,7 @@
           ]
         }
       ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming after the countdown, it keeps input locked and the pause panel open, even once the countdown ends; only a Resumed ending the hold at once unlocks input and closes the panel."
     },
     {
       "from": "1.0.0.133",
@@ -290,7 +290,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header names the champion of the player who resumed the match, and has no effect."
     },
     {
       "from": "1.0.0.140",
@@ -323,7 +323,7 @@
           ]
         }
       ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming after the countdown, it keeps input locked and the pause panel open, even once the countdown ends; only a Resumed ending the hold at once unlocks input and closes the panel."
     },
     {
       "from": "1.0.0.141",
@@ -355,7 +355,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header names the champion of the player who resumed the match, and has no effect."
     },
     {
       "from": "1.0.0.150",
@@ -388,7 +388,7 @@
           ]
         }
       ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming after the countdown, it keeps input locked and the pause panel open, even once the countdown ends; only a Resumed ending the hold at once unlocks input and closes the panel."
     },
     {
       "from": "1.0.0.151",
@@ -421,7 +421,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header names the champion of the player who resumed the match, and has no effect."
     },
     {
       "from": "3.03.0.198",
@@ -454,7 +454,7 @@
           ]
         }
       ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming after the countdown, it keeps input locked and the pause panel open, even once the countdown ends; only a Resumed ending the hold at once unlocks input and closes the panel."
     },
     {
       "from": "3.04.0.78",
@@ -487,7 +487,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header names the champion of the player who resumed the match, and has no effect."
     },
     {
       "from": "3.6.0.388",
@@ -520,7 +520,7 @@
           ]
         }
       ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming after the countdown, it keeps input locked and the pause panel open, even once the countdown ends; only a Resumed ending the hold at once unlocks input and closes the panel."
     },
     {
       "from": "3.7.0.328",
@@ -553,7 +553,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header names the champion of the player who resumed the match, and has no effect."
     },
     {
       "from": "3.10.0.237",
@@ -586,7 +586,7 @@
           ]
         }
       ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming after the countdown, it keeps input locked and the pause panel open, even once the countdown ends; only a Resumed ending the hold at once unlocks input and closes the panel."
     },
     {
       "from": "3.11.0.306",
@@ -619,7 +619,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header names the champion of the player who resumed the match, and has no effect."
     },
     {
       "from": "3.13.0.399",
@@ -652,7 +652,7 @@
           ]
         }
       ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open until a countdown of its own ends; resuming at once, it unlocks input and closes the panel."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming after the countdown, it keeps input locked and the pause panel open, even once the countdown ends; only a Resumed ending the hold at once unlocks input and closes the panel."
     },
     {
       "from": "3.14.0.700",
@@ -685,7 +685,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header names the champion of the player who resumed the match, and has no effect."
     },
     {
       "from": "4.4.0.1858",
@@ -718,7 +718,7 @@
           ]
         }
       ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open, even once the countdown ends; only a Resumed ending the hold at once unlocks input and closes the panel."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming after the countdown, it keeps input locked and the pause panel open, even once the countdown ends; only a Resumed ending the hold at once unlocks input and closes the panel."
     },
     {
       "from": "4.5.0.260",
@@ -751,7 +751,7 @@
           ]
         }
       ],
-      "note": "The header has no effect."
+      "note": "The header names the champion of the player who resumed the match, and has no effect."
     },
     {
       "from": "4.17.0.233",
@@ -784,7 +784,7 @@
           ]
         }
       ],
-      "note": "The header has no effect. Resuming after the countdown, it keeps input locked and the pause panel open while the countdown runs; resuming at once, it unlocks input and closes the panel."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming at once, it unlocks input and closes the pause panel, during a countdown or after one has ended too. Resuming after the countdown, it keeps both as they are, even once the countdown ends, so a server sends another, resuming at once, when it does."
     },
     {
       "from": "4.18.0.271",
@@ -815,7 +815,8 @@
             }
           ]
         }
-      ]
+      ],
+      "note": "The header names the champion of the player who resumed the match, and has no effect."
     },
     {
       "from": "4.20.0.315",
@@ -848,7 +849,7 @@
           ]
         }
       ],
-      "note": "A client does not read the header."
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming at once, a client unlocks input. Resuming after the countdown, it keeps input the hold locked as it is, even once the countdown ends, so a server sends another, resuming at once, when it does."
     }
   ]
 }
