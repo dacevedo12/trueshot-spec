@@ -2367,7 +2367,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",

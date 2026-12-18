@@ -364,6 +364,12 @@ Closing the shop sends nothing.
 >
 > Opening the shop sends `TutorialShopOpened`, in any match. Outside the tutorial a click on the shopkeeper still opens a locked shop, and the player can still buy.
 
+<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+
+> **In 1.0.0.61–1.0.0.73**
+>
+> Opening the shop sends `TutorialShopOpened`, in any match.
+
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
@@ -385,6 +391,12 @@ Closing the shop sends nothing.
 > Opening the shop sends `TutorialShopOpened`, in any match. A client opens the
 > shop and asks to buy whether or not the shop is locked, except where a setting
 > of its own has it heed the lock.
+
+<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+
+> **In 1.0.0.87–1.0.0.95**
+>
+> Opening the shop sends `TutorialShopOpened`, in any match.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 

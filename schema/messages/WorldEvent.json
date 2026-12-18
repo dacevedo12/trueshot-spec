@@ -32141,7 +32141,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What sort of thing happened, and so which shape follows. Each name says what the sort is sent alongside, and each note what a client shows for it. For 117, a client reads bytes 14 to 21 as addresses where the announcement's text calls for them, so a server sends no 117.",
+          "note": "What sort of thing happened, and so which shape follows. Each name says what the sort is sent alongside, and each note what a client shows for it.",
           "values": {
             "0": {
               "name": "removed"
