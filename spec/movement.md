@@ -854,7 +854,7 @@ height (see [Space](space.md)).
 
 > **In 1.0.0.83–1.0.0.85**
 >
-> Other messages carry their points as world floats.
+> Other messages but `MoveOrder` carry their points as world floats.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.97 -->
 
@@ -2112,8 +2112,7 @@ height (see [Space](space.md)).
 
 > **In 4.17**
 >
-> Whether the token a receiving end remembers for a unit begins at zero is not
-> recorded.
+> The token a receiving end remembers for a unit begins at zero.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -2639,8 +2638,7 @@ sends back.
 > **In 4.4**
 >
 > Where its player has movement prediction on, a client starts its champion
-> toward the point it asked for, and puts it back where it was if no path
-> arrives within 2 seconds.
+> toward the point it asked for, and puts it back where the server last had it if no path arrives.
 
 <!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
@@ -2654,8 +2652,7 @@ sends back.
 > **In 4.17**
 >
 > Where its player has movement prediction on, a client starts its champion
-> toward the point it asked for. Whether it puts it back where it was if no path
-> arrives within 2 seconds is not recorded.
+> toward the point it asked for. Where no path arrives, the champion stops about 125 units ahead of where the server last placed it, or at the point where that is nearer, and stays there.
 
 <!-- holds from 1.0.0.108 up to 4.21.0.0 -->
 

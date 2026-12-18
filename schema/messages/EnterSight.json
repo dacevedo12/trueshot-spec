@@ -74,7 +74,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -83,7 +83,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -186,7 +186,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -195,7 +195,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -298,7 +298,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -307,7 +307,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -339,7 +339,7 @@
           }
         }
       ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a champion, a minion or another unit of their family only once this has named it; for a turret or any other building it does nothing, and it draws a turret regardless. The header names the unit."
+      "note": "A client draws a champion, a minion or another unit of their family only once this has named it; for a turret or any other building it does nothing, and it draws a turret regardless. The header names the unit."
     },
     {
       "from": "0.9.25.36",
@@ -411,7 +411,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -420,7 +420,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -451,8 +451,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -524,7 +523,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -533,7 +532,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -565,7 +564,7 @@
           }
         }
       ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a unit only once this has named it, except turrets, which it draws regardless; the header names the unit."
+      "note": "A client draws a unit only once this has named it, except turrets, which it draws regardless; the header names the unit."
     },
     {
       "from": "1.0.0.61",
@@ -636,7 +635,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -645,7 +644,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -676,8 +675,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -749,7 +747,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -758,7 +756,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -790,7 +788,7 @@
           }
         }
       ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a unit only once this has named it; whether it draws turrets regardless is not recorded. The header names the unit."
+      "note": "A client draws a unit only once this has named it, except turrets, which it draws regardless; the header names the unit."
     },
     {
       "from": "1.0.0.75",
@@ -861,7 +859,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -870,7 +868,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -901,8 +899,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see. The header names the unit."
+      ]
     },
     {
       "from": "1.0.0.81",
@@ -973,7 +970,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -982,7 +979,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1013,8 +1010,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see. The header names the unit."
+      ]
     },
     {
       "from": "1.0.0.82",
@@ -1085,7 +1081,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1094,7 +1090,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1125,8 +1121,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see. The header names the unit."
+      ]
     },
     {
       "from": "1.0.0.83",
@@ -1197,7 +1192,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1206,7 +1201,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1237,237 +1232,10 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see. The header names the unit."
+      ]
     },
     {
       "from": "1.0.0.86",
-      "until": "1.0.0.87",
-      "channel": "events",
-      "command": 59,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "view",
-          "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind other than a turret; for such a unit, a message that ends before it has no defined effect. For a turret or any other unit a client reads nothing of it.",
-          "fields": [
-            {
-              "name": "movementState",
-              "type": "record",
-              "present": {
-                "when": "remaining",
-                "unseen": "absent"
-              },
-              "note": "The unit's movement: its kind, a sync id, then a path for kinds 1 and 2, or a point and the way it faces for kind 3.",
-              "fields": [
-                {
-                  "name": "movementKind",
-                  "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at. A client reads nothing more for any other value.",
-                  "values": {
-                    "0": {
-                      "name": "nothing"
-                    },
-                    "1": {
-                      "name": "movingAtASpeed"
-                    },
-                    "2": {
-                      "name": "moving"
-                    },
-                    "3": {
-                      "name": "standing"
-                    }
-                  }
-                },
-                {
-                  "name": "syncId",
-                  "type": "u32",
-                  "note": "The number of this statement about the unit; a client takes a path or a point only where it is not behind the last one the unit took."
-                },
-                {
-                  "name": "movement",
-                  "type": "struct",
-                  "struct": "Movement",
-                  "note": "Every point after the first.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 2
-                  }
-                },
-                {
-                  "name": "movementAtSpeed",
-                  "type": "struct",
-                  "struct": "MovementAtSpeed",
-                  "note": "Where the unit is going, and how a server makes it travel. WaypointGroupAtSpeed carries the same shape.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 1,
-                    "unseen": "present"
-                  }
-                },
-                {
-                  "name": "atX",
-                  "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                },
-                {
-                  "name": "atZ",
-                  "type": "f32",
-                  "note": "Along the other ground axis.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                },
-                {
-                  "name": "facingX",
-                  "type": "f32",
-                  "note": "Which way it faces, along one ground axis.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                },
-                {
-                  "name": "facingZ",
-                  "type": "f32",
-                  "note": "Which way it faces, along the other.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                }
-              ]
-            }
-          ],
-          "present": {
-            "when": "remaining"
-          }
-        }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a unit only once this has named it; whether it draws turrets regardless is not recorded. The header names the unit."
-    },
-    {
-      "from": "1.0.0.87",
-      "until": "1.0.0.96",
-      "channel": "events",
-      "command": 59,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "view",
-          "type": "record",
-          "note": "Everything else a client needs to draw the unit.",
-          "fields": [
-            {
-              "name": "movementState",
-              "type": "record",
-              "present": {
-                "when": "remaining",
-                "unseen": "absent"
-              },
-              "note": "The unit's movement: its kind, a sync id, then a path for kinds 1 and 2, or a point and the way it faces for kind 3.",
-              "fields": [
-                {
-                  "name": "movementKind",
-                  "type": "u8",
-                  "note": "What follows the sync id: 0 nothing, 1 a path walked at a set speed, 2 a path, 3 a point the unit stands at.",
-                  "values": {
-                    "0": {
-                      "name": "nothing"
-                    },
-                    "1": {
-                      "name": "movingAtASpeed"
-                    },
-                    "2": {
-                      "name": "moving"
-                    },
-                    "3": {
-                      "name": "standing"
-                    }
-                  }
-                },
-                {
-                  "name": "syncId",
-                  "type": "u32",
-                  "note": "The number of this statement about the unit."
-                },
-                {
-                  "name": "movement",
-                  "type": "struct",
-                  "struct": "Movement",
-                  "note": "Every point after the first.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 2
-                  }
-                },
-                {
-                  "name": "movementAtSpeed",
-                  "type": "struct",
-                  "struct": "MovementAtSpeed",
-                  "note": "Where the unit is going, and how a server makes it travel. WaypointGroupAtSpeed carries the same shape.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 1,
-                    "unseen": "present"
-                  }
-                },
-                {
-                  "name": "atX",
-                  "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                },
-                {
-                  "name": "atZ",
-                  "type": "f32",
-                  "note": "Along the other ground axis.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                },
-                {
-                  "name": "facingX",
-                  "type": "f32",
-                  "note": "Which way it faces, along one ground axis.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                },
-                {
-                  "name": "facingZ",
-                  "type": "f32",
-                  "note": "Which way it faces, along the other.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                }
-              ]
-            }
-          ],
-          "present": {
-            "when": "remaining"
-          }
-        }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
-    },
-    {
-      "from": "1.0.0.96",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 59,
@@ -1536,7 +1304,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1545,7 +1313,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1577,7 +1345,7 @@
           }
         }
       ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a unit only once this has named it, except turrets, which it draws regardless; the header names the unit."
+      "note": "A client draws a unit only once this has named it, except turrets, which it draws regardless; the header names the unit."
     },
     {
       "from": "1.0.0.97",
@@ -1663,7 +1431,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1672,7 +1440,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1703,8 +1471,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -1790,7 +1557,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1799,7 +1566,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1830,8 +1597,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -1917,7 +1683,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1926,7 +1692,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -1957,8 +1723,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -2046,7 +1811,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2055,7 +1820,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2087,7 +1852,7 @@
           }
         }
       ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a unit only once this has named it; whether it draws turrets regardless is not recorded. The header names the unit. It carries no looks, shields, health or resource: those come from the messages that create the unit and from replication."
+      "note": "A client draws a unit only once this has named it, except turrets, which it draws regardless; the header names the unit. It carries no looks, shields, health or resource: those come from the messages that create the unit and from replication."
     },
     {
       "from": "1.0.0.111",
@@ -2207,7 +1972,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2216,7 +1981,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2247,8 +2012,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -2368,7 +2132,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2377,7 +2141,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2408,8 +2172,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -2529,7 +2292,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2538,7 +2301,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2569,8 +2332,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -2690,7 +2452,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2699,7 +2461,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2730,8 +2492,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
+      ]
     },
     {
       "from": "1.0.0.125",
@@ -2851,7 +2612,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2860,7 +2621,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -2891,8 +2652,7 @@
             "when": "remaining"
           }
         }
-      ],
-      "note": "What a server sends to bring a unit into what a client can see."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -3016,7 +2776,7 @@
                 {
                   "name": "atX",
                   "type": "f32",
-                  "note": "Along one ground axis, in world units; the height is the ground's.",
+                  "note": "Where the unit stands, along one ground axis, in world units; the height is the ground's.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -3025,7 +2785,7 @@
                 {
                   "name": "atZ",
                   "type": "f32",
-                  "note": "Along the other ground axis.",
+                  "note": "Where the unit stands, along the other ground axis, in world units.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -3057,7 +2817,7 @@
           }
         }
       ],
-      "note": "What a server sends to bring a unit into what a client can see. A client draws a unit only once this has named it, except turrets, which it draws regardless; the header names the unit."
+      "note": "A client draws a unit only once this has named it, except turrets, which it draws regardless; the header names the unit."
     },
     {
       "from": "1.0.0.127",
@@ -3173,7 +2933,8 @@
                   "present": {
                     "when": "movementKind",
                     "equals": 3
-                  }
+                  },
+                  "note": "Where the unit stands, along one ground axis, in world units."
                 },
                 {
                   "name": "atZ",
@@ -7741,238 +7502,6 @@
     },
     {
       "from": "4.2.0.2718",
-      "until": "4.3.0.495",
-      "channel": "events",
-      "command": 185,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "carried",
-          "type": "bits",
-          "size": 2,
-          "bits": [
-            {
-              "name": "size",
-              "width": 11,
-              "note": "How many bytes the messages below occupy in total."
-            },
-            {
-              "name": "unused",
-              "width": 5,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "messages",
-          "type": "array",
-          "size": "carried.size",
-          "items": {
-            "name": "message",
-            "type": "struct",
-            "struct": "CarriedMessage"
-          },
-          "note": "Whole messages of the same family, each behind its own length, that a client acts on as though they had arrived on their own."
-        },
-        {
-          "name": "itemCount",
-          "type": "u8",
-          "note": "How many items the unit holds."
-        },
-        {
-          "name": "items",
-          "type": "array",
-          "count": "itemCount",
-          "note": "The items themselves.",
-          "items": {
-            "name": "item",
-            "type": "struct",
-            "struct": "HeldItem"
-          }
-        },
-        {
-          "name": "view",
-          "type": "record",
-          "present": {
-            "when": "remaining"
-          },
-          "note": "Everything else a client needs to draw the unit.",
-          "fields": [
-            {
-              "name": "hasShields",
-              "type": "u8",
-              "note": "Whether the three figures below follow. A zero leaves them out.",
-              "values": {
-                "0": {
-                  "name": "no"
-                },
-                "1": {
-                  "name": "yes"
-                }
-              }
-            },
-            {
-              "name": "magicShield",
-              "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
-              "present": {
-                "when": "hasShields"
-              }
-            },
-            {
-              "name": "physicalShield",
-              "type": "f32",
-              "note": "How much turns aside the other.",
-              "present": {
-                "when": "hasShields"
-              }
-            },
-            {
-              "name": "shield",
-              "type": "f32",
-              "note": "How much turns aside either.",
-              "present": {
-                "when": "hasShields"
-              }
-            },
-            {
-              "name": "appearanceCount",
-              "type": "u32",
-              "note": "How many layers of look follow."
-            },
-            {
-              "name": "appearance",
-              "type": "array",
-              "count": "appearanceCount",
-              "note": "What the unit looks like, laid on in order.",
-              "items": {
-                "name": "layer",
-                "type": "struct",
-                "struct": "Appearance"
-              }
-            },
-            {
-              "name": "lookingAt",
-              "type": "u32",
-              "note": "What the unit is turned towards, or zero where it is turned towards a place instead."
-            },
-            {
-              "name": "lookKind",
-              "type": "u8",
-              "note": "What sort of thing it is turned towards."
-            },
-            {
-              "name": "lookX",
-              "type": "f32",
-              "note": "Which way the unit is turned, along one ground axis. The three together are a direction rather than a place."
-            },
-            {
-              "name": "lookY",
-              "type": "f32",
-              "note": "Which way it is turned, in height."
-            },
-            {
-              "name": "lookZ",
-              "type": "f32",
-              "note": "Which way it is turned, along the other ground axis."
-            },
-            {
-              "name": "movementState",
-              "type": "record",
-              "present": {
-                "when": "remaining"
-              },
-              "note": "Where the unit is and what it is doing on the ground.",
-              "fields": [
-                {
-                  "name": "movementKind",
-                  "type": "u8",
-                  "note": "What the unit is doing on the ground, and so which shape follows. A champion stated as standing, with the place and facing below, is drawn there with its name and health bar over it. One stated as moving is drawn at the first point of its path and walks the rest.",
-                  "values": {
-                    "0": {
-                      "name": "nothing"
-                    },
-                    "1": {
-                      "name": "movingAtASpeed"
-                    },
-                    "2": {
-                      "name": "moving"
-                    },
-                    "3": {
-                      "name": "standing"
-                    }
-                  }
-                },
-                {
-                  "name": "syncId",
-                  "type": "u32",
-                  "note": "The name this statement of movement answers to."
-                },
-                {
-                  "name": "movement",
-                  "type": "struct",
-                  "struct": "Movement",
-                  "note": "Where the unit is going. spec/movement.md says how a path is read.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 2
-                  }
-                },
-                {
-                  "name": "movementAtSpeed",
-                  "type": "struct",
-                  "struct": "MovementAtSpeed",
-                  "note": "Where the unit is going, and how a server makes it travel. WaypointGroupAtSpeed carries the same shape.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 1,
-                    "unseen": "present"
-                  }
-                },
-                {
-                  "name": "atX",
-                  "type": "f32",
-                  "note": "Where the unit stands, along one ground axis, in world units.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                },
-                {
-                  "name": "atZ",
-                  "type": "f32",
-                  "note": "Where it stands, along the other, in world units.",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                },
-                {
-                  "name": "facingX",
-                  "type": "f32",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                },
-                {
-                  "name": "facingZ",
-                  "type": "f32",
-                  "present": {
-                    "when": "movementKind",
-                    "equals": 3
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "note": "It states everything a client needs to draw the unit at once, and carries whole messages of the same family for anything a layout of its own cannot say."
-    },
-    {
-      "from": "4.3.0.495",
       "until": "4.4.0.1858",
       "channel": "events",
       "command": 185,

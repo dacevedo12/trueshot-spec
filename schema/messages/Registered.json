@@ -591,7 +591,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself. A client ignores it."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build. A client ignores it."
         },
         {
           "name": "proof",
@@ -606,7 +606,7 @@
           "note": "Unused; a server writes zero."
         }
       ],
-      "note": "Straight after a request a server sends one answer for every seat, and every one of them carries that request's build and proof back."
+      "note": "Straight after a request a server sends one answer for every seat, and every one of them carries that request's build and proof back. A client acts only on its own."
     },
     {
       "from": "1.0.0.151",
@@ -635,7 +635,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build."
         },
         {
           "name": "proof",
@@ -678,7 +678,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself. A client ignores it."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build. A client ignores it."
         },
         {
           "name": "proof",
@@ -722,7 +722,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build."
         },
         {
           "name": "proof",
@@ -765,7 +765,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself. A client ignores it."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build. A client ignores it."
         },
         {
           "name": "proof",
@@ -809,7 +809,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build."
         },
         {
           "name": "proof",
@@ -852,7 +852,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself. A client ignores it."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build. A client ignores it."
         },
         {
           "name": "proof",
@@ -896,7 +896,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build."
         },
         {
           "name": "proof",
@@ -939,7 +939,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself. A client ignores it."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build. A client ignores it."
         },
         {
           "name": "proof",
@@ -983,7 +983,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build."
         },
         {
           "name": "proof",
@@ -1026,7 +1026,7 @@
         {
           "name": "version",
           "type": "u32",
-          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the build itself. A client ignores it."
+          "note": "The build the client said it runs. Where the answer follows a request, a server writes the number that request carried, and otherwise the match's own build. A client ignores it."
         },
         {
           "name": "proof",

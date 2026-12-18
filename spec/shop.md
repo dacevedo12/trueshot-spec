@@ -362,8 +362,7 @@ Closing the shop sends nothing.
 
 > **In 1.0.0.58–1.0.0.60**
 >
-> Opening the shop sends `TutorialShopOpened`, in any match, except while the
-> shop is locked.
+> Opening the shop sends `TutorialShopOpened`, in any match. Outside the tutorial a click on the shopkeeper still opens a locked shop, and the player can still buy.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
@@ -391,27 +390,25 @@ Closing the shop sends nothing.
 
 > **In 1.0.0.96**
 >
-> Opening the shop sends `TutorialShopOpened`, in any match, except while the
-> shop is locked.
+> Opening the shop sends `TutorialShopOpened`, in any match. While the shop is locked its button does nothing, but outside the tutorial a click on the shopkeeper still opens it and the player can still buy.
 
 <!-- holds from 1.0.0.97 up to 1.0.0.110 -->
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> Opening the shop sends `TutorialShopOpened`, in any match, except while the shop is locked.
+> Opening the shop sends `TutorialShopOpened`, in any match.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
-> Opening the shop sends `TutorialShopOpened`, in any match, except while the
-> shop is locked.
+> Opening the shop sends `TutorialShopOpened`, in any match. Outside the tutorial a click on its button or on the shopkeeper still opens a locked shop, and the player can still buy.
 
 <!-- holds from 1.0.0.111 up to 1.0.0.126 -->
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> Opening the shop sends `TutorialShopOpened`, in any match, except while the shop is locked.
+> Opening the shop sends `TutorialShopOpened`, in any match.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -677,8 +674,7 @@ sells.
 
 > **In 1.0.0.58–1.0.0.60**
 >
-> A client asks only while the shop is not locked, with the champion dead or
-> near a shop of its side.
+> A client asks only with the champion dead or near a shop of its side.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
@@ -708,22 +704,19 @@ sells.
 
 > **In 1.0.0.96**
 >
-> A client asks only while the shop is not locked, with the champion dead or
-> near a shop of its side.
+> A client asks only with the champion dead or near a shop of its side.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
-> A client asks only while the shop is not locked, with the champion dead or
-> near a shop of its side.
+> A client asks only with the champion dead or near a shop of its side.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
-> A client asks only while the shop is not locked, with the champion dead or
-> near a shop of its side.
+> A client asks only with the champion dead or near a shop of its side, and in the tutorial only while the shop is not locked.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -854,8 +847,7 @@ sells.
 
 > **In 3.10**
 >
-> A client asks only while the shop is not locked, with the champion dead or
-> near a shop of its side.
+> A client asks only with the champion dead or near a shop of its side, and in the tutorial only while the shop is not locked.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 

@@ -16,22 +16,12 @@
     },
     {
       "from": "0.9.22.14",
-      "until": "0.9.25.24",
-      "channel": "events",
-      "command": 58,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": []
-    },
-    {
-      "from": "0.9.25.24",
       "until": "0.9.25.36",
       "channel": "events",
       "command": 58,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": [],
-      "note": "For any unit, a client hides, removes and moves nothing for it."
+      "fields": []
     },
     {
       "from": "0.9.25.36",
@@ -40,20 +30,11 @@
       "command": 58,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "fields": []
+      "fields": [],
+      "note": "It takes the health bar off the unit, unless that is the receiving client's own champion, until EnterLocalSight names the unit again."
     },
     {
       "from": "1.0.0.25",
-      "until": "1.0.0.61",
-      "channel": "events",
-      "command": 58,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [],
-      "note": "Sent for the receiving client's own champion, it changes nothing the client shows."
-    },
-    {
-      "from": "1.0.0.61",
       "until": "1.0.0.74",
       "channel": "events",
       "command": 58,
@@ -97,7 +78,7 @@
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
-      "note": "For any unit, it changes nothing the client shows."
+      "note": "It takes the health bar off the unit, unless that is the receiving client's own champion, until EnterLocalSight names the unit again."
     },
     {
       "from": "1.0.0.97",
@@ -208,7 +189,7 @@
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
-      "note": "It changes nothing a client shows for any unit, and a client ignores it while watching a match."
+      "note": "It takes the health bar off the unit, unless that is the receiving client's own champion, until EnterLocalSight names the unit again. A client ignores it while watching a match."
     },
     {
       "from": "1.0.0.141",
@@ -274,7 +255,7 @@
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
-      "note": "Sent for the receiving client's own champion, it changes nothing the client shows."
+      "note": "It takes the health bar off the unit, unless that is the receiving client's own champion, until EnterLocalSight names the unit again."
     },
     {
       "from": "3.7.0.328",
@@ -331,7 +312,7 @@
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
-      "note": "Sent for the receiving client's own champion, it changes nothing the client shows."
+      "note": "It takes the health bar off the unit, unless that is the receiving client's own champion, until EnterLocalSight names the unit again."
     },
     {
       "from": "4.5.0.260",
@@ -359,7 +340,7 @@
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client takes the unit named out of its local sight, whichever unit it is, and drops FloatingText, UnitText and the healing numbers over that unit until EnterLocalSight brings it back. In one mode of the client, which is not recorded, it ignores the message."
+      "note": "A client takes the unit named out of its local sight, whichever unit it is, and drops FloatingText, UnitText and the healing numbers over that unit until EnterLocalSight brings it back. A client playing a replay ignores it."
     },
     {
       "from": "4.18.0.271",

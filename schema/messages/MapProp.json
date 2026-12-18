@@ -50,7 +50,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the character the client loads the prop's art and sound under, written and padded as above."
+          "note": "The name of the character the client loads the prop's art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -126,7 +126,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name of the character the client loads the prop's art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -202,7 +203,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name of the character the client loads the prop's art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -278,7 +280,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name of the character the client loads the prop's art and sound under, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -396,7 +399,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name of the character the client loads the prop's art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -487,7 +491,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name of the character the client loads the prop's art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -607,7 +612,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name of the character the client loads the prop's art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -727,7 +733,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name of the character the client loads the prop's art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -851,7 +858,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the character the client loads the prop's art and sound under, written and padded as above."
+          "note": "The name of the character the client loads the prop's art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -1089,7 +1096,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -1208,7 +1215,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -1327,7 +1335,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -1446,7 +1455,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -1565,7 +1575,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -1684,7 +1695,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -1807,7 +1819,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -1926,7 +1938,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -2045,7 +2058,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -2164,7 +2178,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -2287,7 +2302,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -2407,7 +2422,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -2527,7 +2543,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -2655,7 +2672,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -2783,7 +2800,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -2911,7 +2928,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -3038,7 +3055,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -3166,7 +3184,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -3292,7 +3310,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ]
     },
@@ -3434,7 +3453,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
@@ -3577,7 +3596,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
@@ -3719,7 +3738,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
@@ -3861,7 +3881,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
@@ -4004,7 +4025,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
@@ -4118,7 +4139,8 @@
           "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about."
@@ -4238,7 +4260,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads its art and sound under, written and padded as above."
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
       "note": "The header carries zero or names the object this is about, and a client accepts either."

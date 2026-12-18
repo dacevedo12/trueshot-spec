@@ -1508,15 +1508,13 @@ further.
 
 > **In 4.4**
 >
-> A client reports how far loading has got with `LoadingProgress`, repeatedly
-> through loading.
+> A client reports how far loading has got with `LoadingProgress`, repeatedly through loading, and about every half second between `ClientReady` and `StartGame`. It waits for `StartGame` without limit while its connection lasts.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> A client reports how far loading has got with `LoadingProgress`, repeatedly
-> through loading.
+> A client reports how far loading has got with `LoadingProgress`, repeatedly through loading, and about every half second between `ClientReady` and `StartGame`. It waits for `StartGame` without limit while its connection lasts.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -2637,15 +2635,25 @@ A run carries:
 > - a `RegionAdded` for each region;
 > - at a server's choice, an `EnterLocalSight` for any of those units.
 
-<!-- holds from 0.9.22.14 up to 1.0.0.110 -->
+<!-- holds from 0.9.22.14 up to 0.9.25.36 -->
 
-> **In 0.9.22.14–1.0.0.109**
+> **In 0.9.22.14–0.9.25.35**
 >
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
 > - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
 > - a `RegionAdded` for each region;
 > - at a server's choice, an `EnterLocalSight` for any of those units.
+
+<!-- holds from 0.9.25.36 up to 1.0.0.110 -->
+
+> **In 0.9.25.36–1.0.0.109**
+>
+> - for each seat, `CreateChampion` followed by `Loadout`;
+> - for each turret, a `CreateTurret` and a `Replication` batch of its values;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
+> - a `RegionAdded` for each region;
+> - an `EnterLocalSight` for any of those units.
 
 <!-- holds from 1.0.0.110 up to 4.4.0.1858 -->
 
@@ -2655,7 +2663,7 @@ A run carries:
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
 > - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
 > - a `RegionAdded` for each region, and a `MapProp` for each prop;
-> - at a server's choice, an `EnterLocalSight` for any of those units.
+> - an `EnterLocalSight` for any of those units.
 
 <!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
 
@@ -2665,7 +2673,13 @@ A run carries:
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
 > - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate (see [Replication](replication.md));
 > - a `RegionAdded` for each region, and a `MapProp` for each prop;
-> - at a server's choice, an `EnterLocalSight` for any of those units.
+> - an `EnterLocalSight` for any of those units.
+
+<!-- holds from 0.9.25.36 up to 4.21.0.0 -->
+
+> **In 0.9.25.36–4.20**
+>
+> A server SHOULD send `EnterLocalSight` for each unit, the player's own champion aside, whose health bar that player is to see.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.140 -->
 
@@ -2735,211 +2749,199 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.24 -->
 
 > **In 0.9.22.14–0.9.25.23**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
 > **In 0.9.25.36–1.0.0.24**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
 > **In 1.0.0.25–1.0.0.60**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 1.0.0.61 up to 1.0.0.74 -->
 
 > **In 1.0.0.61–1.0.0.73**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 1.0.0.75 up to 1.0.0.86 -->
 
 > **In 1.0.0.75–1.0.0.85**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
 
-> **In 1.0.0.86**
+> **In 1.0.0.86–1.0.0.96**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
-
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
-
-> **In 1.0.0.87–1.0.0.95**
->
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
-
-> **In 1.0.0.96**
->
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 1.0.0.97 up to 1.0.0.110 -->
 
 > **In 1.0.0.97–1.0.0.109**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 1.0.0.111 up to 1.0.0.126 -->
 
 > **In 1.0.0.111–1.0.0.125**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.132 -->
 
 > **In 1.0.0.127–1.0.0.131**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 1.0.0.133 up to 1.0.0.140 -->
 
 > **In 1.0.0.133–1.0.0.139**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 1.0.0.141 up to 1.0.0.150 -->
 
 > **In 1.0.0.141–1.0.0.149**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 1.0.0.151 up to 3.03.0.198 -->
 
 > **In 1.0.0.151–3.02**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 3.04.0.78 up to 3.6.0.388 -->
 
 > **In 3.04–3.5**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 3.6**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 3.7.0.328 up to 3.10.0.237 -->
 
 > **In 3.7–3.9**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 3.11.0.306 up to 3.13.0.399 -->
 
 > **In 3.11–3.12**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
 
 > **In 3.14–4.3**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
 > **In 4.5–4.16**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 4.18.0.271 up to 4.20.0.315 -->
 
 > **In 4.18–4.19**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells.
+> Given only those, a client still enters play, showing its champion's health and resource.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
 >
-> Given only those, a client still enters play, showing its champion's portrait, health, resource and spells; [Vision](vision.md) says when it draws the champion on the field.
+> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -3234,7 +3236,7 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 4.17**
 >
-> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)). [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
+> A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading. A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)).
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

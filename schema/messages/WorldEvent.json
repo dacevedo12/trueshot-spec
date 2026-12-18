@@ -18237,7 +18237,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit the thing is credited to, or zero where none is."
+          "note": "The unit the thing is credited to, or zero where none is. On events 116 to 121 a player's client fails where it does not hold this unit, zero included."
         },
         {
           "name": "subject",
@@ -18894,7 +18894,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit the thing is credited to, or zero where none is."
+          "note": "The unit the thing is credited to, or zero where none is. On events 116 to 121 a player's client fails where it does not hold this unit, zero included."
         },
         {
           "name": "subject",
@@ -19552,7 +19552,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit the thing is credited to, or zero where none is."
+          "note": "The unit the thing is credited to, or zero where none is. On events 116 to 121 a player's client fails where it does not hold this unit, zero included."
         },
         {
           "name": "subject",
@@ -20213,7 +20213,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit the thing is credited to, or zero where none is."
+          "note": "The unit the thing is credited to, or zero where none is. On events 116 to 121 a player's client fails where it does not hold this unit, zero included."
         },
         {
           "name": "subject",
@@ -20871,7 +20871,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit the thing is credited to, or zero where none is."
+          "note": "The unit the thing is credited to, or zero where none is. On events 116 to 121 a player's client fails where it does not hold this unit, zero included."
         },
         {
           "name": "subject",
@@ -21559,7 +21559,7 @@
         {
           "name": "source",
           "type": "u32",
-          "note": "The unit the thing is credited to, or zero where none is."
+          "note": "The unit the thing is credited to, or zero where none is. On events 116 to 121 a player's client fails where it does not hold this unit, zero included."
         },
         {
           "name": "subject",
@@ -32141,7 +32141,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What sort of thing happened, and so which shape follows. Each name says what the sort is sent alongside, and each note what a client shows for it.",
+          "note": "What sort of thing happened, and so which shape follows. Each name says what the sort is sent alongside, and each note what a client shows for it. For 117, a client reads bytes 14 to 21 as addresses where the announcement's text calls for them, so a server sends no 117.",
           "values": {
             "0": {
               "name": "removed"

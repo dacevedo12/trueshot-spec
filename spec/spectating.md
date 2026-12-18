@@ -216,7 +216,7 @@
 > `StreamChunk`, on any channel, and drops every other message a server sends it
 > directly, `VersionSync` included. Of what a player's
 > client sends while joining, it sends only `JoinSide`, once the stream's own
-> `VersionSync` has played, then `GameOptions` and `ClientReady`: no
+> `VersionSync` has played, then `CharacterSelected` and `ClientReady`, with or without a `GameOptions` before them: no
 > `ClientVersion`, no `QueryStatus` and no `LoadingProgress`.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
@@ -261,15 +261,45 @@
 > number the client was started with as its player id: the client takes no
 > other answer as its own.
 
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> 1. A client answered on registration sends `StreamRequest`.
+
+<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+
+> **In 1.0.0.151–3.02**
+>
+> 1. A client answered on registration sends `StreamRequest`.
+
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
 > 1. A client answered on registration sends `StreamRequest`.
 
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> 1. A client answered on registration sends `StreamRequest`.
+
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
+>
+> 1. A client answered on registration sends `StreamRequest`.
+
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+
+> **In 3.14–4.3**
+>
+> 1. A client answered on registration sends `StreamRequest`.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
 >
 > 1. A client answered on registration sends `StreamRequest`.
 
@@ -684,7 +714,7 @@
 
 > **In 1.0.0.126**
 >
-> A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
+> A client takes nothing more of the stream after `VersionSync` until it begins to load, and nothing after `SpawnStart` until it has built the world, and goes on by itself afterwards.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -708,7 +738,7 @@
 
 > **In 3.03**
 >
-> A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
+> A client holds the stream back after `VersionSync` until it has loaded the map, and goes on by itself afterwards.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 

@@ -40,7 +40,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The character it is. Written and padded as above."
+          "note": "The character it is. It is padded with zero bytes to its width."
         },
         {
           "name": "side",

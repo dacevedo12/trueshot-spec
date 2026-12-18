@@ -646,6 +646,54 @@
     },
     {
       "from": "1.0.0.132",
+      "until": "1.0.0.133",
+      "channel": "events",
+      "command": 57,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "keepAnimating",
+              "width": 1,
+              "note": "Set to let the attack's animation play on after the stop."
+            },
+            {
+              "name": "forceCast",
+              "width": 1,
+              "note": "Set to make the attack land first where it has not already."
+            },
+            {
+              "name": "forceStop",
+              "width": 1,
+              "note": "Set to stop the attack outright; keepAnimating, forceCast and destroyMissile still apply, so an attack not yet landed lands first where forceCast is set."
+            },
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where what is stopped is a summoner spell."
+            },
+            {
+              "name": "destroyMissile",
+              "width": 1,
+              "note": "Set to destroy the attack's missile, where it has one."
+            },
+            {
+              "name": "unused",
+              "width": 3,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        }
+      ],
+      "note": "Where forceStop is clear, an attack whose spell cannot be cancelled as it winds up goes on until it has landed, and nothing else the message says has an effect. The unit keeps its target."
+    },
+    {
+      "from": "1.0.0.133",
       "until": "1.0.0.140",
       "channel": "events",
       "command": 57,
@@ -675,7 +723,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -722,7 +770,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -769,7 +817,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -816,7 +864,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -863,7 +911,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -911,7 +959,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -958,7 +1006,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -1006,7 +1054,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -1057,7 +1105,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -1108,7 +1156,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -1122,8 +1170,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -1161,7 +1208,7 @@
             {
               "name": "summonerSpell",
               "width": 1,
-              "note": "Set where the slot stopped is a summoner spell's."
+              "note": "Set where what is stopped is a summoner spell."
             },
             {
               "name": "destroyMissile",
@@ -1175,8 +1222,7 @@
             }
           ]
         }
-      ],
-      "note": "Whatever the flags, a client then clears the unit's attack."
+      ]
     },
     {
       "from": "4.18.0.271",

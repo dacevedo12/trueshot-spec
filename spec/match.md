@@ -38,8 +38,7 @@ against.
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> A client shows the speed `GameSpeed` sets over its champion. A client changes
-> nothing it shows for `StatTick`.
+> A client shows the speed `GameSpeed` sets over its champion. No unit advances for `StatTick`, and a client changes nothing it shows for it.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
@@ -105,93 +104,85 @@ against.
 
 > **In 1.0.0.140**
 >
-> A client shows the speed `GameSpeed` sets over its champion. A client changes
-> nothing it shows for `StatTick`.
+> A client shows the speed `GameSpeed` sets over its champion. No unit advances for `StatTick`, and a client changes nothing it shows for it.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
 >
-> A client shows the speed `GameSpeed` sets over its champion. A client changes
-> nothing it shows for `StatTick`.
+> A client shows the speed `GameSpeed` sets over its champion. No unit advances for `StatTick`, and a client changes nothing it shows for it.
 
 <!-- holds from 1.0.0.151 up to 3.03.0.198 -->
 
 > **In 1.0.0.151–3.02**
 >
-> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
+> No unit advances for `StatTick`, and a client changes nothing it shows for it. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
-> A client shows the speed `GameSpeed` sets over its champion. A client changes
-> nothing it shows for `StatTick`.
+> A client shows the speed `GameSpeed` sets over its champion. No unit advances for `StatTick`, and a client changes nothing it shows for it.
 
 <!-- holds from 3.04.0.78 up to 3.6.0.388 -->
 
 > **In 3.04–3.5**
 >
-> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
+> No unit advances for `StatTick`, and a client changes nothing it shows for it. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 3.6**
 >
-> A client shows the speed `GameSpeed` sets over its champion. A client changes
-> nothing it shows for `StatTick`.
+> A client shows the speed `GameSpeed` sets over its champion. No unit advances for `StatTick`, and a client changes nothing it shows for it.
 
 <!-- holds from 3.7.0.328 up to 3.10.0.237 -->
 
 > **In 3.7–3.9**
 >
-> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
+> No unit advances for `StatTick`, and a client changes nothing it shows for it. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
 >
-> A client shows the speed `GameSpeed` sets over its champion. A client changes
-> nothing it shows for `StatTick`.
+> A client shows the speed `GameSpeed` sets over its champion. No unit advances for `StatTick`, and a client changes nothing it shows for it.
 
 <!-- holds from 3.11.0.306 up to 3.13.0.399 -->
 
 > **In 3.11–3.12**
 >
-> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
+> No unit advances for `StatTick`, and a client changes nothing it shows for it. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
 >
-> A client shows the speed `GameSpeed` sets over its champion. A client changes
-> nothing it shows for `StatTick`.
+> A client shows the speed `GameSpeed` sets over its champion. No unit advances for `StatTick`, and a client changes nothing it shows for it.
 
 <!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
 
 > **In 3.14–4.3**
 >
-> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
+> No unit advances for `StatTick`, and a client changes nothing it shows for it. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
 >
-> A client shows the speed `GameSpeed` sets over its champion. A client changes
-> nothing it shows for `StatTick`.
+> A client shows the speed `GameSpeed` sets over its champion. No unit advances for `StatTick`, and a client changes nothing it shows for it.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
 > **In 4.5–4.16**
 >
-> A client changes nothing it shows for `StatTick`. Sent during a hold, `GameSpeed` takes effect as the match resumes.
+> No unit advances for `StatTick`, and a client changes nothing it shows for it. Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> A client shows the speed `GameSpeed` sets over its champion. A client changes
-> nothing it shows for `StatTick`.
+> A client shows the speed `GameSpeed` sets over its champion. No unit advances for `StatTick`, and a client changes nothing it shows for it.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -201,8 +192,6 @@ against.
 > the hold, and a `Resumed` after it changes nothing. One of 0 sent during a hold
 > leaves the match held. A `Resumed` that arrives while the speed is 0, held or
 > not, sets the match going at the speed it had when the last hold began.
->
-> No unit advances for `StatTick`.
 
 <!-- holds from 0.9.25.36 up to 1.0.0.25 -->
 
@@ -418,12 +407,6 @@ against.
 >
 > Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> No unit advances for `StatTick`.
-
 <!-- holds from 1.0.0.149 up to 1.0.0.150 -->
 
 > **In 1.0.0.149**
@@ -477,12 +460,6 @@ against.
 > **In 1.0.0.141**
 >
 > Sent during a hold, `GameSpeed` takes effect as the match resumes.
-
-<!-- holds from 1.0.0.150 up to 4.18.0.271 -->
-
-> **In 1.0.0.150–4.17**
->
-> No unit advances for `StatTick`.
 
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
@@ -893,229 +870,113 @@ against.
 > A client reads nothing from `Resumed`. Where the match is held, it goes on at
 > once at the speed it had, with no countdown and no announcement.
 
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+
+<!-- holds from 1.0.0.132 up to 4.21.0.0 -->
+
+> **In 1.0.0.132–4.20**
+>
+> Input a hold locked stays locked through the countdown and after it, until a `Resumed` that ends the hold at once arrives, so a server MUST send one as the countdown ends.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the
-> match stays held. A client shows the countdown only where the hold it ends had
-> its flag set, and ignores a `Resumed` with a countdown that arrives while one
-> runs.
+> A client shows the countdown only where the hold it ends had its flag set, and ignores a `Resumed` with a countdown that arrives while one runs. The pause panel stays open once the countdown ends, until a `Resumed` that ends the hold at once arrives, so a server SHOULD send one then.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the
-> match stays held. A client shows the countdown only for a tournament's hold. A
-> `Resumed` arriving while the match is not held leaves the match as it is.
-
-<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
-
-> **In 1.0.0.141–1.0.0.149**
->
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A client shows the countdown only for a tournament's hold. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.149 up to 1.0.0.150 -->
 
 > **In 1.0.0.149**
 >
-> A `Resumed` arriving while the match is not held leaves the match as it is.
+> A client shows the countdown only for a tournament's hold. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.148 up to 1.0.0.149 -->
 
 > **In 1.0.0.148**
 >
-> A `Resumed` arriving while the match is not held leaves the match as it is.
+> A client shows the countdown only for a tournament's hold. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.147 up to 1.0.0.148 -->
 
 > **In 1.0.0.147**
 >
-> A `Resumed` arriving while the match is not held leaves the match as it is.
+> A client shows the countdown only for a tournament's hold. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.146 up to 1.0.0.147 -->
 
 > **In 1.0.0.146**
 >
-> A `Resumed` arriving while the match is not held leaves the match as it is.
+> A client shows the countdown only for a tournament's hold. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.145 up to 1.0.0.146 -->
 
 > **In 1.0.0.145**
 >
-> A `Resumed` arriving while the match is not held leaves the match as it is.
+> A client shows the countdown only for a tournament's hold. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.144 up to 1.0.0.145 -->
 
 > **In 1.0.0.144**
 >
-> A `Resumed` arriving while the match is not held leaves the match as it is.
+> A client shows the countdown only for a tournament's hold. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.143 up to 1.0.0.144 -->
 
 > **In 1.0.0.143**
 >
-> A `Resumed` arriving while the match is not held leaves the match as it is.
+> A client shows the countdown only for a tournament's hold. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.142 up to 1.0.0.143 -->
 
 > **In 1.0.0.142**
 >
-> A `Resumed` arriving while the match is not held leaves the match as it is.
+> A client shows the countdown only for a tournament's hold. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.141 up to 1.0.0.142 -->
 
 > **In 1.0.0.141**
 >
-> A `Resumed` arriving while the match is not held leaves the match as it is.
+> A client shows the countdown only for a tournament's hold. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the
-> match stays held. A client shows the countdown only for a tournament's hold,
-> and ignores a `Resumed` with a countdown that arrives while one runs. A
-> `Resumed` arriving while the match is not held leaves the match as it is.
-
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
-
-> **In 1.0.0.151–3.02**
->
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A client shows the countdown only for a tournament's hold, and ignores a `Resumed` with a countdown that arrives while one runs. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the
-> match stays held. A client shows the countdown only for a tournament's hold,
-> and ignores a `Resumed` with a countdown that arrives while one runs. A
-> `Resumed` with a countdown that arrives while the match is not held leaves the
-> match as it is.
-
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
+> A client shows the countdown only for a tournament's hold, and ignores a `Resumed` with a countdown that arrives while one runs. A `Resumed` with a countdown that arrives while the match is not held leaves the match clock as it is.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 3.6**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the
-> match stays held. A client shows the countdown only for a tournament's hold,
-> and ignores a `Resumed` with a countdown that arrives while one runs. A
-> `Resumed` arriving while the match is not held leaves the match as it is.
+> A client shows the countdown only for a tournament's hold, and ignores a `Resumed` with a countdown that arrives while one runs. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
 >
-> `Resumed` ends the hold either at once or after a countdown the client shows,
-> during which the match stays held.
+> A client shows the countdown only for a tournament's hold.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
 >
-> `Resumed` ends the hold either at once or after a countdown, during which the
-> match stays held. A client shows the countdown only for a tournament's hold,
-> and ignores a `Resumed` with a countdown that arrives while one runs. A
-> `Resumed` arriving while the match is not held leaves the match as it is.
-
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
-
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
-
-> **In 4.4–4.20**
->
-> `Resumed` ends the hold either at once or after a countdown, during which the
-> match stays held.
-
-<!-- holds from 4.9.0.239 up to 4.10.0.369 -->
-
-> **In 4.9**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.8.0.189 up to 4.9.0.239 -->
-
-> **In 4.8**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.7.0.296 up to 4.8.0.189 -->
-
-> **In 4.7**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.6.0.193 up to 4.7.0.296 -->
-
-> **In 4.6**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.5.0.260 up to 4.6.0.193 -->
-
-> **In 4.5**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.16.0.238 up to 4.17.0.233 -->
-
-> **In 4.16**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.15.0.238 up to 4.16.0.238 -->
-
-> **In 4.15**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.14.0.362 up to 4.15.0.238 -->
-
-> **In 4.14**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.13.0.265 up to 4.14.0.362 -->
-
-> **In 4.13**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.12.0.356 up to 4.13.0.265 -->
-
-> **In 4.12**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.11.0.386 up to 4.12.0.356 -->
-
-> **In 4.11**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.10.0.369 up to 4.11.0.386 -->
-
-> **In 4.10**
->
-> Input stays locked during the countdown.
+> A client shows the countdown only for a tournament's hold, and ignores a `Resumed` with a countdown that arrives while one runs. A `Resumed` arriving while the match is not held leaves the match clock as it is.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -1212,30 +1073,6 @@ against.
 >
 > A client announces who resumed the match even where it was not held, and
 > announces nothing where `Resumed` names no one.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> Input stays locked during the countdown.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> Input stays locked during the countdown.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -1757,7 +1594,7 @@ against.
 
 > **In 4.20**
 >
-> A client sends `ClientFinished` for a `GameEnded` that arrives in play.
+> A client sends `ClientFinished` for each `GameEnded` that arrives in play, and leaves without sending it for one that arrives while the match still loads.
 
 <!-- holds from 1.0.0.123 up to 4.21.0.0 -->
 
@@ -2306,8 +2143,7 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason that means its player was away
-> shows that, and does not connect again.
+> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -2373,8 +2209,7 @@ against.
 > from registering to `StartGame`, with a spawn run that states the field as it
 > stands, and a `ClockSync`.
 >
-> A client the server drops with the reason that means its player was away
-> shows that, and does not connect again.
+> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -2767,13 +2602,6 @@ against.
 > `SpawnUnit` for a unit it does not hold whose `asset` is empty, and a
 > `SpawnFromBarracks` for a unit it does not hold whose `kind` is above 4.
 
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> A client sends `ReconnectedInMatch` as the connection is made, right after its
-> registration request, without waiting for the registration answer.
-
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
 > **In 1.0.0.86**
@@ -2847,10 +2675,9 @@ against.
 > **In 1.0.0.150**
 >
 > Where a setting of its own allows it, a client dropped during play connects
-> again at once by itself, for any reason but the one that means its player was
-> away, and shows its player that it is reconnecting while it does. Where that
+> again at once by itself, for any reason but 6, which means its player was away, and shows its player that it is reconnecting while it does. Where that
 > setting is off, it asks its player for the reason 0 whether to connect again,
-> and for any reason but that and the one that means its player was away shows
+> and for any reason but that and 6 shows
 > that it could not connect again.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
@@ -2880,26 +2707,16 @@ against.
 > **In 3.10**
 >
 > Where a setting of its own allows it, a client dropped during play connects
-> again at once by itself, for any reason but the one that means its player was
-> away, and shows its player that it is reconnecting while it does. Where that
+> again at once by itself, for any reason but 6, which means its player was away, and shows its player that it is reconnecting while it does. Where that
 > setting is off, it asks its player for the reason 0 whether to connect again,
-> and for any reason but that and the one that means its player was away shows
+> and for any reason but that and 6 shows
 > that it could not connect again.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A client sends `ReconnectedInMatch` as the connection is made, without waiting
-> for the registration answer.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
 >
-> A client sends `ReconnectedInMatch` as the connection is made, without
-> waiting for the registration answer, and only where the match is in play, so
-> never on its first connection.
+> A client sends `ReconnectedInMatch` as the `Registered` naming its own player id arrives, not as the connection is made, and only while the match is in play. A watching client sends none.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -2994,24 +2811,19 @@ against.
 
 > **In 4.17**
 >
-> A client whose connection drops before play begins leaves rather than
-> connecting again once it knows its own client id, and connects again before
-> then.
+> A client that loses its connection before `StartGame`, once it knows its own client id, closes without sending anything and does not connect again. One that does not know it yet connects again.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
 >
-> A client sends `ReconnectedInMatch` only on a connection made after it has
-> taken `StartGame`, so never on its first connection.
+> A client sends `ReconnectedInMatch` as the `Registered` naming its own player id arrives, not as the connection is made, and only while the match is in play. A watching client sends none.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
 >
-> A client sends `ReconnectedInMatch` as the connection is made, before any
-> `Registered`, and only while the match is in play and it is not playing a
-> replay.
+> A client sends `ReconnectedInMatch` as the `Registered` naming its own player id arrives, not as the connection is made, and only while the match is in play. A watching client sends none.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -3024,16 +2836,13 @@ against.
 > player was away shows that it could not connect again. A client registers again
 > on every connection it makes, a new one after a drop included.
 >
-> A client sends `ReconnectedInMatch` as the connection is made, before any
-> `Registered`, and only while the match is in play and it is not watching it.
+> A client sends `ReconnectedInMatch` as the `Registered` naming its own player id arrives, not as the connection is made, and only while the match is in play. A watching client sends none.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> A client dropped during play connects again by itself, registers again, and
-> sends `ReconnectedInMatch` as soon as the connection is made, straight after
-> its `Register`, without waiting for the registration answer.
+> A client dropped during play connects again by itself, registers again, and sends `ReconnectedInMatch` for each `Registered` naming its own player id that arrives in play, so the server's answer to the registration comes first, and a second such answer brings another.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

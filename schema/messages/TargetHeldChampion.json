@@ -570,7 +570,7 @@
           "note": "The champion being attacked."
         }
       ],
-      "note": "A client marks the unit only where target is its own champion and the unit is on the other side, drawing an indicator on the unit's health bar unless the unit's data turns it off; any other target clears the mark."
+      "note": "A client marks the unit only where target is its own champion and the unit is on the other side, and outlines a marked unit only where VersionSync's features set skillshotOutline; any other target clears the mark."
     },
     {
       "from": "3.11.0.306",

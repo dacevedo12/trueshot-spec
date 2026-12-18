@@ -86,12 +86,11 @@ A lasting effect sits in one of a unit's effect slots and shows on its icon row.
 >
 > A server lays a new look over a unit's own with `AppearancePushed`; looks stack, the newest showing, and `AppearancePopped` and `AppearanceCleared` take them away. `AnimationOverrides` has a unit play one set of movements wherever it would have played another.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.127 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.135 -->
 
-> **In 0.8.13.26–1.0.0.126**
+> **In 0.8.13.26–1.0.0.134**
 >
-> `AppearancePopped` takes away every look laid over the unit's own, not only
-> the newest.
+> `AppearancePopped` takes away every look laid over the unit's own, not only the newest.
 
 A server can also:
 

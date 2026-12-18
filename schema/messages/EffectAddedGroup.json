@@ -791,7 +791,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it has left to run from when it arrives, in seconds."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -863,7 +863,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -910,78 +911,6 @@
     },
     {
       "from": "1.0.0.132",
-      "until": "1.0.0.133",
-      "channel": "events",
-      "command": 108,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "kind",
-          "type": "u8",
-          "note": "What sort of effect it is."
-        },
-        {
-          "name": "effect",
-          "type": "u32",
-          "note": "Which effect, by the number its name gives."
-        },
-        {
-          "name": "runningFor",
-          "type": "f32",
-          "note": "How long it has already run, in seconds."
-        },
-        {
-          "name": "lasts",
-          "type": "f32",
-          "note": "How long it runs in total, in seconds."
-        },
-        {
-          "name": "count",
-          "type": "u8",
-          "note": "How many units follow."
-        },
-        {
-          "name": "entries",
-          "type": "array",
-          "count": "count",
-          "items": {
-            "name": "entriesEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "unit",
-                "type": "u32",
-                "note": "The unit carrying the effect."
-              },
-              {
-                "name": "caster",
-                "type": "u32",
-                "note": "The unit that put it there."
-              },
-              {
-                "name": "slot",
-                "type": "u8",
-                "note": "Which of the unit's effect slots it sits in."
-              },
-              {
-                "name": "stacks",
-                "type": "u8",
-                "note": "How many are stacked there."
-              },
-              {
-                "name": "hidden",
-                "type": "u8",
-                "note": "Whether the client keeps it off the unit's display."
-              }
-            ]
-          },
-          "note": "The units, one place each."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.133",
       "until": "1.0.0.138",
       "channel": "events",
       "command": 108,
@@ -1005,7 +934,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1076,7 +1006,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1148,7 +1079,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it has left to run, in seconds from when the message arrives: the whole run is runningFor plus lasts."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1220,7 +1151,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it has left to run, in seconds from when the message arrives."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1291,7 +1222,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it has left to run, in seconds from when the message arrives."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1367,7 +1298,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it has left to run, in seconds from when the message arrives."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1443,7 +1374,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it has left to run, in seconds from when the message arrives; with runningFor it makes the whole run."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1519,7 +1450,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1594,7 +1526,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1670,7 +1603,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it has left to run, in seconds: a client ends it that long after it arrives."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1746,7 +1679,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1822,7 +1756,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it runs in total, in seconds."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1898,7 +1832,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -1974,7 +1909,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it has left to run, in seconds: a client ends it that long after it arrives."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -2051,7 +1986,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it has left to run, in seconds."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -2127,7 +2062,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it has left to run, in seconds: a client ends it that long after it arrives."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -2203,7 +2138,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -2278,7 +2214,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",
@@ -2506,7 +2443,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it runs in total, in seconds."
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together."
         },
         {
           "name": "count",

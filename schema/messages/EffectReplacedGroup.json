@@ -1007,8 +1007,7 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it runs in total, in seconds."
+          "type": "f32"
         },
         {
           "name": "count",
@@ -1307,58 +1306,6 @@
     },
     {
       "from": "4.4.0.1858",
-      "until": "4.5.0.260",
-      "channel": "events",
-      "command": 30,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "runningFor",
-          "type": "f32",
-          "note": "How long the effect has already run, in seconds."
-        },
-        {
-          "name": "lasts",
-          "type": "f32",
-          "note": "How long it runs in total, in seconds."
-        },
-        {
-          "name": "count",
-          "type": "u8",
-          "note": "How many units follow."
-        },
-        {
-          "name": "entries",
-          "type": "array",
-          "count": "count",
-          "items": {
-            "name": "entriesEntry",
-            "type": "record",
-            "fields": [
-              {
-                "name": "unit",
-                "type": "u32",
-                "note": "The unit carrying the effect."
-              },
-              {
-                "name": "caster",
-                "type": "u32",
-                "note": "The unit that put it there."
-              },
-              {
-                "name": "slot",
-                "type": "u8",
-                "note": "Which of the unit's effect slots."
-              }
-            ]
-          },
-          "note": "The units, one place each."
-        }
-      ]
-    },
-    {
-      "from": "4.5.0.260",
       "until": "4.17.0.233",
       "channel": "events",
       "command": 30,
@@ -1372,7 +1319,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long the effect has left, in seconds: it ends this long after the message arrives, and runningFor does not shorten it."
         },
         {
           "name": "count",

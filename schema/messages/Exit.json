@@ -272,7 +272,7 @@
       "command": 150,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown or a BotKick whose first byte is 4. The header carries the client's own champion's net id.",
+      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown or a BotKick whose first byte is 4. The header names no object: it carries zero.",
       "fields": []
     },
     {
@@ -366,7 +366,7 @@
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown, or on a BotKick whose action is 4. The header names the client's own champion.",
+      "note": "A client sends it as it leaves as one abandoning the match: as its player confirms quitting or closes the window, as a reconnection fails, or on Shutdown, or on a BotKick whose action is 4.",
       "fields": []
     },
     {
@@ -422,7 +422,7 @@
       "command": 143,
       "direction": "clientToServer",
       "reliability": "reliable",
-      "note": "A client sends it only as it quits by abandoning the match; a match that reaches its end sends none. The header carries a value that is not zero, the same one ClientFinished's header carries; what it names is not recorded.",
+      "note": "A client sends it only as it quits by abandoning the match; a match that reaches its end sends none. The header names no object: it carries zero.",
       "fields": []
     },
     {

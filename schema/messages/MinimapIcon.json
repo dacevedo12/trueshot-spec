@@ -447,7 +447,8 @@
           "name": "border",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         }
       ]
     },
@@ -484,7 +485,8 @@
           "name": "border",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         }
       ]
     },
@@ -523,7 +525,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         }
       ],
       "note": "A client does nothing unless unit is a unit it holds that can be attacked."
@@ -563,7 +565,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         }
       ]
     },
@@ -602,7 +604,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         }
       ]
     },
@@ -641,7 +643,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         }
       ],
       "note": "A client does nothing unless unit is a unit it holds that can be attacked."
@@ -680,7 +682,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         }
       ]
     },
@@ -718,7 +720,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         }
       ]
     },
@@ -756,14 +758,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         },
         {
           "name": "borderScript",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring's own doings under, written and padded as above."
+          "note": "The name the client loads the ring's own doings under, padded with zero bytes to its width."
         }
       ]
     },
@@ -802,14 +804,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         },
         {
           "name": "borderScript",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring's own doings under, written and padded as above."
+          "note": "The name the client loads the ring's own doings under, padded with zero bytes to its width."
         }
       ],
       "note": "A client does nothing unless unit is a unit it holds that can be attacked."
@@ -873,14 +875,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring around the mark under, written and padded as above."
+          "note": "The name the client loads the ring around the mark under, padded with zero bytes to its width."
         },
         {
           "name": "borderScript",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads the ring's own doings under, written and padded as above."
+          "note": "The name the client loads the ring's own doings under, padded with zero bytes to its width."
         }
       ]
     }

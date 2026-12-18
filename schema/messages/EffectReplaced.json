@@ -610,8 +610,7 @@
         },
         {
           "name": "lasts",
-          "type": "f32",
-          "note": "How long it runs in total, in seconds."
+          "type": "f32"
         },
         {
           "name": "caster",
@@ -794,7 +793,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long it runs in total, in seconds."
+          "note": "How long the effect has left, in seconds: it ends this long after the message arrives, and runningFor does not shorten it."
         },
         {
           "name": "caster",
@@ -802,7 +801,7 @@
           "note": "The unit that put it there."
         }
       ],
-      "note": "It names no effect and puts nothing new in the slot: a client times again the effect the slot holds, from runningFor before the message arrived, and does nothing where the slot is empty."
+      "note": "It names no effect and puts nothing new in the slot: a client times again the effect the slot holds, from the moment the message arrives, and does nothing where the slot is empty."
     },
     {
       "from": "4.5.0.260",
@@ -824,7 +823,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long the effect has left, in seconds: it ends this long after the message arrives, and runningFor does not shorten it."
         },
         {
           "name": "caster",
@@ -854,7 +854,8 @@
         },
         {
           "name": "lasts",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long the effect has left, in seconds: it ends this long after the message arrives, and runningFor does not shorten it."
         },
         {
           "name": "caster",

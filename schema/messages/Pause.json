@@ -638,7 +638,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a client writes zero."
             }
           ]
         }
@@ -673,7 +673,7 @@
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused."
+              "note": "Unused; a client writes zero."
             }
           ]
         }
@@ -695,7 +695,7 @@
         {
           "name": "timeLeft",
           "type": "i32",
-          "note": "Whether a client sends zero is not recorded."
+          "note": "A client writes zero."
         },
         {
           "name": "how",
@@ -705,17 +705,16 @@
             {
               "name": "tournament",
               "width": 1,
-              "note": "Whether a client sends it clear is not recorded."
+              "note": "A client writes it clear."
             },
             {
               "name": "unused",
               "width": 7,
-              "note": "Unused. Whether a client writes zero is not recorded."
+              "note": "Unused; a client writes zero."
             }
           ]
         }
-      ],
-      "note": "Whether a client sends the same values in every Pause, as each field states, is not recorded."
+      ]
     },
     {
       "from": "4.18.0.271",

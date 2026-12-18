@@ -1017,7 +1017,7 @@
         {
           "name": "netId",
           "type": "u32",
-          "note": "Whether a receiving end attributes the text to this entity where the seat does not name one, and to the speaker the seat names where it names one, is not recorded."
+          "note": "The net id of the sender's champion. A client reads it only where clientId is 4294967295."
         },
         {
           "name": "localized",
@@ -1045,7 +1045,7 @@
         {
           "name": "textLength",
           "type": "u32",
-          "note": "The length of the text, counted in bytes and excluding the byte that ends it. A 4.17 client sends at most 255 bytes of text. Whether a client shows the text to its first zero byte is not recorded."
+          "note": "The length of the text, counted in bytes and excluding the byte that ends it. A 4.17 client sends at most 255 bytes of text. A client shows the text up to its first zero byte, whatever this says."
         },
         {
           "name": "params",

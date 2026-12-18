@@ -146,10 +146,8 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 
 > **In 1.0.0.140**
 >
-> `EnterSight` states the unit's shields and looks and, for a champion or a
-> minion, where it stands or which path it walks, and nothing of its health or
-> resource. A client reads every part of the body whatever its length, so a
-> server MUST NOT end one early.
+> `EnterSight` states the unit's shields and looks and where it stands or which path it walks, and nothing of its health or
+> resource. A client reads every part of the body whatever its length, so a server MUST NOT end one early. For a turret, an inhibitor, a nexus or a prop it reads nothing after the carried messages.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -190,15 +188,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > A client does not draw a champion that no `EnterSight` has placed. One `EnterSight` after the `CreateChampion` draws it, with its name over it.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
 
-> **In 1.0.0.86**
->
-> A client does not draw a champion that no `EnterSight` has placed. One `EnterSight` after the `CreateChampion` draws it, with its name over it.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
-
-> **In 1.0.0.96**
+> **In 1.0.0.86–1.0.0.96**
 >
 > A client does not draw a champion that no `EnterSight` has placed. One `EnterSight` after the `CreateChampion` draws it, with its name over it.
 
@@ -274,11 +266,23 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > A client does not draw a champion that no `EnterSight` has placed. One `EnterSight` after the `CreateChampion` draws it, with its name over it.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.36 up to 4.21.0.0 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.36–4.20**
 >
-> The `EnterSight` that draws a champion also puts its health bar over it.
+> A client draws its own champion's health bar once `EnterSight` has named it. Over any other champion, a minion or a monster it draws one only where both `EnterSight` and `EnterLocalSight` have named the unit, and over a turret only where `EnterLocalSight` has. `LeaveLocalSight` takes the bar away, except the own champion's, until `EnterLocalSight` names the unit again. `LeaveSight` takes away the unit and its bar, except a turret's, and a new `EnterSight` alone brings both back.
+
+<!-- holds from 1.0.0.74 up to 4.21.0.0 -->
+
+> **In 1.0.0.74–4.20**
+>
+> The bar shows the health `EnterLocalSight` carries, until a `Replication` batch changes it. Except over a turret, a bar needs a health of at least 0.01.
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> A client playing a replay or watching a match ignores `LeaveSight` and `LeaveLocalSight`.
 
 `EnterLocalSight` brings a unit into what one client alone can see.
 
@@ -433,12 +437,6 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> `LeaveLocalSight` changes nothing a client shows, whichever unit it names.
-
 <!-- holds from 1.0.0.74 up to 1.0.0.75 -->
 
 > **In 1.0.0.74**
@@ -447,12 +445,6 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > its own champion included: one no `EnterLocalSight` has brought in, or one
 > `LeaveLocalSight` has taken out, until an `EnterLocalSight` brings it back.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
-
-> **In 1.0.0.86–1.0.0.96**
->
-> `LeaveLocalSight` changes nothing a client shows, whichever unit it names.
-
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -460,8 +452,7 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > A client shows no `FloatingText` in slot 0, no `UnitText` and no healing
 > numbers over a unit not in its local sight, its own champion included: one no
 > `EnterLocalSight` has brought in, or one `LeaveLocalSight` has taken out,
-> until an `EnterLocalSight` brings it back. A client playing a replay ignores
-> `LeaveLocalSight`.
+> until an `EnterLocalSight` brings it back.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -615,8 +606,7 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 
 > **In 4.20**
 >
-> `LeaveLocalSight` takes a unit out of what one client alone can see, and
-> leaves it held.
+> `LeaveLocalSight` takes a unit out of what one client alone can see, and leaves it held.
 
 ## Regions
 
@@ -1282,7 +1272,7 @@ another, so what a client knows is whatever a server sends it.
 
 > **In 1.0.0.99–1.0.0.102**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.98 up to 1.0.0.99 -->
 
@@ -1300,65 +1290,62 @@ another, so what a client knows is whatever a server sends it.
 
 > **In 1.0.0.109**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.108 up to 1.0.0.109 -->
 
 > **In 1.0.0.108**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.107 up to 1.0.0.108 -->
 
 > **In 1.0.0.107**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.106 up to 1.0.0.107 -->
 
 > **In 1.0.0.106**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.105 up to 1.0.0.106 -->
 
 > **In 1.0.0.105**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.104 up to 1.0.0.105 -->
 
 > **In 1.0.0.104**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.103 up to 1.0.0.104 -->
 
 > **In 1.0.0.103**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` announces a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
-> `ItemAdded` announces a purchase only for the client's own champion; an ally's
-> purchase is called out where the message asks for it. `InventorySlot`
+> `ItemAdded` announces a purchase only for the client's own champion. `InventorySlot`
 > announces no purchase.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
-> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
-> champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
 >
-> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own
-> champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.139 up to 1.0.0.140 -->
 
@@ -1388,13 +1375,13 @@ another, so what a client knows is whatever a server sends it.
 
 > **In 1.0.0.134**
 >
-> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.133 up to 1.0.0.134 -->
 
 > **In 1.0.0.133**
 >
-> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1553,31 +1540,31 @@ another, so what a client knows is whatever a server sends it.
 
 > **In 1.0.0.131**
 >
-> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.130 up to 1.0.0.131 -->
 
 > **In 1.0.0.130**
 >
-> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.129 up to 1.0.0.130 -->
 
 > **In 1.0.0.129**
 >
-> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.128 up to 1.0.0.129 -->
 
 > **In 1.0.0.128**
 >
-> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.128 -->
 
 > **In 1.0.0.127**
 >
-> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
+> `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -1873,8 +1860,7 @@ A client also acts on what it is told about a unit it holds but cannot see:
 > A client drops `UnitText`, and `FloatingText` other than errors, over a unit
 > `LeaveLocalSight` has taken out of its local sight, its own champion included,
 > until an `EnterLocalSight` brings it back, and shows no healing numbers over
-> its own champion while that champion is out. A client playing a replay
-> ignores `LeaveLocalSight`.
+> its own champion while that champion is out.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -1882,8 +1868,7 @@ A client also acts on what it is told about a unit it holds but cannot see:
 >
 > While `LeaveLocalSight` has its own champion out of its local sight, until an
 > `EnterLocalSight` brings it back, a client drops `UnitText` naming that
-> champion and shows no healing numbers over it. A client playing back a stream
-> ignores `LeaveLocalSight`.
+> champion and shows no healing numbers over it.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 

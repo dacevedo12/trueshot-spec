@@ -400,8 +400,8 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 > client sees of the cast; there is nothing else to send it. A client applies
 > the cost and the cooldown only where the record names the caster. As the cast
 > lets go, a client starts the slot's cooldown from the record, where that is
-> longer than what remains, spends the record's cost, and launches the record's
-> missile itself while the caster is in view.
+> longer than what remains, shows the record's cost as spent, and launches the record's
+> missile itself while the caster is in view. The caster's mana changes only as replication states it.
 >
 > A cast the client takes also places the caster at the record's launch point,
 > unless the record says to keep it, so a server sends where the caster stands.
@@ -424,8 +424,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 > client sees of the cast; there is nothing else to send it. A client applies
 > the cost and the cooldown only where the record names the caster. As the cast
 > lets go, a client starts the slot's cooldown from the record, where that is
-> longer than what remains, spends the record's cost, and launches the record's
-> missile itself while the caster is in view.
+> longer than what remains, spends the record's cost, and launches the record's missile itself while the caster is in view. It spends nothing for a basic attack, nor where the slot's spell is toggled on at that moment.
 >
 > A cast the client takes also places the caster at the record's launch point,
 > unless the record says to keep it, so a server sends where the caster stands.

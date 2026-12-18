@@ -60,6 +60,12 @@
 >
 > A server lights up parts of the screen and units with `HudHighlighted`, `HudHighlightToggled`, `UiHighlight`, `UnitHighlighted` and `UnitHighlightRemoved`.
 
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A server MUST NOT send a `UiHighlight` showing an element above 14: a client fails on one.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**

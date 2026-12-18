@@ -37,12 +37,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "The sort of damage that finished it."
+          "note": "The sort of damage that finished it. It has no effect in UnitDied or ChampionDied."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Where that damage came from."
+          "note": "Where that damage came from. It has no effect in UnitDied or ChampionDied."
         },
         {
           "name": "stayDown",
@@ -75,7 +75,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of death this is. In UnitDied a client tells 1 apart from every other value, without changing which unit it credits with the kill; what that changes on screen is not recorded."
+          "note": "What sort of death this is. In a UnitDied naming a unit a client does not hold, where it holds killer, 1 is a minion killed, any other value a monster."
         },
         {
           "name": "killer",
@@ -85,12 +85,12 @@
         {
           "name": "damageType",
           "type": "u8",
-          "note": "The sort of damage that finished it."
+          "note": "The sort of damage that finished it. It has no effect in UnitDied or ChampionDied."
         },
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "Where that damage came from."
+          "note": "Where that damage came from. It has no effect in UnitDied or ChampionDied."
         },
         {
           "name": "stayDown",

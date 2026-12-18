@@ -11,7 +11,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client ignores it unless it shows the capture point panel. A client keeps one record per point, making every point up to this one, and projects each from value and rate as time passes.",
+      "note": "A client draws its capture point panel once one of these has named a point, on any map. A client keeps one record per point, making every point up to this one, and projects each from value and rate as time passes.",
       "fields": [
         {
           "name": "value",
