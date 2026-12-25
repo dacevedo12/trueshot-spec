@@ -1,0 +1,128 @@
+{
+  "$schema": "../meta/message.json",
+  "message": "UnitHealed",
+  "system": "interface",
+  "note": "What a server sends as a unit is healed. A client does nothing with it: the health itself travels in Replication. The header names the unit healed.",
+  "revisions": [
+    {
+      "from": "1.0.0.110",
+      "until": "1.0.0.111",
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "command": 125,
+      "fields": [
+        {
+          "name": "mostHealth",
+          "type": "f32",
+          "note": "The unit's greatest health."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much health the unit was given."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.111",
+      "until": "1.0.0.117",
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "command": 126,
+      "fields": [
+        {
+          "name": "mostHealth",
+          "type": "f32",
+          "note": "The unit's greatest health."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much health the unit was given."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.117",
+      "until": "1.0.0.119",
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "command": 127,
+      "fields": [
+        {
+          "name": "mostHealth",
+          "type": "f32",
+          "note": "The unit's greatest health."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much health the unit was given."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.119",
+      "until": "1.0.0.124",
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "command": 128,
+      "fields": [
+        {
+          "name": "mostHealth",
+          "type": "f32",
+          "note": "The unit's greatest health."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much health the unit was given."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.124",
+      "until": "1.0.0.132",
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "command": 132,
+      "fields": [
+        {
+          "name": "mostHealth",
+          "type": "f32",
+          "note": "The unit's greatest health."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much health the unit was given."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.132",
+      "until": "1.0.0.138",
+      "channel": "events",
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "command": 133,
+      "fields": [
+        {
+          "name": "mostHealth",
+          "type": "f32",
+          "note": "The unit's greatest health."
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much health the unit was given."
+        }
+      ]
+    }
+  ]
+}

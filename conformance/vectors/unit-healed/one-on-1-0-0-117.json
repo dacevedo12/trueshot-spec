@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "UnitHealed",
+  "version": "1.0.0.117",
+  "note": "Laid out as a 1.0.0.117 client takes it.",
+  "bytes": "7f010000400040e74400002a42",
+  "fields": {
+    "command": 127,
+    "netId": 1073741825,
+    "mostHealth": 1850,
+    "amount": 42.5
+  }
+}
