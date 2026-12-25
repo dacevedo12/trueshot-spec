@@ -65,6 +65,12 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > How long a swing takes comes from the champion's data and its attack speed.
 
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 1.0.0.126, 4.17–4.20**
+>
+> The swing's slot is 64 or more, one for each of the attacks a unit has; a client takes any other as 64. `Attack` and `AttackFrom` each play one swing of a champion or a turret, and start a minion striking the same target again and again on its own.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,
      from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
@@ -291,6 +297,12 @@ A server reports damage with `Damage`.
 >
 > A unit's death is `UnitDied`, a champion's `ChampionDied`, a building's `BuildingDied`, and an inhibitor's `InhibitorDied`. `ForceDeath` puts a unit into its death.
 
+<!-- holds from 1.0.0.117 up to 4.21.0.0 -->
+
+> **In 1.0.0.117–4.20**
+>
+> A turret's death is `UnitDied`, not `BuildingDied`.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97 -->
@@ -406,7 +418,7 @@ A server reports damage with `Damage`.
 
 > **In 4.20**
 >
-> A server also reports a death for what a client draws on its map with `UnitDiedOnMap`.
+> A minion's or a monster's death is `UnitDiedOnMap` instead, which a client takes as it takes `UnitDied`. A server sends one of the two for a death, not both.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -424,6 +436,18 @@ A server reports damage with `Damage`.
 ## Coming back
 
 `Revived` puts a champion back on the field.
+
+<!-- holds from 1.0.0.117 up to 4.21.0.0 -->
+
+> **In 1.0.0.117–4.20**
+>
+> A server sends `Revived` as the champion's time down ends.
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
+>
+> Both bring the champion back with full health, the resource they carry, and its level, experience, spells and gold as they were.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.96 up to 1.0.0.97 -->

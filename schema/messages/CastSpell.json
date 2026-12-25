@@ -2984,7 +2984,7 @@
         {
           "name": "target",
           "type": "u32",
-          "note": "The network object aimed at, or zero where the cast is aimed at ground."
+          "note": "The unit aimed at, or zero where the spell is aimed and not at a unit; for a spell that takes no aim, the caster itself, with its own position in both points."
         }
       ]
     }

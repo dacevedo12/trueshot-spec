@@ -3159,7 +3159,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads both a speed and a part of the missile's life spent. Whether a client takes the ground's height for endY, or moves a trail on by an age, is not recorded. The header names the unit casting, as the casting inside does."
+      "note": "A client reads both a speed and a part of the missile's life spent. Whether a client takes the ground's height for endY, or moves a trail on by an age, is not recorded. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.127",
@@ -3455,7 +3455,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. The header names the unit casting, as the casting inside does."
+      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.133",
@@ -3910,7 +3910,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the unit casting, as the casting inside does."
+      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.141",
@@ -4064,7 +4064,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.144",
@@ -4218,7 +4218,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.147",
@@ -4372,7 +4372,7 @@
           "note": "A client does not read it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.148",
@@ -4526,7 +4526,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.149",
@@ -4680,7 +4680,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.150",
@@ -4834,7 +4834,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the unit casting, as the casting inside does."
+      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.7.0.328",
@@ -4988,7 +4988,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.8.0.226",
@@ -5142,7 +5142,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.9.0.491",
@@ -5306,7 +5306,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "The header names the unit casting, as the casting inside does."
+      "note": "The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.10.0.237",
@@ -5470,7 +5470,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the unit casting, as the casting inside does."
+      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.11.0.306",
@@ -5634,7 +5634,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the unit casting, as the casting inside does."
+      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.13.0.399",
@@ -5798,7 +5798,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the unit casting, as the casting inside does."
+      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "4.5.0.260",
@@ -6598,7 +6598,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has already turned off something it struck."
+              "note": "Set where the missile has bounced. A missile that flies straight then flies back to its caster, and end and facing have no effect. It does nothing for any other missile."
             },
             {
               "name": "unused",
@@ -6614,7 +6614,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the header names a missile the client holds, the message updates that missile; otherwise it creates one, and the header can carry zero or name the unit casting."
+      "note": "Where the header names a missile the client holds, the message updates that missile; otherwise it creates one, under the id the casting inside gives it."
     }
   ]
 }

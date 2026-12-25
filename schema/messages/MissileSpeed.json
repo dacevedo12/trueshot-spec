@@ -91,12 +91,12 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "The new speed, in world units a second."
+          "note": "What is added to the missile's speed, once, in world units a second, as MissileState's speedChange."
         },
         {
           "name": "delay",
           "type": "f32",
-          "note": "How long before it applies, in seconds."
+          "note": "When the change applies, in seconds from when the client created the missile, as MissileState's speedChangeTime. Each message replaces any change still to come."
         }
       ]
     }

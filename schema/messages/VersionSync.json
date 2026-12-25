@@ -782,14 +782,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, CLASSIC, padded with zero bytes to its width."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -828,14 +828,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, CLASSIC, padded with zero bytes to its width."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -874,14 +874,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -920,14 +920,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -971,7 +971,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -1015,7 +1015,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -1118,7 +1118,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -1216,14 +1216,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -1325,14 +1325,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -1433,14 +1433,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -1542,14 +1542,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -1656,14 +1656,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -1769,14 +1769,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -1882,14 +1882,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -2040,14 +2040,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -2177,14 +2177,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -2315,14 +2315,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -2482,14 +2482,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -2649,14 +2649,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -2817,14 +2817,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -2989,14 +2989,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -3196,14 +3196,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -3439,14 +3439,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -3694,14 +3694,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -3954,14 +3954,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -4222,14 +4222,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -4490,14 +4490,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -4772,14 +4772,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -5061,14 +5061,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "teamName",
@@ -5370,14 +5370,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -5717,14 +5717,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -6059,14 +6059,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -6411,14 +6411,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -6796,14 +6796,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -7182,14 +7182,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -7567,14 +7567,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -7952,14 +7952,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -8332,14 +8332,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -8709,14 +8709,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -9100,14 +9100,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -9491,14 +9491,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "variants",
@@ -9882,14 +9882,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "platform",
@@ -10276,14 +10276,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "platform",
@@ -10689,14 +10689,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "platform",
@@ -11099,14 +11099,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "platform",
@@ -11530,14 +11530,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "platform",
@@ -11963,14 +11963,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "platform",
@@ -12193,14 +12193,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 4.17.0.242 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
         },
         {
           "name": "mode",
           "type": "string",
           "encoding": "utf8",
           "size": 128,
-          "note": "Which way the match is played, padded with zero bytes to its width."
+          "note": "Which way the match is played, padded with zero bytes to its width: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others."
         },
         {
           "name": "platform",

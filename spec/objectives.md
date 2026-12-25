@@ -226,13 +226,13 @@ A camp is a group of units that belong to no side.
 
 > **In 0.8.13.26–0.9.25.23**
 >
-> `ClientEvent` tells one client something happened that concerns a unit. It names a sort, from one table of events, and the sort settles the rest of the message and what a client shows.
+> `ClientEvent` tells one client something happened that concerns a unit. It names a sort, from one table of events of which each message lists those it carries, and the sort settles the rest of the message and what a client shows.
 
 <!-- holds from 0.9.25.24 up to 4.21.0.0 -->
 
 > **In 0.9.25.24–4.20**
 >
-> `WorldEvent` says something happened that the whole match is told about: the match's welcome and its first notices, minions coming out, an inhibitor or a great monster falling, a player leaving. `ClientEvent` tells one client something happened that concerns a unit. Each names a sort, from one table of events, and the sort settles the rest of the message and what a client shows.
+> `WorldEvent` says something happened that the whole match is told about: the match's welcome and its first notices, minions coming out, an inhibitor or a great monster falling, a player leaving. `ClientEvent` tells one client something happened that concerns a unit. Each names a sort, from one table of events of which each message lists those it carries, and the sort settles the rest of the message and what a client shows.
 
 <!-- holds from 1.0.0.124 up to 1.0.0.135 -->
 

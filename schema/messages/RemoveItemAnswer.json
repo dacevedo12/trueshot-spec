@@ -640,12 +640,12 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot."
+          "note": "Which slot. A client changes nothing from 39 up."
         },
         {
           "name": "left",
           "type": "u8",
-          "note": "How many of the item remain in it."
+          "note": "How many are left in the slot; zero empties it, item and charges cleared. Either way a client cancels any spell or action its player had picked."
         },
         {
           "name": "how",

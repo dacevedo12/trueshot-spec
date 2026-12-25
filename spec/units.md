@@ -231,4 +231,68 @@ Each kind of object has its own message:
 
 None of them changes what a player sees.
 
+<!-- holds from 1.0.0.119 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.17, 4.20**
+>
+> ## Kinds of minion
+
+<!-- holds from 1.0.0.119 up to 4.13.0.265 -->
+
+> **In 1.0.0.119–4.12**
+>
+> A minion's `kind`:
+>
+> | Kind | Minion |
+> | ---- | ------ |
+> | 0    | Melee  |
+> | 1    | Caster |
+> | 2    | Siege  |
+> | 3    | Super  |
+
+<!-- holds from 4.13.0.265 up to 4.15.0.238 -->
+
+> **In 4.13–4.14**
+>
+> A minion's `kind`:
+>
+> | Kind | Minion |
+> | ---- | ------ |
+> | 0    | Super  |
+> | 1    | Melee  |
+> | 2    | Siege  |
+> | 3    | Caster |
+
+<!-- holds from 4.15.0.238 up to 4.18.0.271 -->
+
+> **In 4.15–4.17**
+>
+> A minion's `kind`:
+>
+> | Kind | Minion |
+> | ---- | ------ |
+> | 0    | Melee  |
+> | 1    | Super  |
+> | 2    | Siege  |
+> | 3    | Caster |
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A minion's `kind`:
+>
+> | Kind | Minion |
+> | ---- | ------ |
+> | 0    | Super  |
+> | 1    | Melee  |
+> | 2    | Caster |
+> | 4    | Siege  |
+
+<!-- holds from 1.0.0.119 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.17, 4.20**
+>
+> A side sends out super minions once an inhibitor of the other side has fallen.
+
 <!-- messages -->

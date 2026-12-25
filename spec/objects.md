@@ -660,6 +660,11 @@ Among the identifiers with that top byte are these:
 > | `Barracks_T2_L1`                | 1, 10     |
 > | `Barracks_T2_R1`                | 1, 10     |
 > | `__P_Order_Spawn_Barracks__C01` | 1         |
+> | `__P_Order_Spawn_Barracks__L01` | 1         |
+> | `__P_Order_Spawn_Barracks__R01` | 1         |
+> | `__P_Chaos_Spawn_Barracks__C01` | 1         |
+> | `__P_Chaos_Spawn_Barracks__L01` | 1         |
+> | `__P_Chaos_Spawn_Barracks__R01` | 1         |
 > | `ChaosShop01`                   | 12        |
 > | `chaosShop01`                   | 1, 8, 10  |
 > | `HQ_T1`                         | 1, 10, 12 |
@@ -680,6 +685,11 @@ Among the identifiers with that top byte are these:
 > | `Barracks_T2_L1`                | 1, 10, 11     |
 > | `Barracks_T2_R1`                | 1, 10, 11     |
 > | `__P_Order_Spawn_Barracks__C01` | 1, 11         |
+> | `__P_Order_Spawn_Barracks__L01` | 1, 11         |
+> | `__P_Order_Spawn_Barracks__R01` | 1, 11         |
+> | `__P_Chaos_Spawn_Barracks__C01` | 1, 11         |
+> | `__P_Chaos_Spawn_Barracks__L01` | 1, 11         |
+> | `__P_Chaos_Spawn_Barracks__R01` | 1, 11         |
 > | `ChaosShop01`                   | 12            |
 > | `chaosShop01`                   | 1, 8, 10, 11  |
 > | `HQ_T1`                         | 1, 10, 11, 12 |
@@ -1276,3 +1286,17 @@ A particle's name includes its extension, so the number comes from
 | `L_HAND`                  | `0x0725E844` |
 
 A server MUST name each such thing by the number its name gives.
+
+<!-- holds from 1.0.0.149 up to 4.21.0.0 -->
+
+> **In 1.0.0.149–4.20**
+>
+> A set of art and sound, the `package` of a cast, an effect or a group of particles, goes by a number of another kind. It comes from the name of a look, which is `[character]`, then the character's name, then the look's number in two digits, all in lower case: `[character]ezreal00` for Ezreal's first look, `[character]ezreal01` for the next.
+>
+> ```text
+> number = 0
+> for each byte b of the name:
+>     number = number * 65599 + b
+> ```
+>
+> Every step is worked in 32 bits. `[character]ezreal00` gives 0x9C0CB5A2, and `[character]ezreal01` gives 0x9C0CB5A3.

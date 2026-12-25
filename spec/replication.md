@@ -2171,6 +2171,121 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## Values stated by messages of their own
 
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> ## What a unit is doing
+
+<!-- holds from 1.0.0.126 up to 1.0.0.129, from 1.0.0.132 up to 3.04.0.78 -->
+
+> **In 1.0.0.126–1.0.0.128, 1.0.0.132–3.03**
+>
+> The set of bits saying what a champion is doing is the first value of group 1. A champion free to move, strike and cast has 0x7.
+
+<!-- holds from 1.0.0.129 up to 1.0.0.132 -->
+
+> **In 1.0.0.129–1.0.0.131**
+>
+> The set of bits saying what a champion is doing is the first value of group 1. A champion free to move, strike and cast has 0xF.
+
+<!-- holds from 3.04.0.78 up to 4.15.0.238 -->
+
+> **In 3.04–4.14**
+>
+> The set of bits saying what a champion is doing is the first value of group 1. A champion free to move, strike and cast has 0x400007.
+
+<!-- holds from 4.15.0.238 up to 4.21.0.0 -->
+
+> **In 4.15–4.20**
+>
+> The set of bits saying what a champion is doing is the first value of group 1. A champion free to move, strike and cast has 0x800007.
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
+>
+> A champion, a minion and a turret all start at 0x800007, as does a champion brought back.
+>
+> | Bit | Set where the unit                               |
+> | --- | ------------------------------------------------ |
+> | 0   | can strike                                       |
+> | 1   | can cast                                         |
+> | 2   | can move                                         |
+> | 3   | is held in place, whatever bit 2 says            |
+> | 4   | is hidden from the other side                    |
+> | 6   | is taunted                                       |
+> | 7   | is afraid                                        |
+> | 8   | is running away                                  |
+> | 9   | is kept from casting, whatever bit 1 says        |
+> | 10  | is asleep                                        |
+> | 11  | sees only what is near it                        |
+> | 12  | passes through other units                       |
+> | 15  | is charmed                                       |
+> | 16  | is not drawn                                     |
+> | 17  | has its particles drawn even where bit 16 is set |
+> | 22  | is slowed                                        |
+> | 23  | can be picked with the cursor                    |
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A champion, a minion and a turret all start at 0x7, as does a champion brought back.
+>
+> | Bit | Set where the unit                               |
+> | --- | ------------------------------------------------ |
+> | 0   | can strike                                       |
+> | 1   | can cast                                         |
+> | 2   | can move                                         |
+> | 3   | is hidden from the other side                    |
+> | 5   | is taunted                                       |
+> | 6   | is afraid                                        |
+> | 7   | is kept from casting, whatever bit 1 says        |
+> | 8   | is asleep                                        |
+> | 9   | sees only what is near it                        |
+> | 10  | passes through other units                       |
+> | 12  | is charmed                                       |
+> | 13  | is not drawn                                     |
+> | 14  | has its particles drawn even where bit 13 is set |
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 1.0.0.126, 4.17–4.20**
+>
+> A client sends its player's orders whatever the bits say, so a server MUST judge for itself whether the unit can carry one out.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 1.0.0.126, 4.17**
+>
+> The value for which of its slots a champion can cast from starts with slots 0 to 3 clear, and a client casts from none that is clear. A server MUST state it before a champion can cast.
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> The value for which sides can aim at a unit is one of these:
+>
+> | Value     | Who can aim at the unit       |
+> | --------- | ----------------------------- |
+> | 0x2000000 | Both sides                    |
+> | 0x0800000 | Every side but the unit's own |
+> | 0x1000000 | The unit's own side alone     |
+> | 0x1800000 | Nobody                        |
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 1.0.0.126, 4.17–4.20**
+>
+> A champion, a minion and a turret start as units both sides can aim at. A client takes any other value as 0x2000000.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A nexus and an inhibitor start as buildings nobody can aim at, and stay so until a batch states otherwise.
+
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
 > **In 0.9.22.14–4.20**

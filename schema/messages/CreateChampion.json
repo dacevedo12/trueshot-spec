@@ -3687,7 +3687,7 @@
             {
               "name": "side",
               "width": 1,
-              "note": "Which of the two sides the champion is on."
+              "note": "Set for side 100, clear for side 200."
             },
             {
               "name": "bot",
@@ -3804,7 +3804,7 @@
             {
               "name": "side",
               "width": 1,
-              "note": "Which of the two sides the champion is on. A server sets it."
+              "note": "Set for side 100, clear for side 200."
             },
             {
               "name": "bot",
@@ -3826,7 +3826,7 @@
         {
           "name": "spawnIndex",
           "type": "u8",
-          "note": "Which of its side's starting places the champion begins at, counted from zero. Where a champion first stands travels in EnterSight. A server can send 0 for every champion; where a champion stands is settled by the movement or sight data that follows."
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it."
         },
         {
           "name": "skin",

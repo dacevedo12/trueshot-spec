@@ -190,6 +190,12 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 >
 > The spell points a champion has to spend are what `LevelUp` carries.
 
+<!-- holds from 1.0.0.117 up to 4.21.0.0 -->
+
+> **In 1.0.0.117–4.20**
+>
+> A champion starts at level 1 with one point to spend, and no `LevelUp` states it.
+
 <!-- holds from 3.10.0.237 up to 4.21.0.0 -->
 
 > **In 3.10–4.20**
@@ -389,6 +395,24 @@ A missile is named by its own id.
 > **In 3.14–4.20**
 >
 > `MissileState` says where one is and what it is doing, with the casting that sent it; `MissileLaunched` says the missile a swing or a cast prepared has left the unit. A server changes what a missile flies at with `MissileRetarget` and how fast with `MissileSpeed`, says what it struck with `MissileHits`, and is rid of it with `DestroyMissile`. A missile that bounces from unit to unit does so with `BounceMissile`, and a server can name in advance the units a chain missile will strike with `ChainTargets`.
+
+<!-- holds from 1.0.0.117 up to 4.21.0.0 -->
+
+> **In 1.0.0.117–4.20**
+>
+> A casting that throws a missile gives it its id, as `missile` in the record. A server MUST give an id no object holds, and not zero. Where a `MissileState` makes a missile, its header and its record MUST carry the same id.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client flies a missile on its own and ends it as it reaches the unit it was sent at, or the end of its path. `MissileHits` plays the strike on each unit it lists, and ends nothing; `DestroyMissile` ends the missile without a strike.
+
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 4.17–4.20**
+>
+> A client flies a missile on its own and ends it as it reaches the unit it was sent at, or the end of its path. It ends one whose caster it does not hold. `MissileHits` plays the strike on each unit it lists, for a missile that flies straight or circles, and ends nothing; `DestroyMissile` ends the missile without a strike.
 
 <!-- holds from 3.14.0.700 up to 4.11.0.386 -->
 

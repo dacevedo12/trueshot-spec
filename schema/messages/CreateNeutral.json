@@ -1913,7 +1913,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -2037,7 +2037,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -2294,7 +2294,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -2420,7 +2420,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -2546,7 +2546,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -2672,7 +2672,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -2799,7 +2799,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -2925,7 +2925,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -3061,7 +3061,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -3198,7 +3198,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -3334,7 +3334,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -3473,7 +3473,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -3613,7 +3613,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -3751,7 +3751,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -3889,7 +3889,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -4029,7 +4029,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -4167,7 +4167,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -4307,7 +4307,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -4446,7 +4446,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -4586,7 +4586,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -4729,7 +4729,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -4871,7 +4871,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -5017,7 +5017,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -5164,7 +5164,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -5320,7 +5320,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -5479,7 +5479,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -5630,7 +5630,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -5781,7 +5781,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -5932,7 +5932,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -6091,7 +6091,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -6251,7 +6251,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -6403,7 +6403,7 @@
         {
           "name": "side",
           "type": "u32",
-          "note": "The side it belongs to, or zero where it belongs to none."
+          "note": "The side it belongs to, or 300 for a monster of no side."
         },
         {
           "name": "damageBonus",
@@ -6434,7 +6434,7 @@
         {
           "name": "camp",
           "type": "u32",
-          "note": "Which camp it belongs to."
+          "note": "Which camp the unit belongs to. A client adds the unit to that camp where a CampMarker has placed it first, and to no camp otherwise."
         },
         {
           "name": "effectSide",

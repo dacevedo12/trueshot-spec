@@ -766,7 +766,7 @@
         {
           "name": "timeLeft",
           "type": "i32",
-          "note": "How long the hold can run, in seconds."
+          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held."
         },
         {
           "name": "how",

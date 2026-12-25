@@ -55,7 +55,7 @@
         {
           "name": "expires",
           "type": "f32",
-          "note": "When the camp is next due, in seconds."
+          "note": "When the camp is next due, in seconds on the match clock, or zero."
         }
       ]
     },
@@ -111,7 +111,7 @@
         {
           "name": "expires",
           "type": "f32",
-          "note": "When the camp is next due, in seconds."
+          "note": "When the camp is next due, in seconds on the match clock, or zero."
         }
       ]
     }

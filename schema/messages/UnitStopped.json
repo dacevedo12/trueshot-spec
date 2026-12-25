@@ -772,7 +772,7 @@
           "note": "The unit's movement count. A client drops the message where it is behind the last the unit took by less than 1073741824."
         }
       ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "1.0.0.127",
@@ -863,7 +863,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "1.0.0.144",
@@ -909,7 +909,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "1.0.0.151",
@@ -1000,7 +1000,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "3.04.0.78",
@@ -1091,7 +1091,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "3.7.0.328",
@@ -1137,7 +1137,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "This message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "It carries the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "3.10.0.237",
@@ -1183,7 +1183,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "3.11.0.306",
@@ -1229,7 +1229,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "This message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "It carries the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "3.13.0.399",
@@ -1275,7 +1275,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "4.5.0.260",
@@ -1321,7 +1321,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "This message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "It carries the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "4.11.0.386",
@@ -1367,7 +1367,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "This message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "It carries the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "4.17.0.233",
@@ -1413,7 +1413,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "4.18.0.271",
@@ -1459,7 +1459,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "This message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "It carries the count spec/ordering.md describes, starting at -1."
     },
     {
       "from": "4.20.0.315",
@@ -1505,7 +1505,7 @@
           "note": "The unit's movement count."
         }
       ],
-      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: this message, PathWithSpeed and Path share one count per unit, starting at -1."
+      "note": "A client applies it only where its sync id is not older than the last the unit took, counting a wrap: the count spec/ordering.md describes, starting at -1."
     }
   ]
 }

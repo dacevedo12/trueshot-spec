@@ -559,7 +559,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3; a client spawns nothing for any other value."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3; a client spawns nothing for any other value."
         },
         {
           "name": "damageBonus",
@@ -599,7 +599,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -639,7 +640,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is. A client ignores the message where it is 4 or more."
+          "note": "What sort of unit it is, as spec/units.md lists. A client ignores the message where it is 4 or more."
         },
         {
           "name": "damageBonus",
@@ -680,7 +681,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -720,7 +721,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -761,7 +762,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -807,7 +808,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -853,7 +854,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -899,7 +900,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -945,7 +946,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -991,7 +992,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -1037,7 +1038,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -1083,7 +1084,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -1134,7 +1135,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -1185,7 +1186,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -1236,7 +1237,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is."
+          "note": "What sort of unit it is, as spec/units.md lists."
         },
         {
           "name": "damageBonus",
@@ -1327,7 +1328,7 @@
         {
           "name": "barracks",
           "type": "u32",
-          "note": "The place it came out of. A client creates nothing where it does not hold it."
+          "note": "The place it came out of, by the identifier its name gives, as spec/objects.md works it out: a spawn point such as __P_Order_Spawn_Barracks__C01. A client creates nothing where it does not hold it."
         },
         {
           "name": "wave",
@@ -1337,7 +1338,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is. A client ignores a kind the spawn point does not send out."
+          "note": "What sort of unit it is, as spec/units.md lists. A client ignores a kind the spawn point does not send out."
         },
         {
           "name": "damageBonus",

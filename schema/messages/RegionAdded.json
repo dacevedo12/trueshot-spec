@@ -4008,7 +4008,7 @@
         {
           "name": "grassRadius",
           "type": "f32",
-          "note": "How far out it grows cover, in world units."
+          "note": "The radius, in world units, a client tests the region's centre against to tell whether it stands in cover."
         },
         {
           "name": "sizeMultiplier",
