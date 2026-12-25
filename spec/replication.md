@@ -2073,7 +2073,7 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 3.5–4.3**
 >
-> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+> A unit whose character's data has it always update its resource carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -2398,7 +2398,7 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 4.4–4.16**
 >
-> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+> A unit whose character's data has it always update its resource carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
@@ -3121,13 +3121,13 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 3.5–3.13**
 >
-> Slot 10 is that of the item recalling uses, and its bit stays set.
+> Slot 10 is that of the item recalling uses.
 
 <!-- holds from 3.14.0.700 up to 4.5.0.260 -->
 
 > **In 3.14–4.4**
 >
-> Slot 10 is the trinket's and slot 11 that of the item recalling uses, and the bits of both stay set.
+> Slot 10 is the trinket's and slot 11 that of the item recalling uses, whose bit a server sets too while that item can be used.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.5.0.260 -->
 

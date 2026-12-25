@@ -676,7 +676,7 @@ against.
 
 > **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.6, 3.10, 4.4, 4.17, 4.20**
 >
-> A client the server drops with the reason 6, carried as the data of ENet's disconnect command, which means its player was away, shows that, and does not connect again.
+> A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -688,7 +688,7 @@ against.
 
 > **In 3.13**
 >
-> A client dropped during play with the reason 6, carried as the data of ENet's disconnect command, which means its player was away, shows that, and does not connect again.
+> A client dropped during play with the reason 6, which means its player was away, shows that, and does not connect again.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,
