@@ -892,12 +892,12 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on side 100 carry a player. A client only stores it."
+          "note": "How many of the leading places on side 100 carry a player. A client adds the side's SpawnStart count to it to choose where champions begin."
         },
         {
           "name": "otherSideTaken",
           "type": "u32",
-          "note": "How many on side 200. A client only stores it."
+          "note": "How many on side 200. A client uses it the same way."
         }
       ]
     },

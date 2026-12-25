@@ -122,6 +122,12 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > `EnterTeamSight` brings an object into the view of a whole side.
 
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> `EnterTeamSight` and `LeaveTeamSight` change nothing for a client that plays: `EnterSight` alone shows it a unit. They decide what a client that watches sees while it shows the view of one side, for a unit it already holds.
+
 <!-- holds from 0.8.13.26 up to 1.0.0.61 -->
 
 > **In 0.8.13.26–1.0.0.60**
