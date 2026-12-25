@@ -125,7 +125,11 @@ if (command === "split") {
   const at = args[0] ?? "";
   for (const chapter of chapters)
     for (const p of passagesOf(chapter))
-      if (compare(p.from, at) < 0 && compare(at, p.until) < 0)
+      if (
+        p.spans.some(
+          (s) => compare(s.from, at) < 0 && compare(at, s.until) < 0,
+        )
+      )
         review.push(
           `spec/${chapter}.md:${p.line}: a passage holds across ${at}, on both sides of the split`,
         );

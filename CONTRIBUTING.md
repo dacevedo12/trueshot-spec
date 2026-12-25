@@ -206,6 +206,20 @@ A statement in a passage holds for its ranges alone, so it names none. Where
 several passages stand together, the one beginning first comes first, and of
 two beginning together the wider.
 
+Ranges apart from each other that share a fact share one passage, its comment
+naming each run of builds in turn:
+
+```markdown
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 3.10, 4.4**
+>
+> A client that receives `GameEnded` while still loading leaves at once.
+```
+
+So a passage says one thing: two facts that hold for different ranges are two
+passages, and no two say the same.
+
 A fact shown to hold for every range leaves its passage for the chapter
 itself, and a change to a chapter outside a passage is a claim about every
 range at once.
@@ -233,8 +247,8 @@ Work on a branch, since nothing below passes the checks until the end.
    cover the new builds, the live harness runs on them too and writes their
    results.
 4. Move the prose. A passage the new range bears out widens: its comment
-   starts or stops where the new range does, and `bun scripts/book.ts --fix`
-   heads it again. One it does not bear out stays as it is, and what the new
+   starts or stops where the new range does, or names it as one more run, and
+   `bun scripts/book.ts --fix` heads it again. One it does not bear out stays as it is, and what the new
    range does there is a passage of its own beside it. A chapter statement it
    does not bear out moves into a passage for the ranges that do.
 5. Review what the tools list: every copied note that names a build, and every

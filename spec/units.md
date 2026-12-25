@@ -18,9 +18,9 @@
 >
 > How a server puts objects on the field and takes them away: champions, minions, neutral monsters, turrets, pets, markers and props. What a unit then does is in [Movement](movement.md), [Combat](combat.md) and [Spells](spells.md), and what it is worth in [Replication](replication.md).
 
-<!-- holds from 0.8.13.26 up to 4.4.0.1858 -->
+<!-- holds from 0.8.13.26 up to 4.4.0.1858, from 4.18.0.271 up to 4.21.0.0 -->
 
-> **In 0.8.13.26–4.3**
+> **In 0.8.13.26–4.3, 4.18–4.20**
 >
 > Every object is named by a net id.
 
@@ -29,12 +29,6 @@
 > **In 4.4–4.17**
 >
 > Every object is named by a net id, and [Objects and identifiers](objects.md) says what removes each kind of object.
-
-<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
-
-> **In 4.18–4.20**
->
-> Every object is named by a net id.
 
 ## Creating
 
@@ -138,15 +132,9 @@ Each kind of object has its own message:
 > - an unseen marker, `SpawnMarker`, which other messages can name and `MarkerMoved` moves;
 > - a prop, a thing that stands on the map and is looked at, `MapProp`, and a change to one, `MapPropChanged`.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.25 -->
 
-> **In 0.8.13.26–0.9.22.13**
->
-> [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.25 -->
-
-> **In 0.9.25.24–1.0.0.24**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.24**
 >
 > [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`.
 
@@ -156,21 +144,10 @@ Each kind of object has its own message:
 >
 > [Joining a match](joining.md#the-spawn-run) says what a client drops before it sends `CharacterSelected`. [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
+     from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.96**
->
-> [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
-
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
-
-> **In 1.0.0.110**
->
-> [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
+> **In 1.0.0.96, 1.0.0.110, 1.0.0.126**
 >
 > [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
 
@@ -180,9 +157,9 @@ Each kind of object has its own message:
 >
 > [Vision](vision.md) says which of these can arrive inside an `EnterSight`.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.96**
+> **In 1.0.0.96, 1.0.0.126**
 >
 > A client drops a `CreateChampion` or a `CreateNeutral` that arrives before it
 > has loaded the map's ground grid, which it loads while loading the match.
@@ -191,22 +168,12 @@ Each kind of object has its own message:
 
 > **In 1.0.0.126**
 >
-> A client drops a `CreateChampion` or a `CreateNeutral` that arrives before it
-> has loaded the map's ground grid, which it loads while loading the match.
->
-> A client builds a prop from the character its `MapProp` names, loading that
-> character from its own files when it has not already.
+> A client builds a prop from the character its `MapProp` names, loading that character from its own files when it has not already.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306,
+     from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 3.10**
->
-> A client drops a `CreateChampion` or a `CreateNeutral` that arrives before it
-> has loaded the map's ground grid.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
+> **In 3.10, 4.17**
 >
 > A client drops a `CreateChampion` or a `CreateNeutral` that arrives before it
 > has loaded the map's ground grid.

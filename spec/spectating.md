@@ -28,15 +28,9 @@
 > over
 > a game connection.
 
-<!-- holds from 1.0.0.150 up to 3.7.0.328 -->
+<!-- holds from 1.0.0.150 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 1.0.0.150–3.6**
->
-> A watching client can take the match over HTTP from a spectator service.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
+> **In 1.0.0.150–3.6, 3.10**
 >
 > A watching client can take the match over HTTP from a spectator service.
 
@@ -134,75 +128,19 @@
 > platform name; a client started so takes the match over HTTP from that
 > service.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.133 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.133, from 1.0.0.140 up to 3.11.0.306,
+     from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 1.0.0.126–1.0.0.132**
+> **In 1.0.0.126–1.0.0.132, 1.0.0.140–3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > ## The order of the stream
 
-<!-- holds from 1.0.0.140 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.133, from 1.0.0.140 up to 3.11.0.306,
+     from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 1.0.0.140–3.10**
->
-> ## The order of the stream
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> ## The order of the stream
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> ## The order of the stream
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> ## The order of the stream
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> ## The order of the stream
-
-<!-- holds from 1.0.0.126 up to 1.0.0.133 -->
-
-> **In 1.0.0.126–1.0.0.132**
->
-> The order in which a streamed match reaches a watching client.
-
-<!-- holds from 1.0.0.140 up to 3.11.0.306 -->
-
-> **In 1.0.0.140–3.10**
->
-> The order in which a streamed match reaches a watching client.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> The order in which a streamed match reaches a watching client.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> The order in which a streamed match reaches a watching client.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> The order in which a streamed match reaches a watching client.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
+> **In 1.0.0.126–1.0.0.132, 1.0.0.140–3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > The order in which a streamed match reaches a watching client.
 
@@ -219,9 +157,9 @@
 > `VersionSync` has played, then `CharacterSelected` and `ClientReady`, with or without a `GameOptions` before them: no
 > `ClientVersion`, no `QueryStatus` and no `LoadingProgress`.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 4.17**
+> **In 4.17, 4.20**
 >
 > A watching client registers as a player's client does (see
 > [Joining a match](joining.md)), and is answered the same way, save for the
@@ -240,90 +178,16 @@
 > number the client was started with as its player id: the client takes no
 > other answer as its own.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.150 up to 3.04.0.78, from 3.10.0.237 up to 3.11.0.306,
+     from 3.13.0.399 up to 4.5.0.260 -->
 
-> **In 4.20**
->
-> A watching client registers as a player's client does (see
-> [Joining a match](joining.md)), and is answered the same way, save for the
-> client id. A server MUST answer a watching client with a client id that no
-> player in the streamed match holds: a watching client given a player's client
-> id takes that player's champion as its own, and fails as soon as it has caught
-> up with the stream. From then on it takes only `StreamMetadata`,
-> `StreamChunkRange` and `StreamChunk`, on any channel, and drops every other
-> message a server sends it directly, `VersionSync` included. Of what a player's
-> client sends while joining, it sends only `JoinSide`, once the stream's own
-> `VersionSync` has played, then `CharacterSelected` and `ClientReady`, with or
-> without a `GameOptions` before them: no `ClientVersion`, no `QueryStatus` and
-> no `LoadingProgress`.
->
-> A server answers a watching client with a `Registered` naming the player
-> number the client was started with as its player id: the client takes no
-> other answer as its own.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
+> **In 1.0.0.150–3.03, 3.10, 3.13–4.4**
 >
 > 1. A client answered on registration sends `StreamRequest`.
 
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 1.0.0.151–3.02**
->
-> 1. A client answered on registration sends `StreamRequest`.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> 1. A client answered on registration sends `StreamRequest`.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> 1. A client answered on registration sends `StreamRequest`.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> 1. A client answered on registration sends `StreamRequest`.
-
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> 1. A client answered on registration sends `StreamRequest`.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> 1. A client answered on registration sends `StreamRequest`.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> 1. A client answered on registration sends `StreamRequest`.
-> 2. A server sends `StreamMetadata`, within 30 seconds: until it arrives the
->    client waits.
-> 3. A server sends `StreamChunkRange`, with the match's end left at zero while
->    it runs.
-> 4. A server sends the chunks, each cut into `StreamChunk` fragments sent in
->    order and not mixed with another chunk's. It either sends every chunk from
->    chunk 1 upward, or joins the client late:
->    - the chunks of setting up, from 1 to the last of them (the chunk of kind
->      3), and no chunk after it;
->    - then the key frame nearest the present, the first key frame sent on the
->      connection;
->    - then the chunks from the one that key frame leads to.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
+> **In 4.17, 4.20**
 >
 > 1. A client answered on registration sends `StreamRequest`.
 > 2. A server sends `StreamMetadata`, within 30 seconds: until it arrives the
@@ -403,15 +267,9 @@
 >
 > Chunks and key frames arrive compressed.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 1.0.0.126**
->
-> A client asks `getLastKeyFrameInfo` for the last key frame.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
+> **In 1.0.0.126, 1.0.0.132**
 >
 > A client asks `getLastKeyFrameInfo` for the last key frame.
 
@@ -433,9 +291,11 @@
 > key frame's information gives `chunkId`, `nextChunkId`, `availableSince` and
 > `endStartupChunkId`.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
+     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
+     from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 1.0.0.140**
+> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10**
 >
 > A watching client asks the spectator service for the match under
 > `/observer-mode/rest/consumer/`, each request naming the platform and the
@@ -450,97 +310,12 @@
 > information gives `chunkId`, `nextChunkId`, `availableSince`,
 > `nextAvailableChunk`, `endStartupChunkId` and `endGameChunkId`.
 
-<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+<!-- holds from 1.0.0.141 up to 1.0.0.150, from 1.0.0.151 up to 3.03.0.198,
+     from 3.04.0.78 up to 3.6.0.388, from 3.7.0.328 up to 3.10.0.237 -->
 
-> **In 1.0.0.141–1.0.0.149**
+> **In 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 3.04–3.5, 3.7–3.9**
 >
 > Key frames arrive compressed.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A watching client asks the spectator service for the match under
-> `/observer-mode/rest/consumer/`, each request naming the platform and the
-> match number: `getGameMetaData` for the match's metadata, `getLastChunkInfo`
-> for how far the match has come, and `getGameDataChunk` and `getKeyFrame` for
-> a
-> chunk or a key frame by number. It gives up on the metadata after a time,
-> fetches the chunks of setting up, then catches up to the last chunk on offer
-> and waits there for the next. Key frames arrive compressed. The metadata
-> gives
-> `gameKey.gameId`, `gameEnded` and `chunkTimeInterval`; the last chunk's
-> information gives `chunkId`, `nextChunkId`, `availableSince`,
-> `nextAvailableChunk`, `endStartupChunkId` and `endGameChunkId`.
-
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
-
-> **In 1.0.0.151–3.02**
->
-> Key frames arrive compressed.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A watching client asks the spectator service for the match under
-> `/observer-mode/rest/consumer/`, each request naming the platform and the
-> match number: `getGameMetaData` for the match's metadata, `getLastChunkInfo`
-> for how far the match has come, and `getGameDataChunk` and `getKeyFrame` for
-> a
-> chunk or a key frame by number. It gives up on the metadata after a time,
-> fetches the chunks of setting up, then catches up to the last chunk on offer
-> and waits there for the next. Key frames arrive compressed. The metadata
-> gives
-> `gameKey.gameId`, `gameEnded` and `chunkTimeInterval`; the last chunk's
-> information gives `chunkId`, `nextChunkId`, `availableSince`,
-> `nextAvailableChunk`, `endStartupChunkId` and `endGameChunkId`.
-
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> Key frames arrive compressed.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A watching client asks the spectator service for the match under
-> `/observer-mode/rest/consumer/`, each request naming the platform and the
-> match number: `getGameMetaData` for the match's metadata, `getLastChunkInfo`
-> for how far the match has come, and `getGameDataChunk` and `getKeyFrame` for
-> a
-> chunk or a key frame by number. It gives up on the metadata after a time,
-> fetches the chunks of setting up, then catches up to the last chunk on offer
-> and waits there for the next. Key frames arrive compressed. The metadata
-> gives
-> `gameKey.gameId`, `gameEnded` and `chunkTimeInterval`; the last chunk's
-> information gives `chunkId`, `nextChunkId`, `availableSince`,
-> `nextAvailableChunk`, `endStartupChunkId` and `endGameChunkId`.
-
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
-
-> **In 3.7–3.9**
->
-> Key frames arrive compressed.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A watching client asks the spectator service for the match under
-> `/observer-mode/rest/consumer/`, each request naming the platform and the
-> match number: `getGameMetaData` for the match's metadata, `getLastChunkInfo`
-> for how far the match has come, and `getGameDataChunk` and `getKeyFrame` for
-> a
-> chunk or a key frame by number. It gives up on the metadata after a time,
-> fetches the chunks of setting up, then catches up to the last chunk on offer
-> and waits there for the next. Key frames arrive compressed. The metadata
-> gives
-> `gameKey.gameId`, `gameEnded` and `chunkTimeInterval`; the last chunk's
-> information gives `chunkId`, `nextChunkId`, `availableSince`,
-> `nextAvailableChunk`, `endStartupChunkId` and `endGameChunkId`.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -552,36 +327,10 @@
 > `startGameChunkId`. A client fetches the first key frame's information after
 > the chunks of setting up.
 
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
+     from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 1.0.0.150**
->
-> A watching client first asks the service for its version, and ends by asking
-> it to stop. The metadata also gives `keyFrameTimeInterval`, a whole multiple
-> of `chunkTimeInterval`, and `clientAddedLag`; the last chunk's information
-> also gives `keyFrameId`.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A watching client first asks the service for its version, and ends by asking
-> it to stop. The metadata also gives `keyFrameTimeInterval`, a whole multiple
-> of `chunkTimeInterval`, and `clientAddedLag`; the last chunk's information
-> also gives `keyFrameId`.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A watching client first asks the service for its version, and ends by asking
-> it to stop. The metadata also gives `keyFrameTimeInterval`, a whole multiple
-> of `chunkTimeInterval`, and `clientAddedLag`; the last chunk's information
-> also gives `keyFrameId`.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
+> **In 1.0.0.150, 3.03, 3.6, 3.10**
 >
 > A watching client first asks the service for its version, and ends by asking
 > it to stop. The metadata also gives `keyFrameTimeInterval`, a whole multiple
@@ -636,9 +385,9 @@
 > A message is the command, the object and the body (see
 > [Messages](messages.md)).
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 4.17**
+> **In 4.17, 4.20**
 >
 > Each record is a [`StreamRecord`](../schema/types/StreamRecord.json),
 > written against the one before it to save space. A reader keeps the last
@@ -664,27 +413,6 @@
 > Each record is a [`StreamRecord`](../schema/types/StreamRecord.json), written against the one before it to save space.
 >
 > A message is the command, the object and the body, laid out as a game message is (see [Messages](messages.md)).
->
-> Over the connection a chunk's bytes are its records as they stand: not
-> compressed, and enciphered only as every payload on the connection is (see
-> [Transport](transport.md#the-cipher)).
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> Each record is a [`StreamRecord`](../schema/types/StreamRecord.json),
-> written against the one before it to save space. A reader keeps the last
-> record's time, command and object, and recovers a record's own:
->
-> - its time, from a time difference, as the last record's time plus that many
->   milliseconds;
-> - its command, where the record leaves it out, as the last record's;
-> - its object, from an object difference, as the last record's object plus
->   that signed difference.
->
-> A message is the command, the object and the body, laid out as a game message
-> is (see [Messages](messages.md)).
 >
 > Over the connection a chunk's bytes are its records as they stand: not
 > compressed, and enciphered only as every payload on the connection is (see
@@ -716,21 +444,13 @@
 >
 > A client takes nothing more of the stream after `VersionSync` until it begins to load, and nothing after `SpawnStart` until it has built the world, and goes on by itself afterwards.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
+     from 1.0.0.150 up to 1.0.0.151, from 3.6.0.388 up to 3.7.0.328,
+     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
+     from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 1.0.0.132**
->
-> A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
+> **In 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
 
@@ -739,42 +459,6 @@
 > **In 3.03**
 >
 > A client holds the stream back after `VersionSync` until it has loaded the map, and goes on by itself afterwards.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -811,15 +495,9 @@
 > A client joined late goes on after it from the chunk the key frame names, or,
 > where it names none, from the chunk its number implies (see `StreamChunk`).
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 4.17**
->
-> A client joined late goes on after it from the chunk the key frame names.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
+> **In 4.17, 4.20**
 >
 > A client joined late goes on after it from the chunk the key frame names.
 

@@ -22,9 +22,9 @@
 
 Players chat with `Chat`, which carries a line to everyone or to a side.
 
-<!-- holds from 1.0.0.154 up to 3.02.0.30 -->
+<!-- holds from 1.0.0.154 up to 4.21.0.0 -->
 
-> **In 1.0.0.154–3.01**
+> **In 1.0.0.154–4.20**
 >
 > A server puts a line of its own in a client's chat with `SystemMessage`.
 
@@ -32,23 +32,12 @@ Players chat with `Chat`, which carries a line to everyone or to a side.
 
 > **In 3.02–4.20**
 >
-> A server puts a line of its own in a client's chat with `SystemMessage`. A server can limit how many more lines a player can send with `ChatAllowance`.
+> A server can limit how many more lines a player can send with `ChatAllowance`.
 
-<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+<!-- holds from 3.10.0.237 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
+     from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 3.10–3.13**
->
-> A client shows how many lines `ChatAllowance` leaves its player.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A client shows how many lines `ChatAllowance` leaves its player.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
+> **In 3.10–3.13, 4.4, 4.17**
 >
 > A client shows how many lines `ChatAllowance` leaves its player.
 
@@ -149,63 +138,19 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 >
 > A server can play a sound once (`SoundPlayed`) or a voice event (`VoiceEvent`), which a client can report done with `VoiceEventDone`. A server can also set a champion's skin music (`ThemeMusic`), drive the music (`MusicCue`), mute or unmute a kind of sound (`VolumeMuted`) and fade sound effects out (`FadeSounds`).
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
+     from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.97,
+     from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.133 -->
 
-> **In 0.9.25.24–0.9.25.35**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126–1.0.0.132**
 >
 > Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
 > it has played the event.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.97 -->
 
-> **In 1.0.0.25–1.0.0.60**
->
-> Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
-> it has played the event.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
-> it has played the event.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
-
-> **In 1.0.0.86–1.0.0.96**
->
-> Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
-> it has played the event.
-
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
-
-> **In 1.0.0.110**
->
-> Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
-> it has played the event.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.133 -->
-
-> **In 1.0.0.126–1.0.0.132**
->
-> Where a `VoiceEvent` asks for an answer, a client sends `VoiceEventDone` once
-> it has played the event.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
-
-> **In 0.9.25.24–1.0.0.60**
->
-> A client never answers a `VoiceEvent` it cannot play.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> A client never answers a `VoiceEvent` it cannot play.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
-
-> **In 1.0.0.86–1.0.0.96**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96**
 >
 > A client never answers a `VoiceEvent` it cannot play.
 

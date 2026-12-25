@@ -40,81 +40,15 @@ that packs them into archives keeps the same paths inside.
 line each: a file name and a quality number. Each object's own file sits beside
 it and gives its name.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.87,
+     from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127,
+     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
+     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
+     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
+     from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
-
-> **In 0.9.25.24–1.0.0.86**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
-
-> **In 1.0.0.96**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> A client creates no object from a name holding `_Destroyed`.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.86, 1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > A client creates no object from a name holding `_Destroyed`.
 
@@ -124,120 +58,12 @@ for Order and 2 for Chaos and lanes `L`, `C` and `R`, with a shrine turret for
 each side; the numbers differ between the sides, and a server MUST take the
 names from the files.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
+     from 1.0.0.150 up to 1.0.0.151, from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 0.8.13.26–0.9.22.13**
->
-> A word a name holds anywhere says what the object is, not only its opening,
-> the first match winning: a minion spawner's `Spawn_Barracks` is tested before
-> `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
-> turret.
-
-<!-- holds from 0.9.22.14 up to 0.9.25.24 -->
-
-> **In 0.9.22.14–0.9.25.23**
->
-> A word a name holds anywhere says what the object is, not only its opening, the first match winning: a minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a turret.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
-
-> **In 0.9.25.24–1.0.0.96**
->
-> A word a name holds anywhere says what the object is, not only its opening,
-> the first match winning: a minion spawner's `Spawn_Barracks` is tested before
-> `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
-> turret.
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
->
-> Where `room.dsc` lists an object as a `.sco` and a binary `.SCB` of the same
-> name exists, a client reads that instead, which holds its name within it; only
-> a `.sco` gives its name on its `Name=` line.
->
-> A name holding `_FB` still makes an object, though not one of the kind its
-> other words name.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
-
-> **In 0.9.25.24–1.0.0.86**
+> **In 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.10**
 >
 > A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
-
-> **In 1.0.0.96**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> A client creates no object from a name holding `_FB` either.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
-
-> **In 0.9.25.24–1.0.0.96**
->
-> `room.dsc` lists each object as a `.sco`. The marker of the level's size,
-> `__LevelSize_`, is a text `.sco` giving its name on a `Name=` line; every other
-> object's file is a binary `.SCB`, holding its name within it.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
@@ -249,22 +75,6 @@ names from the files.
 > `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
 > turret. A path holding `AIPath`, `_Destroyed` or `_FB` makes no object.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> A word a name holds anywhere says what the object is, not only its opening,
-> the first match winning: a minion spawner's `Spawn_Barracks` is tested before
-> `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
-> turret.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> A client asks for the binary `.SCB` form of each `.sco` that `room.dsc` lists,
-> and an `.SCB` holds its name within it rather than on a `Name=` line.
-
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
@@ -275,91 +85,85 @@ names from the files.
 > `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
 > turret. A path holding `_Destroyed` or `_FB` makes no object.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.151 -->
-
-> **In 1.0.0.140–1.0.0.150**
->
-> A word a name holds anywhere says what the object is, not only its opening,
-> the first match winning: a minion spawner's `Spawn_Barracks` is tested before
-> `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
-> turret.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> Where `room.dsc` lists an object as a `.sco` and a binary `.SCB` of the same
-> name exists, a client reads that instead, which holds its name within it; only
-> a `.sco` gives its name on its `Name=` line.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> `room.dsc` lists each object as a `.sco`. Where a binary `.SCB` of the same
-> name exists, a client reads that instead, which holds its name within it;
-> only a `.sco` gives its name on its `Name=` line.
-
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
-
-> **In 1.0.0.151–3.02**
->
-> `room.dsc` lists each object as a `.sco`.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A word an object's path as `room.dsc` lists it holds anywhere, matched with
-> its case, says what the object is, not the name its file gives, the first
-> match winning: a minion spawner's `Spawn_Barracks` is tested before
-> `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
-> turret. A path holding `AIPath` makes no object.
->
-> `room.dsc` lists each object as a `.sco`. Where a binary `.SCB` of the same
-> name exists, a client reads that instead, which holds its name within it; only
-> a `.sco` gives its name on its `Name=` line.
-
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> A word an object's path as `room.dsc` lists it holds anywhere, matched with its case, says what the object is, not the name its file gives, the first match winning: a minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a turret. A path holding `AIPath` makes no object.
->
-> `room.dsc` lists each object as a `.sco`.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A word an object's path as `room.dsc` lists it holds anywhere, matched with
-> its case, says what the object is, not the name its file gives, the first
-> match winning: a minion spawner's `Spawn_Barracks` is tested before
-> `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
-> turret. A path holding `AIPath` makes no object.
->
-> `room.dsc` lists each object as a `.sco`. Where a binary `.SCB` of the same
-> name exists, a client reads that instead, which holds its name within it; only
-> a `.sco` gives its name on its `Name=` line.
-
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
 >
 > Each object's file is `.sco` as text or `.SCB` as binary.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127,
+     from 1.0.0.140 up to 1.0.0.151, from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 3.10**
+> **In 0.8.13.26–1.0.0.96, 1.0.0.126, 1.0.0.140–1.0.0.150, 3.10**
 >
 > A word a name holds anywhere says what the object is, not only its opening,
 > the first match winning: a minion spawner's `Spawn_Barracks` is tested before
 > `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
 > turret.
 
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 3.13**
+> **In 0.8.13.26–0.9.22.13, 1.0.0.140**
+>
+> Where `room.dsc` lists an object as a `.sco` and a binary `.SCB` of the same name exists, a client reads that instead, which holds its name within it; only a `.sco` gives its name on its `Name=` line.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A name holding `_FB` still makes an object, though not one of the kind its other words name.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
+     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
+     from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 0.9.25.24–1.0.0.86, 1.0.0.96, 3.03, 3.6, 3.13, 4.4, 4.17, 4.20**
+>
+> A client creates no object from a name holding `_FB` either.
+
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+
+> **In 3.03–3.6**
+>
+> A word an object's path as `room.dsc` lists it holds anywhere, matched with its case, says what the object is, not the name its file gives, the first match winning: a minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a turret. A path holding `AIPath` makes no object.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.97, from 1.0.0.150 up to 3.7.0.328 -->
+
+> **In 0.9.25.24–1.0.0.96, 1.0.0.150–3.6**
+>
+> `room.dsc` lists each object as a `.sco`.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+
+> **In 0.9.25.24–1.0.0.96**
+>
+> The marker of the level's size, `__LevelSize_`, is a text `.sco` giving its name on a `Name=` line; every other object's file is a binary `.SCB`, holding its name within it.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client asks for the binary `.SCB` form of each `.sco` that `room.dsc` lists,
+> and an `.SCB` holds its name within it rather than on a `Name=` line.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
+     from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 1.0.0.150, 3.03, 3.6**
+>
+> Where a binary `.SCB` of the same name exists, a client reads that instead, which holds its name within it; only a `.sco` gives its name on its `Name=` line.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client creates no object the map's object list below already holds.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700,
+     from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 3.13, 4.17**
 >
 > Each object's file is `.sco` as text, giving its name on its `Name=` line, or
 > `.SCB` as binary, holding its name in its header. Where both exist, a client
@@ -369,21 +173,7 @@ names from the files.
 
 > **In 4.17**
 >
-> A client creates no object the map's object list below already holds.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> Each object's file is `.sco` as text, giving its name on its `Name=` line,
-> or `.SCB` as binary, holding its name in its header. Where both exist, a
-> client reads the `.SCB`, and the `.sco` only where there is no `.SCB`.
->
-> A word anywhere in the path of an object's file, case included, says what the
-> object is, the first of these to match winning: `Spawn_Barracks`,
-> `__Spawn_`, `__LevelSize_`, `Barracks`, `__ANIMS_`, `HQ_`, `Turret`,
-> `Shop`, `Lake`, `__NAV_`, `Info`, `LevelProp_brush` and `LevelProp`.
-> `Barracks` makes an inhibitor, `HQ_` a nexus and `Turret` a turret.
+> A word anywhere in the path of an object's file, case included, says what the object is, the first of these to match winning: `Spawn_Barracks`, `__Spawn_`, `__LevelSize_`, `Barracks`, `__ANIMS_`, `HQ_`, `Turret`, `Shop`, `Lake`, `__NAV_`, `Info`, `LevelProp_brush` and `LevelProp`. `Barracks` makes an inhibitor, `HQ_` a nexus and `Turret` a turret.
 
 **Objects and spawn points.** A champion begins at its side's spawn point,
 `__Spawn_T1` for Order and `__Spawn_T2` for Chaos.
@@ -402,93 +192,12 @@ names from the files.
 > A champion begins on its side's spawn point itself, or at (6000, 0, 6000) on a
 > map with none.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.140 up to 1.0.0.141,
+     from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
+     from 3.6.0.388 up to 3.7.0.328, from 3.13.0.399 up to 3.14.0.700,
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 1.0.0.96**
->
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A champion begins at its side's spawn point moved by an offset from
-> `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
-> or
-> `Chaos<n>` under the keys `Pos<i>` and `Facing<i>`, where i is one more than
-> `CreateChampion`'s spawn index. A spawn index of 6 or more begins the
-> champion
-> on the spawn point itself.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
+> **In 1.0.0.96, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.13, 4.4, 4.17**
 >
 > A champion begins at its side's spawn point moved by an offset from
 > `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
@@ -505,61 +214,28 @@ names from the files.
 > In the section's name, n is how many players the side has plus the count
 > `SpawnStart` carries, added on both sides alike.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
+     from 3.6.0.388 up to 3.7.0.328, from 3.13.0.399 up to 3.14.0.700,
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 1.0.0.140**
+> **In 1.0.0.140, 1.0.0.150, 3.6, 3.13, 4.4, 4.17**
 >
-> In the section's name, n is how many players and bots the side has. A
-> champion begun on the spawn point itself faces along +X.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> In the section's name, n is how many players and bots the side has. A
-> champion begun on the spawn point itself faces along +X.
+> In the section's name, n is how many players and bots the side has.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
-> In the section's name, n is the count of the side's seats taken plus the count
-> `SpawnStart` carries for that side, the same n picking both the position and
-> the facing. A champion begun on the spawn point itself faces along +X.
+> In the section's name, n is the count of the side's seats taken plus the count `SpawnStart` carries for that side, the same n picking both the position and the facing.
 
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
+     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
+     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 3.6**
->
-> In the section's name, n is how many players and bots the side has. A
-> champion begun on the spawn point itself faces along +X.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
+> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17**
 >
 > A champion begun on the spawn point itself faces along +X.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> In the section's name, n is how many players and bots the side has. A
-> champion begun on the spawn point itself faces along +X.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> In the section's name, n is how many players and bots the side has. A
-> champion begun on the spawn point itself faces along +X.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> In the section's name, n is how many players and bots the side has. A
-> champion begun on the spawn point itself faces along +X.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -590,9 +266,17 @@ binary grid. Its layout is unspecified.
 figures, in `DATA/Items/<id>.inibin`; and summoner, item and shared spells in
 `DATA/Spells/<Spell>.inibin`.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
 
-> **In 0.8.13.26–1.0.0.96**
+> **In 1.0.0.126–4.17**
+>
+> Map 1 adds `LEVELS/Map1/Items.inibin` to the items, and figures for a whole
+> mode are in `DATA/Globals/`, such as `CLASSIC_Stats.inibin` and
+> `HealthGain.inibin`.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.141 -->
+
+> **In 0.8.13.26–1.0.0.96, 1.0.0.126–1.0.0.140**
 >
 > A champion's spells and attacks are in `DATA/Spells/<Spell>.inibin` with all
 > other spells.
@@ -609,21 +293,6 @@ figures, in `DATA/Items/<id>.inibin`; and summoner, item and shared spells in
 >
 > Map 3 alone adds an `Items.inibin`. `DATA/Globals/` holds figures
 > for the whole game in `UnitStats`, `bounty` and `ColorSettings`.
-
-<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
-
-> **In 1.0.0.126–4.17**
->
-> Map 1 adds `LEVELS/Map1/Items.inibin` to the items, and figures for a whole
-> mode are in `DATA/Globals/`, such as `CLASSIC_Stats.inibin` and
-> `HealthGain.inibin`.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.141 -->
-
-> **In 1.0.0.126–1.0.0.140**
->
-> A champion's spells and attacks are in `DATA/Spells/<Spell>.inibin` with all
-> other spells.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 

@@ -22,334 +22,78 @@
 
 A camp is a group of units that belong to no side.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.86 -->
-
-> **In 0.8.13.26–1.0.0.85**
->
-> The monsters themselves are units (see [Units](units.md)).
-
 <!-- holds from 1.0.0.86 up to 1.0.0.138 -->
 
 > **In 1.0.0.86–1.0.0.137**
 >
-> A server marks a camp empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)).
+> A server marks a camp empty with `CampCleared`.
 
-<!-- holds from 1.0.0.138 up to 1.0.0.140 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
+     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
+     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
+     from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 1.0.0.138–1.0.0.139**
+> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4**
+>
+> A server opens a camp with `CampOpened` as its monsters come, and marks it empty with `CampCleared`.
+
+<!-- holds from 4.9.0.239 up to 4.17.0.233,
+     from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.9–4.16, 4.18–4.19**
+>
+> A server places a camp on the map and says how it is drawn with `CampMarker`.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.17, 4.20**
+>
+> A server places a camp on the map and says how it is drawn with `CampMarker`, opens it with `CampOpened` as its monsters come, and marks it empty with `CampCleared`.
+
+<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
+
+> **In 0.8.13.26–4.20**
 >
 > The monsters themselves are units (see [Units](units.md)).
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+<!-- holds from 3.11.0.306 up to 4.5.0.260 -->
 
-> **In 1.0.0.140**
+> **In 3.11–4.4**
 >
-> A server opens a camp with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)).
+> A server tells clients watching a match when a camp is next due with `CampTimer`.
 
-<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
+     from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
+     from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127,
+     from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
+     from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
+     from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
+     from 3.13.0.399 up to 3.14.0.700 -->
 
-> **In 1.0.0.141–1.0.0.149**
->
-> The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A server opens a camp with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
-
-> **In 1.0.0.151–3.02**
->
-> The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A server opens a camp with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A server opens a camp with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
-
-> **In 3.7–3.9**
->
-> The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A server opens a camp with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> The monsters themselves are units (see [Units](units.md)). A server tells clients watching a match when a camp is next due with `CampTimer`.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> A server opens a camp with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)). A server tells clients watching a match when a camp is next due with `CampTimer`.
-
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> The monsters themselves are units (see [Units](units.md)). A server tells clients watching a match when a camp is next due with `CampTimer`.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A server opens a camp with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)). A server tells clients watching a match when a camp is next due with `CampTimer`.
-
-<!-- holds from 4.5.0.260 up to 4.9.0.239 -->
-
-> **In 4.5–4.8**
->
-> The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 4.9.0.239 up to 4.17.0.233 -->
-
-> **In 4.9–4.16**
->
-> A server places a camp on the map and says how it is drawn with `CampMarker`. The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> A server places a camp on the map and says how it is drawn with `CampMarker`, opens it with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> A server places a camp on the map and says how it is drawn with `CampMarker`. The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> A server places a camp on the map and says how it is drawn with `CampMarker`, opens it with `CampOpened` as its monsters come, and marks it empty with `CampCleared`. The monsters themselves are units (see [Units](units.md)).
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13**
 >
 > A client places a camp where the first of its monsters is created
 > (`CreateNeutral`).
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127,
+     from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
+     from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
+     from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 0.9.25.24–0.9.25.35**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
-
-> **In 1.0.0.86**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
-
-> **In 1.0.0.96**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
-
-> **In 1.0.0.110**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> A client places a camp where the first of its monsters is created
-> (`CreateNeutral`).
-
-<!-- holds from 1.0.0.96 up to 1.0.0.111 -->
-
-> **In 1.0.0.96–1.0.0.110**
+> **In 1.0.0.96–1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10**
 >
 > `CampCleared` sets no time for the camp to fill again: a client keeps the
 > state it gives for the camp.
 
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
+<!-- holds from 1.0.0.111 up to 1.0.0.126, from 1.0.0.127 up to 1.0.0.132,
+     from 1.0.0.133 up to 1.0.0.140, from 1.0.0.141 up to 1.0.0.150,
+     from 1.0.0.151 up to 3.03.0.198, from 3.04.0.78 up to 3.6.0.388,
+     from 3.7.0.328 up to 3.10.0.237, from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 1.0.0.111–1.0.0.125**
+> **In 1.0.0.111–1.0.0.125, 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139, 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 3.04–3.5, 3.7–3.9, 4.4**
 >
 > `CampCleared` sets no time for the camp to fill again.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> `CampCleared` sets no time for the camp to fill again: a client keeps the
-> state it gives for the camp.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> `CampCleared` sets no time for the camp to fill again.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
->
-> `CampCleared` sets no time for the camp to fill again: a client keeps the
-> state it gives for the camp.
-
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 1.0.0.133–1.0.0.139**
->
-> `CampCleared` sets no time for the camp to fill again.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> `CampCleared` sets no time for the camp to fill again: a client keeps the
-> state it gives for the camp.
-
-<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
-
-> **In 1.0.0.141–1.0.0.149**
->
-> `CampCleared` sets no time for the camp to fill again.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> `CampCleared` sets no time for the camp to fill again: a client keeps the
-> state it gives for the camp.
-
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
-
-> **In 1.0.0.151–3.02**
->
-> `CampCleared` sets no time for the camp to fill again.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> `CampCleared` sets no time for the camp to fill again: a client keeps the
-> state it gives for the camp.
-
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> `CampCleared` sets no time for the camp to fill again.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> `CampCleared` sets no time for the camp to fill again: a client keeps the
-> state it gives for the camp.
-
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
-
-> **In 3.7–3.9**
->
-> `CampCleared` sets no time for the camp to fill again.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> `CampCleared` sets no time for the camp to fill again: a client keeps the
-> state it gives for the camp.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -365,21 +109,9 @@ A camp is a group of units that belong to no side.
 > message says. A client announces a camp `CampCleared` empties where the
 > message's flag says to.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 4.4**
->
-> `CampCleared` sets no time for the camp to fill again.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> `CampCleared` also sets when the camp fills again.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
+> **In 4.17, 4.20**
 >
 > `CampCleared` also sets when the camp fills again.
 
@@ -425,55 +157,26 @@ A camp is a group of units that belong to no side.
 >
 > On a map won on score, a server binds each capture point to a unit with `CapturePointChanged`, and `TeamScore` sets each side's score.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
+     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151 -->
 
-> **In 1.0.0.126**
+> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150**
 >
 > A client acts on `TeamScore` once its game screen is up, whatever the mode.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+<!-- holds from 3.03.0.198 up to 3.7.0.328,
+     from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 1.0.0.132**
->
-> A client acts on `TeamScore` once its game screen is up, whatever the mode.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A client acts on `TeamScore` once its game screen is up, whatever the mode.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A client acts on `TeamScore` once its game screen is up, whatever the mode.
-
-<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
-
-> **In 3.03–3.6**
+> **In 3.03–3.6, 3.10**
 >
 > A client takes `TeamScore` once its game screen is up, whatever the mode.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260,
+     from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 3.10**
+> **In 4.4, 4.17**
 >
-> A client takes `TeamScore` once its game screen is up, whatever the mode.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> Everything a client shows of a capture point (who holds it, where it stands,
-> how far it is taken) comes from the unit `CapturePointChanged` binds it to,
-> so a
-> server hands a point over by changing the unit's side and moves it toward
-> capture by changing the unit's resource. A client shows the points and the
-> score on a panel it builds only where the version answer names the mode ODIN,
-> and only once one point is known. Reaching a score ends nothing: the match
-> ends
-> as any match does (see [The match](match.md)).
+> Everything a client shows of a capture point (who holds it, where it stands, how far it is taken) comes from the unit `CapturePointChanged` binds it to, so a server hands a point over by changing the unit's side and moves it toward capture by changing the unit's resource.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
@@ -481,28 +184,11 @@ A camp is a group of units that belong to no side.
 >
 > Everything a client shows of a capture point (who holds it, where it stands, how far it is taken) comes from the unit `CapturePointChanged` binds it to.
 
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
-> **In 4.5–4.16**
+> **In 4.4–4.17**
 >
-> A client shows the points and the score on a panel it builds only where the
-> version answer names the mode ODIN, and only once one point is known.
-> Reaching a score ends nothing: the match ends as any match does (see [The
-> match](match.md)).
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> Everything a client shows of a capture point (who holds it, where it stands,
-> how far it is taken) comes from the unit `CapturePointChanged` binds it to,
-> so a
-> server hands a point over by changing the unit's side and moves it toward
-> capture by changing the unit's resource. A client shows the points and the
-> score on a panel it builds only where the version answer names the mode ODIN,
-> and only once one point is known. Reaching a score ends nothing: the match
-> ends
-> as any match does (see [The match](match.md)).
+> A client shows the points and the score on a panel it builds only where the version answer names the mode ODIN, and only once one point is known. Reaching a score ends nothing: the match ends as any match does (see [The match](match.md)).
 
 <!-- holds from 1.0.0.110 up to 4.21.0.0 -->
 

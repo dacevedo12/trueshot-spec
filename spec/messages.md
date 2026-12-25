@@ -55,27 +55,15 @@ A revision states whether it travels `clientToServer`, `serverToClient`, or
 serves two messages travelling opposite ways within a family. A bidirectional
 revision claims that value both ways.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.75 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.75, from 1.0.0.81 up to 4.21.0.0 -->
 
-> **In 0.8.13.26–1.0.0.74**
+> **In 0.8.13.26–1.0.0.74, 1.0.0.81–4.20**
 >
 > ## A container of several messages
 
-<!-- holds from 1.0.0.81 up to 4.21.0.0 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.75, from 1.0.0.81 up to 4.21.0.0 -->
 
-> **In 1.0.0.81–4.20**
->
-> ## A container of several messages
-
-<!-- holds from 0.8.13.26 up to 1.0.0.75 -->
-
-> **In 0.8.13.26–1.0.0.74**
->
-> Payloads that gather several messages.
-
-<!-- holds from 1.0.0.81 up to 4.21.0.0 -->
-
-> **In 1.0.0.81–4.20**
+> **In 0.8.13.26–1.0.0.74, 1.0.0.81–4.20**
 >
 > Payloads that gather several messages.
 
@@ -118,15 +106,15 @@ revision claims that value both ways.
 > A server MAY send a container on the events channel, and a client unwraps one
 > on any channel.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+<!-- holds from 1.0.0.87 up to 1.0.0.96, from 1.0.0.111 up to 1.0.0.126 -->
 
-> **In 1.0.0.87–1.0.0.95**
+> **In 1.0.0.87–1.0.0.95, 1.0.0.111–1.0.0.125**
 >
 > In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own.
 
-<!-- holds from 1.0.0.87 up to 1.0.0.96 -->
+<!-- holds from 1.0.0.87 up to 1.0.0.96, from 1.0.0.111 up to 1.0.0.126 -->
 
-> **In 1.0.0.87–1.0.0.95**
+> **In 1.0.0.87–1.0.0.95, 1.0.0.111–1.0.0.125**
 >
 > A container is the byte 255, then a count of entries in one byte, then the
 > entries one after another. The first entry is a length in one byte, the
@@ -146,47 +134,9 @@ revision claims that value both ways.
 > Where an entry's size bits read 63, its size is one byte that follows the
 > command and object identifier, just before the body.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.111, from 1.0.0.126 up to 3.6.0.388 -->
 
-> **In 1.0.0.96–1.0.0.110**
->
-> In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own. A container carries no header, so nothing in `schema/messages` describes one, and a reading end MUST NOT read the value that introduces it as a command.
->
-> A container is the byte 255, then a count of entries in one byte, then the entries one after another. The first entry is a length in one byte, the command in one byte, the object identifier in four bytes, and then a body whose size is the length less five. Every later entry opens with a byte of flags and size:
->
-> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set: this entry carries the command the entry before it carried;
-> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed byte follows, and this entry's object identifier is the one before it plus that byte;
-> - bits 2 to 7: the size of the body.
->
-> The body follows. Each entry, given the command and object identifier it carries as its header, is a message read as though it had arrived on its own.
->
-> A server MAY send a container on the events channel. A client sends none.
->
-> Where an entry's size bits read 63, its size is one byte that follows the command and object identifier, just before the body.
-
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own.
-
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> A container is the byte 255, then a count of entries in one byte, then the entries one after another. The first entry is a length in one byte, the command in one byte, the object identifier in four bytes, and then a body whose size is the length less five. Every later entry opens with a byte of flags and size:
->
-> - bit 0 clear: a command byte follows, and this entry carries it; bit 0 set: this entry carries the command the entry before it carried;
-> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed byte follows, and this entry's object identifier is the one before it plus that byte;
-> - bits 2 to 7: the size of the body.
->
-> The body follows. Each entry, given the command and object identifier it carries as its header, is a message read as though it had arrived on its own.
->
-> Where an entry's size bits read 63, its size is one byte that follows the command and object identifier, just before the body.
-
-<!-- holds from 1.0.0.126 up to 3.6.0.388 -->
-
-> **In 1.0.0.126–3.5**
+> **In 1.0.0.96–1.0.0.110, 1.0.0.126–3.5**
 >
 > In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own. A container carries no header, so nothing in `schema/messages` describes one, and a reading end MUST NOT read the value that introduces it as a command.
 >
@@ -262,111 +212,17 @@ these.
 
 A body ends where its last field ends, but for the exceptions here.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
+     from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
+     from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127,
+     from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
+     from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
+     from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
+     from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
-
-> **In 0.9.25.24–0.9.25.35**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
-
-> **In 1.0.0.86**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
-
-> **In 1.0.0.96**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
-
-> **In 1.0.0.110**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
 
@@ -537,55 +393,21 @@ states.
 >
 > The quick chat feature.
 
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+<!-- holds from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 3.13**
+> **In 3.13, 4.4, 4.17, 4.20**
 >
 > Quick chat is a feature a server leaves off. A client sends a quick chat on
 > channel 6 only where `VersionSync`'s features turn quick chat on. This
 > specification records no layout for channel 6.
 
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
+<!-- holds from 3.14.0.700 up to 4.4.0.1858, from 4.5.0.260 up to 4.17.0.233,
+     from 4.18.0.271 up to 4.20.0.315 -->
 
-> **In 3.14–4.3**
+> **In 3.14–4.3, 4.5–4.16, 4.18–4.19**
 >
 > Quick chat is a feature a server leaves off. This specification records no layout for channel 6.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> Quick chat is a feature a server leaves off. A client sends a quick chat on
-> channel 6 only where `VersionSync`'s features turn quick chat on. This
-> specification records no layout for channel 6.
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> Quick chat is a feature a server leaves off. This specification records no layout for channel 6.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> Quick chat is a feature a server leaves off. A client sends a quick chat on
-> channel 6 only where `VersionSync`'s features turn quick chat on. This
-> specification records no layout for channel 6.
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> Quick chat is a feature a server leaves off. This specification records no layout for channel 6.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> Quick chat is a feature a server leaves off. A client sends a quick chat on
-> channel 6 only where `VersionSync`'s features turn quick chat on. This
-> specification records no layout for channel 6.
 
 ## Vectors
 

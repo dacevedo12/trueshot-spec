@@ -12,9 +12,11 @@
 >
 > With `Replication` a server states what has changed about the units a client can see: for each unit, the groups of values it carries and which values of each follow. What the values are follows from the unit.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
+     from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 0.9.25.24–1.0.0.60**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140**
 >
 > The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
 >
@@ -22,45 +24,16 @@
 >
 > A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way, and still answers the batch.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+<!-- holds from 1.0.0.61 up to 1.0.0.74, from 1.0.0.75 up to 1.0.0.86,
+     from 1.0.0.133 up to 1.0.0.140 -->
 
-> **In 1.0.0.61–1.0.0.73**
+> **In 1.0.0.61–1.0.0.73, 1.0.0.75–1.0.0.85, 1.0.0.133–1.0.0.139**
 >
 > The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
 >
 > Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
 >
 > A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
->
-> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
->
-> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way, and still answers the batch.
-
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
-
-> **In 1.0.0.75–1.0.0.85**
->
-> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
->
-> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
->
-> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
-
-> **In 1.0.0.86–1.0.0.126**
->
-> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
->
-> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
->
-> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way, and still answers the batch.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.132 -->
 
@@ -72,36 +45,6 @@
 >
 > Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it
 > stands.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
->
-> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
->
-> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
->
-> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way, and still answers the batch.
-
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 1.0.0.133–1.0.0.139**
->
-> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
->
-> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
->
-> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> The groups follow in the order 0 to 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
->
-> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
->
-> A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way, and still answers the batch.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
@@ -155,75 +98,19 @@ unit it names answers to.
 
 Which table a unit answers to follows from the message that put it on the field (see [Units](units.md)).
 
-<!-- holds from 0.9.25.24 up to 1.0.0.25 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.96 up to 1.0.0.127,
+     from 1.0.0.140 up to 1.0.0.141, from 3.10.0.237 up to 3.11.0.306,
+     from 4.4.0.1858 up to 4.21.0.0 -->
 
-> **In 0.9.25.24–1.0.0.24**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.4–4.20**
 >
 > A building, which no message creates, answers to the building table.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
+     from 1.0.0.96 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
+     from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 4.21.0.0 -->
 
-> **In 1.0.0.25–1.0.0.60**
->
-> A building, which no message creates, answers to the building table.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
-
-> **In 1.0.0.96–1.0.0.126**
->
-> A building, which no message creates, answers to the building table.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A building, which no message creates, answers to the building table.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A building, which no message creates, answers to the building table.
-
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
-
-> **In 4.4–4.20**
->
-> A building, which no message creates, answers to the building table.
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
-
-> **In 0.9.25.24–0.9.25.35**
->
-> The building table is the same on every map.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> The building table is the same on every map.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
-
-> **In 1.0.0.96–1.0.0.126**
->
-> The building table is the same on every map.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> The building table is the same on every map.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> The building table is the same on every map.
-
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
-
-> **In 4.17–4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.17–4.20**
 >
 > The building table is the same on every map.
 
@@ -233,371 +120,80 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## Which batches a client takes
 
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
+     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
+     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
+     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
+     from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > Which batches of values a client takes, and how it answers them.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
+<!-- holds from 1.0.0.61 up to 1.0.0.74, from 1.0.0.75 up to 1.0.0.86,
+     from 1.0.0.127 up to 1.0.0.132, from 1.0.0.133 up to 1.0.0.140,
+     from 1.0.0.141 up to 1.0.0.150, from 1.0.0.151 up to 3.03.0.198,
+     from 3.04.0.78 up to 3.6.0.388, from 3.7.0.328 up to 3.10.0.237,
+     from 3.11.0.306 up to 3.13.0.399, from 3.14.0.700 up to 4.4.0.1858,
+     from 4.5.0.260 up to 4.17.0.233, from 4.18.0.271 up to 4.20.0.315 -->
 
-> **In 1.0.0.61–1.0.0.73**
+> **In 1.0.0.61–1.0.0.73, 1.0.0.75–1.0.0.85, 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139, 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 3.04–3.5, 3.7–3.9, 3.11–3.12, 3.14–4.3, 4.5–4.16, 4.18–4.19**
 >
 > Which batches of values a client takes.
 
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
+     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
+     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
+     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
+     from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 1.0.0.74**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
-> Which batches of values a client takes, and how it answers them.
+> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
 
-<!-- holds from 1.0.0.75 up to 1.0.0.86 -->
+<!-- holds from 1.0.0.127 up to 1.0.0.132, from 1.0.0.133 up to 1.0.0.140,
+     from 1.0.0.141 up to 1.0.0.150, from 1.0.0.151 up to 3.03.0.198,
+     from 3.04.0.78 up to 3.6.0.388, from 3.7.0.328 up to 3.10.0.237,
+     from 3.11.0.306 up to 3.13.0.399, from 3.14.0.700 up to 4.4.0.1858,
+     from 4.5.0.260 up to 4.17.0.233 -->
 
-> **In 1.0.0.75–1.0.0.85**
+> **In 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139, 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 3.04–3.5, 3.7–3.9, 3.11–3.12, 3.14–4.3, 4.5–4.16**
 >
-> Which batches of values a client takes.
+> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.127, from 3.6.0.388 up to 3.7.0.328,
+     from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 1.0.0.86–1.0.0.126**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 3.6, 4.4**
 >
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> Which batches of values a client takes.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
->
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 1.0.0.133–1.0.0.139**
->
-> Which batches of values a client takes.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
-
-> **In 1.0.0.141–1.0.0.149**
->
-> Which batches of values a client takes.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
-
-> **In 1.0.0.151–3.02**
->
-> Which batches of values a client takes.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> Which batches of values a client takes.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
-
-> **In 3.7–3.9**
->
-> Which batches of values a client takes.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> Which batches of values a client takes.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> Which batches of values a client takes.
+> A client answers a batch with `TransientAck` only where it holds every unit the batch names, whether or not it took the values.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
 >
-> Which batches of values a client takes, and how it answers them.
+> Whether a client takes a batch on the clock, events and transient channels
+> alike is not recorded.
 
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
 
-> **In 4.5–4.16**
+> **In 4.17–4.20**
 >
-> Which batches of values a client takes.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> Which batches of values a client takes.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> Which batches of values a client takes, and how it answers them.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
-
-> **In 0.9.25.24–1.0.0.60**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
-
-> **In 1.0.0.86–1.0.0.126**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
-
-> **In 1.0.0.127–1.0.0.131**
->
-> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 1.0.0.133–1.0.0.139**
->
-> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 1.0.0.141 up to 1.0.0.150 -->
-
-> **In 1.0.0.141–1.0.0.149**
->
-> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 1.0.0.151 up to 3.03.0.198 -->
-
-> **In 1.0.0.151–3.02**
->
-> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 3.04–3.5**
->
-> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 3.7.0.328 up to 3.10.0.237 -->
-
-> **In 3.7–3.9**
->
-> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
-
-> **In 3.11–3.12**
->
-> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
-
-> **In 3.14–4.3**
->
-> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
-
-> **In 0.9.25.24–1.0.0.60**
->
-> A client answers a batch with `TransientAck` only where it holds every unit the batch names, whether or not it took the values.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> A client answers a batch with `TransientAck` only where it holds every unit the batch names, whether or not it took the values.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
-
-> **In 1.0.0.86–1.0.0.126**
->
-> A client answers a batch with `TransientAck` only where it holds every unit the batch names, whether or not it took the values.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A client answers a batch with `TransientAck` only where it holds every unit
-> the batch names, whether or not it took the values.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A client answers a batch with `TransientAck` only where it holds every unit
-> the batch names, whether or not it took the values.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
-
-> **In 0.9.25.24–1.0.0.60**
->
-> A client answers a batch as soon as it arrives, within the spawn run or not.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> A client answers a batch as soon as it arrives, within the spawn run or not.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.127 -->
-
-> **In 1.0.0.86–1.0.0.126**
->
-> A client answers a batch as soon as it arrives, within the spawn run or not.
-
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
->
-> A client answers a batch as soon as it arrives, within the spawn run or not.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> A client answers a batch as soon as it arrives, within the spawn run or not.
-
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.150**
->
-> A client answers a batch as soon as it arrives, within the spawn run or not.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> A client answers a batch as soon as it arrives, within the spawn run or not.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A client answers a batch as soon as it arrives, within the spawn run or not.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
+> A client takes a batch on the clock, events and transient channels alike.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
+     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
+     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
+     from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 4.18.0.271,
+     from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.17, 4.20**
 >
 > A client answers a batch as soon as it arrives, within the spawn run or not.
 
@@ -613,154 +209,27 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > A client takes a batch on the clock, events and transient channels alike.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
+     from 1.0.0.96 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
+     from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.21.0.0 -->
 
-> **In 4.4**
->
-> Whether a client takes a batch on the clock, events and transient channels
-> alike is not recorded.
-
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
-
-> **In 4.17–4.20**
->
-> A client takes a batch on the clock, events and transient channels alike.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> A client answers a batch as soon as it arrives, within the spawn run or not.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> A client answers a batch as soon as it arrives, within the spawn run or not.
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.4–4.20**
 >
 > ## Reading the tables
 
-<!-- holds from 0.9.25.24 up to 1.0.0.25 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
+     from 1.0.0.96 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
+     from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.21.0.0 -->
 
-> **In 0.9.25.24–1.0.0.24**
->
-> ## Reading the tables
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> ## Reading the tables
-
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
-
-> **In 1.0.0.96–1.0.0.126**
->
-> ## Reading the tables
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> ## Reading the tables
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> ## Reading the tables
-
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
-
-> **In 4.4–4.20**
->
-> ## Reading the tables
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.4–4.20**
 >
 > How the tables of a build's replicated values read.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.25 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
+     from 1.0.0.96 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
+     from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.21.0.0 -->
 
-> **In 0.9.25.24–1.0.0.24**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
-
-> **In 1.0.0.96–1.0.0.126**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
-
-> **In 4.4–4.20**
->
-> How the tables of a build's replicated values read.
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
->
-> Each row gives the group and bits that name a value and what the value is.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.25 -->
-
-> **In 0.9.25.24–1.0.0.24**
->
-> Each row gives the group and bits that name a value and what the value is.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> Each row gives the group and bits that name a value and what the value is.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
-
-> **In 1.0.0.96–1.0.0.126**
->
-> Each row gives the group and bits that name a value and what the value is.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
->
-> Each row gives the group and bits that name a value and what the value is.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> Each row gives the group and bits that name a value and what the value is.
-
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
-
-> **In 4.4–4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.4–4.20**
 >
 > Each row gives the group and bits that name a value and what the value is.
 
@@ -825,27 +294,10 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > The rest of a minion's values is not recorded.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.25 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.96 up to 1.0.0.127,
+     from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 0.9.25.24–1.0.0.24**
->
-> Each row also gives the type a value is written in.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> Each row also gives the type a value is written in.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.127 -->
-
-> **In 1.0.0.96–1.0.0.126**
->
-> Each row also gives the type a value is written in.
-
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.140**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140**
 >
 > Each row also gives the type a value is written in.
 
@@ -1269,9 +721,9 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 1 to 2 | Whether it is proof against all harm, and targetable | u32   |
 > | 1     | 3      | Which sides can aim at it, as a set of bits          | u32   |
 
-<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+<!-- holds from 1.0.0.97 up to 1.0.0.110, from 1.0.0.111 up to 1.0.0.126 -->
 
-> **In 1.0.0.97–1.0.0.109**
+> **In 1.0.0.97–1.0.0.109, 1.0.0.111–1.0.0.125**
 >
 > ## A champion
 >
@@ -1455,100 +907,6 @@ Which table a unit answers to follows from the message that put it on the field 
 > ## A building
 >
 > Inhibitors, nexuses and the buildings minions come from share one table.
->
-> | Group | Bits   | Value                                                | Type  |
-> | ----- | ------ | ---------------------------------------------------- | ----- |
-> | 1     | 0      | Health as it stands                                  | float |
-> | 1     | 1 to 2 | Whether it is proof against all harm, and targetable | u32   |
-> | 1     | 3      | Which sides can aim at it, as a set of bits          | u32   |
-
-<!-- holds from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.111–1.0.0.125**
->
-> ## A champion
->
-> | Group | Bits     | Value                                                                                                  | Type  |
-> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
-> | 0     | 0        | Experience                                                                                             | float |
-> | 0     | 1        | Gold in hand                                                                                           | float |
-> | 0     | 2 to 3   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
-> | 0     | 4 to 7   | What the spell in slots 0 to 3 costs                                                                   | float |
-> | 0     | 8 to 15  | What the spell in each of eight further slots costs                                                    | float |
-> | 0     | 16 to 17 | What the spell in slots 0 and 1 of the second set costs                                                | float |
-> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
-> | 1     | 1 to 3   | Whether it is proof against spells, proof against all harm, and targetable                             | u32   |
-> | 1     | 4        | Which sides can aim at it, as a set of bits                                                            | u32   |
-> | 1     | 5        | Whether it is proof against strikes                                                                    | u32   |
-> | 1     | 6        | Damage it deals by striking                                                                            | float |
-> | 1     | 7        | Damage its spells deal before modifiers                                                                | float |
-> | 1     | 8        | How often it turns a blow aside                                                                        | float |
-> | 1     | 9        | How often it strikes critically                                                                        | float |
-> | 1     | 10       | Armour                                                                                                 | float |
-> | 1     | 11       | Spell resistance                                                                                       | float |
-> | 1     | 12 to 13 | How fast health and resource return                                                                    | float |
-> | 1     | 14       | How far it strikes from                                                                                | float |
-> | 1     | 15 to 17 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
-> | 1     | 18 to 19 | Flat and percent reduction of the spell damage it takes                                                | float |
-> | 1     | 20       | A multiplier on how fast it strikes                                                                    | float |
-> | 1     | 21       | A flat addition to how far it casts                                                                    | float |
-> | 1     | 22       | A modifier on its cooldowns                                                                            | float |
-> | 1     | 23 to 24 | How much armour it cuts through, flat then as a percent                                                | float |
-> | 1     | 25 to 26 | How much spell resistance it cuts through, flat then as a percent                                      | float |
-> | 1     | 27       | Life steal                                                                                             | float |
-> | 1     | 28       | Spell vamp                                                                                             | float |
-> | 2     | 0 to 1   | Whether it is proof against strikes, then against spells, as group 1 bits 5 and 1                      | u32   |
-> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
-> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
-> | 3     | 4 to 5   | A flat and a percent addition to how far it sees                                                       | float |
-> | 3     | 6        | How fast it moves                                                                                      | float |
-> | 3     | 7        | A value whose meaning is not recorded                                                                  | float |
-> | 3     | 8        | Level                                                                                                  | u32   |
->
-> What the second set and the eight further slots hold is not recorded, and a
-> server writes zero in their costs. Which bit of what a champion is doing means
-> what is not recorded either. A client sets the sides that can aim at a unit to
-> 33554432 where any can and 25165824 where none can.
->
-> ## A turret
->
-> | Group | Bits     | Value                                                                                                  | Type  |
-> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
-> | 1     | 0        | Damage it deals by striking                                                                            | float |
-> | 1     | 1 to 2   | Armour and spell resistance                                                                            | float |
-> | 1     | 3        | A multiplier on how fast it strikes                                                                    | float |
-> | 1     | 4 to 6   | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
-> | 1     | 7        | How fast health returns                                                                                | float |
-> | 1     | 8 to 9   | Health as it stands, then at its greatest                                                              | float |
-> | 1     | 10       | What the turret is doing, as a set of bits                                                             | u32   |
-> | 1     | 11 to 13 | Whether it is proof against spells, proof against all harm, and targetable                             | u32   |
-> | 1     | 14       | Which sides can aim at it, as a set of bits                                                            | u32   |
-> | 1     | 15       | Whether it is proof against strikes                                                                    | u32   |
-> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
-> | 3     | 2        | How fast it moves                                                                                      | float |
-> | 3     | 3        | A value whose meaning is not recorded                                                                  | float |
->
-> ## A minion, and a unit belonging to no side
->
-> | Group | Bits     | Value                                                                                                  | Type  |
-> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
-> | 1     | 0 to 1   | Health and resource as they stand                                                                      | float |
-> | 1     | 2 to 3   | Health and resource at their greatest                                                                  | float |
-> | 1     | 4        | What the unit is doing, as a set of bits                                                               | u32   |
-> | 1     | 5 to 7   | Whether it is proof against spells, proof against all harm, and targetable                             | u32   |
-> | 1     | 8        | Which sides can aim at it, as a set of bits                                                            | u32   |
-> | 1     | 9        | Whether it is proof against strikes                                                                    | u32   |
-> | 1     | 10       | Damage it deals by striking                                                                            | float |
-> | 1     | 11 to 12 | Armour and spell resistance                                                                            | float |
-> | 1     | 13       | A multiplier on how fast it strikes                                                                    | float |
-> | 1     | 14 to 16 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
-> | 1     | 17 to 18 | How fast health and resource return                                                                    | float |
-> | 1     | 19 to 20 | Flat and percent reduction of the spell damage it takes                                                | float |
-> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
-> | 3     | 2        | How fast it moves                                                                                      | float |
-> | 3     | 3        | A value whose meaning is not recorded                                                                  | float |
->
-> ## A building
 >
 > | Group | Bits   | Value                                                | Type  |
 > | ----- | ------ | ---------------------------------------------------- | ----- |
@@ -1768,15 +1126,9 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 2      | How fast it moves                                | float |
 > | 3     | 3      | A value whose meaning is not recorded            | float |
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.21.0.0 -->
 
-> **In 3.10**
->
-> Each row also gives the shape a sending end writes the value in.
-
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
-
-> **In 4.4–4.20**
+> **In 3.10, 4.4–4.20**
 >
 > Each row also gives the shape a sending end writes the value in.
 
@@ -2669,37 +2021,10 @@ Which table a unit answers to follows from the message that put it on the field 
 > | ----- | ------ | ------------------------------------------------------------------------------------- | -------- |
 > | 2     | 0 to 1 | How much more armour and spell resistance it cuts through, as the share left standing | measured |
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 4.4.0.1858 up to 4.17.0.233,
+     from 4.18.0.271 up to 4.20.0.315 -->
 
-> **In 4.4**
->
-> A turret's group 1 also carries:
->
-> | Group | Bits     | Value                                                    | Shape    |
-> | ----- | -------- | -------------------------------------------------------- | -------- |
-> | 1     | 9        | Spell resistance                                         | measured |
-> | 1     | 10       | A multiplier on how fast it strikes                      | measured |
-> | 1     | 11 to 12 | Flat and percent modifiers on the damage it strikes with | measured |
-> | 1     | 13       | The flat modifier on its spells' damage                  | measured |
-> | 1     | 14       | How fast health returns                                  | measured |
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
->
-> A turret's group 1 also carries:
->
-> | Group | Bits     | Value                                                    | Shape    |
-> | ----- | -------- | -------------------------------------------------------- | -------- |
-> | 1     | 9        | Spell resistance                                         | measured |
-> | 1     | 10       | A multiplier on how fast it strikes                      | measured |
-> | 1     | 11 to 12 | Flat and percent modifiers on the damage it strikes with | measured |
-> | 1     | 13       | The flat modifier on its spells' damage                  | measured |
-> | 1     | 14       | How fast health returns                                  | measured |
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
+> **In 4.4–4.16, 4.18–4.19**
 >
 > A turret's group 1 also carries:
 >
@@ -2866,194 +2191,19 @@ Which table a unit answers to follows from the message that put it on the field 
 > gained over the unit and grants none: a champion's gold in hand and its
 > experience follow bits 0 and 1 of `ValueGroup1` alone.
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
 
-> **In 0.9.25.24–0.9.25.35**
+> **In 0.9.25.24–1.0.0.126**
 >
 > `ExperienceGained` shows the experience gained over the unit and grants none:
 > a champion's experience follows its batches alone.
 
-<!-- holds from 0.9.25.36 up to 1.0.0.25 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.75, from 1.0.0.96 up to 1.0.0.97,
+     from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 0.9.25.36–1.0.0.24**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone. `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 1 of its batches alone.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none:
-> a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none:
-> a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
-
-> **In 1.0.0.86–1.0.0.96**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none:
-> a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
-
-> **In 1.0.0.110**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none:
-> a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.125 up to 1.0.0.126 -->
-
-> **In 1.0.0.125**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.124 up to 1.0.0.125 -->
-
-> **In 1.0.0.124**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.123 up to 1.0.0.124 -->
-
-> **In 1.0.0.123**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.122 up to 1.0.0.123 -->
-
-> **In 1.0.0.122**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.120 up to 1.0.0.122 -->
-
-> **In 1.0.0.120–1.0.0.121**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.119 up to 1.0.0.120 -->
-
-> **In 1.0.0.119**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.117 up to 1.0.0.119 -->
-
-> **In 1.0.0.117–1.0.0.118**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.116 up to 1.0.0.117 -->
-
-> **In 1.0.0.116**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.113 up to 1.0.0.116 -->
-
-> **In 1.0.0.113–1.0.0.115**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.111 up to 1.0.0.113 -->
-
-> **In 1.0.0.111–1.0.0.112**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none:
-> a champion's experience follows its batches alone.
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
-
-> **In 0.9.25.24–0.9.25.35**
->
-> `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 1 of
-> its batches alone.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
-
-> **In 1.0.0.25–1.0.0.60**
->
-> `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 1 of
-> its batches alone.
-
-<!-- holds from 1.0.0.72 up to 1.0.0.74 -->
-
-> **In 1.0.0.72–1.0.0.73**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.70 up to 1.0.0.72 -->
-
-> **In 1.0.0.70–1.0.0.71**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.63 up to 1.0.0.70 -->
-
-> **In 1.0.0.63–1.0.0.69**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.61 up to 1.0.0.63 -->
-
-> **In 1.0.0.61–1.0.0.62**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.61 up to 1.0.0.74 -->
-
-> **In 1.0.0.61–1.0.0.73**
+> **In 0.9.25.24–1.0.0.74, 1.0.0.96, 1.0.0.126**
 >
 > `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 1 of its batches alone.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 1 of
-> its batches alone.
-
-<!-- holds from 1.0.0.83 up to 1.0.0.86 -->
-
-> **In 1.0.0.83–1.0.0.85**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.82 up to 1.0.0.83 -->
-
-> **In 1.0.0.82**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.81 up to 1.0.0.82 -->
-
-> **In 1.0.0.81**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.79 up to 1.0.0.81 -->
-
-> **In 1.0.0.79–1.0.0.80**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.75 up to 1.0.0.79 -->
-
-> **In 1.0.0.75–1.0.0.78**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87 -->
 
@@ -3062,128 +2212,41 @@ Which table a unit answers to follows from the message that put it on the field 
 > A `GoldGained` naming the client's own champion, with an amount above 0.5 and
 > a source the client holds, grants no gold: that champion's gold in hand follows group 0 bit 1 of its batches. Any other `GoldGained` naming a unit the client holds adds its amount to that unit's gold.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141, from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 1.0.0.96**
+> **In 1.0.0.140, 3.10**
 >
-> `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 1 of
-> its batches alone.
-
-<!-- holds from 1.0.0.99 up to 1.0.0.103 -->
-
-> **In 1.0.0.99–1.0.0.102**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.98 up to 1.0.0.99 -->
-
-> **In 1.0.0.98**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.97 up to 1.0.0.98 -->
-
-> **In 1.0.0.97**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.109 up to 1.0.0.110 -->
-
-> **In 1.0.0.109**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.108 up to 1.0.0.109 -->
-
-> **In 1.0.0.108**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.107 up to 1.0.0.108 -->
-
-> **In 1.0.0.107**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.106 up to 1.0.0.107 -->
-
-> **In 1.0.0.106**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.105 up to 1.0.0.106 -->
-
-> **In 1.0.0.105**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.104 up to 1.0.0.105 -->
-
-> **In 1.0.0.104**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.103 up to 1.0.0.104 -->
-
-> **In 1.0.0.103**
->
-> `ExperienceGained` shows the experience gained over the unit and grants none: a champion's experience follows its batches alone.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 1 of
-> its batches alone.
+> A server grants experience with `ExperienceGained`.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
 >
-> A server grants experience with `ExperienceGained`. `GoldGained` grants no
-> gold: a champion's gold in hand follows group 0 bit 0 of its batches alone.
+> `GoldGained` grants no gold: a champion's gold in hand follows group 0 bit 0 of its batches alone.
 
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+<!-- holds from 3.03.0.198 up to 3.04.0.78, from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 3.03**
+> **In 3.03, 4.4**
 >
 > `GoldGained` grants no gold.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306,
+     from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 3.10, 4.17**
+>
+> `GoldGained` grants no gold: a champion's gold in hand follows its batches.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
 >
-> A server grants experience with `ExperienceGained`.
+> A server MUST name a champion in `ExperienceGained`: a client fails on one naming a unit it holds that is not a champion, and ignores one naming a unit it does not hold.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 3.13.0.399 up to 3.14.0.700,
+     from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 3.10**
->
-> `GoldGained` grants no gold: a champion's gold in hand follows its batches.
-> A server MUST name a champion in `ExperienceGained`: a client fails on one
-> naming a unit it holds that is not a champion, and ignores one naming a unit
-> it does not hold.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> `ExperienceGained` grants nothing: it shows the amount as experience over the
-> champion, whose experience follows group 3 bit 4 of its batches alone. A
-> client fails on an `ExperienceGained` naming a unit it holds that is not a
-> champion, and a server MUST NOT send one.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> `GoldGained` grants no gold.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> `GoldGained` grants no gold: a champion's gold in hand follows its batches.
+> **In 3.13, 4.17**
 >
 > `ExperienceGained` grants nothing: it shows the amount as experience over the
 > champion, whose experience follows group 3 bit 4 of its batches alone. A
@@ -3202,58 +2265,58 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > A server can send the gold a unit earns to another with `GoldRedirect`.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.61 -->
+<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
 
-> **In 0.8.13.26–1.0.0.60**
+> **In 0.8.13.26–4.20**
 >
 > A level gained is `LevelUp`.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.103 -->
+<!-- holds from 1.0.0.61 up to 4.21.0.0 -->
 
-> **In 1.0.0.61–1.0.0.102**
+> **In 1.0.0.61–4.20**
 >
-> A level gained is `LevelUp`. A server sets a champion's tallies with `ChampionStats`.
+> A server sets a champion's tallies with `ChampionStats`.
 
 <!-- holds from 1.0.0.103 up to 1.0.0.111 -->
 
 > **In 1.0.0.103–1.0.0.110**
 >
-> A level gained is `LevelUp`. A server sets a champion's tallies with `ChampionStats`. A server can also change how a unit's health bar is shown (`HealthBar`).
+> A server can also change how a unit's health bar is shown (`HealthBar`).
 
 <!-- holds from 1.0.0.111 up to 1.0.0.124 -->
 
 > **In 1.0.0.111–1.0.0.123**
 >
-> A level gained is `LevelUp`. A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`) and change how its health bar is shown (`HealthBar`).
+> A server can also add to a unit's shield (`ShieldAdded`) and change how its health bar is shown (`HealthBar`).
 
 <!-- holds from 1.0.0.124 up to 3.01.0.1 -->
 
 > **In 1.0.0.124–1.0.0.154**
 >
-> A level gained is `LevelUp`. A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar is shown (`HealthBar`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
+> A server can also add to a unit's shield (`ShieldAdded`), change how its health bar is shown (`HealthBar`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
 
 <!-- holds from 3.01.0.1 up to 3.10.0.237 -->
 
 > **In 3.01–3.9**
 >
-> A level gained is `LevelUp`. A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
+> A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
 >
-> A level gained is `LevelUp`. A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), set the highest level a champion reaches (`LevelCap`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
+> A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), set the highest level a champion reaches (`LevelCap`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
 
 <!-- holds from 3.11.0.306 up to 4.3.0.495 -->
 
 > **In 3.11–4.2**
 >
-> A level gained is `LevelUp`. A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), change the sort of resource it has (`ResourceKindChanged`), set the highest level a champion reaches (`LevelCap`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
+> A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), change the sort of resource it has (`ResourceKindChanged`), set the highest level a champion reaches (`LevelCap`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
 
 <!-- holds from 4.3.0.495 up to 4.21.0.0 -->
 
 > **In 4.3–4.20**
 >
-> A level gained is `LevelUp`. A server sets a champion's tallies with `ChampionStats`. A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), change the sort of resource it has (`ResourceKindChanged`), set the highest level a champion reaches (`LevelCap`), and count minions killed, scores and deeds (`MinionKillCount`, `ScoreAdded`, `StatisticIncremented`).
+> A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), change the sort of resource it has (`ResourceKindChanged`), set the highest level a champion reaches (`LevelCap`), and count minions killed, scores and deeds (`MinionKillCount`, `ScoreAdded`, `StatisticIncremented`).
 
 <!-- messages -->

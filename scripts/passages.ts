@@ -10,7 +10,9 @@
 //   >
 //   > What those ranges alone do.
 //
-// The comment is what the tools read, a blank line may stand between it and
+// One that holds for ranges apart from each other names each run of them in
+// turn, `from <build> up to <build>, from <build> up to <build>`, and may
+// break the comment over lines at a comma. The comment is what the tools read, a blank line may stand between it and
 // the quotation, and the heading is for a reader, which the checks hold to the
 // ranges the builds cover.
 import { readFileSync } from "node:fs";
@@ -31,8 +33,8 @@ const chapters: readonly string[] = [
 
 interface Passage {
   readonly chapter: string;
-  readonly from: string;
-  readonly until: string;
+  // The runs of builds it holds for, first to last and apart from each other.
+  readonly spans: readonly { readonly from: string; readonly until: string }[];
   // The heading as written, without its `In`.
   readonly label: string;
   // What the passage says, out of its quotation.
@@ -44,7 +46,8 @@ interface Passage {
 }
 
 const HOLDS =
-  /^<!-- holds from (\d+\.\d+\.\d+\.\d+) up to (\d+\.\d+\.\d+\.\d+) -->\n\n?((?:>.*\n?)+)/gm;
+  /^<!-- holds (from \d+(?:\.\d+){3} up to \d+(?:\.\d+){3}(?:,\s+from \d+(?:\.\d+){3} up to \d+(?:\.\d+){3})*) -->\n\n?((?:>.*\n?)+)/gm;
+const SPAN = /from (\S+) up to (\d+(?:\.\d+){3})/g;
 
 // Every passage of a chapter, in the order it gives them. A malformed one is
 // reported to `problems`.
@@ -59,7 +62,10 @@ function passagesOf(chapter: string, problems: string[] = []): Passage[] {
   let matched = 0;
   for (const m of text.matchAll(HOLDS)) {
     matched += 1;
-    const [whole, from = "", until = "", quoted = ""] = m;
+    const [whole, held = "", quoted = ""] = m;
+    const spans = [...held.matchAll(SPAN)].map(
+      ([, from = "", until = ""]) => ({ from, until }),
+    );
     const lines = quoted
       .replace(/\n$/, "")
       .split("\n")
@@ -73,12 +79,20 @@ function passagesOf(chapter: string, problems: string[] = []): Passage[] {
       );
       continue;
     }
-    if (compare(from, until) >= 0)
-      problems.push(`${where}: a passage holds from a build before ${until}`);
+    spans.forEach(({ from, until }, i) => {
+      if (compare(from, until) >= 0)
+        problems.push(
+          `${where}: a passage holds from a build before ${until}`,
+        );
+      const before = spans[i - 1];
+      if (before !== undefined && compare(before.until, from) >= 0)
+        problems.push(
+          `${where}: the runs a passage holds for go first to last, and two that touch are one`,
+        );
+    });
     out.push({
       chapter,
-      from,
-      until,
+      spans,
       label: head[1] ?? "",
       body: lines.slice(2).join("\n").trim(),
       whole: whole.replace(/\n$/, ""),
@@ -86,7 +100,7 @@ function passagesOf(chapter: string, problems: string[] = []): Passage[] {
     });
   }
   // A comment that heads no quotation is a passage gone wrong.
-  const comments = [...text.matchAll(/^<!-- holds .*-->$/gm)].length;
+  const comments = [...text.matchAll(/^<!-- holds [^>]*-->$/gm)].length;
   if (comments !== matched)
     problems.push(
       `spec/${chapter}.md: a <!-- holds … --> comment is not followed by a quotation, or does not name its builds as "from <build> up to <build>"`,
@@ -96,9 +110,12 @@ function passagesOf(chapter: string, problems: string[] = []): Passage[] {
 
 // Whether a passage holds for every build of a range.
 const holdsFor = (p: Passage, r: Ranged): boolean =>
-  compare(r.from, p.from) >= 0 &&
-  r.until !== undefined &&
-  compare(r.until, p.until) <= 0;
+  p.spans.some(
+    (s) =>
+      compare(r.from, s.from) >= 0 &&
+      r.until !== undefined &&
+      compare(r.until, s.until) <= 0,
+  );
 
 // What a passage, or a chapter's own text, is made of as a reader meets it: its
 // headings, the rows of its tables (separator rows aside) and the sentences of

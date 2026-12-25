@@ -51,10 +51,14 @@ for (const chapter of chapters) {
   let text = read(`spec/${chapter}.md`);
   for (const p of passages) {
     const held = ranges.filter((r) => holdsFor(p, r));
-    if (held.length === 0) {
-      problems.push(
-        `spec/${chapter}.md:${p.line}: no range lies wholly within ${p.from} up to ${p.until}`,
-      );
+    const idle = p.spans.filter(
+      (s) => !held.some((r) => holdsFor({ ...p, spans: [s] }, r)),
+    );
+    if (idle.length > 0) {
+      for (const s of idle)
+        problems.push(
+          `spec/${chapter}.md:${p.line}: no range lies wholly within ${s.from} up to ${s.until}`,
+        );
       continue;
     }
     const label = spanName(held, ranges);
