@@ -1304,7 +1304,21 @@ function changesPart(prev: Range, range: Range): string[] {
         `- In the [${chapter}](${chapter}.md) chapter, a passage holds for ${is ? C : P} and not ${is ? P : C}: ${quote(shown)}`,
       );
     }
-  section("Chapters", passageLines);
+  // Two passages that take each other's place and are named alike are one
+  // line, saying that what they name changed.
+  const lead = (from: string, to: string): string =>
+    ` a passage holds for ${from} and not ${to}: `;
+  const named = new Set(passageLines);
+  section(
+    "Chapters",
+    passageLines.flatMap((l) => {
+      if (l.includes(lead(C, P)))
+        return named.has(l.replace(lead(C, P), lead(P, C)))
+          ? [`${l.replace(lead(C, P), " ")} differs between ${P} and ${C}.`]
+          : [l];
+      return named.has(l.replace(lead(P, C), lead(C, P))) ? [] : [l];
+    }),
+  );
 
   section(
     "Only notes",
