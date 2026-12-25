@@ -213,6 +213,12 @@ against.
 >
 > Input a hold locked stays locked through the countdown and after it, until a `Resumed` that ends the hold at once arrives, so a server MUST send one as the countdown ends.
 
+<!-- holds from 3.10.0.237 up to 4.18.0.271 -->
+
+> **In 3.10–4.17**
+>
+> The countdown lasts 5 seconds. No message carries its length.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**

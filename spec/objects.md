@@ -1270,7 +1270,7 @@ A server MUST name each such thing by the number its name gives.
 
 > **In 1.0.0.149–4.20**
 >
-> A set of art and sound, the `package` of a cast, an effect or a group of particles, goes by a number of another kind. It comes from the name of a look, which is `[character]`, then the character's name, then the look's number in two digits, all in lower case: `[character]ezreal00` for Ezreal's first look, `[character]ezreal01` for the next.
+> A set of art and sound, which some messages name as `package`, goes by a number of another kind. It comes from the name of a look, which is `[character]`, then the character's name, then the look's number in two digits, all in lower case: `[character]ezreal00` for Ezreal's first look, `[character]ezreal01` for the next.
 >
 > ```text
 > number = 0

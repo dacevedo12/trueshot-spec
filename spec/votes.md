@@ -34,7 +34,13 @@
 
 > **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
-> A client answers with `SurrenderVote`, and a server tells the side where the vote stands with `SurrenderStatus`.
+> A client answers with `SurrenderVote`, and a server tells the side with `SurrenderStatus` how the vote ended, or why none opens.
+
+<!-- holds from 1.0.0.151 up to 4.21.0.0 -->
+
+> **In 1.0.0.151–4.20**
+>
+> A server sends `SurrenderVoteCalled` for each vote as it is cast, the first with `openTheMenu` set and the rest with it clear, and `SurrenderStatus` once the vote is settled.
 
 <!-- holds from 3.9.0.491 up to 4.21.0.0 -->
 

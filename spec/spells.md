@@ -406,6 +406,12 @@ A missile is named by its own id.
 >
 > A server gives every casting such an id, whether or not it throws a missile.
 
+<!-- holds from 3.04.0.78 up to 4.21.0.0 -->
+
+> **In 3.04–4.20**
+>
+> `SpellCastAnswer` prepares the missile, and a server sends `MissileLaunched` as it leaves the caster. A missile that flies at a point has `MissileHits` sent for the units it strikes, right after `DestroyMissile` where the strike ends it, and alone where it flies on. One that strikes nothing ends by itself at the end of its path.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**

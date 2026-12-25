@@ -222,13 +222,25 @@ A camp is a group of units that belong to no side.
 
 > **In 0.8.13.26–0.9.25.23**
 >
-> `ClientEvent` tells one client something happened that concerns a unit. It names a sort, from one table of events of which each message lists those it carries, and the sort settles the rest of the message and what a client shows.
+> `ClientEvent` tells one client something happened that concerns a unit. It names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.119 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–1.0.0.118**
 >
-> `WorldEvent` says something happened that the whole match is told about: the match's welcome and its first notices, minions coming out, an inhibitor or a great monster falling, a player leaving. `ClientEvent` tells one client something happened that concerns a unit. Each names a sort, from one table of events of which each message lists those it carries, and the sort settles the rest of the message and what a client shows.
+> `WorldEvent` says something happened that the whole match is told about: the match's welcome and its first notices, minions coming out, an inhibitor or a great monster falling, a player leaving. `ClientEvent` tells one client something happened that concerns a unit. Each names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
+
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.20**
+>
+> `WorldEvent` says something happened that concerns no unit, or that a great monster fell: the match's welcome and its first notices, minions coming out, a player leaving. `ClientEvent` says something happened to a unit, or that it did, and a server sends every client those that tell of a kill, a turret or an inhibitor. Each names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
+
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.20**
+>
+> Outside maps 8 and 10, a server sends `WorldEvent` `welcome` 30 seconds after `StartGame`, `startNoticeTwo` at 60, and `nexusCrystalStarted` and `minionsSpawned` at 90, as the first minions come. On a map of one lane they go at 15, 30 and 60. None names a unit.
 
 <!-- holds from 1.0.0.124 up to 1.0.0.135 -->
 
@@ -256,7 +268,7 @@ A camp is a group of units that belong to no side.
 
 > **In 3.04–4.20**
 >
-> As a turret or an inhibitor falls, a server sends `ClientEvent` `deathAssist` for each champion that helped, then `turretDied` or `inhibitorDied`, naming the building in the header and what brought it down as `subject`, and then the message that puts the building down.
+> As a turret or an inhibitor falls, a server sends `ClientEvent` `deathAssist` for each champion that helped, then `turretDied` or `inhibitorDied`, naming the building in the header and what brought it down as `subject`, and then `UnitDied` for a turret, or `BuildingDied` and then `InhibitorState` for an inhibitor. It sends no `WorldEvent` for either.
 
 <!-- holds from 1.0.0.142 up to 4.21.0.0 -->
 

@@ -800,6 +800,12 @@ A client takes them in any order within the run.
 
 A run MUST carry at least the `CreateChampion` carrying the client's own client id, and `SpawnEnd`.
 
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.20**
+>
+> The `EnterSight` that places each champion goes out before `StartGame` or right after it, and the first `Replication` batches right after it (see [Vision](vision.md) and [Replication](replication.md)).
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,

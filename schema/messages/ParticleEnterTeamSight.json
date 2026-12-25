@@ -40,7 +40,7 @@
         {
           "name": "team",
           "type": "u8",
-          "note": "Which side, by an index."
+          "note": "Which side: 0 for side 100 and 1 for side 200. A client does not read it."
         }
       ],
       "note": "A client ignores it: it reads nothing and changes nothing."

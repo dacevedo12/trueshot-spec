@@ -47,7 +47,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the unit stays down, in seconds."
+          "note": "How long the unit stays down, in seconds; zero for one that does not come back."
         }
       ]
     },
@@ -95,7 +95,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long the unit stays down, in seconds."
+          "note": "How long the unit stays down, in seconds; zero for one that does not come back."
         }
       ]
     }

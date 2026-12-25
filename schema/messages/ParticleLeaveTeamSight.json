@@ -221,7 +221,7 @@
         {
           "name": "team",
           "type": "u8",
-          "note": "Which side, by an index."
+          "note": "Which side: 0 for side 100 and 1 for side 200."
         }
       ],
       "note": "A client ignores a particle it does not hold. A server names only a particle: where particle names another object the client holds, a client fails."

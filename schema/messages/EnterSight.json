@@ -4997,7 +4997,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A client reads it for a champion or a minion, and a server sends it for those; for another unit with a mind the message ends before it.",
+              "note": "Where the unit is and what it is doing on the ground. A client reads it for a champion, a minion, a monster, a ward, a pet or any other unit but a turret, and a server sends it for those; for a turret the message ends before it.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -5627,7 +5627,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A server also sends this message ending before it. A client reads it only for a champion or a minion.",
+              "note": "Where the unit is and what it is doing on the ground. A client reads it for a champion, a minion, a monster, a ward, a pet or any other unit but a turret; for a turret the message ends before it.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -6044,7 +6044,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A client reads it, whatever the message's length, for a champion or a minion; for any other unit the message ends before it.",
+              "note": "Where the unit is and what it is doing on the ground. A client reads it, whatever the message's length, for a champion, a minion, a monster, a ward, a pet or any other unit but a turret; for a turret the message ends before it.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -6462,7 +6462,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A client reads it, whatever the message's length, for a champion or a minion; for any other unit the message ends before it.",
+              "note": "Where the unit is and what it is doing on the ground. A client reads it, whatever the message's length, for a champion, a minion, a monster, a ward, a pet or any other unit but a turret; for a turret the message ends before it.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -6928,7 +6928,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A server also sends this message ending before it.",
+              "note": "Where the unit is and what it is doing on the ground. For a turret the message ends before it.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -7892,7 +7892,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A server also sends this message ending before it.",
+              "note": "Where the unit is and what it is doing on the ground. For a turret the message ends before it.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -8903,7 +8903,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A client reads it, whatever the message's length, for a champion or a minion; for any other unit the message ends before it.",
+              "note": "Where the unit is and what it is doing on the ground. A client reads it, whatever the message's length, for a champion, a minion, a monster, a ward, a pet or any other unit but a turret; for a turret the message ends before it.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -9387,7 +9387,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. For a champion or a minion a client reads it whatever the message's length; only a message about another unit can end before it.",
+              "note": "Where the unit is and what it is doing on the ground. A client reads it whatever the message's length, for a champion, a minion, a monster, a ward, a pet or any other unit but a turret; for a turret the message ends before it.",
               "fields": [
                 {
                   "name": "movementKind",

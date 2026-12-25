@@ -71,6 +71,12 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > Where the swing throws a missile, `MissileLaunched` follows as it leaves the unit, and `Damage` as it lands; where it throws none, `Damage` follows as the blow lands.
 
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> A server sends no `UnitStopped` before a swing or a cast of a unit that walks.
+
 <!-- holds from 0.8.13.26 up to 4.18.0.271 -->
 
 > **In 0.8.13.26–4.17**
@@ -456,6 +462,12 @@ A server reports damage with `Damage`.
 > **In 0.8.13.26–4.20**
 >
 > An inhibitor's state, and how long it lasts, is `InhibitorState`.
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> As an inhibitor falls, a server sends `BuildingDied` and then `InhibitorState` with the time until it returns. As it returns, a server sends `InhibitorState` stating that it stands.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

@@ -2066,7 +2066,7 @@
     },
     {
       "from": "1.0.0.150",
-      "until": "3.01.0.1",
+      "until": "1.0.0.151",
       "channel": "events",
       "command": 198,
       "direction": "serverToClient",
@@ -2128,6 +2128,69 @@
       "note": "A client ignores it unless its menu and its own champion both exist."
     },
     {
+      "from": "1.0.0.151",
+      "until": "3.01.0.1",
+      "channel": "events",
+      "command": 198,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "how",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "countAsYes",
+              "width": 1,
+              "note": "Applies only where side is the client's own: set shows caller voting yes, clear voting no, whether or not the menu opens."
+            },
+            {
+              "name": "openTheMenu",
+              "width": 1,
+              "note": "Set where the vote opens: a client whose own side is side opens the vote's panel from seats and closesIn, which have no other effect; every client is told a vote began, with caller, inFavour, against and side."
+            },
+            {
+              "name": "unused",
+              "width": 6,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "caller",
+          "type": "u32",
+          "note": "The unit whose vote this tells of."
+        },
+        {
+          "name": "inFavour",
+          "type": "u8",
+          "note": "How many have voted for, this vote counted."
+        },
+        {
+          "name": "against",
+          "type": "u8",
+          "note": "How many have voted against, this vote counted."
+        },
+        {
+          "name": "seats",
+          "type": "u8",
+          "note": "How many seats can vote."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "Which side is voting."
+        },
+        {
+          "name": "closesIn",
+          "type": "f32",
+          "note": "How long the vote stays open, in seconds."
+        }
+      ],
+      "note": "A client ignores it unless its menu and its own champion both exist."
+    },
+    {
       "from": "3.01.0.1",
       "until": "4.1.0.171",
       "channel": "events",
@@ -2160,17 +2223,17 @@
         {
           "name": "caller",
           "type": "u32",
-          "note": "The unit that called the vote."
+          "note": "The unit whose vote this tells of."
         },
         {
           "name": "inFavour",
           "type": "u8",
-          "note": "How many have voted for."
+          "note": "How many have voted for, this vote counted."
         },
         {
           "name": "against",
           "type": "u8",
-          "note": "How many have voted against."
+          "note": "How many have voted against, this vote counted."
         },
         {
           "name": "seats",
@@ -2223,17 +2286,17 @@
         {
           "name": "caller",
           "type": "u32",
-          "note": "The unit that called the vote."
+          "note": "The unit whose vote this tells of."
         },
         {
           "name": "inFavour",
           "type": "u8",
-          "note": "How many have voted for."
+          "note": "How many have voted for, this vote counted."
         },
         {
           "name": "against",
           "type": "u8",
-          "note": "How many have voted against."
+          "note": "How many have voted against, this vote counted."
         },
         {
           "name": "seats",
@@ -2286,17 +2349,17 @@
         {
           "name": "caller",
           "type": "u32",
-          "note": "The unit that called the vote."
+          "note": "The unit whose vote this tells of."
         },
         {
           "name": "inFavour",
           "type": "u8",
-          "note": "How many have voted for."
+          "note": "How many have voted for, this vote counted."
         },
         {
           "name": "against",
           "type": "u8",
-          "note": "How many have voted against."
+          "note": "How many have voted against, this vote counted."
         },
         {
           "name": "seats",
@@ -2347,17 +2410,17 @@
         {
           "name": "caller",
           "type": "u32",
-          "note": "The unit that called the vote."
+          "note": "The unit whose vote this tells of."
         },
         {
           "name": "inFavour",
           "type": "u8",
-          "note": "How many have voted for."
+          "note": "How many have voted for, this vote counted."
         },
         {
           "name": "against",
           "type": "u8",
-          "note": "How many have voted against."
+          "note": "How many have voted against, this vote counted."
         },
         {
           "name": "seats",
@@ -2409,17 +2472,17 @@
         {
           "name": "caller",
           "type": "u32",
-          "note": "The unit that called the vote."
+          "note": "The unit whose vote this tells of."
         },
         {
           "name": "inFavour",
           "type": "u8",
-          "note": "How many have voted for."
+          "note": "How many have voted for, this vote counted."
         },
         {
           "name": "against",
           "type": "u8",
-          "note": "How many have voted against."
+          "note": "How many have voted against, this vote counted."
         },
         {
           "name": "seats",
