@@ -176,6 +176,12 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 A client asks to put a point into a spell with `UpgradeSpell`.
 
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> [Replication](replication.md) says how a server answers one with `evolve` set, which `SpellUpgraded` does not answer.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.141,

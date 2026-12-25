@@ -225,9 +225,9 @@ against.
 >
 > The hold lasts until `Resumed`, even once the time `Paused` carries has run out.
 
-<!-- holds from 3.10.0.237 up to 4.18.0.271 -->
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
 
-> **In 3.10–4.17**
+> **In 3.10–4.20**
 >
 > The countdown lasts 5 seconds. No message carries its length.
 
@@ -942,13 +942,19 @@ against.
 > 2. `SoftReconnect` with the stage that marks;
 > 3. for each champion, `CreateChampion`, `Loadout`, its whole inventory in `InventorySnapshot`, `ChampionStats`, `SpellUpgraded` for the rank of each spell, `SpellSlotChanged` for each slot that changed, then `EnterSight` and `EnterLocalSight` where its side sees it, and for its own champion `SpellCooldown` for each spell still cooling and `ShopEnabled`;
 > 4. `CreateTurret` and `EnterLocalSight` for each turret still standing, and `InhibitorState` for each inhibitor that is down;
-> 5. the camps, then an `EnterSight` for each minion, monster and other unit in sight, holding the message that creates it, and its `EnterLocalSight`;
+> 5. `CampOpened` for each camp whose units stand, then an `EnterSight` for each minion, monster and other unit in sight, holding the message that creates it, and its `EnterLocalSight`;
 > 6. the effects each unit has;
 > 7. `NexusIdle`, `Paused` where the match is held, and `ClockSync`;
 > 8. `MapProp` for each prop, `ScoreAdded`, `MatchStarted` and `MinimapIcon`;
 > 9. `SoftReconnect` with the stage that removes, and `Reconnected`.
 >
 > It sends nothing for a turret that fell. `Replication` can go on throughout.
+
+<!-- holds from 4.9.0.239 up to 4.21.0.0 -->
+
+> **In 4.9–4.20**
+>
+> `CampMarker` for each camp goes with the `CampOpened` messages.
 
 <!-- holds from 3.10.0.237 up to 4.11.0.386 -->
 

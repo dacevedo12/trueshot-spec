@@ -2991,7 +2991,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 0     | 7       | Which spells have evolved, as a set of bits                                     | counted  |
 > | 0     | 8 to 27 | What the spell in one slot costs                                                | measured |
 >
-> Bit n of the word at bit 2 stands for slot n, and bit n of the word at bit 3 for slot 32 + n: set where the champion can cast from the slot. A server sets slots 0 to 3 as the champion learns the spell in each, and slots 6 to 13 while the item of each can be used. It leaves slots 4, 5 and 14 clear and sets every slot from 15 to 60. A client casts no item or summoner spell whose bit is clear. Bit 4 holds the summoner spells, as a mask in which a server sets bits 4 and 5, one for each. Bit 5 of the group carries zero. [Sides and slots](values.md) numbers the slots.
+> Bit n of the word at bit 2 stands for slot n, and bit n of the word at bit 3 for slot 32 + n: set where the champion can cast from the slot. A server sets slots 0 to 3 as the champion learns the spell in each, and slots 6 to 13 while the item of each can be used. It leaves slots 4, 5 and 14 clear and sets every slot from 15 to 60. Slot 61 it sets or leaves clear, and it leaves 62 and 63 clear. A client casts no item or summoner spell whose bit is clear. Bit 4 holds the summoner spells, as a mask in which a server sets bits 4 and 5, one for each. Bit 5 of the group carries zero. [Sides and slots](values.md) numbers the slots.
 >
 > Bits 8 to 11 carry what the spells in slots 0 to 3 cost. A server sets bits 8 to 27 together and writes zero in bits 12 to 27.
 >

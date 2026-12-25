@@ -696,10 +696,10 @@
     {
       "from": "1.0.0.119",
       "until": "1.0.0.124",
-      "channel": "events",
+      "channel": "transient",
       "command": 100,
       "direction": "serverToClient",
-      "reliability": "reliable",
+      "reliability": "unreliable",
       "fields": [
         {
           "name": "syncId",
@@ -727,10 +727,10 @@
     {
       "from": "1.0.0.124",
       "until": "1.0.0.126",
-      "channel": "events",
+      "channel": "transient",
       "command": 103,
       "direction": "serverToClient",
-      "reliability": "reliable",
+      "reliability": "unreliable",
       "fields": [
         {
           "name": "syncId",
@@ -758,10 +758,10 @@
     {
       "from": "1.0.0.126",
       "until": "1.0.0.127",
-      "channel": "events",
+      "channel": "transient",
       "command": 103,
       "direction": "serverToClient",
-      "reliability": "reliable",
+      "reliability": "unreliable",
       "fields": [
         {
           "name": "syncId",
@@ -790,10 +790,10 @@
     {
       "from": "1.0.0.127",
       "until": "1.0.0.132",
-      "channel": "events",
+      "channel": "transient",
       "command": 103,
       "direction": "serverToClient",
-      "reliability": "reliable",
+      "reliability": "unreliable",
       "fields": [
         {
           "name": "syncId",
@@ -821,10 +821,10 @@
     {
       "from": "1.0.0.132",
       "until": "1.0.0.138",
-      "channel": "events",
+      "channel": "transient",
       "command": 104,
       "direction": "serverToClient",
-      "reliability": "reliable",
+      "reliability": "unreliable",
       "fields": [
         {
           "name": "syncId",
@@ -852,10 +852,10 @@
     {
       "from": "1.0.0.138",
       "until": "1.0.0.141",
-      "channel": "events",
+      "channel": "transient",
       "command": 106,
       "direction": "serverToClient",
-      "reliability": "reliable",
+      "reliability": "unreliable",
       "fields": [
         {
           "name": "syncId",
@@ -883,10 +883,10 @@
     {
       "from": "1.0.0.141",
       "until": "1.0.0.144",
-      "channel": "events",
+      "channel": "transient",
       "command": 106,
       "direction": "serverToClient",
-      "reliability": "reliable",
+      "reliability": "unreliable",
       "fields": [
         {
           "name": "syncId",
@@ -914,10 +914,10 @@
     {
       "from": "1.0.0.144",
       "until": "1.0.0.150",
-      "channel": "events",
+      "channel": "transient",
       "command": 100,
       "direction": "serverToClient",
-      "reliability": "reliable",
+      "reliability": "unreliable",
       "fields": [
         {
           "name": "syncId",
@@ -945,10 +945,10 @@
     {
       "from": "1.0.0.150",
       "until": "1.0.0.151",
-      "channel": "events",
+      "channel": "transient",
       "command": 97,
       "direction": "serverToClient",
-      "reliability": "reliable",
+      "reliability": "unreliable",
       "fields": [
         {
           "name": "syncId",
@@ -976,10 +976,10 @@
     {
       "from": "1.0.0.151",
       "until": "3.01.0.1",
-      "channel": "events",
+      "channel": "transient",
       "command": 97,
       "direction": "serverToClient",
-      "reliability": "reliable",
+      "reliability": "unreliable",
       "fields": [
         {
           "name": "syncId",
@@ -1006,6 +1006,37 @@
     },
     {
       "from": "3.01.0.1",
+      "until": "3.03.0.198",
+      "channel": "transient",
+      "command": 99,
+      "direction": "serverToClient",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "Names this statement of movement."
+        },
+        {
+          "name": "movementCount",
+          "type": "u16",
+          "note": "How many units follow."
+        },
+        {
+          "name": "movements",
+          "type": "array",
+          "count": "movementCount",
+          "note": "What each unit is told to do.",
+          "items": {
+            "name": "movement",
+            "type": "struct",
+            "struct": "MovementAtSpeed"
+          }
+        }
+      ]
+    },
+    {
+      "from": "3.03.0.198",
       "until": "4.4.0.1858",
       "channel": "events",
       "command": 99,
