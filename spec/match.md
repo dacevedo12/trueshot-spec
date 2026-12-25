@@ -926,6 +926,12 @@ against.
 >
 > A client dropped during play connects again to the same address and port, and shows its player that it is reconnecting until it is back. It goes on where it was: it asks for no status and no version, loads nothing, and keeps every seat, name and identifier it held. A server answers the reconnection with `SoftReconnect`.
 
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.4, 4.17, 4.20**
+>
+> After `Registered`, such a client sends `ReconnectedInMatch`, and one started afresh sends `QueryStatus`. So a server sends `SoftReconnect` once `ReconnectedInMatch` arrives.
+
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
 > **In 4.5–4.16**
@@ -949,6 +955,12 @@ against.
 > 9. `SoftReconnect` with the stage that removes, and `Reconnected`.
 >
 > It sends nothing for a turret that fell. `Replication` can go on throughout.
+
+<!-- holds from 3.12.0.251 up to 4.11.0.386 -->
+
+> **In 3.12–4.10**
+>
+> It sends no region, missile or particle again.
 
 <!-- holds from 4.9.0.239 up to 4.21.0.0 -->
 

@@ -422,7 +422,13 @@ A missile is named by its own id.
 
 > **In 3.04–4.20**
 >
-> `SpellCastAnswer` prepares the missile, and a server sends `MissileLaunched` as it leaves the caster. A missile that flies at a point has `MissileHits` sent for the units it strikes, right after `DestroyMissile` where the strike ends it, and alone where it flies on. One that strikes nothing ends by itself at the end of its path.
+> `SpellCastAnswer` prepares the missile, and a server sends `MissileLaunched` as it leaves the caster. A missile that flies at a point has `MissileHits` sent for the units it strikes, alone where it flies on. One that strikes nothing ends by itself at the end of its path.
+
+<!-- holds from 3.04.0.78 up to 4.4.0.1858, from 4.5.0.260 up to 4.21.0.0 -->
+
+> **In 3.04–4.3, 4.5–4.20**
+>
+> Where the strike ends a missile that flies at a point, a server sends `MissileHits` right after `DestroyMissile`.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -434,7 +440,7 @@ A missile is named by its own id.
 
 > **In 4.4**
 >
-> A client shows nothing for a `MissileHits` that follows its missile's `DestroyMissile`; one sent before it shows the hit on each unit named that the client holds.
+> A client shows nothing for a `MissileHits` that follows its missile's `DestroyMissile`; one sent before it shows the hit on each unit named that the client holds. So where the strike ends the missile, a server sends `MissileHits` first.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

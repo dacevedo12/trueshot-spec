@@ -54,6 +54,18 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > taking
 > effect as though it had arrived on its own.
 
+<!-- holds from 3.7.0.328 up to 4.21.0.0 -->
+
+> **In 3.7–4.20**
+>
+> `EnterSight` carries a minion's `SpawnFromBarracks` and another unit's `SpawnUnit` in the same way.
+
+<!-- holds from 3.7.0.328 up to 4.17.0.233 -->
+
+> **In 3.7–4.16**
+>
+> It carries a pet's `SpawnPet` too.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**

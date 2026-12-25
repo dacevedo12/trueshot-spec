@@ -20,7 +20,7 @@
             {
               "name": "stage",
               "width": 2,
-              "note": "0 to mark every unit, and every object kept until a checkpoint other than an inhibitor, also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
+              "note": "0 to mark the units and objects a server is to send again (spec/objects.md says which), also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
             },
             {
               "name": "unused",
@@ -48,7 +48,7 @@
             {
               "name": "stage",
               "width": 2,
-              "note": "0 to mark every unit, and every object kept until a checkpoint other than an inhibitor, also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
+              "note": "0 to mark the units and objects a server is to send again (spec/objects.md says which), also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
             },
             {
               "name": "unused",
@@ -76,7 +76,7 @@
             {
               "name": "stage",
               "width": 2,
-              "note": "0 to mark every unit, and every object kept until a checkpoint other than an inhibitor, also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
+              "note": "0 to mark the units and objects a server is to send again (spec/objects.md says which), also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
             },
             {
               "name": "unused",
@@ -104,7 +104,7 @@
             {
               "name": "stage",
               "width": 2,
-              "note": "0 to mark every unit, and every object kept until a checkpoint other than an inhibitor, also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
+              "note": "0 to mark the units and objects a server is to send again (spec/objects.md says which), also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
             },
             {
               "name": "unused",
@@ -132,7 +132,7 @@
             {
               "name": "stage",
               "width": 2,
-              "note": "0 to mark every unit, and every object kept until a checkpoint other than an inhibitor, also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
+              "note": "0 to mark the units and objects a server is to send again (spec/objects.md says which), also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
             },
             {
               "name": "unused",
@@ -160,7 +160,7 @@
             {
               "name": "stage",
               "width": 2,
-              "note": "0 to mark every unit, and every object kept until a checkpoint other than an inhibitor, also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
+              "note": "0 to mark the units and objects a server is to send again (spec/objects.md says which), also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked."
             },
             {
               "name": "unused",
@@ -203,7 +203,7 @@
         {
           "name": "stage",
           "type": "u32",
-          "note": "Which half of the pair: 1 to mark every unit, and every object kept until a checkpoint other than an inhibitor, also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked.",
+          "note": "Which half of the pair: 1 to mark the units and objects a server is to send again (spec/objects.md says which), also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked.",
           "values": {
             "1": {
               "name": "mark"
