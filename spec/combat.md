@@ -59,6 +59,18 @@ A server says a unit is swinging at another with `Attack`, or with `AttackFrom`,
 
 A server then plays the attack with `Attack`, and reports what each blow does with `Damage`.
 
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.20**
+>
+> A server gives every swing an id no object holds as its `missile`, whether or not it throws one.
+
+<!-- holds from 1.0.0.154 up to 4.21.0.0 -->
+
+> **In 1.0.0.154–4.20**
+>
+> Where the swing throws a missile, `MissileLaunched` follows as it leaves the unit, and `Damage` as it lands; where it throws none, `Damage` follows as the blow lands.
+
 <!-- holds from 0.8.13.26 up to 4.18.0.271 -->
 
 > **In 0.8.13.26–4.17**
@@ -299,11 +311,34 @@ A server reports damage with `Damage`.
 >
 > A turret's death is `UnitDied`, not `BuildingDied`.
 
-<!-- holds from 1.0.0.119 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
 
-> **In 1.0.0.119–4.17**
+> **In 1.0.0.119–4.20**
 >
 > A server sends the `Damage` that kills a unit first, then the unit's death, and the batch that states its health after that.
+
+<!-- holds from 1.0.0.145 up to 3.12.0.251 -->
+
+> **In 1.0.0.145–3.11**
+>
+> As one champion kills another, a server sends in order:
+>
+> 1. the `Damage` of the last blow;
+> 2. the events [Objectives](objectives.md#events) lists, with a `GoldGained` after each helper's event and one for the killer after its own;
+> 3. `ChampionDied`;
+> 4. `DeathHistory`, to the client whose champion died, and the batch that states the champion's health.
+
+<!-- holds from 3.12.0.251 up to 4.21.0.0 -->
+
+> **In 3.12–4.20**
+>
+> As one champion kills another, a server sends in order:
+>
+> 1. the `Damage` of the last blow;
+> 2. the events [Objectives](objectives.md#events) lists, with a `GoldGained` after each helper's event and one for the killer after its own;
+> 3. `DeathTimer`;
+> 4. `ChampionDied`;
+> 5. `DeathHistory`, to the client whose champion died, and the batch that states the champion's health.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
@@ -444,6 +479,24 @@ A server reports damage with `Damage`.
 > **In 1.0.0.117–4.20**
 >
 > A server sends `Revived` as the champion's time down ends.
+
+<!-- holds from 1.0.0.145 up to 4.18.0.271 -->
+
+> **In 1.0.0.145–4.17**
+>
+> After `Revived`, a server sends the batch that states the champion's health and resource, and a `WaypointGroup` that stands it where it came back.
+
+<!-- holds from 4.15.0.238 up to 4.20.0.315 -->
+
+> **In 4.15–4.19**
+>
+> Just before `Revived`, a server states the champion's items again with `InventorySnapshot`.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> Just before `Revived`, a server states the champion's items again with `InventorySnapshotOnMap`.
 
 <!-- holds from 4.17.0.233 up to 4.21.0.0 -->
 

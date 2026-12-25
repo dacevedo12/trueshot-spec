@@ -20,19 +20,25 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 0.8.13.26–1.0.0.146**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`. A client reports a cooldown it sets by itself with `CooldownSet`.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. `SpellCooldown` sets anew how long until the slot is ready. A client reports a cooldown it sets by itself with `CooldownSet`.
 
 <!-- holds from 1.0.0.147 up to 3.8.0.226 -->
 
 > **In 1.0.0.147–3.7**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. `SpellCooldown` sets anew how long until the slot is ready.
 
 <!-- holds from 3.8.0.226 up to 4.21.0.0 -->
 
 > **In 3.8–4.20**
 >
-> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. A server then sets how long until the slot is ready with `SpellCooldown`, and, for a spell with uses, how many are left with `SpellCharges`.
+> `SpellCastAnswer` answers a cast; `CastSpell` alone shows nothing. `SpellCooldown` sets anew how long until the slot is ready, and `SpellCharges`, for a spell with uses, how many are left.
+
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.20**
+>
+> The casting's own `cooldown` starts the slot's cooldown, so a server need send no `SpellCooldown` with a cast. It sends one to end a cooldown early, with zero left, to shorten or lengthen one, or to start the cooldown of a spell whose casting carried zero.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
@@ -393,6 +399,12 @@ A missile is named by its own id.
 > **In 1.0.0.117–4.20**
 >
 > A casting that throws a missile gives it its id, as `missile` in the record. A server MUST give an id no object holds, and not zero. Where a `MissileState` makes a missile, its header and its record MUST carry the same id.
+
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.20**
+>
+> A server gives every casting such an id, whether or not it throws a missile.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
