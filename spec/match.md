@@ -930,7 +930,7 @@ against.
 
 > **In 4.4, 4.17, 4.20**
 >
-> After `Registered`, such a client sends `ReconnectedInMatch`, and one started afresh sends `QueryStatus`. So a server sends `SoftReconnect` once `ReconnectedInMatch` arrives.
+> After `Registered`, such a client sends `ReconnectedInMatch`, and one started afresh sends `QueryStatus`: that tells a server which of the two it is.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
@@ -955,12 +955,6 @@ against.
 > 9. `SoftReconnect` with the stage that removes, and `Reconnected`.
 >
 > It sends nothing for a turret that fell. `Replication` can go on throughout.
-
-<!-- holds from 3.12.0.251 up to 4.11.0.386 -->
-
-> **In 3.12–4.10**
->
-> It sends no region, missile or particle again.
 
 <!-- holds from 4.9.0.239 up to 4.21.0.0 -->
 

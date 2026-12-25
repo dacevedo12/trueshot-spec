@@ -11,7 +11,7 @@ A lasting effect sits in one of a unit's effect slots and shows on its icon row.
 
 > **In 1.0.0.119–4.20**
 >
-> A server gives an effect with no end of its own a time far past any match, 20000 or 25000 seconds.
+> An effect with no end of its own is given a time far past any match, such as 25000 seconds.
 
 <!-- holds from 1.0.0.82 up to 3.9.0.491 -->
 

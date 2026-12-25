@@ -209,14 +209,9 @@
 
 > **In 4.4**
 >
-> A client asks once for each connection it makes, and sets `jumpToLatest` on its first. A server sends, in this order:
+> A client asks once for each connection it makes, and sets `jumpToLatest` on its first. It plays the chunks in the order of their numbers, from 1. Where one is missing it waits, and does not ask again.
 >
-> - `StreamMetadata`, then `StreamChunkRange`;
-> - the chunks of setting up, from 1 to the last of them, which is of kind 3;
-> - where the client is to join late, a key frame whose number is above 1, before any chunk past those;
-> - the chunks from the one that key frame leads to, or from the one after the chunks of setting up, each as it closes.
->
-> A client plays the chunks in the order of their numbers. Where one is missing it waits, and does not ask again.
+> It joins late only at a key frame whose number is above 1, which arrives after the last chunk of setting up, the one of kind 3, and before the chunk that follows it. It goes on from the chunk that key frame names. Where the key frame names none, the client works it out from `StreamMetadata` and `StreamChunkRange`, so a server sends both before it.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -512,13 +507,13 @@
 
 > **In 4.20**
 >
-> A client that is playing a stream removes every object it was sent, and sets the map's own back as they were, before it plays a key frame, so a key frame needs no `SoftReconnect`. It removes nothing before the first one it plays.
+> A client that has begun to play the match removes every object it was sent, and sets the map's own back as they were, before it plays a key frame. One that joins late has not, and removes nothing.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
 >
-> A client that has played a record with a time above zero removes the units and objects it was sent before it plays a key frame. Where it joins late straight after the chunks of setting up, it removes nothing, so the key frame holds `SoftReconnect` in both its stages and the run from `SpawnStart` to `SpawnEnd`.
+> A client that has played a record with a time above zero removes the units and objects it was sent before it plays a key frame. One that has not removes nothing.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
