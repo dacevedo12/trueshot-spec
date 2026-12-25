@@ -38,9 +38,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -192,9 +192,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -345,9 +345,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -499,9 +499,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -652,9 +652,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -806,9 +806,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -960,9 +960,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -1117,9 +1117,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -1279,9 +1279,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -1443,9 +1443,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -1606,9 +1606,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -1778,9 +1778,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -1952,9 +1952,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -2125,9 +2125,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -2299,9 +2299,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -2472,9 +2472,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -2646,9 +2646,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -2818,9 +2818,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -2992,9 +2992,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -3161,9 +3161,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -3335,9 +3335,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -3509,9 +3509,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -3683,9 +3683,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -3857,9 +3857,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -4045,9 +4045,9 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
+          "name": "missile",
           "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -4234,14 +4234,14 @@
           "note": "The unit casting."
         },
         {
-          "name": "chainOwner",
-          "type": "u32",
-          "note": "The unit the casting is credited to, where a chain of casts leads back to another."
-        },
-        {
           "name": "package",
           "type": "u32",
-          "note": "Which set of art and sound the client draws it with."
+          "note": "Which set of art and sound the client draws it with, by the number spec/objects.md works out from the name of a look."
+        },
+        {
+          "name": "missile",
+          "type": "u32",
+          "note": "The name the missile this casting throws will answer to, or zero where it throws none."
         },
         {
           "name": "targetX",
@@ -4430,7 +4430,7 @@
         {
           "name": "package",
           "type": "u32",
-          "note": "Which set of art and sound the client draws it with."
+          "note": "Which set of art and sound the client draws it with, by the number spec/objects.md works out from the name of a look."
         },
         {
           "name": "missile",
@@ -4624,7 +4624,7 @@
         {
           "name": "package",
           "type": "u32",
-          "note": "Which set of art and sound the client draws it with."
+          "note": "Which set of art and sound the client draws it with, by the number spec/objects.md works out from the name of a look."
         },
         {
           "name": "missile",
@@ -4817,7 +4817,7 @@
         {
           "name": "package",
           "type": "u32",
-          "note": "Which set of art and sound the client draws it with."
+          "note": "Which set of art and sound the client draws it with, by the number spec/objects.md works out from the name of a look."
         },
         {
           "name": "missile",
@@ -4863,7 +4863,7 @@
           "name": "hits",
           "type": "array",
           "count": "hitCount",
-          "note": "The units the casting hits, each a unit then a one-byte result. A client takes as many as hitCount says, with room for 32.",
+          "note": "The units the casting hits, each a unit then a one-byte result, which a client does nothing with. A client takes as many as hitCount says, with room for 32.",
           "items": {
             "type": "struct",
             "struct": "SpellHit",
@@ -4893,7 +4893,7 @@
         {
           "name": "startedAt",
           "type": "f32",
-          "note": "When the casting began, in seconds."
+          "note": "When the casting began, in seconds. Zero has a client play it from its beginning."
         },
         {
           "name": "how",
@@ -5011,7 +5011,7 @@
         {
           "name": "package",
           "type": "u32",
-          "note": "Which set of art and sound the client draws it with."
+          "note": "Which set of art and sound the client draws it with, by the number spec/objects.md works out from the name of a look."
         },
         {
           "name": "missile",
@@ -5087,7 +5087,7 @@
         {
           "name": "startedAt",
           "type": "f32",
-          "note": "When the casting began, in seconds."
+          "note": "When the casting began, in seconds. Zero has a client play it from its beginning."
         },
         {
           "name": "how",
@@ -5205,7 +5205,7 @@
         {
           "name": "package",
           "type": "u32",
-          "note": "Which set of art and sound the client draws it with."
+          "note": "Which set of art and sound the client draws it with, by the number spec/objects.md works out from the name of a look."
         },
         {
           "name": "missile",
@@ -5251,7 +5251,7 @@
           "name": "hits",
           "type": "array",
           "count": "hitCount",
-          "note": "The units the casting hits, each a unit then a one-byte result. A client has room for 64 and does not check hitCount against it.",
+          "note": "The units the casting hits, each a unit then a one-byte result, which a client does nothing with. A client has room for 64 and does not check hitCount against it.",
           "items": {
             "type": "struct",
             "struct": "SpellHit",
@@ -5281,7 +5281,7 @@
         {
           "name": "startedAt",
           "type": "f32",
-          "note": "When the casting began, in seconds."
+          "note": "When the casting began, in seconds. Zero has a client play it from its beginning."
         },
         {
           "name": "how",
