@@ -311,6 +311,12 @@ A server reports damage with `Damage`.
 >
 > A turret's death is `UnitDied`, not `BuildingDied`.
 
+<!-- holds from 1.0.0.119 up to 3.04.0.78 -->
+
+> **In 1.0.0.119–3.03**
+>
+> No event tells of a turret's fall: a server sends `StopAttack` for the turret, `TargetUnit` naming no target, and then `UnitDied`.
+
 <!-- holds from 1.0.0.119 up to 4.21.0.0 -->
 
 > **In 1.0.0.119–4.20**

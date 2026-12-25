@@ -726,7 +726,7 @@ A run carries:
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret`;
 > - for each inhibitor and nexus, an `EnterSight`;
-> - a `RegionAdded` for each region;
+> - a `RegionAdded` for each region standing by then, which is none as a match starts;
 > - at a server's choice, an `EnterLocalSight` for any of those units.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.36 -->
@@ -736,7 +736,7 @@ A run carries:
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
 > - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
-> - a `RegionAdded` for each region;
+> - a `RegionAdded` for each region standing by then, which is none as a match starts;
 > - at a server's choice, an `EnterLocalSight` for any of those units.
 
 <!-- holds from 0.9.25.36 up to 1.0.0.110 -->
@@ -746,7 +746,7 @@ A run carries:
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
 > - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
-> - a `RegionAdded` for each region;
+> - a `RegionAdded` for each region standing by then, which is none as a match starts;
 > - an `EnterLocalSight` for any of those units.
 
 <!-- holds from 1.0.0.110 up to 4.4.0.1858 -->
@@ -756,7 +756,7 @@ A run carries:
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
 > - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
-> - a `RegionAdded` for each region, and a `MapProp` for each prop;
+> - a `RegionAdded` for each region standing by then, which is none as a match starts, and a `MapProp` for each prop;
 > - an `EnterLocalSight` for any of those units.
 
 <!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
@@ -766,7 +766,7 @@ A run carries:
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
 > - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate (see [Replication](replication.md));
-> - a `RegionAdded` for each region, and a `MapProp` for each prop;
+> - a `RegionAdded` for each region standing by then, which is none as a match starts, and a `MapProp` for each prop;
 > - an `EnterLocalSight` for any of those units.
 
 <!-- holds from 0.9.25.36 up to 4.21.0.0 -->

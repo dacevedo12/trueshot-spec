@@ -138,11 +138,17 @@ A champion carries no facing of its own when created.
 > `MapProp` carries a prop of scenery's position only, with no angles and no
 > direction.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 3.13.0.399 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–3.12**
 >
-> A prop of scenery carries angles instead: `MapProp` gives its turn as pitch, yaw and roll, in degrees, where yaw 0 faces +z and yaw 90 faces +x.
+> A prop of scenery carries angles instead: `MapProp` gives its turn as yaw, pitch and roll, in that order and in degrees, where yaw 0 faces +z and yaw 90 faces +x.
+
+<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+
+> **In 3.13–4.20**
+>
+> A prop of scenery carries angles instead: `MapProp` gives its turn as pitch, yaw and roll, in that order and in degrees, where yaw 0 faces +z and yaw 90 faces +x.
 
 <!-- holds from 1.0.0.126 up to 4.18.0.271 -->
 

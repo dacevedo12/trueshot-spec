@@ -48,14 +48,14 @@
           "note": "The point it heads for, along the second ground axis."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "A value of the homing motion; what it does is not recorded."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "Another."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "motionC",
@@ -118,12 +118,14 @@
           "note": "The point it heads for, along the second ground axis."
         },
         {
-          "name": "motionA",
-          "type": "f32"
+          "name": "gravity",
+          "type": "f32",
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
-          "type": "f32"
+          "name": "turnRate",
+          "type": "f32",
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "motionC",
@@ -211,12 +213,14 @@
           "note": "The point it heads for, along the second ground axis."
         },
         {
-          "name": "motionA",
-          "type": "f32"
+          "name": "gravity",
+          "type": "f32",
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
-          "type": "f32"
+          "name": "turnRate",
+          "type": "f32",
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "motionC",
@@ -309,14 +313,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -409,14 +413,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -510,14 +514,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -612,14 +616,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -712,14 +716,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -813,14 +817,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -914,14 +918,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -1015,14 +1019,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -1116,14 +1120,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -1299,14 +1303,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "A vertical term of its arc; 0 adds none."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "A limit on how fast it turns."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -1399,14 +1403,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "A vertical term of its arc; 0 adds none."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "A limit on how fast it turns."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -1500,14 +1504,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "A vertical term of its arc; 0 adds none."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "A limit on how fast it turns."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -1599,14 +1603,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "A vertical term of its arc; 0 adds none."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "A limit on how fast it turns."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",
@@ -1698,14 +1702,14 @@
           "note": "How fast it moves toward that point."
         },
         {
-          "name": "motionA",
+          "name": "gravity",
           "type": "f32",
-          "note": "A vertical term of its arc; 0 adds none."
+          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
         },
         {
-          "name": "motionB",
+          "name": "turnRate",
           "type": "f32",
-          "note": "A limit on how fast it turns."
+          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
         },
         {
           "name": "timeLeft",

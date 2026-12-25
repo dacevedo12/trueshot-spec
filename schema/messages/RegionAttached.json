@@ -1462,7 +1462,8 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -1529,7 +1530,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is. What each value means is not recorded."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -1602,7 +1603,8 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -1672,7 +1674,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "Which side it is for: 0 side 100, 1 side 200, 3 side 300, and 2 every side."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -1745,7 +1747,8 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -1815,7 +1818,8 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -1885,7 +1889,8 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -1956,7 +1961,8 @@
       "fields": [
         {
           "name": "kind",
-          "type": "u32"
+          "type": "u32",
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -2027,7 +2033,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is. Where it is 2, the region belongs to the client clientId names; what other values mean is not recorded."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -2086,7 +2092,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is. Where it is 2, the region belongs to the client clientId names; what other values mean is not recorded."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -2144,7 +2150,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is. Where it is 2, the region belongs to the client clientId names; what other values mean is not recorded."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -2216,7 +2222,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is. Where it is 2, the region belongs to the client clientId names; what other values mean is not recorded."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -2290,7 +2296,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -2362,7 +2368,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is. What each value means is not recorded."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -2436,7 +2442,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -2508,12 +2514,12 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is. Where it is 2, the region belongs to the client clientId names; what other values mean is not recorded."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client."
+          "note": "The client the region belongs to where kind is 2. A client does not compare it with its own."
         },
         {
           "name": "sightRadius",
@@ -2543,7 +2549,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less. Whether one that starts at zero or less is kept is not recorded."
+          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less; one that starts at zero or less is removed at the client's next update."
         },
         {
           "name": "marker",
@@ -2559,7 +2565,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "It changes nothing a client shows."
             },
             {
               "name": "unused",
@@ -2582,7 +2588,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is. Where it is 2, the region belongs to the client clientId names; what other values mean is not recorded."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -2655,7 +2661,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is. Where it is 2, the region belongs to the client clientId names; what other values mean is not recorded."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
@@ -2729,7 +2735,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of region it is."
+          "note": "Whose map shows the region: 0 side 100's, 1 side 200's, 2 everyone's, 3 side 300's, 4 any other."
         },
         {
           "name": "clientId",
