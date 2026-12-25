@@ -65,14 +65,14 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 
 > **In 3.10**
 >
-> `EnterSight` states the unit's shields and looks and, for a champion or a minion, where it stands or which path it walks, and nothing of its health or resource. For a prop of the map or a building (a nexus, an inhibitor, a shop or a spawn point) a client reads nothing after the messages carried.
+> `EnterSight` states the unit's shields and looks and, for any unit but a turret, where it stands or which path it walks, and nothing of its health or resource. For a prop of the map or a building (a nexus, an inhibitor, a shop or a spawn point) a client reads nothing after the messages carried.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> `EnterSight` states the unit's shields and looks and, for a champion or a
-> minion, where it stands or which path it walks, and nothing of its health or
+> `EnterSight` states the unit's shields and looks and, for any unit but a turret,
+> where it stands or which path it walks, and nothing of its health or
 > resource. For an inhibitor or a nexus a client reads nothing after the
 > messages carried.
 
@@ -95,6 +95,12 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > **In 0.9.25.36–4.20**
 >
 > A client draws its own champion's health bar once `EnterSight` has named it. Over any other champion, a minion or a monster it draws one only where both `EnterSight` and `EnterLocalSight` have named the unit, and over a turret only where `EnterLocalSight` has. `LeaveLocalSight` takes the bar away, except the own champion's, until `EnterLocalSight` names the unit again. `LeaveSight` takes away the unit and its bar, except a turret's, and a new `EnterSight` alone brings both back.
+
+<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+
+> **In 1.0.0.140–4.20**
+>
+> For an inhibitor, a nexus or a spawn point a server sends `EnterSight` with no message and no item in it, ending right after them: 8 bytes in all.
 
 <!-- holds from 1.0.0.74 up to 4.21.0.0 -->
 

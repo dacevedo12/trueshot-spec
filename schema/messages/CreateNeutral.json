@@ -2163,7 +2163,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A name the client gives the camp it sets up for the unit where it holds no camp of that number yet; it has no effect where the camp already exists."
+          "note": "A name the client gives the camp it sets up for the unit where it holds no camp of that number yet; it has no effect where the camp already exists. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -2289,7 +2289,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A name the client gives the camp it sets up for the unit where it holds no camp of that number yet; it has no effect where the camp already exists."
+          "note": "A name the client gives the camp it sets up for the unit where it holds no camp of that number yet; it has no effect where the camp already exists. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -2415,7 +2415,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A name the client gives the camp it sets up for the unit where it holds no camp of that number yet; it has no effect where the camp already exists. What the client shows by it is not recorded."
+          "note": "A name the client gives the camp it sets up for the unit where it holds no camp of that number yet; it has no effect where the camp already exists. What the client shows by it is not recorded. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -2541,7 +2541,8 @@
           "name": "campIcon",
           "type": "string",
           "encoding": "utf8",
-          "size": 64
+          "size": 64,
+          "note": "The name of the camp's icon. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -2667,7 +2668,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -2794,7 +2795,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -2920,7 +2921,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -3056,7 +3057,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -3193,7 +3194,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -3329,7 +3330,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -3468,7 +3469,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -3608,7 +3609,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -3747,7 +3748,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -3886,7 +3887,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4026,7 +4027,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4165,7 +4166,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4305,7 +4306,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4444,7 +4445,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4497,6 +4498,150 @@
     },
     {
       "from": "3.11.0.306",
+      "until": "3.12.0.251",
+      "channel": "events",
+      "command": 98,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The name the unit answers to, so later messages can name it."
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to, in a field of its own."
+        },
+        {
+          "name": "atX",
+          "type": "f32",
+          "note": "Where the unit stands, along one ground axis, in world units."
+        },
+        {
+          "name": "atY",
+          "type": "f32",
+          "note": "Where the unit stands, in height, in world units."
+        },
+        {
+          "name": "atZ",
+          "type": "f32",
+          "note": "Where the unit stands, along the other ground axis, in world units."
+        },
+        {
+          "name": "campAtX",
+          "type": "f32",
+          "note": "Where the camp it belongs to sits, along one ground axis, in world units."
+        },
+        {
+          "name": "campAtY",
+          "type": "f32",
+          "note": "Where the camp it belongs to sits, in height, in world units."
+        },
+        {
+          "name": "campAtZ",
+          "type": "f32",
+          "note": "Where the camp it belongs to sits, along the other ground axis, in world units."
+        },
+        {
+          "name": "facingX",
+          "type": "f32",
+          "note": "A point the unit faces toward, along one ground axis, in world units."
+        },
+        {
+          "name": "facingY",
+          "type": "f32",
+          "note": "That point, in height."
+        },
+        {
+          "name": "facingZ",
+          "type": "f32",
+          "note": "That point, along the other ground axis."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
+        },
+        {
+          "name": "uniqueName",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "A further name the unit answers to, padded with zero bytes to its width."
+        },
+        {
+          "name": "campIcon",
+          "type": "string",
+          "encoding": "utf8",
+          "size": 64,
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic. On map 8 it names Shrine as well."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "The side it belongs to, or 300 for a monster of no side."
+        },
+        {
+          "name": "damageBonus",
+          "type": "i32",
+          "note": "What is added to the damage it deals."
+        },
+        {
+          "name": "healthBonus",
+          "type": "i32",
+          "note": "What is added to the health it holds."
+        },
+        {
+          "name": "roaming",
+          "type": "u32",
+          "note": "How the monster wanders. It has no effect.",
+          "values": {
+            "0": {
+              "name": "inactive"
+            },
+            "1": {
+              "name": "hostile"
+            },
+            "2": {
+              "name": "fleeing"
+            }
+          }
+        },
+        {
+          "name": "camp",
+          "type": "u32",
+          "note": "Which camp the unit belongs to."
+        },
+        {
+          "name": "campSide",
+          "type": "u32",
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
+        },
+        {
+          "name": "clearedLine",
+          "type": "i32",
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+        },
+        {
+          "name": "level",
+          "type": "i32",
+          "note": "The level it starts at."
+        }
+      ]
+    },
+    {
+      "from": "3.12.0.251",
       "until": "3.13.0.399",
       "channel": "events",
       "command": 98,
@@ -4584,7 +4729,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4728,7 +4873,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4870,7 +5015,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -5011,7 +5156,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "proximityAnimations",
@@ -5158,7 +5303,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "spawnAnimation",
@@ -5315,7 +5460,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "spawnAnimation",
@@ -5474,7 +5619,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "spawnAnimation",

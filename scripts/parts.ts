@@ -518,7 +518,7 @@ function layoutsParts(season: readonly Range[]): Layouts {
     );
   const protocol: string[] = [];
   for (const { here, lines } of rendered(protocolRevisions, season, (r) => [
-    `${r.transport.base.name} ${r.transport.base.version} beneath; ${r.endian}-endian fields. ${r.cipher.name} in ${r.cipher.mode} mode over ${r.cipher.blockSize}-byte blocks, each read ${r.cipher.blockEndian}-endian, under a ${r.cipher.keySize}-byte key given ${r.cipher.keyForm === "text" ? "as text" : "in base64"}. ${(r.cipher.padded ?? []).includes("clientToServer") ? "A client pads what it sends to whole blocks." : "Neither end pads."}`,
+    `${r.transport.base.name} ${r.transport.base.version} beneath, its own fields in its own byte order; a message's fields are ${r.endian}-endian. ${r.cipher.name} in ${r.cipher.mode} mode over ${r.cipher.blockSize}-byte blocks, each read ${r.cipher.blockEndian}-endian, under a ${r.cipher.keySize}-byte key given ${r.cipher.keyForm === "text" ? "as text" : "in base64"}. ${(r.cipher.padded ?? []).includes("clientToServer") ? "A client pads what it sends to whole blocks." : "Neither end pads."}`,
     "",
     ...table(r.transport.header),
     "",

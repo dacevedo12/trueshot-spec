@@ -896,6 +896,24 @@ against.
 >
 > A server answers a client that connects again during play with `SoftReconnect`.
 
+<!-- holds from 3.12.0.251 up to 4.11.0.386 -->
+
+> **In 3.12–4.10**
+>
+> A server brings back a client that connects again by itself with these, in this order:
+>
+> 1. `Registered` for every seat, and `MatchIdentity`;
+> 2. `SoftReconnect` with the stage that marks;
+> 3. for each champion, `CreateChampion`, `Loadout`, its whole inventory in `InventorySnapshot`, `ChampionStats`, `SpellUpgraded` for the rank of each spell, `SpellSlotChanged` for each slot that changed and `SpellCooldown` for each spell still cooling, then `EnterSight` and `EnterLocalSight` where its side sees it, and `ShopEnabled` for its own champion;
+> 4. `CreateTurret` for each turret still standing, and `InhibitorState` for each inhibitor that is down;
+> 5. the camps, then an `EnterSight` for each minion, monster and other unit in sight, holding the message that creates it;
+> 6. the effects each unit has;
+> 7. `NexusIdle`, `Paused` where the match is held, and `ClockSync`;
+> 8. `MapProp` for each prop, `ScoreAdded`, `MatchStarted` and `MinimapIcon`;
+> 9. `SoftReconnect` with the stage that removes, and `Reconnected`.
+>
+> It sends nothing for a turret that fell. `Replication` can go on throughout.
+
 <!-- holds from 0.9.25.24 up to 1.0.0.127, from 1.0.0.140 up to 3.7.0.328,
      from 3.10.0.237 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
      from 4.20.0.315 up to 4.21.0.0 -->

@@ -89,6 +89,12 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > The swing's slot is 64 or more, one for each of the attacks a unit has; a client takes any other as 64. `Attack` and `AttackFrom` each play one swing of a champion or a turret, and start a minion striking the same target again and again on its own.
 
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
+
+> **In 1.0.0.126, 4.17–4.20**
+>
+> A server sends a minion one for every swing all the same, each with a `missile` id of its own.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,
      from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,

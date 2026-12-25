@@ -781,7 +781,7 @@
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis taken with its sign reversed. For an active prop, y of its facing, which does not turn it."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y. For an active prop, y of its facing, which does not turn it."
         },
         {
           "name": "rotationZ",
@@ -904,7 +904,7 @@
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y."
         },
         {
           "name": "rotationZ",
@@ -1139,12 +1139,12 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the yaw in degrees, a turn about the up axis."
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x."
         },
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y."
         },
         {
           "name": "rotationZ",
@@ -1261,12 +1261,12 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the yaw in degrees, a turn about the up axis."
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x."
         },
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y."
         },
         {
           "name": "rotationZ",
@@ -1383,12 +1383,12 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the yaw in degrees, a turn about the up axis."
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x."
         },
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y."
         },
         {
           "name": "rotationZ",
@@ -1505,12 +1505,12 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the yaw in degrees, a turn about the up axis."
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x."
         },
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y."
         },
         {
           "name": "rotationZ",
@@ -1627,12 +1627,12 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the yaw in degrees, a turn about the up axis."
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x."
         },
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y."
         },
         {
           "name": "rotationZ",
@@ -1872,12 +1872,12 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the yaw in degrees, a turn about the up axis."
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x."
         },
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y."
         },
         {
           "name": "rotationZ",
@@ -1994,12 +1994,12 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the yaw in degrees, a turn about the up axis."
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x."
         },
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y."
         },
         {
           "name": "rotationZ",
@@ -2116,12 +2116,12 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the yaw in degrees, a turn about the up axis."
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x, so yaw 0 faces +z and 90 faces +x."
         },
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y."
         },
         {
           "name": "rotationZ",
@@ -2243,7 +2243,7 @@
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis. For an active prop, y of its facing, which does not turn it."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y. For an active prop, y of its facing, which does not turn it."
         },
         {
           "name": "rotationZ",
@@ -2366,7 +2366,7 @@
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis. For an active prop, y of its facing, which does not turn it."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y. For an active prop, y of its facing, which does not turn it."
         },
         {
           "name": "rotationZ",
@@ -2487,7 +2487,7 @@
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis. For an active prop, y of its facing, which does not turn it."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y. For an active prop, y of its facing, which does not turn it."
         },
         {
           "name": "rotationZ",
@@ -2613,7 +2613,7 @@
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis. For an active prop, y of its facing, which does not turn it."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y. For an active prop, y of its facing, which does not turn it."
         },
         {
           "name": "rotationZ",
@@ -2741,7 +2741,7 @@
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis. For an active prop, y of its facing, which does not turn it."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y. For an active prop, y of its facing, which does not turn it."
         },
         {
           "name": "rotationZ",
@@ -2869,7 +2869,7 @@
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis. For an active prop, y of its facing, which does not turn it."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y. For an active prop, y of its facing, which does not turn it."
         },
         {
           "name": "rotationZ",

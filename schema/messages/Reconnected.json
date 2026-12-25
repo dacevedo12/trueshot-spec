@@ -212,7 +212,7 @@
     },
     {
       "from": "1.0.0.110",
-      "until": "1.0.0.144",
+      "until": "1.0.0.119",
       "channel": "events",
       "command": 16,
       "direction": "serverToClient",
@@ -222,6 +222,21 @@
           "name": "client",
           "type": "u32",
           "note": "The client, by the seat it occupies."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.119",
+      "until": "1.0.0.144",
+      "channel": "events",
+      "command": 16,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "client",
+          "type": "u32",
+          "note": "The client id of the player who came back."
         }
       ]
     },
@@ -236,7 +251,7 @@
         {
           "name": "client",
           "type": "u32",
-          "note": "The client, by the seat it occupies."
+          "note": "The client id of the player who came back."
         }
       ]
     }

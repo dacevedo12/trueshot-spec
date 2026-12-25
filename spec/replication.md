@@ -114,6 +114,18 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > The building table is the same on every map.
 
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.20**
+>
+> A server states a building's health as it changes. An inhibitor's full health is 4000 and a nexus's 5500; on maps 4 and 10 they are 3000 and 5000. A spawn point's stays at 100000000.
+
+<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
+
+> **In 1.0.0.143–4.20**
+>
+> A building starts out proof against harm, with group 5 holding 0 and 0x1800000: no one is allowed to aim at it. As an inhibitor or a nexus opens to attack, a server clears its proof and sends 1 and 0x2000000 in group 5. As it falls, `BuildingDied` goes out first, and then health 0, the proof set and group 5 as at the start.
+
 <!-- holds from 0.9.25.24 up to 4.21.0.0 -->
 
 > **In 0.9.25.24–4.20**
@@ -2202,7 +2214,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## A building
 >
-> This table holds for inhibitors and nexuses, named as
+> This table holds for inhibitors, nexuses and the spawn points of minions, named as
 > [Objects and identifiers](objects.md#net-ids-of-what-a-map-holds) gives.
 > Where
 > a server replicates a map's buildings, it sends these two groups and nothing
@@ -2210,16 +2222,11 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
-> | 1     | 0      | A health figure                                             | measured |
+> | 1     | 0      | Health as it stands                                         | measured |
 > | 1     | 1      | Whether the building is proof against harm                  | counted  |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | counted  |
 >
-> The health figure does not follow the building's health. A server SHOULD send
-> an inhibitor's as 4000 on map 1 and 3000 on map 10, a nexus's as 5500 on
-> both,
-> and every building's as 0 on map 12. A server SHOULD NOT change it, even as a
-> building is destroyed. A server first names a building in the `EnterSight`
-> that brings it into a side's sight.
+> A server first names a building in the `EnterSight` that brings it into a side's sight.
 >
 > ## A prop
 >
@@ -2353,7 +2360,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## A building
 >
-> This table holds for inhibitors and nexuses, named as
+> This table holds for inhibitors, nexuses and the spawn points of minions, named as
 > [Objects and identifiers](objects.md#net-ids-of-what-a-map-holds) gives.
 > Where
 > a server replicates a map's buildings, it sends these two groups and nothing
@@ -2361,11 +2368,11 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
-> | 1     | 0      | A health figure                                             | measured |
+> | 1     | 0      | Health as it stands                                         | measured |
 > | 1     | 1      | Whether the building is proof against harm                  | counted  |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | counted  |
 >
-> The health figure does not follow the building's health. A server SHOULD send an inhibitor's as 4000 on map 1 and 3000 on map 10, a nexus's as 5500 on both, and every building's as 0 on map 12. A server SHOULD NOT change it, even as a building is destroyed. A server first names a building in the `EnterSight` that brings it into a side's sight.
+> A server first names a building in the `EnterSight` that brings it into a side's sight.
 >
 > ## A prop
 >
@@ -2526,7 +2533,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## A building
 >
-> This table holds for inhibitors and nexuses, named as
+> This table holds for inhibitors, nexuses and the spawn points of minions, named as
 > [Objects and identifiers](objects.md#net-ids-of-what-a-map-holds) gives.
 > Where
 > a server replicates a map's buildings, it sends these two groups and nothing
@@ -2534,16 +2541,11 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
-> | 1     | 0      | A health figure                                             | measured |
+> | 1     | 0      | Health as it stands                                         | measured |
 > | 1     | 1      | Whether the building is proof against harm                  | counted  |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | counted  |
 >
-> The health figure does not follow the building's health. A server SHOULD send
-> an inhibitor's as 4000 on map 1 and 3000 on map 10, a nexus's as 5500 on
-> both,
-> and every building's as 0 on map 12. A server SHOULD NOT change it, even as a
-> building is destroyed. A server first names a building in the `EnterSight`
-> that brings it into a side's sight.
+> A server first names a building in the `EnterSight` that brings it into a side's sight.
 >
 > ## A prop
 >
@@ -2677,7 +2679,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## A building
 >
-> This table holds for inhibitors and nexuses, named as
+> This table holds for inhibitors, nexuses and the spawn points of minions, named as
 > [Objects and identifiers](objects.md#net-ids-of-what-a-map-holds) gives.
 > Where
 > a server replicates a map's buildings, it sends these two groups and nothing
@@ -2685,11 +2687,11 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
-> | 1     | 0      | A health figure                                             | measured |
+> | 1     | 0      | Health as it stands                                         | measured |
 > | 1     | 1      | Whether the building is proof against harm                  | counted  |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | counted  |
 >
-> The health figure does not follow the building's health. A server SHOULD send an inhibitor's as 4000 on map 1 and 3000 on map 10, a nexus's as 5500 on both, and every building's as 0 on map 12. A server SHOULD NOT change it, even as a building is destroyed. A server first names a building in the `EnterSight` that brings it into a side's sight.
+> A server first names a building in the `EnterSight` that brings it into a side's sight.
 >
 > ## A prop
 >
@@ -2821,7 +2823,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## A building
 >
-> This table holds for inhibitors and nexuses, named as
+> This table holds for inhibitors, nexuses and the spawn points of minions, named as
 > [Objects and identifiers](objects.md#net-ids-of-what-a-map-holds) gives.
 > Where
 > a server replicates a map's buildings, it sends these two groups and nothing
@@ -2829,16 +2831,11 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
-> | 1     | 0      | A health figure                                             | measured |
+> | 1     | 0      | Health as it stands                                         | measured |
 > | 1     | 1      | Whether the building is proof against harm                  | counted  |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | counted  |
 >
-> The health figure does not follow the building's health. A server SHOULD send
-> an inhibitor's as 4000 on map 1 and 3000 on map 10, a nexus's as 5500 on
-> both,
-> and every building's as 0 on map 12. A server SHOULD NOT change it, even as a
-> building is destroyed. A server first names a building in the `EnterSight`
-> that brings it into a side's sight.
+> A server first names a building in the `EnterSight` that brings it into a side's sight.
 >
 > ## A prop
 >

@@ -737,6 +737,12 @@ A server MUST name each object a map holds by the identifier its name gives.
 > `CreateTurret` gives a net id to a turret the map already holds, matched by
 > name. Given to a turret that already has one, it gives it a second.
 
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.20**
+>
+> A server gives the turret an id of its own choosing, as it does a champion, and names the turret by it from then on. An inhibitor or a nexus is named by the identifier its name gives.
+
 <!-- holds from 0.9.25.24 up to 3.14.0.700 -->
 
 > **In 0.9.25.24–3.13**
@@ -958,9 +964,9 @@ What a map holds, a client holds from the moment it loads the map.
 >
 > ### A soft reconnect
 >
-> How a client's world is rebuilt without a new connection.
+> How a client's world is rebuilt without loading it again.
 >
-> `SoftReconnect` rebuilds a client's world without a new connection, in two halves. The first marks every unit and every object kept until a checkpoint, inhibitors aside. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
+> `SoftReconnect` rebuilds the world of a client that kept it through a drop, in two halves. The first marks every unit and every object kept until a checkpoint, inhibitors aside. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
 
 <!-- holds from 1.0.0.143 up to 4.17.0.233 -->
 

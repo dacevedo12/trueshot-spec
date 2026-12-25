@@ -40,7 +40,7 @@
 
 > **In 1.0.0.151–4.20**
 >
-> A server sends `SurrenderVoteCalled` for each vote as it is cast, the first with `openTheMenu` set and the rest with it clear, and `SurrenderStatus` once the vote is settled.
+> A server sends `SurrenderVoteCalled` for each vote as it is cast, the first with `openTheMenu` set and the rest with it clear, and `SurrenderStatus` once the vote is settled. Where the vote is agreed, the nexus of that side falls about five seconds later, and the match ends as it does when any nexus falls (see [The match](match.md#the-end)).
 
 <!-- holds from 3.9.0.491 up to 4.21.0.0 -->
 
