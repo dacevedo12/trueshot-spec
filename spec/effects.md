@@ -7,6 +7,12 @@ look and move on screen.
 
 A lasting effect sits in one of a unit's effect slots and shows on its icon row. A server puts one on with `EffectAdded`, updates the effect in a slot that already holds one with `EffectReplaced`, restates how many are stacked with `EffectCount`, and takes it off with `EffectRemoved`. The unit carrying an effect can differ from the unit that cast it.
 
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.20**
+>
+> A server gives an effect with no end of its own a time of 25000 seconds.
+
 <!-- holds from 1.0.0.82 up to 3.9.0.491 -->
 
 > **In 1.0.0.82–3.8**

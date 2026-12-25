@@ -424,6 +424,12 @@ A missile is named by its own id.
 >
 > A client launches the missile of a swing or a cast by itself as the wind-up ends. A `MissileLaunched` that comes during the wind-up launches it at once; one that comes after the launch, or before the `Attack` or `SpellCastAnswer` that names the missile, does nothing.
 
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A client shows nothing for a `MissileHits` that follows its missile's `DestroyMissile`; one sent before it shows the hit on each unit named that the client holds.
+
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**

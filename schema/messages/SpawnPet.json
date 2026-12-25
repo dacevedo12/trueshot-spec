@@ -2851,7 +2851,7 @@
       "command": 60,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat; and registers it under the header's id and node. It deletes no object first; where one already holds the header's id, both answer to it. duration has no effect. The header names the pet. A server sends it to clients watching a match.",
+      "note": "A client spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat; and registers it under the header's id and node. It deletes no object first; where one already holds the header's id, both answer to it. duration has no effect. The header names the pet.",
       "fields": [
         {
           "name": "owner",
@@ -3333,7 +3333,7 @@
       "command": 54,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client deletes an object holding the header's id where SoftReconnect has marked it; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. spellLevel, duration and effect have no effect. The header names the pet. A server sends it to clients watching a match.",
+      "note": "A client deletes an object holding the header's id where SoftReconnect has marked it; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. spellLevel, duration and effect have no effect. The header names the pet.",
       "fields": [
         {
           "name": "owner",
@@ -3817,7 +3817,7 @@
       "command": 54,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client deletes any object holding the header's id; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. duration has no effect. The header names the pet. A server sends it to clients watching a match.",
+      "note": "A client deletes any object holding the header's id; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. duration has no effect. The header names the pet.",
       "fields": [
         {
           "name": "owner",
@@ -4059,7 +4059,7 @@
       "command": 54,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client deletes any object holding the header's id; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. duration has no effect; spec/objects.md says when spellLevel and effect apply. The header names the pet. A server sends it to clients watching a match.",
+      "note": "A client deletes any object holding the header's id; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. duration has no effect; spec/objects.md says when spellLevel and effect apply. The header names the pet.",
       "fields": [
         {
           "name": "owner",
@@ -4544,7 +4544,7 @@
           "note": "The script that drives it, padded with zero bytes."
         }
       ],
-      "note": "A client deletes any object holding the header's id; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. duration has no effect. The header names the pet. A server sends it to clients watching a match."
+      "note": "A client deletes any object holding the header's id; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. duration has no effect. The header names the pet."
     },
     {
       "from": "3.14.0.700",
@@ -5170,7 +5170,7 @@
           "note": "The script that drives it, padded with zero bytes."
         }
       ],
-      "note": "A client deletes an object holding the header's id that SoftReconnect has marked; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. spellLevel, duration and effect have no effect. The header names the pet. A server sends it to clients watching a match."
+      "note": "A client deletes an object holding the header's id that SoftReconnect has marked; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. spellLevel, duration and effect have no effect. The header names the pet."
     },
     {
       "from": "4.18.0.271",
@@ -5426,7 +5426,7 @@
           "note": "The script that drives it, padded with zero bytes."
         }
       ],
-      "note": "A client deletes any object holding the header's id; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. spellLevel, duration and effect have no effect. The header names the pet. A server sends it to clients watching a match."
+      "note": "A client deletes any object holding the header's id; spawns nothing where it does not know the owner; kills the owner's earlier pet if it lives; makes the pet, replacing its script with script; gives it the owner's seat, its gold going to the owner; and registers it under the header's id and node. spellLevel, duration and effect have no effect. The header names the pet."
     }
   ]
 }

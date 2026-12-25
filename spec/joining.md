@@ -394,13 +394,6 @@ further.
 >
 > A client goes on reporting after its progress reaches 100, until play begins.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> Whether a client goes on reporting after its progress reaches 100, until play
-> begins, is not recorded.
-
 A client waits on no other seat.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
@@ -810,7 +803,7 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 1.0.0.126–4.20**
 >
-> `SpellCooldown` goes out in the run for the spells of each champion, and `ItemAdded` for each item it starts with, in the run or right after it.
+> `SpellCooldown` goes out in the run for the spells of a champion, to its own player alone, and `ItemAdded` for each item a champion starts with, in the run or right after it.
 
 <!-- holds from 4.9.0.239 up to 4.21.0.0 -->
 

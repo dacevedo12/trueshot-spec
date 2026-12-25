@@ -2073,7 +2073,7 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 3.5–4.3**
 >
-> A unit whose character's data has it always update its resource carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -2398,7 +2398,7 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 4.4–4.16**
 >
-> A unit whose character's data has it always update its resource carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
@@ -3116,6 +3116,18 @@ Which table a unit answers to follows from the message that put it on the field 
 > **In 3.5–4.4**
 >
 > Bit n of the champion's own slots that can be cast from stands for slot n. A server sets slots 0 to 3 as the champion learns the spell in each, and slots 4 to 10 while the item of each can be used. Of the summoner spells, bit 0 stands for the first and bit 1 for the second.
+
+<!-- holds from 3.5.0.68 up to 3.14.0.700 -->
+
+> **In 3.5–3.13**
+>
+> Slot 10 is that of the item recalling uses, and its bit stays set.
+
+<!-- holds from 3.14.0.700 up to 4.5.0.260 -->
+
+> **In 3.14–4.4**
+>
+> Slot 10 is the trinket's and slot 11 that of the item recalling uses, and the bits of both stay set.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.5.0.260 -->
 

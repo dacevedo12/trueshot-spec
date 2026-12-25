@@ -765,7 +765,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 1.0.0.140–4.17**
 >
-> `CreateTurret` names a turret by its building's name with `_A` after it.
+> `CreateTurret` names a turret by its own name, which is its building's with `_A` after it.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -813,7 +813,7 @@ A server MUST name each object a map holds by the identifier its name gives.
 
 > **In 4.20**
 >
-> `CreateTurret` names a turret by its building's name with `_A` after it,
+> `CreateTurret` names a turret by its own name, which is its building's with `_A` after it,
 > matched exactly, case included. One naming no turret removes any object
 > holding its net id, and nothing takes the id.
 
@@ -966,7 +966,7 @@ What a map holds, a client holds from the moment it loads the map.
 >
 > How a client's world is rebuilt without loading it again.
 >
-> `SoftReconnect` rebuilds the world of a client that kept it through a drop, in two halves. The first marks every unit and every object kept until a checkpoint, inhibitors aside. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
+> `SoftReconnect` rebuilds the world of a client that kept it through a drop, in two halves. The first marks every unit and every object kept until a checkpoint, inhibitors aside, and a nexus or a shop where said below. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
 
 <!-- holds from 1.0.0.143 up to 4.17.0.233 -->
 
@@ -1027,7 +1027,8 @@ What a map holds, a client holds from the moment it loads the map.
 
 A message whose header names a net id the client does not hold, or whose body
 names one it needs, does nothing, and the client answers nothing for it.
-Creating messages are the exception, and so are the messages below.
+Creating messages are the exception, and so are the messages below and any
+whose own definition says what it does for one.
 
 <!-- holds from 0.9.22.14 up to 1.0.0.144 -->
 
