@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "UnitDiedOnMap",
   "system": "combat",
-  "note": "What a server sends to say a unit died, for what the client draws on its map rather than on the field. The header names the unit this is about.",
+  "note": "What a server sends to say a unit died, to the clients that can see it. The header names the unit this is about.",
   "revisions": [
     {
       "from": "4.20.0.315",

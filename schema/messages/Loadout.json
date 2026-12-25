@@ -2198,11 +2198,13 @@
         },
         {
           "name": "level",
-          "type": "u8"
+          "type": "u8",
+          "note": "The player's account level."
         },
         {
           "name": "wardSkin",
-          "type": "u8"
+          "type": "u8",
+          "note": "What the champion's wards look like."
         }
       ]
     },
@@ -2261,15 +2263,14 @@
         {
           "name": "level",
           "type": "u8",
-          "note": "Whether it is the level the champion starts at is not recorded."
+          "note": "The player's account level."
         },
         {
           "name": "wardSkin",
           "type": "u8",
-          "note": "Whether it says what the champion's wards look like is not recorded."
+          "note": "What the champion's wards look like."
         }
-      ],
-      "note": "Whether it also says what the champion's wards look like is not recorded."
+      ]
     }
   ]
 }

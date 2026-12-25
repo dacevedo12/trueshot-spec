@@ -526,6 +526,18 @@ sells.
 >
 > Where `VersionSync`'s features set shopUndo, the shop has an undo button, which is enabled while `ShopUndoCount` gives the champion undos to spend. Pressing it sends `ShopUndo`, whatever the count.
 
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A server answers an undo with `ShopUndoCount` one lower, the champion's whole inventory in `InventorySnapshotOnMap`, and its gold by `Replication`. It sets the count to zero as the chance to undo them ends.
+
+<!-- holds from 3.9.0.491 up to 4.20.0.315 -->
+
+> **In 3.9–4.19**
+>
+> A server answers an undo with `ShopUndoCount` one lower, the champion's whole inventory in `InventorySnapshot`, and its gold by `Replication`. It sets the count to zero as the chance to undo them ends.
+
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
 > **In 0.9.22.14–4.20**
