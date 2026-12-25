@@ -855,7 +855,7 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 4.20**
 >
-> So a client that starts afresh in a match under way is sent nothing for a turret that fell. `SpellUpgraded` alone gives it the rank of each spell and the points its champion has left.
+> So a client that starts afresh in a match under way is sent nothing for a turret that fell. `SpellUpgraded` gives it the rank of each spell.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,

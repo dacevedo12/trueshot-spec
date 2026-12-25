@@ -3314,7 +3314,7 @@
         {
           "name": "stayDown",
           "type": "f32",
-          "note": "How long it stays down, in seconds, where it is already down."
+          "note": "How much longer it stays down, in seconds, where it is already down. The time in downFor is not taken from it."
         },
         {
           "name": "downFor",

@@ -999,6 +999,14 @@ What a map holds, a client holds from the moment it loads the map.
 >
 > A client marks champions, turrets, minions, monsters, pets and props. A nexus, an inhibitor or a shop it neither marks nor removes.
 
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> A client marks missiles, and the particles a server made, as well. It leaves the regions a server added as they are.
+>
+> A particle created again takes the place of the one held. A region added again is held twice, so a server MUST NOT add again one the client still holds. A server sends a missile again only after the stage that removes: until then the one the client holds stays marked, whatever is sent about it.
+
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**

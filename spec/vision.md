@@ -35,6 +35,12 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > `EnterSight` states the unit's items.
 
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> Its items change only the slots they name, champions included. None at all changes nothing; an entry whose own count is zero empties its slot.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -60,9 +66,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > `EnterSight` carries a minion's `SpawnFromBarracks` and another unit's `SpawnUnit` in the same way.
 
-<!-- holds from 3.7.0.328 up to 4.17.0.233 -->
+<!-- holds from 3.7.0.328 up to 4.16.0.238 -->
 
-> **In 3.7–4.16**
+> **In 3.7–4.15**
 >
 > It carries a pet's `SpawnPet` too.
 
@@ -128,9 +134,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 
 `EnterLocalSight` brings a unit into what one client alone can see.
 
-<!-- holds from 1.0.0.120 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.120 up to 4.4.0.1858, from 4.5.0.260 up to 4.21.0.0 -->
 
-> **In 1.0.0.120–4.20**
+> **In 1.0.0.120–4.3, 4.5–4.20**
 >
 > `EnterTeamSight` brings an object into the view of a whole side.
 

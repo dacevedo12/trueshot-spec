@@ -2079,7 +2079,7 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 3.10–4.3**
 >
-> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts the rows they share take.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -2404,7 +2404,7 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 4.4–4.16**
 >
-> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts the rows they share take.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
@@ -2945,7 +2945,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 19 to 20 | How fast health and resource return                                                                    | measured |
 > | 1     | 21 to 22 | Flat and percent reduction of the spell damage it takes                                                | measured |
 >
-> Its bits 23 to 31 name nothing. A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes. A later unit of the other sort carries its resource values after the last row of the other group: as group 3 bits 6 and 7 where the first unit carried them in group 1.
+> Its bits 23 to 31 name nothing. A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts the rows they share take. A later unit of the other sort carries its resource values after the last row of the other group: as group 3 bits 6 and 7 where the first unit carried them in group 1.
 >
 > A prop's group 1 also carries:
 >
@@ -2995,45 +2995,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > Bits 8 to 11 carry what the spells in slots 0 to 3 cost. A server sets bits 8 to 27 together and writes zero in bits 12 to 27.
 >
-> Bit 6 is a count, and bit n of the value at bit 7 stands for the spell in slot n. A server answers an `UpgradeSpell` that has `evolve` set by lowering the count and setting that slot's bit, for only these two values tell a client that a spell evolved. It leaves both values out for a champion that evolves no spell.
->
-> A champion's group 2 also carries:
->
-> | Group | Bits | Value                                  | Shape    |
-> | ----- | ---- | -------------------------------------- | -------- |
-> | 2     | 2    | How fast health returns, at its base   | measured |
-> | 2     | 3    | How fast resource returns, at its base | measured |
->
-> A turret's group 1 also carries:
->
-> | Group | Bits     | Value                                                    | Shape    |
-> | ----- | -------- | -------------------------------------------------------- | -------- |
-> | 1     | 9        | Spell resistance                                         | measured |
-> | 1     | 10       | A multiplier on how fast it strikes                      | measured |
-> | 1     | 11 to 12 | Flat and percent modifiers on the damage it strikes with | measured |
-> | 1     | 13       | The flat modifier on its spells' damage                  | measured |
-> | 1     | 14       | How fast health returns                                  | measured |
->
-> The group 1 of a minion, or of a unit belonging to no side, also carries:
->
-> | Group | Bits     | Value                                                                                                  | Shape    |
-> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
-> | 1     | 13 to 14 | Armour and spell resistance                                                                            | measured |
-> | 1     | 15       | A multiplier on how fast it strikes                                                                    | measured |
-> | 1     | 16 to 18 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
-> | 1     | 19 to 20 | How fast health and resource return                                                                    | measured |
-> | 1     | 21 to 22 | Flat and percent reduction of the spell damage it takes                                                | measured |
->
-> Its bits 23 to 31 name nothing.
->
-> A prop's group 1 also carries:
->
-> | Group | Bits | Value                      | Shape    |
-> | ----- | ---- | -------------------------- | -------- |
-> | 1     | 0    | Health as it stands        | measured |
-> | 1     | 1    | Health as it stands, again | measured |
->
-> Where both are set, the prop's health takes bit 1's value.
+> A server leaves bits 6 and 7 out for a champion that evolves no spell.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
