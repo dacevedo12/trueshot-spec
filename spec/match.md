@@ -72,10 +72,6 @@ against.
 > **In 0.9.25.24–1.0.0.57**
 >
 > A `GameSpeed` other than 0 takes effect at once: sent during a hold, it ends the hold, and a `Resumed` after it changes nothing. One of 0 sent during a hold leaves the match held.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.58 -->
-
-> **In 0.9.25.24–1.0.0.57**
 >
 > A `Resumed` that arrives while the speed is 0, held or not, sets the match going at the speed it had when the last hold began.
 
@@ -99,10 +95,6 @@ against.
 > **In 0.9.22.14–4.20**
 >
 > ## Holding and resuming
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
 >
 > How a match is held and resumed.
 
@@ -284,10 +276,6 @@ against.
 > **In 4.17**
 >
 > A client shows the countdown only for a tournament's hold.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
 >
 > A `Resumed` with a countdown, arriving while the match is not held, leaves the match clock as it is.
 
@@ -909,12 +897,6 @@ against.
 > **In 0.9.25.24–1.0.0.126, 1.0.0.140–3.6, 3.10–4.4, 4.17, 4.20**
 >
 > ## Staying connected
-
-<!-- holds from 0.9.25.24 up to 1.0.0.127, from 1.0.0.140 up to 3.7.0.328,
-     from 3.10.0.237 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 0.9.25.24–1.0.0.126, 1.0.0.140–3.6, 3.10–4.4, 4.17, 4.20**
 >
 > When a connection counts as lost.
 
@@ -932,11 +914,6 @@ against.
 >
 > Once loading is done, a client gives up on a connection where a reliable
 > message it sent goes unacknowledged for 15 seconds.
-
-<!-- holds from 1.0.0.140 up to 3.7.0.328, from 3.10.0.237 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 1.0.0.140–3.6, 3.10–4.4, 4.17, 4.20**
 >
 > Before loading is done, a client waits 60 seconds for an acknowledgement rather
 > than 15.

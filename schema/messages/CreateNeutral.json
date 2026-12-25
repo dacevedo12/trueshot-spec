@@ -2959,14 +2959,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -3095,14 +3095,14 @@
           "note": "Which camp the unit belongs to. Where the client does not know the camp, it creates it at the unit's own position (atX, atY, atZ), with campIcon, effectSide and revealEvent, and adds the unit to it. Where it knows the camp, a nonzero effectSide changes the camp's side; where effectSide is 0, a revealEvent other than 58 replaces the camp's."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. A server sends it only inside EnterSight, and the channel and delivery given here are those of the message carrying it."
@@ -3232,14 +3232,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -3368,14 +3368,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -3507,14 +3507,14 @@
           "note": "Which camp the unit belongs to. Where the client knows no camp of that number, it makes one at campAt, with campIcon; it then marks the camp filled and adds the unit to it."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
@@ -3647,13 +3647,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
-          "type": "i32"
+          "name": "clearedLine",
+          "type": "i32",
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -3785,13 +3786,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
-          "type": "i32"
+          "name": "clearedLine",
+          "type": "i32",
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -3923,14 +3925,14 @@
           "note": "Which camp the unit belongs to. A client adds the unit to that camp and marks it filled, first creating the camp at campAt with campIcon where it holds no such camp, and sets the camp's side from effectSide where that is nonzero and its line from revealEvent where that is not 66."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "The line the camp plays as it is cleared (see CampCleared); 66 leaves the camp's line as it is."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
@@ -4063,13 +4065,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
-          "type": "i32"
+          "name": "clearedLine",
+          "type": "i32",
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -4201,14 +4204,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. A server sends it only inside EnterSight, and the channel and delivery given here are those of the message carrying it."
@@ -4341,14 +4344,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         }
       ]
     },
@@ -4480,14 +4483,14 @@
           "note": "Which camp the unit belongs to. A client adds the unit to that camp; where it holds no such camp, it first creates one, taking campIcon, effectSide and revealEvent for it."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. A server sends it only inside EnterSight, and the channel and delivery given here are those of the message carrying it."
@@ -4620,13 +4623,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
-          "type": "i32"
+          "name": "clearedLine",
+          "type": "i32",
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -4763,14 +4767,14 @@
           "note": "Which camp the unit belongs to. A client adds the unit to that camp, first creating the camp with campIcon where it holds no such camp, and sets the camp's side from effectSide where that is nonzero and its line from revealEvent where that is not 74."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "The line the camp plays as it is cleared (see CampCleared); 74 leaves the camp's line as it is."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -4905,13 +4909,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
-          "type": "i32"
+          "name": "clearedLine",
+          "type": "i32",
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5051,13 +5056,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
-          "type": "i32"
+          "name": "clearedLine",
+          "type": "i32",
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5198,13 +5204,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
-          "type": "i32"
+          "name": "clearedLine",
+          "type": "i32",
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5354,14 +5361,14 @@
           "note": "Which camp the unit belongs to. A client adds the unit to that camp, first creating the camp at the unit's own position with campIcon where it holds no such camp."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5513,14 +5520,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5664,14 +5671,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5815,14 +5822,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5966,14 +5973,14 @@
           "note": "Which camp the unit belongs to."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -6125,14 +6132,14 @@
           "note": "Which camp the unit belongs to. A client adds the unit to that camp where a CampMarker has placed it first, and to no camp otherwise."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants. It applies to the camp named above, only where that camp already exists; 0 leaves the camp's value as it was."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither. It applies to the camp named above, only where that camp already exists, and zero leaves the camp's as it was."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it. It applies to the camp named above, only where that camp already exists; 74 leaves the camp's value as it was."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none. It applies to the camp named above, only where that camp already exists."
         },
         {
           "name": "level",
@@ -6283,14 +6290,14 @@
           "type": "u32"
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -6437,14 +6444,14 @@
           "note": "Which camp the unit belongs to. A client adds the unit to that camp where a CampMarker has placed it first, and to no camp otherwise."
         },
         {
-          "name": "effectSide",
+          "name": "campSide",
           "type": "u32",
-          "note": "The side that gains what killing it grants."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither. It applies to the camp named above, only where that camp already exists, and zero leaves the camp's as it was."
         },
         {
-          "name": "revealEvent",
+          "name": "clearedLine",
           "type": "i32",
-          "note": "What makes the unit known to a side that cannot see it."
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none. It applies to the camp named above, only where that camp already exists."
         },
         {
           "name": "level",

@@ -848,10 +848,6 @@ What a map holds, a client holds from the moment it loads the map.
 > **In 0.9.25.24–0.9.25.35**
 >
 > A new `SpawnPet` for an owner removes that owner's pet before it.
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
-
-> **In 0.9.25.24–0.9.25.35**
 >
 > An inhibitor `BuildingDied` names is held.
 
@@ -961,16 +957,8 @@ What a map holds, a client holds from the moment it loads the map.
 > **In 1.0.0.143–4.20**
 >
 > ### A soft reconnect
-
-<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
-
-> **In 1.0.0.143–4.20**
 >
 > How a client's world is rebuilt without a new connection.
-
-<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
-
-> **In 1.0.0.143–4.20**
 >
 > `SoftReconnect` rebuilds a client's world without a new connection, in two halves. The first marks every unit and every object kept until a checkpoint, inhibitors aside. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
 
@@ -1019,10 +1007,6 @@ What a map holds, a client holds from the moment it loads the map.
 > **In 4.20**
 >
 > The stage of `SoftReconnect` that marks is 1. It also empties the client's list of monster camps, so a server MUST send each `CampMarker` again before the `CreateNeutral` of its monsters, or they belong to no camp.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
 >
 > A client compares the whole stage with 1: any other value, 0 among them,
 > removes.
@@ -1149,11 +1133,6 @@ Creating messages are the exception, and so are the messages below.
 > **In 1.0.0.86, 1.0.0.96, 1.0.0.110**
 >
 > A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not held is never applied, and a client does not read past its points: it reads the next path from inside the one it skipped, so every later path of that message comes out wrong. The `WaypointAck` is sent as usual and lists that path.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
-     from 1.0.0.110 up to 1.0.0.111 -->
-
-> **In 1.0.0.86, 1.0.0.96, 1.0.0.110**
 >
 > A server MUST NOT name, in a group, a unit the client does not yet hold.
 

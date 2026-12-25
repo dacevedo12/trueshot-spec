@@ -329,10 +329,6 @@ sells.
 > **In 3.10**
 >
 > A client asks only with the champion dead or near a shop of its side, and in the tutorial only while the shop is not locked.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
 >
 > A client asks for an item not built from others only where its price is
 > within the champion's gold and a slot is free or holds the same item below its
@@ -527,10 +523,6 @@ sells.
 > **In 3.9–4.20**
 >
 > ## Undo
-
-<!-- holds from 3.9.0.491 up to 4.21.0.0 -->
-
-> **In 3.9–4.20**
 >
 > Where `VersionSync`'s features set shopUndo, the shop has an undo button, which is enabled while `ShopUndoCount` gives the champion undos to spend. Pressing it sends `ShopUndo`, whatever the count.
 
@@ -539,10 +531,6 @@ sells.
 > **In 0.9.22.14–4.20**
 >
 > ## Closing
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
 >
 > How the shop is closed.
 

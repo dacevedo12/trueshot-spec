@@ -195,10 +195,6 @@ A camp is a group of units that belong to no side.
 > **In 1.0.0.110–4.20**
 >
 > ## Other map objectives
-
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
-
-> **In 1.0.0.110–4.20**
 >
 > Objectives a map has besides its camps and capture points.
 
@@ -260,7 +256,7 @@ A camp is a group of units that belong to no side.
 
 > **In 3.04–4.20**
 >
-> As a turret or an inhibitor falls, a server sends `deathAssist` for each champion that helped, then `turretDied` or `inhibitorDied`, naming the building in the header and what brought it down as `subject`, and then the message that puts the building down.
+> As a turret or an inhibitor falls, a server sends `ClientEvent` `deathAssist` for each champion that helped, then `turretDied` or `inhibitorDied`, naming the building in the header and what brought it down as `subject`, and then the message that puts the building down.
 
 <!-- holds from 1.0.0.142 up to 4.21.0.0 -->
 

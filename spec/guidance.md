@@ -23,10 +23,6 @@
 > **In 0.9.22.14–4.20**
 >
 > ## Highlights
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
 >
 > How a player's eye is drawn to parts of the screen and to units.
 
@@ -120,10 +116,6 @@
 > **In 0.9.22.14–4.20**
 >
 > ## The tutorial
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
 >
 > What the tutorial adds to a match.
 

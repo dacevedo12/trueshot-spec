@@ -197,10 +197,6 @@ target and the unit's own settings allow.
 > **In 3.6–4.20**
 >
 > `HoverTarget` and `HoverIndicator` set and show the unit a unit's hover indicator points at, and `AttackIndicators` shows or hides a unit's attack indicators.
-
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
-
-> **In 3.6–4.20**
 >
 > A champion's clicks can be made to attack the ground with `GroundAttackMode`.
 
@@ -302,6 +298,12 @@ A server reports damage with `Damage`.
 > **In 1.0.0.117–4.20**
 >
 > A turret's death is `UnitDied`, not `BuildingDied`.
+
+<!-- holds from 1.0.0.119 up to 4.18.0.271 -->
+
+> **In 1.0.0.119–4.17**
+>
+> A server sends the `Damage` that kills a unit first, then the unit's death, and the batch that states its health after that.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
@@ -447,7 +449,7 @@ A server reports damage with `Damage`.
 
 > **In 4.17–4.20**
 >
-> Both bring the champion back with full health, the resource they carry, and its level, experience, spells and gold as they were.
+> `Revived` brings the champion back with full health and the resource it carries, and keeps its level, experience, spells and gold.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.96 up to 1.0.0.97 -->
@@ -491,24 +493,8 @@ A server reports damage with `Damage`.
 > **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13–4.4, 4.17, 4.20**
 >
 > ## Using a unit
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
-     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
-     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
-     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13–4.4, 4.17, 4.20**
 >
 > How a player uses a unit that can be used.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
-     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
-     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
-     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13–4.4, 4.17, 4.20**
 >
 > A client sends `UseObject` as its player right-clicks a unit that can be used.
 

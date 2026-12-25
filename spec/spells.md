@@ -123,10 +123,6 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 > **In 4.17**
 >
 > A client applies the cost and the cooldown only where the record names the caster. As the cast lets go, a client starts the slot's cooldown from the record, where that is longer than what remains, spends the record's cost, and launches the record's missile itself while the caster is in view. It spends nothing for a basic attack, nor where the slot's spell is toggled on at that moment. A cast the client takes also places the caster at the record's launch point, unless the record says to keep it, so a server sends where the caster stands. A client lets its player cast from a slot only where the spell in it has a level above zero, its castable bit is set, it is off cooldown, its cost is within the champion's mana, and the champion's action state allows casting.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
 >
 > A record whose sync id the client takes places the caster even where its size
 > is wrong or its spell is not loaded, though nothing is cast. The caster jumps
@@ -251,10 +247,6 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 > **In 0.9.22.14–4.20**
 >
 > ## What a slot holds
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
 >
 > What a spell slot holds, and how it changes.
 

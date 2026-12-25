@@ -53,10 +53,6 @@
 > **In 1.0.0.126–4.20**
 >
 > ## What marks a watching client
-
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
-
-> **In 1.0.0.126–4.20**
 >
 > Nothing on the wire does. A watching client was started to watch, given the
 > word `spectator` where a player's client is given its server's address. Its key
@@ -135,12 +131,6 @@
 > **In 1.0.0.126–1.0.0.132, 1.0.0.140–3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > ## The order of the stream
-
-<!-- holds from 1.0.0.126 up to 1.0.0.133, from 1.0.0.140 up to 3.11.0.306,
-     from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 1.0.0.126–1.0.0.132, 1.0.0.140–3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > The order in which a streamed match reaches a watching client.
 
@@ -352,10 +342,6 @@
 > **In 1.0.0.126–4.20**
 >
 > ## What a chunk holds
-
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
-
-> **In 1.0.0.126–4.20**
 >
 > A chunk is the messages a server sent the players of the match, one record
 > after another.
@@ -431,10 +417,6 @@
 > A client plays records as the stream's clock reaches their time, records of
 > time zero at once, and the first record with a time above zero sets its clock.
 > It skips a record of command 0 on the events channel.
-
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
-
-> **In 1.0.0.126–4.20**
 >
 > The chunks of setting up carry what a player's client is sent from its version answer on: `VersionSync` first.
 

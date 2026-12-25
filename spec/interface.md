@@ -241,10 +241,6 @@
 > **In 0.9.22.14–4.20**
 >
 > ## Input
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
 >
 > How a player's input is locked and unlocked.
 

@@ -375,10 +375,6 @@ which the match began.
 > **In 1.0.0.126–4.20**
 >
 > ## A stream's clock
-
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
-
-> **In 1.0.0.126–4.20**
 >
 > A watching client plays a stream against a clock of the stream's own, which
 > the stream's records set (see [Watching a match](spectating.md)).

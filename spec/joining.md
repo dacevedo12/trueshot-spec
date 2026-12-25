@@ -3,6 +3,32 @@
 What passes between a client and a server from connection until play begins,
 in order.
 
+<!-- holds from 1.0.0.119 up to 1.0.0.124 -->
+
+> **In 1.0.0.119–1.0.0.123**
+>
+> A server's messages come in this order:
+>
+> 1. `MatchIdentity`, as the connection opens;
+> 2. `VersionSync`, answering the client's build;
+> 3. `Roster`, with each seat's `SeatName` and `SeatChampion`;
+> 4. `SpawnStart`, the units and objects of the match, and `SpawnEnd`;
+> 5. `StartGame`, once the client is ready;
+> 6. `ClockSync`, which starts the match clock.
+
+<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+
+> **In 1.0.0.124–4.20**
+>
+> A server's messages come in this order:
+>
+> 1. `MatchIdentity`, as the connection opens;
+> 2. `VersionSync`, answering the client's build;
+> 3. `Roster`, with each seat's `SeatName` and `SeatChampion`;
+> 4. `SpawnStart`, the units and objects of the match, and `SpawnEnd`;
+> 5. `StartGame`, once the client is ready;
+> 6. `ClockSync`, which starts the match clock, and `MatchStarted`.
+
 ## Starting a client
 
 A client learns where to connect from its command line. It takes three
@@ -76,10 +102,6 @@ proof under that key.
 > **In 4.17**
 >
 > A client given one argument holding `.rofl` plays that replay; given fewer than four otherwise, it shows an error naming how many it was given. One whose fourth argument holds `.rofl` plays that replay, and one whose command line holds `.rep` anywhere plays a replay rather than connecting.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
 >
 > Playing a replay, in this book, is any of five start-ups: a command line holding `.rep` anywhere, which a client checks first and which also ends it when the match ends; exactly one argument holding `.rofl`; a fourth argument holding `.rofl`; a fourth argument holding the word `spectator`, which follows the match live; or a fourth argument holding the word `replay`. Each shows the match through the spectator interface, and none as its player would see it.
 
@@ -263,16 +285,6 @@ further.
 > **In 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4–4.17, 4.20**
 >
 > ## Taking a seat
-
-<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.87,
-     from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
-     from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
-     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
-     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
-     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4–4.17, 4.20**
 >
 > How a client comes to hold a seat in the match.
 
@@ -326,10 +338,6 @@ further.
 > **In 4.5–4.16**
 >
 > Every seat a player holds needs its place in `Roster`, its `SeatName` and its `SeatChampion`.
-
-<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 4.5–4.16**
 >
 > A later `SeatName` replaces the one before it.
 
@@ -531,10 +539,6 @@ A client waits on no other seat.
 > **In 3.13**
 >
 > A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
 >
 > The registration answers (`Registered`) pair each player with a client id, and the latest `SeatLoadProgress` for that client gives the card its progress and its ping. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 

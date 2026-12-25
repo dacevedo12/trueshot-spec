@@ -60,10 +60,6 @@ revision claims that value both ways.
 > **In 0.8.13.26–1.0.0.74, 1.0.0.81–4.20**
 >
 > ## A container of several messages
-
-<!-- holds from 0.8.13.26 up to 1.0.0.75, from 1.0.0.81 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–1.0.0.74, 1.0.0.81–4.20**
 >
 > Payloads that gather several messages.
 
@@ -111,10 +107,6 @@ revision claims that value both ways.
 > **In 1.0.0.87–1.0.0.95, 1.0.0.111–1.0.0.125**
 >
 > In the game family, 255 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own.
-
-<!-- holds from 1.0.0.87 up to 1.0.0.96, from 1.0.0.111 up to 1.0.0.126 -->
-
-> **In 1.0.0.87–1.0.0.95, 1.0.0.111–1.0.0.125**
 >
 > A container is the byte 255, then a count of entries in one byte, then the
 > entries one after another. The first entry is a length in one byte, the
@@ -238,9 +230,8 @@ A server MUST write the fields a revision lists and nothing after them.
 
 ## Byte order
 
-A revision of `schema/protocol.json` states the byte order that covers a
-version range, and every multi byte field in that range is read that way. A
-field that differs states its own order, which overrides the range.
+Every field of more than one byte travels lowest byte first, unless it states
+an order of its own.
 
 ## The types
 
@@ -386,10 +377,6 @@ states.
 > **In 3.13–4.20**
 >
 > ## Quick chat
-
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
-
-> **In 3.13–4.20**
 >
 > The quick chat feature.
 

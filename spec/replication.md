@@ -216,20 +216,8 @@ Which table a unit answers to follows from the message that put it on the field 
 > **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.4–4.20**
 >
 > ## Reading the tables
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
-     from 1.0.0.96 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
-     from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.4–4.20**
 >
 > How the tables of a build's replicated values read.
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
-     from 1.0.0.96 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
-     from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.4–4.20**
 >
 > Each row gives the group and bits that name a value and what the value is.
 
@@ -2122,10 +2110,6 @@ Which table a unit answers to follows from the message that put it on the field 
 > Bit 2 holds which of slots 0 to 3 can be cast from, one bit for each slot, set as a champion learns the spell in it, and bit 4 holds which summoner spells can be cast from, as a mask in which a server sets its bits 4 and 5, one for each summoner slot. Bits 3 and 5 of the group carry zero. [Sides and slots](values.md) numbers the slots.
 >
 > Bits 8 to 11 carry what the spells in slots 0 to 3 cost. A server sets bits 8 to 27 together and writes zero in bits 12 to 27. It leaves bits 6 and 7 clear.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
 >
 > A champion's group 2 also carries:
 >
@@ -2291,10 +2275,6 @@ Which table a unit answers to follows from the message that put it on the field 
 > **In 0.9.22.14–4.20**
 >
 > ## Values stated outside a batch
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
 >
 > Besides its batches, a server states some values with messages of their own.
 
@@ -2379,10 +2359,6 @@ Which table a unit answers to follows from the message that put it on the field 
 > **In 0.8.13.26–4.20**
 >
 > A server can send the gold a unit earns to another with `GoldRedirect`.
-
-<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–4.20**
 >
 > A level gained is `LevelUp`.
 

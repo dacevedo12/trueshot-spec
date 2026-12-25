@@ -45,7 +45,7 @@
         {
           "name": "result",
           "type": "u8",
-          "note": "How the hit landed."
+          "note": "How the hit landed: 0 for a plain hit, 1 a critical one, 2 one dodged, 3 one missed."
         }
       ]
     },
@@ -76,7 +76,7 @@
         {
           "name": "result",
           "type": "u8",
-          "note": "How the hit landed."
+          "note": "How the hit landed: 0 for a plain hit, 1 a critical one, 2 one dodged, 3 one missed."
         }
       ]
     },
@@ -106,7 +106,7 @@
         {
           "name": "result",
           "type": "u8",
-          "note": "How the hit landed."
+          "note": "How the hit landed: 0 for a plain hit, 1 a critical one, 2 one dodged, 3 one missed."
         }
       ]
     },
@@ -122,7 +122,7 @@
         {
           "name": "result",
           "type": "u8",
-          "note": "How the hit landed."
+          "note": "How the hit landed: 0 for a plain hit, 1 a critical one, 2 one dodged, 3 one missed."
         }
       ]
     }

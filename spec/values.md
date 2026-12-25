@@ -10,7 +10,7 @@ item and effect slots are numbered.
 
 > **In 0.8.13.26–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–4.20**
 >
-> A side is 100 or 200, for the two sides that play, or 300 for what belongs to neither, such as a monster of no side.
+> A side is 100 for Order or 200 for Chaos, the two sides that play, or 300 for what belongs to neither, such as a monster of no side.
 
 Where a field takes 0, it names no side; its note says what that means. A few fields carry a side in another form, and their notes say which.
 

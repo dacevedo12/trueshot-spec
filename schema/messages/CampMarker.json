@@ -39,13 +39,14 @@
           "note": "Tells one camp from another."
         },
         {
-          "name": "revealEvent",
-          "type": "u8"
+          "name": "clearedLine",
+          "type": "u8",
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "side",
           "type": "u8",
-          "note": "Which side the camp belongs to, where it belongs to one."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
           "name": "timerKind",
@@ -95,13 +96,14 @@
           "note": "Tells one camp from another."
         },
         {
-          "name": "revealEvent",
-          "type": "u8"
+          "name": "clearedLine",
+          "type": "u8",
+          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "side",
           "type": "u8",
-          "note": "Which side the camp belongs to, where it belongs to one."
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
         },
         {
           "name": "timerKind",

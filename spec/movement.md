@@ -99,13 +99,6 @@ height (see [Space](space.md)).
 > points, while positions elsewhere are world floats covering a far larger
 > range (see [Space](space.md)), except a particle's points on the ground,
 > carried in the units a path uses (see `Particle`).
-
-<!-- holds from 1.0.0.111 up to 1.0.0.126, from 1.0.0.127 up to 1.0.0.132,
-     from 1.0.0.133 up to 1.0.0.140, from 1.0.0.141 up to 1.0.0.150,
-     from 1.0.0.151 up to 3.03.0.198, from 3.04.0.78 up to 3.6.0.388,
-     from 3.14.0.700 up to 4.4.0.1858, from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 1.0.0.111–1.0.0.125, 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139, 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 3.04–3.5, 3.14–4.3, 4.5–4.16**
 >
 > The two are related by an origin and a step:
 >
@@ -189,10 +182,6 @@ height (see [Space](space.md)).
 > **In 4.18–4.19**
 >
 > `Movement` and `MovementAtSpeed` are compact: a path is a run of integer points, while positions elsewhere are world floats covering a far larger range (see [Space](space.md)), except a particle's points on the ground, carried in the units a path uses (see `Particle`). The two are related by an origin and a step:
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
 >
 > ```
 > encoded = truncate_toward_zero((world - origin) / 2)
@@ -206,10 +195,6 @@ height (see [Space](space.md)).
 > **In 0.9.22.14–4.20**
 >
 > ## Other shapes
-
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
-
-> **In 0.9.22.14–4.20**
 >
 > `MovementAtSpeed` carries the same points as `Movement` with the terms of the travel stated before them, and `WaypointGroupAtSpeed` is what carries it.
 
@@ -276,10 +261,6 @@ height (see [Space](space.md)).
 > **In 0.9.25.24–3.10, 3.13–4.20**
 >
 > ## What a group can carry
-
-<!-- holds from 0.9.25.24 up to 3.11.0.306, from 3.13.0.399 up to 4.21.0.0 -->
-
-> **In 0.9.25.24–3.10, 3.13–4.20**
 >
 > What the movements of a group can carry.
 
@@ -317,16 +298,8 @@ height (see [Space](space.md)).
 > **In 1.0.0.86–4.20**
 >
 > ## The origin
-
-<!-- holds from 1.0.0.86 up to 4.21.0.0 -->
-
-> **In 1.0.0.86–4.20**
 >
 > The origin a map's compact paths count from.
-
-<!-- holds from 1.0.0.86 up to 4.21.0.0 -->
-
-> **In 1.0.0.86–4.20**
 >
 > The origin is the midpoint of the bounds a map's navigation data covers,
 > truncated to a whole number on each axis. **Nothing on the wire carries it.**
@@ -353,11 +326,6 @@ height (see [Space](space.md)).
 > **In 0.8.13.26–1.0.0.60, 1.0.0.86, 1.0.0.96–4.20**
 >
 > ## Relocating rather than walking
-
-<!-- holds from 0.8.13.26 up to 1.0.0.61, from 1.0.0.86 up to 1.0.0.87,
-     from 1.0.0.96 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–1.0.0.60, 1.0.0.86, 1.0.0.96–4.20**
 >
 > Whether a path puts a unit at its start rather than walking it there.
 
@@ -426,12 +394,6 @@ height (see [Space](space.md)).
 > **In 1.0.0.96, 1.0.0.110, 1.0.0.132, 1.0.0.150–3.6, 4.17, 4.20**
 >
 > A movement whose flag says so carries a token beside the unit (see `Movement`).
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
-     from 1.0.0.132 up to 1.0.0.133, from 1.0.0.150 up to 3.7.0.328,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 1.0.0.96, 1.0.0.110, 1.0.0.132, 1.0.0.150–3.6, 4.17, 4.20**
 >
 > A receiving end remembers one token for each unit. A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
@@ -540,10 +502,6 @@ sends back.
 > Unless its player has movement prediction on, a client does not move its own
 > champion on a right click by itself: the champion moves only along a path a
 > server sends.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
 >
 > A client sends the path it would take, with its destination beside it in
 > world floats. A `WaypointGroup` carrying that path back unchanged moves the
@@ -612,16 +570,8 @@ sends back.
 > **In 1.0.0.108–4.20**
 >
 > ## Marking the ground
-
-<!-- holds from 1.0.0.108 up to 4.21.0.0 -->
-
-> **In 1.0.0.108–4.20**
 >
 > How the ground is marked.
-
-<!-- holds from 1.0.0.108 up to 4.21.0.0 -->
-
-> **In 1.0.0.108–4.20**
 >
 > `NavigationFlags` marks the ground within circles.
 

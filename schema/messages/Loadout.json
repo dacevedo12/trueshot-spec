@@ -2172,7 +2172,8 @@
             "name": "summoner",
             "type": "u32",
             "note": "One spell."
-          }
+          },
+          "note": "The spells in the champion's summoner slots, by the numbers their names give."
         },
         {
           "name": "summonersAgain",
@@ -2228,7 +2229,7 @@
           "name": "summoners",
           "type": "array",
           "count": 2,
-          "note": "The spells in the champion's summoner slots.",
+          "note": "The spells in the champion's summoner slots, by the numbers their names give.",
           "items": {
             "name": "summoner",
             "type": "u32",

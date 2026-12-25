@@ -17,16 +17,8 @@
 > **In 0.9.22.16–4.20**
 >
 > ## Surrender
-
-<!-- holds from 0.9.22.16 up to 4.21.0.0 -->
-
-> **In 0.9.22.16–4.20**
 >
 > How a side votes to surrender.
-
-<!-- holds from 0.9.22.16 up to 4.21.0.0 -->
-
-> **In 0.9.22.16–4.20**
 >
 > A server tells a side a surrender vote has been called with `SurrenderVoteCalled`.
 
@@ -102,10 +94,6 @@
 > **In 3.01–4.20**
 >
 > ## Evening out a match
-
-<!-- holds from 3.01.0.1 up to 4.21.0.0 -->
-
-> **In 3.01–4.20**
 >
 > How a match is evened out between the sides.
 
