@@ -42997,7 +42997,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
+                    "note": "The unit that cast that spell or effect, or zero. Where sourceObject is zero, the recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -43113,7 +43113,7 @@
                   {
                     "name": "subDetail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -43177,7 +43177,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
+                    "note": "The unit that cast that spell or effect, or zero. Where sourceObject is zero, the recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -43290,7 +43290,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
+                    "note": "The unit that cast that spell or effect, or zero. Where sourceObject is zero, the recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -43551,17 +43551,17 @@
                   {
                     "name": "item",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a client does not show it."
+                    "note": "The item undone. It has no effect."
                   },
                   {
                     "name": "parts",
                     "type": "array",
                     "count": 7,
-                    "note": "What they carry is not recorded for this range; a client does not show them.",
+                    "note": "They have no effect.",
                     "items": {
                       "name": "part",
                       "type": "u32",
-                      "note": "What it carries is not recorded for this range."
+                      "note": "It has no effect."
                     }
                   },
                   {
@@ -44023,7 +44023,7 @@
                   {
                     "name": "subDetail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -44449,7 +44449,7 @@
                   {
                     "name": "item",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The item undone. It has no effect."
                   },
                   {
                     "name": "parts",
@@ -44458,9 +44458,9 @@
                     "items": {
                       "name": "part",
                       "type": "u32",
-                      "note": "What it carries is not recorded for this range."
+                      "note": "It has no effect."
                     },
-                    "note": "What they carry is not recorded for this range."
+                    "note": "They have no effect."
                   },
                   {
                     "name": "refund",
@@ -45394,7 +45394,7 @@
                     "items": {
                       "name": "part",
                       "type": "u32",
-                      "note": "What it carries is not recorded for this range."
+                      "note": "It has no effect."
                     }
                   },
                   {

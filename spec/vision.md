@@ -149,11 +149,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > A server sends `ParticleLeaveTeamSight` as a particle leaves a side's view.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 3.7.0.328,
-     from 3.10.0.237 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
 
-> **In 1.0.0.140, 1.0.0.150–3.6, 3.10–4.4, 4.17, 4.20**
+> **In 1.0.0.140–4.20**
 >
 > A server sends `ParticleEnterTeamSight` as a particle comes into a side's view and `ParticleLeaveTeamSight` as one leaves it.
 

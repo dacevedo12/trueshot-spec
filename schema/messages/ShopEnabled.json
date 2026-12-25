@@ -203,7 +203,7 @@
     },
     {
       "from": "4.13.0.265",
-      "until": "4.18.0.271",
+      "until": "4.17.0.233",
       "channel": "events",
       "command": 240,
       "direction": "serverToClient",
@@ -223,6 +223,39 @@
               "name": "force",
               "width": 1,
               "note": "Whether, where it is set, the shop can be used wherever the champion stands is not recorded."
+            },
+            {
+              "name": "unused",
+              "width": 6,
+              "note": "Unused; a server writes zero."
+            }
+          ],
+          "note": "Whether it can be used."
+        }
+      ]
+    },
+    {
+      "from": "4.17.0.233",
+      "until": "4.18.0.271",
+      "channel": "events",
+      "command": 240,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "flags",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "enabled",
+              "width": 1,
+              "note": "Set where the shop can be used: near a shop of the champion's side, or while the champion is dead. A client starts with it set."
+            },
+            {
+              "name": "force",
+              "width": 1,
+              "note": "Set where it can be used wherever the champion stands. It has no effect where enabled is clear."
             },
             {
               "name": "unused",

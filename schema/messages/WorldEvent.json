@@ -39362,7 +39362,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For itemBought, the item bought, which picks what the shopkeeper says; for altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect.",
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 159, 160]
@@ -39408,7 +39408,7 @@
             {
               "name": "subDetail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -39802,17 +39802,17 @@
             {
               "name": "item",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a client does not show it."
+              "note": "The item undone. It has no effect."
             },
             {
               "name": "parts",
               "type": "array",
               "count": 7,
-              "note": "What they carry is not recorded for this range; a client does not show them.",
+              "note": "They have no effect.",
               "items": {
                 "name": "part",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               }
             },
             {
@@ -40282,7 +40282,7 @@
             {
               "name": "subDetail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -40676,7 +40676,7 @@
             {
               "name": "item",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The item undone. It has no effect."
             },
             {
               "name": "parts",
@@ -40685,9 +40685,9 @@
               "items": {
                 "name": "part",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
-              "note": "What they carry is not recorded for this range."
+              "note": "They have no effect."
             },
             {
               "name": "refund",
@@ -41119,7 +41119,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For the events of buying and selling it has no effect; what it carries for the altars is not recorded.",
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 159, 160]
@@ -41579,7 +41579,7 @@
               "items": {
                 "name": "part",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               }
             },
             {
