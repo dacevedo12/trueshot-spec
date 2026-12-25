@@ -1838,7 +1838,7 @@
           }
         }
       ],
-      "note": "It answers a group once the client has read it, listing every movement in it that carried a token, in order, whether or not the client holds the unit; a client sends none while it plays back a match. It also answers each Path and PathWithSpeed at once, with that message's syncId and a count of 0."
+      "note": "It answers a group once the client has read it, listing every movement in it that carried a token, in order, whether or not the client holds the unit; a client sends none while it plays back a match. It also answers each Path and PathWithSpeed at once, with that message's syncId and a count of 0, on the transient channel rather than on requests."
     }
   ]
 }

@@ -34,6 +34,12 @@ Players chat with `Chat`, which carries a line to everyone or to a side.
 >
 > A server can limit how many more lines a player can send with `ChatAllowance`.
 
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+
+> **In 3.10–4.20**
+>
+> A client shows its own player's line, and its own ping, only as a server sends it back, so a server sends both to the player they come from as well.
+
 <!-- holds from 3.10.0.237 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
      from 4.17.0.233 up to 4.18.0.271 -->
 

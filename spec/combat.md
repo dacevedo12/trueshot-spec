@@ -475,6 +475,12 @@ A server reports damage with `Damage`.
 >
 > As an inhibitor falls, a server sends `BuildingDied` and then `InhibitorState` with the time until it returns. As it returns, a server sends `InhibitorState` stating that it stands.
 
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+
+> **In 3.10–4.20**
+>
+> `InhibitorState` alone puts an inhibitor down for a client that starts afresh, with the time left; `BuildingDied` does not.
+
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**

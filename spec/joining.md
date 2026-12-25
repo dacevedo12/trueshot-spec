@@ -9,7 +9,7 @@ in order.
 >
 > A server's messages come in this order:
 >
-> 1. `MatchIdentity`, as the connection opens;
+> 1. `Registered` for each player's seat, as the client registers, and then `MatchIdentity`;
 > 2. `VersionSync`, answering the client's build;
 > 3. `Roster`, with each seat's `SeatName` and `SeatChampion`;
 > 4. `SpawnStart`, the units and objects of the match, and `SpawnEnd`;
@@ -22,7 +22,7 @@ in order.
 >
 > A server's messages come in this order:
 >
-> 1. `MatchIdentity`, as the connection opens;
+> 1. `Registered` for each player's seat, as the client registers, and then `MatchIdentity`;
 > 2. `VersionSync`, answering the client's build;
 > 3. `Roster`, with each seat's `SeatName` and `SeatChampion`;
 > 4. `SpawnStart`, the units and objects of the match, and `SpawnEnd`;
@@ -805,6 +805,24 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 > **In 1.0.0.119–4.20**
 >
 > The `EnterSight` that places each champion goes out before `StartGame` or right after it, and the first `Replication` batches right after it (see [Vision](vision.md) and [Replication](replication.md)).
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> `SpellCooldown` goes out in the run for the spells of each champion, and `ItemAdded` for each item it starts with, in the run or right after it.
+
+<!-- holds from 4.9.0.239 up to 4.21.0.0 -->
+
+> **In 4.9–4.20**
+>
+> The run also carries a `CampMarker` for each camp, before `SpawnEnd`.
+
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+
+> **In 3.10–4.20**
+>
+> A client shows a bot from its seat in `VersionSync` alone, and needs no `Registered` for it.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,

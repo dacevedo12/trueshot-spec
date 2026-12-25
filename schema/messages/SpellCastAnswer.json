@@ -1145,7 +1145,7 @@
         {
           "name": "syncId",
           "type": "u32",
-          "note": "The movement sync id the cast was made against. Where it is the unit's latest or newer, or more than 1073741823 behind it, a client takes it as the unit's latest and moves the caster to the cast's launch point, unless the cast says to keep its place; a move of more than 400 units across the ground places the caster there at once. The cast goes ahead either way."
+          "note": "The movement sync id the cast was made against. Where it is the unit's latest or newer, or more than 1073741823 behind it, a client takes it as the unit's latest and moves the caster to the cast's launch point, unless the cast sets overrideCastPosition; a move of more than 400 units across the ground places the caster there at once. The cast goes ahead either way."
         },
         {
           "name": "how",

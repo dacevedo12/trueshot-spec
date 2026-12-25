@@ -993,6 +993,12 @@ What a map holds, a client holds from the moment it loads the map.
 >
 > A create message for a marked net id replaces the marked object rather than keeping the id on it.
 
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+
+> **In 3.10–4.20**
+>
+> A client marks champions, turrets, minions, monsters, pets and props. A nexus, an inhibitor or a shop it neither marks nor removes.
+
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**

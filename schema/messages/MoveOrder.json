@@ -545,7 +545,7 @@
     },
     {
       "from": "1.0.0.75",
-      "until": "1.0.0.79",
+      "until": "1.0.0.81",
       "channel": "requests",
       "command": 20,
       "direction": "clientToServer",
@@ -651,122 +651,6 @@
                       }
                     ]
                   }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "note": "What a client sends as its player gives an order. The header names the unit ordered: the player's champion, or a unit it controls alongside, which gets its own copy of the order. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
-    },
-    {
-      "from": "1.0.0.79",
-      "until": "1.0.0.81",
-      "channel": "requests",
-      "command": 20,
-      "direction": "clientToServer",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "kind",
-          "type": "u8",
-          "note": "What the order is.",
-          "values": {
-            "2": {
-              "name": "moveToPosition"
-            },
-            "3": {
-              "name": "attack"
-            },
-            "10": {
-              "name": "stop"
-            }
-          }
-        },
-        {
-          "name": "targetX",
-          "type": "f32"
-        },
-        {
-          "name": "targetY",
-          "type": "f32",
-          "note": "The height of the place ordered."
-        },
-        {
-          "name": "targetZ",
-          "type": "f32"
-        },
-        {
-          "name": "target",
-          "type": "u32",
-          "note": "The network object the order is aimed at, or zero where it is aimed at open ground."
-        },
-        {
-          "name": "movement",
-          "type": "record",
-          "fields": [
-            {
-              "name": "header",
-              "type": "bits",
-              "size": 4,
-              "bits": [
-                {
-                  "name": "hasTeleportToken",
-                  "width": 1,
-                  "note": "Set where a token sits beside the unit. A client sends it clear, so a token travels only from a server."
-                },
-                {
-                  "name": "unused",
-                  "width": 15
-                },
-                {
-                  "name": "pointCount",
-                  "width": 15,
-                  "note": "How many points the path holds."
-                },
-                {
-                  "name": "unusedHigh",
-                  "width": 1
-                }
-              ]
-            },
-            {
-              "name": "path",
-              "type": "record",
-              "fields": [
-                {
-                  "name": "unit",
-                  "type": "u32",
-                  "note": "The unit the path belongs to."
-                },
-                {
-                  "name": "teleportToken",
-                  "type": "u8",
-                  "present": {
-                    "when": "header.hasTeleportToken"
-                  },
-                  "note": "Tells one relocation from another."
-                },
-                {
-                  "name": "points",
-                  "type": "array",
-                  "count": "header.pointCount",
-                  "items": {
-                    "name": "point",
-                    "type": "record",
-                    "fields": [
-                      {
-                        "name": "x",
-                        "type": "f32",
-                        "note": "Along one ground axis, in world units."
-                      },
-                      {
-                        "name": "z",
-                        "type": "f32"
-                      }
-                    ]
-                  },
-                  "note": "Every point of the path, each stated in world units."
                 }
               ]
             }
@@ -3479,7 +3363,7 @@
     },
     {
       "from": "3.01.0.1",
-      "until": "4.11.0.386",
+      "until": "3.10.0.237",
       "channel": "requests",
       "command": 113,
       "direction": "clientToServer",
@@ -3525,6 +3409,71 @@
       "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
     },
     {
+      "from": "3.10.0.237",
+      "until": "4.11.0.386",
+      "channel": "requests",
+      "command": 113,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What is being asked for.",
+          "values": {
+            "1": {
+              "name": "hold"
+            },
+            "2": {
+              "name": "moveToPosition"
+            },
+            "3": {
+              "name": "attack"
+            },
+            "5": {
+              "name": "petAttack"
+            },
+            "6": {
+              "name": "petMove"
+            },
+            "7": {
+              "name": "attackMove"
+            },
+            "9": {
+              "name": "petReturn"
+            },
+            "10": {
+              "name": "stop"
+            },
+            "11": {
+              "name": "petStop"
+            }
+          }
+        },
+        {
+          "name": "targetX",
+          "type": "f32",
+          "note": "Where the order points, along one ground axis. Carried in world units rather than in the units a path uses."
+        },
+        {
+          "name": "targetZ",
+          "type": "f32",
+          "note": "Where the order points, along the other."
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The network object the order is aimed at, or zero where it is aimed at open ground."
+        },
+        {
+          "name": "movement",
+          "type": "struct",
+          "struct": "Movement"
+        }
+      ],
+      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+    },
+    {
       "from": "4.11.0.386",
       "until": "4.21.0.0",
       "channel": "requests",
@@ -3537,14 +3486,32 @@
           "type": "u8",
           "note": "What is being asked for.",
           "values": {
+            "1": {
+              "name": "hold"
+            },
             "2": {
               "name": "moveToPosition"
             },
             "3": {
               "name": "attack"
             },
+            "5": {
+              "name": "petAttack"
+            },
+            "6": {
+              "name": "petMove"
+            },
+            "7": {
+              "name": "attackMove"
+            },
+            "9": {
+              "name": "petReturn"
+            },
             "10": {
               "name": "stop"
+            },
+            "11": {
+              "name": "petStop"
             }
           }
         },

@@ -5,128 +5,6 @@
   "revisions": [
     {
       "from": "3.10.0.237",
-      "until": "3.11.0.306",
-      "fields": [
-        {
-          "name": "flags",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "channel",
-              "width": 4,
-              "note": "The channel the message went on."
-            },
-            {
-              "name": "sizeIsByte",
-              "width": 1,
-              "note": "Set where the body's size is one byte."
-            },
-            {
-              "name": "objectIsDelta",
-              "width": 1,
-              "note": "Set where the object is a difference from the last record's."
-            },
-            {
-              "name": "commandRepeats",
-              "width": 1,
-              "note": "Set where the command is the last record's and is left out."
-            },
-            {
-              "name": "timeIsDelta",
-              "width": 1,
-              "note": "Set where the time is a difference from the last record's."
-            }
-          ]
-        },
-        {
-          "name": "time",
-          "type": "f32",
-          "present": {
-            "when": "flags.timeIsDelta",
-            "equals": 0
-          },
-          "note": "When the message was sent, in seconds of the stream's clock."
-        },
-        {
-          "name": "timeDelta",
-          "type": "u8",
-          "present": {
-            "when": "flags.timeIsDelta",
-            "equals": 1
-          },
-          "note": "When the message was sent, in milliseconds after the last record's time."
-        },
-        {
-          "name": "size",
-          "type": "u32",
-          "present": {
-            "when": "flags.sizeIsByte",
-            "equals": 0
-          },
-          "note": "How many bytes the body occupies."
-        },
-        {
-          "name": "byteSize",
-          "type": "u8",
-          "present": {
-            "when": "flags.sizeIsByte",
-            "equals": 1
-          },
-          "note": "How many bytes the body occupies."
-        },
-        {
-          "name": "command",
-          "type": "u8",
-          "present": {
-            "when": "flags.commandRepeats",
-            "equals": 0
-          },
-          "note": "The message's command."
-        },
-        {
-          "name": "object",
-          "type": "u32",
-          "present": {
-            "when": "flags.objectIsDelta",
-            "equals": 0
-          },
-          "note": "The network object the message's header names."
-        },
-        {
-          "name": "objectDelta",
-          "type": "i8",
-          "present": {
-            "when": "flags.objectIsDelta",
-            "equals": 1
-          },
-          "note": "The network object the message's header names, as a difference from the last record's object."
-        },
-        {
-          "name": "body",
-          "type": "bytes",
-          "size": "size",
-          "present": {
-            "when": "flags.sizeIsByte",
-            "equals": 0
-          },
-          "note": "The rest of the message, after its command and object."
-        },
-        {
-          "name": "byteBody",
-          "type": "bytes",
-          "size": "byteSize",
-          "present": {
-            "when": "flags.sizeIsByte",
-            "equals": 1
-          },
-          "note": "The rest of the message, after its command and object."
-        }
-      ],
-      "note": "spec/spectating.md says how a reader recovers what a record leaves out or shortens."
-    },
-    {
-      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "fields": [
         {
@@ -456,7 +334,7 @@
             "when": "flags.objectIsDelta",
             "equals": 0
           },
-          "note": "The network object the message's header names."
+          "note": "The network object the message's header names. For a message whose header is a command alone, as on the roster and chat channels, the first four bytes of its body stand here instead."
         },
         {
           "name": "objectDelta",
@@ -465,7 +343,7 @@
             "when": "flags.objectIsDelta",
             "equals": 1
           },
-          "note": "The network object the message's header names, as a difference from the last record's object."
+          "note": "The network object the message's header names, as a difference from the last record's object. For a message whose header is a command alone, as on the roster and chat channels, the first four bytes of its body stand here instead."
         },
         {
           "name": "body",
@@ -475,7 +353,7 @@
             "when": "flags.sizeIsByte",
             "equals": 0
           },
-          "note": "The rest of the message, after its command and object."
+          "note": "The rest of the message, after its command and the four bytes object holds."
         },
         {
           "name": "byteBody",
@@ -485,7 +363,7 @@
             "when": "flags.sizeIsByte",
             "equals": 1
           },
-          "note": "The rest of the message, after its command and object."
+          "note": "The rest of the message, after its command and the four bytes object holds."
         }
       ],
       "note": "spec/spectating.md says how a reader recovers what a record leaves out or shortens."

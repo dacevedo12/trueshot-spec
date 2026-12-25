@@ -48,6 +48,12 @@
 >
 > `SurrenderAllowed` says whether a champion's player can call a vote, turning the choice in the client's menu on or off.
 
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+
+> **In 3.10–4.20**
+>
+> A player can call a vote by typing the command whatever `SurrenderAllowed` says, so a server MUST refuse one that comes too early.
+
 <!-- holds from 0.9.22.16 up to 0.9.25.21 -->
 
 > **In 0.9.22.16–0.9.25.20**

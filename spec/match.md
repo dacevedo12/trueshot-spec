@@ -207,6 +207,12 @@ against.
 >
 > `Resumed` ends the hold either at once or after a countdown, during which the match stays held.
 
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+
+> **In 3.10–4.20**
+>
+> The match clock stands still through the hold, the countdown included, and goes on from where it stopped.
+
 <!-- holds from 1.0.0.132 up to 4.21.0.0 -->
 
 > **In 1.0.0.132–4.20**
@@ -896,9 +902,9 @@ against.
 >
 > A server answers a client that connects again during play with `SoftReconnect`.
 
-<!-- holds from 3.12.0.251 up to 4.11.0.386 -->
+<!-- holds from 3.12.0.251 up to 4.21.0.0 -->
 
-> **In 3.12–4.10**
+> **In 3.12–4.20**
 >
 > A server brings back a client that connects again by itself with these, in this order:
 >
@@ -913,6 +919,12 @@ against.
 > 9. `SoftReconnect` with the stage that removes, and `Reconnected`.
 >
 > It sends nothing for a turret that fell. `Replication` can go on throughout.
+
+<!-- holds from 3.10.0.237 up to 4.11.0.386 -->
+
+> **In 3.10–4.10**
+>
+> A turret that no `CreateTurret` has named stands as a ruin, so a client that starts afresh in a match under way needs nothing for one that fell either.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127, from 1.0.0.140 up to 3.7.0.328,
      from 3.10.0.237 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,

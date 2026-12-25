@@ -1688,7 +1688,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
 > | 0     | 0        | Gold in hand                                                                                           | measured |
 > | 0     | 1        | Gold earned in all                                                                                     | measured |
-> | 0     | 2 to 3   | Which of the champion's slots can be cast from, as a set of bits over two words                        | counted  |
+> | 0     | 2 to 3   | Which slots can be cast from: the champion's own, then its summoner spells                             | counted  |
 > | 0     | 4        | Points held for evolving a spell                                                                       | counted  |
 > | 0     | 5        | Which spells have evolved, as a set of bits                                                            | counted  |
 > | 0     | 6 to 25  | What the spell in one slot costs: slots 0 to 3, then 42 to 57                                          | measured |
@@ -1716,7 +1716,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 0 to 1   | Health and resource as they stand                                                                      | measured |
 > | 3     | 2 to 3   | Health and resource at their greatest                                                                  | measured |
 > | 3     | 4        | Experience                                                                                             | measured |
-> | 3     | 5 to 9   | Lifetime, and how far the champion sees                                                                | measured |
+> | 3     | 5 to 9   | Lifetime, its greatest and its count, then flat and percent additions to how far the champion sees     | measured |
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
@@ -1798,7 +1798,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 9        | A multiplier on how fast it strikes                                                                    | measured |
 > | 1     | 10 to 12 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
 > | 1     | 13       | How fast health returns                                                                                | measured |
-> | 3     | 0 to 1   | How far it sees                                                                                        | measured |
+> | 3     | 0 to 1   | Flat and percent additions to how far it sees                                                          | measured |
 > | 3     | 2        | How fast it moves                                                                                      | measured |
 > | 3     | 3        | Its size                                                                                               | measured |
 > | 5     | 0 to 1   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
@@ -1820,7 +1820,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 10 to 12 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
 > | 1     | 13       | How fast health returns                                                                                | measured |
 > | 3     | 0 to 1   | Health as it stands, then at its greatest                                                              | measured |
-> | 3     | 2 to 3   | How far it sees                                                                                        | measured |
+> | 3     | 2 to 3   | Flat and percent additions to how far it sees                                                          | measured |
 > | 3     | 4        | How fast it moves                                                                                      | measured |
 > | 3     | 5        | Its size                                                                                               | measured |
 > | 5     | 0 to 1   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
@@ -1971,7 +1971,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 15 to 17 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
 > | 1     | 18 to 19 | How fast health and resource return                                                                    | measured |
 > | 1     | 20 to 21 | Flat and percent reduction of the spell damage it takes                                                | measured |
-> | 3     | 0 to 1   | How far it sees                                                                                        | measured |
+> | 3     | 0 to 1   | Flat and percent additions to how far it sees                                                          | measured |
 > | 3     | 2        | How fast it moves                                                                                      | measured |
 > | 3     | 3        | Its size                                                                                               | measured |
 > | 3     | 4 to 5   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
@@ -2040,7 +2040,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 11 to 13 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
 > | 1     | 14       | How fast health returns                                                                                | measured |
 > | 3     | 0 to 1   | Health as it stands, then at its greatest                                                              | measured |
-> | 3     | 2 to 3   | How far it sees                                                                                        | measured |
+> | 3     | 2 to 3   | Flat and percent additions to how far it sees                                                          | measured |
 > | 3     | 4        | How fast it moves                                                                                      | measured |
 > | 3     | 5        | Its size                                                                                               | measured |
 > | 5     | 0 to 1   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
@@ -2064,7 +2064,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 16 to 18 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
 > | 1     | 19 to 20 | How fast health and resource return                                                                    | measured |
 > | 1     | 21 to 22 | Flat and percent reduction of the spell damage it takes                                                | measured |
-> | 3     | 0 to 1   | How far it sees                                                                                        | measured |
+> | 3     | 0 to 1   | Flat and percent additions to how far it sees                                                          | measured |
 > | 3     | 2        | How fast it moves                                                                                      | measured |
 > | 3     | 3        | Its size                                                                                               | measured |
 > | 3     | 4 to 5   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
@@ -2090,7 +2090,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 0      | Health as it stands                                         | measured |
 > | 1     | 1      | Health as it stands, again                                  | measured |
 > | 1     | 2      | Whether the prop is proof against harm                      | counted  |
-> | 3     | 0 to 1 | How far it sees                                             | measured |
+> | 3     | 0 to 1 | Flat and percent additions to how far it sees               | measured |
 > | 3     | 2      | How fast it moves                                           | measured |
 > | 3     | 3      | Its size                                                    | measured |
 > | 3     | 4 to 5 | Whether anything is allowed to aim at it, and which side is | counted  |
@@ -2129,7 +2129,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 0 to 1   | Health and resource as they stand                                                                      | measured |
 > | 3     | 2 to 3   | Health and resource at their greatest                                                                  | measured |
 > | 3     | 4        | Experience                                                                                             | measured |
-> | 3     | 5 to 9   | Lifetime, and how far the champion sees                                                                | measured |
+> | 3     | 5 to 9   | Lifetime, its greatest and its count, then flat and percent additions to how far the champion sees     | measured |
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
@@ -2189,7 +2189,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 7      | Damage it deals by striking                                          | measured |
 > | 1     | 8      | Armour                                                               | measured |
 > | 3     | 0 to 1 | Health as it stands, then at its greatest                            | measured |
-> | 3     | 2 to 3 | How far it sees                                                      | measured |
+> | 3     | 2 to 3 | Flat and percent additions to how far it sees                        | measured |
 > | 3     | 4      | How fast it moves                                                    | measured |
 > | 3     | 5      | Its size                                                             | measured |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is          | counted  |
@@ -2207,7 +2207,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
 > | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
 > | 1     | 12      | Damage it deals by striking                                                | measured |
-> | 3     | 0 to 1  | How far it sees                                                            | measured |
+> | 3     | 0 to 1  | Flat and percent additions to how far it sees                              | measured |
 > | 3     | 2       | How fast it moves                                                          | measured |
 > | 3     | 3       | Its size                                                                   | measured |
 > | 3     | 4 to 5  | Whether anything is allowed to aim at it, and which side is                | counted  |
@@ -2235,7 +2235,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
 > | 1     | 2      | Whether the prop is proof against harm                      | counted  |
-> | 3     | 0 to 1 | How far it sees                                             | measured |
+> | 3     | 0 to 1 | Flat and percent additions to how far it sees               | measured |
 > | 3     | 2      | How fast it moves                                           | measured |
 > | 3     | 3      | Its size                                                    | measured |
 > | 3     | 4 to 5 | Whether anything is allowed to aim at it, and which side is | counted  |
@@ -2274,7 +2274,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 0 to 1   | Health and resource as they stand                                                                      | measured |
 > | 3     | 2 to 3   | Health and resource at their greatest                                                                  | measured |
 > | 3     | 4        | Experience                                                                                             | measured |
-> | 3     | 5 to 9   | Lifetime, and how far the champion sees                                                                | measured |
+> | 3     | 5 to 9   | Lifetime, its greatest and its count, then flat and percent additions to how far the champion sees     | measured |
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
@@ -2335,7 +2335,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 7      | Damage it deals by striking                                          | measured |
 > | 1     | 8      | Armour                                                               | measured |
 > | 3     | 0 to 1 | Health as it stands, then at its greatest                            | measured |
-> | 3     | 2 to 3 | How far it sees                                                      | measured |
+> | 3     | 2 to 3 | Flat and percent additions to how far it sees                        | measured |
 > | 3     | 4      | How fast it moves                                                    | measured |
 > | 3     | 5      | Its size                                                             | measured |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is          | counted  |
@@ -2353,7 +2353,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
 > | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
 > | 1     | 12      | Damage it deals by striking                                                | measured |
-> | 3     | 0 to 1  | How far it sees                                                            | measured |
+> | 3     | 0 to 1  | Flat and percent additions to how far it sees                              | measured |
 > | 3     | 2       | How fast it moves                                                          | measured |
 > | 3     | 3       | Its size                                                                   | measured |
 > | 3     | 4 to 5  | Whether anything is allowed to aim at it, and which side is                | counted  |
@@ -2379,7 +2379,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
 > | 1     | 2      | Whether the prop is proof against harm                      | counted  |
-> | 3     | 0 to 1 | How far it sees                                             | measured |
+> | 3     | 0 to 1 | Flat and percent additions to how far it sees               | measured |
 > | 3     | 2      | How fast it moves                                           | measured |
 > | 3     | 3      | Its size                                                    | measured |
 > | 3     | 4 to 5 | Whether anything is allowed to aim at it, and which side is | counted  |
@@ -2449,7 +2449,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 0 to 1   | Health and resource as they stand                                                                      | measured |
 > | 3     | 2 to 3   | Health and resource at their greatest                                                                  | measured |
 > | 3     | 4        | Experience                                                                                             | measured |
-> | 3     | 5 to 9   | Lifetime, and how far the champion sees                                                                | measured |
+> | 3     | 5 to 9   | Lifetime, its greatest and its count, then flat and percent additions to how far the champion sees     | measured |
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
@@ -2508,7 +2508,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 7      | Damage it deals by striking                                          | measured |
 > | 1     | 8      | Armour                                                               | measured |
 > | 3     | 0 to 1 | Health as it stands, then at its greatest                            | measured |
-> | 3     | 2 to 3 | How far it sees                                                      | measured |
+> | 3     | 2 to 3 | Flat and percent additions to how far it sees                        | measured |
 > | 3     | 4      | How fast it moves                                                    | measured |
 > | 3     | 5      | Its size                                                             | measured |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is          | counted  |
@@ -2526,7 +2526,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
 > | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
 > | 1     | 12      | Damage it deals by striking                                                | measured |
-> | 3     | 0 to 1  | How far it sees                                                            | measured |
+> | 3     | 0 to 1  | Flat and percent additions to how far it sees                              | measured |
 > | 3     | 2       | How fast it moves                                                          | measured |
 > | 3     | 3       | Its size                                                                   | measured |
 > | 3     | 4 to 5  | Whether anything is allowed to aim at it, and which side is                | counted  |
@@ -2554,7 +2554,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
 > | 1     | 2      | Whether the prop is proof against harm                      | counted  |
-> | 3     | 0 to 1 | How far it sees                                             | measured |
+> | 3     | 0 to 1 | Flat and percent additions to how far it sees               | measured |
 > | 3     | 2      | How fast it moves                                           | measured |
 > | 3     | 3      | Its size                                                    | measured |
 > | 3     | 4 to 5 | Whether anything is allowed to aim at it, and which side is | counted  |
@@ -2593,7 +2593,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 0 to 1   | Health and resource as they stand                                                                      | measured |
 > | 3     | 2 to 3   | Health and resource at their greatest                                                                  | measured |
 > | 3     | 4        | Experience                                                                                             | measured |
-> | 3     | 5 to 9   | Lifetime, and how far the champion sees                                                                | measured |
+> | 3     | 5 to 9   | Lifetime, its greatest and its count, then flat and percent additions to how far the champion sees     | measured |
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
@@ -2654,7 +2654,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 7      | Damage it deals by striking                                          | measured |
 > | 1     | 8      | Armour                                                               | measured |
 > | 3     | 0 to 1 | Health as it stands, then at its greatest                            | measured |
-> | 3     | 2 to 3 | How far it sees                                                      | measured |
+> | 3     | 2 to 3 | Flat and percent additions to how far it sees                        | measured |
 > | 3     | 4      | How fast it moves                                                    | measured |
 > | 3     | 5      | Its size                                                             | measured |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is          | counted  |
@@ -2672,7 +2672,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
 > | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
 > | 1     | 12      | Damage it deals by striking                                                | measured |
-> | 3     | 0 to 1  | How far it sees                                                            | measured |
+> | 3     | 0 to 1  | Flat and percent additions to how far it sees                              | measured |
 > | 3     | 2       | How fast it moves                                                          | measured |
 > | 3     | 3       | Its size                                                                   | measured |
 > | 3     | 4 to 5  | Whether anything is allowed to aim at it, and which side is                | counted  |
@@ -2698,7 +2698,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
 > | 1     | 2      | Whether the prop is proof against harm                      | counted  |
-> | 3     | 0 to 1 | How far it sees                                             | measured |
+> | 3     | 0 to 1 | Flat and percent additions to how far it sees               | measured |
 > | 3     | 2      | How fast it moves                                           | measured |
 > | 3     | 3      | Its size                                                    | measured |
 > | 3     | 4 to 5 | Whether anything is allowed to aim at it, and which side is | counted  |
@@ -2737,7 +2737,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 0 to 1   | Health and resource as they stand                                                                      | measured |
 > | 3     | 2 to 3   | Health and resource at their greatest                                                                  | measured |
 > | 3     | 4        | Experience                                                                                             | measured |
-> | 3     | 5 to 9   | Lifetime, and how far the champion sees                                                                | measured |
+> | 3     | 5 to 9   | Lifetime, its greatest and its count, then flat and percent additions to how far the champion sees     | measured |
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
@@ -2798,7 +2798,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 7      | Damage it deals by striking                                          | measured |
 > | 1     | 8      | Armour                                                               | measured |
 > | 3     | 0 to 1 | Health as it stands, then at its greatest                            | measured |
-> | 3     | 2 to 3 | How far it sees                                                      | measured |
+> | 3     | 2 to 3 | Flat and percent additions to how far it sees                        | measured |
 > | 3     | 4      | How fast it moves                                                    | measured |
 > | 3     | 5      | Its size                                                             | measured |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is          | counted  |
@@ -2816,7 +2816,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
 > | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
 > | 1     | 12      | Damage it deals by striking                                                | measured |
-> | 3     | 0 to 1  | How far it sees                                                            | measured |
+> | 3     | 0 to 1  | Flat and percent additions to how far it sees                              | measured |
 > | 3     | 2       | How fast it moves                                                          | measured |
 > | 3     | 3       | Its size                                                                   | measured |
 > | 3     | 4 to 5  | Whether anything is allowed to aim at it, and which side is                | counted  |
@@ -2844,7 +2844,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
 > | 1     | 2      | Whether the prop is proof against harm                      | counted  |
-> | 3     | 0 to 1 | How far it sees                                             | measured |
+> | 3     | 0 to 1 | Flat and percent additions to how far it sees               | measured |
 > | 3     | 2      | How fast it moves                                           | measured |
 > | 3     | 3      | Its size                                                    | measured |
 > | 3     | 4 to 5 | Whether anything is allowed to aim at it, and which side is | counted  |
@@ -2858,7 +2858,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | Group | Bits     | Value                                                    | Shape    |
 > | ----- | -------- | -------------------------------------------------------- | -------- |
 > | 0     | 2        | The champion's own slots that can be cast from, one word | counted  |
-> | 0     | 3        | A second can-cast word                                   | counted  |
+> | 0     | 3        | The summoner spells that can be cast, one word           | counted  |
 > | 0     | 4        | Points held for evolving a spell                         | counted  |
 > | 0     | 5        | Which spells have evolved                                | counted  |
 > | 0     | 6 to 9   | What the spells in slots 0 to 3 cost                     | measured |
@@ -2995,7 +2995,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 0     | 7       | Which spells have evolved, as a set of bits                                     | counted  |
 > | 0     | 8 to 27 | What the spell in one slot costs                                                | measured |
 >
-> Bit 2 holds which of slots 0 to 3 can be cast from, one bit for each slot, set as a champion learns the spell in it, and bit 4 holds which summoner spells can be cast from, as a mask in which a server sets its bits 4 and 5, one for each summoner slot. Bits 3 and 5 of the group carry zero. [Sides and slots](values.md) numbers the slots.
+> Bit n of the word at bit 2 stands for slot n, and bit n of the word at bit 3 for slot 32 + n: set where the champion can cast from the slot. A server sets slots 0 to 3 as the champion learns the spell in each, and slots 6 to 13 while the item of each can be used. It leaves slots 4, 5 and 14 clear and sets every slot from 15 to 60. A client casts no item or summoner spell whose bit is clear. Bit 4 holds the summoner spells, as a mask in which a server sets bits 4 and 5, one for each. Bit 5 of the group carries zero. [Sides and slots](values.md) numbers the slots.
 >
 > Bits 8 to 11 carry what the spells in slots 0 to 3 cost. A server sets bits 8 to 27 together and writes zero in bits 12 to 27. It leaves bits 6 and 7 clear.
 >
@@ -3072,6 +3072,60 @@ Which table a unit answers to follows from the message that put it on the field 
 > **In 4.15–4.20**
 >
 > The set of bits saying what a champion is doing is the first value of group 1. A champion free to move, strike and cast has 0x800007.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> | Bit | Set where the unit                               |
+> | --- | ------------------------------------------------ |
+> | 0   | can strike                                       |
+> | 1   | can cast                                         |
+> | 2   | can move                                         |
+> | 3   | is held in place, whatever bit 2 says            |
+> | 4   | is hidden from the other side                    |
+> | 6   | is taunted                                       |
+> | 7   | is afraid                                        |
+> | 8   | is running away                                  |
+> | 9   | is kept from casting, whatever bit 1 says        |
+> | 10  | is asleep                                        |
+> | 11  | sees only what is near it                        |
+> | 12  | passes through other units                       |
+> | 14  | is charmed                                       |
+> | 15  | is not drawn                                     |
+> | 16  | has its particles drawn even where bit 15 is set |
+
+<!-- holds from 3.10.0.237 up to 4.20.0.315 -->
+
+> **In 3.10–4.19**
+>
+> A unit is proof against harm by the values after that set, each 1 where it is: first magic damage, then all damage, then physical damage.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A unit is proof against harm by the four values after that set, each 1 where it is: magic damage, all damage, physical damage and life steal, in that order.
+>
+> Health and resource return by the second, not by the five seconds a client shows them for.
+
+<!-- holds from 3.5.0.68 up to 4.4.0.1858 -->
+
+> **In 3.5–4.3**
+>
+> Bit n of the champion's own slots that can be cast from stands for slot n. A server sets slots 0 to 3 as the champion learns the spell in each, and slots 4 to 10 while the item of each can be used. Of the summoner spells, bit 0 stands for the first and bit 1 for the second.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client casts no spell, item or summoner spell whose bit is clear.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two.
 
 <!-- holds from 4.17.0.233 up to 4.21.0.0 -->
 

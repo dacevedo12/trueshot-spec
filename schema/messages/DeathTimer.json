@@ -33,7 +33,7 @@
           "type": "f32"
         }
       ],
-      "note": "Sent about a champion that is not down, it shows nothing."
+      "note": "A server sends it just before the death it times. It shows nothing until the champion is down."
     },
     {
       "from": "4.4.0.1858",
@@ -49,7 +49,7 @@
           "note": "How long it stays down in all, in seconds, counted from when it went down; a client shows what is left of it."
         }
       ],
-      "note": "Sent about a champion that is not down, it shows nothing."
+      "note": "A server sends it just before the death it times. It shows nothing until the champion is down."
     },
     {
       "from": "4.5.0.260",
@@ -64,7 +64,7 @@
           "type": "f32"
         }
       ],
-      "note": "Sent about a champion that is not down, it shows nothing."
+      "note": "A server sends it just before the death it times. It shows nothing until the champion is down."
     },
     {
       "from": "4.17.0.233",
@@ -80,7 +80,7 @@
           "note": "How long it stays down, in seconds."
         }
       ],
-      "note": "Sent about a champion that is not down, it shows nothing."
+      "note": "A server sends it just before the death it times. It shows nothing until the champion is down."
     },
     {
       "from": "4.18.0.271",
@@ -95,7 +95,7 @@
           "type": "f32"
         }
       ],
-      "note": "Sent about a champion that is not down, it shows nothing."
+      "note": "A server sends it just before the death it times. It shows nothing until the champion is down."
     },
     {
       "from": "4.20.0.315",
@@ -111,7 +111,7 @@
           "note": "How long it stays down, in seconds, counted from when the death began: a client shows this less the time already spent down, and no less than 0."
         }
       ],
-      "note": "Sent about a champion that is not down, it shows nothing."
+      "note": "A server sends it just before the death it times. It shows nothing until the champion is down."
     }
   ]
 }
