@@ -221,6 +221,12 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > Each row gives the group and bits that name a value and what the value is.
 
+<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+
+> **In 1.0.0.119–4.20**
+>
+> A percent is written as a fraction: 0.1 is ten percent. Experience is all a champion has gained since the match began, and goes on growing past the last level.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
 > **In 0.8.13.26–0.9.22.13**
@@ -902,6 +908,18 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 1 to 2 | Whether it is proof against all harm, and targetable | u32   |
 > | 1     | 3      | Which sides can aim at it, as a set of bits          | u32   |
 
+<!-- holds from 1.0.0.129 up to 1.0.0.138 -->
+
+> **In 1.0.0.129–1.0.0.137**
+>
+> A champion's group 2 also carries two floats, at bits 0 and 1. A server writes zero in both.
+
+<!-- holds from 1.0.0.119 up to 1.0.0.124 -->
+
+> **In 1.0.0.119–1.0.0.123**
+>
+> A champion's group 3 also carries, at bit 9, the kills it has taken from no side, as a u32.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -933,8 +951,8 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 20       | A multiplier on how fast it strikes                                                                    | float |
 > | 1     | 21       | A flat addition to how far it casts                                                                    | float |
 > | 1     | 22       | A modifier on its cooldowns                                                                            | float |
-> | 1     | 23 to 24 | How much armour it cuts through, flat then as a percent                                                | float |
-> | 1     | 25 to 26 | How much spell resistance it cuts through, flat then as a percent                                      | float |
+> | 1     | 23 to 24 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 25 to 26 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
 > | 1     | 27       | Life steal                                                                                             | float |
 > | 1     | 28       | Spell vamp                                                                                             | float |
 > | 2     | 0 to 1   | Whether it is proof against strikes, then against spells, as group 1 bits 5 and 1                      | u32   |
@@ -942,8 +960,9 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
 > | 3     | 4 to 5   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 6        | How fast it moves                                                                                      | float |
-> | 3     | 7        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 7        | Its size                                                                                               | float |
 > | 3     | 8        | Level                                                                                                  | u32   |
+> | 3     | 9        | Kills taken from no side                                                                               | u32   |
 >
 > What the second set and the eight further slots hold is not recorded, and a
 > server writes zero in their costs. Which bit of what a champion is doing means
@@ -964,7 +983,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 4      | Which sides can aim at it, as a set of bits          | u32   |
 > | 3     | 0 to 1 | A flat and a percent addition to how far it sees     | float |
 > | 3     | 2      | How fast it moves                                    | float |
-> | 3     | 3      | A value whose meaning is not recorded                | float |
+> | 3     | 3      | Its size                                             | float |
 >
 > ## A turret
 >
@@ -982,7 +1001,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 15       | Whether it is proof against strikes                                                                    | u32   |
 > | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 2        | How fast it moves                                                                                      | float |
-> | 3     | 3        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 3        | Its size                                                                                               | float |
 >
 > ## A minion, and a unit belonging to no side
 >
@@ -1002,7 +1021,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 19 to 20 | Flat and percent reduction of the spell damage it takes                                                | float |
 > | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 2        | How fast it moves                                                                                      | float |
-> | 3     | 3        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 3        | Its size                                                                                               | float |
 >
 > ## A building
 >
@@ -1042,8 +1061,8 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 18       | A multiplier on how fast it strikes                                                                    | float |
 > | 1     | 19       | A flat addition to how far it casts                                                                    | float |
 > | 1     | 20       | A modifier on its cooldowns                                                                            | float |
-> | 1     | 21 to 22 | How much armour it cuts through, flat then as a percent                                                | float |
-> | 1     | 23 to 24 | How much spell resistance it cuts through, flat then as a percent                                      | float |
+> | 1     | 21 to 22 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 23 to 24 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
 > | 1     | 25       | Life steal                                                                                             | float |
 > | 1     | 26       | Spell vamp                                                                                             | float |
 > | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
@@ -1051,7 +1070,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 4        | Experience                                                                                             | float |
 > | 3     | 5 to 6   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 7        | How fast it moves                                                                                      | float |
-> | 3     | 8        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 8        | Its size                                                                                               | float |
 > | 3     | 9        | Level                                                                                                  | u32   |
 > | 3     | 10       | Kills taken from no side                                                                               | u32   |
 >
@@ -1074,7 +1093,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 13       | How fast health returns                                                                                | float |
 > | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 2        | How fast it moves                                                                                      | float |
-> | 3     | 3        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 3        | Its size                                                                                               | float |
 >
 > ## A minion, and a unit belonging to no side
 >
@@ -1092,7 +1111,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 17 to 18 | Flat and percent reduction of the spell damage it takes                                                | float |
 > | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 2        | How fast it moves                                                                                      | float |
-> | 3     | 3        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 3        | Its size                                                                                               | float |
 >
 > ## A building
 >
@@ -1112,7 +1131,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 2      | Whether it is proof against all harm             | u32   |
 > | 3     | 0 to 1 | A flat and a percent addition to how far it sees | float |
 > | 3     | 2      | How fast it moves                                | float |
-> | 3     | 3      | A value whose meaning is not recorded            | float |
+> | 3     | 3      | Its size                                         | float |
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.21.0.0 -->
 
@@ -1120,9 +1139,536 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > Each row also gives the shape a sending end writes the value in.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.127 up to 1.0.0.129 -->
 
-> **In 3.10**
+> **In 1.0.0.127–1.0.0.128**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0        | Experience                                                                                             | float |
+> | 0     | 1        | Gold in hand                                                                                           | float |
+> | 0     | 2 to 3   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
+> | 0     | 4 to 7   | What the spell in slots 0 to 3 costs                                                                   | float |
+> | 0     | 8 to 15  | What the spell in each of eight further slots costs                                                    | float |
+> | 0     | 16 to 17 | What the spell in slots 0 and 1 of the second set costs                                                | float |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
+> | 1     | 1 to 3   | Whether it is proof against spells, proof against all harm, and targetable                             | u32   |
+> | 1     | 4        | Which sides can aim at it, as a set of bits                                                            | u32   |
+> | 1     | 5        | Whether it is proof against strikes                                                                    | u32   |
+> | 1     | 6        | Damage it deals by striking                                                                            | float |
+> | 1     | 7        | Damage its spells deal before modifiers                                                                | float |
+> | 1     | 8        | How often it turns a blow aside                                                                        | float |
+> | 1     | 9        | How often it strikes critically                                                                        | float |
+> | 1     | 10       | Armour                                                                                                 | float |
+> | 1     | 11       | Spell resistance                                                                                       | float |
+> | 1     | 12 to 13 | How fast health and resource return                                                                    | float |
+> | 1     | 14       | How far it strikes from                                                                                | float |
+> | 1     | 15 to 17 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 18 to 19 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 1     | 20       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 21       | A flat addition to how far it casts                                                                    | float |
+> | 1     | 22       | A modifier on its cooldowns                                                                            | float |
+> | 1     | 23 to 24 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 25 to 26 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
+> | 1     | 27       | Life steal                                                                                             | float |
+> | 1     | 28       | Spell vamp                                                                                             | float |
+> | 2     | 0 to 1   | Whether it is proof against strikes, then against spells, as group 1 bits 5 and 1                      | u32   |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 3     | 4 to 5   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 6        | How fast it moves                                                                                      | float |
+> | 3     | 7        | Its size                                                                                               | float |
+> | 3     | 8        | Level                                                                                                  | u32   |
+> | 3     | 9        | Kills taken from no side                                                                               | u32   |
+
+<!-- holds from 1.0.0.127 up to 1.0.0.129 -->
+
+> **In 1.0.0.127–1.0.0.128**
+>
+> ## A turret
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 1     | 0        | Damage it deals by striking                                                                            | float |
+> | 1     | 1 to 2   | Armour and spell resistance                                                                            | float |
+> | 1     | 3        | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 4 to 6   | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 7        | How fast health returns                                                                                | float |
+> | 1     | 8 to 9   | Health as it stands, then at its greatest                                                              | float |
+> | 1     | 10       | What the turret is doing, as a set of bits                                                             | u32   |
+> | 1     | 11 to 13 | Whether it is proof against spells, proof against all harm, and targetable                             | u32   |
+> | 1     | 14       | Which sides can aim at it, as a set of bits                                                            | u32   |
+> | 1     | 15       | Whether it is proof against strikes                                                                    | u32   |
+> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 2        | How fast it moves                                                                                      | float |
+> | 3     | 3        | Its size                                                                                               | float |
+
+<!-- holds from 1.0.0.127 up to 1.0.0.129 -->
+
+> **In 1.0.0.127–1.0.0.128**
+>
+> ## A minion, and a unit belonging to no side
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 1     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 1     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 1     | 4        | What the unit is doing, as a set of bits                                                               | u32   |
+> | 1     | 5 to 7   | Whether it is proof against spells, proof against all harm, and targetable                             | u32   |
+> | 1     | 8        | Which sides can aim at it, as a set of bits                                                            | u32   |
+> | 1     | 9        | Whether it is proof against strikes                                                                    | u32   |
+> | 1     | 10       | Damage it deals by striking                                                                            | float |
+> | 1     | 11 to 12 | Armour and spell resistance                                                                            | float |
+> | 1     | 13       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 14 to 16 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 17 to 18 | How fast health and resource return                                                                    | float |
+> | 1     | 19 to 20 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 2        | How fast it moves                                                                                      | float |
+> | 3     | 3        | Its size                                                                                               | float |
+
+<!-- holds from 1.0.0.127 up to 1.0.0.129 -->
+
+> **In 1.0.0.127–1.0.0.128**
+>
+> ## A building
+>
+> | Group | Bits   | Value                                                | Type  |
+> | ----- | ------ | ---------------------------------------------------- | ----- |
+> | 1     | 0      | Health as it stands                                  | float |
+> | 1     | 1 to 2 | Whether it is proof against all harm, and targetable | u32   |
+> | 1     | 3      | Which sides can aim at it, as a set of bits          | u32   |
+
+<!-- holds from 1.0.0.129 up to 1.0.0.140, from 1.0.0.141 up to 1.0.0.142 -->
+
+> **In 1.0.0.129–1.0.0.139, 1.0.0.141**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0        | Gold in hand                                                                                           | float |
+> | 0     | 1 to 2   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
+> | 0     | 3 to 6   | What the spell in slots 0 to 3 costs                                                                   | float |
+> | 0     | 7 to 14  | What the spell in eight further slots costs                                                            | float |
+> | 0     | 15 to 16 | What the spell in slots 0 and 1 of the second set costs                                                | float |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
+> | 1     | 1 to 3   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 4        | Damage it deals by striking                                                                            | float |
+> | 1     | 5        | Damage its spells deal before modifiers                                                                | float |
+> | 1     | 6        | How often it turns a blow aside                                                                        | float |
+> | 1     | 7        | How often it strikes critically                                                                        | float |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | float |
+> | 1     | 10 to 11 | How fast health and resource return                                                                    | float |
+> | 1     | 12       | How far it strikes from                                                                                | float |
+> | 1     | 13 to 15 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 1     | 18       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 19       | A flat addition to how far it casts                                                                    | float |
+> | 1     | 20       | A modifier on its cooldowns                                                                            | float |
+> | 1     | 21 to 22 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 23 to 24 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
+> | 1     | 25       | Life steal                                                                                             | float |
+> | 1     | 26       | Spell vamp                                                                                             | float |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 3     | 4        | Experience                                                                                             | float |
+> | 3     | 5 to 6   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 7        | How fast it moves                                                                                      | float |
+> | 3     | 8        | Its size                                                                                               | float |
+> | 3     | 9        | Level                                                                                                  | u32   |
+> | 3     | 10       | Kills taken from no side                                                                               | u32   |
+
+<!-- holds from 1.0.0.142 up to 1.0.0.143 -->
+
+> **In 1.0.0.142**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0        | Gold in hand                                                                                           | float |
+> | 0     | 1 to 2   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
+> | 0     | 3 to 6   | What the spell in slots 0 to 3 costs                                                                   | float |
+> | 0     | 7 to 14  | What the spell in eight further slots costs                                                            | float |
+> | 0     | 15 to 16 | What the spell in slots 0 and 1 of the second set costs                                                | float |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
+> | 1     | 1 to 3   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 4        | Damage it deals by striking                                                                            | float |
+> | 1     | 5        | Damage its spells deal before modifiers                                                                | float |
+> | 1     | 6        | How often it turns a blow aside                                                                        | float |
+> | 1     | 7        | How often it strikes critically                                                                        | float |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | float |
+> | 1     | 10 to 11 | How fast health and resource return                                                                    | float |
+> | 1     | 12       | How far it strikes from                                                                                | float |
+> | 1     | 13 to 15 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 1     | 18       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 19       | A flat addition to how far it casts                                                                    | float |
+> | 1     | 20       | A modifier on its cooldowns                                                                            | float |
+> | 1     | 21 to 22 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 23 to 24 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
+> | 1     | 25       | Life steal                                                                                             | float |
+> | 1     | 26       | Spell vamp                                                                                             | float |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 3     | 4        | Experience                                                                                             | float |
+> | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
+> | 3     | 10       | How fast it moves                                                                                      | float |
+> | 3     | 11       | Its size                                                                                               | float |
+> | 3     | 12       | Level                                                                                                  | u32   |
+> | 3     | 13       | Kills taken from no side                                                                               | u32   |
+
+<!-- holds from 1.0.0.143 up to 1.0.0.144 -->
+
+> **In 1.0.0.143**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0        | Gold in hand                                                                                           | float |
+> | 0     | 1 to 2   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
+> | 0     | 3 to 6   | What the spell in slots 0 to 3 costs                                                                   | float |
+> | 0     | 7 to 14  | What the spell in eight further slots costs                                                            | float |
+> | 0     | 15 to 16 | What the spell in slots 0 and 1 of the second set costs                                                | float |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
+> | 1     | 1 to 3   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 4        | Damage it deals by striking                                                                            | float |
+> | 1     | 5        | Damage its spells deal before modifiers                                                                | float |
+> | 1     | 6        | How often it turns a blow aside                                                                        | float |
+> | 1     | 7        | How often it strikes critically                                                                        | float |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | float |
+> | 1     | 10 to 11 | How fast health and resource return                                                                    | float |
+> | 1     | 12       | How far it strikes from                                                                                | float |
+> | 1     | 13 to 15 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 1     | 18       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 19       | A flat addition to how far it casts                                                                    | float |
+> | 1     | 20       | A modifier on its cooldowns                                                                            | float |
+> | 1     | 21 to 22 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 23 to 24 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
+> | 1     | 25       | Life steal                                                                                             | float |
+> | 1     | 26       | Spell vamp                                                                                             | float |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 3     | 4        | Experience                                                                                             | float |
+> | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
+> | 3     | 10       | How fast it moves                                                                                      | float |
+> | 3     | 11       | Its size                                                                                               | float |
+> | 3     | 12       | Level                                                                                                  | u32   |
+> | 3     | 13       | Kills taken from no side                                                                               | u32   |
+> | 3     | 14 to 15 | Whether anything is allowed to aim at it, and which side is                                            | u32   |
+
+<!-- holds from 1.0.0.144 up to 1.0.0.145 -->
+
+> **In 1.0.0.144**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0        | Gold in hand                                                                                           | float |
+> | 0     | 1 to 2   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
+> | 1     | 1 to 3   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 4        | Damage it deals by striking                                                                            | float |
+> | 1     | 5        | Damage its spells deal before modifiers                                                                | float |
+> | 1     | 6        | How often it turns a blow aside                                                                        | float |
+> | 1     | 7        | How often it strikes critically                                                                        | float |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | float |
+> | 1     | 10 to 11 | How fast health and resource return                                                                    | float |
+> | 1     | 12       | How far it strikes from                                                                                | float |
+> | 1     | 13 to 15 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 1     | 18       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 19       | A flat addition to how far it casts                                                                    | float |
+> | 1     | 20       | A modifier on its cooldowns                                                                            | float |
+> | 1     | 21 to 22 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 23 to 24 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
+> | 1     | 25       | Life steal                                                                                             | float |
+> | 1     | 26       | Spell vamp                                                                                             | float |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 3     | 4        | Experience                                                                                             | float |
+> | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
+> | 3     | 10       | How fast it moves                                                                                      | float |
+> | 3     | 11       | Its size                                                                                               | float |
+> | 3     | 12       | Level                                                                                                  | u32   |
+> | 3     | 13       | Kills taken from no side                                                                               | u32   |
+> | 3     | 14 to 15 | Whether anything is allowed to aim at it, and which side is                                            | u32   |
+>
+> The rest of group 0 is not recorded.
+
+<!-- holds from 1.0.0.145 up to 1.0.0.147 -->
+
+> **In 1.0.0.145–1.0.0.146**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0        | Gold in hand                                                                                           | float |
+> | 0     | 1 to 2   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
+> | 0     | 3        | A server writes zero                                                                                   | u32   |
+> | 0     | 4 to 7   | What the spell in slots 0 to 3 costs                                                                   | float |
+> | 0     | 8 to 15  | What the spell in eight further slots costs                                                            | float |
+> | 0     | 16 to 17 | What the spell in slots 0 and 1 of the second set costs                                                | float |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
+> | 1     | 1 to 3   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 4        | Damage it deals by striking                                                                            | float |
+> | 1     | 5        | Damage its spells deal before modifiers                                                                | float |
+> | 1     | 6        | How often it turns a blow aside                                                                        | float |
+> | 1     | 7        | How often it strikes critically                                                                        | float |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | float |
+> | 1     | 10 to 11 | How fast health and resource return                                                                    | float |
+> | 1     | 12       | How far it strikes from                                                                                | float |
+> | 1     | 13 to 15 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 1     | 18       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 19       | A flat addition to how far it casts                                                                    | float |
+> | 1     | 20       | A modifier on its cooldowns                                                                            | float |
+> | 1     | 21 to 22 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 23 to 24 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
+> | 1     | 25       | Life steal                                                                                             | float |
+> | 1     | 26       | Spell vamp                                                                                             | float |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 3     | 4        | Experience                                                                                             | float |
+> | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
+> | 3     | 10       | How fast it moves                                                                                      | float |
+> | 3     | 11       | Its size                                                                                               | float |
+> | 3     | 12       | Level                                                                                                  | u32   |
+> | 3     | 13       | Kills taken from no side                                                                               | u32   |
+> | 3     | 14 to 15 | Whether anything is allowed to aim at it, and which side is                                            | u32   |
+
+<!-- holds from 1.0.0.147 up to 1.0.0.149 -->
+
+> **In 1.0.0.147–1.0.0.148**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0        | Gold in hand                                                                                           | float |
+> | 0     | 1 to 2   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
+> | 0     | 3 to 4   | A server writes zero                                                                                   | u32   |
+> | 0     | 5 to 8   | What the spell in slots 0 to 3 costs                                                                   | float |
+> | 0     | 9 to 16  | What the spell in eight further slots costs                                                            | float |
+> | 0     | 17 to 18 | What the spell in slots 0 and 1 of the second set costs                                                | float |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
+> | 1     | 1 to 3   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 4        | Damage it deals by striking                                                                            | float |
+> | 1     | 5        | Damage its spells deal before modifiers                                                                | float |
+> | 1     | 6        | How often it turns a blow aside                                                                        | float |
+> | 1     | 7        | How often it strikes critically                                                                        | float |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | float |
+> | 1     | 10 to 11 | How fast health and resource return                                                                    | float |
+> | 1     | 12       | How far it strikes from                                                                                | float |
+> | 1     | 13 to 15 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 1     | 18       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 19       | A flat addition to how far it casts                                                                    | float |
+> | 1     | 20       | A modifier on its cooldowns                                                                            | float |
+> | 1     | 21 to 22 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 23 to 24 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
+> | 1     | 25       | Life steal                                                                                             | float |
+> | 1     | 26       | Spell vamp                                                                                             | float |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 3     | 4        | Experience                                                                                             | float |
+> | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
+> | 3     | 10       | How fast it moves                                                                                      | float |
+> | 3     | 11       | Its size                                                                                               | float |
+> | 3     | 12       | Level                                                                                                  | u32   |
+> | 3     | 13       | Kills taken from no side                                                                               | u32   |
+> | 3     | 14 to 15 | Whether anything is allowed to aim at it, and which side is                                            | u32   |
+
+<!-- holds from 1.0.0.149 up to 1.0.0.150 -->
+
+> **In 1.0.0.149**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0        | Gold in hand                                                                                           | float |
+> | 0     | 1 to 2   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
+> | 0     | 3 to 4   | A server writes zero                                                                                   | u32   |
+> | 0     | 5 to 8   | What the spell in slots 0 to 3 costs                                                                   | float |
+> | 0     | 9 to 16  | What the spell in eight further slots costs                                                            | float |
+> | 0     | 17 to 18 | What the spell in slots 0 and 1 of the second set costs                                                | float |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
+> | 1     | 1 to 3   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 4        | Damage it deals by striking                                                                            | float |
+> | 1     | 5        | Damage its spells deal before modifiers                                                                | float |
+> | 1     | 6        | How often it turns a blow aside                                                                        | float |
+> | 1     | 7        | How often it strikes critically                                                                        | float |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | float |
+> | 1     | 10 to 11 | How fast health and resource return                                                                    | float |
+> | 1     | 12       | How far it strikes from                                                                                | float |
+> | 1     | 13 to 15 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 1     | 18       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 19       | A flat addition to how far it casts                                                                    | float |
+> | 1     | 20       | A modifier on its cooldowns                                                                            | float |
+> | 1     | 21       | When its passive's cooldown ends, as a moment on the match clock                                       | float |
+> | 1     | 22       | How long its passive's cooldown lasts in all                                                           | float |
+> | 1     | 23 to 24 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 25 to 26 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
+> | 1     | 27       | Life steal                                                                                             | float |
+> | 1     | 28       | Spell vamp                                                                                             | float |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 3     | 4        | Experience                                                                                             | float |
+> | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
+> | 3     | 10       | How fast it moves                                                                                      | float |
+> | 3     | 11       | Its size                                                                                               | float |
+> | 3     | 12       | How wide a path it needs                                                                               | float |
+> | 3     | 13       | Level                                                                                                  | u32   |
+> | 3     | 14       | Kills taken from no side                                                                               | u32   |
+> | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | u32   |
+
+<!-- holds from 1.0.0.150 up to 3.01.0.1 -->
+
+> **In 1.0.0.150–1.0.0.154**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0        | Gold in hand                                                                                           | float |
+> | 0     | 1 to 2   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
+> | 0     | 3 to 4   | A server writes zero                                                                                   | u32   |
+> | 0     | 5 to 8   | What the spell in slots 0 to 3 costs                                                                   | float |
+> | 0     | 9 to 16  | What the spell in eight further slots costs                                                            | float |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
+> | 1     | 1 to 3   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 4        | Damage it deals by striking                                                                            | float |
+> | 1     | 5        | Damage its spells deal before modifiers                                                                | float |
+> | 1     | 6        | How often it turns a blow aside                                                                        | float |
+> | 1     | 7        | How often it strikes critically                                                                        | float |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | float |
+> | 1     | 10 to 11 | How fast health and resource return                                                                    | float |
+> | 1     | 12       | How far it strikes from                                                                                | float |
+> | 1     | 13 to 15 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 1     | 18       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 19       | A flat addition to how far it casts                                                                    | float |
+> | 1     | 20       | A modifier on its cooldowns                                                                            | float |
+> | 1     | 21       | When its passive's cooldown ends, as a moment on the match clock                                       | float |
+> | 1     | 22       | How long its passive's cooldown lasts in all                                                           | float |
+> | 1     | 23 to 24 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 25 to 26 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
+> | 1     | 27       | Life steal                                                                                             | float |
+> | 1     | 28       | Spell vamp                                                                                             | float |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 3     | 4        | Experience                                                                                             | float |
+> | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
+> | 3     | 10       | How fast it moves                                                                                      | float |
+> | 3     | 11       | Its size                                                                                               | float |
+> | 3     | 12       | How wide a path it needs                                                                               | float |
+> | 3     | 13       | Level                                                                                                  | u32   |
+> | 3     | 14       | Kills taken from no side                                                                               | u32   |
+> | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | u32   |
+
+<!-- holds from 3.01.0.1 up to 3.04.0.78 -->
+
+> **In 3.01–3.03**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0        | Gold in hand                                                                                           | float |
+> | 0     | 1 to 2   | Which slots can be cast from: the champion's own, then the second set                                  | u32   |
+> | 0     | 3 to 4   | A server writes zero                                                                                   | u32   |
+> | 0     | 5 to 8   | What the spell in slots 0 to 3 costs                                                                   | float |
+> | 0     | 9 to 24  | What the spell in sixteen further slots costs                                                          | float |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | u32   |
+> | 1     | 1 to 3   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 4        | Damage it deals by striking                                                                            | float |
+> | 1     | 5        | Damage its spells deal before modifiers                                                                | float |
+> | 1     | 6        | How often it turns a blow aside                                                                        | float |
+> | 1     | 7        | How often it strikes critically                                                                        | float |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | float |
+> | 1     | 10 to 11 | How fast health and resource return                                                                    | float |
+> | 1     | 12       | How far it strikes from                                                                                | float |
+> | 1     | 13 to 15 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 1     | 18       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 19       | A flat addition to how far it casts                                                                    | float |
+> | 1     | 20       | A modifier on its cooldowns                                                                            | float |
+> | 1     | 21       | When its passive's cooldown ends, as a moment on the match clock                                       | float |
+> | 1     | 22       | How long its passive's cooldown lasts in all                                                           | float |
+> | 1     | 23 to 24 | How much armour it cuts through, flat then as the share left standing                                  | float |
+> | 1     | 25 to 26 | How much spell resistance it cuts through, flat then as the share left standing                        | float |
+> | 1     | 27       | Life steal                                                                                             | float |
+> | 1     | 28       | Spell vamp                                                                                             | float |
+> | 1     | 29       | Crowd-control reduction                                                                                | float |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 3     | 4        | Experience                                                                                             | float |
+> | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
+> | 3     | 10       | How fast it moves                                                                                      | float |
+> | 3     | 11       | Its size                                                                                               | float |
+> | 3     | 12       | How wide a path it needs                                                                               | float |
+> | 3     | 13       | Level                                                                                                  | u32   |
+> | 3     | 14       | Kills taken from no side                                                                               | u32   |
+> | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | u32   |
+
+<!-- holds from 3.04.0.78 up to 3.5.0.68 -->
+
+> **In 3.04**
+>
+> ## A champion
+>
+> | Group | Bits     | Value                                                                                                  | Shape    |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
+> | 0     | 0        | Gold in hand                                                                                           | measured |
+> | 0     | 1 to 2   | Which slots can be cast from: the champion's own, then the second set                                  | counted  |
+> | 0     | 3        | Points held for evolving a spell                                                                       | counted  |
+> | 0     | 4        | Which spells have evolved, as a set of bits                                                            | counted  |
+> | 0     | 5 to 8   | What the spell in slots 0 to 3 costs                                                                   | measured |
+> | 0     | 9 to 24  | What the spell in sixteen further slots costs                                                          | measured |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | counted  |
+> | 1     | 1 to 3   | Whether it is proof against spells, all harm and strikes                                               | counted  |
+> | 1     | 4        | Damage it deals by striking                                                                            | measured |
+> | 1     | 5        | Damage its spells deal before modifiers                                                                | measured |
+> | 1     | 6        | How often it turns a blow aside                                                                        | measured |
+> | 1     | 7        | How often it strikes critically                                                                        | measured |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | measured |
+> | 1     | 10 to 11 | How fast health and resource return                                                                    | measured |
+> | 1     | 12       | How far it strikes from                                                                                | measured |
+> | 1     | 13 to 15 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
+> | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | measured |
+> | 1     | 18       | A multiplier on how fast it strikes                                                                    | measured |
+> | 1     | 19       | A flat addition to how far it casts                                                                    | measured |
+> | 1     | 20       | A modifier on its cooldowns                                                                            | measured |
+> | 1     | 21       | When its passive's cooldown ends, as a moment on the match clock                                       | measured |
+> | 1     | 22       | How long its passive's cooldown lasts in all                                                           | measured |
+> | 1     | 23 to 24 | How much armour it cuts through, flat then as the share left standing                                  | measured |
+> | 1     | 25 to 26 | How much spell resistance it cuts through, flat then as the share left standing                        | measured |
+> | 1     | 27       | Life steal                                                                                             | measured |
+> | 1     | 28       | Spell vamp                                                                                             | measured |
+> | 1     | 29       | Crowd-control reduction                                                                                | measured |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | measured |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | measured |
+> | 3     | 4        | Experience                                                                                             | measured |
+> | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | measured |
+> | 3     | 10       | How fast it moves                                                                                      | measured |
+> | 3     | 11       | Its size                                                                                               | measured |
+> | 3     | 12       | How wide a path it needs                                                                               | measured |
+> | 3     | 13       | Level                                                                                                  | counted  |
+> | 3     | 14       | Kills taken from no side                                                                               | counted  |
+> | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | counted  |
+
+<!-- holds from 3.5.0.68 up to 3.13.0.399 -->
+
+> **In 3.5–3.12**
 >
 > ## A champion
 >
@@ -1163,6 +1709,71 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
 > | 3     | 14 to 16 | Kills taken from no side, and whether anything is allowed to aim at it                                 | counted  |
+
+<!-- holds from 1.0.0.129 up to 1.0.0.138 -->
+
+> **In 1.0.0.129–1.0.0.137**
+>
+> ## A turret
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 1     | 0        | Damage it deals by striking                                                                            | float |
+> | 1     | 1 to 2   | Armour and spell resistance                                                                            | float |
+> | 1     | 3        | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 4 to 6   | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 7        | How fast health returns                                                                                | float |
+> | 1     | 8 to 9   | Health as it stands, then at its greatest                                                              | float |
+> | 1     | 10       | What the turret is doing, as a set of bits                                                             | u32   |
+> | 1     | 11 to 13 | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 2        | How fast it moves                                                                                      | float |
+> | 3     | 3        | Its size                                                                                               | float |
+
+<!-- holds from 1.0.0.138 up to 1.0.0.140, from 1.0.0.141 up to 1.0.0.143 -->
+
+> **In 1.0.0.138–1.0.0.139, 1.0.0.141–1.0.0.142**
+>
+> ## A turret
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 1     | 0 to 1   | Health as it stands, then at its greatest                                                              | float |
+> | 1     | 2        | What the turret is doing, as a set of bits                                                             | u32   |
+> | 1     | 3 to 5   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 6        | Damage it deals by striking                                                                            | float |
+> | 1     | 7 to 8   | Armour and spell resistance                                                                            | float |
+> | 1     | 9        | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 10 to 12 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 13       | How fast health returns                                                                                | float |
+> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 2        | How fast it moves                                                                                      | float |
+> | 3     | 3        | Its size                                                                                               | float |
+
+<!-- holds from 1.0.0.143 up to 3.04.0.78 -->
+
+> **In 1.0.0.143–3.03**
+>
+> ## A turret
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 1     | 0 to 1   | Health as it stands, then at its greatest                                                              | float |
+> | 1     | 2        | What the turret is doing, as a set of bits                                                             | u32   |
+> | 1     | 3 to 5   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 6        | Damage it deals by striking                                                                            | float |
+> | 1     | 7 to 8   | Armour and spell resistance                                                                            | float |
+> | 1     | 9        | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 10 to 12 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 13       | How fast health returns                                                                                | float |
+> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 2        | How fast it moves                                                                                      | float |
+> | 3     | 3        | Its size                                                                                               | float |
+> | 5     | 0 to 1   | Whether anything is allowed to aim at it, and which side is                                            | u32   |
+
+<!-- holds from 3.04.0.78 up to 3.11.0.306 -->
+
+> **In 3.04–3.10**
 >
 > ## A turret
 >
@@ -1179,6 +1790,160 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 2        | How fast it moves                                                                                      | measured |
 > | 3     | 3        | Its size                                                                                               | measured |
 > | 5     | 0 to 1   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
+
+<!-- holds from 3.11.0.306 up to 3.13.0.399 -->
+
+> **In 3.11–3.12**
+>
+> ## A turret
+>
+> | Group | Bits     | Value                                                                                                  | Shape    |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
+> | 1     | 0 to 1   | Resource at its greatest, then as it stands                                                            | measured |
+> | 1     | 2        | What the turret is doing, as a set of bits                                                             | counted  |
+> | 1     | 3 to 5   | Whether it is proof against spells, all harm and strikes                                               | counted  |
+> | 1     | 6        | Damage it deals by striking                                                                            | measured |
+> | 1     | 7 to 8   | Armour and spell resistance                                                                            | measured |
+> | 1     | 9        | A multiplier on how fast it strikes                                                                    | measured |
+> | 1     | 10 to 12 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
+> | 1     | 13       | How fast health returns                                                                                | measured |
+> | 3     | 0 to 1   | Health as it stands, then at its greatest                                                              | measured |
+> | 3     | 2 to 3   | How far it sees                                                                                        | measured |
+> | 3     | 4        | How fast it moves                                                                                      | measured |
+> | 3     | 5        | Its size                                                                                               | measured |
+> | 5     | 0 to 1   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
+
+<!-- holds from 1.0.0.129 up to 1.0.0.140, from 1.0.0.141 up to 1.0.0.143 -->
+
+> **In 1.0.0.129–1.0.0.139, 1.0.0.141–1.0.0.142**
+>
+> ## A building
+>
+> | Group | Bits | Value                                      | Type  |
+> | ----- | ---- | ------------------------------------------ | ----- |
+> | 1     | 0    | Health as it stands                        | float |
+> | 1     | 1    | Whether the building is proof against harm | u32   |
+
+<!-- holds from 1.0.0.143 up to 3.04.0.78 -->
+
+> **In 1.0.0.143–3.03**
+>
+> ## A building
+>
+> | Group | Bits   | Value                                                       | Type  |
+> | ----- | ------ | ----------------------------------------------------------- | ----- |
+> | 1     | 0      | Health as it stands                                         | float |
+> | 1     | 1      | Whether the building is proof against harm                  | u32   |
+> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | u32   |
+
+<!-- holds from 3.04.0.78 up to 4.4.0.1858 -->
+
+> **In 3.04–4.3**
+>
+> ## A building
+>
+> | Group | Bits   | Value                                                       | Shape    |
+> | ----- | ------ | ----------------------------------------------------------- | -------- |
+> | 1     | 0      | Health as it stands                                         | measured |
+> | 1     | 1      | Whether the building is proof against harm                  | counted  |
+> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | counted  |
+
+<!-- holds from 1.0.0.129 up to 1.0.0.140, from 1.0.0.141 up to 1.0.0.142 -->
+
+> **In 1.0.0.129–1.0.0.139, 1.0.0.141**
+>
+> ## A minion, and a unit belonging to no side
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 1     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 1     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 1     | 4        | What the unit is doing, as a set of bits                                                               | u32   |
+> | 1     | 5 to 7   | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 8        | Damage it deals by striking                                                                            | float |
+> | 1     | 9 to 10  | Armour and spell resistance                                                                            | float |
+> | 1     | 11       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 12 to 14 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 15 to 16 | How fast health and resource return                                                                    | float |
+> | 1     | 17 to 18 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 2        | How fast it moves                                                                                      | float |
+> | 3     | 3        | Its size                                                                                               | float |
+
+<!-- holds from 1.0.0.142 up to 1.0.0.143 -->
+
+> **In 1.0.0.142**
+>
+> ## A minion, and a unit belonging to no side
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 1     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 1     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 1     | 4 to 6   | A server writes zero                                                                                   | float |
+> | 1     | 7        | What the unit is doing, as a set of bits                                                               | u32   |
+> | 1     | 8 to 10  | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 11       | Damage it deals by striking                                                                            | float |
+> | 1     | 12 to 13 | Armour and spell resistance                                                                            | float |
+> | 1     | 14       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 15 to 17 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 18 to 19 | How fast health and resource return                                                                    | float |
+> | 1     | 20 to 21 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 2        | How fast it moves                                                                                      | float |
+> | 3     | 3        | Its size                                                                                               | float |
+
+<!-- holds from 1.0.0.143 up to 1.0.0.151 -->
+
+> **In 1.0.0.143–1.0.0.150**
+>
+> ## A minion, and a unit belonging to no side
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 1     | 0 to 1   | Health and resource as they stand                                                                      | float |
+> | 1     | 2 to 3   | Health and resource at their greatest                                                                  | float |
+> | 1     | 4 to 6   | A server writes zero                                                                                   | float |
+> | 1     | 7        | What the unit is doing, as a set of bits                                                               | u32   |
+> | 1     | 8 to 10  | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 11       | Damage it deals by striking                                                                            | float |
+> | 1     | 12 to 13 | Armour and spell resistance                                                                            | float |
+> | 1     | 14       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 15 to 17 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 18 to 19 | How fast health and resource return                                                                    | float |
+> | 1     | 20 to 21 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 2        | How fast it moves                                                                                      | float |
+> | 3     | 3        | Its size                                                                                               | float |
+> | 3     | 4 to 5   | Whether anything is allowed to aim at it, and which side is                                            | u32   |
+
+<!-- holds from 1.0.0.151 up to 3.04.0.78 -->
+
+> **In 1.0.0.151–3.03**
+>
+> ## A minion, and a unit belonging to no side
+>
+> | Group | Bits     | Value                                                                                                  | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | ----- |
+> | 1     | 0 to 1   | Health as it stands, then at its greatest                                                              | float |
+> | 1     | 2 to 4   | How long it lives, as it stands and at its greatest, and the count of that                             | float |
+> | 1     | 5 to 6   | Resource at its greatest, then as it stands                                                            | float |
+> | 1     | 7        | What the unit is doing, as a set of bits                                                               | u32   |
+> | 1     | 8 to 10  | Whether it is proof against spells, all harm and strikes                                               | u32   |
+> | 1     | 11       | Damage it deals by striking                                                                            | float |
+> | 1     | 12 to 13 | Armour and spell resistance                                                                            | float |
+> | 1     | 14       | A multiplier on how fast it strikes                                                                    | float |
+> | 1     | 15 to 17 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | float |
+> | 1     | 18 to 19 | How fast health and resource return                                                                    | float |
+> | 1     | 20 to 21 | Flat and percent reduction of the spell damage it takes                                                | float |
+> | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
+> | 3     | 2        | How fast it moves                                                                                      | float |
+> | 3     | 3        | Its size                                                                                               | float |
+> | 3     | 4 to 5   | Whether anything is allowed to aim at it, and which side is                                            | u32   |
+
+<!-- holds from 3.04.0.78 up to 3.13.0.399 -->
+
+> **In 3.04–3.12**
 >
 > ## A minion, and a unit belonging to no side
 >
@@ -1198,22 +1963,111 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 2        | How fast it moves                                                                                      | measured |
 > | 3     | 3        | Its size                                                                                               | measured |
 > | 3     | 4 to 5   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
+
+<!-- holds from 3.13.0.399 up to 4.4.0.1858 -->
+
+> **In 3.13–4.3**
 >
-> A unit whose character's data has it always update its resource carries its
-> two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves
-> down two bits and the rest of group 3 up two. The first minion or unit of no
-> side a client creates sets which of the two layouts every one of them takes.
-> A later unit of the other sort carries its resource values after the last row
-> of the other group: as group 3 bits 6 and 7 where the first unit carried them
-> in group 1, and as group 1 bits 20 and 21 the other way round.
+> ## A champion
 >
-> ## A building
+> | Group | Bits     | Value                                                                                                  | Shape    |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
+> | 0     | 0        | Gold in hand                                                                                           | measured |
+> | 0     | 1        | Gold earned in all                                                                                     | measured |
+> | 0     | 2 to 3   | Which slots can be cast from: the champion's own, then the second set                                  | counted  |
+> | 0     | 4        | Points held for evolving a spell                                                                       | counted  |
+> | 0     | 5        | Which spells have evolved, as a set of bits                                                            | counted  |
+> | 0     | 6 to 9   | What the spell in slots 0 to 3 costs                                                                   | measured |
+> | 0     | 10 to 25 | What the spell in sixteen further slots costs                                                          | measured |
+> | 1     | 0        | What the champion is doing, as a set of bits                                                           | counted  |
+> | 1     | 1 to 4   | Four kinds of harm it is proof against                                                                 | counted  |
+> | 1     | 5        | Damage it deals by striking                                                                            | measured |
+> | 1     | 6        | Damage its spells deal before modifiers                                                                | measured |
+> | 1     | 7        | How often it turns a blow aside                                                                        | measured |
+> | 1     | 8        | How often it strikes critically                                                                        | measured |
+> | 1     | 9 to 10  | Armour and spell resistance                                                                            | measured |
+> | 1     | 11 to 12 | How fast health and resource return                                                                    | measured |
+> | 1     | 13       | How far it strikes from                                                                                | measured |
+> | 1     | 14 to 16 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
+> | 1     | 17 to 18 | Flat and percent reduction of the spell damage it takes                                                | measured |
+> | 1     | 19       | A multiplier on how fast it strikes                                                                    | measured |
+> | 1     | 20       | A flat addition to how far from the champion an aimed spell's point is allowed to land                 | measured |
+> | 1     | 21       | A modifier on its cooldowns                                                                            | measured |
+> | 1     | 22       | When its passive's cooldown ends, as a moment on the match clock                                       | measured |
+> | 1     | 23       | How long its passive's cooldown lasts in all                                                           | measured |
+> | 1     | 24 to 25 | How much armour it cuts through, flat then as the share left standing                                  | measured |
+> | 1     | 26 to 27 | How much spell resistance it cuts through, flat then as the share left standing                        | measured |
+> | 1     | 28       | Life steal                                                                                             | measured |
+> | 1     | 29       | Spell vamp                                                                                             | measured |
+> | 1     | 30       | Crowd-control reduction                                                                                | measured |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                      | measured |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                  | measured |
+> | 3     | 4        | Experience                                                                                             | measured |
+> | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | measured |
+> | 3     | 10       | How fast it moves                                                                                      | measured |
+> | 3     | 11       | Its size                                                                                               | measured |
+> | 3     | 12       | How wide a path it needs                                                                               | measured |
+> | 3     | 13       | Level                                                                                                  | counted  |
+> | 3     | 14       | Kills taken from no side                                                                               | counted  |
+> | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | counted  |
+
+<!-- holds from 3.13.0.399 up to 4.4.0.1858 -->
+
+> **In 3.13–4.3**
 >
-> | Group | Bits   | Value                                                       | Shape    |
-> | ----- | ------ | ----------------------------------------------------------- | -------- |
-> | 1     | 0      | Health as it stands                                         | measured |
-> | 1     | 1      | Whether the building is proof against harm                  | counted  |
-> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | counted  |
+> ## A turret
+>
+> | Group | Bits     | Value                                                                                                  | Shape    |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
+> | 1     | 0 to 1   | Resource at its greatest, then as it stands                                                            | measured |
+> | 1     | 2        | What the turret is doing, as a set of bits                                                             | counted  |
+> | 1     | 3 to 6   | Four kinds of harm it is proof against                                                                 | counted  |
+> | 1     | 7        | Damage it deals by striking                                                                            | measured |
+> | 1     | 8 to 9   | Armour and spell resistance                                                                            | measured |
+> | 1     | 10       | A multiplier on how fast it strikes                                                                    | measured |
+> | 1     | 11 to 13 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
+> | 1     | 14       | How fast health returns                                                                                | measured |
+> | 3     | 0 to 1   | Health as it stands, then at its greatest                                                              | measured |
+> | 3     | 2 to 3   | How far it sees                                                                                        | measured |
+> | 3     | 4        | How fast it moves                                                                                      | measured |
+> | 3     | 5        | Its size                                                                                               | measured |
+> | 5     | 0 to 1   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
+
+<!-- holds from 3.13.0.399 up to 4.4.0.1858 -->
+
+> **In 3.13–4.3**
+>
+> ## A minion, and a unit belonging to no side
+>
+> | Group | Bits     | Value                                                                                                  | Shape    |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
+> | 1     | 0 to 1   | Health as it stands, then at its greatest                                                              | measured |
+> | 1     | 2 to 4   | How long it lives, as it stands and at its greatest, and the count of that                             | measured |
+> | 1     | 5 to 6   | Resource at its greatest, then as it stands                                                            | measured |
+> | 1     | 7        | What the unit is doing, as a set of bits                                                               | counted  |
+> | 1     | 8 to 11  | Four kinds of harm it is proof against                                                                 | counted  |
+> | 1     | 12       | Damage it deals by striking                                                                            | measured |
+> | 1     | 13 to 14 | Armour and spell resistance                                                                            | measured |
+> | 1     | 15       | A multiplier on how fast it strikes                                                                    | measured |
+> | 1     | 16 to 18 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
+> | 1     | 19 to 20 | How fast health and resource return                                                                    | measured |
+> | 1     | 21 to 22 | Flat and percent reduction of the spell damage it takes                                                | measured |
+> | 3     | 0 to 1   | How far it sees                                                                                        | measured |
+> | 3     | 2        | How fast it moves                                                                                      | measured |
+> | 3     | 3        | Its size                                                                                               | measured |
+> | 3     | 4 to 5   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
+
+<!-- holds from 3.5.0.68 up to 4.4.0.1858 -->
+
+> **In 3.5–4.3**
+>
+> A unit whose character's data has it always update its resource carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A later unit of the other sort carries its resource values after the last row of the other group: as group 3 bits 6 and 7 where the first unit carried them in group 1, and as group 1 bits 20 and 21 the other way round.
 >
 > ## A prop
 >
@@ -1522,6 +2376,37 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 2      | How fast it moves                                           | measured |
 > | 3     | 3      | Its size                                                    | measured |
 > | 3     | 4 to 5 | Whether anything is allowed to aim at it, and which side is | counted  |
+
+<!-- holds from 4.4.0.1858 up to 4.17.0.233 -->
+
+> **In 4.4–4.16**
+>
+> The group 1 of a minion, or of a unit belonging to no side, also carries:
+>
+> | Group | Bits     | Value                                                                                                  | Shape    |
+> | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
+> | 1     | 13 to 14 | Armour and spell resistance                                                                            | measured |
+> | 1     | 15       | A multiplier on how fast it strikes                                                                    | measured |
+> | 1     | 16 to 18 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage | measured |
+> | 1     | 19 to 20 | How fast health and resource return                                                                    | measured |
+> | 1     | 21 to 22 | Flat and percent reduction of the spell damage it takes                                                | measured |
+
+<!-- holds from 4.4.0.1858 up to 4.17.0.233 -->
+
+> **In 4.4–4.16**
+>
+> A unit whose character's data has it always update its resource carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+
+<!-- holds from 4.5.0.260 up to 4.17.0.233 -->
+
+> **In 4.5–4.16**
+>
+> A champion's group 0 also carries:
+>
+> | Group | Bits     | Value                                         | Shape    |
+> | ----- | -------- | --------------------------------------------- | -------- |
+> | 0     | 3        | A second can-cast word                        | counted  |
+> | 0     | 10 to 25 | What the spell in sixteen further slots costs | measured |
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -2023,6 +2908,12 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 11 to 12 | Flat and percent modifiers on the damage it strikes with | measured |
 > | 1     | 13       | The flat modifier on its spells' damage                  | measured |
 > | 1     | 14       | How fast health returns                                  | measured |
+
+<!-- holds from 4.9.0.239 up to 4.21.0.0 -->
+
+> **In 4.9–4.20**
+>
+> A champion's group 2 also carries two measured values, at bits 0 and 1. A server writes 1 in both.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
