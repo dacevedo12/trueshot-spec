@@ -678,6 +678,12 @@ against.
 >
 > A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
 
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+
+> **In 3.10–4.20**
+>
+> The reason is the data of ENet's disconnect command. A connection that times out counts as one dropped with the reason 0.
+
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**

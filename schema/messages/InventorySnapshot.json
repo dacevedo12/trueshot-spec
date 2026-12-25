@@ -601,7 +601,7 @@
           "items": {
             "name": "cooldown",
             "type": "f32",
-            "note": "How long until the slot's item can be used again, in seconds. -1 leaves the slot's wait as it was, and the length it is shown against with it."
+            "note": "How long until the slot's item can be used again, in seconds. -1 leaves the item ready to use."
           },
           "note": "One per slot. A client clears every slot first, and applies a cooldown only where the slot's item is not zero and the cooldown is not exactly -1."
         },

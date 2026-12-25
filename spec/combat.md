@@ -420,6 +420,12 @@ A server reports damage with `Damage`.
 >
 > A client counts champion kills, deaths and minion kills from the deaths themselves. A `ClientEvent` `died`, `championKillCounted`, `minionKilled` or `monsterKilled` about the same death counts it again, so a server SHOULD NOT send any of them. It counts an assist only from `deathAssist`, and `MinionKillCount` adds one minion kill. `ChampionStats` replaces the counts.
 
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.17, 4.20**
+>
+> A server sends a client `MinionKillCount` only for a kill whose death it does not send that client.
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**

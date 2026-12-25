@@ -623,4 +623,10 @@ sends back.
 > A server MUST NOT send `NavigationFlags`: a client whose map's ground data is
 > loaded fails on the first one a match brings.
 
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> The `gravity` of a [`SpeedParams`](../schema/types/SpeedParams.json) is in the unit `PathWithSpeed` states its own in: 150 world units a second squared.
+
 <!-- messages -->

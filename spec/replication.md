@@ -2069,11 +2069,17 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 3        | Its size                                                                                               | measured |
 > | 3     | 4 to 5   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
 
-<!-- holds from 3.5.0.68 up to 4.4.0.1858 -->
+<!-- holds from 3.5.0.68 up to 3.10.0.237 -->
 
-> **In 3.5–4.3**
+> **In 3.5–3.9**
 >
 > A unit whose character's data has it always update its resource carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+
+<!-- holds from 3.10.0.237 up to 4.4.0.1858 -->
+
+> **In 3.10–4.3**
+>
+> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -2398,7 +2404,7 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 4.4–4.16**
 >
-> A unit whose character's data has it always update its resource carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+> A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
@@ -2987,7 +2993,9 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > Bit n of the word at bit 2 stands for slot n, and bit n of the word at bit 3 for slot 32 + n: set where the champion can cast from the slot. A server sets slots 0 to 3 as the champion learns the spell in each, and slots 6 to 13 while the item of each can be used. It leaves slots 4, 5 and 14 clear and sets every slot from 15 to 60. A client casts no item or summoner spell whose bit is clear. Bit 4 holds the summoner spells, as a mask in which a server sets bits 4 and 5, one for each. Bit 5 of the group carries zero. [Sides and slots](values.md) numbers the slots.
 >
-> Bits 8 to 11 carry what the spells in slots 0 to 3 cost. A server sets bits 8 to 27 together and writes zero in bits 12 to 27. It leaves bits 6 and 7 clear.
+> Bits 8 to 11 carry what the spells in slots 0 to 3 cost. A server sets bits 8 to 27 together and writes zero in bits 12 to 27.
+>
+> Bit 6 is a count, and bit n of the value at bit 7 stands for the spell in slot n. A server answers an `UpgradeSpell` that has `evolve` set by lowering the count and setting that slot's bit, for only these two values tell a client that a spell evolved. It leaves both values out for a champion that evolves no spell.
 >
 > A champion's group 2 also carries:
 >

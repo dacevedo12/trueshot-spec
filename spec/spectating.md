@@ -489,6 +489,12 @@
 > A key frame is laid out as a chunk is, and holds the whole world as it stands
 > at that point.
 
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A client that is playing a stream removes every object it was sent, and sets the map's own back as they were, before it plays a key frame, so a key frame needs no `SoftReconnect`. It removes nothing before the first one it plays.
+
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
