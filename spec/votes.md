@@ -60,6 +60,12 @@
 >
 > A player can call a vote by typing the command whatever `SurrenderAllowed` says, so a server MUST refuse one that comes too early.
 
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> The command is `/surrender`. A vote against that comes with no vote open, from `/nosurrender`, opens none, and a server ignores it.
+
 <!-- holds from 0.9.22.16 up to 0.9.25.21 -->
 
 > **In 0.9.22.16–0.9.25.20**

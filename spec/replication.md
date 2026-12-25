@@ -98,6 +98,12 @@ unit it names answers to.
 
 Which table a unit answers to follows from the message that put it on the field (see [Units](units.md)).
 
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A pet and a unit made by `SpawnUnit`, a ward among them, answer to the table of a minion. A unit made by `CreateFollower` has no table.
+
 <!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.96 up to 1.0.0.127,
      from 1.0.0.140 up to 1.0.0.141, from 3.10.0.237 up to 3.11.0.306,
      from 4.4.0.1858 up to 4.21.0.0 -->
@@ -2101,6 +2107,12 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 3      | Its size                                                    | measured |
 > | 3     | 4 to 5 | Whether anything is allowed to aim at it, and which side is | counted  |
 
+<!-- holds from 3.11.0.306 up to 4.17.0.233 -->
+
+> **In 3.11–4.16**
+>
+> A later unit of the other sort carries its resource values after the last row of the other group: as group 3 bits 6 and 7 where the first unit carried them in group 1.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -2886,6 +2898,8 @@ Which table a unit answers to follows from the message that put it on the field 
 > | Group | Bits   | Value                                                                                 | Shape    |
 > | ----- | ------ | ------------------------------------------------------------------------------------- | -------- |
 > | 2     | 0 to 1 | How much more armour and spell resistance it cuts through, as the share left standing | measured |
+>
+> A server writes 1 in both.
 
 <!-- holds from 4.4.0.1858 up to 4.17.0.233,
      from 4.18.0.271 up to 4.20.0.315 -->
@@ -2902,9 +2916,9 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 13       | The flat modifier on its spells' damage                  | measured |
 > | 1     | 14       | How fast health returns                                  | measured |
 
-<!-- holds from 4.9.0.239 up to 4.21.0.0 -->
+<!-- holds from 4.9.0.239 up to 4.17.0.233 -->
 
-> **In 4.9–4.20**
+> **In 4.9–4.16**
 >
 > A champion's group 2 also carries two measured values, at bits 0 and 1. A server writes 1 in both.
 

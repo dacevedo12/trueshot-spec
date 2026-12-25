@@ -926,6 +926,12 @@ against.
 >
 > A client dropped during play connects again to the same address and port, and shows its player that it is reconnecting until it is back. It goes on where it was: it asks for no status and no version, loads nothing, and keeps every seat, name and identifier it held. A server answers the reconnection with `SoftReconnect`.
 
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> A client whose connection drops after `GameEnded` does not connect again.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.4, 4.17, 4.20**

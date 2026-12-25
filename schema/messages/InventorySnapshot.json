@@ -592,7 +592,7 @@
               }
             ]
           },
-          "note": "Ten places, one per slot. A client empties every slot first, and reads only the first nine places, for slots 0 to 8 in order."
+          "note": "Ten places, one per slot. A client reads only the first nine places, for slots 0 to 8 in order. It empties those slots first, and leaves the ones above as they were."
         },
         {
           "name": "cooldowns",

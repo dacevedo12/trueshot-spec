@@ -42,7 +42,7 @@
               }
             ]
           },
-          "note": "Ten places, one per slot. A client empties every slot first, and reads only the first nine places, for slots 0 to 8 in order."
+          "note": "Ten places, one per slot. A client reads only the first nine places, for slots 0 to 8 in order. It empties those slots first, and leaves the ones above as they were."
         },
         {
           "name": "cooldowns",
@@ -51,7 +51,7 @@
           "items": {
             "name": "cooldown",
             "type": "f32",
-            "note": "How long is left, in seconds. -1 leaves the slot's wait as it was, and the whole cooldown with it."
+            "note": "How long is left, in seconds. -1 leaves the item ready to use."
           },
           "note": "Each slot's cooldown left, in the same order; a client reads only the first nine."
         },

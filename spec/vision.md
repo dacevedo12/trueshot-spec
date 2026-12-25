@@ -64,7 +64,7 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 
 > **In 3.7–4.20**
 >
-> `EnterSight` carries a minion's `SpawnFromBarracks` and another unit's `SpawnUnit` in the same way.
+> To a client that plays, `EnterSight` carries a minion's `SpawnFromBarracks` and another unit's `SpawnUnit` in the same way.
 
 <!-- holds from 3.7.0.328 up to 4.16.0.238 -->
 

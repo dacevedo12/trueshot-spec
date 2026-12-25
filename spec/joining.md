@@ -789,7 +789,7 @@ A run carries:
 >
 > [Vision](vision.md) says which of these can arrive inside an `EnterSight`.
 
-A client takes them in any order within the run.
+A client takes them in any order within the run, but for the message that creates a unit, which comes before any other that names it (see [Ordering](ordering.md)).
 
 A run MUST carry at least the `CreateChampion` carrying the client's own client id, and `SpawnEnd`.
 
@@ -803,7 +803,7 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 1.0.0.126–4.20**
 >
-> `SpellCooldown` goes out in the run for the spells of a champion, to its own player alone, and `ItemAdded` for each item a champion starts with, in the run or right after it.
+> `SpellCooldown` goes out in the run for the spells of a champion, and of the clients that play only to its own player's, and `ItemAdded` for each item a champion starts with, in the run or right after it.
 
 <!-- holds from 4.9.0.239 up to 4.21.0.0 -->
 

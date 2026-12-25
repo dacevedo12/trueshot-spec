@@ -513,7 +513,7 @@
 
 > **In 4.4**
 >
-> A client that has played a record with a time above zero removes the units and the other objects with net ids before it plays a key frame. One that has not removes nothing.
+> A client that has played a record with a time above zero removes the units and nearly every other object with a net id before it plays a key frame. One that has not removes nothing.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
