@@ -15,7 +15,7 @@
         {
           "name": "side",
           "type": "u8",
-          "note": "Which side the unit came out of the view of: 0 for side 100 and 1 for side 200."
+          "note": "Which side the unit passed out of the view of, as an index from 0 to 3."
         }
       ]
     },
@@ -30,7 +30,7 @@
         {
           "name": "side",
           "type": "u8",
-          "note": "Which side the unit came out of the view of: 0 for side 100 and 1 for side 200."
+          "note": "Which side the unit passed out of the view of, as an index from 0 to 3."
         }
       ]
     },
@@ -45,7 +45,7 @@
         {
           "name": "side",
           "type": "u8",
-          "note": "Which side the unit came out of the view of: 0 for side 100 and 1 for side 200."
+          "note": "Which side the unit passed out of the view of, as an index from 0 to 3."
         }
       ]
     },
@@ -60,12 +60,27 @@
         {
           "name": "side",
           "type": "u8",
-          "note": "Which side the unit came out of the view of: 0 for side 100 and 1 for side 200."
+          "note": "Which side the unit passed out of the view of, as an index from 0 to 3."
         }
       ]
     },
     {
       "from": "1.0.0.126",
+      "until": "1.0.0.127",
+      "channel": "events",
+      "command": 239,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "side",
+          "type": "u8",
+          "note": "Which side the unit passed out of the view of, as an index from 0 to 3. A server sends only 0 to 3: a client takes the index modulo 32, so 32 to 35 act as 0 to 3 and 4 to 31 clear bits no side uses."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.127",
       "until": "1.0.0.132",
       "channel": "events",
       "command": 239,
@@ -81,6 +96,21 @@
     },
     {
       "from": "1.0.0.132",
+      "until": "1.0.0.133",
+      "channel": "events",
+      "command": 240,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "side",
+          "type": "u8",
+          "note": "Which side's view, as a number from 0 to 3 rather than a side such as 100; a larger value has no defined effect."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.133",
       "until": "1.0.0.135",
       "channel": "events",
       "command": 240,
@@ -141,7 +171,7 @@
     },
     {
       "from": "1.0.0.139",
-      "until": "1.0.0.141",
+      "until": "1.0.0.140",
       "channel": "events",
       "command": 236,
       "direction": "serverToClient",
@@ -151,6 +181,21 @@
           "name": "side",
           "type": "u8",
           "note": "Which side the unit came out of the view of: 0 for side 100 and 1 for side 200."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.140",
+      "until": "1.0.0.141",
+      "channel": "events",
+      "command": 236,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "side",
+          "type": "u8",
+          "note": "The bit for the side the unit passed out of the view of, as an index from 0 to 3, not a side number."
         }
       ]
     },
@@ -255,7 +300,7 @@
         {
           "name": "side",
           "type": "u8",
-          "note": "Which side the unit came out of the view of: 0 for side 100 and 1 for side 200. It shows only in a replay or for a spectator."
+          "note": "Which side the unit came out of the view of: 0 for side 100 and 1 for side 200; 2 and 3 have no use. It shows only in a replay or for a spectator."
         }
       ],
       "note": "A client playing a match shows nothing different for it: only a client playing back a match, watching from a side, uses it."
@@ -271,7 +316,7 @@
         {
           "name": "side",
           "type": "u8",
-          "note": "Which side the unit came out of the view of: 0 for side 100 and 1 for side 200. It shows only in a replay or for a spectator."
+          "note": "Which side the unit came out of the view of: 0 for side 100 and 1 for side 200; 2 and 3 have no use. It shows only in a replay or for a spectator."
         }
       ]
     }

@@ -88,17 +88,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -145,22 +145,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Zero or one; what it means is not recorded."
         },
         {
           "name": "cast",
@@ -196,17 +196,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -256,22 +256,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Zero or one; what it means is not recorded."
         },
         {
           "name": "cast",
@@ -308,17 +308,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -368,17 +368,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
@@ -419,17 +419,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -479,22 +479,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -531,17 +531,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -591,22 +591,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -642,17 +642,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -702,22 +702,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -753,17 +753,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -813,22 +813,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -865,17 +865,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -925,22 +925,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -977,17 +977,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -1037,22 +1037,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -1089,17 +1089,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -1149,22 +1149,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -1201,17 +1201,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -1261,22 +1261,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -1313,17 +1313,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -1373,22 +1373,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -1425,17 +1425,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -1485,22 +1485,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -1537,17 +1537,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -1597,22 +1597,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -1649,17 +1649,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -1709,22 +1709,22 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -1761,17 +1761,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -1821,17 +1821,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "speed",
@@ -1841,7 +1841,7 @@
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -1878,17 +1878,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -1938,17 +1938,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "speed",
@@ -1958,7 +1958,7 @@
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -1995,17 +1995,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -2055,17 +2055,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "speed",
@@ -2075,7 +2075,7 @@
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -2112,17 +2112,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -2157,17 +2157,17 @@
         {
           "name": "startX",
           "type": "f32",
-          "note": "Where the missile began, along one ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startY",
           "type": "f32",
-          "note": "Where the missile began, in height, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startZ",
           "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "endX",
@@ -2187,17 +2187,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "speed",
@@ -2208,12 +2208,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -2250,17 +2250,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -2295,17 +2295,17 @@
         {
           "name": "startX",
           "type": "f32",
-          "note": "Where the missile began, along one ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startY",
           "type": "f32",
-          "note": "Where the missile began, in height, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startZ",
           "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "endX",
@@ -2325,17 +2325,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "speed",
@@ -2346,12 +2346,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -2388,17 +2388,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -2433,17 +2433,17 @@
         {
           "name": "startX",
           "type": "f32",
-          "note": "Where the missile began, along one ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startY",
           "type": "f32",
-          "note": "Where the missile began, in height, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startZ",
           "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "endX",
@@ -2463,17 +2463,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "speed",
@@ -2484,12 +2484,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -2526,17 +2526,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -2571,17 +2571,17 @@
         {
           "name": "startX",
           "type": "f32",
-          "note": "Where the missile began, along one ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startY",
           "type": "f32",
-          "note": "Where the missile began, in height, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startZ",
           "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "endX",
@@ -2601,17 +2601,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "speed",
@@ -2622,12 +2622,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -2664,17 +2664,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -2709,17 +2709,17 @@
         {
           "name": "startX",
           "type": "f32",
-          "note": "Where the missile began, along one ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startY",
           "type": "f32",
-          "note": "Where the missile began, in height, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startZ",
           "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "endX",
@@ -2739,17 +2739,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "speed",
@@ -2760,12 +2760,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -2802,17 +2802,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -2847,17 +2847,17 @@
         {
           "name": "startX",
           "type": "f32",
-          "note": "Where the missile began, along one ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startY",
           "type": "f32",
-          "note": "Where the missile began, in height, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startZ",
           "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "endX",
@@ -2877,17 +2877,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "speed",
@@ -2898,12 +2898,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -2940,17 +2940,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -2985,17 +2985,17 @@
         {
           "name": "startX",
           "type": "f32",
-          "note": "Where the missile began, along one ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startY",
           "type": "f32",
-          "note": "Where the missile began, in height, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startZ",
           "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "endX",
@@ -3015,17 +3015,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "age",
@@ -3041,12 +3041,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -3083,17 +3083,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -3128,17 +3128,17 @@
         {
           "name": "startX",
           "type": "f32",
-          "note": "Where the missile began, along one ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startY",
           "type": "f32",
-          "note": "Where the missile began, in height, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "startZ",
           "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "endX",
@@ -3158,17 +3158,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "age",
@@ -3184,12 +3184,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -3226,17 +3226,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -3301,17 +3301,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "age",
@@ -3327,12 +3327,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -3369,17 +3369,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -3444,17 +3444,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "age",
@@ -3470,12 +3470,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -3512,17 +3512,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -3557,17 +3557,17 @@
         {
           "name": "startX",
           "type": "f32",
-          "note": "Where the missile began, along one ground axis, in world units."
+          "note": "A client writes nothing here."
         },
         {
           "name": "startY",
           "type": "f32",
-          "note": "Where the missile began, in height, in world units."
+          "note": "A client writes nothing here."
         },
         {
           "name": "startZ",
           "type": "f32",
-          "note": "Where the missile began, along the other ground axis, in world units."
+          "note": "A client writes nothing here."
         },
         {
           "name": "endX",
@@ -3587,17 +3587,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "age",
@@ -3613,12 +3613,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -3655,17 +3655,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -3730,17 +3730,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "age",
@@ -3756,12 +3756,12 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -3798,17 +3798,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -3873,17 +3873,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "age",
@@ -3899,7 +3899,7 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "speedChange",
@@ -3914,7 +3914,7 @@
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -3951,17 +3951,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -4026,17 +4026,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "age",
@@ -4052,7 +4052,7 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "speedChange",
@@ -4067,7 +4067,7 @@
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
@@ -4103,17 +4103,17 @@
         {
           "name": "casterAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along one ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along one ground axis, in world units."
         },
         {
           "name": "casterAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, in height, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, in height, in world units."
         },
         {
           "name": "casterAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stood when it left, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stood when it left, or stands now once the missile has turned back, along the other ground axis, in world units."
         },
         {
           "name": "travelX",
@@ -4175,17 +4175,17 @@
         {
           "name": "unitAtX",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along one ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along one ground axis, in world units."
         },
         {
           "name": "unitAtY",
           "type": "f32",
-          "note": "Where the unit that threw it stands, in height, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, in height, in world units."
         },
         {
           "name": "unitAtZ",
           "type": "f32",
-          "note": "Where the unit that threw it stands, along the other ground axis, in world units."
+          "note": "Where the unit that threw it stands, or where the cast began for a unit the client does not hold, along the other ground axis, in world units."
         },
         {
           "name": "age",
@@ -4201,7 +4201,7 @@
           "name": "lifeSpent",
           "type": "bytes",
           "size": 4,
-          "note": "How much of its life is gone, as a part of one, for a missile that takes a fixed time. A client may leave any value here."
+          "note": "A client leaves it unwritten; its bytes carry no meaning."
         },
         {
           "name": "speedChange",
@@ -4216,7 +4216,7 @@
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Not zero where the missile has bounced."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",
