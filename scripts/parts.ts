@@ -187,9 +187,7 @@ const typeOf = (f: Field, link: (struct: string) => string): string => {
             : typeof f.count === "number"
               ? String(f.count)
               : `count in ${named(f.count)}`;
-      const item =
-        f.items.type === "struct" ? link(f.items.struct) : f.items.type;
-      return `${count} × ${item}`;
+      return `${count} × ${typeOf(f.items, link)}`;
     }
     case "struct":
       return link(f.struct);
@@ -291,10 +289,7 @@ const rows = (fields: readonly Field[], prefix = ""): Row[] =>
         ? [
             {
               name: `${name}[]`,
-              type:
-                f.items.type === "struct"
-                  ? structLink(f.items.struct)
-                  : f.items.type,
+              type: typeOf(f.items, structLink),
               present: "",
               what: noted(f.items),
             },

@@ -96,11 +96,14 @@ function typeTest(f: Field): (c: string) => boolean {
     case "bitArray":
       return (c) => c.startsWith("bits, ");
     case "array": {
-      const item = f.items?.type === "struct" ? f.items.struct : f.items?.type;
-      return (c) =>
-        c.includes(" × ") &&
-        c.includes(item ?? "") &&
-        c.includes(sizeWord(f.size ?? f.count, "to the end"));
+      const item = f.items === undefined ? () => false : typeTest(f.items);
+      return (c) => {
+        const [count, ...rest] = c.split(" × ");
+        return (
+          (count ?? "").includes(sizeWord(f.size ?? f.count, "to the end")) &&
+          item(rest.join(" × "))
+        );
+      };
     }
     case "struct":
       return (c) => c.includes(f.struct ?? "");
@@ -145,8 +148,7 @@ function rowsOf(fields: readonly Field[] = [], prefix = ""): Want[] {
         ? [
             {
               name: `${name}[]`,
-              type: (c: string) =>
-                c.includes(f.items?.struct ?? f.items?.type ?? ""),
+              type: f.items === undefined ? () => false : typeTest(f.items),
               present: "",
               what: noted(f.items.note),
             },
