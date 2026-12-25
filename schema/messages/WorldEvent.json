@@ -32436,7 +32436,7 @@
             },
             "30": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls. A client calls out the kill, naming the killer and the inhibitor, where it holds the inhibitor as a building and knows the killer."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this. A client calls out the kill, naming the killer and the inhibitor, where it holds the inhibitor as a building and knows the killer."
             },
             "31": {
               "name": "inhibitorRespawningSoon"
@@ -32509,7 +32509,7 @@
             },
             "70": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject. A client announces that a player has quit; where the seat's name is unknown, a client names an unknown player."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this. A client announces that a player has quit; where the seat's name is unknown, a client names an unknown player."
             },
             "71": {
               "name": "playerReconnected"
@@ -33222,7 +33222,7 @@
             },
             "30": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this."
             },
             "31": {
               "name": "inhibitorRespawningSoon"
@@ -33295,7 +33295,7 @@
             },
             "70": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this."
             },
             "71": {
               "name": "playerReconnected"
@@ -34030,7 +34030,7 @@
             },
             "31": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -34103,7 +34103,7 @@
             },
             "71": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this."
             },
             "72": {
               "name": "playerReconnected"
@@ -34838,7 +34838,7 @@
             },
             "31": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -34911,7 +34911,7 @@
             },
             "71": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this."
             },
             "72": {
               "name": "playerReconnected"
@@ -35684,7 +35684,7 @@
             },
             "31": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -35757,7 +35757,7 @@
             },
             "71": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this."
             },
             "72": {
               "name": "playerReconnected"
@@ -36492,7 +36492,7 @@
             },
             "31": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -36565,7 +36565,7 @@
             },
             "71": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this."
             },
             "72": {
               "name": "playerReconnected"
@@ -37328,7 +37328,7 @@
             },
             "31": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -37401,7 +37401,7 @@
             },
             "71": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this."
             },
             "72": {
               "name": "playerReconnected"
@@ -38202,7 +38202,7 @@
             },
             "31": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -38275,7 +38275,7 @@
             },
             "71": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this."
             },
             "72": {
               "name": "playerReconnected"
@@ -39045,7 +39045,7 @@
             },
             "31": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls. A client calls out the kill, naming the killer, the inhibitor and the assisters, where it holds the inhibitor as a building and knows the killer."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this. A client calls out the kill, naming the killer, the inhibitor and the assisters, where it holds the inhibitor as a building and knows the killer."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -39118,7 +39118,7 @@
             },
             "71": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject. A client announces that a player has quit; where the seat's name is unknown, a client names an unknown player."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this. A client announces that a player has quit; where the seat's name is unknown, a client names an unknown player."
             },
             "72": {
               "name": "playerReconnected"
@@ -39923,7 +39923,7 @@
             },
             "31": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -39996,7 +39996,7 @@
             },
             "71": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this."
             },
             "72": {
               "name": "playerReconnected"
@@ -40797,7 +40797,7 @@
             },
             "31": {
               "name": "inhibitorDied",
-              "note": "Sent as an inhibitor falls. A client calls out the kill, naming the killer, the inhibitor and the assisters, where it holds the inhibitor as a building and knows the killer."
+              "note": "An inhibitor falling. A server sends ClientEvent inhibitorDied for it, and not this. A client calls out the kill, naming the killer, the inhibitor and the assisters, where it holds the inhibitor as a building and knows the killer."
             },
             "32": {
               "name": "inhibitorRespawningSoon"
@@ -40870,7 +40870,7 @@
             },
             "71": {
               "name": "playerLeft",
-              "note": "Sent as a player's client leaves the match, naming that player's champion as subject. A client announces that a player has quit; where the seat's name is unknown, a client names an unknown player."
+              "note": "A player's client leaving the match, that player's champion as subject. A server sends PlayerDisconnected for it, and not this. A client announces that a player has quit; where the seat's name is unknown, a client names an unknown player."
             },
             "72": {
               "name": "playerReconnected"
@@ -41119,7 +41119,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "For the events of buying and selling it has no effect; what it carries for the altars is not recorded.",
+          "note": "For the events of buying and selling it has no effect. For the events of an altar it names the altar the announcement speaks of: 0 the left, 1 the right.",
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 159, 160]

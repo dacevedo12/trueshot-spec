@@ -77,6 +77,12 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > A server sends no `UnitStopped` before a swing or a cast of a unit that walks.
 
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.4, 4.20**
+>
+> A swing or a cast ends the unit's path, and the unit stands where it is until a server sends it another. A forced move goes on, and so does the path under a spell whose own data makes it instant.
+
 <!-- holds from 0.8.13.26 up to 4.18.0.271 -->
 
 > **In 0.8.13.26–4.17**
@@ -130,10 +136,13 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 
 > **In 4.4–4.17**
 >
-> A melee swing carries a missile id of zero. A ranged swing carries an id no
-> object holds, which the client gives the missile it launches itself as the
-> swing lets go, with no further message while the attacker is in view. A swing
-> that nothing interrupts finishes by itself.
+> A swing that nothing interrupts finishes by itself.
+
+<!-- holds from 4.5.0.260 up to 4.18.0.271 -->
+
+> **In 4.5–4.17**
+>
+> A client launches the missile of a ranged swing by itself as the swing lets go, with no further message while the attacker is in view.
 
 `TargetUnit` draws a unit's targeting beam at what it is attacking, where the
 target and the unit's own settings allow.
@@ -390,14 +399,30 @@ A server reports damage with `Damage`.
 
 > **In 4.4**
 >
-> A client ignores `ChampionDied` naming a champion already dead, and puts a
-> unit down only where a killer is named.
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
+> puts a unit down only where a killer is named.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and puts a unit down only where a killer is named. For a champion's death that nobody caused, a server names as the killer the champion itself or an id the client does not hold: a client then counts the death and credits no one with the kill.
+> A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and puts a unit down only where a killer is named.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.4, 4.17, 4.20**
+>
+> For a champion's death that nobody caused, a server names as the killer the champion itself or an id the client does not hold: a client then counts the death and credits no one with the kill.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.4, 4.20**
+>
+> A client counts champion kills, deaths and minion kills from the deaths themselves. A `ClientEvent` `died`, `championKillCounted`, `minionKilled` or `monsterKilled` about the same death counts it again, so a server SHOULD NOT send any of them. It counts an assist only from `deathAssist`, and `MinionKillCount` adds one minion kill. `ChampionStats` replaces the counts.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
 >
 > A client counts a champion's kill from the `UnitDied` or `ChampionDied` that puts the champion down. A `ClientEvent` `died` or `championKillCounted` about the same death counts it again, so a server SHOULD NOT send either. `ChampionStats` replaces the count of kills, but not the count of kills in a row.
 
@@ -486,6 +511,12 @@ A server reports damage with `Damage`.
 > **In 4.20**
 >
 > A minion's or a monster's death is `UnitDiedOnMap` instead, which a client takes as it takes `UnitDied`. A server sends one of the two for a death, not both.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A client ignores a death naming a unit already dead, and puts a unit down only where a killer is named.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 

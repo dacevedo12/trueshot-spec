@@ -234,7 +234,7 @@ A camp is a group of units that belong to no side.
 
 > **In 1.0.0.119–4.20**
 >
-> `WorldEvent` says something happened that concerns no unit, or that a great monster fell: the match's welcome and its first notices, minions coming out, a player leaving. `ClientEvent` says something happened to a unit, or that it did, and a server sends every client those that tell of a kill, a turret or an inhibitor. Each names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
+> `WorldEvent` says something happened that concerns no unit, or that a great monster fell: the match's welcome and its first notices, minions coming out. `ClientEvent` says something happened to a unit, or that it did, and a server sends every client those that tell of a kill, a turret or an inhibitor. Each names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
 
 <!-- holds from 1.0.0.119 up to 4.21.0.0 -->
 
@@ -262,7 +262,7 @@ A camp is a group of units that belong to no side.
 > 2. `championDied`, naming the dead champion in the header and the killer as `subject`;
 > 3. one event for the kill, naming the killer in the header and the dead champion as `subject`: `championKill`, or for the second to the fifth champion a killer takes in quick succession `doubleKill`, `tripleKill`, `quadraKill` or `pentaKill`.
 >
-> Where the dead champion had killed three champions or more since its own last death, the kill's event is `killDuringSpree`, `doubleKillDuringSpree`, `tripleKillDuringSpree` or `quadraKillDuringSpree` instead. A death no champion caused has no event for the kill.
+> Where the dead champion had killed three champions or more since its own last death, the kill's event is `killDuringSpree`, `doubleKillDuringSpree`, `tripleKillDuringSpree`, `quadraKillDuringSpree` or `pentaKillDuringSpree` instead. A server sends no `killingSpree`. A death no champion caused has no event for the kill.
 
 <!-- holds from 3.04.0.78 up to 4.21.0.0 -->
 

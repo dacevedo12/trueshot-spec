@@ -224,6 +224,18 @@ last slot.
 >
 > A champion's inventory ends at slot 37.
 
+<!-- holds from 1.0.0.142 up to 3.14.0.700 -->
+
+> **In 1.0.0.142–3.13**
+>
+> Slot 6 holds the item recalling uses: number 2001, or 2007 on a map of one lane. A server sends its `ItemAdded` in the run, to the champion's own player.
+
+<!-- holds from 3.14.0.700 up to 4.21.0.0 -->
+
+> **In 3.14–4.20**
+>
+> Slot 7 holds the item recalling uses: number 2001, or 2007 on a map of one lane. A server sends its `ItemAdded` in the run, to the champion's own player.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.04.0.78 -->
@@ -242,8 +254,8 @@ last slot.
 
 > **In 4.4–4.20**
 >
-> Slot 6 holds the trinket, slot 7 the item recalling uses, and slots from 8 on
-> items held for the match's own purposes, which nothing a player sees shows.
+> Slot 6 holds the trinket, and slots from 8 on hold items
+> kept for the match's own purposes, which nothing a player sees shows.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260,
      from 4.17.0.233 up to 4.18.0.271 -->

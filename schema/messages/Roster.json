@@ -528,11 +528,13 @@
         },
         {
           "name": "sideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many seats side 100 has room for."
         },
         {
           "name": "otherSideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many side 200 has room for."
         },
         {
           "name": "gap",
@@ -587,12 +589,12 @@
         {
           "name": "sideRoom",
           "type": "u32",
-          "note": "How many seats the first side has room for, and so how many leading places of side a client copies. A server sends at most 24: a client refuses a count above 48 and keeps the one before, and for one from 25 to 48 it takes the places past the 24th from the fields after them."
+          "note": "How many seats side 100 has room for, and so how many leading places of side a client copies. A server sends at most 24: a client refuses a count above 48 and keeps the one before, and for one from 25 to 48 it takes the places past the 24th from the fields after them."
         },
         {
           "name": "otherSideRoom",
           "type": "u32",
-          "note": "How many the other has room for, under the same terms."
+          "note": "How many side 200 has room for, under the same terms."
         },
         {
           "name": "gap",
@@ -604,7 +606,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places. A client copies as many leading places as sideRoom gives; the rest hold zero. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
+          "note": "The players on side 100, twenty four places. A client copies as many leading places as sideRoom gives; the rest hold zero. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -615,7 +617,7 @@
           "name": "otherSide",
           "type": "array",
           "count": 24,
-          "note": "The players on the other, under the same reading, as many as otherSideRoom gives.",
+          "note": "The players on side 200, under the same reading, as many as otherSideRoom gives.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -625,12 +627,12 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on the first side carry a player. A client keeps it, and it limits nothing."
+          "note": "How many of the leading places on side 100 carry a player. A client keeps it, and it limits nothing."
         },
         {
           "name": "otherSideTaken",
           "type": "u32",
-          "note": "How many on the other, under the same terms."
+          "note": "How many on side 200, under the same terms."
         }
       ]
     },
@@ -650,11 +652,13 @@
         },
         {
           "name": "sideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many seats side 100 has room for."
         },
         {
           "name": "otherSideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many side 200 has room for."
         },
         {
           "name": "gap",
@@ -666,7 +670,7 @@
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places.",
+          "note": "The players on side 100, twenty four places.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -686,7 +690,7 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on the first side carry a player."
+          "note": "How many of the leading places on side 100 carry a player."
         },
         {
           "name": "otherSideTaken",
@@ -704,17 +708,19 @@
       "fields": [
         {
           "name": "sideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many seats side 100 has room for."
         },
         {
           "name": "otherSideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many side 200 has room for."
         },
         {
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places.",
+          "note": "The players on side 100, twenty four places.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -734,7 +740,7 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on the first side carry a player."
+          "note": "How many of the leading places on side 100 carry a player."
         },
         {
           "name": "otherSideTaken",
@@ -753,18 +759,18 @@
         {
           "name": "sideRoom",
           "type": "u32",
-          "note": "How many seats the first side has room for."
+          "note": "How many seats side 100 has room for."
         },
         {
           "name": "otherSideRoom",
           "type": "u32",
-          "note": "How many the other has room for."
+          "note": "How many side 200 has room for."
         },
         {
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places. The count below says how many of the leading places carry a player; the rest hold zero. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
+          "note": "The players on side 100, twenty four places. The count below says how many of the leading places carry a player; the rest hold zero. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -775,7 +781,7 @@
           "name": "otherSide",
           "type": "array",
           "count": 24,
-          "note": "The players on the other, under the same reading and its own count.",
+          "note": "The players on side 200, under the same reading and its own count.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -785,12 +791,12 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on the first side carry a player."
+          "note": "How many of the leading places on side 100 carry a player."
         },
         {
           "name": "otherSideTaken",
           "type": "u32",
-          "note": "How many on the other."
+          "note": "How many on side 200."
         }
       ]
     },
@@ -804,11 +810,13 @@
       "fields": [
         {
           "name": "sideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many seats side 100 has room for."
         },
         {
           "name": "otherSideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many side 200 has room for."
         },
         {
           "name": "side",
@@ -833,7 +841,7 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on the first side carry a player."
+          "note": "How many of the leading places on side 100 carry a player."
         },
         {
           "name": "otherSideTaken",
@@ -852,18 +860,18 @@
         {
           "name": "sideRoom",
           "type": "u32",
-          "note": "How many seats the first side has room for, and how many of its places a client takes. A client takes it only from 0 to 48, keeping the one before for a larger value; above 24 it reads on past the 24 places."
+          "note": "How many seats side 100 has room for, and how many of its places a client takes. A client takes it only from 0 to 48, keeping the one before for a larger value; above 24 it reads on past the 24 places."
         },
         {
           "name": "otherSideRoom",
           "type": "u32",
-          "note": "How many the other has room for, under the same reading."
+          "note": "How many side 200 has room for, under the same reading."
         },
         {
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places, of which a client takes as many leading places as sideRoom gives; the rest hold zero. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
+          "note": "The players on side 100, twenty four places, of which a client takes as many leading places as sideRoom gives; the rest hold zero. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -874,7 +882,7 @@
           "name": "otherSide",
           "type": "array",
           "count": 24,
-          "note": "The players on the other, under the same reading, taken as far as otherSideRoom gives.",
+          "note": "The players on side 200, under the same reading, taken as far as otherSideRoom gives.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -884,12 +892,12 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on the first side carry a player. A client only stores it."
+          "note": "How many of the leading places on side 100 carry a player. A client only stores it."
         },
         {
           "name": "otherSideTaken",
           "type": "u32",
-          "note": "How many on the other. A client only stores it."
+          "note": "How many on side 200. A client only stores it."
         }
       ]
     },
@@ -903,11 +911,13 @@
       "fields": [
         {
           "name": "sideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many seats side 100 has room for."
         },
         {
           "name": "otherSideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many side 200 has room for."
         },
         {
           "name": "side",
@@ -932,7 +942,7 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on the first side carry a player."
+          "note": "How many of the leading places on side 100 carry a player."
         },
         {
           "name": "otherSideTaken",
@@ -951,18 +961,18 @@
         {
           "name": "sideRoom",
           "type": "u32",
-          "note": "How many seats the first side has room for."
+          "note": "How many seats side 100 has room for."
         },
         {
           "name": "otherSideRoom",
           "type": "u32",
-          "note": "How many the other has room for."
+          "note": "How many side 200 has room for."
         },
         {
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places. The count below says how many of the leading places carry a player; the rest hold zero. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
+          "note": "The players on side 100, twenty four places. The count below says how many of the leading places carry a player; the rest hold zero. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -973,7 +983,7 @@
           "name": "otherSide",
           "type": "array",
           "count": 24,
-          "note": "The players on the other, under the same reading and its own count.",
+          "note": "The players on side 200, under the same reading and its own count.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -983,12 +993,12 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on the first side carry a player."
+          "note": "How many of the leading places on side 100 carry a player."
         },
         {
           "name": "otherSideTaken",
           "type": "u32",
-          "note": "How many on the other."
+          "note": "How many on side 200."
         }
       ]
     },
@@ -1003,17 +1013,18 @@
         {
           "name": "sideRoom",
           "type": "u32",
-          "note": "How many seats the first side has room for."
+          "note": "How many seats side 100 has room for."
         },
         {
           "name": "otherSideRoom",
-          "type": "u32"
+          "type": "u32",
+          "note": "How many side 200 has room for."
         },
         {
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places.",
+          "note": "The players on side 100, twenty four places.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -1033,7 +1044,7 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on the first side carry a player."
+          "note": "How many of the leading places on side 100 carry a player."
         },
         {
           "name": "otherSideTaken",
@@ -1052,18 +1063,18 @@
         {
           "name": "sideRoom",
           "type": "u32",
-          "note": "How many seats the first side has room for. A client refuses a room above 48 and keeps the one it had, and for one from 25 to 48 it takes the places past the 24th from the fields after them."
+          "note": "How many seats side 100 has room for. A client refuses a room above 48 and keeps the one it had, and for one from 25 to 48 it takes the places past the 24th from the fields after them."
         },
         {
           "name": "otherSideRoom",
           "type": "u32",
-          "note": "How many the other has room for, under the same terms."
+          "note": "How many side 200 has room for, under the same terms."
         },
         {
           "name": "side",
           "type": "array",
           "count": 24,
-          "note": "The players on one side, twenty four places. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
+          "note": "The players on side 100, twenty four places. A place cannot be read on its own, because zero is an identifier a match gives out as well as what an unused place holds. It has a player identifier's width.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -1074,7 +1085,7 @@
           "name": "otherSide",
           "type": "array",
           "count": 24,
-          "note": "The players on the other, under the same reading.",
+          "note": "The players on side 200, under the same reading.",
           "items": {
             "name": "player",
             "type": "i64",
@@ -1084,12 +1095,12 @@
         {
           "name": "sideTaken",
           "type": "u32",
-          "note": "How many of the leading places on the first side carry a player. A client adds the side's SpawnStart count to it to choose where champions begin."
+          "note": "How many of the leading places on side 100 carry a player. A client adds the side's SpawnStart count to it to choose where champions begin."
         },
         {
           "name": "otherSideTaken",
           "type": "u32",
-          "note": "How many on the other, under the same terms."
+          "note": "How many on side 200, under the same terms."
         }
       ]
     }

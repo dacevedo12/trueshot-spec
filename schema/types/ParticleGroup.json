@@ -265,7 +265,7 @@
         {
           "name": "flags",
           "type": "u16",
-          "note": "How each particle of the group behaves, one bit each."
+          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 32 simulated while off screen. 2 and bits 9 to 15 have no effect. A server sets 32 on nearly every group."
         },
         {
           "name": "targetBone",
@@ -312,7 +312,7 @@
         {
           "name": "flags",
           "type": "u16",
-          "note": "How each particle of the group behaves, one bit each."
+          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 32 simulated while off screen. 2 and bits 9 to 15 have no effect. A server sets 32 on nearly every group."
         },
         {
           "name": "targetBone",
@@ -391,6 +391,53 @@
     },
     {
       "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "fields": [
+        {
+          "name": "package",
+          "type": "u32",
+          "note": "Which set of art and sound the client draws them with, by the number spec/objects.md works out from the name of a look."
+        },
+        {
+          "name": "particle",
+          "type": "u32",
+          "note": "Which particle, by the number its name gives, as spec/objects.md works it out."
+        },
+        {
+          "name": "flags",
+          "type": "u16",
+          "note": "How each particle of the group behaves, one bit each: 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 64 laid flat on the ground's slope. 2 and bits 9 to 15 have no effect. A server sets 32 on nearly every group."
+        },
+        {
+          "name": "targetBone",
+          "type": "u32",
+          "note": "Where on the unit aimed at they hang, by the number the name of that place gives, as spec/objects.md works it out."
+        },
+        {
+          "name": "bone",
+          "type": "u32",
+          "note": "Where on the unit that made them they hang, by the same reading."
+        },
+        {
+          "name": "particleCount",
+          "type": "u8",
+          "note": "How many particles follow."
+        },
+        {
+          "name": "particles",
+          "type": "array",
+          "count": "particleCount",
+          "note": "The particles themselves.",
+          "items": {
+            "type": "struct",
+            "struct": "Particle",
+            "name": "drawn"
+          }
+        }
+      ]
+    },
+    {
+      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "fields": [
         {
@@ -406,7 +453,7 @@
         {
           "name": "flags",
           "type": "u16",
-          "note": "How each particle of the group behaves, one bit each."
+          "note": "How each particle of the group behaves, one bit each: 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 64 laid flat on the ground's slope; 256 driven by how full a bar of the bound unit is. 2 and bits 9 to 15 have no effect. A server sets 32 on nearly every group."
         },
         {
           "name": "targetBone",

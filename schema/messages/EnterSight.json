@@ -6668,17 +6668,17 @@
             {
               "name": "lookingAt",
               "type": "u32",
-              "note": "What the unit is turned towards, or zero where it is turned towards a place instead."
+              "note": "The unit it faces, where lookKind is 2, or zero."
             },
             {
               "name": "lookKind",
               "type": "u8",
-              "note": "What sort of thing it is turned towards."
+              "note": "What lookX, lookY and lookZ give: 0 the direction the unit faces, 1 a place it faces, 2 where the unit lookingAt names stands."
             },
             {
               "name": "lookX",
               "type": "f32",
-              "note": "Which way the unit is turned, along one ground axis."
+              "note": "The direction or the place, as lookKind says, along one ground axis."
             },
             {
               "name": "lookY",
@@ -6900,17 +6900,17 @@
             {
               "name": "lookingAt",
               "type": "u32",
-              "note": "What the unit is turned towards, or zero where it is turned towards a place instead."
+              "note": "The unit it faces, where lookKind is 2, or zero."
             },
             {
               "name": "lookKind",
               "type": "u8",
-              "note": "What sort of thing it is turned towards."
+              "note": "What lookX, lookY and lookZ give: 0 the direction the unit faces, 1 a place it faces, 2 where the unit lookingAt names stands."
             },
             {
               "name": "lookX",
               "type": "f32",
-              "note": "Which way the unit is turned, along one ground axis. The three together are a direction rather than a place."
+              "note": "The direction or the place, as lookKind says, along one ground axis."
             },
             {
               "name": "lookY",
@@ -7134,17 +7134,17 @@
             {
               "name": "lookingAt",
               "type": "u32",
-              "note": "What the unit is turned towards, or zero where it is turned towards a place instead."
+              "note": "The unit it faces, where lookKind is 2, or zero."
             },
             {
               "name": "lookKind",
               "type": "u8",
-              "note": "What sort of thing it is turned towards."
+              "note": "What lookX, lookY and lookZ give: 0 the direction the unit faces, 1 a place it faces, 2 where the unit lookingAt names stands."
             },
             {
               "name": "lookX",
               "type": "f32",
-              "note": "Which way the unit is turned, along one ground axis. The three together are a direction rather than a place."
+              "note": "The direction or the place, as lookKind says, along one ground axis."
             },
             {
               "name": "lookY",
@@ -7366,17 +7366,17 @@
             {
               "name": "lookingAt",
               "type": "u32",
-              "note": "What the unit is turned towards, or zero where it is turned towards a place instead."
+              "note": "The unit it faces, where lookKind is 2, or zero."
             },
             {
               "name": "lookKind",
               "type": "u8",
-              "note": "What sort of thing it is turned towards."
+              "note": "What lookX, lookY and lookZ give: 0 the direction the unit faces, 1 a place it faces, 2 where the unit lookingAt names stands."
             },
             {
               "name": "lookX",
               "type": "f32",
-              "note": "Which way the unit is turned, along one ground axis. The three together are a direction rather than a place."
+              "note": "The direction or the place, as lookKind says, along one ground axis."
             },
             {
               "name": "lookY",
@@ -7462,7 +7462,6 @@
                 {
                   "name": "facingX",
                   "type": "f32",
-                  "note": "A client reads neither.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -7471,7 +7470,6 @@
                 {
                   "name": "facingZ",
                   "type": "f32",
-                  "note": "A client reads neither.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -7600,17 +7598,17 @@
             {
               "name": "lookingAt",
               "type": "u32",
-              "note": "What the unit is turned towards, or zero where it is turned towards a place instead."
+              "note": "The unit it faces, where lookKind is 2, or zero."
             },
             {
               "name": "lookKind",
               "type": "u8",
-              "note": "What sort of thing it is turned towards."
+              "note": "What lookX, lookY and lookZ give: 0 the direction the unit faces, 1 a place it faces, 2 where the unit lookingAt names stands."
             },
             {
               "name": "lookX",
               "type": "f32",
-              "note": "Which way the unit is turned, along one ground axis. The three together are a direction rather than a place."
+              "note": "The direction or the place, as lookKind says, along one ground axis."
             },
             {
               "name": "lookY",
@@ -7848,17 +7846,17 @@
             {
               "name": "lookingAt",
               "type": "u32",
-              "note": "What the unit is turned towards, or zero where it is turned towards a place instead."
+              "note": "The unit it faces, where lookKind is 2, or zero."
             },
             {
               "name": "lookKind",
               "type": "u8",
-              "note": "What sort of thing it is turned towards."
+              "note": "What lookX, lookY and lookZ give: 0 the direction the unit faces, 1 a place it faces, 2 where the unit lookingAt names stands."
             },
             {
               "name": "lookX",
               "type": "f32",
-              "note": "Which way the unit is turned, along one ground axis. The three together are a direction rather than a place."
+              "note": "The direction or the place, as lookKind says, along one ground axis."
             },
             {
               "name": "lookY",
@@ -7960,7 +7958,7 @@
                 {
                   "name": "facingX",
                   "type": "f32",
-                  "note": "A client reads neither.",
+                  "note": "Which way it faces, along one ground axis.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -7969,7 +7967,7 @@
                 {
                   "name": "facingZ",
                   "type": "f32",
-                  "note": "A client reads neither.",
+                  "note": "Which way it faces, along the other.",
                   "present": {
                     "when": "movementKind",
                     "equals": 3
@@ -9280,7 +9278,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "Everything else a client needs to draw the unit. For a unit it holds, a client reads it whatever the message's length.",
+          "note": "Everything else a client needs to draw the unit. For an inhibitor, a nexus or a spawn point a client reads none of it, and a server leaves it out. For any other unit it holds, a client reads it whatever the message's length.",
           "fields": [
             {
               "name": "hasShields",

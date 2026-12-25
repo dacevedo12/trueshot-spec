@@ -219,6 +219,12 @@ against.
 >
 > Input a hold locked stays locked through the countdown and after it, until a `Resumed` that ends the hold at once arrives, so a server MUST send one as the countdown ends.
 
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> The hold lasts until `Resumed`, even once the time `Paused` carries has run out.
+
 <!-- holds from 3.10.0.237 up to 4.18.0.271 -->
 
 > **In 3.10–4.17**
@@ -602,6 +608,12 @@ against.
 >
 > A server tells the others that a player's client dropped with `PlayerDisconnected`.
 
+<!-- holds from 1.0.0.144 up to 4.21.0.0 -->
+
+> **In 1.0.0.144–4.20**
+>
+> As a player comes back, a server sends `Reconnected` to every client.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
 > **In 0.8.13.26–0.9.22.13**
@@ -620,6 +632,12 @@ against.
 > **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.03, 3.6, 3.10, 3.13–4.4, 4.17**
 >
 > A client shows a notice in chat for `PlayerDisconnected`.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> `PlayerLeft` changes nothing at a client.
 
 <!-- holds from 1.0.0.151 up to 3.03.0.198,
      from 3.13.0.399 up to 4.4.0.1858 -->
@@ -640,6 +658,12 @@ against.
 > **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > A client started again for a match in progress knows nothing of it, and joins as at the start: a server takes it through [Joining a match](joining.md) from registering to `StartGame`, with a spawn run that states the field as it stands, and a `ClockSync`.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> It needs `MatchStarted` as well, or it counts the match time from its own start.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,

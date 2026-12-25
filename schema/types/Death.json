@@ -75,7 +75,7 @@
         {
           "name": "kind",
           "type": "u32",
-          "note": "What sort of death this is. In a UnitDied naming a unit a client does not hold, where it holds killer, 1 is a minion killed, any other value a monster."
+          "note": "What sort of death this is. A server writes 0. In a UnitDied naming a unit a client does not hold, where it holds killer, 1 is a minion killed, any other value a monster."
         },
         {
           "name": "killer",

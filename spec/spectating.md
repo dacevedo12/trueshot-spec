@@ -371,6 +371,21 @@
 > A message is the command, the object and the body (see
 > [Messages](messages.md)).
 
+<!-- holds from 3.11.0.306 up to 4.17.0.233, from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 3.11–4.16, 4.18–4.19**
+>
+> Where a chunk's records are
+> [`StreamRecord`](../schema/types/StreamRecord.json)s, each is written against the
+> one before it. A reader keeps the last
+> record's time, command and object, and recovers a record's own:
+>
+> - its time, from a time difference, as the last record's time plus that many
+>   milliseconds;
+> - its command, where the record leaves it out, as the last record's;
+> - its object, from an object difference, as the last record's object plus
+>   that signed difference.
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.17, 4.20**
@@ -384,6 +399,10 @@
 > - its command, where the record leaves it out, as the last record's;
 > - its object, from an object difference, as the last record's object plus
 >   that signed difference.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.17, 4.20**
 >
 > A message is the command, the object and the body, laid out as a game message
 > is (see [Messages](messages.md)).

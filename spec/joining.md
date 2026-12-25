@@ -804,7 +804,7 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 1.0.0.119–4.20**
 >
-> The `EnterSight` that places each champion goes out before `StartGame` or right after it, and the first `Replication` batches right after it (see [Vision](vision.md) and [Replication](replication.md)).
+> A server sends the `EnterSight` that places each champion the client's side sees before `StartGame` or right after it, and those champions' first `Replication` batches right after it (see [Vision](vision.md) and [Replication](replication.md)).
 
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 

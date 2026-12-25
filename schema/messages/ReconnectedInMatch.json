@@ -712,7 +712,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it right after the server answers its registration. A client dropped while playing reconnects by itself; one dropped while loading leaves instead. It carries nothing of its own."
+      "note": "A client sends it right after the server answers its registration. A client dropped while playing reconnects by itself and sends it; one started afresh does not; one dropped while loading leaves instead. It carries nothing of its own."
     }
   ]
 }

@@ -1720,7 +1720,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
-> | 3     | 14 to 16 | Kills taken from no side, and whether anything is allowed to aim at it                                 | counted  |
+> | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                  | counted  |
 
 <!-- holds from 1.0.0.129 up to 1.0.0.138 -->
 
@@ -2133,9 +2133,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
-> | 3     | 14 to 16 | Kills taken from no side, and whether anything is allowed to aim at it                                 | counted  |
->
-> A server writes 0x800007 in group 1 bit 0.
+> | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                  | counted  |
 >
 > ### What a client shows from this table
 >
@@ -2278,9 +2276,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
-> | 3     | 14 to 16 | Kills taken from no side, and whether anything is allowed to aim at it                                 | counted  |
->
-> A server writes 0x800007 in group 1 bit 0.
+> | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                  | counted  |
 >
 > ### What a client shows from this table
 >
@@ -2453,9 +2449,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
-> | 3     | 14 to 16 | Kills taken from no side, and whether anything is allowed to aim at it                                 | counted  |
->
-> A server writes 0x800007 in group 1 bit 0.
+> | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                  | counted  |
 >
 > ### What a client shows from this table
 >
@@ -2597,9 +2591,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
-> | 3     | 14 to 16 | Kills taken from no side, and whether anything is allowed to aim at it                                 | counted  |
->
-> A server writes 0x800007 in group 1 bit 0.
+> | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                  | counted  |
 >
 > ### What a client shows from this table
 >
@@ -2741,9 +2733,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                 | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
-> | 3     | 14 to 16 | Kills taken from no side, and whether anything is allowed to aim at it                                 | counted  |
->
-> A server writes 0x800007 in group 1 bit 0.
+> | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                  | counted  |
 >
 > ### What a client shows from this table
 >
@@ -3073,9 +3063,9 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > The set of bits saying what a champion is doing is the first value of group 1. A champion free to move, strike and cast has 0x800007.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 3.10**
+> **In 3.10, 4.4**
 >
 > | Bit | Set where the unit                               |
 > | --- | ------------------------------------------------ |
@@ -3095,11 +3085,23 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 15  | is not drawn                                     |
 > | 16  | has its particles drawn even where bit 15 is set |
 
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> Bit 22 is set where the unit can be picked with the cursor.
+
 <!-- holds from 3.10.0.237 up to 4.20.0.315 -->
 
 > **In 3.10–4.19**
 >
 > A unit is proof against harm by the values after that set, each 1 where it is: first magic damage, then all damage, then physical damage.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> The fourth of those values is life steal.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -3109,15 +3111,15 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > Health and resource return by the second, not by the five seconds a client shows them for.
 
-<!-- holds from 3.5.0.68 up to 4.4.0.1858 -->
+<!-- holds from 3.5.0.68 up to 4.5.0.260 -->
 
-> **In 3.5–4.3**
+> **In 3.5–4.4**
 >
 > Bit n of the champion's own slots that can be cast from stands for slot n. A server sets slots 0 to 3 as the champion learns the spell in each, and slots 4 to 10 while the item of each can be used. Of the summoner spells, bit 0 stands for the first and bit 1 for the second.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.5.0.260 -->
 
-> **In 3.10**
+> **In 3.10, 4.4**
 >
 > A client casts no spell, item or summoner spell whose bit is clear.
 

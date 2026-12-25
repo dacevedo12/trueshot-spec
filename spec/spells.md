@@ -122,13 +122,19 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 4.4**
 >
-> A client applies the cost and the cooldown only where the record names the caster. As the cast lets go, a client starts the slot's cooldown from the record, where that is longer than what remains, shows the record's cost as spent, and launches the record's missile itself while the caster is in view. The caster's mana changes only as replication states it. A cast the client takes also places the caster at the record's launch point, unless the record says to keep it, so a server sends where the caster stands. A client lets its player cast from a slot only where the spell in it has a level above zero, its castable bit is set, it is off cooldown, its cost is within the champion's mana, and the champion's action state allows casting.
+> A client applies the cost and the cooldown only where the record names the caster. As the cast lets go, a client starts the slot's cooldown from the record, where that is longer than what remains, shows the record's cost as spent, and launches the record's missile itself while the caster is in view. The caster's mana changes only as replication states it. A cast the client takes also places the caster at the record's launch point, unless the record's `overrideCastPosition` is set, so a server sends where the caster stands. A client lets its player cast from a slot only where the spell in it has a level above zero, its castable bit is set, it is off cooldown, its cost is within the champion's mana, and the champion's action state allows casting.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> `ItemAdded` puts the item's spell in its slot at level 1, and `Loadout` both summoner spells at level 1. The castable bit of each starts clear, and a server sets it.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> A client applies the cost and the cooldown only where the record names the caster. As the cast lets go, a client starts the slot's cooldown from the record, where that is longer than what remains, spends the record's cost, and launches the record's missile itself while the caster is in view. It spends nothing for a basic attack, nor where the slot's spell is toggled on at that moment. A cast the client takes also places the caster at the record's launch point, unless the record says to keep it, so a server sends where the caster stands. A client lets its player cast from a slot only where the spell in it has a level above zero, its castable bit is set, it is off cooldown, its cost is within the champion's mana, and the champion's action state allows casting.
+> A client applies the cost and the cooldown only where the record names the caster. As the cast lets go, a client starts the slot's cooldown from the record, where that is longer than what remains, spends the record's cost, and launches the record's missile itself while the caster is in view. It spends nothing for a basic attack, nor where the slot's spell is toggled on at that moment. A cast the client takes also places the caster at the record's launch point, unless the record's `overrideCastPosition` is set, so a server sends where the caster stands. A client lets its player cast from a slot only where the spell in it has a level above zero, its castable bit is set, it is off cooldown, its cost is within the champion's mana, and the champion's action state allows casting.
 >
 > A record whose sync id the client takes places the caster even where its size
 > is wrong or its spell is not loaded, though nothing is cast. The caster jumps
@@ -411,6 +417,18 @@ A missile is named by its own id.
 > **In 3.04–4.20**
 >
 > `SpellCastAnswer` prepares the missile, and a server sends `MissileLaunched` as it leaves the caster. A missile that flies at a point has `MissileHits` sent for the units it strikes, right after `DestroyMissile` where the strike ends it, and alone where it flies on. One that strikes nothing ends by itself at the end of its path.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.4, 4.20**
+>
+> A client launches the missile of a swing or a cast by itself as the wind-up ends. A `MissileLaunched` that comes during the wind-up launches it at once; one that comes after the launch, or before the `Attack` or `SpellCastAnswer` that names the missile, does nothing.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A client acts on a `MissileHits` that follows `DestroyMissile` at once only for a missile that flies in a straight line. It ignores one for a missile that circles, so a server sends that one before `DestroyMissile`.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 

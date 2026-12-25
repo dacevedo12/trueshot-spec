@@ -38787,6 +38787,10 @@
             "4": {
               "name": "championDied"
             },
+            "5": {
+              "name": "championKillCounted",
+              "note": "A champion killed a champion. It adds one to the killer's kills."
+            },
             "6": {
               "name": "championKill"
             },
@@ -47010,6 +47014,10 @@
             "4": {
               "name": "championDied"
             },
+            "5": {
+              "name": "championKillCounted",
+              "note": "A champion killed a champion. It adds one to the killer's kills."
+            },
             "6": {
               "name": "championKill"
             },
@@ -47402,7 +47410,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "For undoChanged, how many purchases can be undone, zero where none can. For the other events of buying and selling it has no effect; what it carries for the altars is not recorded.",
+          "note": "For undoChanged, how many purchases can be undone, zero where none can. For the other events of buying and selling it has no effect. For the events of an altar it names the altar the announcement speaks of: 0 the left, 1 the right.",
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 159, 160]
