@@ -10373,7 +10373,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -10389,7 +10389,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -10422,7 +10422,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "It has no effect.",
           "present": {
             "when": "event",
             "equals": [20, 67]
@@ -10629,17 +10629,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -10885,7 +10885,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -10901,7 +10901,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -11140,17 +11140,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -11402,7 +11402,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -11418,7 +11418,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -11657,17 +11657,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -11950,7 +11950,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -11966,7 +11966,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -12205,17 +12205,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -12499,7 +12499,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -12515,7 +12515,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -12755,17 +12755,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -13057,7 +13057,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -13073,7 +13073,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -13312,17 +13312,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -13595,7 +13595,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -13611,7 +13611,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -13850,17 +13850,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -14136,7 +14136,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -14152,7 +14152,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -14391,17 +14391,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -14716,7 +14716,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -14732,7 +14732,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -14971,17 +14971,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -15301,7 +15301,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -15317,7 +15317,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -15557,17 +15557,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -15886,7 +15886,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -15902,7 +15903,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -16141,17 +16142,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -16488,7 +16489,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -16504,7 +16506,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -16743,17 +16745,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -17108,7 +17110,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -17124,7 +17127,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -17363,17 +17366,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -17728,7 +17731,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -17744,7 +17748,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -17867,7 +17871,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -17883,7 +17887,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -17949,7 +17953,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -17965,7 +17969,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -18017,17 +18021,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -18388,7 +18392,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -18404,7 +18409,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -18527,7 +18532,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -18543,7 +18548,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -18609,7 +18614,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -18625,7 +18630,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -18677,17 +18682,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -19054,7 +19059,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -19070,7 +19076,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -19193,7 +19199,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -19209,7 +19215,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -19275,7 +19281,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -19291,7 +19297,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -19343,17 +19349,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -19722,7 +19728,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -19738,7 +19744,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -19862,7 +19868,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -19878,7 +19884,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -19945,7 +19951,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -19961,7 +19967,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -20014,17 +20020,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -20392,7 +20398,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -20408,7 +20414,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -20531,7 +20537,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -20547,7 +20553,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -20613,7 +20619,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -20629,7 +20635,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -20681,17 +20687,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -21059,7 +21065,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -21075,7 +21081,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -21198,7 +21204,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -21214,7 +21220,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -21280,7 +21286,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -21296,7 +21302,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -21348,17 +21354,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -21764,7 +21770,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -21780,7 +21786,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -21903,7 +21909,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -21919,7 +21925,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -21985,7 +21991,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -22001,7 +22007,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -22053,17 +22059,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -22431,7 +22437,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -22447,7 +22453,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -22570,7 +22576,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -22586,7 +22592,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -22652,7 +22658,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -22668,7 +22674,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -22720,17 +22726,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -23099,7 +23105,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -23115,7 +23121,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -23239,7 +23245,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -23255,7 +23261,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -23322,7 +23328,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -23338,7 +23344,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -23391,17 +23397,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -23778,7 +23784,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -23794,7 +23800,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -23917,7 +23923,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -23933,7 +23939,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -23999,7 +24005,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -24015,7 +24021,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -24067,17 +24073,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -24503,7 +24509,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -24519,7 +24525,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -24648,7 +24654,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -24664,7 +24670,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -24731,7 +24737,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -24747,7 +24753,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -24810,17 +24816,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -25250,7 +25256,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -25266,7 +25272,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -25394,7 +25400,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -25410,7 +25416,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -25476,7 +25482,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -25492,7 +25498,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -25554,17 +25560,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -25994,7 +26000,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -26010,7 +26016,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -26138,7 +26144,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -26154,7 +26160,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -26220,7 +26226,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -26236,7 +26242,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -26298,17 +26304,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -26705,7 +26711,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -26721,7 +26727,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -26852,7 +26858,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -26868,7 +26874,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -26937,7 +26943,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -26953,7 +26959,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -27015,17 +27021,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -27421,7 +27427,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -27437,7 +27443,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -27470,7 +27476,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For itemBought, the item bought; for altarCaptured and altarCapturedWatched, which altar, 0 or 1. For any other event it has no effect.",
           "present": {
             "when": "event",
             "equals": [25, 78, 79, 80, 82, 83, 138, 139]
@@ -27511,7 +27517,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -27567,7 +27573,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -27583,7 +27589,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -27651,7 +27657,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -27667,7 +27673,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -27691,7 +27697,7 @@
         {
           "name": "extra",
           "type": "bytes",
-          "note": "What it carries is not recorded for this range; a server writes zero.",
+          "note": "It has no effect. A server writes zero.",
           "size": 8,
           "present": {
             "when": "event",
@@ -27730,17 +27736,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -28141,7 +28147,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -28157,7 +28163,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -28230,7 +28236,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -28286,7 +28292,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -28302,7 +28308,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -28369,7 +28375,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -28385,7 +28391,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -28447,17 +28453,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -28858,7 +28864,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -28874,7 +28880,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -28947,7 +28953,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -29003,7 +29009,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -29019,7 +29025,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -29086,7 +29092,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -29102,7 +29108,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -29164,17 +29170,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -29585,7 +29591,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -29601,7 +29607,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -29675,7 +29681,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -29731,7 +29737,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -29747,7 +29753,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -29815,7 +29821,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -29831,7 +29837,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -29894,17 +29900,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -30317,7 +30323,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -30333,7 +30339,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -30406,7 +30412,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -30467,7 +30473,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -30483,7 +30489,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -30550,7 +30556,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -30566,7 +30572,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -30628,17 +30634,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -31115,7 +31121,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -31131,7 +31137,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -31204,7 +31210,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -31265,7 +31271,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -31281,7 +31287,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -31348,7 +31354,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -31364,7 +31370,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -31426,17 +31432,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -31875,7 +31881,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -31891,7 +31897,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -31964,7 +31970,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -32025,7 +32031,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -32041,7 +32047,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -32108,7 +32114,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -32124,7 +32130,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -32197,17 +32203,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -32687,7 +32693,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -32703,7 +32709,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -32777,7 +32783,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -32838,7 +32844,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -32854,7 +32860,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -32922,7 +32928,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -32938,7 +32944,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -33012,17 +33018,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -33469,7 +33475,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -33483,7 +33490,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -33556,7 +33564,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -33615,7 +33623,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -33629,7 +33638,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -33694,7 +33704,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -33708,7 +33719,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -33781,17 +33793,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -34271,7 +34283,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -34285,7 +34298,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -34358,7 +34372,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -34417,7 +34431,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -34431,7 +34446,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -34496,7 +34512,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -34510,7 +34527,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -34583,17 +34601,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -35111,7 +35129,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -35125,7 +35144,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -35198,7 +35218,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -35257,7 +35277,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -35271,7 +35292,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -35336,7 +35358,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -35350,7 +35373,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -35423,17 +35447,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -35913,7 +35937,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -35927,7 +35952,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36000,7 +36026,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -36059,7 +36085,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -36073,7 +36100,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36138,7 +36166,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -36152,7 +36181,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36225,17 +36255,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -36718,7 +36748,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -36732,7 +36763,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36805,7 +36837,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -36864,7 +36896,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -36878,7 +36911,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36943,7 +36977,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -36957,7 +36992,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -37030,17 +37066,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -37586,7 +37622,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -37600,7 +37637,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -37673,7 +37711,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -37732,7 +37770,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -37746,7 +37785,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -37811,7 +37851,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -37825,7 +37866,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -37898,17 +37940,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -38416,7 +38458,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -38430,7 +38473,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -38503,7 +38547,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -38562,7 +38606,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -38576,7 +38621,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -38641,7 +38687,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -38655,7 +38702,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -38728,17 +38776,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -39265,7 +39313,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -39281,7 +39329,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -39355,7 +39403,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -39424,7 +39472,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -39440,7 +39488,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -39516,7 +39564,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -39532,7 +39580,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -39606,17 +39654,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -40139,7 +40187,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -40155,7 +40203,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -40229,7 +40277,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -40298,7 +40346,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -40314,7 +40362,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -40390,7 +40438,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -40406,7 +40454,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -40480,17 +40528,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -41022,7 +41070,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -41038,7 +41086,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -41112,12 +41160,12 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -41186,7 +41234,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -41202,7 +41250,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -41283,7 +41331,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -41299,7 +41347,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -41373,17 +41421,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -41521,13 +41569,13 @@
             {
               "name": "item",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a client does not show it."
+              "note": "The item undone. It has no effect."
             },
             {
               "name": "parts",
               "type": "array",
               "count": 7,
-              "note": "What they carry is not recorded for this range; a client does not show them.",
+              "note": "They have no effect.",
               "items": {
                 "name": "part",
                 "type": "u32",

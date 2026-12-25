@@ -12820,7 +12820,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -12869,7 +12869,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [20, 67]
@@ -13076,17 +13076,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -13366,7 +13366,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -13418,7 +13418,7 @@
                   "when": "event",
                   "equals": [20, 67]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -13621,17 +13621,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -13913,7 +13913,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -13965,7 +13965,7 @@
                   "when": "event",
                   "equals": [20, 67]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -14168,17 +14168,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -14491,7 +14491,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -14543,7 +14543,7 @@
                   "when": "event",
                   "equals": [23, 75]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -14746,17 +14746,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -15070,7 +15070,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -15119,7 +15119,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [23, 75]
@@ -15326,17 +15326,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -15659,7 +15659,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -15711,7 +15711,7 @@
                   "when": "event",
                   "equals": [24, 76]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -15914,17 +15914,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -16227,7 +16227,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -16279,7 +16279,7 @@
                   "when": "event",
                   "equals": [23, 75]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -16482,17 +16482,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -16798,7 +16798,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -16850,7 +16850,7 @@
                   "when": "event",
                   "equals": [23, 75]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -17053,17 +17053,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -17408,7 +17408,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -17460,7 +17460,7 @@
                   "when": "event",
                   "equals": [24, 76]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -17663,17 +17663,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -18023,7 +18023,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -18072,7 +18072,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [24, 76]
@@ -18279,17 +18279,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -18639,7 +18639,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -18691,7 +18692,7 @@
                   "when": "event",
                   "equals": [24, 76]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -18894,17 +18895,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -19265,7 +19266,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -19317,7 +19319,7 @@
                   "when": "event",
                   "equals": [24, 76]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -19520,17 +19522,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -19912,7 +19914,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -19964,7 +19967,7 @@
                   "when": "event",
                   "equals": [24, 76]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -20167,17 +20170,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -20556,7 +20559,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -20608,7 +20612,7 @@
                   "when": "event",
                   "equals": [24, 76]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -20811,17 +20815,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -21200,7 +21204,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -21252,7 +21257,7 @@
                   "when": "event",
                   "equals": [24, 76]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -21451,17 +21456,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -21840,7 +21845,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -21892,7 +21898,7 @@
                   "when": "event",
                   "equals": [24, 76]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -21979,7 +21985,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -22061,7 +22067,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -22129,17 +22135,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -22524,7 +22530,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -22576,7 +22583,7 @@
                   "when": "event",
                   "equals": [24, 76]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -22663,7 +22670,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -22745,7 +22752,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -22813,17 +22820,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -23214,7 +23221,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -23266,7 +23274,7 @@
                   "when": "event",
                   "equals": [24, 76, 122, 123]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -23353,7 +23361,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -23435,7 +23443,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -23503,17 +23511,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -23906,7 +23914,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -23955,7 +23963,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [24, 76, 122, 123]
@@ -24046,7 +24054,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -24129,7 +24137,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -24198,17 +24206,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -24600,7 +24608,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -24652,7 +24661,7 @@
                   "when": "event",
                   "equals": [24, 76, 122, 123]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -24738,7 +24747,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -24819,7 +24829,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -24887,17 +24898,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -25289,7 +25300,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -25341,7 +25353,7 @@
                   "when": "event",
                   "equals": [24, 76, 78, 122, 123]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -25427,7 +25439,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -25508,7 +25521,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -25576,17 +25590,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -25978,7 +25992,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -26030,7 +26045,7 @@
                   "when": "event",
                   "equals": [24, 76, 78, 131, 132]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -26116,7 +26131,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -26197,7 +26213,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -26265,17 +26282,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -26669,7 +26686,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit the entry is credited to; where the client holds no such unit, zero included, it credits the entry's source."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -26718,7 +26735,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [24, 76, 78, 131, 132]
@@ -26809,7 +26826,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit the entry is credited to; where the client holds no such unit, zero included, it credits the entry's source."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -26892,7 +26909,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit the entry is credited to; where the client holds no such unit, zero included, it credits the entry's source."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -26961,17 +26978,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -27372,7 +27389,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -27424,7 +27442,7 @@
                   "when": "event",
                   "equals": [25, 77, 79, 132, 133]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -27510,7 +27528,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -27591,7 +27610,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -27659,17 +27679,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -28081,7 +28101,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -28130,7 +28150,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [25, 78, 79, 80, 82, 135, 136]
@@ -28226,7 +28246,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -28309,7 +28329,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -28388,17 +28408,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -28814,7 +28834,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -28866,7 +28886,7 @@
                   "when": "event",
                   "equals": [25, 78, 79, 80, 82, 135, 136]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -28958,7 +28978,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -29040,7 +29060,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -29118,17 +29138,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -29543,7 +29563,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -29595,7 +29615,7 @@
                   "when": "event",
                   "equals": [25, 78, 79, 80, 82, 137, 138]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -29687,7 +29707,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -29769,7 +29789,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -29847,17 +29867,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -30278,7 +30298,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -30330,7 +30350,7 @@
                   "when": "event",
                   "equals": [25, 78, 79, 80, 82, 83, 138, 139]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -30425,7 +30445,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -30510,7 +30530,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -30588,17 +30608,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -31032,7 +31052,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -31098,7 +31118,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [25, 78, 79, 80, 82, 83, 138, 139]
@@ -31139,7 +31159,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -31195,7 +31215,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -31296,7 +31316,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -31353,7 +31373,7 @@
               {
                 "name": "extra",
                 "type": "bytes",
-                "note": "What it carries is not recorded for this range; a server writes zero.",
+                "note": "It has no effect. A server writes zero.",
                 "size": 8,
                 "present": {
                   "when": "event",
@@ -31392,17 +31412,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -31842,7 +31862,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -31911,7 +31931,7 @@
                   "when": "event",
                   "equals": [26, 81, 82, 83, 85, 86, 141, 142]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -31948,7 +31968,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -32004,7 +32024,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -32104,7 +32124,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -32199,17 +32219,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -32648,7 +32668,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -32717,7 +32737,7 @@
                   "when": "event",
                   "equals": [26, 85, 86, 87, 89, 90, 145, 146]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -32754,7 +32774,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -32810,7 +32830,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -32910,7 +32930,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -33005,17 +33025,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -33464,7 +33484,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -33530,7 +33550,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [25, 86, 87, 88, 90, 91, 148, 149]
@@ -33571,7 +33591,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -33627,7 +33647,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -33703,7 +33723,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -33824,17 +33844,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -34288,7 +34308,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -34357,7 +34377,7 @@
                   "when": "event",
                   "equals": [25, 86, 87, 88, 90, 91, 149, 150]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -34394,7 +34414,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -34455,7 +34475,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -34555,7 +34575,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -34650,17 +34670,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -35139,7 +35159,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -35208,7 +35228,7 @@
                   "when": "event",
                   "equals": [25, 86, 87, 88, 90, 91, 151, 152]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -35245,7 +35265,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -35306,7 +35326,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -35406,7 +35426,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -35501,17 +35521,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -35990,7 +36010,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -36059,7 +36079,7 @@
                   "when": "event",
                   "equals": [25, 86, 87, 88, 90, 91, 151, 152]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -36096,7 +36116,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -36157,7 +36177,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -36257,7 +36277,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -36363,17 +36383,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -36853,7 +36873,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -36919,7 +36939,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [25, 86, 87, 88, 90, 91, 151, 152]
@@ -36960,7 +36980,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -37021,7 +37041,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -37122,7 +37142,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -37229,17 +37249,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -37718,7 +37738,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -37787,7 +37808,7 @@
                   "when": "event",
                   "equals": [25, 86, 87, 88, 90, 91, 151, 152]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -37824,7 +37845,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -37883,7 +37904,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -37981,7 +38003,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -38087,17 +38110,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -38575,7 +38598,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -38644,7 +38668,7 @@
                   "when": "event",
                   "equals": [25, 87, 88, 89, 91, 92, 152, 153]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -38681,7 +38705,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -38740,7 +38764,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -38838,7 +38863,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -38944,17 +38970,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -39432,7 +39458,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -39501,7 +39528,7 @@
                   "when": "event",
                   "equals": [25, 87, 88, 89, 91, 92, 153, 154]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -39538,7 +39565,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -39597,7 +39624,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -39695,7 +39723,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -39801,17 +39830,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -40292,7 +40321,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -40361,7 +40391,7 @@
                   "when": "event",
                   "equals": [25, 87, 88, 89, 92, 93, 154, 155]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -40398,7 +40428,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -40457,7 +40487,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -40555,7 +40586,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -40661,17 +40693,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -41177,7 +41209,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -41246,7 +41279,7 @@
                   "when": "event",
                   "equals": [25, 91, 92, 93, 96, 97, 158, 159]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -41283,7 +41316,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -41342,7 +41375,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -41440,7 +41474,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -41546,17 +41581,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -42062,7 +42097,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -42131,7 +42167,7 @@
                   "when": "event",
                   "equals": [25, 91, 92, 93, 96, 97, 159, 160]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -42168,7 +42204,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -42227,7 +42263,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -42325,7 +42362,8 @@
                   },
                   {
                     "name": "parentCaster",
-                    "type": "u32"
+                    "type": "u32",
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -42431,17 +42469,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -42959,7 +42997,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -43029,7 +43067,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [25, 91, 92, 93, 96, 97, 159, 160]
@@ -43070,7 +43108,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -43139,7 +43177,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -43252,7 +43290,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -43363,17 +43401,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -43877,7 +43915,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -43946,7 +43984,7 @@
                   "when": "event",
                   "equals": [25, 91, 92, 93, 96, 97, 159, 160]
                 },
-                "note": "What it carries is not recorded for this range."
+                "note": "It has no effect."
               },
               {
                 "name": "critical",
@@ -43980,7 +44018,7 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
@@ -44049,7 +44087,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -44158,7 +44196,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -44265,17 +44303,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -44794,7 +44832,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -44860,7 +44898,7 @@
               {
                 "name": "value",
                 "type": "u32",
-                "note": "What it carries is not recorded for this range; a client does not show it.",
+                "note": "It has no effect.",
                 "present": {
                   "when": "event",
                   "equals": [25, 91, 92, 93, 96, 97, 159, 160]
@@ -44901,12 +44939,12 @@
                   {
                     "name": "detail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "subDetail",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -44975,7 +45013,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -45089,7 +45127,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "The unit that cast that spell or effect, or zero."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -45196,17 +45234,17 @@
                   {
                     "name": "share",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "gold",
                     "type": "f32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   },
                   {
                     "name": "credited",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a server writes zero."
+                    "note": "It has no effect. A server writes zero."
                   }
                 ]
               },
@@ -45346,13 +45384,13 @@
                   {
                     "name": "item",
                     "type": "u32",
-                    "note": "What it carries is not recorded for this range; a client does not show it."
+                    "note": "The item undone. It has no effect."
                   },
                   {
                     "name": "parts",
                     "type": "array",
                     "count": 7,
-                    "note": "What they carry is not recorded for this range; a client does not show them.",
+                    "note": "They have no effect.",
                     "items": {
                       "name": "part",
                       "type": "u32",

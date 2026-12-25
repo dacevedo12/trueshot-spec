@@ -10226,17 +10226,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -10777,17 +10777,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -11339,17 +11339,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -11647,7 +11647,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -11663,7 +11663,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -11696,7 +11696,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "It has no effect.",
           "present": {
             "when": "event",
             "equals": [20, 67]
@@ -11903,17 +11903,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -12211,7 +12211,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -12227,7 +12227,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -12466,17 +12466,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -12783,7 +12783,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -12799,7 +12799,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -13038,17 +13038,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -13386,7 +13386,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -13402,7 +13402,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -13641,17 +13641,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -13990,7 +13990,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -14006,7 +14006,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -14246,17 +14246,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -14603,7 +14603,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -14619,7 +14619,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -14858,17 +14858,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -15196,7 +15196,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -15212,7 +15212,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -15451,17 +15451,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -15792,7 +15792,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -15808,7 +15808,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -16047,17 +16047,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -16421,7 +16421,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -16437,7 +16437,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -16676,17 +16676,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -17056,7 +17056,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -17072,7 +17072,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -17311,17 +17311,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -17695,7 +17695,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -17711,7 +17711,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -17950,17 +17950,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -18335,7 +18335,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "Unused; a client reads nothing here."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -18351,7 +18351,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -18591,17 +18591,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -18975,7 +18975,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -18991,7 +18992,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -19230,17 +19231,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -19647,7 +19648,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -19663,7 +19665,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -19902,17 +19904,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -20340,7 +20342,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -20356,7 +20359,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -20595,17 +20598,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -21030,7 +21033,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -21046,7 +21050,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -21281,17 +21285,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -21716,7 +21720,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -21732,7 +21737,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -21971,17 +21976,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -22406,7 +22411,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -22422,7 +22428,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -22657,17 +22663,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -23083,7 +23089,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -23099,7 +23106,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -23222,7 +23229,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -23238,7 +23245,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -23304,7 +23311,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -23320,7 +23327,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -23372,17 +23379,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -23861,7 +23868,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -23877,7 +23885,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -24000,7 +24008,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -24016,7 +24024,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -24082,7 +24090,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -24098,7 +24106,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -24150,17 +24158,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -24645,7 +24653,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -24661,7 +24670,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -24784,7 +24793,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -24800,7 +24809,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -24866,7 +24875,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -24882,7 +24891,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -24934,17 +24943,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -25431,7 +25440,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -25447,7 +25456,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -25571,7 +25580,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -25587,7 +25596,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -25654,7 +25663,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -25670,7 +25679,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -25723,17 +25732,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -26220,7 +26229,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -26236,7 +26245,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -26359,7 +26368,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -26375,7 +26384,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -26441,7 +26450,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -26457,7 +26466,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -26509,17 +26518,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -27005,7 +27014,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -27021,7 +27030,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -27144,7 +27153,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -27160,7 +27169,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -27226,7 +27235,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -27242,7 +27251,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -27294,17 +27303,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -27769,7 +27778,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -27785,7 +27794,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -27908,7 +27917,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -27924,7 +27933,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -27990,7 +27999,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -28006,7 +28015,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -28058,17 +28067,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -28476,7 +28485,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -28492,7 +28501,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -28615,7 +28624,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -28631,7 +28640,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -28697,7 +28706,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -28713,7 +28722,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -28765,17 +28774,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -29184,7 +29193,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -29200,7 +29209,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -29324,7 +29333,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -29340,7 +29349,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -29407,7 +29416,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -29423,7 +29432,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -29476,17 +29485,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -29903,7 +29912,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -29919,7 +29928,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -30042,7 +30051,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -30058,7 +30067,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -30124,7 +30133,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -30140,7 +30149,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -30192,17 +30201,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -30629,7 +30638,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -30645,7 +30654,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -30774,7 +30783,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -30790,7 +30799,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -30857,7 +30866,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -30873,7 +30882,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -30936,17 +30945,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -31377,7 +31386,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -31393,7 +31402,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -31521,7 +31530,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -31537,7 +31546,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -31603,7 +31612,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -31619,7 +31628,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -31681,17 +31690,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -32122,7 +32131,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -32138,7 +32147,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -32266,7 +32275,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -32282,7 +32291,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -32348,7 +32357,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -32364,7 +32373,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -32426,17 +32435,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -32873,7 +32882,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -32889,7 +32898,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -33020,7 +33029,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -33036,7 +33045,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -33105,7 +33114,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -33121,7 +33130,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -33183,17 +33192,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -33629,7 +33638,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -33645,7 +33654,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -33678,7 +33687,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For itemBought, the item bought; for altarCaptured and altarCapturedWatched, which altar, 0 or 1. For any other event it has no effect.",
           "present": {
             "when": "event",
             "equals": [25, 78, 79, 80, 82, 83, 138, 139]
@@ -33719,7 +33728,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -33775,7 +33784,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -33791,7 +33800,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -33859,7 +33868,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -33875,7 +33884,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -33899,7 +33908,7 @@
         {
           "name": "extra",
           "type": "bytes",
-          "note": "What it carries is not recorded for this range; a server writes zero.",
+          "note": "It has no effect. A server writes zero.",
           "size": 8,
           "present": {
             "when": "event",
@@ -33938,17 +33947,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -34389,7 +34398,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -34405,7 +34414,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -34478,7 +34487,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -34534,7 +34543,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -34550,7 +34559,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -34617,7 +34626,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -34633,7 +34642,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -34695,17 +34704,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -35146,7 +35155,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -35162,7 +35171,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -35235,7 +35244,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -35291,7 +35300,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -35307,7 +35316,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -35374,7 +35383,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -35390,7 +35399,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -35452,17 +35461,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -35913,7 +35922,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -35929,7 +35938,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36003,7 +36012,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -36059,7 +36068,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -36075,7 +36084,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36143,7 +36152,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -36159,7 +36168,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36222,17 +36231,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -36687,7 +36696,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -36703,7 +36712,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36776,7 +36785,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -36837,7 +36846,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -36853,7 +36862,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36920,7 +36929,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -36936,7 +36945,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -36998,17 +37007,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -37489,7 +37498,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -37505,7 +37514,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -37578,7 +37587,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -37639,7 +37648,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -37655,7 +37664,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -37722,7 +37731,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -37738,7 +37747,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -37800,17 +37809,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -38291,7 +38300,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -38307,7 +38316,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -38380,7 +38389,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -38441,7 +38450,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -38457,7 +38466,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -38524,7 +38533,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -38540,7 +38549,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -38613,17 +38622,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -39105,7 +39114,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -39121,7 +39130,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -39195,7 +39204,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -39256,7 +39265,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -39272,7 +39281,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -39340,7 +39349,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -39356,7 +39365,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -39430,17 +39439,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -39918,7 +39927,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -39932,7 +39942,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -39999,7 +40010,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -40056,7 +40067,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -40070,7 +40082,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -40133,7 +40146,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -40147,7 +40161,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -40218,15 +40233,18 @@
             },
             {
               "name": "share",
-              "type": "f32"
+              "type": "f32",
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
-              "type": "f32"
+              "type": "f32",
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -40704,7 +40722,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -40718,7 +40737,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -40785,7 +40805,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -40842,7 +40862,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -40856,7 +40877,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -40919,7 +40941,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -40933,7 +40956,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -41004,15 +41028,18 @@
             },
             {
               "name": "share",
-              "type": "f32"
+              "type": "f32",
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
-              "type": "f32"
+              "type": "f32",
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -41490,7 +41517,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -41504,7 +41532,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -41571,7 +41600,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -41628,7 +41657,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -41642,7 +41672,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -41705,7 +41736,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -41719,7 +41751,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -41790,15 +41823,18 @@
             },
             {
               "name": "share",
-              "type": "f32"
+              "type": "f32",
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
-              "type": "f32"
+              "type": "f32",
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -42276,7 +42312,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -42290,7 +42327,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -42357,7 +42395,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -42414,7 +42452,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -42428,7 +42467,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -42491,7 +42531,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -42505,7 +42546,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -42576,15 +42618,18 @@
             },
             {
               "name": "share",
-              "type": "f32"
+              "type": "f32",
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
-              "type": "f32"
+              "type": "f32",
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -43065,7 +43110,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -43079,7 +43125,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -43146,7 +43193,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -43203,7 +43250,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -43217,7 +43265,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -43280,7 +43329,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -43294,7 +43344,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -43365,15 +43416,18 @@
             },
             {
               "name": "share",
-              "type": "f32"
+              "type": "f32",
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
-              "type": "f32"
+              "type": "f32",
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -43879,7 +43933,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -43893,7 +43948,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -43960,7 +44016,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -44017,7 +44073,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -44031,7 +44088,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -44094,7 +44152,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -44108,7 +44167,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -44179,15 +44239,18 @@
             },
             {
               "name": "share",
-              "type": "f32"
+              "type": "f32",
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
-              "type": "f32"
+              "type": "f32",
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -44693,7 +44756,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -44707,7 +44771,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -44774,7 +44839,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -44831,7 +44896,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -44845,7 +44911,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -44908,7 +44975,8 @@
             },
             {
               "name": "parentCaster",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -44922,7 +44990,8 @@
                 },
                 {
                   "name": "side",
-                  "width": 4
+                  "width": 4,
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -44993,15 +45062,18 @@
             },
             {
               "name": "share",
-              "type": "f32"
+              "type": "f32",
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
-              "type": "f32"
+              "type": "f32",
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -45531,7 +45603,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -45547,7 +45619,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -45630,7 +45702,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -45699,7 +45771,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -45715,7 +45787,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -45791,7 +45863,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -45807,7 +45879,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -45881,12 +45953,12 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "The share of the assist. It has no effect."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "The original gold reward. It has no effect."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
@@ -46413,7 +46485,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -46429,7 +46501,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -46497,7 +46569,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
@@ -46563,7 +46635,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -46579,7 +46651,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -46652,7 +46724,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -46668,7 +46740,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -46740,15 +46812,18 @@
             },
             {
               "name": "share",
-              "type": "f32"
+              "type": "f32",
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
-              "type": "f32"
+              "type": "f32",
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
-              "type": "u32"
+              "type": "u32",
+              "note": "The unit that made the kill."
             }
           ]
         },
@@ -47278,7 +47353,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -47294,7 +47369,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -47327,7 +47402,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For undoChanged, 1 where the last purchase can be undone and 0 where it cannot. For the other events of buying and selling it has no effect; what it carries for the altars is not recorded.",
           "present": {
             "when": "event",
             "equals": [25, 91, 92, 93, 96, 97, 159, 160]
@@ -47368,12 +47443,12 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             },
             {
               "name": "subDetail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "It has no effect. A server writes zero."
             }
           ]
         },
@@ -47442,7 +47517,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -47458,7 +47533,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -47539,7 +47614,7 @@
             {
               "name": "parentCaster",
               "type": "u32",
-              "note": "The unit that cast that spell or effect, or zero."
+              "note": "The unit that cast that spell or effect, or zero. It has no effect."
             },
             {
               "name": "parent",
@@ -47555,7 +47630,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "The side of the parent's caster."
+                  "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. It has no effect."
                 },
                 {
                   "name": "category",
@@ -47629,17 +47704,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "The unit that made the kill. It picks the line the assisting champion speaks."
             }
           ]
         },
@@ -47779,13 +47854,13 @@
             {
               "name": "item",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a client does not show it."
+              "note": "The item undone. It has no effect."
             },
             {
               "name": "parts",
               "type": "array",
               "count": 7,
-              "note": "What they carry is not recorded for this range; a client does not show them.",
+              "note": "They have no effect.",
               "items": {
                 "name": "part",
                 "type": "u32",

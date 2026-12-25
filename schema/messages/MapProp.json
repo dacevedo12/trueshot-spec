@@ -791,17 +791,17 @@
         {
           "name": "offsetX",
           "type": "f32",
-          "note": "A second vector's part along one ground axis, used only where kind is 1. What this carries is not recorded."
+          "note": "How far the box around the prop is shifted back along one ground axis, in world units, used only where kind is 1. It does not move the prop."
         },
         {
           "name": "offsetY",
           "type": "f32",
-          "note": "A second vector's part in height, used only where kind is 1. What this carries is not recorded."
+          "note": "How far the box around the prop is shifted back in height, in world units, used only where kind is 1. It does not move the prop."
         },
         {
           "name": "offsetZ",
           "type": "f32",
-          "note": "A second vector's part along the other ground axis, used only where kind is 1. What this carries is not recorded."
+          "note": "How far the box around the prop is shifted back along the other ground axis, in world units, used only where kind is 1. It does not move the prop."
         },
         {
           "name": "side",
