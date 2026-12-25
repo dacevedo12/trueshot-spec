@@ -1294,6 +1294,40 @@ against.
 >
 > A server ends the match with `GameEnded`, saying which side won, and sends `HudDisabled` (see [The interface](interface.md#the-minimap-and-text-on-screen)). A client that receives `GameEnded` in play shows the win or loss for its player's side.
 
+<!-- holds from 1.0.0.119 up to 4.18.0.271 -->
+
+> **In 1.0.0.119–4.17**
+>
+> As a nexus falls, a server sends, in this order:
+>
+> 1. `BuildingDied` for the nexus;
+> 2. `InputLock` locking `cameraLocking`, `cameraMovement`, `abilities`, `summonerSpells`, `movement`, `shop` and `minimapMovement`, one message for each;
+> 3. `HudDisabled` and `CloseShop`;
+> 4. for each player's champion, `MoveCamera` to where the nexus stood and `GreyscaleWhenDead` with nothing set;
+> 5. `FadeSounds`, which it can leave out;
+> 6. a few seconds later, `NexusSkin` and `FadeMinions` for the side that lost;
+> 7. after a few seconds more, `InputLock` locking `chat`, and `GameEnded`.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> As a nexus falls, a server sends, in this order:
+>
+> 1. `BuildingDied` for the nexus;
+> 2. `InputLock` locking `cameraLocking`, `cameraMovement`, `abilities`, `summonerSpells`, `movement`, `shop` and `minimapMovement`, one message for each;
+> 3. `HudDisabled` and `CloseShop`;
+> 4. for each player's champion, `MoveCamera` to where the nexus stood and `GreyscaleWhenDead` with nothing set;
+> 5. `FadeSounds`, which it can leave out;
+> 6. a few seconds later, `FadeMinions` for the side that lost;
+> 7. after a few seconds more, `InputLock` locking `chat`, and `GameEnded`.
+
+<!-- holds from 1.0.0.125 up to 3.12.0.251 -->
+
+> **In 1.0.0.125–3.11**
+>
+> Where a match on map 8 ends, no nexus falls: a server sends `GreyscaleWhenDead` with nothing set, `InputLock` as above, `HudDisabled`, `MoveCamera`, `InputLock` locking `chat`, and `GameEnded`.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
 > **In 0.8.13.26–0.9.22.13**

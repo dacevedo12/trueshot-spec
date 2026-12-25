@@ -548,6 +548,40 @@ A camp is a group of units that belong to no side.
 >
 > `WorldEvent` says something happened that the whole match is told about: the match's welcome and its first notices, minions coming out, an inhibitor or a great monster falling, a player leaving. `ClientEvent` tells one client something happened that concerns a unit. Each names a sort, from one table of events, and the sort settles the rest of the message and what a client shows.
 
+<!-- holds from 1.0.0.124 up to 1.0.0.135 -->
+
+> **In 1.0.0.124–1.0.0.134**
+>
+> As one champion kills another, a server sends `ClientEvent` in this order, and then `ChampionDied`:
+>
+> 1. `deathAssist` for each champion that helped, naming the helper in the header and the dead champion as `subject`;
+> 2. `championDied`, naming the dead champion in the header and the killer as `subject`;
+> 3. for the second to the fifth champion a killer takes in quick succession, `doubleKill`, `tripleKill`, `quadraKill` or `pentaKill`, naming the killer in the header and the dead champion as `subject`.
+
+<!-- holds from 1.0.0.135 up to 4.21.0.0 -->
+
+> **In 1.0.0.135–4.20**
+>
+> As one champion kills another, a server sends `ClientEvent` in this order, and then `ChampionDied`:
+>
+> 1. `deathAssist` for each champion that helped, naming the helper in the header and the dead champion as `subject`;
+> 2. `championDied`, naming the dead champion in the header and the killer as `subject`;
+> 3. one event for the kill, naming the killer in the header and the dead champion as `subject`: `championKill`, or for the second to the fifth champion a killer takes in quick succession `doubleKill`, `tripleKill`, `quadraKill` or `pentaKill`.
+>
+> Where the dead champion had killed three champions or more since its own last death, the kill's event is `killDuringSpree`, `doubleKillDuringSpree`, `tripleKillDuringSpree` or `quadraKillDuringSpree` instead. A death no champion caused has no event for the kill.
+
+<!-- holds from 3.04.0.78 up to 4.21.0.0 -->
+
+> **In 3.04–4.20**
+>
+> As a turret or an inhibitor falls, a server sends `deathAssist` for each champion that helped, then `turretDied` or `inhibitorDied`, naming the building in the header and what brought it down as `subject`, and then the message that puts the building down.
+
+<!-- holds from 1.0.0.142 up to 4.21.0.0 -->
+
+> **In 1.0.0.142–4.20**
+>
+> A server sends a dragon's or Baron Nashor's `WorldEvent` just before the message that puts the monster down.
+
 <!-- holds from 1.0.0.148 up to 3.02.0.30 -->
 
 > **In 1.0.0.148–3.01**
