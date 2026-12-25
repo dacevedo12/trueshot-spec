@@ -1029,7 +1029,7 @@
     },
     {
       "from": "3.01.0.1",
-      "until": "4.1.0.171",
+      "until": "3.10.0.237",
       "channel": "events",
       "command": 165,
       "direction": "serverToClient",
@@ -1039,6 +1039,58 @@
           "name": "reason",
           "type": "u8",
           "note": "Why the vote stands where it does."
+        },
+        {
+          "name": "inFavour",
+          "type": "u8",
+          "note": "How many voted for."
+        },
+        {
+          "name": "against",
+          "type": "u8",
+          "note": "How many voted against."
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "Which side."
+        }
+      ]
+    },
+    {
+      "from": "3.10.0.237",
+      "until": "4.1.0.171",
+      "channel": "events",
+      "command": 165,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "reason",
+          "type": "u8",
+          "note": "Why the vote stands where it does. A client watching the match shows 0 and 4 alone.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -1068,7 +1120,29 @@
         {
           "name": "reason",
           "type": "u8",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does. A client watching the match shows 0 and 4 alone.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -1098,7 +1172,29 @@
         {
           "name": "reason",
           "type": "u8",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does. A client watching the match shows 0 and 4 alone.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -1127,7 +1223,30 @@
       "fields": [
         {
           "name": "reason",
-          "type": "u32"
+          "type": "u32",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          },
+          "note": "Why the vote stands where it does. A client watching the match shows 0 and 4 alone."
         },
         {
           "name": "inFavour",
@@ -1157,7 +1276,33 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote is where it is."
+          "note": "Why the vote stands where it does. A client watching the match shows 0 and 4 alone.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            },
+            "5": {
+              "name": "earlyAllowed",
+              "note": "Surrendering early is now allowed."
+            }
+          }
         },
         {
           "name": "inFavour",

@@ -776,7 +776,90 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of effect it is."
+          "note": "What sort of effect it is. A client frames 3, 4, 6 to 11, 17, 18 and 20 to 24 as harmful and any other as helpful.",
+          "values": {
+            "0": {
+              "name": "internal",
+              "note": "It shows no icon."
+            },
+            "1": {
+              "name": "aura",
+              "note": "It shows no countdown."
+            },
+            "2": {
+              "name": "combatEnhancer"
+            },
+            "3": {
+              "name": "combatDehancer"
+            },
+            "4": {
+              "name": "stun"
+            },
+            "5": {
+              "name": "invisibility"
+            },
+            "6": {
+              "name": "silence"
+            },
+            "7": {
+              "name": "taunt"
+            },
+            "8": {
+              "name": "polymorph"
+            },
+            "9": {
+              "name": "slow"
+            },
+            "10": {
+              "name": "root"
+            },
+            "11": {
+              "name": "damage"
+            },
+            "12": {
+              "name": "heal"
+            },
+            "13": {
+              "name": "haste"
+            },
+            "14": {
+              "name": "spellImmunity"
+            },
+            "15": {
+              "name": "physicalImmunity"
+            },
+            "16": {
+              "name": "invulnerability"
+            },
+            "17": {
+              "name": "sleep"
+            },
+            "18": {
+              "name": "nearSight"
+            },
+            "19": {
+              "name": "frenzy"
+            },
+            "20": {
+              "name": "fear"
+            },
+            "21": {
+              "name": "net"
+            },
+            "22": {
+              "name": "poison"
+            },
+            "23": {
+              "name": "suppression"
+            },
+            "24": {
+              "name": "blind"
+            },
+            "25": {
+              "name": "charges",
+              "note": "Its count shows as charges."
+            }
+          }
         },
         {
           "name": "effect",
@@ -1889,7 +1972,108 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of effect it is."
+          "note": "What sort of effect it is. A client frames 3, 5, 7 to 12, 18, 19, 21 to 25 and 27 to 31 as harmful and any other as helpful.",
+          "values": {
+            "0": {
+              "name": "internal",
+              "note": "It shows no icon."
+            },
+            "1": {
+              "name": "aura",
+              "note": "It shows no countdown."
+            },
+            "2": {
+              "name": "combatEnhancer"
+            },
+            "3": {
+              "name": "combatDehancer"
+            },
+            "4": {
+              "name": "spellShield"
+            },
+            "5": {
+              "name": "stun"
+            },
+            "6": {
+              "name": "invisibility"
+            },
+            "7": {
+              "name": "silence"
+            },
+            "8": {
+              "name": "taunt"
+            },
+            "9": {
+              "name": "polymorph"
+            },
+            "10": {
+              "name": "slow"
+            },
+            "11": {
+              "name": "root"
+            },
+            "12": {
+              "name": "damage"
+            },
+            "13": {
+              "name": "heal"
+            },
+            "14": {
+              "name": "haste"
+            },
+            "15": {
+              "name": "spellImmunity"
+            },
+            "16": {
+              "name": "physicalImmunity"
+            },
+            "17": {
+              "name": "invulnerability"
+            },
+            "18": {
+              "name": "sleep"
+            },
+            "19": {
+              "name": "nearSight"
+            },
+            "20": {
+              "name": "frenzy"
+            },
+            "21": {
+              "name": "fear"
+            },
+            "22": {
+              "name": "charm"
+            },
+            "23": {
+              "name": "poison"
+            },
+            "24": {
+              "name": "suppression"
+            },
+            "25": {
+              "name": "blind"
+            },
+            "26": {
+              "name": "counter",
+              "note": "Its icon shows the number EffectCounter gives."
+            },
+            "27": {
+              "name": "shred"
+            },
+            "28": {
+              "name": "flee"
+            },
+            "29": {
+              "name": "knockUp"
+            },
+            "30": {
+              "name": "knockBack"
+            },
+            "31": {
+              "name": "disarm"
+            }
+          }
         },
         {
           "name": "effect",
@@ -1966,7 +2150,108 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of effect it is."
+          "note": "What sort of effect it is. A client frames 3, 5, 7 to 12, 18, 19, 21 to 25 and 27 to 31 as harmful and any other as helpful.",
+          "values": {
+            "0": {
+              "name": "internal",
+              "note": "It shows no icon."
+            },
+            "1": {
+              "name": "aura",
+              "note": "It shows no countdown."
+            },
+            "2": {
+              "name": "combatEnhancer"
+            },
+            "3": {
+              "name": "combatDehancer"
+            },
+            "4": {
+              "name": "spellShield"
+            },
+            "5": {
+              "name": "stun"
+            },
+            "6": {
+              "name": "invisibility"
+            },
+            "7": {
+              "name": "silence"
+            },
+            "8": {
+              "name": "taunt"
+            },
+            "9": {
+              "name": "polymorph"
+            },
+            "10": {
+              "name": "slow"
+            },
+            "11": {
+              "name": "root"
+            },
+            "12": {
+              "name": "damage"
+            },
+            "13": {
+              "name": "heal"
+            },
+            "14": {
+              "name": "haste"
+            },
+            "15": {
+              "name": "spellImmunity"
+            },
+            "16": {
+              "name": "physicalImmunity"
+            },
+            "17": {
+              "name": "invulnerability"
+            },
+            "18": {
+              "name": "sleep"
+            },
+            "19": {
+              "name": "nearSight"
+            },
+            "20": {
+              "name": "frenzy"
+            },
+            "21": {
+              "name": "fear"
+            },
+            "22": {
+              "name": "charm"
+            },
+            "23": {
+              "name": "poison"
+            },
+            "24": {
+              "name": "suppression"
+            },
+            "25": {
+              "name": "blind"
+            },
+            "26": {
+              "name": "counter",
+              "note": "Its icon shows the number EffectCounter gives."
+            },
+            "27": {
+              "name": "shred"
+            },
+            "28": {
+              "name": "flee"
+            },
+            "29": {
+              "name": "knockUp"
+            },
+            "30": {
+              "name": "knockBack"
+            },
+            "31": {
+              "name": "disarm"
+            }
+          }
         },
         {
           "name": "effect",
@@ -2042,7 +2327,108 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of effect it is."
+          "note": "What sort of effect it is. A client frames 3, 5, 7 to 12, 18, 19, 21 to 25 and 27 to 31 as harmful and any other as helpful.",
+          "values": {
+            "0": {
+              "name": "internal",
+              "note": "It shows no icon."
+            },
+            "1": {
+              "name": "aura",
+              "note": "It shows no countdown."
+            },
+            "2": {
+              "name": "combatEnhancer"
+            },
+            "3": {
+              "name": "combatDehancer"
+            },
+            "4": {
+              "name": "spellShield"
+            },
+            "5": {
+              "name": "stun"
+            },
+            "6": {
+              "name": "invisibility"
+            },
+            "7": {
+              "name": "silence"
+            },
+            "8": {
+              "name": "taunt"
+            },
+            "9": {
+              "name": "polymorph"
+            },
+            "10": {
+              "name": "slow"
+            },
+            "11": {
+              "name": "root"
+            },
+            "12": {
+              "name": "damage"
+            },
+            "13": {
+              "name": "heal"
+            },
+            "14": {
+              "name": "haste"
+            },
+            "15": {
+              "name": "spellImmunity"
+            },
+            "16": {
+              "name": "physicalImmunity"
+            },
+            "17": {
+              "name": "invulnerability"
+            },
+            "18": {
+              "name": "sleep"
+            },
+            "19": {
+              "name": "nearSight"
+            },
+            "20": {
+              "name": "frenzy"
+            },
+            "21": {
+              "name": "fear"
+            },
+            "22": {
+              "name": "charm"
+            },
+            "23": {
+              "name": "poison"
+            },
+            "24": {
+              "name": "suppression"
+            },
+            "25": {
+              "name": "blind"
+            },
+            "26": {
+              "name": "counter",
+              "note": "Its icon shows the number EffectCounter gives."
+            },
+            "27": {
+              "name": "shred"
+            },
+            "28": {
+              "name": "flee"
+            },
+            "29": {
+              "name": "knockUp"
+            },
+            "30": {
+              "name": "knockBack"
+            },
+            "31": {
+              "name": "disarm"
+            }
+          }
         },
         {
           "name": "effect",
@@ -2119,7 +2505,108 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of effect it is."
+          "note": "What sort of effect it is. A client frames 3, 5, 7 to 12, 18, 19, 21 to 25 and 27 to 31 as harmful and any other as helpful.",
+          "values": {
+            "0": {
+              "name": "internal",
+              "note": "It shows no icon."
+            },
+            "1": {
+              "name": "aura",
+              "note": "It shows no countdown."
+            },
+            "2": {
+              "name": "combatEnhancer"
+            },
+            "3": {
+              "name": "combatDehancer"
+            },
+            "4": {
+              "name": "spellShield"
+            },
+            "5": {
+              "name": "stun"
+            },
+            "6": {
+              "name": "invisibility"
+            },
+            "7": {
+              "name": "silence"
+            },
+            "8": {
+              "name": "taunt"
+            },
+            "9": {
+              "name": "polymorph"
+            },
+            "10": {
+              "name": "slow"
+            },
+            "11": {
+              "name": "root"
+            },
+            "12": {
+              "name": "damage"
+            },
+            "13": {
+              "name": "heal"
+            },
+            "14": {
+              "name": "haste"
+            },
+            "15": {
+              "name": "spellImmunity"
+            },
+            "16": {
+              "name": "physicalImmunity"
+            },
+            "17": {
+              "name": "invulnerability"
+            },
+            "18": {
+              "name": "sleep"
+            },
+            "19": {
+              "name": "nearSight"
+            },
+            "20": {
+              "name": "frenzy"
+            },
+            "21": {
+              "name": "fear"
+            },
+            "22": {
+              "name": "charm"
+            },
+            "23": {
+              "name": "poison"
+            },
+            "24": {
+              "name": "suppression"
+            },
+            "25": {
+              "name": "blind"
+            },
+            "26": {
+              "name": "counter",
+              "note": "Its icon shows the number EffectCounter gives."
+            },
+            "27": {
+              "name": "shred"
+            },
+            "28": {
+              "name": "flee"
+            },
+            "29": {
+              "name": "knockUp"
+            },
+            "30": {
+              "name": "knockBack"
+            },
+            "31": {
+              "name": "disarm"
+            }
+          }
         },
         {
           "name": "effect",
@@ -2195,7 +2682,108 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of effect it is."
+          "note": "What sort of effect it is. A client frames 3, 5, 7 to 12, 18, 19, 21 to 25 and 27 to 31 as harmful and any other as helpful.",
+          "values": {
+            "0": {
+              "name": "internal",
+              "note": "It shows no icon."
+            },
+            "1": {
+              "name": "aura",
+              "note": "It shows no countdown."
+            },
+            "2": {
+              "name": "combatEnhancer"
+            },
+            "3": {
+              "name": "combatDehancer"
+            },
+            "4": {
+              "name": "spellShield"
+            },
+            "5": {
+              "name": "stun"
+            },
+            "6": {
+              "name": "invisibility"
+            },
+            "7": {
+              "name": "silence"
+            },
+            "8": {
+              "name": "taunt"
+            },
+            "9": {
+              "name": "polymorph"
+            },
+            "10": {
+              "name": "slow"
+            },
+            "11": {
+              "name": "root"
+            },
+            "12": {
+              "name": "damage"
+            },
+            "13": {
+              "name": "heal"
+            },
+            "14": {
+              "name": "haste"
+            },
+            "15": {
+              "name": "spellImmunity"
+            },
+            "16": {
+              "name": "physicalImmunity"
+            },
+            "17": {
+              "name": "invulnerability"
+            },
+            "18": {
+              "name": "sleep"
+            },
+            "19": {
+              "name": "nearSight"
+            },
+            "20": {
+              "name": "frenzy"
+            },
+            "21": {
+              "name": "fear"
+            },
+            "22": {
+              "name": "charm"
+            },
+            "23": {
+              "name": "poison"
+            },
+            "24": {
+              "name": "suppression"
+            },
+            "25": {
+              "name": "blind"
+            },
+            "26": {
+              "name": "counter",
+              "note": "Its icon shows the number EffectCounter gives."
+            },
+            "27": {
+              "name": "shred"
+            },
+            "28": {
+              "name": "flee"
+            },
+            "29": {
+              "name": "knockUp"
+            },
+            "30": {
+              "name": "knockBack"
+            },
+            "31": {
+              "name": "disarm"
+            }
+          }
         },
         {
           "name": "effect",
@@ -2271,7 +2859,108 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of effect it is."
+          "note": "What sort of effect it is. A client frames 3, 5, 7 to 12, 18, 19, 21 to 25 and 27 to 31 as harmful and any other as helpful.",
+          "values": {
+            "0": {
+              "name": "internal",
+              "note": "It shows no icon."
+            },
+            "1": {
+              "name": "aura",
+              "note": "It shows no countdown."
+            },
+            "2": {
+              "name": "combatEnhancer"
+            },
+            "3": {
+              "name": "combatDehancer"
+            },
+            "4": {
+              "name": "spellShield"
+            },
+            "5": {
+              "name": "stun"
+            },
+            "6": {
+              "name": "invisibility"
+            },
+            "7": {
+              "name": "silence"
+            },
+            "8": {
+              "name": "taunt"
+            },
+            "9": {
+              "name": "polymorph"
+            },
+            "10": {
+              "name": "slow"
+            },
+            "11": {
+              "name": "root"
+            },
+            "12": {
+              "name": "damage"
+            },
+            "13": {
+              "name": "heal"
+            },
+            "14": {
+              "name": "haste"
+            },
+            "15": {
+              "name": "spellImmunity"
+            },
+            "16": {
+              "name": "physicalImmunity"
+            },
+            "17": {
+              "name": "invulnerability"
+            },
+            "18": {
+              "name": "sleep"
+            },
+            "19": {
+              "name": "nearSight"
+            },
+            "20": {
+              "name": "frenzy"
+            },
+            "21": {
+              "name": "fear"
+            },
+            "22": {
+              "name": "charm"
+            },
+            "23": {
+              "name": "poison"
+            },
+            "24": {
+              "name": "suppression"
+            },
+            "25": {
+              "name": "blind"
+            },
+            "26": {
+              "name": "counter",
+              "note": "Its icon shows the number EffectCounter gives."
+            },
+            "27": {
+              "name": "shred"
+            },
+            "28": {
+              "name": "flee"
+            },
+            "29": {
+              "name": "knockUp"
+            },
+            "30": {
+              "name": "knockBack"
+            },
+            "31": {
+              "name": "disarm"
+            }
+          }
         },
         {
           "name": "effect",
@@ -2348,7 +3037,108 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of effect it is."
+          "note": "What sort of effect it is. A client frames 3, 5, 7 to 12, 18, 19, 21 to 25 and 27 to 31 as harmful and any other as helpful.",
+          "values": {
+            "0": {
+              "name": "internal",
+              "note": "It shows no icon."
+            },
+            "1": {
+              "name": "aura",
+              "note": "It shows no countdown."
+            },
+            "2": {
+              "name": "combatEnhancer"
+            },
+            "3": {
+              "name": "combatDehancer"
+            },
+            "4": {
+              "name": "spellShield"
+            },
+            "5": {
+              "name": "stun"
+            },
+            "6": {
+              "name": "invisibility"
+            },
+            "7": {
+              "name": "silence"
+            },
+            "8": {
+              "name": "taunt"
+            },
+            "9": {
+              "name": "polymorph"
+            },
+            "10": {
+              "name": "slow"
+            },
+            "11": {
+              "name": "root"
+            },
+            "12": {
+              "name": "damage"
+            },
+            "13": {
+              "name": "heal"
+            },
+            "14": {
+              "name": "haste"
+            },
+            "15": {
+              "name": "spellImmunity"
+            },
+            "16": {
+              "name": "physicalImmunity"
+            },
+            "17": {
+              "name": "invulnerability"
+            },
+            "18": {
+              "name": "sleep"
+            },
+            "19": {
+              "name": "nearSight"
+            },
+            "20": {
+              "name": "frenzy"
+            },
+            "21": {
+              "name": "fear"
+            },
+            "22": {
+              "name": "charm"
+            },
+            "23": {
+              "name": "poison"
+            },
+            "24": {
+              "name": "suppression"
+            },
+            "25": {
+              "name": "blind"
+            },
+            "26": {
+              "name": "counter",
+              "note": "Its icon shows the number EffectCounter gives."
+            },
+            "27": {
+              "name": "shred"
+            },
+            "28": {
+              "name": "flee"
+            },
+            "29": {
+              "name": "knockUp"
+            },
+            "30": {
+              "name": "knockBack"
+            },
+            "31": {
+              "name": "disarm"
+            }
+          }
         },
         {
           "name": "effect",
@@ -2424,7 +3214,108 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of effect it is."
+          "note": "What sort of effect it is. A client frames 3, 5, 7 to 12, 18, 19, 21 to 25 and 27 to 31 as harmful and any other as helpful.",
+          "values": {
+            "0": {
+              "name": "internal",
+              "note": "It shows no icon."
+            },
+            "1": {
+              "name": "aura",
+              "note": "It shows no countdown."
+            },
+            "2": {
+              "name": "combatEnhancer"
+            },
+            "3": {
+              "name": "combatDehancer"
+            },
+            "4": {
+              "name": "spellShield"
+            },
+            "5": {
+              "name": "stun"
+            },
+            "6": {
+              "name": "invisibility"
+            },
+            "7": {
+              "name": "silence"
+            },
+            "8": {
+              "name": "taunt"
+            },
+            "9": {
+              "name": "polymorph"
+            },
+            "10": {
+              "name": "slow"
+            },
+            "11": {
+              "name": "root"
+            },
+            "12": {
+              "name": "damage"
+            },
+            "13": {
+              "name": "heal"
+            },
+            "14": {
+              "name": "haste"
+            },
+            "15": {
+              "name": "spellImmunity"
+            },
+            "16": {
+              "name": "physicalImmunity"
+            },
+            "17": {
+              "name": "invulnerability"
+            },
+            "18": {
+              "name": "sleep"
+            },
+            "19": {
+              "name": "nearSight"
+            },
+            "20": {
+              "name": "frenzy"
+            },
+            "21": {
+              "name": "fear"
+            },
+            "22": {
+              "name": "charm"
+            },
+            "23": {
+              "name": "poison"
+            },
+            "24": {
+              "name": "suppression"
+            },
+            "25": {
+              "name": "blind"
+            },
+            "26": {
+              "name": "counter",
+              "note": "Its icon shows the number EffectCounter gives."
+            },
+            "27": {
+              "name": "shred"
+            },
+            "28": {
+              "name": "flee"
+            },
+            "29": {
+              "name": "knockUp"
+            },
+            "30": {
+              "name": "knockBack"
+            },
+            "31": {
+              "name": "disarm"
+            }
+          }
         },
         {
           "name": "effect",

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SurrenderStatus",
+  "version": "3.01.0.1",
+  "note": "Laid out as a 3.01.0.1 client takes it.",
+  "bytes": "a50000000000030264000000",
+  "fields": {
+    "command": 165,
+    "netId": 0,
+    "reason": 0,
+    "inFavour": 3,
+    "against": 2,
+    "side": 100
+  }
+}

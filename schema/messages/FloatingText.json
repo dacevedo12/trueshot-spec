@@ -1154,7 +1154,90 @@
         {
           "name": "style",
           "type": "u32",
-          "note": "Which style of floating text."
+          "note": "Which style of floating text.",
+          "values": {
+            "0": {
+              "name": "invulnerable"
+            },
+            "1": {
+              "name": "special"
+            },
+            "2": {
+              "name": "heal"
+            },
+            "3": {
+              "name": "manaGained"
+            },
+            "4": {
+              "name": "manaLost"
+            },
+            "5": {
+              "name": "dodge"
+            },
+            "6": {
+              "name": "critical"
+            },
+            "7": {
+              "name": "experience"
+            },
+            "8": {
+              "name": "gold"
+            },
+            "9": {
+              "name": "levelUp"
+            },
+            "10": {
+              "name": "disabled"
+            },
+            "11": {
+              "name": "questReceived"
+            },
+            "12": {
+              "name": "questComplete"
+            },
+            "13": {
+              "name": "score"
+            },
+            "14": {
+              "name": "physicalDamage"
+            },
+            "15": {
+              "name": "magicalDamage"
+            },
+            "16": {
+              "name": "trueDamage"
+            },
+            "17": {
+              "name": "enemyPhysicalDamage"
+            },
+            "18": {
+              "name": "enemyMagicalDamage"
+            },
+            "19": {
+              "name": "enemyTrueDamage"
+            },
+            "20": {
+              "name": "enemyCritical"
+            },
+            "21": {
+              "name": "countdown"
+            },
+            "22": {
+              "name": "onMyWay"
+            },
+            "23": {
+              "name": "absorbed"
+            },
+            "24": {
+              "name": "oldDamage"
+            },
+            "25": {
+              "name": "oldCritical"
+            },
+            "26": {
+              "name": "debug"
+            }
+          }
         },
         {
           "name": "text",
@@ -1604,7 +1687,97 @@
         {
           "name": "style",
           "type": "u32",
-          "note": "Which style of floating text."
+          "note": "Which style of floating text. A client does not check the value, so a server sends none above 28.",
+          "values": {
+            "0": {
+              "name": "invulnerable"
+            },
+            "1": {
+              "name": "special"
+            },
+            "2": {
+              "name": "heal"
+            },
+            "3": {
+              "name": "manaGained"
+            },
+            "4": {
+              "name": "manaLost"
+            },
+            "5": {
+              "name": "dodge"
+            },
+            "6": {
+              "name": "physicalCritical"
+            },
+            "7": {
+              "name": "magicalCritical"
+            },
+            "8": {
+              "name": "trueCritical"
+            },
+            "9": {
+              "name": "experience"
+            },
+            "10": {
+              "name": "gold"
+            },
+            "11": {
+              "name": "levelUp"
+            },
+            "12": {
+              "name": "disabled"
+            },
+            "13": {
+              "name": "questReceived"
+            },
+            "14": {
+              "name": "questComplete"
+            },
+            "15": {
+              "name": "score"
+            },
+            "16": {
+              "name": "physicalDamage"
+            },
+            "17": {
+              "name": "magicalDamage"
+            },
+            "18": {
+              "name": "trueDamage"
+            },
+            "19": {
+              "name": "enemyPhysicalDamage"
+            },
+            "20": {
+              "name": "enemyMagicalDamage"
+            },
+            "21": {
+              "name": "enemyTrueDamage"
+            },
+            "22": {
+              "name": "enemyPhysicalCritical"
+            },
+            "23": {
+              "name": "enemyMagicalCritical"
+            },
+            "24": {
+              "name": "enemyTrueCritical"
+            },
+            "25": {
+              "name": "countdown"
+            },
+            "26": {
+              "name": "onMyWay"
+            },
+            "27": {
+              "name": "absorbed"
+            },
+            "28": {
+              "name": "debug",
+              "note": "A client draws nothing for it."
+            }
+          }
         },
         {
           "name": "length",
