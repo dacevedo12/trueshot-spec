@@ -1796,7 +1796,7 @@
           "note": "The name the client loads its art and sound under."
         }
       ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client removes no object first. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
     },
     {
       "from": "1.0.0.141",
@@ -2545,7 +2545,7 @@
           ]
         }
       ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes an object holding that id that SoftReconnect has marked. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
     },
     {
       "from": "3.04.0.78",
@@ -2642,7 +2642,7 @@
           ]
         }
       ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes an object holding that id that SoftReconnect has marked. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
     },
     {
       "from": "3.6.0.388",
@@ -2739,7 +2739,7 @@
           ]
         }
       ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes an object holding that id that SoftReconnect has marked. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
     },
     {
       "from": "3.7.0.328",
@@ -2938,7 +2938,7 @@
           ]
         }
       ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes any object holding that id. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. A client first removes an object holding that id that SoftReconnect has marked. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
     },
     {
       "from": "3.11.0.306",

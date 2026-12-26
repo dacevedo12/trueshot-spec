@@ -407,15 +407,21 @@ naming a unit, an owner or a target carry one too.
 > [Leaving and coming back](match.md#leaving-and-coming-back) says what a client
 > drops while it resynchronises.
 
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> A create message for a net id a client holds removes nothing: both objects stand, and messages naming the id in a field reach the new one.
+
 <!-- holds from 1.0.0.147 up to 1.0.0.148, from 1.0.0.154 up to 3.01.0.1 -->
 
 > **In 1.0.0.147, 1.0.0.154**
 >
 > A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, and some messages, `Replication` among them, reach the new one. Outside a soft reconnect, a `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
 
-<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78 -->
 
-> **In 1.0.0.150**
+> **In 1.0.0.150, 3.03**
 >
 > A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, `EnterSight` and `EnterLocalSight` reach the old one, and some messages reach the new one. Outside a soft reconnect, a `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
 
@@ -437,7 +443,7 @@ naming a unit, an owner or a target carry one too.
 >
 > `SpawnFromBarracks`, `SpawnPet`, `CreateChampion`, `CreateNeutral`,
 > `SpawnUnit`, `CreateTurret`, `SpawnBot`, `MapProp` and `SpawnMarker` first
-> remove any object holding the net id, and the object they create takes it.
+> remove an object holding the net id that `SoftReconnect` has marked, and the new object takes it. One it has not marked stays: both objects stand, and some messages reach the new one. Outside a soft reconnect, a `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -791,7 +797,7 @@ A server MUST name each object a map holds by the identifier its name gives, but
 
 > **In 3.10**
 >
-> A `CreateTurret` naming no turret makes none, but still removes any object holding the net id.
+> A `CreateTurret` naming no turret makes none, but still removes an object holding its net id that `SoftReconnect` has marked.
 
 <!-- holds from 3.10.0.237 up to 3.13.0.399 -->
 
@@ -1162,14 +1168,6 @@ whose own definition says what it does for one.
 > `SpawnPet` takes the net id in its header for the new pet, but does nothing
 > where the owner its body names is not held.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> `SpawnPet` takes the net id in its header for the new pet. Where the owner its
-> body names is not held it creates nothing, but still removes any object
-> holding that net id.
-
 <!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
 
 > **In 4.2**
@@ -1226,9 +1224,9 @@ whose own definition says what it does for one.
 > A client fails on a `RegionMoved` naming a region it does not hold, one whose
 > lifetime has run out included, and a server MUST NOT send one.
 
-<!-- holds from 1.0.0.150 up to 1.0.0.151, from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 1.0.0.150, 4.17**
+> **In 1.0.0.150, 3.10, 4.17**
 >
 > `SpawnPet` takes the net id in its header for the new pet. Where the owner its body names is not held it creates nothing, but still removes an object holding that net id where `SoftReconnect` has marked it.
 
