@@ -785,8 +785,7 @@ A server MUST name each object a map holds by the identifier its name gives, but
 
 > **In 3.13**
 >
-> `CreateTurret` matches a turret's name exactly, case included. One naming no
-> turret removes any object holding its net id, and nothing takes the id.
+> `CreateTurret` matches a turret's name exactly, case included. One naming no turret removes an object holding its net id that `SoftReconnect` has marked, and nothing takes the id.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -803,8 +802,7 @@ A server MUST name each object a map holds by the identifier its name gives, but
 > **In 4.20**
 >
 > `CreateTurret` names a turret by its own name, which is its building's with `_A` after it,
-> matched exactly, case included. One naming no turret removes any object
-> holding its net id, and nothing takes the id.
+> matched exactly, case included. One naming no turret removes an object holding its net id that `SoftReconnect` has marked, and nothing takes the id.
 
 ## What a client holds
 
@@ -1167,11 +1165,23 @@ whose own definition says what it does for one.
 >
 > `EnterSight` and `EnterLocalSight` act on the messages they carry whether or not the client holds the unit they name. Where it still does not hold the unit after them, what follows them, a path included, is lost.
 
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> Where several paths wait for one net id, the unit ends on the oldest, so a server SHOULD send only one before the unit exists.
+
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
 >
 > A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is applied once an object takes that net id, and its `WaypointAck` is sent as usual. Where several wait for one net id, the unit can end on an older one, so a server SHOULD send only one before the unit exists.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A particle bound to a unit the client does not hold is kept, and shows once the client holds that unit, unless its group's flags hold 8.
 
 <!-- holds from 4.4.0.1858 up to 4.17.0.233, from 4.18.0.271 up to 4.21.0.0 -->
 
@@ -1208,9 +1218,7 @@ whose own definition says what it does for one.
 
 > **In 4.20**
 >
-> A `SpawnPet` first removes any object holding its net id, and then creates
-> nothing where the owner its body names is not held. One whose header names
-> the owner itself removes the owner and creates no pet.
+> A `SpawnPet` creates nothing where the owner its body names is not held.
 
 [Ordering](ordering.md#across-channels) says what becomes of any other message
 that arrives before the message creating what it names.

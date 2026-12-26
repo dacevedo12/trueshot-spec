@@ -92,6 +92,12 @@ says whether it is a summoner spell. `SpellNumbers` carries no flag either: whic
 >
 > A cast's slot also takes 255, for a cast from no slot.
 
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> Such a cast spends its cost and starts no cooldown. Where the caster is already casting, it takes effect at once and the other goes on.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127,
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,

@@ -1699,7 +1699,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 16 to 17 | Flat and percent reduction of the spell damage it takes                                                | measured |
 > | 1     | 18       | A multiplier on how fast it strikes                                                                    | measured |
 > | 1     | 19       | A flat addition to how far from the champion an aimed spell's point is allowed to land                 | measured |
-> | 1     | 20       | A modifier on its cooldowns                                                                            | measured |
+> | 1     | 20       | A modifier on its cooldowns, below 0 to shorten them                                                   | measured |
 > | 1     | 21       | When its passive's cooldown ends, as a moment on the match clock                                       | measured |
 > | 1     | 22       | How long its passive's cooldown lasts in all                                                           | measured |
 > | 1     | 23 to 24 | How much armour it cuts through, flat then as the share left standing                                  | measured |
@@ -2824,6 +2824,8 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
+> | 1     | 0      | Health as it stands                                         | measured |
+> | 1     | 1      | The greatest health it can have                             | measured |
 > | 1     | 2      | Whether the prop is proof against harm                      | counted  |
 > | 3     | 0 to 1 | Flat and percent additions to how far it sees               | measured |
 > | 3     | 2      | How fast it moves                                           | measured |

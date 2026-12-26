@@ -686,7 +686,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of effect it is. A client frames 3, 4, 6 to 11, 17, 18 and 20 to 24 as harmful and any other as helpful.",
+          "note": "What sort of effect it is. A client frames 3, 4, 6 to 11, 17, 18 and 20 to 24 as harmful and any other as helpful. For 25, a client shows one charge fewer than count.",
           "values": {
             "0": {
               "name": "internal",

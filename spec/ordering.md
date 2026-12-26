@@ -25,7 +25,7 @@ Nothing orders one channel against another.
 
 > **In 1.0.0.150, 3.10, 4.4–4.20**
 >
-> A client acts on game messages in the order they arrive, whichever channel they arrive on, and holds none back for later but the paths [Objects and identifiers](objects.md) names.
+> A client acts on game messages in the order they arrive, whichever channel they arrive on, and holds none back for later but what [Objects and identifiers](objects.md) names.
 
 A message that arrives before the message creating what it names is lost, but for what [Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold) says. So:
 

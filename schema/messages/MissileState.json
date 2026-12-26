@@ -3455,7 +3455,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.133",
@@ -3910,7 +3910,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.141",
@@ -4834,7 +4834,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.7.0.328",
@@ -5349,12 +5349,12 @@
         {
           "name": "facingX",
           "type": "f32",
-          "note": "Which way the missile points, along one ground axis."
+          "note": "Which way the missile points, along one ground axis. For a missile that circles, its distance from the centre."
         },
         {
           "name": "facingY",
           "type": "f32",
-          "note": "Which way the missile points, in height."
+          "note": "Which way the missile points, in height. For a missile that circles, its angle around the centre."
         },
         {
           "name": "facingZ",
@@ -5454,7 +5454,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
+              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing. Only a missile that flies straight takes it, and then flies to where casterAt is."
             },
             {
               "name": "unused",
@@ -5470,7 +5470,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.11.0.306",
@@ -5634,7 +5634,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.13.0.399",
@@ -5798,7 +5798,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies on walkable ground, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "4.5.0.260",

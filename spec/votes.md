@@ -107,12 +107,6 @@
 > is
 > on the field.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> A client opens no panel for a vote called while the match is paused.
-
 <!-- holds from 3.01.0.1 up to 4.21.0.0 -->
 
 > **In 3.01–4.20**

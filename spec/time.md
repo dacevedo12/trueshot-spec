@@ -352,7 +352,7 @@ which the match began.
 > stays dead, how long an object lives, and how long a client waits before
 > removing a dead unit (see [Objects and identifiers](objects.md)) run on it. A
 > server that runs a match at other than normal speed MUST send `GameSpeed`
-> with that speed, or those durations run apart from its own.
+> with that speed, or those durations run apart from its own. It MUST NOT send a speed of 0: the clock stops, and neither a later `GameSpeed` nor `Resumed` starts it again.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 

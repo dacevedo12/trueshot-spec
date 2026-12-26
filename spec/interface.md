@@ -320,6 +320,12 @@
 > ignore it. It acts on a lock at once only where the message's mask is exactly
 > one of 1, 4, 8, 16, 32 or 128.
 
+<!-- holds from 3.03.0.198 up to 4.4.0.1858, from 4.5.0.260 up to 4.18.0.271 -->
+
+> **In 3.03–4.3, 4.5–4.17**
+>
+> A `Resumed` that ends the hold at once clears every lock but the chat lock, whether or not the match was on hold, so a server SHOULD send again any it means to last.
+
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**

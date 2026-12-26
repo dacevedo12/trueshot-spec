@@ -773,6 +773,12 @@ A run carries:
 >
 > A server SHOULD send `EnterLocalSight` for each unit, the player's own champion aside, whose health bar that player is to see.
 
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 1.0.0.126, 3.10, 3.13, 4.4–4.20**
+>
+> The player's own champion needs an `EnterLocalSight` too before a client shows any text over it.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 4.4.0.1858 up to 4.21.0.0 -->
 
 > **In 1.0.0.126, 1.0.0.132, 4.4–4.20**
@@ -976,6 +982,6 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 4.17**
 >
-> Between `ClientReady` and `StartGame` a client acts on every message as it does in play, taking what has arrived, in order, every half a second. A `StartGame` arriving once play has begun changes nothing.
+> Between `ClientReady` and `StartGame` a client acts on every message as it does in play, `Chat` aside, which it drops, taking what has arrived, in order, every half a second. A `StartGame` arriving once play has begun changes nothing.
 
 <!-- messages -->

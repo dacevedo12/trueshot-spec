@@ -41,6 +41,12 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > Its items change only the slots they name, champions included. None at all changes nothing; an entry whose own count is zero empties its slot.
 
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A slot it names loses the cooldown running on it, so a server states that cooldown again.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
@@ -126,6 +132,24 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > The bar shows the health `EnterLocalSight` carries, until a `Replication` batch changes it. Except over a turret, a bar needs a health of at least 0.01.
 
+<!-- holds from 1.0.0.126 up to 1.0.0.133 -->
+
+> **In 1.0.0.126–1.0.0.132**
+>
+> `HealthBar` hides neither a minion's bar nor a monster's.
+
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+
+> **In 1.0.0.126–4.20**
+>
+> `HealthBar` does not hide a turret's bar.
+
+<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+
+> **In 1.0.0.110–4.20**
+>
+> A client draws no bar over a minion, a monster or a turret that nothing is allowed to aim at, nor over a turret its player's side is not allowed to aim at.
+
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
 > **In 1.0.0.126–4.20**
@@ -184,6 +208,12 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > **In 1.0.0.140–4.20**
 >
 > A server sends `ParticleEnterTeamSight` as a particle comes into a side's view and `ParticleLeaveTeamSight` as one leaves it.
+
+<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+
+> **In 1.0.0.140–4.20**
+>
+> Neither changes what a player sees in a live match: to take a particle away, a server sends `KillParticle`.
 
 <!-- holds from 0.8.13.26 up to 0.9.25.36, from 3.10.0.237 up to 4.21.0.0 -->
 
@@ -266,16 +296,13 @@ A region is a patch of ground with sight of its own.
 
 > **In 0.8.13.26–4.17**
 >
-> A region can reveal hidden units within it. A region granting sight has a
-> client clear its map's cover over it.
+> A region granting sight has a client clear its map's cover over it.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
 >
-> Whether a region can reveal hidden units within it is not recorded. Whether a
-> region granting sight has a client clear its map's cover over it is not
-> recorded.
+> A region of the player's side has a client clear its map's cover over it. One that follows a unit the client holds does so only while that unit is in sight, and never for a unit of side 300. A region reveals no hidden unit.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.18.0.271 -->
@@ -560,18 +587,14 @@ A client also acts on what it is told about a unit it holds but cannot see:
 
 > **In 3.10**
 >
-> While `LeaveLocalSight` has its own champion out of its local sight, until an
-> `EnterLocalSight` brings it back, a client drops `UnitText` naming that
-> champion and shows no healing numbers over it.
+> A client shows no `FloatingText` or `UnitText` over a unit not in its local sight, its own champion included: one no `EnterLocalSight` has brought in, or one `LeaveLocalSight` has taken out. It shows no healing numbers over its own champion while `LeaveLocalSight` has that champion out.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700 -->
 
 > **In 3.13**
 >
 > A client shows no new `UnitText`, `FloatingText` in slot 0 or healing numbers
-> over a unit `LeaveLocalSight` has taken out of its local sight, its own
-> champion included, until an `EnterLocalSight` brings it back. Text already
-> shown stays.
+> over a unit not in its local sight, its own champion included: one no `EnterLocalSight` has brought in, or one `LeaveLocalSight` has taken out. Text already shown stays.
 
 <!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
 

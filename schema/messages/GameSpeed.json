@@ -626,7 +626,7 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast, 1 being normal. A client keeps it between 0 and 10, except while it plays a replay."
+          "note": "How fast, 1 being normal. A client keeps it between 0 and 10, except while it plays a replay. Zero stops the clock, and a later GameSpeed does not start it again."
         }
       ],
       "note": "A client shows the new speed over its champion. Sent while paused, it takes effect on resuming."

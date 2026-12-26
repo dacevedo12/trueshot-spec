@@ -1356,7 +1356,7 @@
           "note": "The level it starts at."
         }
       ],
-      "note": "It arrives on its own and also inside EnterSight. A client does not read the header: the unit is the one named below, and any object holding its net id is removed first."
+      "note": "It arrives on its own and also inside EnterSight. A client does not read the header: the unit is the one named below, and an object holding its net id that SoftReconnect has marked is removed first."
     }
   ]
 }

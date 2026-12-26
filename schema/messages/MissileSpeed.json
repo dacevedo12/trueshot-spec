@@ -91,7 +91,7 @@
         {
           "name": "speed",
           "type": "f32",
-          "note": "What is added to the missile's speed, once, in world units a second, as MissileState's speedChange."
+          "note": "What is added to the missile's speed, once, in world units a second, as MissileState's speedChange. It has no effect on a missile that circles or hops from target to target."
         },
         {
           "name": "delay",

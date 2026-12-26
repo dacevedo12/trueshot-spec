@@ -1022,7 +1022,7 @@
         {
           "name": "localized",
           "type": "u8",
-          "note": "Whether the text is a phrase to show as it stands, or a key naming one the receiving end looks up and fills in from the parameters. Both ends send it clear."
+          "note": "Zero where the text is to be shown as it stands; any other value where it is a key naming a phrase the receiving end looks up. Both ends send zero."
         },
         {
           "name": "audience",
@@ -1051,7 +1051,7 @@
           "name": "params",
           "type": "bytes",
           "size": 32,
-          "note": "Thirty two bytes holding text that fills in a key, ended by a zero byte within them. The bytes after that zero byte carry no meaning, so two messages otherwise alike can differ in them."
+          "note": "Thirty two bytes holding the text a client puts in place of each %s in the line, a key or not, ended by a zero byte within them. The bytes after that zero byte carry no meaning, so two messages otherwise alike can differ in them."
         },
         {
           "name": "text",
@@ -1066,7 +1066,8 @@
           "size": 1,
           "note": "A zero byte closing the text."
         }
-      ]
+      ],
+      "note": "A client drops a line a bot's champion speaks unless its text is a key the client knows."
     },
     {
       "from": "4.18.0.271",

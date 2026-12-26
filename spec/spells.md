@@ -231,12 +231,9 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 >
 > A client shows the new level `SpellUpgraded` carries.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
-     from 1.0.0.74 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.141,
-     from 1.0.0.150 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
-     from 3.13.0.399 up to 4.18.0.271 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.141, from 1.0.0.150 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 4.21.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.126, 1.0.0.132–1.0.0.140, 1.0.0.150–3.6, 3.10, 3.13–4.17**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.126, 1.0.0.132–1.0.0.140, 1.0.0.150–3.6, 3.10, 3.13–4.20**
 >
 > A client spends the point as it sends `UpgradeSpell`.
 
@@ -418,6 +415,24 @@ A missile is named by its own id.
 >
 > A casting that throws a missile gives it its id, as `missile` in the record. A server MUST give an id no object holds, and not zero. Where a `MissileState` makes a missile, its header and its record MUST carry the same id.
 
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> A casting from slots 43 to 59 that is no attack and has `how.forced` clear lets go as it arrives, with no wind-up.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 1.0.0.126, 4.4**
+>
+> A client throws no missile for a casting whose `elapsed` covers its whole wind-up.
+
+<!-- holds from 1.0.0.110 up to 3.11.0.306 -->
+
+> **In 1.0.0.110–3.10**
+>
+> Where one casting throws a missile at each of several targets, all of them take the id its record gives, and a later message naming that id reaches only the last.
+
 <!-- holds from 1.0.0.119 up to 4.21.0.0 -->
 
 > **In 1.0.0.119–4.20**
@@ -453,6 +468,12 @@ A missile is named by its own id.
 > **In 4.17–4.20**
 >
 > A client flies a missile on its own and ends it as it reaches the unit it was sent at, or the end of its path. It ends one whose caster it does not hold. `MissileHits` plays the strike on each unit it lists, for a missile that flies straight or circles, and ends nothing; `DestroyMissile` ends the missile without a strike.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A missile that circles ends as the lifetime in its data runs out. Where the data gives none, only `DestroyMissile` ends it.
 
 <!-- holds from 3.14.0.700 up to 4.11.0.386 -->
 

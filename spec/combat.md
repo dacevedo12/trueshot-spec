@@ -413,7 +413,7 @@ A server reports damage with `Damage`.
 
 > **In 4.17**
 >
-> A client counts a champion's kill from the `UnitDied` or `ChampionDied` that puts the champion down. A `ClientEvent` `died` or `championKillCounted` about the same death counts it again, so a server SHOULD NOT send either. `ChampionStats` replaces the count of kills, but not the count of kills in a row.
+> A client counts a champion's kill from the `UnitDied` or `ChampionDied` that puts the champion down. A `ClientEvent` `died`, `championKillCounted`, `minionKilled` or `monsterKilled` about the same death counts it again, so a server SHOULD NOT send any of them. `ChampionStats` replaces the count of kills, but not the count of kills in a row.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
@@ -535,6 +535,12 @@ A server reports damage with `Damage`.
 > **In 1.0.0.145–4.17**
 >
 > After `Revived`, a server sends the batch that states the champion's health and resource, and a `WaypointGroup` that stands it where it came back.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> The champion's other values are back at their base until a batch states them, so a server states those too.
 
 <!-- holds from 4.15.0.238 up to 4.20.0.315 -->
 
