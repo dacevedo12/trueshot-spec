@@ -7,6 +7,7 @@ import type { Values } from "../../../scripts/codec.ts";
 import { layoutsOf, setup } from "../src/client.ts";
 import { Match } from "../src/match.ts";
 import type { Session } from "../src/session.ts";
+import { show as showAt } from "../src/units.ts";
 
 const s = setup();
 const layouts = s === undefined ? undefined : layoutsOf(s);
@@ -18,27 +19,8 @@ const soft = layouts?.messages.has("SoftReconnect") === true;
 const resync = !soft && layouts?.messages.has("ResyncEnded") === true;
 const runs = nested === true && (soft || resync);
 
-const AT = { x: 1500, z: 1500 };
 const LOST = 0x4000_0077;
 const sleep = (ms: number): Promise<void> => Bun.sleep(ms);
-
-// The view's own values, all zero: no shields, no other look, nothing looked at
-// and no stacked effects. A layout that lacks one of them ignores it.
-const PLAIN: Values = {
-  hasShields: 0,
-  appearanceCount: 0,
-  appearance: [],
-  lookingAt: 0,
-  lookKind: 0,
-  lookX: 0,
-  lookY: 0,
-  lookZ: 0,
-  effectStackCount: 0,
-  effectStacks: [],
-  targetsClient: 0,
-  targetable: 1,
-  targetableToTeam: 4_294_967_295,
-};
 
 // Which half of the pair: 1 marks and 0 removes where the stage is a value of
 // its own, and 0 marks and 1 removes where it is two bits (spec/objects.md).
@@ -49,35 +31,12 @@ const stage = (half: "mark" | "remove"): Values =>
     ? { stage: { stage: half === "mark" ? 0 : 1 } }
     : { stage: half === "mark" ? 1 : 0 };
 
-// A champion standing in view, whole.
-const standing = (unit: number, syncId: number): Values => ({
-  netId: unit,
-  unit,
-  view: {
-    ...PLAIN,
-    movementState: {
-      movementKind: 3,
-      syncId,
-      atX: AT.x,
-      atZ: AT.z,
-      facingX: 1,
-      facingZ: 0,
-    },
-  },
-});
-
 describe.skipIf(!runs)("return", () => {
   let match: Match;
   let returned: Session | undefined;
 
   const show = (session: Session, syncId: number): void => {
-    const unit = match.seat.netId;
-    session.send("EnterSight", standing(unit, syncId));
-    session.send("EnterLocalSight", {
-      netId: unit,
-      unit,
-      vitals: { maxHealth: 500, health: 400 },
-    });
+    showAt(session, match.seat.netId, syncId, { x: 1500, z: 1500 });
   };
 
   // A client answers a batch only where it holds every unit the batch names

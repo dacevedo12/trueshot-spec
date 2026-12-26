@@ -143,8 +143,13 @@ const file = join(
   `${s.build.replaceAll(".", "-")}${trial ? `-as-${s.layouts.replaceAll(".", "-")}${s.transport === undefined && s.messages.size === 0 ? "" : "-mixed"}` : ""}.json`,
 );
 writeFileSync(file, `${JSON.stringify(results, null, 2)}\n`);
-const failed = outcomes.filter((o) => o.outcome === "failed").length;
+const count = (outcome: Outcome["outcome"]): number =>
+  outcomes.filter((o) => o.outcome === outcome).length;
+const failed = count("failed");
 console.log(
-  `${outcomes.length - failed} of ${outcomes.length} checks passed on ${s.build}; wrote ${file}`,
+  `${s.build}: ${count("passed")} passed, ${failed} failed, ${count("skipped")} skipped; wrote ${file}`,
 );
+// A skipped check says nothing about the client, so each is named.
+for (const o of outcomes)
+  if (o.outcome === "skipped") console.log(`  skipped: ${o.check}`);
 process.exit(failed === 0 ? 0 : 1);
