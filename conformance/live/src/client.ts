@@ -39,6 +39,17 @@ interface Window {
 const words = (text: string | undefined): readonly string[] =>
   (text ?? "").split(" ").filter((w) => w.length > 0);
 
+// Whether a build is the one named, or comes after it.
+function atLeast(build: string, first: string): boolean {
+  const x = build.split(".").map(Number);
+  const y = first.split(".").map(Number);
+  for (let i = 0; i < Math.max(x.length, y.length); i++) {
+    const d = (x[i] ?? 0) - (y[i] ?? 0);
+    if (d !== 0) return d > 0;
+  }
+  return true;
+}
+
 function setup(): Setup | undefined {
   const build = Bun.env["TRUESHOT_BUILD"];
   const client = Bun.env["TRUESHOT_CLIENT"];
@@ -179,5 +190,5 @@ function layoutsOf(s: Setup): Layouts {
 const isTrial = (s: Setup): boolean =>
   s.layouts !== s.build || s.transport !== undefined || s.messages.size > 0;
 
-export { Client, isTrial, layoutsOf, setup };
+export { atLeast, Client, isTrial, layoutsOf, setup };
 export type { Launch, Setup, Window };

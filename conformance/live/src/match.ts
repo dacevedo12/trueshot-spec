@@ -54,6 +54,9 @@ type Stage =
   | "playing";
 
 interface Options {
+  // Where the clock stands as play begins, for a match whose beginning a check
+  // states itself; otherwise the match begins at zero and the client is told.
+  readonly elapsed?: number;
   readonly name: string;
   readonly seat?: Partial<Seat>;
   readonly map?: number;
@@ -509,8 +512,10 @@ class Match {
     s.on("ClientReady", () => {
       this.#reach("ready");
       s.send("StartGame", {}, ANSWER);
-      s.send("ClockSync", { elapsed: 0 }, ANSWER);
-      s.send("MatchStarted", { startedAt: 0 }, ANSWER);
+      const { elapsed } = this.#options;
+      s.send("ClockSync", { elapsed: elapsed ?? 0 }, ANSWER);
+      if (elapsed === undefined)
+        s.send("MatchStarted", { startedAt: 0 }, ANSWER);
       this.#reach("playing");
       this.#options.play?.(s);
     });

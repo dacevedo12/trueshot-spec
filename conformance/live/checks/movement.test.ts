@@ -5,26 +5,18 @@
 
 import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import type { Values } from "../../../scripts/codec.ts";
-import { layoutsOf, setup } from "../src/client.ts";
+import { atLeast, layoutsOf, setup } from "../src/client.ts";
 import { Match } from "../src/match.ts";
 import { type Place, show } from "../src/units.ts";
 
 const s = setup();
 const layouts = s === undefined ? undefined : layoutsOf(s);
 
-// The paths below are the compact ones: points in steps of two from an origin.
-const compact = (build: string): boolean => {
-  const parts = build.split(".").map(Number);
-  const first = [1, 0, 0, 96];
-  for (let i = 0; i < first.length; i++) {
-    const d = (parts[i] ?? 0) - (first[i] ?? 0);
-    if (d !== 0) return d > 0;
-  }
-  return true;
-};
+// The paths below are the compact ones: points in steps of two from an origin,
+// which 1.0.0.96 is the first to take.
 const runs =
   s !== undefined &&
-  compact(s.layouts) &&
+  atLeast(s.layouts, "1.0.0.96") &&
   layouts?.messages.has("EnterSight") === true &&
   layouts.messages.has("WaypointGroup") &&
   layouts.messages.has("WaypointAck");
