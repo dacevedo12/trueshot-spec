@@ -219,9 +219,9 @@ against.
 >
 > Input a hold locked stays locked through the countdown and after it, until a `Resumed` that ends the hold at once arrives, so a server MUST send one as the countdown ends.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
-> **In 4.20**
+> **In 1.0.0.126–4.20**
 >
 > The hold lasts until `Resumed`, even once the time `Paused` carries has run out.
 
@@ -652,11 +652,11 @@ against.
 >
 > A client started again for a match in progress knows nothing of it, and joins as at the start: a server takes it through [Joining a match](joining.md) from registering to `StartGame`, with a spawn run that states the field as it stands, and a `ClockSync`.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.11.0.306, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 4.20**
+> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03–3.10, 4.17, 4.20**
 >
-> It needs `MatchStarted` as well, or it counts the match time from its own start.
+> `MatchStarted` follows that `ClockSync`, or the client counts match time from its own start.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,
@@ -671,9 +671,9 @@ against.
 >
 > A client the server drops with the reason 6, which means its player was away, shows that, and does not connect again.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
-> **In 3.10–4.20**
+> **In 1.0.0.126–4.20**
 >
 > The reason is the data of ENet's disconnect command. A connection that times out counts as one dropped with the reason 0.
 
@@ -727,9 +727,9 @@ against.
 >
 > Where `Reconnected` names the client's own, the client resynchronises until `ResyncEnded`.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.141 -->
 
-> **In 1.0.0.96, 1.0.0.110, 1.0.0.126–1.0.0.140**
+> **In 1.0.0.96–1.0.0.140**
 >
 > While it resynchronises, a client ignores `SpawnFromBarracks`, `SpawnUnit` and
 > `CreateNeutral` naming a unit it already holds.
@@ -764,17 +764,17 @@ against.
 > `SpawnUnit` for a unit it does not hold whose `asset` is empty, and a
 > `SpawnFromBarracks` for a unit it does not hold whose `kind` is above 4.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.132 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.141 -->
 
-> **In 1.0.0.96, 1.0.0.132–1.0.0.140**
+> **In 1.0.0.96–1.0.0.140**
 >
 > While it resynchronises, a client also ignores a `CreateNeutral` or a
 > `SpawnUnit` for a unit it does not hold whose `asset` is empty, and a
 > `SpawnFromBarracks` for a unit it does not hold whose `kind` is above 4.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.141 -->
 
-> **In 1.0.0.132–1.0.0.140**
+> **In 1.0.0.110–1.0.0.140**
 >
 > While it resynchronises, a client ignores a `UnitDied` for a unit it does not hold.
 >
@@ -807,6 +807,12 @@ against.
 > setting is off, it asks its player for the reason 0 whether to connect again,
 > and for any reason but that and the one that means its player was away shows
 > that it could not connect again.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> As the client ships, that setting is off.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87, from 3.6.0.388 up to 3.7.0.328 -->
 

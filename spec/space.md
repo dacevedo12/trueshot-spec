@@ -70,7 +70,7 @@ A direction is carried as a vector, not as an angle:
 
 > **In 0.8.13.26–1.0.0.86, 1.0.0.110–3.10, 4.17**
 >
-> `FaceDirection` turns the unit along x and z alone, and leaves it as it is where both are 0.
+> `FaceDirection` turns the unit along x and z alone, and does not turn it where both are 0.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.97 -->
 

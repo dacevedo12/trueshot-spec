@@ -738,7 +738,29 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote stands where it does. A client acts on 0 to 4 and ignores the message for any other value; 1 resets the vote only where side is the client's own. A client with no player of its own takes it only while playing a replay, and then shows only 0 and 4; every client ignores it until its interface for the match exists."
+          "note": "Why the vote stands where it does. A client acts on 0 to 4 and ignores the message for any other value; 1 resets the vote only where side is the client's own. A client with no player of its own takes it only while playing a replay, and then shows only 0 and 4; every client ignores it until its interface for the match exists.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel, whatever the side."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel of a client on that side alone."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -768,7 +790,29 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -798,7 +842,29 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -828,7 +894,29 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -858,7 +946,29 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -888,7 +998,29 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -918,7 +1050,29 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does. A server sends no other value. A client watching the match shows 0 and 4 alone.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel of a client on that side alone."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel of a client on that side alone."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -948,7 +1102,29 @@
         {
           "name": "reason",
           "type": "u32",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -978,7 +1154,29 @@
         {
           "name": "reason",
           "type": "u8",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -1008,7 +1206,29 @@
         {
           "name": "reason",
           "type": "u8",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",
@@ -1038,7 +1258,29 @@
         {
           "name": "reason",
           "type": "u8",
-          "note": "Why the vote stands where it does."
+          "note": "Why the vote stands where it does.",
+          "values": {
+            "0": {
+              "name": "failed",
+              "note": "Too few voted for it. It closes the panel."
+            },
+            "1": {
+              "name": "tooEarly",
+              "note": "It closes the panel."
+            },
+            "2": {
+              "name": "tooSoon",
+              "note": "It comes too soon after the vote before."
+            },
+            "3": {
+              "name": "alreadyVoted",
+              "note": "A vote is running, or was cast already."
+            },
+            "4": {
+              "name": "agreed",
+              "note": "The side surrenders."
+            }
+          }
         },
         {
           "name": "inFavour",

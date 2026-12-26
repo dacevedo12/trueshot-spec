@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "SpellLevel",
   "system": "spells",
-  "note": "What a server sends to set the level of one of a unit's spells. The header names the unit this is about.",
+  "note": "What a server sends to raise one of a unit's spells by a level. The header names the unit this is about.",
   "revisions": [
     {
       "from": "1.0.0.106",

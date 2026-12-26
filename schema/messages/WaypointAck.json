@@ -1276,7 +1276,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow."
+          "note": "How many relocations follow. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
         },
         {
           "name": "relocations",
@@ -1359,7 +1359,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow."
+          "note": "How many relocations follow. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
         },
         {
           "name": "relocations",
@@ -1442,7 +1442,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow."
+          "note": "How many relocations follow. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
         },
         {
           "name": "relocations",
@@ -1525,7 +1525,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow."
+          "note": "How many relocations follow. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
         },
         {
           "name": "relocations",
@@ -1608,7 +1608,7 @@
         {
           "name": "relocationCount",
           "type": "u8",
-          "note": "How many relocations follow."
+          "note": "How many relocations follow. Answering a path for one unit, a client sends only syncId and this byte, unwritten, on the transient channel, and no relocations, so a server reads nothing in it there."
         },
         {
           "name": "relocations",

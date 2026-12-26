@@ -940,7 +940,7 @@
           ]
         }
       ],
-      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes. Where settings.tips and either loadingTips or playingTips are set, a client reduces a tipChosen above the number of tips modulo that number and, where it has tips at all, negates a tipColour or tipDuration outside its valid range (0 as -128), clearing tips. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
+      "note": "What a client sends once it has loaded and is ready to play. The tip fields carry VersionSync's tip bytes. Where settings.tips and either loadingTips or playingTips are set, a client reduces a tipChosen above the number of tips modulo that number and, where it has tips at all, negates a tipColour or tipDuration outside its valid range (0 as -128), clearing tips. The rest of settings goes back as the server sent it, whatever its bits mean to the client. A client watching the match clears tips and reporting. Playing a replay, a client sends tipChosen, tipColour, tipDuration and settings as zero."
     },
     {
       "from": "3.11.0.306",

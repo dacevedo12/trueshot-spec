@@ -301,22 +301,15 @@ A player is known by a player id.
 >
 > `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.58,
-     from 1.0.0.74 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
-     from 1.0.0.110 up to 1.0.0.111, from 1.0.0.132 up to 1.0.0.133,
-     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
-     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
-     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.58, from 1.0.0.74 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.57, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.57, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > A client finds a seat's client id through its player id.
 
-<!-- holds from 1.0.0.58 up to 1.0.0.61, from 1.0.0.126 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.58 up to 1.0.0.61 -->
 
-> **In 1.0.0.58–1.0.0.60, 1.0.0.126**
+> **In 1.0.0.58–1.0.0.60**
 >
 > Whether a client finds a seat's client id through its player id is not
 > recorded.
@@ -780,7 +773,7 @@ A server MUST name each object a map holds by the identifier its name gives, but
 
 > **In 3.10**
 >
-> A `CreateTurret` naming no turret does nothing.
+> A `CreateTurret` naming no turret makes none, but still removes any object holding the net id.
 
 <!-- holds from 3.10.0.237 up to 3.13.0.399 -->
 
@@ -962,7 +955,7 @@ What a map holds, a client holds from the moment it loads the map.
 >
 > How a client's world is rebuilt without loading it again.
 >
-> `SoftReconnect` rebuilds the world of a client that kept it through a drop, in two halves. The first marks every unit and every object kept until a checkpoint, inhibitors aside, and a nexus or a shop where said below. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
+> `SoftReconnect` rebuilds the world of a client that kept it through a drop, in two halves. The first marks every unit, inhibitors aside, and most other objects a server made, and a nexus or a shop where said below. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
 
 <!-- holds from 1.0.0.143 up to 4.17.0.233 -->
 

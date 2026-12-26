@@ -535,9 +535,9 @@ A client waits on no other seat.
 >
 > The registration answers (`Registered`) pair each player with a client id, and the latest `SeatLoadProgress` for that client gives the card its progress and its ping. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.151 -->
 
-> **In 1.0.0.132, 1.0.0.140, 1.0.0.150**
+> **In 1.0.0.126–1.0.0.150**
 >
 > No card shows a seat's `icon`: a client draws it on the scoreboard in play, and nothing for a negative number.
 
@@ -661,8 +661,7 @@ A client waits on no other seat.
 > **In 3.10**
 >
 > Until it sends `CharacterSelected`, a client drops every message but
-> `VersionSync`, `QueryStatusAnswer`, `MatchIdentity`, `SeatLoadProgress` and
-> `GameEnded`, apart from what arrives on the registration and roster channels,
+> `VersionSync`, `QueryStatusAnswer`, `MatchIdentity`, `SeatLoadProgress`, `GameEnded` and `ModuleData`, apart from what arrives on the registration and roster channels,
 > and keeps nothing it drops for later. A server MUST NOT send any of the spawn
 > run before `CharacterSelected` arrives.
 
@@ -815,7 +814,7 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 1.0.0.126–4.20**
 >
-> `SpellCooldown` goes out in the run for the spells of a champion, and of the clients that play only to its own player's, and `ItemAdded` for each item a champion starts with, in the run or right after it.
+> `SpellCooldown` goes out in the run for each spell of a champion: of the clients that play, only that champion's own is sent it. `ItemAdded` goes out for each item a champion starts with, in the run or right after it.
 
 <!-- holds from 4.9.0.239 up to 4.21.0.0 -->
 

@@ -976,13 +976,10 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 8        | Level                                                                                                  | u32   |
 > | 3     | 9        | Kills taken from no side                                                                               | u32   |
 >
-> What the second set and the eight further slots hold is not recorded, and a
-> server writes zero in their costs. Which bit of what a champion is doing means
-> what is not recorded either. A client sets the sides that can aim at a unit to
+> What the eight further slots hold is not recorded, and a server writes zero in their costs and in the second set's. A client sets the sides that can aim at a unit to
 > 33554432 where any can and 25165824 where none can.
 >
-> A champion's eight further slots are slots 42 to 49, and bit n of either set
-> of slots that can be cast from stands for slot n. Its group 3 bit 9 holds the
+> A champion's eight further slots are slots 42 to 49, and bit n of either set of slots that can be cast from stands for slot n: in the first, 0 to 3 are the champion's spells, 4 to 9 its items and 10 recall; in the second, 0 and 1 are the summoner spells. A slot whose bit is clear cannot be cast from, and until a value arrives all of these are clear. Its group 3 bit 9 holds the
 > kills it has taken from no side, as a u32.
 >
 > ## A prop

@@ -293,8 +293,7 @@ field. Five forms are written:
 - a name, square brackets, and a name inside them, which is the item of an
   earlier array standing at the same position as the item doing the naming, so
   that two arrays run together;
-- either of the first two inside `{"field": …, "minus": N}`, which is that
-  field's value less the literal N, and N is never larger than the value;
+- either of the first two inside `{"field": …, "minus": N}`, which is that field's value less the literal N, or zero where N is larger;
 - either of the first two inside `{"field": …, "bitsSet": true}`, which is how
   many bits of that field's value are one.
 

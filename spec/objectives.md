@@ -164,10 +164,9 @@ A camp is a group of units that belong to no side.
 >
 > A client acts on `TeamScore` once its game screen is up, whatever the mode.
 
-<!-- holds from 3.03.0.198 up to 3.7.0.328,
-     from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
 
-> **In 3.03–3.6, 3.10**
+> **In 3.03–3.6**
 >
 > A client takes `TeamScore` once its game screen is up, whatever the mode.
 
@@ -234,7 +233,7 @@ A camp is a group of units that belong to no side.
 
 > **In 1.0.0.119–4.20**
 >
-> `WorldEvent` says something happened that concerns no unit, or that a great monster fell: the match's welcome and its first notices, minions coming out. `ClientEvent` says something happened to a unit, or that it did, and a server sends every client those that tell of a kill, a turret or an inhibitor. Each names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
+> `WorldEvent` says something happened that concerns no unit, or that a great monster fell: the match's welcome and its first notices, minions coming out. `ClientEvent` says something happened to a unit, or that it did, and a server sends every client those that tell of a kill or an inhibitor, and of a turret where [Combat](combat.md) says an event tells of its fall. Each names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
 
 <!-- holds from 1.0.0.119 up to 4.21.0.0 -->
 
@@ -269,6 +268,12 @@ A camp is a group of units that belong to no side.
 > **In 3.04–4.20**
 >
 > As a turret or an inhibitor falls, a server sends `ClientEvent` `deathAssist` for each champion that helped, then `turretDied` or `inhibitorDied`, naming the building in the header and what brought it down as `subject`, and then `UnitDied` for a turret, or `BuildingDied` and then `InhibitorState` for an inhibitor. It sends no `WorldEvent` for either.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> As `InhibitorState` brings an inhibitor back, a client restores its health to the greatest it can have. Whether it is proof against harm stays as the server last stated it, so a server states that again.
 
 <!-- holds from 1.0.0.142 up to 4.21.0.0 -->
 

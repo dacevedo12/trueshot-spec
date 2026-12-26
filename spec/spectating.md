@@ -54,7 +54,7 @@
 >
 > ## What marks a watching client
 >
-> Nothing on the wire does. A watching client was started to watch, given the
+> Nothing it registers with does. A watching client was started to watch, given the
 > word `spectator` where a player's client is given its server's address. Its key
 > can be given as more than 16 characters of base64: the first 24 bytes it
 > encodes, deciphered as Blowfish ECB under the match number written out, give
@@ -339,11 +339,22 @@
 
 > **In 3.10**
 >
-> A client takes the key frame to fetch from `keyFrameId`, and chunks arrive
-> compressed too. The metadata request carries a further number where the
-> service's version is 1.56 or later, and `getLastChunkInfo` carries one too.
-> The metadata also gives `clientBackFetchingEnabled` and
-> `clientBackFetchingFreq`.
+> A client takes the key frame to fetch from `keyFrameId`. The metadata also gives `clientBackFetchingEnabled` and `clientBackFetchingFreq`.
+>
+> Its requests, under `/observer-mode/rest/consumer/`, are:
+>
+> | Asks for                   | Path                                                  |
+> | -------------------------- | ----------------------------------------------------- |
+> | The service's version      | `version`                                             |
+> | The metadata               | `getGameMetaData/{platform}/{match}/{viewer}/token`   |
+> | How far the match has come | `getLastChunkInfo/{platform}/{match}/{number}/token`  |
+> | A chunk                    | `getGameDataChunk/{platform}/{match}/{chunkId}/token` |
+> | A key frame                | `getKeyFrame/{platform}/{match}/{keyFrameId}/token`   |
+> | To stop                    | `end/{platform}/{match}/{viewer}/token`               |
+>
+> `token` is that word itself. `{viewer}` is a 64-bit number of the client's own. A service whose version is below 1.56 is asked for the metadata without it, and is not asked to stop. What `{number}` stands for is not recorded.
+>
+> A chunk and a key frame are each compressed with gzip, to at most 1048576 bytes unpacked, and then enciphered with Blowfish ECB under the watching client's key. A last block shorter than 8 bytes is left as it is. The other answers are neither compressed nor enciphered.
 
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
@@ -365,7 +376,7 @@
 
 > **In 3.10**
 >
-> Where a client's setting for packed records is on, each record is a
+> Where a client's setting for packed records is on, as it is unless changed, each record is a
 > [`StreamRecord`](../schema/types/StreamRecord.json), written against the one
 > before it. A reader keeps the last record's time, command and
 > object, and recovers a record's own:
