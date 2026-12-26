@@ -233,11 +233,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
                       },
                       {
                         "name": "spellLevel",
@@ -369,9 +370,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -434,9 +453,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -737,11 +774,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
                       },
                       {
                         "name": "spellLevel",
@@ -873,9 +911,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -938,9 +994,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -1241,11 +1315,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
                       },
                       {
                         "name": "spellLevel",
@@ -1377,9 +1452,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -1442,9 +1535,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -1520,12 +1631,12 @@
         {
           "name": "killer",
           "type": "u32",
-          "note": "The unit credited with the death. A client ignores the whole message where this is zero; where it does not hold this unit, the killer shows an empty name unless sourceType gives one."
+          "note": "The unit credited with the death. A client ignores the whole message where this is zero."
         },
         {
           "name": "sourceType",
           "type": "u32",
-          "note": "What sort of source the killer was. A client keeps only the low 4 bits, signed, whether or not it holds killer: 1 names the killer with a fixed label for a minion, 2 with one for a turret, and any other value by the killer's own name."
+          "note": "What sort of source the killer was. A client keeps only the low 4 bits; nothing it shows depends on them."
         },
         {
           "name": "blobLength",
@@ -1725,12 +1836,12 @@
                   {
                     "name": "script",
                     "type": "u32",
-                    "note": "The spell or effect, by the number its name gives, shown by name."
+                    "note": "The spell or effect, by the number its name gives."
                   },
                   {
                     "name": "parentScript",
                     "type": "u32",
-                    "note": "The spell or effect it came from, by the number its name gives, shown by name."
+                    "note": "The spell or effect it came from, by the number its name gives."
                   },
                   {
                     "name": "parentCaster",
@@ -1751,17 +1862,17 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
                       },
                       {
                         "name": "category",
                         "width": 4,
-                        "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
                       },
                       {
                         "name": "spellLevel",
                         "width": 3,
-                        "note": "The rank of the spell, as shown."
+                        "note": "The rank of the spell."
                       },
                       {
                         "name": "unused",
@@ -1836,7 +1947,7 @@
                   {
                     "name": "amount",
                     "type": "f32",
-                    "note": "How much health, as shown."
+                    "note": "How much health."
                   },
                   {
                     "name": "sourceKind",
@@ -1865,7 +1976,7 @@
                   {
                     "name": "script",
                     "type": "u32",
-                    "note": "The spell or effect, by the number its name gives, shown by name."
+                    "note": "The spell or effect, by the number its name gives."
                   },
                   {
                     "name": "spellLevel",
@@ -1880,7 +1991,7 @@
                   {
                     "name": "parentScript",
                     "type": "u32",
-                    "note": "The spell or effect it came from, by the number its name gives, shown by name."
+                    "note": "The spell or effect it came from, by the number its name gives."
                   },
                   {
                     "name": "unused",
@@ -1888,9 +1999,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -1930,7 +2059,7 @@
                   {
                     "name": "script",
                     "type": "u32",
-                    "note": "The spell or effect, by the number its name gives, shown by name."
+                    "note": "The spell or effect, by the number its name gives."
                   },
                   {
                     "name": "spellLevel",
@@ -1945,7 +2074,7 @@
                   {
                     "name": "parentScript",
                     "type": "u32",
-                    "note": "The spell or effect it came from, by the number its name gives, shown by name."
+                    "note": "The spell or effect it came from, by the number its name gives."
                   },
                   {
                     "name": "unused",
@@ -1953,9 +2082,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -2020,7 +2167,7 @@
           }
         }
       ],
-      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. For a killer it does not hold, it goes on and names no killer. Each entry's size after source follows from event alone."
+      "note": "A client shows nothing of it. A client ignores the whole message where killer is zero. Each entry's size after source follows from event alone."
     },
     {
       "from": "0.9.25.36",
@@ -2260,11 +2407,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
                       },
                       {
                         "name": "spellLevel",
@@ -2386,9 +2534,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -2447,9 +2613,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -2755,12 +2939,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
                       },
                       {
                         "name": "category",
                         "width": 4,
-                        "note": "Nothing a client shows depends on it."
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
                       },
                       {
                         "name": "spellLevel",
@@ -2890,9 +3074,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -2953,9 +3155,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret, and any other value another unit."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -3814,11 +4034,13 @@
                       },
                       {
                         "name": "side",
-                        "width": 4
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret."
                       },
                       {
                         "name": "spellLevel",
@@ -3942,9 +4164,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -4005,9 +4245,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -4326,11 +4584,13 @@
                       },
                       {
                         "name": "side",
-                        "width": 4
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret."
                       },
                       {
                         "name": "spellLevel",
@@ -4454,9 +4714,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -4517,9 +4795,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 1 a minion, 2 a turret."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -4842,12 +5138,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
                         "width": 4,
-                        "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -4979,9 +5275,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -5044,9 +5358,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -5370,11 +5702,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -5506,9 +5839,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -5571,9 +5922,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -5897,11 +6266,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -6033,9 +6403,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -6098,9 +6486,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -6424,12 +6830,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
                         "width": 4,
-                        "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -6561,9 +6967,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -6626,9 +7050,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -6952,11 +7394,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -7088,9 +7531,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -7153,9 +7614,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -7478,12 +7957,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
                         "width": 4,
-                        "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -7615,9 +8094,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -7680,9 +8177,27 @@
                     "note": "Unused; a client reads nothing here."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -8011,11 +8526,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -8147,9 +8663,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -8212,9 +8746,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -8542,11 +9094,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -8678,9 +9231,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -8743,9 +9314,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -9073,11 +9662,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -9209,9 +9799,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -9274,9 +9882,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -9607,11 +10233,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -9743,9 +10370,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -9808,9 +10453,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -10141,11 +10804,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -10277,9 +10941,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -10342,9 +11024,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -10675,11 +11375,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
                       },
                       {
                         "name": "category",
-                        "width": 4
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
                       },
                       {
                         "name": "spellLevel",
@@ -10811,9 +11512,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -10876,9 +11595,27 @@
                     "note": "Unused."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Where the spell or effect came from.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. Where it is the target's own side, a client counts the entry as a heal, which it does not show; any other it shows as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit it came from: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
