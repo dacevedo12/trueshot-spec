@@ -138,11 +138,17 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > A swing that nothing interrupts finishes by itself.
 
-<!-- holds from 4.5.0.260 up to 4.18.0.271 -->
+<!-- holds from 4.5.0.260 up to 4.9.0.239, from 4.10.0.369 up to 4.18.0.271 -->
 
-> **In 4.5–4.17**
+> **In 4.5–4.8, 4.10–4.17**
 >
 > A client launches the missile of a ranged swing by itself as the swing lets go, with no further message while the attacker is in view.
+
+<!-- holds from 4.9.0.239 up to 4.10.0.369 -->
+
+> **In 4.9**
+>
+> A client launches the missile of a ranged swing by itself as the swing lets go, with no further message, where it holds the attacker, seen or not, and the target is held and alive.
 
 `TargetUnit` draws a unit's targeting beam at what it is attacking, where the
 target and the unit's own settings allow.
@@ -469,7 +475,7 @@ A server reports damage with `Damage`.
 
 > **In 3.12–4.20**
 >
-> How long a champion stays down is `DeathTimer`.
+> `DeathTimer` and the `ChampionDied` after it both say how long a champion stays down, and a server MUST give both the same time.
 
 <!-- holds from 0.9.25.36 up to 4.21.0.0 -->
 

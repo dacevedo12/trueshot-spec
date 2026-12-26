@@ -319,9 +319,9 @@ which the match began.
 >
 > A client reads when a champion's passive comes off cooldown as match time, counted from the moment `MatchStarted` gives, and a server MUST state it so.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.9.0.239 up to 4.21.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.9–4.20**
 >
 > A client reads when a monster arrives as match time, counted from the moment
 > `MatchStarted` gives, and a server MUST state it so.

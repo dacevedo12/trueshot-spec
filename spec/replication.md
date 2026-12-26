@@ -2077,11 +2077,17 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 3        | Its size                                                                                               | measured |
 > | 3     | 4 to 5   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
 
-<!-- holds from 3.5.0.68 up to 3.10.0.237 -->
+<!-- holds from 3.5.0.68 up to 3.8.0.226 -->
 
-> **In 3.5–3.9**
+> **In 3.5–3.7**
 >
 > A unit whose character's data has it always update its resource carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts every one of them takes.
+
+<!-- holds from 3.8.0.226 up to 3.10.0.237 -->
+
+> **In 3.8–3.9**
+>
+> A unit whose character's data has it always update its resource carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two. The first minion or unit of no side a client creates sets which of the two layouts the rows they share take. A later unit of the other sort carries its resource values after the last row of the other group: as group 3 bits 6 and 7 where the first unit carried them in group 1, and as group 1 bits 20 and 21 the other way round.
 
 <!-- holds from 3.10.0.237 up to 4.4.0.1858 -->
 
@@ -3173,7 +3179,7 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 1.0.0.126, 4.17–4.20**
 >
-> A client sends its player's orders whatever the bits say, so a server MUST judge for itself whether the unit can carry one out.
+> A client sends its player's `MoveOrder`s whatever the bits say, so a server MUST judge for itself whether the unit can carry one out.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.18.0.271 -->
 

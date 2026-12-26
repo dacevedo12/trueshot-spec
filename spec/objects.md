@@ -411,13 +411,13 @@ naming a unit, an owner or a target carry one too.
 
 > **In 1.0.0.147, 1.0.0.154**
 >
-> A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, and some messages, `Replication` among them, reach the new one. A `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
+> A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, and some messages, `Replication` among them, reach the new one. Outside a soft reconnect, a `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
 >
-> A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, `EnterSight` and `EnterLocalSight` reach the old one, and some messages reach the new one. A `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
+> A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, `EnterSight` and `EnterLocalSight` reach the old one, and some messages reach the new one. Outside a soft reconnect, a `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
 
 <!-- holds from 3.13.0.399 up to 4.21.0.0 -->
 
@@ -429,7 +429,7 @@ naming a unit, an owner or a target carry one too.
 
 > **In 4.9, 4.18–4.19**
 >
-> A `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id.
+> Outside a soft reconnect, a `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -1194,6 +1194,12 @@ whose own definition says what it does for one.
 > **In 4.17**
 >
 > Where several paths wait for one net id, the unit ends on the oldest, so a server SHOULD send only one before the unit exists.
+
+<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.18–4.19**
+>
+> A client keeps a `ParticlesCreated` whose object it does not hold for a short time, and shows it if the object arrives within that time.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

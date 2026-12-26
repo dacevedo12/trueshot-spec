@@ -62,7 +62,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 1.0.0.140, 1.0.0.147, 3.8, 3.12, 4.4, 4.9, 4.18–4.20**
 >
-> A spell that `SpellInSlot` changes starts at level 1, so a server MUST send `SpellUpgraded` for its rank after it.
+> A spell that `SpellInSlot` changes starts at level 1, so where its rank is another, a server MUST send `SpellUpgraded` after it.
 
 <!-- holds from 3.8.0.226 up to 3.9.0.491, from 4.9.0.239 up to 4.10.0.369, from 4.18.0.271 up to 4.20.0.315 -->
 
