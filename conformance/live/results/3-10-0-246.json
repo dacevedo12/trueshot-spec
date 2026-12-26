@@ -1,7 +1,7 @@
 {
   "build": "3.10.0.246",
   "layouts": "3.10.0.246",
-  "commit": "a83fa138bb18b47e438ffebc9c37f9a4b44cd75f",
+  "commit": "92ee3f4152c9656f51455a2eb36ebb721b1979e2",
   "modified": false,
   "runtime": "bun 1.4.2",
   "date": "2026-12-26",
@@ -75,6 +75,14 @@
       "outcome": "passed"
     },
     {
+      "check": "reset > an item added again ends the cooldown in its slot",
+      "outcome": "passed"
+    },
+    {
+      "check": "reset > only a turret named before SpawnEnd stands",
+      "outcome": "passed"
+    },
+    {
       "check": "return > a client in play holds both champions",
       "outcome": "passed"
     },
@@ -130,6 +138,26 @@
     {
       "look": "hidden",
       "expect": "the small map shows no champion",
+      "outcome": "to review"
+    },
+    {
+      "look": "both-cooling",
+      "expect": "the first two item slots each hold a potion, and both are cooling down",
+      "outcome": "to review"
+    },
+    {
+      "look": "first-ready",
+      "expect": "the potion in the first slot is ready, and the one in the second still cools down",
+      "outcome": "to review"
+    },
+    {
+      "look": "named",
+      "expect": "the player's own first turret of the middle lane stands where models draw, and the map in the corner shows it in its side's colour",
+      "outcome": "to review"
+    },
+    {
+      "look": "unnamed",
+      "expect": "the other side's first turret of the middle lane is rubble or gone, and the map in the corner shows every turret but the named one grey or not at all",
       "outcome": "to review"
     },
     {
