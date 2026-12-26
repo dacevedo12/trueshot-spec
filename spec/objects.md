@@ -407,9 +407,21 @@ naming a unit, an owner or a target carry one too.
 > [Leaving and coming back](match.md#leaving-and-coming-back) says what a client
 > drops while it resynchronises.
 
-<!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.147 up to 1.0.0.148, from 1.0.0.154 up to 3.01.0.1 -->
 
-> **In 1.0.0.150, 3.13–4.20**
+> **In 1.0.0.147, 1.0.0.154**
+>
+> A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, and some messages, `Replication` among them, reach the new one. A `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, `EnterSight` and `EnterLocalSight` reach the old one, and some messages reach the new one. A `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
+
+<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+
+> **In 3.13–4.20**
 >
 > A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, `EnterSight` and `EnterLocalSight` reach the old one, and some messages reach the new one. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
 

@@ -69,6 +69,12 @@ A message that arrives before the message creating what it names is lost, but fo
 >
 > The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
 
+<!-- holds from 1.0.0.147 up to 1.0.0.148, from 1.0.0.154 up to 3.01.0.1 -->
+
+> **In 1.0.0.147, 1.0.0.154**
+>
+> A `Replication` batch naming a unit the client does not hold goes unanswered, though the units it does hold take their values.
+
 ## Numbers that supersede
 
 Several messages carry a `syncId`: a number that lets a client tell a newer
