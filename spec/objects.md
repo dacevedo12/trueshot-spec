@@ -148,9 +148,9 @@ A player is known by a player id.
 > `agreement` is 1, before any create message, because a client given a create
 > message before that `VersionSync` stops.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.140 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.96, 1.0.0.140**
+> **In 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.140**
 >
 > A client records the pair every `Registered` carries, and takes as its own
 > only the one carrying its own player id.
@@ -204,14 +204,6 @@ A player is known by a player id.
 > the `Registered` carrying the client's own player id before any
 > `CreateTurret`, because a client given one before it has its own client id
 > stops.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
-     from 1.0.0.86 up to 1.0.0.87, from 1.0.0.110 up to 1.0.0.111 -->
-
-> **In 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.110**
->
-> A client records the pair every `Registered` carries, and takes as its own
-> only the one carrying its own player id.
 
 <!-- holds from 1.0.0.58 up to 1.0.0.61 -->
 
@@ -422,6 +414,12 @@ naming a unit, an owner or a target carry one too.
 > [Leaving and coming back](match.md#leaving-and-coming-back) says what a client
 > drops while it resynchronises.
 
+<!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.13.0.399 up to 4.21.0.0 -->
+
+> **In 1.0.0.150, 3.13–4.20**
+>
+> A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, `EnterSight` and `EnterLocalSight` reach the old one, and some messages reach the new one. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
@@ -450,9 +448,7 @@ naming a unit, an owner or a target carry one too.
 > **In 4.20**
 >
 > `SpawnFromBarracks`, `SpawnPet`, `CreateChampion`, `CreateNeutral`,
-> `SpawnUnit`, `CreateTurret`, `MapProp`, `SpawnMarker`, `SpawnTurret` and
-> `ParticlesCreated` first remove any object holding the net id, and the
-> object they create takes it.
+> `SpawnUnit`, `CreateTurret`, `MapProp`, `SpawnMarker` and `SpawnTurret` first remove an object holding the net id that `SoftReconnect` has marked, and the new object takes it.
 
 A create message carries a node beside the object's net id.
 
@@ -718,7 +714,7 @@ not from an inhibitor such as `Barracks_T1_C1`.
 > point, and creates nothing for one naming an inhibitor such as
 > `Barracks_T1_C1`.
 
-A server MUST name each object a map holds by the identifier its name gives.
+A server MUST name each object a map holds by the identifier its name gives, but for a turret it has given an id of its own.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -980,9 +976,9 @@ What a map holds, a client holds from the moment it loads the map.
 >
 > The stage of `SoftReconnect` that marks is 0. It also empties the client's list of monster camps, so a server MUST send each `CampMarker` again before the `CreateNeutral` of its monsters, or they belong to no camp.
 
-<!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.14.0.700 -->
+<!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.14.0.700, from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 1.0.0.150, 3.03–3.13**
+> **In 1.0.0.150, 3.03–3.13, 4.17**
 >
 > A client reads only the two lowest bits of the stage: a stage with both clear
 > marks, and any other removes.
@@ -1014,13 +1010,6 @@ What a map holds, a client holds from the moment it loads the map.
 > A create message for a marked net id replaces the marked object rather than
 > keeping the id on it, `ParticlesCreated` included: a marked object holding a
 > new particle's net id is removed before the particle is created.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> A client reads only the two lowest bits of the stage: a stage with both clear
-> marks, and any other removes.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

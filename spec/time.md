@@ -313,17 +313,15 @@ which the match began.
 >
 > A server MUST state each of these on the clock it sends in `ClockSync`.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
 
-> **In 4.17**
+> **In 4.4–4.20**
 >
-> A client reads when a monster arrives and when a champion's passive comes off
-> cooldown as match time, counted from the moment `MatchStarted` gives, and a
-> server MUST state them so.
+> A client reads when a champion's passive comes off cooldown as match time, counted from the moment `MatchStarted` gives, and a server MUST state it so.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
 
-> **In 4.20**
+> **In 4.17–4.20**
 >
 > A client reads when a monster arrives as match time, counted from the moment
 > `MatchStarted` gives, and a server MUST state it so.

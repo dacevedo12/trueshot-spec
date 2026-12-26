@@ -336,7 +336,7 @@
           "note": "Its side and state."
         }
       ],
-      "note": "A client first deletes any object it holds under the same id, and does nothing more where it cannot make the character."
+      "note": "A client first deletes an object SoftReconnect has marked under the same id, and does nothing more where it cannot make the character."
     },
     {
       "from": "4.18.0.271",
@@ -520,7 +520,7 @@
           "note": "Its side."
         }
       ],
-      "note": "A client first deletes any object it holds under the same id, and does nothing more where it cannot make the character."
+      "note": "A client first deletes an object SoftReconnect has marked under the same id, and does nothing more where it cannot make the character."
     }
   ]
 }

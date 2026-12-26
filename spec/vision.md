@@ -423,9 +423,9 @@ another, so what a client knows is whatever a server sends it.
 >
 > `GoldGained` naming the client's own champion, with an amount above 0.5 and a source the client holds, shows the gold over the source.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.25–1.0.0.60**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.126**
 >
 > `LevelUp` shows its effect over any champion the client can see, and does nothing for another unit.
 
@@ -464,13 +464,6 @@ another, so what a client knows is whatever a server sends it.
 > **In 1.0.0.126–1.0.0.134**
 >
 > `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.25, from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 0.9.25.24–1.0.0.24, 1.0.0.126**
->
-> `LevelUp` shows its effect over any champion the client can see, and does
-> nothing for another unit.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -580,14 +573,17 @@ A client also acts on what it is told about a unit it holds but cannot see:
 > champion included, until an `EnterLocalSight` brings it back. Text already
 > shown stays.
 
+<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 4.4–4.20**
+>
+> A client drops `FloatingText` and `UnitText` over a unit not in its local sight, its own champion included and even one it can see: one no `EnterLocalSight` has brought in, or one `LeaveLocalSight` has taken out. Over a champion, a minion or a monster it needs `EnterSight` as well.
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> A client drops `FloatingText` and `UnitText` over a unit not in its local
-> sight, even one it can see: one no `EnterLocalSight` has brought in, or one
-> `LeaveLocalSight` has taken out. It drops the healing numbers it would show for
-> its own champion while that champion is out of local sight.
+> A client drops the healing numbers it would show for its own champion while that champion is out of local sight.
 
 A server SHOULD NOT send a
 client what its side cannot see, beyond what keeps its world consistent.

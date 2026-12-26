@@ -132,16 +132,16 @@
 >
 > `Camera` names one point, the one the view looks at.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141 -->
 
-> **In 1.0.0.110–1.0.0.126**
+> **In 1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140**
 >
 > A client keeps a `CameraLockSet` that arrives while it holds its camera
 > itself, and applies and answers it once the hold ends.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.110**
+> **In 1.0.0.96, 1.0.0.110, 1.0.0.126**
 >
 > A client takes the lock from the player's own settings when `StartGame`
 > arrives, and answers with `CameraLock`; `CameraLockSet` changes it for the
@@ -183,22 +183,6 @@
 >
 > A client's view report, `Camera`, goes out as its view moves more than 200
 > units, at most every tenth of a second, and never while its view is locked.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.132 up to 1.0.0.133,
-     from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.96, 1.0.0.132, 1.0.0.140**
->
-> A client keeps a `CameraLockSet` that arrives while it holds its camera
-> itself, and applies and answers it once the hold ends.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.96, 1.0.0.126**
->
-> A client takes the lock from the player's own settings when `StartGame`
-> arrives, and answers with `CameraLock`; `CameraLockSet` changes it for the
-> match without changing those settings.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.141 -->
 

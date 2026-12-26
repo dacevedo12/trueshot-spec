@@ -977,7 +977,7 @@
           "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names no unit the client holds and the client holds killer."
         }
       ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill, which kind picks."
+      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing."
     },
     {
       "from": "1.0.0.141",
@@ -1212,7 +1212,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Which kill a client counts for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names no unit the client holds and the client holds killer."
         }
       ],
       "note": "Where killer names a unit it knows, a client announces the kill for that unit. Where the unit is not already dead, it cancels the unit's cast and attack, and only where killer is nonzero puts the unit down, by stayDown and standing."
@@ -1676,10 +1676,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Which kill a client counts for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names no unit the client holds and the client holds killer."
         }
       ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill, which kind picks."
+      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing."
     },
     {
       "from": "3.11.0.306",
@@ -1781,10 +1781,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Which kill a client counts for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names no unit the client holds and the client holds killer."
         }
       ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill, which kind picks."
+      "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing."
     },
     {
       "from": "3.14.0.700",

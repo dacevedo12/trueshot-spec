@@ -43,7 +43,7 @@ Its summoner book holds the two summoner spells, in slots 0 and 1.
 A message that names a spell slot carries a flag, set for the summoner book and
 clear for the champion's own, or names the champion's own book only, except a
 cast's description (`SpellCast`): it carries no flag, and the spell's own data
-says whether it is a summoner spell.
+says whether it is a summoner spell. `SpellNumbers` carries no flag either: which book a slot of its is in follows from the number.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 

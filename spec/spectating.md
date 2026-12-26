@@ -475,26 +475,11 @@
 >
 > A client holds the stream back after `VersionSync` until it has loaded the map, and goes on by itself afterwards.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 3.10.0.237 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.21.0.0 -->
 
-> **In 3.10**
+> **In 3.10–3.13, 4.4, 4.17–4.20**
 >
-> A client whose own build differs from the one `VersionSync` names asks its
-> player whether to go on, and leaves where the player declines.
-
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> A client whose own build differs from the one `VersionSync` names leaves.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> A client leaves where `VersionSync`'s `buildMatches` is clear, after showing
-> its player the build `VersionSync` names. It does not compare that build with
-> its own.
+> A client leaves where `VersionSync`'s `agreement.buildMatches` is clear, after showing its player the build `VersionSync` names. It does not compare that build with its own.
 
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 

@@ -6,42 +6,6 @@
   "revisions": [
     {
       "from": "3.6.0.388",
-      "until": "3.7.0.328",
-      "channel": "events",
-      "command": 256,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "unit",
-          "type": "u32",
-          "note": "The id the marker takes."
-        },
-        {
-          "name": "node",
-          "type": "u8",
-          "note": "The network node it belongs to."
-        },
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "Where it stands, in world units."
-        },
-        {
-          "name": "y",
-          "type": "f32",
-          "note": "Its height, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "Where it stands, in world units."
-        }
-      ],
-      "note": "A client first deletes any object it holds under the same id."
-    },
-    {
-      "from": "3.7.0.328",
       "until": "3.10.0.237",
       "channel": "events",
       "command": 256,
@@ -180,7 +144,7 @@
           "note": "Where it stands, in world units."
         }
       ],
-      "note": "A client first deletes any object it holds under the same id."
+      "note": "A client first deletes an object SoftReconnect has marked under the same id."
     },
     {
       "from": "4.5.0.260",
@@ -251,7 +215,7 @@
           "note": "Where it stands, in world units."
         }
       ],
-      "note": "A client first deletes any object it holds under the same id."
+      "note": "A client first deletes an object SoftReconnect has marked under the same id."
     },
     {
       "from": "4.18.0.271",
@@ -322,7 +286,7 @@
           "note": "Where it stands, in world units."
         }
       ],
-      "note": "A client first deletes any object it holds under the same id."
+      "note": "A client first deletes an object SoftReconnect has marked under the same id."
     }
   ]
 }

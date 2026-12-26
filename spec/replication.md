@@ -198,9 +198,9 @@ Which table a unit answers to follows from the message that put it on the field 
 > Whether a client takes a batch on the clock, events and transient channels
 > alike is not recorded.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
 
-> **In 4.17–4.20**
+> **In 0.9.25.24–1.0.0.126, 4.17–4.20**
 >
 > A client takes a batch on the clock, events and transient channels alike.
 
@@ -220,12 +220,6 @@ Which table a unit answers to follows from the message that put it on the field 
 > **In 1.0.0.150**
 >
 > A client answers a batch only where each unit it names can take the values.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
-
-> **In 0.9.25.24–1.0.0.126**
->
-> A client takes a batch on the clock, events and transient channels alike.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
      from 1.0.0.96 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
@@ -2123,7 +2117,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
 > | 0     | 0        | Gold in hand                                                                                           | measured |
 > | 0     | 1        | Gold earned in all                                                                                     | measured |
-> | 1     | 0 to 4   | What the champion is doing, and four kinds of harm it is proof against                                 | counted  |
+> | 1     | 0 to 4   | What the champion is doing, and four things it is proof against                                        | counted  |
 > | 1     | 5        | Damage it deals by striking                                                                            | measured |
 > | 1     | 6        | Damage its spells deal before modifiers                                                                | measured |
 > | 1     | 7        | How often it turns a blow aside                                                                        | measured |
@@ -2187,10 +2181,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > so a reduction is carried as a negative fraction and the panel shows its
 > size.
 >
-> Bit 22 sets the countdown a client shows on the champion's passive. It is a
-> moment on the match clock (see [Time](time.md)), in seconds, on the same
-> clock
-> as the time a `ClockSync` carries, and not the time left: 120 at the opening
+> Bit 22 sets the countdown a client shows on the champion's passive. It is a moment of match time, counted from the one `MatchStarted` gives (see [Time](time.md)), in seconds, and not the time left: 120 at the opening
 > of a match starts the countdown from 2:00. Once that moment has passed, the
 > passive shows ready. Bit 23 is how long the whole cooldown lasts, in seconds,
 > and a client shades the passive's icon by the time left over that length; the
@@ -2198,17 +2189,17 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## A turret
 >
-> | Group | Bits   | Value                                                                | Shape    |
-> | ----- | ------ | -------------------------------------------------------------------- | -------- |
-> | 1     | 0 to 1 | Resource at its greatest, then as it stands                          | measured |
-> | 1     | 2 to 6 | What the turret is doing, and four kinds of harm it is proof against | counted  |
-> | 1     | 7      | Damage it deals by striking                                          | measured |
-> | 1     | 8      | Armour                                                               | measured |
-> | 3     | 0 to 1 | Health as it stands, then at its greatest                            | measured |
-> | 3     | 2 to 3 | Flat and percent additions to how far it sees                        | measured |
-> | 3     | 4      | How fast it moves                                                    | measured |
-> | 3     | 5      | Its size                                                             | measured |
-> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is          | counted  |
+> | Group | Bits   | Value                                                         | Shape    |
+> | ----- | ------ | ------------------------------------------------------------- | -------- |
+> | 1     | 0 to 1 | Resource at its greatest, then as it stands                   | measured |
+> | 1     | 2 to 6 | What the turret is doing, and four things it is proof against | counted  |
+> | 1     | 7      | Damage it deals by striking                                   | measured |
+> | 1     | 8      | Armour                                                        | measured |
+> | 3     | 0 to 1 | Health as it stands, then at its greatest                     | measured |
+> | 3     | 2 to 3 | Flat and percent additions to how far it sees                 | measured |
+> | 3     | 4      | How fast it moves                                             | measured |
+> | 3     | 5      | Its size                                                      | measured |
+> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is   | counted  |
 >
 > Where a server raises a turret's health at its greatest, it raises health as
 > it
@@ -2221,7 +2212,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 0 to 1  | Health as it stands, then at its greatest                                  | measured |
 > | 1     | 2 to 4  | How long it lives, as it stands and at its greatest, and the count of that | measured |
 > | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
-> | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
+> | 1     | 7 to 11 | What the unit is doing, and four things it is proof against                | counted  |
 > | 1     | 12      | Damage it deals by striking                                                | measured |
 > | 3     | 0 to 1  | Flat and percent additions to how far it sees                              | measured |
 > | 3     | 2       | How fast it moves                                                          | measured |
@@ -2266,7 +2257,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
 > | 0     | 0        | Gold in hand                                                                                           | measured |
 > | 0     | 1        | Gold earned in all                                                                                     | measured |
-> | 1     | 0 to 4   | What the champion is doing, and four kinds of harm it is proof against                                 | counted  |
+> | 1     | 0 to 4   | What the champion is doing, and four things it is proof against                                        | counted  |
 > | 1     | 5        | Damage it deals by striking                                                                            | measured |
 > | 1     | 6        | Damage its spells deal before modifiers                                                                | measured |
 > | 1     | 7        | How often it turns a blow aside                                                                        | measured |
@@ -2331,10 +2322,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > so a reduction is carried as a negative fraction and the panel shows its
 > size.
 >
-> Bit 22 sets the countdown a client shows on the champion's passive. It is a
-> moment on the match clock (see [Time](time.md)), in seconds, on the same
-> clock
-> as the time a `ClockSync` carries, and not the time left: 120 at the opening
+> Bit 22 sets the countdown a client shows on the champion's passive. It is a moment of match time, counted from the one `MatchStarted` gives (see [Time](time.md)), in seconds, and not the time left: 120 at the opening
 > of a match starts the countdown from 2:00. Once that moment has passed, the
 > passive shows ready. Bit 23 is how long the whole cooldown lasts, in seconds,
 > and a client shades the passive's icon by the time left over that length; the
@@ -2342,17 +2330,17 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## A turret
 >
-> | Group | Bits   | Value                                                                | Shape    |
-> | ----- | ------ | -------------------------------------------------------------------- | -------- |
-> | 1     | 0 to 1 | Resource at its greatest, then as it stands                          | measured |
-> | 1     | 2 to 6 | What the turret is doing, and four kinds of harm it is proof against | counted  |
-> | 1     | 7      | Damage it deals by striking                                          | measured |
-> | 1     | 8      | Armour                                                               | measured |
-> | 3     | 0 to 1 | Health as it stands, then at its greatest                            | measured |
-> | 3     | 2 to 3 | Flat and percent additions to how far it sees                        | measured |
-> | 3     | 4      | How fast it moves                                                    | measured |
-> | 3     | 5      | Its size                                                             | measured |
-> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is          | counted  |
+> | Group | Bits   | Value                                                         | Shape    |
+> | ----- | ------ | ------------------------------------------------------------- | -------- |
+> | 1     | 0 to 1 | Resource at its greatest, then as it stands                   | measured |
+> | 1     | 2 to 6 | What the turret is doing, and four things it is proof against | counted  |
+> | 1     | 7      | Damage it deals by striking                                   | measured |
+> | 1     | 8      | Armour                                                        | measured |
+> | 3     | 0 to 1 | Health as it stands, then at its greatest                     | measured |
+> | 3     | 2 to 3 | Flat and percent additions to how far it sees                 | measured |
+> | 3     | 4      | How fast it moves                                             | measured |
+> | 3     | 5      | Its size                                                      | measured |
+> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is   | counted  |
 >
 > Where a server raises a turret's health at its greatest, it raises health as
 > it
@@ -2365,7 +2353,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 0 to 1  | Health as it stands, then at its greatest                                  | measured |
 > | 1     | 2 to 4  | How long it lives, as it stands and at its greatest, and the count of that | measured |
 > | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
-> | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
+> | 1     | 7 to 11 | What the unit is doing, and four things it is proof against                | counted  |
 > | 1     | 12      | Damage it deals by striking                                                | measured |
 > | 3     | 0 to 1  | Flat and percent additions to how far it sees                              | measured |
 > | 3     | 2       | How fast it moves                                                          | measured |
@@ -2439,7 +2427,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
 > | 0     | 0        | Gold in hand                                                                                           | measured |
 > | 0     | 1        | Gold earned in all                                                                                     | measured |
-> | 1     | 0 to 4   | What the champion is doing, and four kinds of harm it is proof against                                 | counted  |
+> | 1     | 0 to 4   | What the champion is doing, and four things it is proof against                                        | counted  |
 > | 1     | 5        | Damage it deals by striking                                                                            | measured |
 > | 1     | 6        | Damage its spells deal before modifiers                                                                | measured |
 > | 1     | 7        | How often it turns a blow aside                                                                        | measured |
@@ -2502,10 +2490,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > so a reduction is carried as a negative fraction and the panel shows its
 > size.
 >
-> Bit 22 sets the countdown a client shows on the champion's passive. It is a
-> moment on the match clock (see [Time](time.md)), in seconds, on the same
-> clock
-> as the time a `ClockSync` carries, and not the time left: 120 at the opening
+> Bit 22 sets the countdown a client shows on the champion's passive. It is a moment of match time, counted from the one `MatchStarted` gives (see [Time](time.md)), in seconds, and not the time left: 120 at the opening
 > of a match starts the countdown from 2:00. Once that moment has passed, the
 > passive shows ready. Bit 23 is how long the whole cooldown lasts, in seconds,
 > and a client shades the passive's icon by the time left over that length; the
@@ -2513,17 +2498,17 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## A turret
 >
-> | Group | Bits   | Value                                                                | Shape    |
-> | ----- | ------ | -------------------------------------------------------------------- | -------- |
-> | 1     | 0 to 1 | Resource at its greatest, then as it stands                          | measured |
-> | 1     | 2 to 6 | What the turret is doing, and four kinds of harm it is proof against | counted  |
-> | 1     | 7      | Damage it deals by striking                                          | measured |
-> | 1     | 8      | Armour                                                               | measured |
-> | 3     | 0 to 1 | Health as it stands, then at its greatest                            | measured |
-> | 3     | 2 to 3 | Flat and percent additions to how far it sees                        | measured |
-> | 3     | 4      | How fast it moves                                                    | measured |
-> | 3     | 5      | Its size                                                             | measured |
-> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is          | counted  |
+> | Group | Bits   | Value                                                         | Shape    |
+> | ----- | ------ | ------------------------------------------------------------- | -------- |
+> | 1     | 0 to 1 | Resource at its greatest, then as it stands                   | measured |
+> | 1     | 2 to 6 | What the turret is doing, and four things it is proof against | counted  |
+> | 1     | 7      | Damage it deals by striking                                   | measured |
+> | 1     | 8      | Armour                                                        | measured |
+> | 3     | 0 to 1 | Health as it stands, then at its greatest                     | measured |
+> | 3     | 2 to 3 | Flat and percent additions to how far it sees                 | measured |
+> | 3     | 4      | How fast it moves                                             | measured |
+> | 3     | 5      | Its size                                                      | measured |
+> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is   | counted  |
 >
 > Where a server raises a turret's health at its greatest, it raises health as
 > it
@@ -2536,7 +2521,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 0 to 1  | Health as it stands, then at its greatest                                  | measured |
 > | 1     | 2 to 4  | How long it lives, as it stands and at its greatest, and the count of that | measured |
 > | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
-> | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
+> | 1     | 7 to 11 | What the unit is doing, and four things it is proof against                | counted  |
 > | 1     | 12      | Damage it deals by striking                                                | measured |
 > | 3     | 0 to 1  | Flat and percent additions to how far it sees                              | measured |
 > | 3     | 2       | How fast it moves                                                          | measured |
@@ -2581,7 +2566,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
 > | 0     | 0        | Gold in hand                                                                                           | measured |
 > | 0     | 1        | Gold earned in all                                                                                     | measured |
-> | 1     | 0 to 4   | What the champion is doing, and four kinds of harm it is proof against                                 | counted  |
+> | 1     | 0 to 4   | What the champion is doing, and four things it is proof against                                        | counted  |
 > | 1     | 5        | Damage it deals by striking                                                                            | measured |
 > | 1     | 6        | Damage its spells deal before modifiers                                                                | measured |
 > | 1     | 7        | How often it turns a blow aside                                                                        | measured |
@@ -2646,10 +2631,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > so a reduction is carried as a negative fraction and the panel shows its
 > size.
 >
-> Bit 22 sets the countdown a client shows on the champion's passive. It is a
-> moment on the match clock (see [Time](time.md)), in seconds, on the same
-> clock
-> as the time a `ClockSync` carries, and not the time left: 120 at the opening
+> Bit 22 sets the countdown a client shows on the champion's passive. It is a moment of match time, counted from the one `MatchStarted` gives (see [Time](time.md)), in seconds, and not the time left: 120 at the opening
 > of a match starts the countdown from 2:00. Once that moment has passed, the
 > passive shows ready. Bit 23 is how long the whole cooldown lasts, in seconds,
 > and a client shades the passive's icon by the time left over that length; the
@@ -2657,17 +2639,17 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## A turret
 >
-> | Group | Bits   | Value                                                                | Shape    |
-> | ----- | ------ | -------------------------------------------------------------------- | -------- |
-> | 1     | 0 to 1 | Resource at its greatest, then as it stands                          | measured |
-> | 1     | 2 to 6 | What the turret is doing, and four kinds of harm it is proof against | counted  |
-> | 1     | 7      | Damage it deals by striking                                          | measured |
-> | 1     | 8      | Armour                                                               | measured |
-> | 3     | 0 to 1 | Health as it stands, then at its greatest                            | measured |
-> | 3     | 2 to 3 | Flat and percent additions to how far it sees                        | measured |
-> | 3     | 4      | How fast it moves                                                    | measured |
-> | 3     | 5      | Its size                                                             | measured |
-> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is          | counted  |
+> | Group | Bits   | Value                                                         | Shape    |
+> | ----- | ------ | ------------------------------------------------------------- | -------- |
+> | 1     | 0 to 1 | Resource at its greatest, then as it stands                   | measured |
+> | 1     | 2 to 6 | What the turret is doing, and four things it is proof against | counted  |
+> | 1     | 7      | Damage it deals by striking                                   | measured |
+> | 1     | 8      | Armour                                                        | measured |
+> | 3     | 0 to 1 | Health as it stands, then at its greatest                     | measured |
+> | 3     | 2 to 3 | Flat and percent additions to how far it sees                 | measured |
+> | 3     | 4      | How fast it moves                                             | measured |
+> | 3     | 5      | Its size                                                      | measured |
+> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is   | counted  |
 >
 > Where a server raises a turret's health at its greatest, it raises health as
 > it
@@ -2680,7 +2662,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 0 to 1  | Health as it stands, then at its greatest                                  | measured |
 > | 1     | 2 to 4  | How long it lives, as it stands and at its greatest, and the count of that | measured |
 > | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
-> | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
+> | 1     | 7 to 11 | What the unit is doing, and four things it is proof against                | counted  |
 > | 1     | 12      | Damage it deals by striking                                                | measured |
 > | 3     | 0 to 1  | Flat and percent additions to how far it sees                              | measured |
 > | 3     | 2       | How fast it moves                                                          | measured |
@@ -2723,7 +2705,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | ----- | -------- | ------------------------------------------------------------------------------------------------------ | -------- |
 > | 0     | 0        | Gold in hand                                                                                           | measured |
 > | 0     | 1        | Gold earned in all                                                                                     | measured |
-> | 1     | 0 to 4   | What the champion is doing, and four kinds of harm it is proof against                                 | counted  |
+> | 1     | 0 to 4   | What the champion is doing, and four things it is proof against                                        | counted  |
 > | 1     | 5        | Damage it deals by striking                                                                            | measured |
 > | 1     | 6        | Damage its spells deal before modifiers                                                                | measured |
 > | 1     | 7        | How often it turns a blow aside                                                                        | measured |
@@ -2788,10 +2770,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > so a reduction is carried as a negative fraction and the panel shows its
 > size.
 >
-> Bit 22 sets the countdown a client shows on the champion's passive. It is a
-> moment on the match clock (see [Time](time.md)), in seconds, on the same
-> clock
-> as the time a `ClockSync` carries, and not the time left: 120 at the opening
+> Bit 22 sets the countdown a client shows on the champion's passive. It is a moment of match time, counted from the one `MatchStarted` gives (see [Time](time.md)), in seconds, and not the time left: 120 at the opening
 > of a match starts the countdown from 2:00. Once that moment has passed, the
 > passive shows ready. Bit 23 is how long the whole cooldown lasts, in seconds,
 > and a client shades the passive's icon by the time left over that length; the
@@ -2799,17 +2778,17 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > ## A turret
 >
-> | Group | Bits   | Value                                                                | Shape    |
-> | ----- | ------ | -------------------------------------------------------------------- | -------- |
-> | 1     | 0 to 1 | Resource at its greatest, then as it stands                          | measured |
-> | 1     | 2 to 6 | What the turret is doing, and four kinds of harm it is proof against | counted  |
-> | 1     | 7      | Damage it deals by striking                                          | measured |
-> | 1     | 8      | Armour                                                               | measured |
-> | 3     | 0 to 1 | Health as it stands, then at its greatest                            | measured |
-> | 3     | 2 to 3 | Flat and percent additions to how far it sees                        | measured |
-> | 3     | 4      | How fast it moves                                                    | measured |
-> | 3     | 5      | Its size                                                             | measured |
-> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is          | counted  |
+> | Group | Bits   | Value                                                         | Shape    |
+> | ----- | ------ | ------------------------------------------------------------- | -------- |
+> | 1     | 0 to 1 | Resource at its greatest, then as it stands                   | measured |
+> | 1     | 2 to 6 | What the turret is doing, and four things it is proof against | counted  |
+> | 1     | 7      | Damage it deals by striking                                   | measured |
+> | 1     | 8      | Armour                                                        | measured |
+> | 3     | 0 to 1 | Health as it stands, then at its greatest                     | measured |
+> | 3     | 2 to 3 | Flat and percent additions to how far it sees                 | measured |
+> | 3     | 4      | How fast it moves                                             | measured |
+> | 3     | 5      | Its size                                                      | measured |
+> | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is   | counted  |
 >
 > Where a server raises a turret's health at its greatest, it raises health as
 > it
@@ -2822,7 +2801,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 1     | 0 to 1  | Health as it stands, then at its greatest                                  | measured |
 > | 1     | 2 to 4  | How long it lives, as it stands and at its greatest, and the count of that | measured |
 > | 1     | 5 to 6  | Resource at its greatest, then as it stands                                | measured |
-> | 1     | 7 to 11 | What the unit is doing, and four kinds of harm it is proof against         | counted  |
+> | 1     | 7 to 11 | What the unit is doing, and four things it is proof against                | counted  |
 > | 1     | 12      | Damage it deals by striking                                                | measured |
 > | 3     | 0 to 1  | Flat and percent additions to how far it sees                              | measured |
 > | 3     | 2       | How fast it moves                                                          | measured |
@@ -3081,9 +3060,9 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > A unit is proof against harm by the values after that set, each 1 where it is: first magic damage, then all damage, then physical damage.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.4**
+> **In 4.4, 4.17**
 >
 > The fourth of those values is life steal.
 

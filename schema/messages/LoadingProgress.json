@@ -1427,7 +1427,7 @@
         {
           "name": "percent",
           "type": "f32",
-          "note": "How far loading has got. Whether it runs from zero to one hundred is not recorded."
+          "note": "How far loading has got. It runs from zero to one hundred and never goes down."
         },
         {
           "name": "eta",
@@ -1464,7 +1464,7 @@
             {
               "name": "loaded",
               "width": 1,
-              "note": "Whether it is set in every report whose progress stands at one hundred, and in no other, is not recorded."
+              "note": "Set as loading ends, with the progress at one hundred."
             },
             {
               "name": "unused",

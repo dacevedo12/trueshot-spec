@@ -193,10 +193,9 @@ Closing the shop sends nothing.
 A client asks for an item not built from others only where it is one the match
 sells.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127,
-     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > A client asks for an item built from others only where it is one the match
 > sells too.
@@ -207,9 +206,9 @@ sells.
 >
 > A client asks only with the champion dead or near a shop of its side, and in the tutorial only while the shop is not locked.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 1.0.0.140, 1.0.0.150**
+> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.6, 3.10**
 >
 > A client never asks for an item a player holds only one of and holds already.
 
@@ -241,19 +240,6 @@ sells.
 > holds one of its parts, and where the champion's gold covers what remains
 > after the parts it holds, whether or not the item can be bought.
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
-     from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,
-     from 1.0.0.110 up to 1.0.0.111, from 1.0.0.132 up to 1.0.0.133,
-     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
-     from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.110, 1.0.0.132, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
->
-> A client asks for an item built from others only where it is one the match
-> sells too.
-
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
@@ -267,22 +253,15 @@ sells.
 >
 > A client asks for an item not built from others only where its price is within the champion's gold and a slot is free or holds the same item below its stack limit.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
-     from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 1.0.0.126, 1.0.0.132, 3.6, 3.10**
->
-> A client never asks for an item a player holds only one of and holds already.
-
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
 > A client asks only with the shop open.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.132 up to 1.0.0.133, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328 -->
 
-> **In 1.0.0.132**
+> **In 1.0.0.110, 1.0.0.132, 3.03, 3.6**
 >
 > A client asks for an item not built from others only where its price is within the champion's gold and, unless the item can be used in the shop and the champion is alive, where a slot is free or holds the same item below its stack limit.
 
@@ -294,16 +273,6 @@ sells.
 > **In 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.132, 1.0.0.140**
 >
 > A client asks only with the champion dead or near a shop of its side.
-
-<!-- holds from 1.0.0.110 up to 1.0.0.111, from 3.03.0.198 up to 3.04.0.78,
-     from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 1.0.0.110, 3.03, 3.6**
->
-> A client asks for an item not built from others only where its price is
-> within the champion's gold and, unless the item can be used in the shop and the
-> champion is alive, where a slot is free or holds the same item below its stack
-> limit.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 

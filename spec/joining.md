@@ -10,7 +10,7 @@ in order.
 > A server's messages come in this order:
 >
 > 1. `Registered` for each player's seat, as the client registers, and then `MatchIdentity`;
-> 2. `VersionSync`, answering the client's build;
+> 2. `QueryStatusAnswer`, answering whether the server is ready, and then `VersionSync`, answering the client's build;
 > 3. `Roster`, with each seat's `SeatName` and `SeatChampion`;
 > 4. `SpawnStart`, the units and objects of the match, and `SpawnEnd`;
 > 5. `StartGame`, once the client is ready;
@@ -23,7 +23,7 @@ in order.
 > A server's messages come in this order:
 >
 > 1. `Registered` for each player's seat, as the client registers, and then `MatchIdentity`;
-> 2. `VersionSync`, answering the client's build;
+> 2. `QueryStatusAnswer`, answering whether the server is ready, and then `VersionSync`, answering the client's build;
 > 3. `Roster`, with each seat's `SeatName` and `SeatChampion`;
 > 4. `SpawnStart`, the units and objects of the match, and `SpawnEnd`;
 > 5. `StartGame`, once the client is ready;
@@ -259,6 +259,12 @@ further.
 > With `agreement.buildMatches` clear, the client shows its player its own
 > version text beside the one the message carries, and ends.
 
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+
+> **In 3.10–4.20**
+>
+> A card draws a seat's `icon`, and icon 0 for a negative number or one with no art.
+
 <!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
 > **In 4.4–4.17**
@@ -429,9 +435,9 @@ A client waits on no other seat.
 >
 > A client writes zero where its player id goes in `LoadingProgress`.
 
-<!-- holds from 3.14.0.700 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
 
-> **In 3.14–4.20**
+> **In 3.10–4.20**
 >
 > A client writes all ones where its player id goes in `LoadingProgress`.
 
@@ -514,12 +520,6 @@ A client waits on no other seat.
 > A client writes its own client id where its player id goes in
 > `LoadingProgress`, in the low four bytes with zeros above.
 
-<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
-
-> **In 3.10–3.13**
->
-> A client writes all ones where its player id goes in `LoadingProgress`.
-
 <!-- holds from 3.10.0.237 up to 3.13.0.399,
      from 4.4.0.1858 up to 4.18.0.271 -->
 
@@ -535,11 +535,17 @@ A client waits on no other seat.
 >
 > The registration answers (`Registered`) pair each player with a client id, and the latest `SeatLoadProgress` for that client gives the card its progress and its ping. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
+<!-- holds from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.132, 1.0.0.140, 1.0.0.150**
+>
+> No card shows a seat's `icon`: a client draws it on the scoreboard in play, and nothing for a negative number.
+
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
 > **In 1.0.0.140**
 >
-> A card draws a seat's `icon` only where it is 0 or more. A seat is a bot's
+> A seat is a bot's
 > where its `flags` is not zero, whatever its bits, and the card of a bot takes
 > its name from the client's own name for that bot, not from the seat's
 > `botName`. No bit of `flags` chooses older portrait art.
@@ -767,6 +773,12 @@ A run carries:
 > **In 0.9.25.36–4.20**
 >
 > A server SHOULD send `EnterLocalSight` for each unit, the player's own champion aside, whose health bar that player is to see.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 4.4.0.1858 up to 4.21.0.0 -->
+
+> **In 1.0.0.126, 1.0.0.132, 4.4–4.20**
+>
+> A server SHOULD send it for the player's own champion too, or no text shows over that champion.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.140 -->
 

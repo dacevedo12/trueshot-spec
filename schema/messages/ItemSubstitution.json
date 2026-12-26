@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "ItemSubstitution",
   "system": "shop",
-  "note": "What a server sends to have one item stand in for another in a champion's inventory. The header names the champion.",
+  "note": "What a server sends to have the shop show one item in another's place. It changes no inventory. The header names the champion.",
   "revisions": [
     {
       "from": "3.14.0.700",

@@ -430,9 +430,9 @@ against.
 > A client sends `ClientFinished` every time `GameEnded` arrives in play, and
 > none while watching a match or playing a replay.
 
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+<!-- holds from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700 -->
 
-> **In 3.13**
+> **In 3.6, 3.10, 3.13**
 >
 > A client sends `ClientFinished` every time `GameEnded` arrives in play, and
 > not while playing a replay.
@@ -454,13 +454,6 @@ against.
 > A client sends `ClientFinished` every time `GameEnded` arrives in play, and
 > not while it plays a match back, from a replay, a spectator stream or over
 > its game connection.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.6, 3.10**
->
-> A client sends `ClientFinished` every time `GameEnded` arrives in play, and
-> not while playing a replay.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
      from 4.20.0.315 up to 4.21.0.0 -->
@@ -728,17 +721,15 @@ against.
 >
 > A client dropped during play connects again only where its player agrees: for the reason 0 it asks, and on a yes connects again, showing that it is reconnecting until it is back or its player cancels. For any other reason but the one that means its player was away, it shows that it could not connect again.
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
-     from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,
-     from 1.0.0.96 up to 1.0.0.127 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.141 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96–1.0.0.126**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96–1.0.0.140**
 >
 > Where `Reconnected` names the client's own, the client resynchronises until `ResyncEnded`.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.141 -->
 
-> **In 1.0.0.110**
+> **In 1.0.0.96, 1.0.0.110, 1.0.0.126–1.0.0.140**
 >
 > While it resynchronises, a client ignores `SpawnFromBarracks`, `SpawnUnit` and
 > `CreateNeutral` naming a unit it already holds.
@@ -773,20 +764,23 @@ against.
 > `SpawnUnit` for a unit it does not hold whose `asset` is empty, and a
 > `SpawnFromBarracks` for a unit it does not hold whose `kind` is above 4.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.132 up to 1.0.0.141 -->
 
-> **In 1.0.0.96, 1.0.0.126**
->
-> While it resynchronises, a client ignores `SpawnFromBarracks`, `SpawnUnit` and
-> `CreateNeutral` naming a unit it already holds.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
-
-> **In 1.0.0.96**
+> **In 1.0.0.96, 1.0.0.132–1.0.0.140**
 >
 > While it resynchronises, a client also ignores a `CreateNeutral` or a
 > `SpawnUnit` for a unit it does not hold whose `asset` is empty, and a
 > `SpawnFromBarracks` for a unit it does not hold whose `kind` is above 4.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
+
+> **In 1.0.0.132–1.0.0.140**
+>
+> While it resynchronises, a client ignores a `UnitDied` for a unit it does not hold.
+>
+> A client dropped during play keeps every unit, missile and particle it held, and the numbers it remembers for paths and `Replication`: it asks for no status and no version, and waits for nothing. A server brings it back with `Registered`, then `Reconnected` naming the client's own id, a create message for each unit it lacks and the removal of each that is gone, the state of the rest as it stands, with those numbers carried on, and `ResyncEnded`.
+>
+> A server MUST NOT send such a client `SpawnStart`, which returns it to spawning, or `CreateChampion` for a champion it holds.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 

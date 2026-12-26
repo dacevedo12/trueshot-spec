@@ -186,7 +186,7 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 
 > **In 4.4–4.20**
 >
-> `InventorySnapshot` puts each item's spell in its slot at level 1, as `ItemAdded` does, and leaves item slots above 8 as they were.
+> `InventorySnapshot` puts each item's spell in its slot at level 1, as `ItemAdded` does, and leaves the item slots it does not empty as they were.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
@@ -430,29 +430,17 @@ A missile is named by its own id.
 >
 > `SpellCastAnswer` prepares the missile, and a server sends `MissileLaunched` as it leaves the caster. A missile that flies at a point has `MissileHits` sent for the units it strikes, alone where it flies on. One that strikes nothing ends by itself at the end of its path.
 
-<!-- holds from 3.04.0.78 up to 4.4.0.1858, from 4.5.0.260 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
 
-> **In 3.04–4.3, 4.5–4.20**
+> **In 3.10–4.20**
 >
-> Where the strike ends a missile that flies at a point, a server sends `MissileHits` right after `DestroyMissile`.
+> Where the strike ends a missile that flies at a point, a server MUST send `MissileHits` before `DestroyMissile`: a client can show no strike for a missile it has been told to destroy.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.4, 4.20**
 >
 > A client launches the missile of a swing or a cast by itself as the wind-up ends. A `MissileLaunched` that comes during the wind-up launches it at once; one that comes after the launch, or before the `Attack` or `SpellCastAnswer` that names the missile, does nothing.
-
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 4.4**
->
-> A client shows nothing for a `MissileHits` that follows its missile's `DestroyMissile`; one sent before it shows the hit on each unit named that the client holds. So where the strike ends the missile, a server sends `MissileHits` first.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> A client acts on a `MissileHits` that follows `DestroyMissile` at once only for a missile that flies in a straight line. It ignores one for a missile that circles, so a server sends that one before `DestroyMissile`.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 

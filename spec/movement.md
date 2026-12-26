@@ -117,11 +117,9 @@ height (see [Space](space.md)).
 >
 > A path resolves a position to two world units, rounded toward the origin.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
-     from 3.6.0.388 up to 3.14.0.700, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141, from 3.6.0.388 up to 3.14.0.700, from 4.17.0.233 up to 4.21.0.0 -->
 
-> **In 1.0.0.126, 1.0.0.140, 3.6–3.13, 4.17, 4.20**
+> **In 1.0.0.126, 1.0.0.140, 3.6–3.13, 4.17–4.20**
 >
 > `Movement` and `MovementAtSpeed` are compact: a path is a run of integer
 > points, while positions elsewhere are world floats covering a far larger
@@ -176,19 +174,6 @@ height (see [Space](space.md)).
 >
 > A path that arrives before a client has loaded the map's ground grid is read
 > with a step of 1 in place of 2.
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> `Movement` and `MovementAtSpeed` are compact: a path is a run of integer points, while positions elsewhere are world floats covering a far larger range (see [Space](space.md)), except a particle's points on the ground, carried in the units a path uses (see `Particle`). The two are related by an origin and a step:
->
-> ```
-> encoded = truncate_toward_zero((world - origin) / 2)
-> world   = origin + 2 * encoded
-> ```
->
-> A path resolves a position to two world units, rounded toward the origin.
 
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
@@ -368,10 +353,9 @@ height (see [Space](space.md)).
 > Whether the token a receiving end remembers for a unit begins at zero is not
 > recorded.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306,
-     from 3.13.0.399 up to 4.17.0.233 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.111, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.150 up to 4.21.0.0 -->
 
-> **In 3.10, 3.13–4.16**
+> **In 1.0.0.96–1.0.0.110, 1.0.0.132, 1.0.0.150–4.20**
 >
 > The token a receiving end remembers for a unit begins at zero.
 
@@ -396,14 +380,6 @@ height (see [Space](space.md)).
 > A movement whose flag says so carries a token beside the unit (see `Movement`).
 >
 > A receiving end remembers one token for each unit. A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
-
-<!-- holds from 1.0.0.96 up to 1.0.0.111, from 1.0.0.132 up to 1.0.0.133,
-     from 1.0.0.150 up to 3.10.0.237, from 3.11.0.306 up to 3.13.0.399,
-     from 4.17.0.233 up to 4.21.0.0 -->
-
-> **In 1.0.0.96–1.0.0.110, 1.0.0.132, 1.0.0.150–3.9, 3.11–3.12, 4.17–4.20**
->
-> The token a receiving end remembers for a unit begins at zero.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
