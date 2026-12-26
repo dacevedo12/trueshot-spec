@@ -89,6 +89,10 @@ commas, `TRUESHOT_SWEEP_GAP` sets the milliseconds between them, and
 together find the message a client fails on. `TRUESHOT_SWEEP_SKIP` leaves out
 the messages it names, for a trial whose client lacks what a vector names.
 
+The return check drops the client during play and expects it to connect again by
+itself. Builds before 3.10 ask their player first unless `Automatic` is 1 under
+`[Reconnect]` in `DATA/CFG/defaults/Game.cfg`.
+
 ## How a client is started
 
 The harness starts the client with three empty arguments, then one holding the
