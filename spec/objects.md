@@ -411,7 +411,7 @@ naming a unit, an owner or a target carry one too.
 
 > **In 1.0.0.140**
 >
-> A create message for a net id a client holds removes nothing: both objects stand, and messages naming the id in a field reach the new one.
+> Outside a resynchronisation, a create message for a net id a client holds removes nothing: both objects stand, and messages naming the id in a field reach the new one.
 
 <!-- holds from 1.0.0.147 up to 1.0.0.148, from 1.0.0.154 up to 3.01.0.1 -->
 

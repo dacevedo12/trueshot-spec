@@ -314,7 +314,7 @@ A region is a patch of ground with sight of its own.
 
 > **In 4.1–4.19**
 >
-> A region that gives sight has a client clear its map's cover over it, whether or not `grantSight` is set. A region reveals no hidden unit.
+> A region of the player's side that gives sight has a client clear its map's cover over it, whether or not `grantSight` is set. A region reveals no hidden unit.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
