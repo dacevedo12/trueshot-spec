@@ -681,7 +681,7 @@ against.
 
 > **In 1.0.0.126–4.20**
 >
-> The reason is the data of ENet's disconnect command. A connection that times out counts as one dropped with the reason 0.
+> The reason a client is dropped for is the data of ENet's disconnect command. A connection that times out counts as one dropped with the reason 0.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 

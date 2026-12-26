@@ -4408,7 +4408,7 @@
             {
               "name": "altControls",
               "width": 1,
-              "note": "Some mouse commands are taken by the time since the click before; what that changes on screen is not recorded."
+              "note": "Some mouse commands are taken by the time since the click before, and a client sends a MoveOrder again every quarter of a second while the button is held."
             },
             {
               "name": "shopUndo",

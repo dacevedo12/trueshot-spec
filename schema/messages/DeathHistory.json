@@ -11200,7 +11200,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -11216,12 +11216,12 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range; a server writes zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
                       },
                       {
                         "name": "category",
                         "width": 4,
-                        "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                       },
                       {
                         "name": "spellLevel",
@@ -11348,14 +11348,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -11413,14 +11431,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -11742,7 +11778,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -11758,7 +11794,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "What it means is not recorded for this range."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
                       },
                       {
                         "name": "category",
@@ -11889,14 +11925,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -11954,14 +12008,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -12275,7 +12347,7 @@
                   {
                     "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
                     "name": "parent",
@@ -12291,7 +12363,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
                       },
                       {
                         "name": "category",
@@ -12422,14 +12494,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -12487,14 +12577,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -12841,7 +12949,7 @@
                       {
                         "name": "category",
                         "width": 4,
-                        "note": "A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too."
                       },
                       {
                         "name": "spellLevel",
@@ -12968,14 +13076,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -13033,14 +13159,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -13513,14 +13657,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -13578,14 +13740,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -14060,14 +14240,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -14125,14 +14323,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -14638,14 +14854,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -14703,14 +14937,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -15218,14 +15470,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -15283,14 +15553,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -15806,14 +16094,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -15871,14 +16177,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -16374,14 +16698,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -16439,14 +16781,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -16945,14 +17305,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -17010,14 +17388,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -17555,14 +17951,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -17620,14 +18034,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -18171,14 +18603,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -18236,14 +18686,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused; a client reads nothing here."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -18787,14 +19255,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -18852,14 +19338,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -19414,14 +19918,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },
@@ -19479,14 +20001,32 @@
                     "note": "The spell or effect it came from, by the number its name gives, shown by name."
                   },
                   {
-                    "name": "unused",
+                    "name": "parentCaster",
                     "type": "u32",
-                    "note": "Unused."
+                    "note": "The unit that cast that spell or effect, or zero. The recap credits it, or the source where a client does not hold it."
                   },
                   {
-                    "name": "unusedToo",
-                    "type": "u32",
-                    "note": "Unused."
+                    "name": "parent",
+                    "type": "bits",
+                    "size": 4,
+                    "note": "Who cast the parent.",
+                    "bits": [
+                      {
+                        "name": "side",
+                        "width": 4,
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                      },
+                      {
+                        "name": "category",
+                        "width": 4,
+                        "note": "What sort of unit cast the parent: 0 a champion, 1 a minion, 2 a turret, 3 a pet, 4 a clone. A client shows 1 to 4 each under one name of their own, and any other value under the caster's name."
+                      },
+                      {
+                        "name": "unused",
+                        "width": 24,
+                        "note": "Unused; a server writes zero."
+                      }
+                    ]
                   }
                 ]
               },

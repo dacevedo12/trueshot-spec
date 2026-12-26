@@ -665,7 +665,7 @@
             {
               "name": "forceCast",
               "width": 1,
-              "note": "Set to make the attack land first where it has not already."
+              "note": "Set to make the attack land at once where it has not already, whatever forceStop says."
             },
             {
               "name": "forceStop",
@@ -680,7 +680,7 @@
             {
               "name": "destroyMissile",
               "width": 1,
-              "note": "Set to destroy the attack's missile, where it has one."
+              "note": "Set to destroy the attack's missile, where it has one. A client also clears the cooldown of the spell it stops."
             },
             {
               "name": "unused",
@@ -690,7 +690,7 @@
           ]
         }
       ],
-      "note": "Where forceStop is clear, an attack whose spell cannot be cancelled as it winds up goes on until it has landed, and nothing else the message says has an effect. The unit keeps its target."
+      "note": "Where forceStop and forceCast are clear, an attack whose spell cannot be cancelled as it winds up goes on until it has landed. The unit keeps its target."
     },
     {
       "from": "1.0.0.133",

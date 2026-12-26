@@ -733,7 +733,7 @@ A run carries:
 >
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
-> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map with inhibitors;
 > - a `RegionAdded` for each region standing by then, which is none as a match starts;
 > - at a server's choice, an `EnterLocalSight` for any of those units.
 
@@ -743,7 +743,7 @@ A run carries:
 >
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
-> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map with inhibitors;
 > - a `RegionAdded` for each region standing by then, which is none as a match starts;
 > - an `EnterLocalSight` for any of those units.
 
@@ -753,7 +753,7 @@ A run carries:
 >
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
-> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate;
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map with inhibitors;
 > - a `RegionAdded` for each region standing by then, which is none as a match starts, and a `MapProp` for each prop;
 > - an `EnterLocalSight` for any of those units.
 
@@ -763,7 +763,7 @@ A run carries:
 >
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
-> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map whose buildings replicate (see [Replication](replication.md));
+> - for each inhibitor and nexus, an `EnterSight`, and a `Replication` batch on a map with inhibitors (see [Replication](replication.md));
 > - a `RegionAdded` for each region standing by then, which is none as a match starts, and a `MapProp` for each prop;
 > - an `EnterLocalSight` for any of those units.
 

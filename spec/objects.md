@@ -953,7 +953,7 @@ What a map holds, a client holds from the moment it loads the map.
 >
 > How a client's world is rebuilt without loading it again.
 >
-> `SoftReconnect` rebuilds the world of a client that kept it through a drop, in two halves. The first marks every unit, inhibitors aside, and most other objects a server made, and a nexus or a shop where said below. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
+> `SoftReconnect` rebuilds the world of a client that kept it through a drop, in two halves. The first marks every unit, inhibitors aside, and most other objects a server made. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
 
 <!-- holds from 1.0.0.143 up to 4.17.0.233 -->
 
