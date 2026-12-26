@@ -861,9 +861,9 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 >
 > Given only those, a client still enters play, showing its champion's health and resource.
 
-<!-- holds from 1.0.0.147 up to 1.0.0.148, from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 4.11.0.386, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.147 up to 1.0.0.148, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 4.11.0.386, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 1.0.0.147, 3.8, 3.10–4.10, 4.17, 4.20**
+> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.147, 1.0.0.150, 3.03, 3.8, 3.10–4.10, 4.17, 4.20**
 >
 > When `SpawnEnd` arrives, a client destroys every turret of the map that no `CreateTurret` named. Before `SpawnEnd`, a server MUST send `CreateTurret` for each turret still standing, and it sends a client that starts afresh in a match under way nothing for one that fell.
 
