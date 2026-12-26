@@ -1,13 +1,33 @@
 {
   "build": "3.10.0.246",
   "layouts": "3.10.0.246",
-  "commit": "22992dc0ae59c0d1a7965a3dac36e932d1720cff",
+  "commit": "a83fa138bb18b47e438ffebc9c37f9a4b44cd75f",
   "modified": false,
   "runtime": "bun 1.4.2",
   "date": "2026-12-26",
   "checks": [
     {
       "check": "communication > a client takes SystemMessage and stays in play",
+      "outcome": "passed"
+    },
+    {
+      "check": "course > a blow shows its figure and leaves the health as stated",
+      "outcome": "passed"
+    },
+    {
+      "check": "course > a champion killed goes down for as long as stated",
+      "outcome": "passed"
+    },
+    {
+      "check": "course > a champion sent back stands with full health",
+      "outcome": "passed"
+    },
+    {
+      "check": "course > a client answers the end of a match",
+      "outcome": "passed"
+    },
+    {
+      "check": "course > an enemy killed falls",
       "outcome": "passed"
     },
     {
@@ -115,6 +135,36 @@
     {
       "look": "sweep",
       "expect": "the client is in play, whatever the messages drew",
+      "outcome": "to review"
+    },
+    {
+      "look": "blow",
+      "expect": "two champions stand side by side, the enemy under a bot's name and not the one sent, with 123 over it and its bar still at four fifths",
+      "outcome": "to review"
+    },
+    {
+      "look": "down",
+      "expect": "the world is grey, the champion lies dead, and its countdown stands near 25",
+      "outcome": "to review"
+    },
+    {
+      "look": "back-up",
+      "expect": "the world has its colours, the champion stands with 500 / 500 health and resource 200, and no countdown shows",
+      "outcome": "to review"
+    },
+    {
+      "look": "enemy-down",
+      "expect": "the enemy lies dead and shows no bar",
+      "outcome": "to review"
+    },
+    {
+      "look": "nexus",
+      "expect": "the enemy nexus lies in ruins, with no controls on screen",
+      "outcome": "to review"
+    },
+    {
+      "look": "ended",
+      "expect": "the client shows a victory",
       "outcome": "to review"
     },
     {
