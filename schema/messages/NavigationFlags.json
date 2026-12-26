@@ -846,7 +846,7 @@
       "command": 64,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client does not fail on it. Until its map's ground grid has loaded it drops it, marking nothing and answering nothing; after that, it clears the circles it marked before, marks these, and answers with its syncId.",
+      "note": "A client does not fail on it. Until its map's ground grid has loaded it drops it, marking nothing and answering nothing; after that, it clears the circles it marked before, marks these, and answers with a message to the server under command 29 whose body is this sync id alone.",
       "fields": [
         {
           "name": "count",
@@ -951,7 +951,7 @@
       "command": 64,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes it without failing. With its map's navigation data loaded, it clears the circles it marked before, marks each of these, and answers with its syncId.",
+      "note": "A client takes it without failing. With its map's navigation data loaded, it clears the circles it marked before, marks each of these, and answers with a message to the server under command 29 whose body is this sync id alone.",
       "fields": [
         {
           "name": "count",
@@ -1161,7 +1161,7 @@
       "command": 64,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client does not fail on it. Until its map's ground grid has loaded it drops it, marking nothing and answering nothing; after that, it clears the circles it marked before, marks these, and answers with its syncId.",
+      "note": "A client does not fail on it. Until its map's ground grid has loaded it drops it, marking nothing and answering nothing; after that, it clears the circles it marked before, marks these, and answers with a message whose body is this sync id alone.",
       "fields": [
         {
           "name": "count",
