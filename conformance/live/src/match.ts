@@ -62,6 +62,9 @@ interface Options {
   readonly spawn?: (session: Session) => void;
   // What a check does once the client is in play.
   readonly play?: (session: Session) => void;
+  // What a check does for a client that connects again after `drop`. Without
+  // it a dropped client ends the match.
+  readonly back?: (session: Session) => void;
   // False to serve a client started some other way, and to leave it be.
   readonly launch?: boolean;
 }
@@ -114,12 +117,31 @@ class Match {
         this.#receive(peer, channel, payload),
       datagram: (direction, bytes) => this.capture.datagram(direction, bytes),
       disconnect: (_peer, why) => {
-        this.disconnected = why;
-        this.#giveUp(why);
         this.session?.close(why);
         this.capture.note(`disconnected: ${why}`);
+        if (this.#dropping) {
+          this.#dropping = false;
+          this.session = undefined;
+          this.#returning = true;
+          return;
+        }
+        this.disconnected = why;
+        this.#giveUp(why);
       },
     });
+  }
+
+  #dropping = false;
+  #returning = false;
+
+  // Ends the client's connection and waits for it to come back, for a check
+  // that says what a client is owed then (spec/match.md).
+  drop(): void {
+    const session = this.session;
+    if (session === undefined || this.#options.back === undefined)
+      throw new Error("nothing to drop, or nothing to do for its return");
+    this.#dropping = true;
+    this.#host.disconnect(session.peer);
   }
 
   async start(): Promise<void> {
@@ -333,7 +355,8 @@ class Match {
     const proof = hex(payload.subarray(proofAt, proofAt + 8));
     this.session = session;
     session.enciphered = true;
-    this.#answer(session);
+    const back = this.#returning;
+    if (!back) this.#answer(session);
     session.send(
       "Registered",
       {
@@ -346,7 +369,8 @@ class Match {
       },
       ANSWER,
     );
-    this.#reach("registered");
+    if (back) this.#options.back?.(session);
+    else this.#reach("registered");
   }
 
   // A field that is a flag in one build's layout and a run of bits holding
