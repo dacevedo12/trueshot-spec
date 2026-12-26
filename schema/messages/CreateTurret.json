@@ -1317,7 +1317,7 @@
           "note": "What this turret is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
         }
       ],
-      "note": "A client matches name exactly against the map's turrets. With no match it only removes any object holding the id; a matched turret missing or dead is rebuilt before it takes the id. It arrives on its own and also inside EnterSight."
+      "note": "A client matches name exactly against the map's turrets. With no match it only removes an object holding the id that SoftReconnect has marked; a matched turret missing or dead is rebuilt before it takes the id. It arrives on its own and also inside EnterSight."
     },
     {
       "from": "3.14.0.700",
@@ -1685,7 +1685,7 @@
           "note": "Unused; a server writes zero."
         }
       ],
-      "note": "It arrives on its own and also inside EnterSight. A client first removes any object holding the turret's net id, whether or not the name matches a turret."
+      "note": "It arrives on its own and also inside EnterSight. A client first removes an object holding the turret's net id that SoftReconnect has marked, whether or not the name matches a turret."
     }
   ]
 }

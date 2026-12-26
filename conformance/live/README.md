@@ -90,8 +90,8 @@ together find the message a client fails on. `TRUESHOT_SWEEP_SKIP` leaves out
 the messages it names, for a trial whose client lacks what a vector names.
 
 The return check drops the client during play and expects it to connect again by
-itself. Builds before 3.10 ask their player first unless `Automatic` is 1 under
-`[Reconnect]` in `DATA/CFG/defaults/Game.cfg`.
+itself. A 1.0.0.140 client asks its player first unless `Automatic` is 1 under
+`[Reconnect]` in its `DATA/CFG/defaults/Game.cfg`.
 
 ## How a client is started
 

@@ -1743,7 +1743,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Where the unit stands or which path it walks. A server sends it for a champion, a minion or another unit with a mind; for such a unit, a message that ends before it has no defined effect.",
+          "note": "Where the unit stands or which path it walks. A server sends it for a champion, a minion or another unit with a mind, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
           "fields": [
             {
               "name": "movementState",
@@ -2666,7 +2666,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind; for such a unit, a message that ends before it has no defined effect.",
+          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
           "fields": [
             {
               "name": "hasShields",
@@ -2982,7 +2982,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "The rest of what it states of the unit: its shields and where it stands or which path it walks. A server sends it for a champion, a minion or another unit with a mind; for such a unit, a message that ends before it has no defined effect.",
+          "note": "The rest of what it states of the unit: its shields and where it stands or which path it walks. A server sends it for a champion, a minion or another unit with a mind, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
           "fields": [
             {
               "name": "hasShields",
@@ -4083,7 +4083,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind; for such a unit, a message that ends before it has no defined effect.",
+          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
           "fields": [
             {
               "name": "hasShields",
@@ -4936,7 +4936,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind; for such a unit, a message that ends before it has no defined effect.",
+          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
           "fields": [
             {
               "name": "hasShields",

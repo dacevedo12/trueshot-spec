@@ -595,11 +595,17 @@ against.
 >
 > The action of `BotKick` that means leave is 5.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 1.0.0.119, from 1.0.0.135 up to 4.21.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–1.0.0.118, 1.0.0.135–4.20**
 >
 > A server tells the others that a player's client dropped with `PlayerDisconnected`.
+
+<!-- holds from 1.0.0.119 up to 1.0.0.135 -->
+
+> **In 1.0.0.119–1.0.0.134**
+>
+> A server tells the others that a player's client dropped with `PlayerLeft`.
 
 <!-- holds from 1.0.0.144 up to 4.21.0.0 -->
 
@@ -909,11 +915,9 @@ against.
 >
 > [Objects and identifiers](objects.md#a-soft-reconnect) says what `SoftReconnect` does.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
 
-> **In 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 1.0.0.143–4.20**
 >
 > A server MUST NOT send `SpawnStart` to a client that connects again by itself
 > after a drop: it returns the client to spawning, from which only another
@@ -943,6 +947,12 @@ against.
 > **In 4.5–4.16**
 >
 > A server answers a client that connects again during play with `SoftReconnect`.
+
+<!-- holds from 1.0.0.143 up to 3.12.0.251 -->
+
+> **In 1.0.0.143–3.11**
+>
+> A client that connects again by itself goes on where it was: it asks for no status and no version, and keeps every unit it held. A server brings it back with `Registered`, `SoftReconnect` with the stage that marks, a create message for each unit it is to keep and their state as it stands, `SoftReconnect` with the stage that removes, and `Reconnected`.
 
 <!-- holds from 3.12.0.251 up to 4.21.0.0 -->
 

@@ -233,7 +233,7 @@ A camp is a group of units that belong to no side.
 
 > **In 1.0.0.119–4.20**
 >
-> `WorldEvent` says something happened that concerns no unit, or that a great monster fell: the match's welcome and its first notices, minions coming out. `ClientEvent` says something happened to a unit, or that it did, and a server sends every client those that tell of a kill or an inhibitor, and of a turret where [Combat](combat.md) says an event tells of its fall. Each names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
+> `WorldEvent` says something happened that concerns no unit, or that a great monster fell: the match's welcome and its first notices, minions coming out. `ClientEvent` says something happened to a unit, or that it did, and a server sends every client those that tell of a kill or an inhibitor, and of a turret where an event tells of its fall. Each names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
 
 <!-- holds from 1.0.0.119 up to 4.21.0.0 -->
 
@@ -273,7 +273,7 @@ A camp is a group of units that belong to no side.
 
 > **In 3.10**
 >
-> As `InhibitorState` brings an inhibitor back, a client restores its health to the greatest it can have. Whether it is proof against harm stays as the server last stated it, so a server states that again.
+> As `InhibitorState` brings an inhibitor back, a client restores its health to the greatest it can have. Whether it is proof against harm stays as the server last stated it.
 
 <!-- holds from 1.0.0.142 up to 4.21.0.0 -->
 

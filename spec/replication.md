@@ -1083,10 +1083,7 @@ Which table a unit answers to follows from the message that put it on the field 
 > | 3     | 9        | Level                                                                                                  | u32   |
 > | 3     | 10       | Kills taken from no side                                                                               | u32   |
 >
-> Bit n of either set of slots that can be cast from stands for slot n. What the
-> second set and slots 42 to 49 hold is not recorded, and a server writes zero
-> in their costs. Which bit of what a champion is doing means what is not
-> recorded either.
+> What slots 42 to 49 hold is not recorded, and a server writes zero in their costs.
 >
 > ## A turret
 >
@@ -3023,9 +3020,21 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > The set of bits saying what a champion is doing is the first value of group 1. A champion free to move, strike and cast has 0x800007.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 1.0.0.127 up to 3.10.0.237 -->
 
-> **In 3.10, 4.4**
+> **In 1.0.0.127–3.9**
+>
+> Of the set of bits saying what a unit is doing, bit 0 is set where it can strike, bit 1 where it can cast and bit 2 where it can move.
+
+<!-- holds from 1.0.0.127 up to 3.5.0.68 -->
+
+> **In 1.0.0.127–3.04**
+>
+> Bit n of either set of slots that can be cast from stands for slot n: in the first, 0 to 3 are the champion's spells and 4 to 9 its items; in the second, 0 and 1 are the summoner spells.
+
+<!-- holds from 3.10.0.237 up to 4.5.0.260 -->
+
+> **In 3.10–4.4**
 >
 > | Bit | Set where the unit                               |
 > | --- | ------------------------------------------------ |

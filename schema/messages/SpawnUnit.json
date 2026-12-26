@@ -4847,7 +4847,7 @@
           "note": "The level it starts at."
         }
       ],
-      "note": "A client deletes any object holding the new unit's id first, and does nothing more where it cannot make the unit. owner is only who gets the gold the unit earns; clone, where nonzero, is copied, state and inventory. The header names the unit that put it there."
+      "note": "A client first deletes an object holding the new unit's id that SoftReconnect has marked, and does nothing more where it cannot make the unit. owner is only who gets the gold the unit earns; clone, where nonzero, is copied, state and inventory. The header names the unit that put it there."
     },
     {
       "from": "3.14.0.700",
@@ -5797,7 +5797,7 @@
           "note": "The unit that alone can see it, or zero."
         }
       ],
-      "note": "A client deletes any object holding the new unit's id first, and does nothing more where it cannot make the unit. owner is only who gets the gold the unit earns; clone, where nonzero, is copied, state and inventory; onlyVisibleTo, zero or unknown, restricts nothing. The header names the unit that put it there."
+      "note": "A client first deletes an object holding the new unit's id that SoftReconnect has marked, and does nothing more where it cannot make the unit. owner is only who gets the gold the unit earns; clone, where nonzero, is copied, state and inventory; onlyVisibleTo, zero or unknown, restricts nothing. The header names the unit that put it there."
     }
   ]
 }

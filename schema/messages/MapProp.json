@@ -746,7 +746,7 @@
       "command": 217,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes.",
       "fields": [
         {
           "name": "prop",
@@ -986,7 +986,7 @@
       "command": 218,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1082,7 +1082,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead. Whether a scenery prop of that name already standing there is reused and takes the new id is not recorded."
+              "note": "Uses name, asset, position, the three rotations and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead. Whether a scenery prop of that name already standing there is reused and takes the new id is not recorded."
             }
           }
         },
@@ -1719,7 +1719,7 @@
       "command": 219,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX; none is wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX; none is wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes.",
       "fields": [
         {
           "name": "prop",
@@ -2208,7 +2208,7 @@
       "command": 205,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2304,7 +2304,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
+              "note": "Uses name, asset, position, the three rotations and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -2331,7 +2331,7 @@
       "command": 205,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2452,7 +2452,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2573,7 +2573,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2674,7 +2674,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
+              "note": "Uses name, asset, skin, position, the three rotations and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -2701,7 +2701,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2801,7 +2801,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank."
+              "note": "Uses name, asset, skin, position, the three rotations and offset; not side or rank."
             }
           },
           "note": "What sort of prop it is."
@@ -2829,7 +2829,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2930,7 +2930,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, skin, position, rotation (pitch, yaw, roll in degrees) and offset; not side or rank. Where the map has a placement point of the same name, that point's position and its own offset are used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
+              "note": "Uses name, asset, skin, position, the three rotations and offset; not side or rank. Where the map has a placement point of the same name, that point's position and its own offset are used instead; where a scenery prop of that name already stands there, it is reused and takes the new id."
             }
           }
         },
@@ -2957,7 +2957,7 @@
       "command": 208,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -2997,7 +2997,7 @@
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees, a turn about the x axis. For an active prop, y of its facing, which does not turn it."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y. For an active prop, y of its facing, which does not turn it."
         },
         {
           "name": "rotationZ",
@@ -3118,7 +3118,7 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +y toward +z. For an active prop, x of the direction it faces."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y. For an active prop, x of the direction it faces."
         },
         {
           "name": "rotationY",
@@ -3218,7 +3218,7 @@
           "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
     },
     {
       "from": "4.1.0.171",
@@ -3261,7 +3261,7 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +y toward +z. For an active prop, x of the direction it faces."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward +y. For an active prop, x of the direction it faces."
         },
         {
           "name": "rotationY",
@@ -3361,7 +3361,7 @@
           "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
     },
     {
       "from": "4.5.0.260",
@@ -3404,7 +3404,7 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +y toward +z. For an active prop, x of the direction it faces."
+          "note": "For scenery, the pitch in degrees, a turn about the x axis. For an active prop, x of the direction it faces."
         },
         {
           "name": "rotationY",
@@ -3504,7 +3504,7 @@
           "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
-      "note": "The header carries zero or names the object this is about. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
+      "note": "The header carries zero or names the object this is about. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
     },
     {
       "from": "4.11.0.386",
@@ -3547,7 +3547,7 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +y toward +z. For an active prop, x of the direction it faces."
+          "note": "For scenery, the pitch in degrees, a turn about the x axis. For an active prop, x of the direction it faces."
         },
         {
           "name": "rotationY",
@@ -3647,7 +3647,7 @@
           "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
-      "note": "The header carries zero or names the object this is about. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
+      "note": "The header carries zero or names the object this is about. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
     },
     {
       "from": "4.17.0.233",
@@ -3690,7 +3690,7 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +y toward +z. For an active prop, x of the direction it faces."
+          "note": "For scenery, the pitch in degrees: a turn about the x axis, positive turning +z toward -y. For an active prop, x of the direction it faces."
         },
         {
           "name": "rotationY",
@@ -3950,17 +3950,17 @@
         {
           "name": "rotationX",
           "type": "f32",
-          "note": "For scenery (kind 2), an angle the prop is turned by about a ground axis, in degrees. For an active prop (kind 1), the first part of the direction it faces."
+          "note": "For scenery (kind 2), the pitch in degrees: a turn about the x axis, positive turning +z toward -y. For an active prop (kind 1), the first part of the direction it faces."
         },
         {
           "name": "rotationY",
           "type": "f32",
-          "note": "For scenery, an angle the prop is turned by about the upright axis, in degrees. A client does not read it for an active prop."
+          "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x. A client does not read it for an active prop."
         },
         {
           "name": "rotationZ",
           "type": "f32",
-          "note": "For scenery, an angle the prop is turned by about the other ground axis, in degrees. For an active prop, the second part of the direction it faces; where both parts are within 0.000001 of zero, the prop keeps the way it faced."
+          "note": "For scenery, the roll in degrees: a turn about the z axis, positive turning +x toward +y. For an active prop, the second part of the direction it faces; where both parts are within 0.000001 of zero, the prop keeps the way it faced."
         },
         {
           "name": "offsetX",
@@ -4027,7 +4027,7 @@
           "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either."
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes."
     }
   ]
 }

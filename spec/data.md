@@ -243,7 +243,19 @@ names from the files.
 > 32-bit skin.
 
 **The ground.** A client walks units on `LEVELS/Map1/AIPath.aimesh_ngrid`, a
-binary grid. Its layout is unspecified.
+binary grid.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.140 -->
+
+> **In 0.8.13.26–1.0.0.139**
+>
+> Its layout is unspecified.
+
+<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+
+> **In 1.0.0.140–4.20**
+>
+> A grid file opens with a byte for its version. The lowest corner of the ground it covers and then the highest follow as six 32-bit floats, each corner as x, height and z: right after that byte in version 2, and after two bytes more in versions 3 and 5. The rest of its layout is unspecified.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
