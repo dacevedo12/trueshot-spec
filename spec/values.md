@@ -49,7 +49,13 @@ says whether it is a summoner spell.
 
 > **In 0.9.25.21–4.20**
 >
-> `SpellNumbers` carries no flag either: the number of a slot says which book it is in.
+> `SpellNumbers` carries no flag either.
+
+<!-- holds from 1.0.0.58 up to 4.21.0.0 -->
+
+> **In 1.0.0.58–4.20**
+>
+> The number of a slot in `SpellNumbers` says which book it is in, if either.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
