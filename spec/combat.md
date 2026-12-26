@@ -401,7 +401,7 @@ A server reports damage with `Damage`.
 
 > **In 1.0.0.140–4.3, 4.5–4.16, 4.18–4.19**
 >
-> A client counts a champion's death, and its killer's kill, from the `ChampionDied` that puts the champion down.
+> A client counts a champion's death, and the kill where its killer is an enemy champion, from the `ChampionDied` that puts the champion down.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -419,7 +419,7 @@ A server reports damage with `Damage`.
 
 > **In 4.17**
 >
-> A client counts a champion's death, and its killer's kill, from the `UnitDied` or `ChampionDied` that puts the champion down. A `ClientEvent` `died`, `championKillCounted`, `minionKilled` or `monsterKilled` about the same death counts it again, so a server SHOULD NOT send any of them. `ChampionStats` replaces the count of kills, but not the count of kills in a row.
+> A client counts a champion's death, and the kill where its killer is an enemy champion or, for its owner, an enemy champion's pet, from the `UnitDied` or `ChampionDied` that puts the champion down. A `ClientEvent` `died`, `championKillCounted`, `minionKilled` or `monsterKilled` about the same death counts it again, so a server SHOULD NOT send any of them. `ChampionStats` replaces the count of kills, but not the count of kills in a row.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
