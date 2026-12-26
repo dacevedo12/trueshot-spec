@@ -249,11 +249,17 @@ A client takes a map's buildings (see [Objects and identifiers](objects.md)) and
 > | 1     | 6991, 7223          |
 > | 8     | 6947, 6609          |
 
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+<!-- holds from 1.0.0.127 up to 1.0.0.140 -->
 
-> **In 3.6**
+> **In 1.0.0.127–1.0.0.139**
 >
-> The origin of paths on map 12 is 6560, 6309.
+> The maps a client has data for include these too:
+>
+> | `map` | Origin of its paths |
+> | ----- | ------------------- |
+> | 2     | 6991, 7223          |
+> | 3     | 7479, 7147          |
+> | 4     | 6710, 6696          |
 
 <!-- holds from 3.10.0.237 up to 4.21.0.0 -->
 
@@ -267,12 +273,6 @@ A client takes a map's buildings (see [Objects and identifiers](objects.md)) and
 > | 8     | The Crystal Scar     | 6947, 6609          |
 > | 10    | The Twisted Treeline | 7708, 7227          |
 > | 12    | The Howling Abyss    | 6560, 6309          |
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> The origin of paths on map 11 is 7358, 7412.
 
 <!-- holds from 3.10.0.237 up to 3.14.0.700,
      from 4.17.0.233 up to 4.18.0.271 -->

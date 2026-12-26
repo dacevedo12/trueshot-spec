@@ -297,17 +297,15 @@ height (see [Space](space.md)).
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127,
-     from 1.0.0.140 up to 1.0.0.141, from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 4.21.0.0 -->
 
-> **In 1.0.0.96, 1.0.0.126, 1.0.0.140, 3.10–4.20**
+> **In 1.0.0.96, 1.0.0.126–4.20**
 >
 > A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
-<!-- holds from 1.0.0.97 up to 1.0.0.126, from 1.0.0.127 up to 1.0.0.140,
-     from 1.0.0.141 up to 3.10.0.237 -->
+<!-- holds from 1.0.0.97 up to 1.0.0.126 -->
 
-> **In 1.0.0.97–1.0.0.125, 1.0.0.127–1.0.0.139, 1.0.0.141–3.9**
+> **In 1.0.0.97–1.0.0.125**
 >
 > A server MUST take the origin from the map it is hosting.
 

@@ -192,7 +192,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the unit stands, in world units. Where the spot is blocked, it moves the unit to a nearby open point instead."
+          "note": "Where the unit stands, in world units. Where the spot is blocked, a client moves the unit to a nearby open point instead."
         },
         {
           "name": "y",
@@ -238,7 +238,7 @@
         {
           "name": "x",
           "type": "f32",
-          "note": "Where the unit stands, in world units. Where the spot is blocked, it moves the unit to a nearby open point instead."
+          "note": "Where the unit stands, in world units. Where the spot is blocked, a client moves the unit to a nearby open point instead."
         },
         {
           "name": "y",

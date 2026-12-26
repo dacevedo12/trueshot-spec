@@ -18835,7 +18835,7 @@
           }
         }
       ],
-      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Where it does not hold killer, it still takes span and the entries, and records neither the killer's side nor sourceType. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out. Of heal (40), a client reads nothing."
+      "note": "A client lays out what led to the death. A client ignores the whole message where killer is zero. Where it does not hold killer, it still takes span and the entries, and records neither the killer's side nor sourceType. Each entry's size after event and source follows from event alone. An entry whose target the client does not hold is left out. The recap takes a heal of event 40 as an amount of 0 and does not read `parent`."
     },
     {
       "from": "1.0.0.141",

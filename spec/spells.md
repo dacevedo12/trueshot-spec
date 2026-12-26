@@ -186,7 +186,13 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 
 > **In 4.4–4.20**
 >
-> `InventorySnapshot` puts each item's spell in its slot at level 1, as `ItemAdded` does, and leaves every slot above 8 as it was.
+> `InventorySnapshot` puts each item's spell in its slot at level 1, as `ItemAdded` does.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.4, 4.20**
+>
+> `InventorySnapshot` leaves the item slots above 8 as they were.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,

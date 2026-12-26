@@ -136,7 +136,13 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 
 > **In 1.0.0.126–1.0.0.132**
 >
-> `HealthBar` hides neither a monster's bar nor a minion's, unless a champion owns the minion.
+> `HealthBar` hides neither a minion's bar nor a monster's.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> `HealthBar` does hide the bar of a minion a champion owns.
 
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 

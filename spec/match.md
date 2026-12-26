@@ -948,6 +948,12 @@ against.
 >
 > A server answers a client that connects again during play with `SoftReconnect`.
 
+<!-- holds from 1.0.0.143 up to 1.0.0.150 -->
+
+> **In 1.0.0.143–1.0.0.149**
+>
+> A client that connects again by itself goes on where it was: it asks for no status and no version, and keeps every unit it held.
+
 <!-- holds from 1.0.0.150 up to 3.12.0.251 -->
 
 > **In 1.0.0.150–3.11**

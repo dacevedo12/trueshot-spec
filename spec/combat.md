@@ -93,7 +93,7 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 
 > **In 1.0.0.126, 4.17–4.20**
 >
-> The swing's slot is 64 for a unit's first attack, 65 to 67 for its further ones, 68 for a critical strike, 69 for a miss and 70 for a dodge; a client takes any other as 64. `Attack` and `AttackFrom` each play one swing of a champion or a turret, and start a minion striking the same target again and again on its own.
+> The swing's slot is that of one of the attacks the unit has (see [Values](values.md)); a client takes any other as 64. `Attack` and `AttackFrom` each play one swing of a champion or a turret, and start a minion striking the same target again and again on its own.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
 

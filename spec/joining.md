@@ -783,7 +783,7 @@ A run carries:
 
 > **In 1.0.0.126, 1.0.0.132, 1.0.0.150, 3.10, 3.13, 4.4–4.20**
 >
-> A server SHOULD send it for the player's own champion too, or no text shows over that champion.
+> A server SHOULD send it for the player's own champion too, or no `FloatingText` or `UnitText` shows over that champion.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.140 -->
 
