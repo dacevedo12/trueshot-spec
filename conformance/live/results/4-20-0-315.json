@@ -1,7 +1,7 @@
 {
   "build": "4.20.0.315",
   "layouts": "4.20.0.315",
-  "commit": "10a4753a0f0c8d98a1a81e9ca7af1a850878a8d7",
+  "commit": "22992dc0ae59c0d1a7965a3dac36e932d1720cff",
   "modified": false,
   "runtime": "bun 1.4.2",
   "date": "2026-12-26",
@@ -77,6 +77,18 @@
     {
       "check": "sweep > a client in play takes every message a server sends, and stays",
       "outcome": "passed"
+    },
+    {
+      "check": "time > a client told only the clock counts from its own start",
+      "outcome": "passed"
+    },
+    {
+      "check": "time > a client told when the match began counts from then",
+      "outcome": "passed"
+    },
+    {
+      "check": "values > a champion's stated values show as stated",
+      "outcome": "passed"
     }
   ],
   "looks": [
@@ -118,6 +130,21 @@
     {
       "look": "system-message",
       "expect": "the chat shows \"trueshot: a line of the server's own\"",
+      "outcome": "to review"
+    },
+    {
+      "look": "values",
+      "expect": "health 321 / 987, resource 0 / 654, armour 43, speed 412, level 7, 1234 gold, and for damage half as much again as ten more than the champion's own data gives it at level 7",
+      "outcome": "to review"
+    },
+    {
+      "look": "unstated",
+      "expect": "the match clock stands under a minute",
+      "outcome": "to review"
+    },
+    {
+      "look": "stated",
+      "expect": "the match clock stands just past ten minutes",
       "outcome": "to review"
     }
   ]
