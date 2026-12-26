@@ -3485,12 +3485,12 @@
             {
               "name": "grantSight",
               "width": 1,
-              "note": "Set to turn on the region's sight; sightFrom and revealHidden apply only where it is set."
+              "note": "It changes nothing a client shows: a region that gives sight uncovers the map whether or not it is set. A server sets it."
             },
             {
               "name": "revealHidden",
               "width": 1,
-              "note": "Set to show hidden units within it, where grantSight is set."
+              "note": "It changes nothing a client shows: a server shows each hidden unit itself."
             },
             {
               "name": "unused",
@@ -3598,12 +3598,12 @@
             {
               "name": "grantSight",
               "width": 1,
-              "note": "Set to turn on the region's sight; sightFrom and revealHidden apply only where it is set. Where it is set, a client clears its map's cover over the region."
+              "note": "It changes nothing a client shows: a region that gives sight uncovers the map whether or not it is set. A server sets it."
             },
             {
               "name": "revealHidden",
               "width": 1,
-              "note": "Set to show hidden units within it, where grantSight is set."
+              "note": "It changes nothing a client shows: a server shows each hidden unit itself."
             },
             {
               "name": "unused",
@@ -3710,12 +3710,12 @@
             {
               "name": "grantSight",
               "width": 1,
-              "note": "Set to turn on the region's sight; sightFrom and revealHidden apply only where it is set."
+              "note": "It changes nothing a client shows: a region that gives sight uncovers the map whether or not it is set. A server sets it."
             },
             {
               "name": "revealHidden",
               "width": 1,
-              "note": "Set to show hidden units within it, where grantSight is set."
+              "note": "It changes nothing a client shows: a server shows each hidden unit itself."
             },
             {
               "name": "unused",
@@ -3822,12 +3822,12 @@
             {
               "name": "grantSight",
               "width": 1,
-              "note": "Set to turn on the region's sight; sightFrom and revealHidden apply only where it is set."
+              "note": "It changes nothing a client shows: a region that gives sight uncovers the map whether or not it is set. A server sets it."
             },
             {
               "name": "revealHidden",
               "width": 1,
-              "note": "Set to show hidden units within it, where grantSight is set."
+              "note": "It changes nothing a client shows: a server shows each hidden unit itself."
             },
             {
               "name": "unused",
@@ -3935,11 +3935,12 @@
             {
               "name": "grantSight",
               "width": 1,
-              "note": "Set to turn on the region's sight; sightFrom and revealHidden apply only where it is set."
+              "note": "It changes nothing a client shows: a region that gives sight uncovers the map whether or not it is set. A server sets it."
             },
             {
               "name": "revealHidden",
-              "width": 1
+              "width": 1,
+              "note": "It changes nothing a client shows: a server shows each hidden unit itself."
             },
             {
               "name": "unused",

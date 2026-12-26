@@ -304,11 +304,17 @@ A region is a patch of ground with sight of its own.
 >
 > A server places one with `RegionAdded`, moves it with `RegionMoved` and takes it away with `RegionRemoved`.
 
-<!-- holds from 0.8.13.26 up to 4.18.0.271 -->
+<!-- holds from 0.8.13.26 up to 4.1.0.171 -->
 
-> **In 0.8.13.26–4.17**
+> **In 0.8.13.26–3.15**
 >
 > A region granting sight has a client clear its map's cover over it.
+
+<!-- holds from 4.1.0.171 up to 4.20.0.315 -->
+
+> **In 4.1–4.19**
+>
+> A region that gives sight has a client clear its map's cover over it, whether or not `grantSight` is set. A region reveals no hidden unit.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

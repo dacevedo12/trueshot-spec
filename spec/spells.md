@@ -58,9 +58,9 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 >
 > A cooldown running in a slot ends where one of these reaches the slot: `ItemAdded` with a count above zero, `InventorySlot`, or a `SpellSlotChanged` that changes its `name`. That is so even where the slot already holds the same spell or item. The slot is then ready, unless the client's data gives the spell put there an initial cooldown. `SpellInSlot` ends it only where the spell is another. While a champion casts, the client whose player plays it ignores a `SpellInSlot` for the slot that player last picked a spell from. A server that wants the cooldown to run on MUST send `SpellCooldown` after them.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.147 up to 1.0.0.148, from 3.8.0.226 up to 3.9.0.491, from 3.12.0.251 up to 3.13.0.399, from 4.4.0.1858 up to 4.5.0.260, from 4.9.0.239 up to 4.10.0.369, from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.147 up to 1.0.0.148, from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 3.11.0.306, from 3.12.0.251 up to 3.13.0.399, from 4.4.0.1858 up to 4.5.0.260, from 4.9.0.239 up to 4.10.0.369, from 4.17.0.233 up to 4.21.0.0 -->
 
-> **In 1.0.0.140, 1.0.0.147, 3.8, 3.12, 4.4, 4.9, 4.17–4.20**
+> **In 1.0.0.140, 1.0.0.147, 3.8, 3.10, 3.12, 4.4, 4.9, 4.17–4.20**
 >
 > A spell that `SpellInSlot` changes starts at level 1, so where its rank is another, a server MUST send `SpellUpgraded` after it.
 
