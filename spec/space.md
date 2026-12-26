@@ -58,12 +58,11 @@ A direction is carried as a vector, not as an angle:
 >
 > `FaceDirection` turns the unit along x and z alone, and does not turn it at once where both are 0.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.1.0.171 up to 4.21.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.1–4.20**
 >
-> `FaceDirection` turns the unit over the time it gives where its flags say
-> so, and at once otherwise.
+> `FaceDirection` turns the unit gradually where its flags say so, and at once otherwise. The time it gives is how long a follower takes; for any other unit it only sets how fast the turn goes.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.87, from 1.0.0.110 up to 3.11.0.306,
      from 4.17.0.233 up to 4.18.0.271 -->

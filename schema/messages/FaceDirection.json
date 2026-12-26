@@ -590,99 +590,6 @@
     },
     {
       "from": "1.0.0.144",
-      "until": "1.0.0.147",
-      "channel": "events",
-      "command": 80,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "towardX",
-          "type": "f32",
-          "note": "The direction faced, along one ground axis."
-        },
-        {
-          "name": "towardY",
-          "type": "f32",
-          "note": "The direction faced, in height."
-        },
-        {
-          "name": "towardZ",
-          "type": "f32",
-          "note": "The direction faced, along the other ground axis."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "turnOverTime",
-              "width": 1
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "turnTime",
-          "type": "f32",
-          "note": "It has no effect."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.147",
-      "until": "1.0.0.148",
-      "channel": "events",
-      "command": 80,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "towardX",
-          "type": "f32",
-          "note": "The direction faced, along one ground axis."
-        },
-        {
-          "name": "towardY",
-          "type": "f32",
-          "note": "The direction faced, in height."
-        },
-        {
-          "name": "towardZ",
-          "type": "f32",
-          "note": "The direction faced, along the other ground axis."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "turnOverTime",
-              "width": 1,
-              "note": "Set to have the unit turn toward the direction at its usual turn rate; clear to face it at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "turnTime",
-          "type": "f32",
-          "note": "It has no effect."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.148",
       "until": "1.0.0.150",
       "channel": "events",
       "command": 80,
@@ -711,7 +618,8 @@
           "bits": [
             {
               "name": "turnOverTime",
-              "width": 1
+              "width": 1,
+              "note": "Set to turn toward the direction, a follower over turnTime and any other unit that turns at its own rate; clear to face it at once."
             },
             {
               "name": "unused",
@@ -723,59 +631,12 @@
         {
           "name": "turnTime",
           "type": "f32",
-          "note": "It has no effect."
+          "note": "How long a follower takes to turn, in seconds, where turnOverTime is set. Any other unit ignores it."
         }
       ]
     },
     {
       "from": "1.0.0.150",
-      "until": "1.0.0.151",
-      "channel": "events",
-      "command": 77,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "towardX",
-          "type": "f32",
-          "note": "The direction faced, along one ground axis."
-        },
-        {
-          "name": "towardY",
-          "type": "f32",
-          "note": "The direction faced, in height."
-        },
-        {
-          "name": "towardZ",
-          "type": "f32",
-          "note": "The direction faced, along the other ground axis."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "turnOverTime",
-              "width": 1,
-              "note": "Set to have the unit turn toward the direction at its usual turn rate; clear to face it at once."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "turnTime",
-          "type": "f32",
-          "note": "It has no effect."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.151",
       "until": "3.01.0.1",
       "channel": "events",
       "command": 77,
@@ -804,7 +665,8 @@
           "bits": [
             {
               "name": "turnOverTime",
-              "width": 1
+              "width": 1,
+              "note": "Set to turn toward the direction, a follower over turnTime and any other unit that turns at its own rate; clear to face it at once."
             },
             {
               "name": "unused",
@@ -815,57 +677,13 @@
         },
         {
           "name": "turnTime",
-          "type": "f32"
+          "type": "f32",
+          "note": "How long a follower takes to turn, in seconds, where turnOverTime is set. Any other unit ignores it."
         }
       ]
     },
     {
       "from": "3.01.0.1",
-      "until": "3.03.0.198",
-      "channel": "events",
-      "command": 79,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "towardX",
-          "type": "f32",
-          "note": "The direction faced, along one ground axis."
-        },
-        {
-          "name": "towardY",
-          "type": "f32",
-          "note": "The direction faced, in height."
-        },
-        {
-          "name": "towardZ",
-          "type": "f32",
-          "note": "The direction faced, along the other ground axis."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "turnOverTime",
-              "width": 1
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "turnTime",
-          "type": "f32"
-        }
-      ]
-    },
-    {
-      "from": "3.03.0.198",
       "until": "3.14.0.700",
       "channel": "events",
       "command": 79,
@@ -895,7 +713,7 @@
             {
               "name": "turnOverTime",
               "width": 1,
-              "note": "Set to turn the unit toward the direction at its own turning pace; clear to face the direction at once."
+              "note": "Set to turn toward the direction, a follower over turnTime and any other unit that turns at its own rate; clear to face it at once."
             },
             {
               "name": "unused",
@@ -907,13 +725,13 @@
         {
           "name": "turnTime",
           "type": "f32",
-          "note": "Read and not used."
+          "note": "How long a follower takes to turn, in seconds, where turnOverTime is set. Any other unit ignores it."
         }
       ]
     },
     {
       "from": "3.14.0.700",
-      "until": "4.4.0.1858",
+      "until": "4.1.0.171",
       "channel": "events",
       "command": 79,
       "direction": "serverToClient",
@@ -957,7 +775,7 @@
       ]
     },
     {
-      "from": "4.4.0.1858",
+      "from": "4.1.0.171",
       "until": "4.9.0.239",
       "channel": "events",
       "command": 79,
@@ -987,7 +805,7 @@
             {
               "name": "turnOverTime",
               "width": 1,
-              "note": "Set to turn over turnTime, at least 0.0001 seconds; clear to face the direction at once, with turnTime having no effect and the usual turn rate restored."
+              "note": "Set to turn toward the direction as turnTime says; clear to face it at once, with turnTime having no effect and the usual turn rate restored."
             },
             {
               "name": "unused",
@@ -999,7 +817,7 @@
         {
           "name": "turnTime",
           "type": "f32",
-          "note": "How long the turn takes, in seconds."
+          "note": "How long a follower takes to turn, in seconds. For any other unit that turns, it divides the turn rate: a larger value turns it more slowly, and a client takes one below 0.0001 as 0.0001."
         }
       ]
     },
@@ -1034,7 +852,7 @@
             {
               "name": "turnOverTime",
               "width": 1,
-              "note": "Set to turn over turnTime, at least 0.0001 seconds; clear to face the direction at once, with turnTime having no effect and the usual turn rate restored."
+              "note": "Set to turn toward the direction as turnTime says; clear to face it at once, with turnTime having no effect and the usual turn rate restored."
             },
             {
               "name": "unused",
@@ -1046,7 +864,7 @@
         {
           "name": "turnTime",
           "type": "f32",
-          "note": "How long the turn takes, in seconds."
+          "note": "How long a follower takes to turn, in seconds. For any other unit that turns, it divides the turn rate: a larger value turns it more slowly, and a client takes one below 0.0001 as 0.0001."
         }
       ]
     },
@@ -1081,7 +899,7 @@
             {
               "name": "turnOverTime",
               "width": 1,
-              "note": "Set to turn over turnTime, at least 0.0001 seconds; clear to face the direction at once, with turnTime having no effect and the usual turn rate restored."
+              "note": "Set to turn toward the direction as turnTime says; clear to face it at once, with turnTime having no effect and the usual turn rate restored."
             },
             {
               "name": "unused",
@@ -1093,7 +911,7 @@
         {
           "name": "turnTime",
           "type": "f32",
-          "note": "How long the turn takes, in seconds."
+          "note": "How long a follower takes to turn, in seconds. For any other unit that turns, it divides the turn rate: a larger value turns it more slowly, and a client takes one below 0.0001 as 0.0001."
         }
       ]
     },
@@ -1113,7 +931,7 @@
             {
               "name": "turnOverTime",
               "width": 1,
-              "note": "Set to turn over turnTime, at least 0.0001 seconds; clear to face the direction at once, with turnTime having no effect and the usual turn rate restored."
+              "note": "Set to turn toward the direction as turnTime says; clear to face it at once, with turnTime having no effect and the usual turn rate restored."
             },
             {
               "name": "unused",
@@ -1140,7 +958,7 @@
         {
           "name": "turnTime",
           "type": "f32",
-          "note": "How long the turn takes, in seconds."
+          "note": "How long a follower takes to turn, in seconds. For any other unit that turns, it divides the turn rate: a larger value turns it more slowly, and a client takes one below 0.0001 as 0.0001."
         }
       ]
     }
