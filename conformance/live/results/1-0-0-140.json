@@ -1,10 +1,10 @@
 {
   "build": "1.0.0.140",
   "layouts": "1.0.0.140",
-  "commit": "0b45f5395dab832c7f7407131097472dc7044ba4",
-  "modified": true,
+  "commit": "1252cedfb3f8bb6028e818ddf9b66372d5c57d27",
+  "modified": false,
   "runtime": "bun 1.4.2",
-  "date": "2026-10-24",
+  "date": "2026-12-26",
   "checks": [
     {
       "check": "communication > a client takes SystemMessage and stays in play",
@@ -51,6 +51,18 @@
       "outcome": "skipped"
     },
     {
+      "check": "return > a client in play holds both champions",
+      "outcome": "passed"
+    },
+    {
+      "check": "return > a dropped client registers again and says it is in the match",
+      "outcome": "passed"
+    },
+    {
+      "check": "return > the run that brings it back leaves it what the run made, and in play",
+      "outcome": "passed"
+    },
+    {
       "check": "sweep > a client answers VoiceEvent with VoiceEventDone",
       "outcome": "passed"
     },
@@ -67,6 +79,11 @@
     {
       "look": "sweep",
       "expect": "the client is in play, whatever the messages drew",
+      "outcome": "to review"
+    },
+    {
+      "look": "before",
+      "expect": "the champion stands on the field with four fifths of its health, and its first spell is learned",
       "outcome": "to review"
     }
   ]

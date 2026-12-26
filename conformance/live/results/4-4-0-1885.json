@@ -1,10 +1,10 @@
 {
   "build": "4.4.0.1885",
   "layouts": "4.4.0.1885",
-  "commit": "d99aa6c7e2cd7808186f91a3bf0da49bf345e354",
+  "commit": "1252cedfb3f8bb6028e818ddf9b66372d5c57d27",
   "modified": false,
   "runtime": "bun 1.4.2",
-  "date": "2026-10-19",
+  "date": "2026-12-26",
   "checks": [
     {
       "check": "communication > a client takes SystemMessage and stays in play",
@@ -39,14 +39,6 @@
       "outcome": "passed"
     },
     {
-      "check": "movement > (unnamed)",
-      "outcome": "skipped"
-    },
-    {
-      "check": "movement > (unnamed)",
-      "outcome": "skipped"
-    },
-    {
       "check": "movement > a champion brought into view is drawn and walks its path",
       "outcome": "skipped"
     },
@@ -57,6 +49,18 @@
     {
       "check": "movement > a client answers WaypointGroup with WaypointAck",
       "outcome": "skipped"
+    },
+    {
+      "check": "return > a client in play holds both champions",
+      "outcome": "passed"
+    },
+    {
+      "check": "return > a dropped client registers again and says it is in the match",
+      "outcome": "passed"
+    },
+    {
+      "check": "return > the run that brings it back leaves it what the run made, and in play",
+      "outcome": "passed"
     },
     {
       "check": "sweep > a client answers VoiceEvent with VoiceEventDone",
@@ -75,6 +79,16 @@
     {
       "look": "sweep",
       "expect": "the client is in play, whatever the messages drew",
+      "outcome": "to review"
+    },
+    {
+      "look": "before",
+      "expect": "the champion stands on the field with four fifths of its health, and its first spell is learned",
+      "outcome": "to review"
+    },
+    {
+      "look": "back",
+      "expect": "the client is in play with one champion on the field, its first spell learned, a clock past one minute, and no message that it is reconnecting",
       "outcome": "to review"
     },
     {
