@@ -2171,8 +2171,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >   and bit 30 as tenacity, each a fraction shown as a percent; bits 24 and 26 as flat penetration of armour and of spell resistance; and one less bits 25 and 27 as percent penetration of the same.
 >
 > The attack damage the panel under the portrait shows is the client's own
-> figure for the champion's level, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15, drawn as
-> a bonus.
+> figure for the champion's level, whatever bit 5 states, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15.
 >
 > Until a champion's first batch arrives, the panel shows figures the client
 > holds for that champion. Once one arrives, it shows the values batches carry,
@@ -2312,8 +2311,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >   26 as flat penetration of armour and of spell resistance.
 >
 > The attack damage the panel under the portrait shows is the client's own
-> figure for the champion's level, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15, drawn as
-> a bonus.
+> figure for the champion's level, whatever bit 5 states, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15.
 >
 > Until a champion's first batch arrives, the panel shows figures the client
 > holds for that champion. Once one arrives, it shows the values batches carry,
@@ -2482,8 +2480,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >   26 as flat penetration of armour and of spell resistance.
 >
 > The attack damage the panel under the portrait shows is the client's own
-> figure for the champion's level, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15, drawn as
-> a bonus.
+> figure for the champion's level, whatever bit 5 states, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15.
 >
 > Until a champion's first batch arrives, the panel shows figures the client
 > holds for that champion. Once one arrives, it shows the values batches carry,
@@ -2621,8 +2618,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >   26 as flat penetration of armour and of spell resistance.
 >
 > The attack damage the panel under the portrait shows is the client's own
-> figure for the champion's level, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15, drawn as
-> a bonus.
+> figure for the champion's level, whatever bit 5 states, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15.
 >
 > Until a champion's first batch arrives, the panel shows figures the client
 > holds for that champion. Once one arrives, it shows the values batches carry,
@@ -2760,8 +2756,7 @@ Which table a unit answers to follows from the message that put it on the field 
 >   26 as flat penetration of armour and of spell resistance.
 >
 > The attack damage the panel under the portrait shows is the client's own
-> figure for the champion's level, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15, drawn as
-> a bonus.
+> figure for the champion's level, whatever bit 5 states, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15.
 >
 > Until a champion's first batch arrives, the panel shows figures the client
 > holds for that champion. Once one arrives, it shows the values batches carry,
