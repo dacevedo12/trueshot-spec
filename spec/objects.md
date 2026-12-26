@@ -425,6 +425,12 @@ naming a unit, an owner or a target carry one too.
 >
 > A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, `EnterSight` and `EnterLocalSight` reach the old one, and some messages reach the new one. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
 
+<!-- holds from 4.9.0.239 up to 4.10.0.369, from 4.18.0.271 up to 4.20.0.315 -->
+
+> **In 4.9, 4.18–4.19**
+>
+> A `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 3.10**
