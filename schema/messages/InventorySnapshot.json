@@ -475,7 +475,7 @@
             "type": "f32",
             "note": "How long until the slot's item can be used again, in seconds."
           },
-          "note": "One per slot. A client applies a cooldown and its maxCooldown only where the slot's item is not zero and the cooldown is not exactly -1; -1 leaves the slot's cooldown as it was."
+          "note": "One per slot. A client applies a cooldown and its maxCooldown only where the slot's item is not zero and the cooldown is not exactly -1. The cooldown a slot had before is gone either way."
         },
         {
           "name": "maxCooldowns",
@@ -489,7 +489,7 @@
           "note": "One per slot."
         }
       ],
-      "note": "It carries each slot's cooldown. A client empties all ten slots first."
+      "note": "It carries each slot's cooldown. A client empties each of the ten slots before it fills it."
     },
     {
       "from": "4.18.0.271",
