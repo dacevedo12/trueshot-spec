@@ -20,7 +20,8 @@ const runs =
 const HERE = { x: 1000, z: 1000 };
 const POTION = 2003;
 // The first ability slot an item's spell takes (spec/values.md).
-const ITEM_SPELLS = s?.layouts.startsWith("4.20.") === true ? 6 : 4;
+const ITEM_SPELLS =
+  s !== undefined && atLeast(s.layouts, "4.20.0.315") ? 6 : 4;
 const NAMED = 0x4000_0010;
 
 describe.skipIf(!runs)("reset", () => {
