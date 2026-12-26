@@ -507,7 +507,8 @@
             },
             {
               "name": "fadeAtEnd",
-              "width": 1
+              "width": 1,
+              "note": "Only where loop is clear: set to start fading the animation out once its time left is at or below the blend time."
             },
             {
               "name": "syncPhase",
@@ -593,7 +594,7 @@
             {
               "name": "fadeAtEnd",
               "width": 1,
-              "note": "It has no effect; a server writes zero."
+              "note": "Only where loop is clear: set to start fading the animation out once its time left is at or below the blend time."
             },
             {
               "name": "syncPhase",
@@ -678,7 +679,8 @@
             },
             {
               "name": "fadeAtEnd",
-              "width": 1
+              "width": 1,
+              "note": "Only where loop is clear: set to start fading the animation out once its time left is at or below the blend time."
             },
             {
               "name": "syncPhase",

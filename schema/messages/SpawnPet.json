@@ -1402,9 +1402,8 @@
               "note": "Set where it copies its owner's items."
             },
             {
-              "name": "clearOwnerTarget",
-              "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "name": "clearOwnerPings",
+              "width": 1
             },
             {
               "name": "unused",
@@ -1520,9 +1519,9 @@
               "note": "Set where it copies its owner's items."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared; a client acts on it only where the owner is its own champion."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -1635,9 +1634,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -1751,9 +1750,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -1867,9 +1866,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -1983,9 +1982,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -2099,9 +2098,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -2222,9 +2221,9 @@
               "note": "Set to tie the pet to the unit clone names; a nonzero clone ties it without this bit, and with clone zero the bit clears the tie. The owner's items are not used."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared; a client acts on it only where the owner is its own champion."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -2341,8 +2340,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
-              "width": 1
+              "name": "clearOwnerPings",
+              "width": 1,
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -2459,8 +2459,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
-              "width": 1
+              "name": "clearOwnerPings",
+              "width": 1,
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -2580,9 +2581,9 @@
               "note": "Set where it copies its owner's items."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "It has no effect."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -2700,8 +2701,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
-              "width": 1
+              "name": "clearOwnerPings",
+              "width": 1,
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -2819,8 +2821,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
-              "width": 1
+              "name": "clearOwnerPings",
+              "width": 1,
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -2940,9 +2943,9 @@
               "note": "Set to tie the pet to the unit clone names. A client ties it to clone whatever this bit says, so the bit adds nothing."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -3060,9 +3063,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -3180,9 +3183,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "unused",
@@ -3300,9 +3303,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -3422,9 +3425,9 @@
               "note": "Set where it copies its owner's items."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -3542,9 +3545,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -3664,9 +3667,9 @@
               "note": "Set where it copies the items of the unit clone names."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -3784,9 +3787,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -3906,9 +3909,9 @@
               "note": "Set where it copies its owner's items."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -4026,9 +4029,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -4148,9 +4151,9 @@
               "note": "Set where it copies the items of the unit clone names."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -4268,9 +4271,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -4393,9 +4396,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -4519,9 +4522,9 @@
               "note": "Set where it copies its owner's items."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -4646,9 +4649,9 @@
               "note": "Set where it copies its owner's items."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -4772,9 +4775,9 @@
               "note": "Set where it copies its owner's items."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -4898,8 +4901,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
-              "width": 1
+              "name": "clearOwnerPings",
+              "width": 1,
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -5021,8 +5025,9 @@
               "width": 1
             },
             {
-              "name": "clearOwnerTarget",
-              "width": 1
+              "name": "clearOwnerPings",
+              "width": 1,
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -5145,7 +5150,7 @@
               "note": "Set where it copies the items of the unit clone names; nothing is copied where clone is zero or unknown."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
               "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
@@ -5272,8 +5277,9 @@
               "note": "Set where it copies the items of the unit clone names."
             },
             {
-              "name": "clearOwnerTarget",
-              "width": 1
+              "name": "clearOwnerPings",
+              "width": 1,
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",
@@ -5396,9 +5402,9 @@
               "note": "Set where it copies the items of the unit clone names; where clone is 0 or a unit the client does not hold, it copies nothing."
             },
             {
-              "name": "clearOwnerTarget",
+              "name": "clearOwnerPings",
               "width": 1,
-              "note": "Set where its owner's target is cleared."
+              "note": "Set to remove the ping markers placed on the owner on this client. It applies where the owner is known, even where the pet could not be made."
             },
             {
               "name": "minimapIcon",

@@ -1416,7 +1416,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which of two kill announcements a client makes where the header names no unit it holds: zero picks one, nonzero the other."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message. Where the header names a unit the client holds, it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero or names a unit it does not hold, it puts nothing down, and announces a kill where it holds killer, kind picking which."
@@ -1468,7 +1468,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1520,7 +1521,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "A client reads nothing here."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill."
@@ -1572,7 +1573,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message."
@@ -1597,7 +1599,8 @@
         },
         {
           "name": "damageSource",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has no effect."
         },
         {
           "name": "stayDown",
@@ -1623,7 +1626,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message."
@@ -1676,7 +1680,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client counts for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names no unit the client holds and the client holds killer."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing."
@@ -1728,7 +1732,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1779,7 +1784,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1831,7 +1837,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero adds one to its minion kills, and zero one to its neutral monster kills."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message."
@@ -1883,7 +1889,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1934,7 +1941,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1986,7 +1994,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero adds one to its minion kills, and zero one to its neutral monster kills."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the header names a champion, a minion, a monster, a turret, a pet or a ward the client holds: where that unit is already dead, a client does nothing with the message; otherwise it cancels the unit's cast and attack, then, only where killer is nonzero, puts the unit down by stayDown and standing and announces the kill. A nexus, an inhibitor or another building is left as it was."

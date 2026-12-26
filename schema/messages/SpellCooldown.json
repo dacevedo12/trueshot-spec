@@ -702,7 +702,7 @@
     },
     {
       "from": "3.01.0.1",
-      "until": "3.11.0.306",
+      "until": "3.13.0.399",
       "channel": "events",
       "command": 133,
       "direction": "serverToClient",
@@ -738,79 +738,6 @@
       ]
     },
     {
-      "from": "3.11.0.306",
-      "until": "3.12.0.251",
-      "channel": "events",
-      "command": 133,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "which",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "slot",
-              "width": 6,
-              "note": "Which slot."
-            },
-            {
-              "name": "summonerSpell",
-              "width": 1,
-              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
-            },
-            {
-              "name": "speakWhenReady",
-              "width": 1,
-              "note": "Set where the champion says something once the wait is over."
-            }
-          ]
-        },
-        {
-          "name": "timeLeft",
-          "type": "f32",
-          "note": "How long is left, in seconds."
-        }
-      ]
-    },
-    {
-      "from": "3.12.0.251",
-      "until": "3.13.0.399",
-      "channel": "events",
-      "command": 133,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "which",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "slot",
-              "width": 6,
-              "note": "Which slot."
-            },
-            {
-              "name": "summonerSpell",
-              "width": 1,
-              "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
-            },
-            {
-              "name": "unused",
-              "width": 1
-            }
-          ]
-        },
-        {
-          "name": "timeLeft",
-          "type": "f32",
-          "note": "How long is left, in seconds."
-        }
-      ]
-    },
-    {
       "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "events",
@@ -834,9 +761,9 @@
               "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
             },
             {
-              "name": "keptFlag",
+              "name": "speakWhenReady",
               "width": 1,
-              "note": "A client keeps this bit with the spell until the next SpellCooldown for it, and a SpellCharges for the spell clears it; it changes neither how long is left nor the spell's whole cooldown."
+              "note": "Set where the champion says something once the wait is over. A client keeps it with the spell, a SpellCharges for the spell clears it, and the champion says nothing for it."
             }
           ]
         },
@@ -871,7 +798,7 @@
               "note": "Set where the slot counts among the summoner slots, so that 0 and 1 name those two."
             },
             {
-              "name": "unused",
+              "name": "speakWhenReady",
               "width": 1
             }
           ]
