@@ -152,7 +152,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 4.4**
 >
-> A client applies the cost and the cooldown only where the record names the caster. As the cast lets go, a client starts the slot's cooldown from the record, where that is longer than what remains, shows the record's cost as spent, and launches the record's missile itself while the caster is in view. The caster's mana changes only as replication states it. A cast the client takes also places the caster at the record's launch point, unless the record's `overrideCastPosition` is set, so a server sends where the caster stands. A client lets its player cast from a slot only where the spell in it has a level above zero, its castable bit is set, it is off cooldown, its cost is within the champion's mana, and the champion's action state allows casting.
+> A client applies the cost and the cooldown only where the record names the caster. As the cast lets go, a client starts the slot's cooldown from the record, where that is longer than what remains, shows the record's cost as spent, and launches the record's missile itself. The caster's mana changes only as replication states it. A cast the client takes also places the caster at the record's launch point, unless the record's `overrideCastPosition` is set, so a server sends where the caster stands. A client lets its player cast from a slot only where the spell in it has a level above zero, its castable bit is set, it is off cooldown, its cost is within the champion's mana, and the champion's action state allows casting.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -164,7 +164,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 4.17**
 >
-> A client applies the cost and the cooldown only where the record names the caster. As the cast lets go, a client starts the slot's cooldown from the record, where that is longer than what remains, spends the record's cost, and launches the record's missile itself while the caster is in view. It spends nothing for a basic attack, nor where the slot's spell is toggled on at that moment. A cast the client takes also places the caster at the record's launch point, unless the record's `overrideCastPosition` is set, so a server sends where the caster stands. A client lets its player cast from a slot only where the spell in it has a level above zero, its castable bit is set, it is off cooldown, its cost is within the champion's mana, and the champion's action state allows casting.
+> A client applies the cost and the cooldown only where the record names the caster. As the cast lets go, a client starts the slot's cooldown from the record, where that is longer than what remains, spends the record's cost, and launches the record's missile itself. It spends nothing for a basic attack, nor where the slot's spell is toggled on at that moment. A cast the client takes also places the caster at the record's launch point, unless the record's `overrideCastPosition` is set, so a server sends where the caster stands. A client lets its player cast from a slot only where the spell in it has a level above zero, its castable bit is set, it is off cooldown, its cost is within the champion's mana, and the champion's action state allows casting.
 >
 > A record whose sync id the client takes places the caster even where its size
 > is wrong or its spell is not loaded, though nothing is cast. The caster jumps

@@ -865,7 +865,7 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 1.0.0.147, 3.8, 3.10–4.10, 4.17, 4.20**
 >
-> When `SpawnEnd` arrives, a client destroys every turret of the map that no `CreateTurret` named. A server MUST send `CreateTurret` for each turret still standing before `SpawnEnd`, and sends a client that starts afresh in a match under way nothing for one that fell.
+> When `SpawnEnd` arrives, a client destroys every turret of the map that no `CreateTurret` named. Before `SpawnEnd`, a server MUST send `CreateTurret` for each turret still standing, and it sends a client that starts afresh in a match under way nothing for one that fell.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 

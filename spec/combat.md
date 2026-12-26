@@ -150,6 +150,12 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > It launches none where it holds the attacker no more, or where the target is gone or dead; whether the attacker is in view does not matter.
 
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A turret out of view launches none until it is in view again; any other attacker the client holds launches it seen or not.
+
 `TargetUnit` draws a unit's targeting beam at what it is attacking, where the
 target and the unit's own settings allow.
 
