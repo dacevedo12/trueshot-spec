@@ -806,7 +806,7 @@ A run carries:
 >
 > [Vision](vision.md) says which of these can arrive inside an `EnterSight`.
 
-A client takes them in any order within the run, but for the message that creates a unit, which comes before any other that names it (see [Ordering](ordering.md)).
+Within the run, the message that creates a unit comes before any other that names it (see [Ordering](ordering.md)).
 
 A run MUST carry at least the `CreateChampion` carrying the client's own client id, and `SpawnEnd`.
 

@@ -40,6 +40,18 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 >
 > The casting's own `cooldown` starts the slot's cooldown, so a server need send no `SpellCooldown` with a cast. It sends one to end a cooldown early, with zero left, to shorten or lengthen one, or to start the cooldown of a spell whose casting carried zero.
 
+<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.147 up to 1.0.0.148 -->
+
+> **In 1.0.0.140, 1.0.0.147**
+>
+> A cooldown running in a slot ends where one of these reaches the slot: `ItemAdded` with a count above zero, `InventorySlot`, or `SpellNameChanged`. That is so even where the slot already holds the same spell or item. `SpellInSlot` ends it only where the spell is another. A server that wants the cooldown to run on MUST send `SpellCooldown` after them.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 3.10, 4.4, 4.20**
+>
+> A cooldown running in a slot ends where one of these reaches the slot: `ItemAdded` with a count above zero, `InventorySlot`, or a `SpellSlotChanged` that changes its `name`. That is so even where the slot already holds the same spell or item. `SpellInSlot` ends it only where the spell is another. A server that wants the cooldown to run on MUST send `SpellCooldown` after them.
+
 <!-- holds from 0.8.13.26 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
      from 1.0.0.110 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
