@@ -861,18 +861,17 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 >
 > Given only those, a client still enters play, showing its champion's health and resource.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.147 up to 1.0.0.148, from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 4.11.0.386, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 1.0.0.147, 3.8, 3.10–4.10, 4.17, 4.20**
 >
-> When `SpawnEnd` arrives, a client destroys every turret of the map that no
-> `CreateTurret` named.
+> When `SpawnEnd` arrives, a client destroys every turret of the map that no `CreateTurret` named. A server MUST send `CreateTurret` for each turret still standing before `SpawnEnd`, and sends a client that starts afresh in a match under way nothing for one that fell.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
 >
-> So a client that starts afresh in a match under way is sent nothing for a turret that fell. `SpellUpgraded` gives it the rank of each spell.
+> `SpellUpgraded` gives a client that starts afresh in a match under way the rank of each spell.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,

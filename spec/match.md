@@ -990,12 +990,6 @@ against.
 >
 > `CampMarker` for each camp goes with the `CampOpened` messages.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
-
-> **In 3.10**
->
-> A turret that no `CreateTurret` has named stands as a ruin, so a client that starts afresh in a match under way needs nothing for one that fell.
-
 <!-- holds from 0.9.25.24 up to 1.0.0.127, from 1.0.0.140 up to 3.7.0.328,
      from 3.10.0.237 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
      from 4.20.0.315 up to 4.21.0.0 -->
