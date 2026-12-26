@@ -504,13 +504,13 @@ A missile is named by its own id.
 > A client reports where a missile that flies straight is, and where it is
 > going, with `MissileReport`, which a server MAY ignore.
 
-<!-- holds from 1.0.0.61 up to 1.0.0.74, from 1.0.0.75 up to 1.0.0.86,
+<!-- holds from 1.0.0.61 up to 1.0.0.74, from 1.0.0.82 up to 1.0.0.86,
      from 1.0.0.87 up to 1.0.0.96, from 1.0.0.97 up to 1.0.0.110,
      from 1.0.0.111 up to 1.0.0.126, from 1.0.0.133 up to 1.0.0.140,
      from 1.0.0.141 up to 1.0.0.150, from 3.7.0.328 up to 3.10.0.237,
      from 4.5.0.260 up to 4.10.0.369 -->
 
-> **In 1.0.0.61–1.0.0.73, 1.0.0.75–1.0.0.85, 1.0.0.87–1.0.0.95, 1.0.0.97–1.0.0.109, 1.0.0.111–1.0.0.125, 1.0.0.133–1.0.0.139, 1.0.0.141–1.0.0.149, 3.7–3.9, 4.5–4.9**
+> **In 1.0.0.61–1.0.0.73, 1.0.0.82–1.0.0.85, 1.0.0.87–1.0.0.95, 1.0.0.97–1.0.0.109, 1.0.0.111–1.0.0.125, 1.0.0.133–1.0.0.139, 1.0.0.141–1.0.0.149, 3.7–3.9, 4.5–4.9**
 >
 > A client reports where a missile that flies straight is, and where it is going, with `MissileReport`.
 
