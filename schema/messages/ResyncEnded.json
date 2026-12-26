@@ -161,22 +161,13 @@
     },
     {
       "from": "1.0.0.124",
-      "until": "1.0.0.127",
+      "until": "1.0.0.132",
       "channel": "events",
       "command": 73,
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": [],
       "note": "After it, a client takes spawns again as they come."
-    },
-    {
-      "from": "1.0.0.127",
-      "until": "1.0.0.132",
-      "channel": "events",
-      "command": 73,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": []
     },
     {
       "from": "1.0.0.132",

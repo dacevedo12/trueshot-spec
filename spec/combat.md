@@ -397,9 +397,9 @@ A server reports damage with `Damage`.
 >
 > For a champion's death that nobody caused, a server names as the killer the champion itself or an id the client does not hold: a client then counts the death and credits no one with the kill.
 
-<!-- holds from 1.0.0.140 up to 4.4.0.1858, from 4.5.0.260 up to 4.17.0.233, from 4.18.0.271 up to 4.20.0.315 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141, from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 1.0.0.140–4.3, 4.5–4.16, 4.18–4.19**
+> **In 1.0.0.140, 3.10**
 >
 > A client counts a champion's death, and the kill where its killer is an enemy champion, from the `ChampionDied` that puts the champion down.
 

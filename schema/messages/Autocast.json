@@ -207,20 +207,6 @@
     },
     {
       "from": "1.0.0.127",
-      "until": "1.0.0.132",
-      "channel": "events",
-      "command": 34,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "slot",
-          "type": "i8"
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.132",
       "until": "1.0.0.133",
       "channel": "events",
       "command": 34,

@@ -489,52 +489,6 @@
     },
     {
       "from": "3.10.0.237",
-      "until": "3.11.0.306",
-      "channel": "events",
-      "command": 136,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "ready",
-          "type": "u8",
-          "note": "Whether the server is ready. While answers say it is not, a client keeps asking and goes no further, which spec/joining.md sets out.",
-          "values": {
-            "0": {
-              "name": "no"
-            },
-            "1": {
-              "name": "yes"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "from": "3.11.0.306",
-      "until": "3.13.0.399",
-      "channel": "events",
-      "command": 136,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "ready",
-          "type": "u8",
-          "note": "Whether the server is ready.",
-          "values": {
-            "0": {
-              "name": "no"
-            },
-            "1": {
-              "name": "yes"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "from": "3.13.0.399",
       "until": "3.14.0.700",
       "channel": "events",
       "command": 136,

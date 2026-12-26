@@ -247,9 +247,9 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > A percent is written as a fraction: 0.1 is ten percent. Experience is all a champion has gained since the match began, and goes on growing past the last level.
 
-<!-- holds from 1.0.0.140 up to 4.4.0.1858 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141, from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 1.0.0.140–4.3**
+> **In 1.0.0.140, 3.10**
 >
 > The damage shown beside a champion's portrait does not follow the damage stated. A client takes the damage the champion's own data gives for its level, adds the flat modifier, and multiplies by one plus the percent modifier.
 

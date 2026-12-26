@@ -1099,52 +1099,6 @@
     },
     {
       "from": "4.18.0.271",
-      "until": "4.20.0.315",
-      "channel": "events",
-      "command": 80,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "turnOverTime",
-              "width": 1
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "towardX",
-          "type": "f32",
-          "note": "The direction faced, along one ground axis. The three make a direction of any length, such as the way from the unit to a point."
-        },
-        {
-          "name": "towardY",
-          "type": "f32",
-          "note": "The direction faced, in height."
-        },
-        {
-          "name": "towardZ",
-          "type": "f32",
-          "note": "The direction faced, along the other ground axis."
-        },
-        {
-          "name": "turnTime",
-          "type": "f32",
-          "note": "How long the turn takes, in seconds."
-        }
-      ]
-    },
-    {
-      "from": "4.20.0.315",
       "until": "4.21.0.0",
       "channel": "events",
       "command": 80,
