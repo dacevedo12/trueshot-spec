@@ -1,7 +1,7 @@
 {
   "build": "1.0.0.140",
   "layouts": "1.0.0.140",
-  "commit": "a82a3c6c414eac69d132a2acfc49d807c96d8e8a",
+  "commit": "10a4753a0f0c8d98a1a81e9ca7af1a850878a8d7",
   "modified": false,
   "runtime": "bun 1.4.2",
   "date": "2026-12-26",
@@ -39,16 +39,20 @@
       "outcome": "passed"
     },
     {
-      "check": "movement > a champion brought into view is drawn and walks its path",
-      "outcome": "skipped"
-    },
-    {
       "check": "movement > a champion taken out of view is no longer drawn",
-      "outcome": "skipped"
+      "outcome": "passed"
     },
     {
-      "check": "movement > a client answers WaypointGroup with WaypointAck",
-      "outcome": "skipped"
+      "check": "movement > a champion walks the path a server sends",
+      "outcome": "passed"
+    },
+    {
+      "check": "movement > a client answers a group that carries no token with none",
+      "outcome": "passed"
+    },
+    {
+      "check": "movement > a client answers a token with the unit and the token",
+      "outcome": "passed"
     },
     {
       "check": "return > a client in play holds both champions",
@@ -76,6 +80,26 @@
     }
   ],
   "looks": [
+    {
+      "look": "home",
+      "expect": "the champion stands by its own fountain",
+      "outcome": "to review"
+    },
+    {
+      "look": "walked",
+      "expect": "the champion stands east of where it stood, further from the fountain",
+      "outcome": "to review"
+    },
+    {
+      "look": "relocated",
+      "expect": "the small map shows the champion by the top lane's corner, in the map's upper left",
+      "outcome": "to review"
+    },
+    {
+      "look": "hidden",
+      "expect": "the small map shows no champion",
+      "outcome": "to review"
+    },
     {
       "look": "sweep",
       "expect": "the client is in play, whatever the messages drew",
