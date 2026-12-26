@@ -35,9 +35,9 @@
 >
 > A client passes over a set bit its table has no row for, and a group its table has none of, by their four bytes each, without taking anything from them. It passes over the values of a unit whose kind has no table the same way.
 
-<!-- holds from 1.0.0.127 up to 1.0.0.132 -->
+<!-- holds from 1.0.0.127 up to 1.0.0.132, from 1.0.0.141 up to 1.0.0.143 -->
 
-> **In 1.0.0.127–1.0.0.131**
+> **In 1.0.0.127–1.0.0.131, 1.0.0.141–1.0.0.142**
 >
 > The groups follow in the order 0 to 4, and nothing gives a group's length:
 > each value is four bytes, so a group takes four bytes for its set of values and
@@ -52,9 +52,17 @@
 >
 > A value that says yes or no is an integer, 1 for yes and 0 for no.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.143 up to 3.04.0.78 -->
 
-> **In 3.10–4.20**
+> **In 1.0.0.143–3.03**
+>
+> The groups follow in the order 0, 1, 2, 3, 5 and then 4, and nothing gives a group's length: each value is four bytes, so a group takes four bytes for its set of values and four for each bit that set has set.
+>
+> Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
+
+<!-- holds from 3.04.0.78 up to 4.21.0.0 -->
+
+> **In 3.04–4.20**
 >
 > The groups follow in the order 0, 1, 2, 3, 5 and then 4: group 4 comes last,
 > each behind the length of its run, the number of bytes the run takes.

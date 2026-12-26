@@ -746,7 +746,7 @@
       "command": 217,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1719,7 +1719,7 @@
       "command": 219,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX; none is wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero. A scenery prop is turned by roll, then pitch, then yaw, each about the fixed world axes.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX; none is wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",

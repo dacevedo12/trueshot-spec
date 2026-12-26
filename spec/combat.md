@@ -93,7 +93,7 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 
 > **In 1.0.0.126, 4.17–4.20**
 >
-> The swing's slot is 64 or more, one for each of the attacks a unit has; a client takes any other as 64. `Attack` and `AttackFrom` each play one swing of a champion or a turret, and start a minion striking the same target again and again on its own.
+> The swing's slot is 64 for a unit's first attack, 65 to 67 for its further ones, 68 for a critical strike, 69 for a miss and 70 for a dodge; a client takes any other as 64. `Attack` and `AttackFrom` each play one swing of a champion or a turret, and start a minion striking the same target again and again on its own.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
 
@@ -613,13 +613,11 @@ A server reports damage with `Damage`.
 >
 > A client sends `UseObject` at no other time.
 
-<!-- holds from 3.6.0.388 up to 3.7.0.328, from 3.13.0.399 up to 4.5.0.260,
-     from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 3.14.0.700 up to 4.4.0.1858 -->
 
-> **In 3.6, 3.13–4.4, 4.20**
+> **In 3.14–4.3**
 >
-> A client also sends `UseObject` for a unit its champion is attacking, as that
-> unit changes side.
+> As a unit changes side, a client also sends `UseObject` for each unit it holds whose target that unit is.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 

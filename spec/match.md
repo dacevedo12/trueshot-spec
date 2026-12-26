@@ -948,11 +948,11 @@ against.
 >
 > A server answers a client that connects again during play with `SoftReconnect`.
 
-<!-- holds from 1.0.0.143 up to 3.12.0.251 -->
+<!-- holds from 1.0.0.150 up to 3.12.0.251 -->
 
-> **In 1.0.0.143–3.11**
+> **In 1.0.0.150–3.11**
 >
-> A client that connects again by itself goes on where it was: it asks for no status and no version, and keeps every unit it held. A server brings it back with `Registered`, `SoftReconnect` with the stage that marks, a create message for each unit it is to keep and their state as it stands, `SoftReconnect` with the stage that removes, and `Reconnected`.
+> A client that connects again by itself goes on where it was: it asks for no status and no version, and keeps every unit it held. `ReconnectedInMatch` tells it from one started afresh, which sends `QueryStatus`. A server brings it back with `Registered`, then `SoftReconnect` with the stage that marks, a create message for each unit it is to keep and their state as it stands, `SoftReconnect` with the stage that removes, and `Reconnected`.
 
 <!-- holds from 3.12.0.251 up to 4.21.0.0 -->
 

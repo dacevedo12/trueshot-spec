@@ -175,44 +175,6 @@ height (see [Space](space.md)).
 > A path that arrives before a client has loaded the map's ground grid is read
 > with a step of 1 in place of 2.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
-
-> **In 1.0.0.126–4.20**
->
-> The origin is the point midway between the lowest and the highest corner of the map's ground grid, whose file gives both (see [The client's data](data.md)). In world units:
->
-> | Map | x      | z      |
-> | --- | ------ | ------ |
-> | 1   | 6991.4 | 7223.3 |
-> | 8   | 6947.5 | 6609.6 |
-
-<!-- holds from 1.0.0.126 up to 1.0.0.141 -->
-
-> **In 1.0.0.126–1.0.0.140**
->
-> | Map     | x      | z      |
-> | ------- | ------ | ------ |
-> | 2 and 6 | 6991.4 | 7223.3 |
-> | 3       | 7479.0 | 7147.6 |
-> | 4       | 6710.4 | 6696.0 |
-
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
-
-> **In 3.10–4.20**
->
-> | Map | x      | z      |
-> | --- | ------ | ------ |
-> | 10  | 7708.8 | 7227.0 |
-> | 12  | 6560.8 | 6309.1 |
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> | Map | x      | z      |
-> | --- | ------ | ------ |
-> | 11  | 7358.7 | 7412.5 |
-
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
 > **In 0.9.22.14–4.20**
@@ -315,6 +277,12 @@ height (see [Space](space.md)).
 > **In 0.9.25.24–1.0.0.74, 1.0.0.86–1.0.0.140, 1.0.0.150, 3.10, 4.4–4.20**
 >
 > [Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold) says what a client does with a movement whose unit it does not hold.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> A client also sends `MoveOrder` of kinds 13 and 14, for clicks made while its champion is under a special kind of control. What starts that is not recorded.
 
 <!-- holds from 1.0.0.86 up to 4.21.0.0 -->
 

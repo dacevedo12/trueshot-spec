@@ -136,7 +136,7 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 
 > **In 1.0.0.126–1.0.0.132**
 >
-> `HealthBar` hides neither a minion's bar nor a monster's.
+> `HealthBar` hides neither a monster's bar nor a minion's, unless a champion owns the minion.
 
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
@@ -149,6 +149,12 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > **In 1.0.0.110–4.20**
 >
 > A client draws no bar over a minion, a monster or a turret that nothing is allowed to aim at, nor over a turret its player's side is not allowed to aim at.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> A minion or a monster whose data shows its bar while nothing is allowed to aim at it keeps the bar.
 
 <!-- holds from 1.0.0.126 up to 4.21.0.0 -->
 
