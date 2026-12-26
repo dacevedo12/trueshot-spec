@@ -1152,6 +1152,12 @@ whose own definition says what it does for one.
 > body names is not held it creates nothing, but still removes any object
 > holding that net id.
 
+<!-- holds from 4.2.0.2718 up to 4.3.0.495 -->
+
+> **In 4.2**
+>
+> A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is applied once an object takes that net id.
+
 <!-- holds from 3.10.0.237 up to 3.11.0.306,
      from 4.4.0.1858 up to 4.20.0.315 -->
 
