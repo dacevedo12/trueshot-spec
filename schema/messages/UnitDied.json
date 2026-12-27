@@ -1039,7 +1039,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side: 7 has the champion say something."
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1109,7 +1109,7 @@
           "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
-      "note": "Where the header names a unit the client holds, it does nothing with the message if that unit is already dead; otherwise it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero, or names a building other than a turret or a unit it does not hold, it puts nothing down, and counts a kill for killer where it holds it, kind picking which."
+      "note": "Where the header names a unit the client holds, it does nothing with the message if that unit is already dead; otherwise it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero, or names a building other than a turret or a unit it does not hold, it puts nothing down, and counts a kill for killer where it holds it and it is a champion, kind picking which."
     },
     {
       "from": "1.0.0.148",
@@ -1214,7 +1214,7 @@
           "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
-      "note": "Where the header names a unit the client holds, it does nothing with the message if that unit is already dead; otherwise it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero, or names a building other than a turret or a unit it does not hold, it puts nothing down, and counts a kill for killer where it holds it, kind picking which."
+      "note": "Where the header names a unit the client holds, it does nothing with the message if that unit is already dead; otherwise it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero, or names a building other than a turret or a unit it does not hold, it puts nothing down, and counts a kill for killer where it holds it and it is a champion, kind picking which."
     },
     {
       "from": "1.0.0.151",
@@ -1424,7 +1424,7 @@
           "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
-      "note": "Where the header names a unit the client holds, it does nothing with the message if that unit is already dead; otherwise it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero, or names a building other than a turret or a unit it does not hold, it puts nothing down, and counts a kill for killer where it holds it, kind picking which."
+      "note": "Where the header names a unit the client holds, it does nothing with the message if that unit is already dead; otherwise it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero, or names a building other than a turret or a unit it does not hold, it puts nothing down, and counts a kill for killer where it holds it and it is a champion, kind picking which."
     },
     {
       "from": "3.04.0.78",

@@ -353,19 +353,19 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 
 > **In 0.9.25.21–3.6**
 >
-> `SpellNumbers` fills in the numbers a client shows beside a unit's spells.
+> `SpellNumbers` fills in the numbers a client shows for a unit's spells.
 
 <!-- holds from 3.7.0.328 up to 3.9.0.491 -->
 
 > **In 3.7–3.8**
 >
-> `SpellNumbers` fills in the numbers a client shows beside a unit's spells, and `SpellCostChanged` changes what a spell costs.
+> `SpellNumbers` fills in the numbers a client shows for a unit's spells, and `SpellCostChanged` changes what a spell costs.
 
 <!-- holds from 3.9.0.491 up to 3.13.0.399 -->
 
 > **In 3.9–3.12**
 >
-> `SpellNumbers` fills in the numbers a client shows beside a unit's spells, and `SpellCostChanged` changes what a spell costs. A server can also draw rings around its player's cursor with `CursorRings`.
+> `SpellNumbers` fills in the numbers a client shows for a unit's spells, and `SpellCostChanged` changes what a spell costs. A server can also draw rings around its player's cursor with `CursorRings`.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -377,7 +377,7 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 
 > **In 3.13–4.20**
 >
-> `SpellToggled` turns a spell on or off, `SpellNumbers` fills in the numbers a client shows beside a unit's spells, and `SpellCostChanged` changes what a spell costs. A server can also draw rings around its player's cursor with `CursorRings`.
+> `SpellToggled` turns a spell on or off, `SpellNumbers` fills in the numbers a client shows for a unit's spells, and `SpellCostChanged` changes what a spell costs. A server can also draw rings around its player's cursor with `CursorRings`.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 

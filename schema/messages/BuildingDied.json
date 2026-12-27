@@ -79,25 +79,11 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.58",
-      "until": "1.0.0.61",
-      "channel": "events",
-      "command": 73,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "attacker",
-          "type": "u32",
-          "note": "The unit that destroyed it."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.61",
       "until": "1.0.0.63",
       "channel": "events",
       "command": 73,
@@ -107,7 +93,7 @@
         {
           "name": "attacker",
           "type": "u32",
-          "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
+          "note": "The unit that destroyed it."
         }
       ]
     },
@@ -122,7 +108,7 @@
         {
           "name": "attacker",
           "type": "u32",
-          "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
+          "note": "The unit that destroyed it."
         }
       ]
     },
@@ -137,12 +123,27 @@
         {
           "name": "attacker",
           "type": "u32",
-          "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
+          "note": "The unit that destroyed it."
         }
       ]
     },
     {
       "from": "1.0.0.82",
+      "until": "1.0.0.86",
+      "channel": "events",
+      "command": 83,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "attacker",
+          "type": "u32",
+          "note": "The unit that destroyed it."
+        }
+      ]
+    },
+    {
+      "from": "1.0.0.86",
       "until": "1.0.0.97",
       "channel": "events",
       "command": 83,
@@ -154,7 +155,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.97",
@@ -169,7 +171,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.103",
@@ -184,7 +187,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.107",
@@ -199,7 +203,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.109",
@@ -214,7 +219,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.110",
@@ -230,7 +236,7 @@
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
       ],
-      "note": "For any building but a nexus or an inhibitor, a client acts only on the first, and ignores any later one."
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.111",
@@ -245,7 +251,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.117",
@@ -260,7 +267,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.119",
@@ -275,7 +283,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.124",
@@ -290,7 +299,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.126",
@@ -305,7 +315,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.132",
@@ -320,7 +331,8 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.138",
@@ -335,26 +347,12 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.139",
-      "until": "1.0.0.140",
-      "channel": "events",
-      "command": 144,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "attacker",
-          "type": "u32",
-          "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
-        }
-      ]
-    },
-    {
-      "from": "1.0.0.140",
-      "until": "1.0.0.141",
+      "until": "1.0.0.144",
       "channel": "events",
       "command": 144,
       "direction": "serverToClient",
@@ -369,21 +367,6 @@
       "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
-      "from": "1.0.0.141",
-      "until": "1.0.0.144",
-      "channel": "events",
-      "command": 144,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "attacker",
-          "type": "u32",
-          "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
-        }
-      ]
-    },
-    {
       "from": "1.0.0.144",
       "until": "1.0.0.150",
       "channel": "events",
@@ -396,11 +379,12 @@
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
         }
-      ]
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
     },
     {
       "from": "1.0.0.150",
-      "until": "1.0.0.154",
+      "until": "1.0.0.151",
       "channel": "events",
       "command": 135,
       "direction": "serverToClient",
@@ -410,6 +394,22 @@
           "name": "attacker",
           "type": "u32",
           "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor, and counts the kill for that unit where it holds it."
+        }
+      ],
+      "note": "For any building but a nexus or an inhibitor, a client plays the destruction once and ignores any repeat."
+    },
+    {
+      "from": "1.0.0.151",
+      "until": "1.0.0.154",
+      "channel": "events",
+      "command": 135,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "attacker",
+          "type": "u32",
+          "note": "The unit that destroyed it."
         }
       ]
     },
@@ -424,7 +424,7 @@
         {
           "name": "attacker",
           "type": "u32",
-          "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor."
+          "note": "The unit that destroyed it."
         },
         {
           "name": "lastChampion",
@@ -444,7 +444,7 @@
         {
           "name": "attacker",
           "type": "u32",
-          "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor."
+          "note": "The unit that destroyed it."
         },
         {
           "name": "lastChampion",
@@ -583,7 +583,8 @@
       "fields": [
         {
           "name": "attacker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit that destroyed it."
         },
         {
           "name": "lastChampion",
@@ -601,7 +602,8 @@
       "fields": [
         {
           "name": "attacker",
-          "type": "u32"
+          "type": "u32",
+          "note": "The unit that destroyed it."
         },
         {
           "name": "lastChampion",
@@ -620,7 +622,7 @@
         {
           "name": "attacker",
           "type": "u32",
-          "note": "A client does not read it."
+          "note": "The unit that destroyed it. A client reads it only for a nexus or an inhibitor. It counts the kill for that unit, where it holds it, for a nexus alone."
         },
         {
           "name": "lastChampion",
