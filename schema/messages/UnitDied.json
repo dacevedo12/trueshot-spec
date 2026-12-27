@@ -959,7 +959,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has no effect."
+          "note": "It has an effect only where a champion kills a minion: 7 has that champion's own client show a notice for it."
         },
         {
           "name": "stayDown",
@@ -974,7 +974,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names no unit the client holds and the client holds killer."
+          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names a building other than a turret, or no unit the client holds, and the client holds killer."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing."
@@ -999,8 +999,7 @@
         },
         {
           "name": "damageSource",
-          "type": "u8",
-          "note": "It has no effect."
+          "type": "u8"
         },
         {
           "name": "stayDown",
@@ -1040,7 +1039,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has no effect."
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side: 7 has the champion say something."
         },
         {
           "name": "stayDown",
@@ -1080,7 +1079,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "What it does is not recorded for this range."
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1107,10 +1106,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names no unit the client holds and the client holds killer."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
-      "note": "Where killer names a unit it knows, a client announces the kill for that unit, then the one kind picks. Where the unit is not already dead, it cancels the unit's cast and attack, and only where killer is nonzero puts the unit down, by stayDown and standing."
+      "note": "Where the header names a unit the client holds, it does nothing with the message if that unit is already dead; otherwise it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero, or names a building other than a turret or a unit it does not hold, it puts nothing down, and counts a kill for killer where it holds it, kind picking which."
     },
     {
       "from": "1.0.0.148",
@@ -1133,7 +1132,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "What it does is not recorded for this range."
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1160,7 +1159,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client announces for killer: zero a neutral monster's, nonzero a minion's."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1185,7 +1184,7 @@
         {
           "name": "damageSource",
           "type": "u8",
-          "note": "It has no effect."
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1212,10 +1211,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Which kill a client counts for killer: zero a neutral monster's, nonzero a minion's. It has an effect only where the header names no unit the client holds and the client holds killer."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
-      "note": "Where killer names a unit it knows, a client announces the kill for that unit. Where the unit is not already dead, it cancels the unit's cast and attack, and only where killer is nonzero puts the unit down, by stayDown and standing."
+      "note": "Where the header names a unit the client holds, it does nothing with the message if that unit is already dead; otherwise it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero, or names a building other than a turret or a unit it does not hold, it puts nothing down, and counts a kill for killer where it holds it, kind picking which."
     },
     {
       "from": "1.0.0.151",
@@ -1237,7 +1236,8 @@
         },
         {
           "name": "damageSource",
-          "type": "u8"
+          "type": "u8",
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1263,7 +1263,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1287,7 +1288,8 @@
         },
         {
           "name": "damageSource",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1313,7 +1315,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message and announces nothing."
@@ -1338,7 +1341,8 @@
         },
         {
           "name": "damageSource",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1364,7 +1368,8 @@
         },
         {
           "name": "kind",
-          "type": "u8"
+          "type": "u8",
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1389,7 +1394,7 @@
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "It has an effect only where a minion dies."
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1416,10 +1421,10 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
-      "note": "Where the unit is already dead, a client does nothing with the message. Where the header names a unit the client holds, it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero or names a unit it does not hold, it puts nothing down, and announces a kill where it holds killer, kind picking which."
+      "note": "Where the header names a unit the client holds, it does nothing with the message if that unit is already dead; otherwise it cancels the unit's cast and attack and, only where killer is nonzero, puts the unit down by stayDown and standing. Where the header is zero, or names a building other than a turret or a unit it does not hold, it puts nothing down, and counts a kill for killer where it holds it, kind picking which."
     },
     {
       "from": "3.04.0.78",
@@ -1442,7 +1447,7 @@
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "It has an effect only where a minion dies."
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1469,7 +1474,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1494,7 +1499,7 @@
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "It has an effect only where a minion dies: 7 picks one announcement of the kill, and any other value another."
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1521,7 +1526,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the kill."
@@ -1547,7 +1552,7 @@
         {
           "name": "damageSource",
           "type": "u32",
-          "note": "It has an effect only where the unit that died is a minion or a monster other than the dragon or Baron, is visible, and is on another side than the client's own champion: where it is 7 and that champion made the kill, the champion reacts to it."
+          "note": "It has an effect only where the client's own champion kills a minion or a monster of another side that is in sight, other than the dragon or Baron: 7 has the champion speak of the kill."
         },
         {
           "name": "stayDown",
@@ -1574,7 +1579,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message."
@@ -1627,7 +1632,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message."
@@ -1680,7 +1685,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing."
@@ -1733,7 +1738,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1785,7 +1790,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1837,7 +1842,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the unit is already dead, a client does nothing with the message."
@@ -1890,7 +1895,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1942,7 +1947,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ]
     },
@@ -1994,7 +1999,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer, nonzero counts a minion kill for it, and zero a neutral monster kill."
+          "note": "Read only where the header names a building other than a turret, or no unit the client holds. There, where the client holds killer and it is a champion, nonzero counts a minion kill for it, and zero a neutral monster kill."
         }
       ],
       "note": "Where the header names a champion, a minion, a monster, a turret, a pet or a ward the client holds: where that unit is already dead, a client does nothing with the message; otherwise it cancels the unit's cast and attack, then, only where killer is nonzero, puts the unit down by stayDown and standing and announces the kill. A nexus, an inhibitor or another building is left as it was."
