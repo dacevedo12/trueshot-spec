@@ -1886,7 +1886,7 @@
           "note": "The animation's name, ended by a zero byte, the two taking at most 64 bytes. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "A unit playing a locked animation ignores the message. A client stops any emote playing first, and plays at normal speed."
+      "note": "A unit playing a locked animation ignores the message. A client stops any emote playing first."
     },
     {
       "from": "1.0.0.133",
@@ -2357,7 +2357,7 @@
           "note": "The animation's name; a client reads it to its first zero byte, at any length. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "A unit playing a locked animation ignores the message. A client plays it at normal speed."
+      "note": "A unit playing a locked animation ignores the message."
     },
     {
       "from": "1.0.0.141",
@@ -2594,7 +2594,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "A unit playing a locked animation ignores the message. A client stops any emote playing first, and plays at normal speed."
+      "note": "A unit playing a locked animation ignores the message. A client stops any emote playing first."
     },
     {
       "from": "1.0.0.151",
@@ -2926,7 +2926,7 @@
           "note": "The animation's name, ended by a zero byte, the two taking at most 64 bytes. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "A unit playing a locked animation ignores the message. A client stops any emote playing first, and plays at normal speed."
+      "note": "A unit playing a locked animation ignores the message. A client stops any emote playing first."
     },
     {
       "from": "3.7.0.328",
@@ -2974,11 +2974,13 @@
         },
         {
           "name": "scaleTime",
-          "type": "f32"
+          "type": "f32",
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last."
         },
         {
           "name": "startProgress",
-          "type": "f32"
+          "type": "f32",
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "animation",
@@ -3038,12 +3040,12 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays. A client ignores 0 or below."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts. A client ignores 0 or below."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "animation",
@@ -3104,12 +3106,12 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "animation",
@@ -3169,12 +3171,12 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays. A client ignores it."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts. A client ignores it."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "animation",
@@ -3184,7 +3186,7 @@
           "note": "The animation's name, ended by a zero byte, the two taking at most 64 bytes. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "A client ignores scaleTime and startProgress, and plays at normal speed from the start. A unit holding a locked animation ignores the message. A building ignores it."
+      "note": "A unit holding a locked animation ignores the message. A building ignores it."
     },
     {
       "from": "3.14.0.700",
@@ -3235,12 +3237,12 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "animation",
@@ -3300,12 +3302,12 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "animation",
@@ -3365,12 +3367,12 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "animation",
@@ -3380,7 +3382,7 @@
           "note": "The animation's name, ended by a zero byte, the two taking at most 64 bytes. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "scaleTime and startProgress are applied only where above zero. A unit holding a locked animation ignores the message. An animated building plays at normal speed, and keepEmotes has no effect on it."
+      "note": "A unit holding a locked animation ignores the message. keepEmotes has no effect on an animated building."
     },
     {
       "from": "4.5.0.260",
@@ -3431,12 +3433,12 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "animation",
@@ -3444,8 +3446,7 @@
           "encoding": "utf8",
           "size": "terminated"
         }
-      ],
-      "note": "scaleTime and startProgress are applied only where above zero."
+      ]
     },
     {
       "from": "4.11.0.386",
@@ -3496,12 +3497,12 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "animation",
@@ -3509,8 +3510,7 @@
           "encoding": "utf8",
           "size": "terminated"
         }
-      ],
-      "note": "scaleTime and startProgress are applied only where above zero."
+      ]
     },
     {
       "from": "4.13.0.265",
@@ -3561,17 +3561,17 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last, in place of speed."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it plays."
+          "note": "How fast it plays, where scaleTime is not above zero."
         },
         {
           "name": "animation",
@@ -3579,8 +3579,7 @@
           "encoding": "utf8",
           "size": "terminated"
         }
-      ],
-      "note": "scaleTime and startProgress are applied only where above zero."
+      ]
     },
     {
       "from": "4.17.0.233",
@@ -3631,17 +3630,17 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last, in place of speed."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it plays."
+          "note": "How fast it plays, where scaleTime is not above zero."
         },
         {
           "name": "animation",
@@ -3651,7 +3650,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "scaleTime and startProgress are applied only where above zero. A unit holding a locked animation ignores the message. An animated building plays at normal speed, and keepEmotes has no effect on it."
+      "note": "A unit holding a locked animation ignores the message. speed and keepEmotes have no effect on an animated building."
     },
     {
       "from": "4.18.0.271",
@@ -3702,17 +3701,17 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last, in place of speed."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it plays."
+          "note": "How fast it plays, where scaleTime is not above zero."
         },
         {
           "name": "animation",
@@ -3720,8 +3719,7 @@
           "encoding": "utf8",
           "size": "terminated"
         }
-      ],
-      "note": "scaleTime and startProgress are applied only where above zero."
+      ]
     },
     {
       "from": "4.20.0.315",
@@ -3772,17 +3770,17 @@
         {
           "name": "scaleTime",
           "type": "f32",
-          "note": "A scale on how long it plays."
+          "note": "Where above zero, how many seconds the animation is stretched or squeezed to last, in place of speed."
         },
         {
           "name": "startProgress",
           "type": "f32",
-          "note": "How far into the animation it starts."
+          "note": "Where above zero, how far into the animation it starts, as a fraction from 0 to 1."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it plays."
+          "note": "How fast it plays, where scaleTime is not above zero."
         },
         {
           "name": "animation",
@@ -3792,7 +3790,7 @@
           "note": "The animation's name, ended by a zero byte, the two taking at most 64 bytes. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "scaleTime and startProgress are applied only where above zero. A unit holding a locked animation ignores the message. An animated building plays at normal speed, and keepEmotes has no effect on it."
+      "note": "A unit holding a locked animation ignores the message. speed and keepEmotes have no effect on an animated building."
     }
   ]
 }
