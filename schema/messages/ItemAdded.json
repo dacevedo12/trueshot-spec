@@ -28,7 +28,7 @@
           "note": "How many of the item the slot holds now; a client applies zero as well."
         }
       ],
-      "note": "There is no charges field: a client takes the charges of an item with an active effect from the item's own data, and leaves any other slot's charges as they were. A client puts no item in a slot itself, bought or not: ItemAdded alone places one."
+      "note": "A client takes the charges of an item with an active effect from the item's own data, and leaves any other slot's charges as they were. A client puts no item in a slot itself, bought or not: ItemAdded alone places one."
     },
     {
       "from": "0.9.22.14",
@@ -52,8 +52,7 @@
           "type": "u8",
           "note": "How many of the item the slot holds now."
         }
-      ],
-      "note": "There is no charges field."
+      ]
     },
     {
       "from": "0.9.25.24",
@@ -79,7 +78,7 @@
           "note": "How many of the item the slot holds now; a client applies zero as well. The slot's charges come from the item's own data."
         }
       ],
-      "note": "There is no charges field: a client takes an item's charges from the item's own data. A client applies it to the item slots of any champion, minion or turret the header names."
+      "note": "A client takes an item's charges from the item's own data. A client applies it to the item slots of any champion, minion or turret the header names."
     },
     {
       "from": "0.9.25.36",
@@ -104,8 +103,7 @@
           "type": "u8",
           "note": "How many of the item the slot holds now. The slot's charges come from the item's own data."
         }
-      ],
-      "note": "There is no charges field."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -131,7 +129,7 @@
           "note": "How many of the item the slot holds now; a client applies zero as well. The slot's charges come from the item's own data."
         }
       ],
-      "note": "There is no charges field: a client takes an item's charges from the item's own data, and leaves the slot's charges as they were for an item it does not know. A client applies it only to a champion's item slots."
+      "note": "A client takes an item's charges from the item's own data, and leaves the slot's charges as they were for an item it does not know. A client applies it only to a champion's item slots."
     },
     {
       "from": "1.0.0.58",
@@ -157,7 +155,7 @@
           "note": "How many of the item the slot holds now; a client applies zero as well. The slot's charges come from the item's own data."
         }
       ],
-      "note": "There is no charges field: a client takes an item's charges from the item's own data. A client applies it only to a champion's item slots."
+      "note": "A client takes an item's charges from the item's own data. A client applies it only to a champion's item slots."
     },
     {
       "from": "1.0.0.61",
@@ -182,8 +180,7 @@
           "type": "u8",
           "note": "How many of the item the slot holds now."
         }
-      ],
-      "note": "There is no charges field."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -209,7 +206,7 @@
           "note": "How many of the item the slot holds now; a client applies zero as well."
         }
       ],
-      "note": "There is no charges field: a client takes the charges from the item's own data where the item carries a spell of its own to use, and otherwise leaves the slot's charges as they were. A client applies it only to a champion's item slots."
+      "note": "A client takes the charges from the item's own data where the item carries a spell of its own to use, and otherwise leaves the slot's charges as they were. A client applies it only to a champion's item slots."
     },
     {
       "from": "1.0.0.75",
@@ -234,8 +231,7 @@
           "type": "u8",
           "note": "How many of the item the slot holds now."
         }
-      ],
-      "note": "There is no charges field."
+      ]
     },
     {
       "from": "1.0.0.82",
@@ -260,8 +256,7 @@
           "type": "u8",
           "note": "How many of the item the slot holds now."
         }
-      ],
-      "note": "There is no charges field."
+      ]
     },
     {
       "from": "1.0.0.86",
@@ -287,7 +282,7 @@
           "note": "How many of the item the slot holds now; a client applies zero as well."
         }
       ],
-      "note": "There is no charges field: a client takes the charges from the item's own data where the item carries a spell of its own to use, and otherwise leaves the slot's charges as they were."
+      "note": "A client takes the charges from the item's own data where the item carries a spell of its own to use, and otherwise leaves the slot's charges as they were."
     },
     {
       "from": "1.0.0.87",
@@ -312,8 +307,7 @@
           "type": "u8",
           "note": "How many of the item the slot holds now."
         }
-      ],
-      "note": "There is no charges field."
+      ]
     },
     {
       "from": "1.0.0.96",
@@ -339,7 +333,7 @@
           "note": "How many of the item the slot holds now; a client applies zero as well. The slot's charges come from the item's own data."
         }
       ],
-      "note": "There is no charges field: a client takes an item's charges from the item's own data."
+      "note": "A client takes an item's charges from the item's own data."
     },
     {
       "from": "1.0.0.97",
@@ -363,8 +357,7 @@
           "type": "u8",
           "note": "How many of the item the slot holds now."
         }
-      ],
-      "note": "There is no charges field."
+      ]
     },
     {
       "from": "1.0.0.99",
@@ -393,8 +386,7 @@
           "type": "u8",
           "note": "What this carries is not recorded."
         }
-      ],
-      "note": "There is no charges field."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -423,8 +415,7 @@
           "type": "u8",
           "note": "What this carries is not recorded."
         }
-      ],
-      "note": "There is no charges field."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -453,8 +444,7 @@
           "type": "u8",
           "note": "What this carries is not recorded."
         }
-      ],
-      "note": "There is no charges field."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -485,7 +475,7 @@
           "note": "What this carries is not recorded. Where it is not zero, a client refreshes the slot and, where the slot holds an item, sends RemoveItem for it with sell clear; a server sends zero."
         }
       ],
-      "note": "There is no charges field: a client takes an item's charges from the item's own data. A server sends it to units nobody is buying for."
+      "note": "A client takes an item's charges from the item's own data. A server sends it for units no player is buying for as well."
     },
     {
       "from": "1.0.0.111",
@@ -636,7 +626,7 @@
           "note": "Nonzero has the client use the item as it arrives: it sends CastSpell for it, or for an item that needs a target only readies it, and then RemoveItem with sell clear where the slot still holds it."
         }
       ],
-      "note": "Where inSlot is above zero, a client puts item and inSlot in the slot whether or not anything asked for it. There is no charges field: a client takes an item's charges from the item's own data."
+      "note": "Where inSlot is above zero, a client puts item and inSlot in the slot whether or not anything asked for it. A client takes an item's charges from the item's own data."
     },
     {
       "from": "1.0.0.127",
@@ -1375,7 +1365,7 @@
           ]
         }
       ],
-      "note": "A client puts what follows in the slot named whether or not anything asked for it, and where inSlot is 0 leaves the slot as it was. A server sends it to units nobody is buying for."
+      "note": "A client puts what follows in the slot named whether or not anything asked for it, and where inSlot is 0 leaves the slot as it was. A server sends it for units no player is buying for as well."
     },
     {
       "from": "3.11.0.306",
@@ -1480,7 +1470,7 @@
           ]
         }
       ],
-      "note": "A client puts what follows in the slot named whether or not anything asked for it, and where inSlot is 0 leaves the slot as it was. A server sends it to units nobody is buying for."
+      "note": "A client puts what follows in the slot named whether or not anything asked for it, and where inSlot is 0 leaves the slot as it was. A server sends it for units no player is buying for as well."
     },
     {
       "from": "3.14.0.700",
@@ -1585,7 +1575,7 @@
           ]
         }
       ],
-      "note": "A client puts what follows in the slot named whether or not anything asked for it, and where inSlot is 0 leaves the slot as it was. A server sends it to units nobody is buying for."
+      "note": "A client puts what follows in the slot named whether or not anything asked for it, and where inSlot is 0 leaves the slot as it was. A server sends it for units no player is buying for as well."
     },
     {
       "from": "4.5.0.260",

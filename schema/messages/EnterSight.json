@@ -460,7 +460,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind; for such a unit, a message that ends before it has no defined effect. A client ignores it for a turret, and reads nothing of it for any other unit.",
+          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another acting unit; for such a unit, a message that ends before it has no defined effect. A client ignores it for a turret, and reads nothing of it for any other unit.",
           "fields": [
             {
               "name": "movementState",
@@ -683,7 +683,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind other than a turret; for such a unit, a message that ends before it has no defined effect. For a turret or any other unit a client reads nothing of it.",
+          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another acting unit other than a turret; for such a unit, a message that ends before it has no defined effect. For a turret or any other unit a client reads nothing of it.",
           "fields": [
             {
               "name": "movementState",
@@ -1240,7 +1240,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind other than a turret; for such a unit, a message that ends before it has no defined effect. For a turret or any other unit a client reads nothing of it.",
+          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another acting unit other than a turret; for such a unit, a message that ends before it has no defined effect. For a turret or any other unit a client reads nothing of it.",
           "fields": [
             {
               "name": "movementState",
@@ -1727,7 +1727,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items follow. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop or a building it reads nothing at all."
+          "note": "How many items follow. A client reads this and the rest for a champion, a minion or another acting unit; for a turret, a map prop or a building it reads nothing at all."
         },
         {
           "name": "items",
@@ -1743,7 +1743,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Where the unit stands or which path it walks. A server sends it for a champion, a minion or another unit with a mind, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
+          "note": "Where the unit stands or which path it walks. A server sends it for a champion, a minion or another acting unit, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
           "fields": [
             {
               "name": "movementState",
@@ -1888,7 +1888,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -2047,7 +2047,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -2206,7 +2206,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -2365,7 +2365,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -2524,7 +2524,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -2650,7 +2650,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items follow. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop or a building it reads nothing at all."
+          "note": "How many items follow. A client reads this and the rest for a champion, a minion or another acting unit; for a turret, a map prop or a building it reads nothing at all."
         },
         {
           "name": "items",
@@ -2666,7 +2666,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
+          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another acting unit, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
           "fields": [
             {
               "name": "hasShields",
@@ -2684,7 +2684,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -2692,7 +2692,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -2966,7 +2966,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items the unit holds. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop, a building or a missile it reads nothing."
+          "note": "How many items the unit holds. A client reads this and the rest for a champion, a minion or another acting unit; for a turret, a map prop, a building or a missile it reads nothing."
         },
         {
           "name": "items",
@@ -2982,7 +2982,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "The rest of what it states of the unit: its shields and where it stands or which path it walks. A server sends it for a champion, a minion or another unit with a mind, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
+          "note": "The rest of what it states of the unit: its shields and where it stands or which path it walks. A server sends it for a champion, a minion or another acting unit, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
           "fields": [
             {
               "name": "hasShields",
@@ -3027,7 +3027,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A client reads it for a champion, a minion or another unit with a mind, and a server sends it for those.",
+              "note": "Where the unit is and what it is doing on the ground. A client reads it for a champion, a minion or another acting unit, and a server sends it for those.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -3709,7 +3709,7 @@
             {
               "name": "targetable",
               "type": "u8",
-              "note": "Whether the unit can be aimed at, kept as it stands; TargetableChanged sets the same."
+              "note": "Whether the unit can be aimed at; TargetableChanged sets the same."
             },
             {
               "name": "targetableToTeam",
@@ -3923,7 +3923,7 @@
             {
               "name": "targetable",
               "type": "u8",
-              "note": "Whether the unit can be aimed at, kept as it stands; TargetableChanged sets the same."
+              "note": "Whether the unit can be aimed at; TargetableChanged sets the same."
             },
             {
               "name": "targetableToTeam",
@@ -4067,7 +4067,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items the unit holds. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop, a building or a missile it reads nothing after the carried messages."
+          "note": "How many items the unit holds. A client reads this and the rest for a champion, a minion or another acting unit; for a turret, a map prop, a building or a missile it reads nothing after the carried messages."
         },
         {
           "name": "items",
@@ -4083,7 +4083,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
+          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another acting unit, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
           "fields": [
             {
               "name": "hasShields",
@@ -4101,7 +4101,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -4109,7 +4109,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -4141,7 +4141,7 @@
             {
               "name": "targetable",
               "type": "u8",
-              "note": "Whether the unit can be aimed at, kept as it stands; TargetableChanged sets the same."
+              "note": "Whether the unit can be aimed at; TargetableChanged sets the same."
             },
             {
               "name": "targetableToTeam",
@@ -4154,7 +4154,7 @@
               "present": {
                 "when": "remaining"
               },
-              "note": "Where the unit is and what it is doing on the ground. A client reads it, after targetableToTeam, for every unit with a mind: a champion, a minion or another; a server sends it for those.",
+              "note": "Where the unit is and what it is doing on the ground. A client reads it, after targetableToTeam, for every acting unit: a champion, a minion or another; a server sends it for those.",
               "fields": [
                 {
                   "name": "movementKind",
@@ -4320,7 +4320,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -4328,7 +4328,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -4360,7 +4360,7 @@
             {
               "name": "targetable",
               "type": "u8",
-              "note": "Whether the unit can be aimed at, kept as it stands; TargetableChanged sets the same."
+              "note": "Whether the unit can be aimed at; TargetableChanged sets the same."
             },
             {
               "name": "targetableToTeam",
@@ -4538,7 +4538,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -4546,7 +4546,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -4746,7 +4746,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -4754,7 +4754,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -4920,7 +4920,7 @@
         {
           "name": "itemCount",
           "type": "u8",
-          "note": "How many items the unit holds. A client reads this and the rest for a champion, a minion or another unit with a mind; for a turret, a map prop, a building or a missile it reads nothing after the carried messages."
+          "note": "How many items the unit holds. A client reads this and the rest for a champion, a minion or another acting unit; for a turret, a map prop, a building or a missile it reads nothing after the carried messages."
         },
         {
           "name": "items",
@@ -4936,7 +4936,7 @@
         {
           "name": "view",
           "type": "record",
-          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another unit with a mind, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
+          "note": "Everything else a client needs to draw the unit. A server sends it for a champion, a minion or another acting unit, a turret and a map prop aside; for such a unit, a message that ends before it has no defined effect.",
           "fields": [
             {
               "name": "hasShields",
@@ -4954,7 +4954,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -4962,7 +4962,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -5163,7 +5163,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -5171,7 +5171,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -5375,7 +5375,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -5383,7 +5383,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -5584,7 +5584,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -5592,7 +5592,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -5793,7 +5793,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -5801,7 +5801,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -6001,7 +6001,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -6009,7 +6009,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -6210,7 +6210,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -6218,7 +6218,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -6419,7 +6419,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -6427,7 +6427,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -6628,7 +6628,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -6636,7 +6636,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -6860,7 +6860,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -6868,7 +6868,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -7094,7 +7094,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -7102,7 +7102,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -7328,7 +7328,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -7336,7 +7336,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -7562,7 +7562,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -7570,7 +7570,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -7812,7 +7812,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -7820,7 +7820,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -8062,7 +8062,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -8070,7 +8070,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -8316,7 +8316,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -8324,7 +8324,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -8570,7 +8570,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -8578,7 +8578,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -8824,7 +8824,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -8832,7 +8832,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -9066,7 +9066,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -9074,7 +9074,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -9295,7 +9295,7 @@
             {
               "name": "hasShields",
               "type": "u8",
-              "note": "Whether the three figures below follow. A zero leaves them out, and everything after them begins twelve bytes earlier.",
+              "note": "Whether the three figures below follow. A zero leaves them out.",
               "values": {
                 "0": {
                   "name": "no"
@@ -9308,7 +9308,7 @@
             {
               "name": "magicShield",
               "type": "f32",
-              "note": "How much of the unit's shielding turns aside one sort of damage.",
+              "note": "How much of the unit's shielding turns aside magic damage.",
               "present": {
                 "when": "hasShields"
               }
@@ -9316,7 +9316,7 @@
             {
               "name": "physicalShield",
               "type": "f32",
-              "note": "How much turns aside the other.",
+              "note": "How much turns aside physical damage.",
               "present": {
                 "when": "hasShields"
               }

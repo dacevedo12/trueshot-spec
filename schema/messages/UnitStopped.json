@@ -43,7 +43,7 @@
           "note": "The way it faces."
         }
       ],
-      "note": "It carries no sync id: a client always applies the position and facing, then stops the unit."
+      "note": "A client always applies the position and facing, then stops the unit."
     },
     {
       "from": "0.9.22.14",
@@ -106,7 +106,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height; a client keeps this height rather than the ground's."
+          "note": "Its height, in world units; a client keeps this height rather than the ground's."
         },
         {
           "name": "z",
@@ -197,7 +197,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height; on open ground a client keeps this height rather than the ground's."
+          "note": "Its height, in world units; on open ground a client keeps this height rather than the ground's."
         },
         {
           "name": "z",
@@ -243,7 +243,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height; on open ground a client keeps this height rather than the ground's."
+          "note": "Its height, in world units; on open ground a client keeps this height rather than the ground's."
         },
         {
           "name": "z",
@@ -517,7 +517,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height; a client keeps this height rather than the ground's."
+          "note": "Its height, in world units; a client keeps this height rather than the ground's."
         },
         {
           "name": "z",
@@ -608,7 +608,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height; a client keeps this height rather than the ground's."
+          "note": "Its height, in world units; a client keeps this height rather than the ground's."
         },
         {
           "name": "z",
@@ -744,7 +744,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height; a client keeps this height rather than the ground's."
+          "note": "Its height, in world units; a client keeps this height rather than the ground's."
         },
         {
           "name": "z",
@@ -835,7 +835,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height; a client keeps this height rather than the ground's."
+          "note": "Its height, in world units; a client keeps this height rather than the ground's."
         },
         {
           "name": "z",
@@ -881,7 +881,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height; a client keeps this height rather than the ground's."
+          "note": "Its height, in world units; a client keeps this height rather than the ground's."
         },
         {
           "name": "z",
@@ -1063,7 +1063,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height; a client keeps this height rather than the ground's."
+          "note": "Its height, in world units; a client keeps this height rather than the ground's."
         },
         {
           "name": "z",
@@ -1109,7 +1109,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height; a client keeps this height rather than the ground's."
+          "note": "Its height, in world units; a client keeps this height rather than the ground's."
         },
         {
           "name": "z",

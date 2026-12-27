@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "MissileCourse",
   "system": "spells",
-  "note": "The header names the missile.",
+  "note": "What a server sends to set the course a missile flies. The header names the missile.",
   "revisions": [
     {
       "from": "1.0.0.132",
@@ -30,22 +30,22 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "gravity",
@@ -55,22 +55,22 @@
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "Another."
+          "note": "What it does is not recorded."
         },
         {
           "name": "motionC",
           "type": "f32",
-          "note": "Another."
+          "note": "What it does is not recorded."
         },
         {
           "name": "motionD",
           "type": "f32",
-          "note": "Another."
+          "note": "What it does is not recorded."
         },
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept with the homing; what it does is not recorded."
+          "note": "What it does is not recorded."
         }
       ]
     },
@@ -100,22 +100,22 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis."
+          "note": "The point it heads for, along one ground axis, in world units."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "gravity",
@@ -195,22 +195,22 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis."
+          "note": "The point it heads for, along one ground axis, in world units."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "gravity",
@@ -290,27 +290,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -330,7 +330,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ]
     },
@@ -390,27 +390,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -430,7 +430,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
@@ -491,27 +491,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -531,7 +531,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
@@ -543,7 +543,7 @@
       "command": 59,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile acts on it; any other missile ignores it.",
+      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile, one its spell's own data makes so, acts on it; any other missile ignores it.",
       "fields": [
         {
           "name": "driver",
@@ -593,27 +593,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -633,7 +633,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ]
     },
@@ -693,27 +693,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -733,7 +733,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
@@ -794,27 +794,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -834,10 +834,10 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
-      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile acts on it: a client does nothing for any other missile or object."
+      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile, one its spell's own data makes so, acts on it: a client does nothing for any other missile or object."
     },
     {
       "from": "3.04.0.78",
@@ -895,27 +895,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -935,7 +935,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
@@ -996,27 +996,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -1036,10 +1036,10 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
-      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile acts on it; any other missile ignores it."
+      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile, one its spell's own data makes so, acts on it; any other missile ignores it."
     },
     {
       "from": "3.10.0.237",
@@ -1097,27 +1097,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -1137,10 +1137,10 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
-      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile acts on it; any other missile ignores it."
+      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile, one its spell's own data makes so, acts on it; any other missile ignores it."
     },
     {
       "from": "3.11.0.306",
@@ -1198,27 +1198,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -1238,7 +1238,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
@@ -1323,7 +1323,7 @@
           ]
         }
       ],
-      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile acts on it; any other missile ignores it."
+      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile, one its spell's own data makes so, acts on it; any other missile ignores it."
     },
     {
       "from": "3.14.0.700",
@@ -1381,27 +1381,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -1421,7 +1421,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
@@ -1481,27 +1481,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis."
+          "note": "The point it heads for, along one ground axis, in world units."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -1521,7 +1521,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
@@ -1582,27 +1582,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -1622,10 +1622,10 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
-      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile acts on it; any other missile ignores it."
+      "note": "It sets where a missile starts from and how fast it travels, and restarts its flight. Only a scripted missile, one its spell's own data makes so, acts on it; any other missile ignores it."
     },
     {
       "from": "4.5.0.260",
@@ -1681,27 +1681,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis."
+          "note": "The point it heads for, along one ground axis, in world units."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -1721,7 +1721,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."
@@ -1780,27 +1780,27 @@
         {
           "name": "height",
           "type": "f32",
-          "note": "Added to the followed unit's height."
+          "note": "Added to the followed unit's height, in world units."
         },
         {
           "name": "targetX",
           "type": "f32",
-          "note": "The point it heads for, along one ground axis. A client replaces the point each update with the followed unit's position while that unit exists."
+          "note": "The point it heads for, along one ground axis, in world units. A client replaces the point each update with the followed unit's position while that unit exists."
         },
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the point it heads for."
+          "note": "The height of the point it heads for, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "The point it heads for, along the second ground axis."
+          "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
           "name": "speed",
           "type": "f32",
-          "note": "How fast it moves toward that point."
+          "note": "How fast it moves toward that point, in world units a second."
         },
         {
           "name": "gravity",
@@ -1820,7 +1820,7 @@
         {
           "name": "last",
           "type": "u32",
-          "note": "Kept, with no effect."
+          "note": "It has no effect."
         }
       ],
       "note": "It sets where a missile starts from and how fast it travels, and restarts its flight."

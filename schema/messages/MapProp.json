@@ -43,7 +43,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -120,7 +120,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -197,7 +197,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -274,7 +274,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -393,7 +393,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -485,7 +485,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -548,12 +548,12 @@
         {
           "name": "offsetX",
           "type": "f32",
-          "note": "A second vector's part along one ground axis, used only where kind is 1."
+          "note": "One ground axis of a vector whose meaning is not recorded, used only where kind is 1."
         },
         {
           "name": "offsetY",
           "type": "f32",
-          "note": "A second vector's part in height, used only where kind is 1."
+          "note": "The height of a vector whose meaning is not recorded, used only where kind is 1."
         },
         {
           "name": "offsetZ",
@@ -606,7 +606,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -669,12 +669,12 @@
         {
           "name": "offsetX",
           "type": "f32",
-          "note": "A second vector's part along one ground axis, used only where kind is 1."
+          "note": "One ground axis of a vector whose meaning is not recorded, used only where kind is 1."
         },
         {
           "name": "offsetY",
           "type": "f32",
-          "note": "A second vector's part in height, used only where kind is 1."
+          "note": "The height of a vector whose meaning is not recorded, used only where kind is 1."
         },
         {
           "name": "offsetZ",
@@ -727,7 +727,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -851,7 +851,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -969,7 +969,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1082,7 +1082,7 @@
             },
             "1": {
               "name": "scenery",
-              "note": "Uses name, asset, position, the three rotations and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead. Whether a scenery prop of that name already standing there is reused and takes the new id is not recorded."
+              "note": "Uses name, asset, position, the three rotations and offset; not side or rank. Where the map has a placement point of the same name, its position is used instead."
             }
           }
         },
@@ -1091,7 +1091,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1213,7 +1213,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1335,7 +1335,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1457,7 +1457,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1579,7 +1579,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1701,7 +1701,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1719,7 +1719,7 @@
       "command": 219,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX; none is wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned about the fixed world axes: first about the z axis by rotationZ, then about the x axis by rotationY, then about the up axis by rotationX, each as sent. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero.",
       "fields": [
         {
           "name": "prop",
@@ -1824,7 +1824,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1946,7 +1946,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2068,7 +2068,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2190,7 +2190,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2313,7 +2313,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2434,7 +2434,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2555,7 +2555,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2683,7 +2683,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2811,7 +2811,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2939,7 +2939,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3066,7 +3066,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3208,7 +3208,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3351,7 +3351,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3494,7 +3494,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3637,7 +3637,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3780,7 +3780,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3790,7 +3790,7 @@
           "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
         }
       ],
-      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes; none is negated or wrapped. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A client takes the prop's id from prop, not from the header. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes and as sent. An active prop only turns about the up axis, to face the ground direction its x and z give, and faces +z where both are zero."
     },
     {
       "from": "4.18.0.271",
@@ -3897,7 +3897,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -4005,7 +4005,7 @@
         {
           "name": "skillLevel",
           "type": "u8",
-          "note": "What level the prop's own doings stand at."
+          "note": "The level the prop's own abilities stand at."
         },
         {
           "name": "kind",
@@ -4017,7 +4017,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this prop is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",

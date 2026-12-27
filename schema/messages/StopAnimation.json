@@ -99,7 +99,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried. A client does nothing for a dead unit; otherwise it stops the animation the unit is playing, blending it out over a time that follows the attack timing of the client's own champion, not this unit's, unless the unit's animation lock stays held. A client with no champion of its own fails on it, except for a dead unit or where the lock stays held."
+      "note": "A client does nothing for a dead unit; otherwise it stops the animation the unit is playing, blending it out over a time that follows the attack timing of the client's own champion, not this unit's, unless the unit's animation lock stays held. A client with no champion of its own fails on it, except for a dead unit or where the lock stays held."
     },
     {
       "from": "0.9.25.36",
@@ -130,8 +130,7 @@
           ],
           "note": "How it stops."
         }
-      ],
-      "note": "No name is carried."
+      ]
     },
     {
       "from": "1.0.0.25",
@@ -165,7 +164,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried. A client releases the unit's animation lock as unlock says, dead or not; then, for a unit not dead, it stops the animation the unit is playing, blending out over a fixed time, unless the lock stays held."
+      "note": "A client releases the unit's animation lock as unlock says, dead or not; then, for a unit not dead, it stops the animation the unit is playing, blending out over a fixed time, unless the lock stays held."
     },
     {
       "from": "1.0.0.58",
@@ -199,7 +198,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried. A client does nothing for a dead unit; otherwise it stops the animation the unit is playing, blending it out, unless the unit's animation lock stays held."
+      "note": "A client does nothing for a dead unit; otherwise it stops the animation the unit is playing, blending it out, unless the unit's animation lock stays held."
     },
     {
       "from": "1.0.0.61",
@@ -230,8 +229,7 @@
           ],
           "note": "How it stops."
         }
-      ],
-      "note": "No name is carried."
+      ]
     },
     {
       "from": "1.0.0.63",
@@ -262,8 +260,7 @@
           ],
           "note": "How it stops."
         }
-      ],
-      "note": "No name is carried."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -297,7 +294,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
+      "note": "A client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.75",
@@ -328,8 +325,7 @@
           ],
           "note": "How it stops."
         }
-      ],
-      "note": "No name is carried."
+      ]
     },
     {
       "from": "1.0.0.82",
@@ -360,8 +356,7 @@
           ],
           "note": "How it stops."
         }
-      ],
-      "note": "No name is carried."
+      ]
     },
     {
       "from": "1.0.0.83",
@@ -401,8 +396,7 @@
           ],
           "note": "How it stops."
         }
-      ],
-      "note": "No name is carried."
+      ]
     },
     {
       "from": "1.0.0.86",
@@ -446,7 +440,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
+      "note": "A client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.97",
@@ -490,7 +484,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
+      "note": "A client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.103",
@@ -534,7 +528,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
+      "note": "A client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.107",
@@ -578,7 +572,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
+      "note": "A client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.109",
@@ -622,7 +616,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
+      "note": "A client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.110",
@@ -666,7 +660,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
+      "note": "A client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.124",
@@ -710,7 +704,7 @@
           "note": "How it stops."
         }
       ],
-      "note": "No name is carried: a client stops whatever animation the unit is playing, blending out over a fixed time."
+      "note": "A client stops whatever animation the unit is playing, blending out over a fixed time."
     },
     {
       "from": "1.0.0.127",

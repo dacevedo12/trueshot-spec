@@ -68,7 +68,7 @@
             "name": "maximumTransmissionUnit",
             "value": 4096,
             "stock": 4096,
-            "note": "A client asks for 1400 in its connect command, and takes datagrams up to 4096 bytes."
+            "note": "A client asks for datagrams of up to 1400 bytes in its connect command, and takes datagrams up to 4096 bytes."
           },
           {
             "name": "minimumDatagram",
@@ -83,7 +83,7 @@
       "from": "1.0.0.111",
       "until": "1.0.0.116",
       "endian": "little",
-      "note": "The header a 1.0 client reads and writes.",
+      "note": "The header a client reads and writes.",
       "cipher": {
         "name": "Blowfish",
         "mode": "ECB",
@@ -145,7 +145,7 @@
             "name": "maximumTransmissionUnit",
             "value": 4096,
             "stock": 4096,
-            "note": "A client asks for 1400 in its connect command, and takes datagrams up to 4096 bytes."
+            "note": "A client asks for datagrams of up to 1400 bytes in its connect command, and takes datagrams up to 4096 bytes."
           },
           {
             "name": "minimumDatagram",
@@ -160,7 +160,7 @@
       "from": "1.0.0.116",
       "until": "1.0.0.127",
       "endian": "little",
-      "note": "The header a 1.0 client reads and writes.",
+      "note": "The header a client reads and writes.",
       "cipher": {
         "name": "Blowfish",
         "mode": "ECB",
@@ -221,7 +221,7 @@
             "name": "maximumTransmissionUnit",
             "value": 4096,
             "stock": 4096,
-            "note": "A client asks for 1400 in its connect command, and takes datagrams up to 4096 bytes."
+            "note": "A client asks for datagrams of up to 1400 bytes in its connect command, and takes datagrams up to 4096 bytes."
           },
           {
             "name": "minimumDatagram",
@@ -297,7 +297,7 @@
             "name": "maximumTransmissionUnit",
             "value": 996,
             "stock": 4096,
-            "note": "A client asks for 1400 in its connect command, and takes no datagram larger than 996 bytes."
+            "note": "A client asks for datagrams of up to 1400 bytes in its connect command, and takes no datagram larger than 996 bytes."
           },
           {
             "name": "minimumDatagram",
@@ -371,7 +371,7 @@
             "name": "maximumTransmissionUnit",
             "value": 996,
             "stock": 4096,
-            "note": "A client asks for 1400 in its connect command, and takes no datagram larger than 996 bytes."
+            "note": "A client asks for datagrams of up to 1400 bytes in its connect command, and takes no datagram larger than 996 bytes."
           },
           {
             "name": "minimumDatagram",
@@ -386,7 +386,7 @@
       "from": "4.20.0.315",
       "until": "4.21.0.0",
       "endian": "little",
-      "note": "The header from 4.20: an address check in front of the session id.",
+      "note": "The header a client reads and writes: an address check in front of the session id.",
       "cipher": {
         "name": "Blowfish",
         "mode": "ECB",
@@ -451,7 +451,7 @@
             "name": "maximumTransmissionUnit",
             "value": 996,
             "stock": 4096,
-            "note": "A client asks for 1400 in its connect command, and takes no datagram larger than 996 bytes."
+            "note": "A client asks for datagrams of up to 1400 bytes in its connect command, and takes no datagram larger than 996 bytes."
           },
           {
             "name": "minimumDatagram",

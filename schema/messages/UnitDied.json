@@ -33,7 +33,7 @@
           "note": "How long the unit stays down, in seconds."
         }
       ],
-      "note": "A client does nothing more for a unit already dead, or where killer is zero. Otherwise, whether or not it knows killer, it puts the unit down for stayDown: dead, with no health, its movement, cast and attack stopped. For a minion whose killer, or the killer's owner, is the player's own champion, it then shows an effect where the minion stands, in one form for a killer on the minion's side and another otherwise, where a further condition, not recorded, holds. For a turret it shows an effect where the turret stands under that condition, whoever the killer, in a form set by the killer's side or its absence. Over a champion it floats an amount of gold worked out from the champion's level."
+      "note": "A client does nothing more for a unit already dead, or where killer is zero. Otherwise, whether or not it knows killer, it puts the unit down for stayDown: dead, with no health, its movement, cast and attack stopped. For a minion whose killer, or the killer's owner, is the player's own champion, it can then show an effect where the minion stands, in one form for a killer on the minion's side and another otherwise. For a turret it can show an effect where the turret stands, whoever the killer, in a form set by the killer's side or its absence. Over a champion it floats an amount of gold worked out from the champion's level."
     },
     {
       "from": "0.9.22.14",
@@ -94,7 +94,7 @@
           "note": "How long the unit stays down, in seconds."
         }
       ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it knows killer, and shows what that kind of unit shows for a kill. For a minion nothing shows unless a further condition, not recorded, holds; where it does, one effect shows, in one form for a killer on another side and another for one on the same side or not held, and a second only where killer, or the unit that owns killer, is the client's own champion and on another side."
+      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it knows killer, and shows what that kind of unit shows for a kill. For a minion a client can show nothing, or one effect, in one form for a killer on another side and another for one on the same side or not held, and with it a second only where killer, or the unit that owns killer, is the client's own champion and on another side."
     },
     {
       "from": "0.9.25.36",
@@ -308,7 +308,7 @@
           "note": "How long the unit stays down, in seconds."
         }
       ],
-      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it knows killer, and shows what that kind of unit shows for a kill. For a minion, one effect shows whoever the killer, in one form for a killer on another side and another for one on the same side, not held or zero; a second shows only where killer, or the unit that owns killer, is the client's own champion and on another side from the minion. Both show only where the minion passes a test of the client's own that is not recorded and its data does not turn them off."
+      "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it knows killer, and shows what that kind of unit shows for a kill. For a minion, one effect shows whoever the killer, in one form for a killer on another side and another for one on the same side, not held or zero; a second shows only where killer, or the unit that owns killer, is the client's own champion and on another side from the minion. Either may fail to show, and neither shows where the minion's data turns them off."
     },
     {
       "from": "1.0.0.87",
@@ -467,7 +467,7 @@
         {
           "name": "standing",
           "type": "u8",
-          "note": "Any nonzero value leaves the unit standing rather than dead. Which units then play a death animation is not recorded."
+          "note": "Any nonzero value leaves the unit standing rather than dead."
         }
       ],
       "note": "A client does nothing for a unit already dead. Otherwise it stops the unit's cast and attack and, where killer is nonzero, puts the unit down for stayDown, whether or not it holds killer; what it shows for a kill comes with putting the unit down."
@@ -681,7 +681,7 @@
           "note": "Any nonzero value leaves the unit standing rather than dead. A champion then plays no death animation; minions and turrets play theirs whatever this says."
         }
       ],
-      "note": "Where the unit is already dead, a client does nothing with the message, and announces nothing. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the death, credited to no unit where it does not hold killer. Whatever the unit's kind adds follows."
+      "note": "Where the unit is already dead, a client does nothing with the message, and announces nothing. Otherwise it cancels the unit's cast and attack; then, only where killer is nonzero, it puts the unit down by stayDown and standing and announces the death, credited to no unit where it does not hold killer."
     },
     {
       "from": "1.0.0.127",

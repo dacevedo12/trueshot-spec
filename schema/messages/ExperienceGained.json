@@ -15,7 +15,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit granted it, one with a mind, such as a champion or a minion. A client does nothing for a unit it does not know."
+          "note": "The unit granted it, an acting unit such as a champion or a minion. A client does nothing for a unit it does not know."
         },
         {
           "name": "amount",
@@ -242,7 +242,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": "The unit granted it. A server names a champion: any other unit the client holds has no defined effect."
+          "note": "The unit the experience is shown for. A server names a champion: the message has no defined effect for any other unit the client holds."
         },
         {
           "name": "amount",
@@ -553,7 +553,7 @@
           "note": "How much."
         }
       ],
-      "note": "It changes no unit's experience: a client floats the amount as experience over the champion it names, and ignores one naming a unit it does not hold. Don't send it naming anything else the client holds: a client fails on it."
+      "note": "It changes no unit's experience: a client floats the amount as experience over the champion it names, and ignores one naming a unit it does not hold. A client fails on one naming anything else it holds."
     }
   ]
 }

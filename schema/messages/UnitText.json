@@ -440,7 +440,7 @@
           "note": "A key into the client's own text. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client shows it only where the unit is in its local sight, and not while playing a replay. A client ignores it whenever it is watching a match."
+      "note": "A client shows it only where the unit is in its local sight, and not while playing a replay or watching a match."
     },
     {
       "from": "1.0.0.141",
@@ -1100,7 +1100,7 @@
           "note": "A key into the client's own text. The text ends at its first zero byte, which falls within the field."
         }
       ],
-      "note": "A client shows it only where the unit is in its local sight, and not while playing a replay. A client shows none while it plays a match back, from a replay, a spectator stream or over its game connection."
+      "note": "A client shows it only where the unit is in its local sight, and not while it plays a match back, from a replay, a spectator stream or over its game connection."
     },
     {
       "from": "3.04.0.78",

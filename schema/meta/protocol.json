@@ -37,7 +37,7 @@
           "$ref": "urn:trueshot:schema:message#/$defs/note"
         },
         "endian": {
-          "description": "Byte order every message field uses unless it says otherwise. Absent where nothing has established one for the range.",
+          "description": "Byte order every message field uses unless it says otherwise. Absent where the order is not recorded for the range.",
           "type": "string",
           "enum": ["little", "big"]
         },

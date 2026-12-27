@@ -265,7 +265,7 @@
         {
           "name": "flags",
           "type": "u16",
-          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 32 simulated while off screen. 2 and bits 9 to 15 have no effect. A server sets 32 on nearly every group."
+          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 32 simulated while off screen. 2 and bits 9 to 15 have no effect."
         },
         {
           "name": "targetBone",
@@ -312,7 +312,7 @@
         {
           "name": "flags",
           "type": "u16",
-          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 32 simulated while off screen. 2 and bits 9 to 15 have no effect. A server sets 32 on nearly every group."
+          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 32 simulated while off screen. 2 and bits 9 to 15 have no effect."
         },
         {
           "name": "targetBone",
@@ -406,7 +406,7 @@
         {
           "name": "flags",
           "type": "u16",
-          "note": "How each particle of the group behaves, one bit each: 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 64 laid flat on the ground's slope. 2 and bits 9 to 15 have no effect. A server sets 32 on nearly every group."
+          "note": "How each particle of the group behaves, one bit each: 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 32, whose meaning is not recorded; 64 laid flat on the ground's slope. 2 and bits 9 to 15 have no effect."
         },
         {
           "name": "targetBone",
@@ -453,7 +453,7 @@
         {
           "name": "flags",
           "type": "u16",
-          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 64 laid flat on the ground's slope; 256 driven by how full a bar of the bound unit is. 2 and bits 9 to 15 have no effect. A server sets 32 on nearly every group."
+          "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 32, whose meaning is not recorded; 64 laid flat on the ground's slope; 256 driven by how full a bar of the bound unit is. 2 and bits 9 to 15 have no effect."
         },
         {
           "name": "targetBone",

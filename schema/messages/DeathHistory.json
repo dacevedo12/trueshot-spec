@@ -2159,7 +2159,7 @@
                   {
                     "name": "unused",
                     "type": "f32",
-                    "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+                    "note": "A client reads nothing here. A server writes zero."
                   }
                 ]
               }
@@ -3232,7 +3232,7 @@
                   {
                     "name": "unused",
                     "type": "f32",
-                    "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+                    "note": "A client reads nothing here. A server writes zero."
                   }
                 ]
               }
@@ -3781,7 +3781,7 @@
                   {
                     "name": "unused",
                     "type": "f32",
-                    "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+                    "note": "A client reads nothing here. A server writes zero."
                   }
                 ]
               }
@@ -5440,7 +5440,7 @@
                   {
                     "name": "unused",
                     "type": "f32",
-                    "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+                    "note": "A client reads nothing here. A server writes zero."
                   }
                 ]
               }
@@ -7132,7 +7132,7 @@
                   {
                     "name": "unused",
                     "type": "f32",
-                    "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+                    "note": "A client reads nothing here. A server writes zero."
                   }
                 ]
               }
@@ -32362,7 +32362,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
                       },
                       {
                         "name": "category",
@@ -32525,7 +32525,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
                       },
                       {
                         "name": "category",
@@ -32626,7 +32626,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded. A client lays an entry of the dead unit's own side out as a heal, and any other as harm."
                       },
                       {
                         "name": "category",
@@ -33172,7 +33172,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -33334,7 +33334,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -33434,7 +33434,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -33978,7 +33978,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -34140,7 +34140,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -34240,7 +34240,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -34794,7 +34794,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -34957,7 +34957,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -35033,7 +35033,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -35618,7 +35618,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -35785,7 +35785,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -35885,7 +35885,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -36469,7 +36469,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -36636,7 +36636,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -36736,7 +36736,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -37320,7 +37320,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -37487,7 +37487,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -37587,7 +37587,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -38183,7 +38183,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -38351,7 +38351,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -38452,7 +38452,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -39049,7 +39049,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -39215,7 +39215,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -39314,7 +39314,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -39909,7 +39909,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -40075,7 +40075,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -40174,7 +40174,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -40769,7 +40769,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -40935,7 +40935,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -41034,7 +41034,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -41632,7 +41632,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -41798,7 +41798,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -41897,7 +41897,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -42520,7 +42520,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -42686,7 +42686,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -42785,7 +42785,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -43408,7 +43408,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -43574,7 +43574,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -43673,7 +43673,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -44311,7 +44311,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -44491,7 +44491,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",
@@ -44604,7 +44604,7 @@
                       {
                         "name": "side",
                         "width": 4,
-                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero."
+                        "note": "The side of the parent's caster: 0 for side 100, 1 for side 200 and 2 for neither. A server writes 4 only where parentCaster is zero; what 4 says of the side is not recorded."
                       },
                       {
                         "name": "category",

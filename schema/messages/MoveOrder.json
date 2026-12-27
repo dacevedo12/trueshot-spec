@@ -33,7 +33,7 @@
             },
             "7": {
               "name": "otherMove",
-              "note": "A move given by the one other way of ordering that sends one."
+              "note": "A move ordered in the one other way that sends a MoveOrder."
             },
             "10": {
               "name": "stop"
@@ -48,12 +48,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -95,12 +95,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -142,12 +142,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -189,12 +189,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -236,12 +236,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -283,12 +283,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -330,12 +330,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -452,12 +452,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -574,7 +574,7 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
@@ -690,7 +690,7 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
@@ -807,7 +807,7 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
@@ -987,12 +987,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -1079,7 +1079,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -1172,12 +1172,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -1264,7 +1264,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -1357,12 +1357,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -1449,7 +1449,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -1542,12 +1542,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -1634,7 +1634,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -1727,12 +1727,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -1819,7 +1819,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -1912,12 +1912,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -2004,7 +2004,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -2097,12 +2097,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other ground axis."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -2189,7 +2189,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -2281,7 +2281,7 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
@@ -2372,7 +2372,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -2464,12 +2464,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -2556,7 +2556,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -2649,12 +2649,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -2738,7 +2738,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -2831,12 +2831,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -2920,7 +2920,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -3013,12 +3013,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -3105,7 +3105,7 @@
                 {
                   "name": "firstZ",
                   "type": "i16",
-                  "note": "The first point, along the other.",
+                  "note": "The first point, along the other ground axis, in the units spec/movement.md gives.",
                   "present": {
                     "when": "header.pointCount"
                   }
@@ -3198,12 +3198,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -3249,12 +3249,12 @@
         {
           "name": "targetY",
           "type": "f32",
-          "note": "The height of the place ordered."
+          "note": "The height of the place ordered, in world units."
         },
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -3300,7 +3300,7 @@
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -3346,7 +3346,7 @@
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -3393,7 +3393,7 @@
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -3458,7 +3458,7 @@
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",
@@ -3523,7 +3523,7 @@
         {
           "name": "targetZ",
           "type": "f32",
-          "note": "Where the order points, along the other."
+          "note": "Where the order points, along the other ground axis, in world units."
         },
         {
           "name": "target",

@@ -16,7 +16,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 20,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "kills",
@@ -27,7 +27,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 176,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -44,7 +44,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 12,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         },
         {
           "name": "deaths",
@@ -75,7 +75,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 4,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         },
         {
           "name": "moreMinions",
@@ -86,7 +86,7 @@
           "name": "keptC",
           "type": "bytes",
           "size": 152,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         },
         {
           "name": "assists",
@@ -97,10 +97,10 @@
           "name": "keptD",
           "type": "bytes",
           "size": 4,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         }
       ],
-      "note": "A fixed record of the champion's tallies, which a client keeps whole. On every champion's row of the scoreboard it shows kills, deaths and assists, minions and moreMinions together as a count of minions, and buildings and moreBuildings together as a count of buildings; for its own champion it shows kills, deaths and assists."
+      "note": "A fixed record of the champion's tallies. On every champion's row of the scoreboard a client shows kills, deaths and assists, minions and moreMinions together as a count of minions, and buildings and moreBuildings together as a count of buildings; for its own champion it shows kills, deaths and assists."
     },
     {
       "from": "1.0.0.75",
@@ -114,7 +114,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 12,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "deaths",
@@ -142,7 +142,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 4,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "moreMinions",
@@ -152,7 +152,7 @@
           "name": "keptC",
           "type": "bytes",
           "size": 152,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "assists",
@@ -163,7 +163,7 @@
           "name": "keptD",
           "type": "bytes",
           "size": 4,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -180,7 +180,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 20,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "kills",
@@ -191,7 +191,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 176,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -207,64 +207,8 @@
         {
           "name": "keptA",
           "type": "bytes",
-          "size": 20,
-          "note": "Kept with the champion. The record's note says which counts in it a client shows."
-        },
-        {
-          "name": "kills",
-          "type": "i32",
-          "note": "How many champions it has killed. Above zero, for any champion, a client marks the match's first kill as made."
-        },
-        {
-          "name": "keptB",
-          "type": "bytes",
-          "size": 176,
-          "note": "Kept with the champion. The record's note says which counts in it a client shows."
-        }
-      ],
-      "note": "A fixed record of the champion's tallies, which a client keeps whole. On every champion's row of the scoreboard it shows kills, the deaths at body offset 12 and the assists at 192, a count of minions (the sum at 16 and 36) and a count of buildings (the sum at 24 and 28), each a signed 32-bit number; for its own champion it shows kills, deaths and assists."
-    },
-    {
-      "from": "1.0.0.87",
-      "until": "1.0.0.96",
-      "channel": "events",
-      "command": 181,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "keptA",
-          "type": "bytes",
-          "size": 20,
-          "note": "Kept with the champion."
-        },
-        {
-          "name": "kills",
-          "type": "i32",
-          "note": "How many champions it has killed."
-        },
-        {
-          "name": "keptB",
-          "type": "bytes",
-          "size": 176,
-          "note": "Kept with the champion."
-        }
-      ],
-      "note": "A fixed record of the champion's tallies."
-    },
-    {
-      "from": "1.0.0.96",
-      "until": "1.0.0.97",
-      "channel": "events",
-      "command": 181,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "keptA",
-          "type": "bytes",
           "size": 12,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         },
         {
           "name": "deaths",
@@ -295,7 +239,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 4,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         },
         {
           "name": "moreMinions",
@@ -306,7 +250,7 @@
           "name": "keptC",
           "type": "bytes",
           "size": 152,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         },
         {
           "name": "assists",
@@ -317,10 +261,108 @@
           "name": "keptD",
           "type": "bytes",
           "size": 4,
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         }
       ],
-      "note": "A fixed record of the champion's tallies, which a client keeps whole. On every champion's row of the scoreboard it shows kills, deaths and assists, minions and moreMinions together as a count of minions, and buildings and moreBuildings together as a count of buildings; for its own champion it shows kills, deaths and assists, and for each side the sum of its champions' kills."
+      "note": "A fixed record of the champion's tallies. On every champion's row of the scoreboard a client shows kills, deaths and assists, minions and moreMinions together as a count of minions, and buildings and moreBuildings together as a count of buildings; for its own champion it shows kills, deaths and assists, and for each side the sum of its champions' kills."
+    },
+    {
+      "from": "1.0.0.87",
+      "until": "1.0.0.96",
+      "channel": "events",
+      "command": 181,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "keptA",
+          "type": "bytes",
+          "size": 20,
+          "note": "What it carries is not recorded for this range."
+        },
+        {
+          "name": "kills",
+          "type": "i32",
+          "note": "How many champions it has killed."
+        },
+        {
+          "name": "keptB",
+          "type": "bytes",
+          "size": 176,
+          "note": "What it carries is not recorded for this range."
+        }
+      ],
+      "note": "A fixed record of the champion's tallies."
+    },
+    {
+      "from": "1.0.0.96",
+      "until": "1.0.0.97",
+      "channel": "events",
+      "command": 181,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "keptA",
+          "type": "bytes",
+          "size": 12,
+          "note": "A client shows nothing of it."
+        },
+        {
+          "name": "deaths",
+          "type": "i32",
+          "note": "How many times the champion has died."
+        },
+        {
+          "name": "minions",
+          "type": "i32",
+          "note": "One part of the count of minions a client shows."
+        },
+        {
+          "name": "kills",
+          "type": "i32",
+          "note": "How many champions it has killed. Above zero, for any champion, a client marks the match's first kill as made."
+        },
+        {
+          "name": "buildings",
+          "type": "i32",
+          "note": "One part of the count of buildings a client shows."
+        },
+        {
+          "name": "moreBuildings",
+          "type": "i32",
+          "note": "The other part of the count of buildings a client shows."
+        },
+        {
+          "name": "keptB",
+          "type": "bytes",
+          "size": 4,
+          "note": "A client shows nothing of it."
+        },
+        {
+          "name": "moreMinions",
+          "type": "i32",
+          "note": "The other part of the count of minions a client shows."
+        },
+        {
+          "name": "keptC",
+          "type": "bytes",
+          "size": 152,
+          "note": "A client shows nothing of it."
+        },
+        {
+          "name": "assists",
+          "type": "i32",
+          "note": "How many kills the champion has assisted."
+        },
+        {
+          "name": "keptD",
+          "type": "bytes",
+          "size": 4,
+          "note": "A client shows nothing of it."
+        }
+      ],
+      "note": "A fixed record of the champion's tallies. On every champion's row of the scoreboard a client shows kills, deaths and assists, minions and moreMinions together as a count of minions, and buildings and moreBuildings together as a count of buildings; for its own champion it shows kills, deaths and assists, and for each side the sum of its champions' kills."
     },
     {
       "from": "1.0.0.97",
@@ -334,7 +376,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 20,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "kills",
@@ -345,7 +387,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 176,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -362,7 +404,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 20,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "kills",
@@ -373,7 +415,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 176,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -390,7 +432,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 20,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "kills",
@@ -401,7 +443,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 176,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -418,7 +460,7 @@
           "name": "keptA",
           "type": "bytes",
           "size": 20,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "kills",
@@ -429,7 +471,7 @@
           "name": "keptB",
           "type": "bytes",
           "size": 176,
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         }
       ],
       "note": "A fixed record of the champion's tallies."
@@ -450,7 +492,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "deaths",
@@ -479,7 +521,7 @@
         {
           "name": "keptB",
           "type": "i32",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "neutralKills",
@@ -499,7 +541,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "goldTotal",
@@ -514,7 +556,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptE",
@@ -524,12 +566,12 @@
             "name": "value",
             "type": "f32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptF",
           "type": "u8",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "padding",
@@ -544,7 +586,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptH",
@@ -554,12 +596,12 @@
             "name": "value",
             "type": "f32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptI",
           "type": "i32",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "assists",
@@ -584,7 +626,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "deaths",
@@ -613,7 +655,7 @@
         {
           "name": "keptB",
           "type": "i32",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "neutralKills",
@@ -633,7 +675,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "goldTotal",
@@ -648,7 +690,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptE",
@@ -658,12 +700,12 @@
             "name": "value",
             "type": "f32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptF",
           "type": "u8",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "padding",
@@ -678,7 +720,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptH",
@@ -688,12 +730,12 @@
             "name": "value",
             "type": "f32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptI",
           "type": "i32",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "assists",
@@ -714,7 +756,7 @@
           "name": "keptA",
           "type": "array",
           "count": 3,
-          "note": "Kept with the champion; a client shows nothing of it.",
+          "note": "A client shows nothing of it.",
           "items": {
             "name": "value",
             "type": "i32"
@@ -748,7 +790,7 @@
         {
           "name": "keptB",
           "type": "i32",
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         },
         {
           "name": "neutralKills",
@@ -765,7 +807,7 @@
           "name": "keptC",
           "type": "array",
           "count": 3,
-          "note": "Kept with the champion; a client shows nothing of it.",
+          "note": "A client shows nothing of it.",
           "items": {
             "name": "value",
             "type": "i32"
@@ -780,7 +822,7 @@
           "name": "keptD",
           "type": "array",
           "count": 9,
-          "note": "Kept with the champion; a client shows nothing of it.",
+          "note": "A client shows nothing of it.",
           "items": {
             "name": "value",
             "type": "i32"
@@ -790,7 +832,7 @@
           "name": "keptE",
           "type": "array",
           "count": 2,
-          "note": "Kept with the champion; a client shows nothing of it.",
+          "note": "A client shows nothing of it.",
           "items": {
             "name": "value",
             "type": "f32"
@@ -799,7 +841,7 @@
         {
           "name": "keptF",
           "type": "u8",
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         },
         {
           "name": "padding",
@@ -811,7 +853,7 @@
           "name": "keptG",
           "type": "array",
           "count": 8,
-          "note": "Kept with the champion; a client shows nothing of it.",
+          "note": "A client shows nothing of it.",
           "items": {
             "name": "value",
             "type": "i32"
@@ -821,7 +863,7 @@
           "name": "keptH",
           "type": "array",
           "count": 13,
-          "note": "Kept with the champion; a client shows nothing of it.",
+          "note": "A client shows nothing of it.",
           "items": {
             "name": "value",
             "type": "f32"
@@ -830,7 +872,7 @@
         {
           "name": "keptI",
           "type": "i32",
-          "note": "Kept with the champion; a client shows nothing of it."
+          "note": "A client shows nothing of it."
         },
         {
           "name": "assists",
@@ -856,7 +898,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "deaths",
@@ -885,7 +927,7 @@
         {
           "name": "keptB",
           "type": "i32",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "neutralKills",
@@ -905,7 +947,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "goldTotal",
@@ -920,7 +962,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptE",
@@ -930,12 +972,12 @@
             "name": "value",
             "type": "f32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptF",
           "type": "u8",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "padding",
@@ -950,7 +992,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptH",
@@ -960,12 +1002,12 @@
             "name": "value",
             "type": "f32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptI",
           "type": "i32",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "assists",
@@ -990,7 +1032,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "deaths",
@@ -1019,7 +1061,7 @@
         {
           "name": "keptB",
           "type": "i32",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "neutralKills",
@@ -1039,7 +1081,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "goldTotal",
@@ -1054,7 +1096,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptE",
@@ -1064,12 +1106,12 @@
             "name": "value",
             "type": "f32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptF",
           "type": "u8",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "padding",
@@ -1084,7 +1126,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptH",
@@ -1094,12 +1136,12 @@
             "name": "value",
             "type": "f32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptI",
           "type": "i32",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "assists",
@@ -1124,7 +1166,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "deaths",
@@ -1153,7 +1195,7 @@
         {
           "name": "keptB",
           "type": "i32",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "neutralKills",
@@ -1173,7 +1215,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "goldTotal",
@@ -1188,7 +1230,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptE",
@@ -1198,12 +1240,12 @@
             "name": "value",
             "type": "f32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptF",
           "type": "u8",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "padding",
@@ -1218,7 +1260,7 @@
             "name": "value",
             "type": "i32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptH",
@@ -1228,12 +1270,12 @@
             "name": "value",
             "type": "f32"
           },
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "keptI",
           "type": "i32",
-          "note": "Kept with the champion."
+          "note": "What it carries is not recorded for this range."
         },
         {
           "name": "assists",

@@ -42,7 +42,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -147,7 +147,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -250,7 +250,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -355,7 +355,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -458,7 +458,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -563,7 +563,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -592,7 +592,7 @@
         {
           "name": "healthBonus",
           "type": "i32",
-          "note": "What is added to the health it holds. A client makes the unit with health and maximum health of its base health plus this, then adds this to the maximum twice more, so the maximum ends at base health plus three times this, and not below 0; it lowers current health only where it is above that maximum."
+          "note": "What is added to the health it holds. The unit's health stands at its base health plus this, and its maximum at its base health plus three times this, not below 0; its health is never above that maximum."
         },
         {
           "name": "roaming",
@@ -668,7 +668,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -771,7 +771,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -824,7 +824,7 @@
           "note": "Which camp the unit belongs to. Where an earlier CreateNeutral made a camp of that number, a client adds the unit to it, where its interface exists; otherwise it makes one at the unit's own position and adds the unit to it."
         }
       ],
-      "note": "A client leaves the monster facing as it was made, and drops the message while its map's navigation data is unloaded. A client adds damageBonus to the damage the unit deals twice over. It makes the unit with its character's health plus healthBonus as its maximum, adds healthBonus twice more, keeping that maximum at zero or above, and sets its health to the new maximum."
+      "note": "A client leaves the monster facing as it was made, and drops the message while its map's navigation data is unloaded. A client adds damageBonus to the damage the unit deals twice over. The unit stands at full health, at its character's health plus three times healthBonus, and not below 0."
     },
     {
       "from": "1.0.0.75",
@@ -876,7 +876,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -980,7 +980,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1085,7 +1085,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1189,7 +1189,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1242,7 +1242,7 @@
           "note": "Which camp the unit belongs to. Where an earlier CreateNeutral made a camp of that number, a client adds the unit to it; otherwise it makes one at the unit's own position and adds the unit to it."
         }
       ],
-      "note": "A client leaves the monster facing as it was made, and drops the message while its map's navigation data is unloaded. A client adds damageBonus to the damage the unit deals twice over. It makes the unit with its character's health plus healthBonus as its maximum, adds healthBonus twice more, keeping that maximum at zero or above, and sets its health to the new maximum."
+      "note": "A client leaves the monster facing as it was made, and drops the message while its map's navigation data is unloaded. A client adds damageBonus to the damage the unit deals twice over. The unit stands at full health, at its character's health plus three times healthBonus, and not below 0."
     },
     {
       "from": "1.0.0.97",
@@ -1294,7 +1294,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1398,7 +1398,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1453,7 +1453,7 @@
         {
           "name": "extra",
           "type": "u16",
-          "note": "Kept with the camp."
+          "note": "What it means is not recorded."
         }
       ]
     },
@@ -1510,7 +1510,7 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
@@ -1521,7 +1521,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1576,7 +1576,7 @@
         {
           "name": "extra",
           "type": "u16",
-          "note": "Kept with the camp."
+          "note": "What it means is not recorded."
         }
       ]
     },
@@ -1633,19 +1633,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1700,7 +1700,7 @@
         {
           "name": "extra",
           "type": "u16",
-          "note": "Kept with the camp; a client does nothing more with it. A server writes zero."
+          "note": "It has no effect. A server writes zero."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same, and a client drops the message while its map's navigation data is unloaded."
@@ -1758,19 +1758,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1825,7 +1825,7 @@
         {
           "name": "extra",
           "type": "u16",
-          "note": "Kept with the camp."
+          "note": "What it means is not recorded."
         }
       ]
     },
@@ -1882,19 +1882,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -1949,7 +1949,7 @@
         {
           "name": "extra",
           "type": "u16",
-          "note": "Kept with the camp."
+          "note": "What it means is not recorded."
         }
       ]
     },
@@ -2006,19 +2006,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2073,7 +2073,7 @@
         {
           "name": "extra",
           "type": "u16",
-          "note": "Kept with the camp."
+          "note": "What it means is not recorded."
         }
       ]
     },
@@ -2130,19 +2130,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2256,19 +2256,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2382,19 +2382,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2454,7 +2454,7 @@
           "note": "Which camp the unit belongs to. Where the client has no camp of that number yet, it creates one at the unit's own position (atX, atY, atZ), named from campIcon; it then adds the unit to the camp."
         }
       ],
-      "note": "The body ends after camp. The monster faces from where it stands toward the facing point, or along +Z where the two are the same, and a client drops the message while its map's navigation data is unloaded."
+      "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same, and a client drops the message while its map's navigation data is unloaded."
     },
     {
       "from": "1.0.0.127",
@@ -2509,19 +2509,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2635,19 +2635,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2668,7 +2668,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, or Epic for a great monster."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A client uses it only where it creates the camp. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -2762,19 +2762,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2795,7 +2795,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, or Epic for a great monster."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -2888,19 +2888,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -2921,7 +2921,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, or Epic for a great monster."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -2967,7 +2967,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -3024,19 +3024,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3057,7 +3057,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, or Epic for a great monster."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A client uses it only where it creates the camp. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -3103,7 +3103,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 66 for none."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. A server sends it only inside EnterSight, and the channel and delivery given here are those of the message carrying it."
@@ -3161,19 +3161,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3194,7 +3194,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, or Epic for a great monster."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -3240,7 +3240,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -3297,19 +3297,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3330,7 +3330,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, or Epic for a great monster."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -3376,7 +3376,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -3436,19 +3436,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3469,7 +3469,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, or Epic for a great monster."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A client uses it only where it creates the camp. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",
@@ -3515,7 +3515,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 66 for none."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
@@ -3576,19 +3576,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3609,7 +3609,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -3655,7 +3655,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -3715,19 +3715,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3748,7 +3748,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -3794,7 +3794,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -3854,19 +3854,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -3887,7 +3887,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -3933,7 +3933,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 66 for none."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. It arrives on its own and also inside EnterSight."
@@ -3994,19 +3994,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -4027,7 +4027,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4073,7 +4073,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 66 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 66 for none."
         }
       ]
     },
@@ -4133,19 +4133,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -4166,7 +4166,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4212,7 +4212,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. A server sends it only inside EnterSight, and the channel and delivery given here are those of the message carrying it."
@@ -4273,19 +4273,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -4306,7 +4306,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4352,7 +4352,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         }
       ]
     },
@@ -4412,19 +4412,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -4445,7 +4445,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4491,7 +4491,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         }
       ],
       "note": "The monster faces from where it stands toward the facing point, or along +Z where the two are the same. A client drops the message while its map's navigation data is unloaded. A server sends it only inside EnterSight, and the channel and delivery given here are those of the message carrying it."
@@ -4552,19 +4552,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -4585,7 +4585,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic. On map 8 it names Shrine as well."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic. On map 8 it names Shrine as well."
         },
         {
           "name": "side",
@@ -4631,7 +4631,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -4696,19 +4696,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -4729,7 +4729,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4775,7 +4775,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -4840,19 +4840,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -4873,7 +4873,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -4919,7 +4919,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -4982,19 +4982,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -5015,7 +5015,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "side",
@@ -5061,7 +5061,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5123,19 +5123,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -5156,7 +5156,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "proximityAnimations",
@@ -5208,7 +5208,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5270,19 +5270,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -5303,14 +5303,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
+          "note": "The name of what the unit does as it arrives, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5356,7 +5356,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5427,19 +5427,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -5460,14 +5460,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A client uses it only where it creates the camp. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
+          "note": "The name of what the unit does as it arrives, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5513,7 +5513,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5586,19 +5586,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -5619,14 +5619,14 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to the width above; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
+          "note": "The name of the icon the minimap shows at the camp, written in full and padded with zero bytes to its width; empty shows none. A server names Camp, Epic for a great monster or HealthPack for a health relic."
         },
         {
           "name": "spawnAnimation",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
+          "note": "The name of what the unit does as it arrives, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5672,7 +5672,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5744,19 +5744,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -5777,7 +5777,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
+          "note": "The name of what the unit does as it arrives, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5823,7 +5823,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -5895,19 +5895,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -5928,7 +5928,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
+          "note": "The name of what the unit does as it arrives, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -5974,7 +5974,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -6046,19 +6046,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -6079,7 +6079,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
+          "note": "The name of what the unit does as it arrives, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -6125,7 +6125,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -6205,19 +6205,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -6238,7 +6238,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
+          "note": "The name of what the unit does as it arrives, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -6284,7 +6284,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none. It applies to the camp named above, only where that camp already exists."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none. It applies to the camp named above, only where that camp already exists."
         },
         {
           "name": "level",
@@ -6365,19 +6365,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -6398,7 +6398,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
+          "note": "The name of what the unit does as it arrives, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -6442,7 +6442,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
         },
         {
           "name": "level",
@@ -6517,19 +6517,19 @@
         {
           "name": "facingY",
           "type": "f32",
-          "note": "That point, in height."
+          "note": "The height of that point, in world units."
         },
         {
           "name": "facingZ",
           "type": "f32",
-          "note": "That point, along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "name",
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to the width above."
+          "note": "What this unit is called, so a client can tell one from another. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "asset",
@@ -6550,7 +6550,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the client loads what it does on arriving under, padded with zero bytes to its width."
+          "note": "The name of what the unit does as it arrives, padded with zero bytes to its width."
         },
         {
           "name": "side",
@@ -6596,7 +6596,7 @@
         {
           "name": "clearedLine",
           "type": "i32",
-          "note": "The line played as the camp is cleared: 42 for the great worm's, 43 for a dragon's, and 74 for none. It applies to the camp named above, only where that camp already exists."
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none. It applies to the camp named above, only where that camp already exists."
         },
         {
           "name": "level",

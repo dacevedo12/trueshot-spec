@@ -1200,7 +1200,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "What to light up, as in HudHighlighted. A client checks it against no limit: a value beyond those named has no defined effect."
+          "note": "What to light up, as in HudHighlighted. A value beyond those named has no defined effect."
         },
         {
           "name": "number",
@@ -1483,7 +1483,7 @@
             },
             "2": {
               "name": "shop",
-              "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A client does not bound element here: from 5 up it has no defined effect."
+              "note": "A shop element blinks or stops, where the shop window is open. Element 0 is the buy button, 1 the sell button, 2 the shop item number names, 3 the item second names within the category number names, and 4 the recommended item number names. A larger element has no defined effect."
             },
             "3": {
               "name": "minimap",

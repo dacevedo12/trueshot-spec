@@ -20,7 +20,7 @@
         {
           "name": "mode",
           "type": "u32",
-          "note": "Which clicks attack the ground. A client tells no other nonzero value apart.",
+          "note": "Which clicks attack the ground. A client treats every other nonzero value alike.",
           "values": {
             "0": {
               "name": "off"
@@ -108,7 +108,7 @@
             },
             "5": {
               "name": "atCursor",
-              "note": "Kept, but no click acts on it."
+              "note": "It has no effect: no click acts on it."
             }
           }
         }
@@ -151,7 +151,7 @@
             },
             "5": {
               "name": "atCursor",
-              "note": "Kept, but no click acts on it."
+              "note": "It has no effect: no click acts on it."
             }
           }
         }
@@ -195,7 +195,7 @@
             },
             "5": {
               "name": "atCursor",
-              "note": "Kept, but no click acts on it."
+              "note": "It has no effect: no click acts on it."
             }
           }
         }
@@ -338,7 +338,7 @@
             },
             "5": {
               "name": "atCursor",
-              "note": "Kept, but no click acts on it."
+              "note": "It has no effect: no click acts on it."
             }
           }
         }
@@ -381,7 +381,7 @@
             },
             "5": {
               "name": "atCursor",
-              "note": "Kept, but no click acts on it."
+              "note": "It has no effect: no click acts on it."
             }
           }
         }
@@ -425,7 +425,7 @@
             },
             "5": {
               "name": "atCursor",
-              "note": "Kept, but no click acts on it."
+              "note": "It has no effect: no click acts on it."
             }
           }
         }
@@ -462,14 +462,14 @@
             },
             "3": {
               "name": "moveAndSelect",
-              "note": "Taken by most clicks as both 1 and 2; how else it differs from them is not recorded."
+              "note": "Most clicks take it as both 1 and 2."
             },
             "4": {
               "name": "attackMove"
             },
             "5": {
               "name": "atCursor",
-              "note": "Kept, but no click acts on it."
+              "note": "It has no effect: no click acts on it."
             }
           }
         }
@@ -513,7 +513,7 @@
             },
             "5": {
               "name": "atCursor",
-              "note": "Kept, but no click acts on it."
+              "note": "It has no effect: no click acts on it."
             }
           }
         }
@@ -556,7 +556,7 @@
             },
             "5": {
               "name": "atCursor",
-              "note": "Kept, but no click acts on it."
+              "note": "It has no effect: no click acts on it."
             }
           }
         }

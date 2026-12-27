@@ -60,7 +60,7 @@
           "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
       ],
-      "note": "A client acknowledges nothing and drops no path as stale. No unit to follow is carried."
+      "note": "A client acknowledges nothing and drops no path as stale."
     },
     {
       "from": "0.9.22.14",
@@ -634,7 +634,7 @@
           "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
       ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
+      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. It answers whatever the sync id is. It applies it only where the sync id is not older than the last the unit took (as UnitStopped)."
     },
     {
       "from": "1.0.0.87",
@@ -749,7 +749,7 @@
           "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
       ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). It compares the sync id but does not record it, so a later Path with an older sync id is still applied."
+      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. It answers whatever the sync id is. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). It compares the sync id but does not record it, so a later Path with an older sync id is still applied."
     },
     {
       "from": "1.0.0.97",
@@ -1613,7 +1613,7 @@
           "note": "The path's points, to the end of the message. A client takes the ground's height for each, and passes over a remainder shorter than a point."
         }
       ],
-      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. A client answers every one at once, as it answers Path, whatever its sync id. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
+      "note": "A client answers every one at once, before applying it, with WaypointAck: ten bytes holding this sync id and a last byte, where the relocation count sits, that is arbitrary and carries no meaning. It answers whatever the sync id is. It applies it only where the sync id is not older than the last the unit took (as UnitStopped). A unit can follow another unit."
     },
     {
       "from": "1.0.0.127",

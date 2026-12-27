@@ -56,7 +56,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows. A client also sets it where kind is 2."
             },
             {
               "name": "unused",
@@ -68,7 +68,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         }
       ],
       "note": "Every RegionAttached adds a region; nothing is compared, and a repeated marker gives two regions under one id, read as RegionAdded says."
@@ -120,12 +120,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -137,12 +137,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded."
+          "note": "What it names is not recorded."
         }
       ]
     },
@@ -193,12 +193,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows. A client sets it wherever kind is 2."
             },
             {
               "name": "unused",
@@ -210,12 +210,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ],
       "note": "Every message adds a new region, even one matching a region the client holds; each counts down on its own."
@@ -267,12 +267,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows. A client sets it wherever kind is 2."
             },
             {
               "name": "unused",
@@ -284,12 +284,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ],
       "note": "Every message adds a new region, even one matching a region the client holds; each counts down on its own."
@@ -341,12 +341,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -357,12 +357,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -413,12 +413,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -429,12 +429,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -485,12 +485,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows. A client also sets it wherever kind is 2."
             },
             {
               "name": "unused",
@@ -502,12 +502,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ],
       "note": "Every message adds a region; none renews one the client holds."
@@ -559,12 +559,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -576,12 +576,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -632,12 +632,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -649,12 +649,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -705,12 +705,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows. A client also sets it wherever kind is 2."
             },
             {
               "name": "unused",
@@ -722,12 +722,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -778,12 +778,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -795,12 +795,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -851,12 +851,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows. A client also sets it wherever kind is 2."
             },
             {
               "name": "unused",
@@ -868,12 +868,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -924,12 +924,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -941,12 +941,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -997,12 +997,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -1014,12 +1014,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -1070,12 +1070,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -1087,12 +1087,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -1143,12 +1143,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -1160,12 +1160,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ]
     },
@@ -1216,12 +1216,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "Kept with the region; nothing a client does reads it. Where kind is 2, a client sets it and does.second, whatever was sent."
+              "note": "It changes nothing a client shows. Where kind is 2, a client sets it and does.second, whatever was sent."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client sets it wherever kind is 2. It changes nothing a client shows."
+              "note": "It changes nothing a client shows. A client sets it wherever kind is 2."
             },
             {
               "name": "unused",
@@ -1233,12 +1233,12 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "Kept with the region; what it names is not recorded. A server sends zero."
+          "note": "What it names is not recorded. A server sends zero."
         }
       ],
       "note": "Each message adds a region of its own, beside any the client already holds, even one that matches it."
@@ -1294,7 +1294,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -1306,7 +1306,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
@@ -1365,7 +1365,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -1377,7 +1377,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
@@ -1437,7 +1437,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "Kept with the region; a client also sets it where kind is 2 and flag is set. It changes nothing a client shows."
+              "note": "It changes nothing a client shows. A client also sets it where kind is 2 and flag is set."
             },
             {
               "name": "unused",
@@ -1449,7 +1449,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region; it changes nothing a client shows. A server writes zero."
+          "note": "It changes nothing a client shows. A server writes zero."
         },
         {
           "name": "otherExtra",
@@ -1577,7 +1577,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
+              "note": "What it does is not recorded. A client also sets it itself where kind is 2 and flag is set."
             },
             {
               "name": "unused",
@@ -1589,7 +1589,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region as it stands; what it does is not recorded. A server writes zero."
+          "note": "What it does is not recorded. A server writes zero."
         },
         {
           "name": "otherExtra",
@@ -1650,7 +1650,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "A second choice a client keeps with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -1721,7 +1721,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "A second choice a client keeps with the region; it also sets it itself where kind is 2 and the bit below it is set."
+              "note": "What it does is not recorded. A client also sets it itself where kind is 2 and flag is set."
             },
             {
               "name": "unused",
@@ -1733,7 +1733,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region, and compared in matching a region already held, so a region differing only here is added as a new one. A server writes zero."
+          "note": "What it does is not recorded. A region that differs from one already held only here is added as a new one. A server writes zero."
         },
         {
           "name": "otherExtra",
@@ -1795,7 +1795,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "A second choice a client keeps with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -1807,7 +1807,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region, and compared in matching a region already held, so a region differing only here is added as a new one."
+          "note": "What it does is not recorded. A region that differs from one already held only here is added as a new one."
         },
         {
           "name": "otherExtra",
@@ -1867,7 +1867,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "A second choice a client keeps with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -1879,7 +1879,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region, and compared in matching a region already held, so a region differing only here is added as a new one."
+          "note": "What it does is not recorded. A region that differs from one already held only here is added as a new one."
         },
         {
           "name": "otherExtra",
@@ -1939,7 +1939,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "A second choice a client keeps with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -1951,7 +1951,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region, and compared in matching a region already held, so a region differing only here is added as a new one."
+          "note": "What it does is not recorded. A region that differs from one already held only here is added as a new one."
         },
         {
           "name": "otherExtra",
@@ -2012,7 +2012,7 @@
             {
               "name": "second",
               "width": 1,
-              "note": "A second choice a client keeps with the region."
+              "note": "What it does is not recorded."
             },
             {
               "name": "unused",
@@ -2024,7 +2024,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "Kept with the region, and compared in matching a region already held, so a region differing only here is added as a new one."
+          "note": "What it does is not recorded. A region that differs from one already held only here is added as a new one."
         },
         {
           "name": "otherExtra",
@@ -2414,7 +2414,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less. Whether one that starts at zero or less is kept is not recorded."
+          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less."
         },
         {
           "name": "marker",
@@ -2488,7 +2488,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. Whether one that starts at zero or less is kept is not recorded."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
@@ -2635,7 +2635,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. Whether one that starts at zero or less is kept is not recorded."
+          "note": "How long it lasts, in seconds."
         },
         {
           "name": "marker",
@@ -2708,7 +2708,7 @@
         {
           "name": "lifetime",
           "type": "f32",
-          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less. Whether one that starts at zero or less is kept is not recorded."
+          "note": "How long it lasts, in seconds. A client counts it down and removes the region once it reaches zero or less."
         },
         {
           "name": "marker",

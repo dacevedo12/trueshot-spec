@@ -26,7 +26,7 @@
           "name": "unknown",
           "type": "bytes",
           "size": 12,
-          "note": "Passed to the particle as it is made; what it holds is not recorded."
+          "note": "What it holds is not recorded."
         },
         {
           "name": "boundTo",
@@ -38,7 +38,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The effect's name. A client fails where it is empty, and still makes a particle for a name it does not know. Written out in full and padded with zero bytes to the width above."
+          "note": "The effect's name. A client fails where it is empty, and still makes a particle for a name it does not know. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "unknownB",

@@ -338,7 +338,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it only in the tutorial: where the version answer names the mode TUTORIAL and a setting of the client's own turns the tutorial on, whatever the map; elsewhere it never sends this."
+      "note": "A client sends it only in the tutorial: where VersionSync names the mode TUTORIAL and a setting of the client's own turns the tutorial on, whatever the map; elsewhere it never sends this."
     },
     {
       "from": "3.04.0.78",
@@ -357,7 +357,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client has two shop screens. One sends it only in the tutorial: where the version answer names the mode TUTORIAL and a setting of the client's own turns the tutorial on, whatever the map. The other sends it each time the shop opens, in any match."
+      "note": "A client has two shop screens. One sends it only in the tutorial: where VersionSync names the mode TUTORIAL and a setting of the client's own turns the tutorial on, whatever the map. The other sends it each time the shop opens, in any match."
     },
     {
       "from": "3.7.0.328",
@@ -376,7 +376,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it only in the tutorial: where the version answer names the mode TUTORIAL and a setting of the client's own turns the tutorial on, whatever the map; elsewhere it never sends this."
+      "note": "A client sends it only in the tutorial: where VersionSync names the mode TUTORIAL and a setting of the client's own turns the tutorial on, whatever the map; elsewhere it never sends this."
     },
     {
       "from": "3.14.0.700",
@@ -395,7 +395,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it only in the tutorial: where the version answer names the mode TUTORIAL and the map's own data marks it as a tutorial map, as map 12's does; elsewhere it never sends this."
+      "note": "A client sends it only in the tutorial: where VersionSync names the mode TUTORIAL and the map's own data marks it as a tutorial map, as map 12's does; elsewhere it never sends this."
     },
     {
       "from": "4.11.0.386",
@@ -405,7 +405,7 @@
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
-      "note": "A client sends it only in the tutorial: where the version answer names the mode TUTORIAL and the map's own data marks it as a tutorial map, as map 12's does; elsewhere it never sends this."
+      "note": "A client sends it only in the tutorial: where VersionSync names the mode TUTORIAL and the map's own data marks it as a tutorial map, as map 12's does; elsewhere it never sends this."
     }
   ]
 }

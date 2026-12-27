@@ -21,7 +21,7 @@
           "items": {
             "name": "rune",
             "type": "u32",
-            "note": "One rune. Whether it is given by the number the client knows it as is not recorded."
+            "note": "One rune. What number names it is not recorded."
           }
         },
         {
@@ -49,7 +49,7 @@
         {
           "name": "level",
           "type": "u8",
-          "note": "Whether it is the player's account level is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },
@@ -880,7 +880,7 @@
           "items": {
             "name": "rune",
             "type": "u32",
-            "note": "One rune. Whether it is given by the number the client knows it as is not recorded."
+            "note": "One rune. What number names it is not recorded."
           }
         },
         {
@@ -908,7 +908,7 @@
         {
           "name": "level",
           "type": "u8",
-          "note": "Whether it is the player's account level is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },
@@ -928,7 +928,7 @@
           "items": {
             "name": "rune",
             "type": "u32",
-            "note": "One rune. Whether it is given by the number the client knows it as is not recorded."
+            "note": "One rune. What number names it is not recorded."
           }
         },
         {
@@ -956,7 +956,7 @@
         {
           "name": "level",
           "type": "u8",
-          "note": "Whether it is the player's account level is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },
@@ -976,7 +976,7 @@
           "items": {
             "name": "rune",
             "type": "u32",
-            "note": "One rune. Whether it is given by the number the client knows it as is not recorded."
+            "note": "One rune. What number names it is not recorded."
           }
         },
         {
@@ -1025,7 +1025,7 @@
           "items": {
             "name": "rune",
             "type": "u32",
-            "note": "One rune. Whether it is given by the number the client knows it as is not recorded."
+            "note": "One rune. What number names it is not recorded."
           }
         },
         {
@@ -1073,7 +1073,7 @@
           "items": {
             "name": "rune",
             "type": "u32",
-            "note": "One rune. Whether it is given by the number the client knows it as is not recorded."
+            "note": "One rune. What number names it is not recorded."
           }
         },
         {
@@ -1122,7 +1122,7 @@
           "items": {
             "name": "rune",
             "type": "u32",
-            "note": "One rune. Whether it is given by the number the client knows it as is not recorded."
+            "note": "One rune. What number names it is not recorded."
           }
         },
         {
@@ -1393,7 +1393,7 @@
         {
           "name": "wardSkin",
           "type": "u8",
-          "note": "Whether it says what the champion's wards look like is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },
@@ -1404,7 +1404,7 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Whether a client's shop is set up by the Loadout of its own champion, opening empty until that arrives, with no items, no suggested items and no builds, and drawn at a size that does not fit the screen, is not recorded. A server sends one for every champion at spawning, between SpawnStart and SpawnEnd. Whether it also says what the champion's wards look like is not recorded.",
+      "note": "A server sends one for every champion at spawning, between SpawnStart and SpawnEnd.",
       "fields": [
         {
           "name": "runes",
@@ -1447,7 +1447,7 @@
         {
           "name": "wardSkin",
           "type": "u8",
-          "note": "Whether it says what the champion's wards look like is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },
@@ -1500,7 +1500,7 @@
         {
           "name": "wardSkin",
           "type": "u8",
-          "note": "Whether it says what the champion's wards look like is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },
@@ -1511,7 +1511,7 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client sets the champion's two summoner spell slots from summoners, and changes nothing in the shop. A server sends one for every champion at spawning, between SpawnStart and SpawnEnd. Whether it also says what the champion's wards look like is not recorded.",
+      "note": "A client sets the champion's two summoner spell slots from summoners, and changes nothing in the shop. A server sends one for every champion at spawning, between SpawnStart and SpawnEnd.",
       "fields": [
         {
           "name": "runes",
@@ -1554,7 +1554,7 @@
         {
           "name": "wardSkin",
           "type": "u8",
-          "note": "Whether it says what the champion's wards look like is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },
@@ -1607,7 +1607,7 @@
         {
           "name": "wardSkin",
           "type": "u8",
-          "note": "Whether it says what the champion's wards look like is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },
@@ -1618,7 +1618,7 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Whether a client's shop is set up by the Loadout of its own champion, opening empty until that arrives, with no items, no suggested items and no builds, and drawn at a size that does not fit the screen, is not recorded. A server sends one for every champion at spawning, between SpawnStart and SpawnEnd. Whether it also says what the champion's wards look like is not recorded.",
+      "note": "A server sends one for every champion at spawning, between SpawnStart and SpawnEnd.",
       "fields": [
         {
           "name": "runes",
@@ -1661,7 +1661,7 @@
         {
           "name": "wardSkin",
           "type": "u8",
-          "note": "Whether it says what the champion's wards look like is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },
@@ -1714,7 +1714,7 @@
         {
           "name": "wardSkin",
           "type": "u8",
-          "note": "Whether it says what the champion's wards look like is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },
@@ -1725,7 +1725,7 @@
       "command": 41,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client loads each nonzero spell in summoners into its slot, and reads neither level nor wardSkin. A server sends one for every champion at spawning, between SpawnStart and SpawnEnd. Whether it also says what the champion's wards look like is not recorded.",
+      "note": "A client loads each nonzero spell in summoners into its slot, and reads neither level nor wardSkin. A server sends one for every champion at spawning, between SpawnStart and SpawnEnd.",
       "fields": [
         {
           "name": "runes",
@@ -1768,7 +1768,7 @@
         {
           "name": "wardSkin",
           "type": "u8",
-          "note": "Whether it says what the champion's wards look like is not recorded."
+          "note": "What it carries is not recorded."
         }
       ]
     },

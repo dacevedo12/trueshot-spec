@@ -10,12 +10,12 @@
         {
           "name": "choice",
           "type": "u32",
-          "note": "Which choice, by the number the client knows it as. Whether it is zero where the place stands empty is not recorded."
+          "note": "Which choice, by the number the client knows it as."
         },
         {
           "name": "rank",
           "type": "u8",
-          "note": "Whether it says how far it was taken is not recorded."
+          "note": "What it means is not recorded."
         }
       ]
     },
@@ -71,12 +71,12 @@
         {
           "name": "choice",
           "type": "u32",
-          "note": "Which choice. Whether it is given by the number the client knows it as is not recorded. Whether it is zero where the place stands empty is not recorded."
+          "note": "Which choice."
         },
         {
           "name": "rank",
           "type": "u8",
-          "note": "Whether it says how far it was taken is not recorded."
+          "note": "What it means is not recorded."
         }
       ]
     },

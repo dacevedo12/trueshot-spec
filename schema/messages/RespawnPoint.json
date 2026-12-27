@@ -19,7 +19,7 @@
           "values": {
             "0": {
               "name": "offer",
-              "note": "Turn the choice of respawn points on, shown while the champion is dead, and offer point in it. A point offered after the choice is first shown has no effect. Whether one numbered below the count of capture points held has none either is not recorded."
+              "note": "Turn the choice of respawn points on, shown while the champion is dead, and offer point in it. A point offered after the choice is first shown has no effect."
             },
             "1": {
               "name": "select",
@@ -33,7 +33,7 @@
           "note": "Which point."
         }
       ],
-      "note": "A client acts on it only where its screen has a panel of such points. A client ignores it unless it shows the respawn point panel."
+      "note": "A client acts on it only where its screen has a panel of such points."
     },
     {
       "from": "1.0.0.111",

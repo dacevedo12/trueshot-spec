@@ -45,7 +45,7 @@
           "note": "What the unit says, ended by a zero byte; the text and its zero byte take at most 1024 bytes."
         }
       ],
-      "note": "A server need do nothing with it. The header names the unit speaking, except for kind 1, which no unit speaks: there it names a unit with a mind the client holds, and a client holding none it can name sends nothing."
+      "note": "A server need do nothing with it. The header names the unit speaking, except for kind 1, which no unit speaks: there it names an acting unit the client holds, and a client holding none it can name sends nothing."
     },
     {
       "from": "0.9.22.14",

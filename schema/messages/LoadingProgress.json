@@ -192,7 +192,7 @@
             {
               "name": "count",
               "width": 16,
-              "note": "A count the client's loading keeps; how it changes from report to report is not recorded."
+              "note": "A count the client's loading keeps."
             },
             {
               "name": "ping",
@@ -1433,7 +1433,7 @@
         {
           "name": "eta",
           "type": "f32",
-          "note": "Whether it gives how long the client expects still to take, in seconds, is not recorded."
+          "note": "What it carries is not recorded."
         },
         {
           "name": "status",
@@ -1532,7 +1532,7 @@
             {
               "name": "loaded",
               "width": 1,
-              "note": "Whether it is set in every report whose progress stands at one hundred, and in no other, is not recorded."
+              "note": "What it means is not recorded."
             },
             {
               "name": "unused",
@@ -1599,7 +1599,7 @@
             {
               "name": "loaded",
               "width": 1,
-              "note": "Whether it is set in every report whose progress stands at one hundred, and in no other, is not recorded."
+              "note": "What it means is not recorded."
             },
             {
               "name": "unused",
@@ -1666,7 +1666,7 @@
             {
               "name": "loaded",
               "width": 1,
-              "note": "Whether it is set in every report whose progress stands at one hundred, and in no other, is not recorded."
+              "note": "What it means is not recorded."
             },
             {
               "name": "unused",

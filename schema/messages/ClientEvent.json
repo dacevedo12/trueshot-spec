@@ -106,7 +106,7 @@
         {
           "name": "subject",
           "type": "u32",
-          "note": "The unit the event is about. Whether, for a death, it is the unit that made the kill is not recorded."
+          "note": "The unit the event is about."
         },
         {
           "name": "damage",
@@ -137,7 +137,7 @@
                 },
                 "1": {
                   "name": "item",
-                  "note": "An item, named by script. Whether it is one the killer holds is not recorded."
+                  "note": "An item, named by script."
                 },
                 "2": {
                   "name": "buff",
@@ -154,12 +154,12 @@
             {
               "name": "script",
               "type": "u32",
-              "note": "The spell or effect, by the number its name gives. Whether a client shows it by name is not recorded."
+              "note": "The spell or effect, by the number its name gives."
             },
             {
               "name": "parentScript",
               "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives. Whether a client shows it by name is not recorded."
+              "note": "The spell or effect it came from, by the number its name gives."
             },
             {
               "name": "parentCaster",
@@ -185,12 +185,12 @@
                 {
                   "name": "category",
                   "width": 4,
-                  "note": "Whether a client sums two entries of this sort where this, the source kinds and both spells match, and, where this is zero, the subjects match too, is not recorded."
+                  "note": "What it means is not recorded for this range."
                 },
                 {
                   "name": "spellLevel",
                   "width": 3,
-                  "note": "The rank of the spell. Whether a client shows it is not recorded."
+                  "note": "The rank of the spell."
                 },
                 {
                   "name": "unused",
@@ -204,7 +204,7 @@
         {
           "name": "spent",
           "type": "u32",
-          "note": "How much gold. Whether a client shows it is not recorded.",
+          "note": "How much gold.",
           "present": {
             "when": "event",
             "equals": 18
@@ -213,7 +213,7 @@
         {
           "name": "critical",
           "type": "f32",
-          "note": "The critical strike's damage. Whether a client shows it is not recorded.",
+          "note": "The critical strike's damage.",
           "present": {
             "when": "event",
             "equals": 21
@@ -222,7 +222,7 @@
         {
           "name": "spree",
           "type": "u32",
-          "note": "How many kills in a row. Whether a client shows it is not recorded.",
+          "note": "How many kills in a row.",
           "present": {
             "when": "event",
             "equals": 39
@@ -240,7 +240,7 @@
             {
               "name": "gold",
               "type": "f32",
-              "note": "How much gold. Whether a client shows it is not recorded."
+              "note": "How much gold."
             }
           ]
         },
@@ -256,7 +256,7 @@
             {
               "name": "amount",
               "type": "f32",
-              "note": "How much health. Whether a client shows it is not recorded."
+              "note": "How much health."
             },
             {
               "name": "sourceKind",
@@ -285,7 +285,7 @@
             {
               "name": "script",
               "type": "u32",
-              "note": "The spell or effect, by the number its name gives. Whether a client shows it by name is not recorded."
+              "note": "The spell or effect, by the number its name gives."
             },
             {
               "name": "spellLevel",
@@ -300,7 +300,7 @@
             {
               "name": "parentScript",
               "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives. Whether a client shows it by name is not recorded."
+              "note": "The spell or effect it came from, by the number its name gives."
             }
           ]
         },
@@ -340,7 +340,7 @@
             {
               "name": "script",
               "type": "u32",
-              "note": "The spell or effect, by the number its name gives. Whether a client shows it by name is not recorded."
+              "note": "The spell or effect, by the number its name gives."
             },
             {
               "name": "spellLevel",
@@ -355,7 +355,7 @@
             {
               "name": "parentScript",
               "type": "u32",
-              "note": "The spell or effect it came from, by the number its name gives. Whether a client shows it by name is not recorded."
+              "note": "The spell or effect it came from, by the number its name gives."
             }
           ]
         },
@@ -371,7 +371,7 @@
             {
               "name": "lastHit",
               "type": "f32",
-              "note": "When it last dealt damage. Whether it is given in match seconds is not recorded."
+              "note": "When it last dealt damage; in what unit of time is not recorded."
             },
             {
               "name": "physical",
@@ -2224,7 +2224,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             }
           ]
         }
@@ -3705,7 +3705,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             }
           ]
         }
@@ -4200,7 +4200,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             }
           ]
         }
@@ -23521,12 +23521,12 @@
             {
               "name": "first",
               "type": "u32",
-              "note": "The first."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "second",
               "type": "u32",
-              "note": "The second."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -24300,12 +24300,12 @@
             {
               "name": "first",
               "type": "u32",
-              "note": "The first."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "second",
               "type": "u32",
-              "note": "The second."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -25085,12 +25085,12 @@
             {
               "name": "first",
               "type": "u32",
-              "note": "The first."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "second",
               "type": "u32",
-              "note": "The second."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -25875,12 +25875,12 @@
             {
               "name": "first",
               "type": "u32",
-              "note": "The first."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "second",
               "type": "u32",
-              "note": "The second."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -26660,12 +26660,12 @@
             {
               "name": "first",
               "type": "u32",
-              "note": "The first."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "second",
               "type": "u32",
-              "note": "The second."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },
@@ -27445,12 +27445,12 @@
             {
               "name": "first",
               "type": "u32",
-              "note": "The first."
+              "note": "What it carries is not recorded for this range."
             },
             {
               "name": "second",
               "type": "u32",
-              "note": "The second."
+              "note": "What it carries is not recorded for this range."
             }
           ]
         },

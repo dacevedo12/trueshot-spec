@@ -1701,7 +1701,7 @@
         {
           "name": "style",
           "type": "u32",
-          "note": "Which style of floating text. A client does not check the value, so a server sends none above 28.",
+          "note": "Which style of floating text. A server sends none above 28; a larger value has no defined effect.",
           "values": {
             "0": {
               "name": "invulnerable"

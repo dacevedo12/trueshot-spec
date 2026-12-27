@@ -24,8 +24,7 @@
           "size": "terminated",
           "note": "The server's version, ended by a zero byte; the two take at most 512 bytes, and a client fails on a longer one."
         }
-      ],
-      "note": "It carries only agreement and build."
+      ]
     },
     {
       "from": "0.9.22.14",
@@ -97,7 +96,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width; a client reads it up to the first zero byte."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -136,7 +135,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -175,7 +174,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width; a client reads it up to the first zero byte."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -214,7 +213,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width; a client reads it up to the first zero byte."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -252,7 +251,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -291,7 +290,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width; a client reads it up to the first zero byte."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -330,7 +329,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -369,7 +368,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -408,7 +407,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width; a client reads it up to the first zero byte."
         }
       ],
       "note": "It also says which map to load, who is at the match, and everything else settled before play."
@@ -447,7 +446,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width."
         }
       ]
     },
@@ -485,7 +484,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width; a client reads it up to the first zero byte."
         }
       ],
       "note": "It also says which map to load and who is at the match."
@@ -524,7 +523,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width."
         }
       ]
     },
@@ -562,7 +561,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width."
         }
       ]
     },
@@ -600,7 +599,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -645,7 +644,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -690,7 +689,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width; a client reads it up to the first zero byte."
         },
         {
           "name": "mode",
@@ -736,7 +735,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, shown and not checked. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -782,7 +781,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -828,7 +827,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -874,7 +873,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -920,7 +919,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to the width above; a client reads it up to the first zero byte."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\", shown and not checked. Written out in full and padded with zero bytes to its width; a client reads it up to the first zero byte."
         },
         {
           "name": "mode",
@@ -1216,7 +1215,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -1325,7 +1324,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -1433,7 +1432,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -1542,7 +1541,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -1656,7 +1655,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -1769,7 +1768,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -1882,7 +1881,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -2040,7 +2039,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -2177,7 +2176,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -2315,7 +2314,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -2482,7 +2481,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -2649,7 +2648,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -2817,7 +2816,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -2989,7 +2988,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -3196,7 +3195,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -3439,7 +3438,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -3694,7 +3693,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -3954,7 +3953,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -4222,7 +4221,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -4393,7 +4392,7 @@
             {
               "name": "missileWarning",
               "width": 1,
-              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a hero's bounty when the hero kills a minion."
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a champion's bounty when the champion kills a minion."
             },
             {
               "name": "audioBackend",
@@ -4490,7 +4489,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -4772,7 +4771,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -5061,7 +5060,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -5237,12 +5236,12 @@
             {
               "name": "quickChat",
               "width": 1,
-              "note": "Quick chat: its keys and its panel. A client given it still loads. A server sends it clear."
+              "note": "Quick chat: its keys and its panel. A server sends it clear."
             },
             {
               "name": "missileWarning",
               "width": 1,
-              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a hero's bounty when the hero kills a minion."
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a champion's bounty when the champion kills a minion."
             },
             {
               "name": "audioBackend",
@@ -5370,7 +5369,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -5564,7 +5563,7 @@
             {
               "name": "quickChat",
               "width": 1,
-              "note": "Quick chat: its keys and its panel. A client given it still loads."
+              "note": "Quick chat: its keys and its panel."
             },
             {
               "name": "missileWarning",
@@ -5717,7 +5716,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -6059,7 +6058,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -6411,7 +6410,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -6796,7 +6795,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -6815,7 +6814,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -6990,7 +6989,7 @@
             {
               "name": "missileWarning",
               "width": 1,
-              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a hero's bounty when the hero kills a minion."
+              "note": "A missile coming at the client's side, or at no one, can show before it leaves the fog where it is near for its speed and heading that way. It also has a client lower a champion's bounty when the champion kills a minion."
             },
             {
               "name": "audioBackend",
@@ -7182,7 +7181,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -7201,7 +7200,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -7567,7 +7566,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -7586,7 +7585,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -7952,7 +7951,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -7971,7 +7970,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -8332,7 +8331,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -8351,7 +8350,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -8709,7 +8708,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -8728,7 +8727,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -9100,7 +9099,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -9119,7 +9118,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -9491,7 +9490,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -9510,7 +9509,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -9882,7 +9881,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -9908,7 +9907,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -10276,7 +10275,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -10302,7 +10301,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -10689,7 +10688,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -10715,7 +10714,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -11099,7 +11098,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -11125,7 +11124,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -11530,7 +11529,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -11556,7 +11555,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -11963,7 +11962,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -11989,7 +11988,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {
@@ -12193,7 +12192,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 256,
-          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to the width above."
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\". Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "mode",
@@ -12219,7 +12218,7 @@
             "type": "string",
             "encoding": "utf8",
             "size": 64,
-            "note": "One variation. Written out in full and padded with zero bytes to the width above."
+            "note": "One variation. Written out in full and padded with zero bytes to its width."
           }
         },
         {

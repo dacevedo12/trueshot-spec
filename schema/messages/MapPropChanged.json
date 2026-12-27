@@ -37,7 +37,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "What is applied, for apply; written and padded with zero bytes."
+          "note": "What is applied, for apply; padded with zero bytes to its width."
         },
         {
           "name": "option",
@@ -2228,7 +2228,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "The name the change loads, such as a set of movements the prop plays. Written out in full and padded with zero bytes to the width above."
+          "note": "The name the change loads, such as a set of movements the prop plays. Written out in full and padded with zero bytes to its width."
         },
         {
           "name": "startsAt",

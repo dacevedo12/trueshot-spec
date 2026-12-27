@@ -20,7 +20,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state, kept as it stands; nonzero where it is active."
+          "note": "The camp's state; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero. The header has no effect. A client keeps one state for the camp, shared by both sides."
@@ -41,7 +41,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state, kept as it stands; nonzero where it is active."
+          "note": "The camp's state; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero. The header has no effect."
@@ -62,7 +62,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state, kept as it stands; nonzero where it is active."
+          "note": "The camp's state; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero. The header has no effect. A client keeps one state for the camp, shared by both sides."
@@ -83,7 +83,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state, kept as it stands; nonzero where it is active."
+          "note": "The camp's state; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero. The header has no effect. A client keeps one state for the camp, shared by both sides."
@@ -104,7 +104,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state, kept as it stands; nonzero where it is active."
+          "note": "The camp's state; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero. The header has no effect. A client keeps one state for the camp, shared by both sides."
@@ -125,7 +125,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state, kept as it stands; nonzero where it is active."
+          "note": "The camp's state; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero. The header has no effect. A client keeps one state for the camp, shared by both sides."
@@ -146,7 +146,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state, kept as it stands; nonzero where it is active."
+          "note": "The camp's state; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero. The header has no effect. A client keeps one state for the camp, shared by both sides."
@@ -167,7 +167,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state, kept as it stands; nonzero where it is active."
+          "note": "The camp's state; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero. The header has no effect. A client keeps one state for the camp, shared by both sides."
@@ -188,7 +188,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state, kept as it stands; nonzero where it is active."
+          "note": "The camp's state; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero. The header has no effect. A client keeps one state for the camp, shared by both sides."
@@ -209,7 +209,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state, kept as it stands; nonzero where it is active."
+          "note": "The camp's state; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero. The header has no effect. A client keeps one state for the camp, shared by both sides."
@@ -340,7 +340,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state for that side, kept as it stands; nonzero where it is active."
+          "note": "The camp's state for that side; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero."
@@ -365,7 +365,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state for that side, kept as it stands; nonzero where it is active."
+          "note": "The camp's state for that side; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero."
@@ -391,7 +391,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state for that side, kept as it stands; nonzero where it is active."
+          "note": "The camp's state for that side; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero."
@@ -417,7 +417,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state for that side, kept as it stands; nonzero where it is active."
+          "note": "The camp's state for that side; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero."
@@ -443,7 +443,7 @@
         {
           "name": "active",
           "type": "u8",
-          "note": "The camp's state for that side, kept as it stands; nonzero where it is active."
+          "note": "The camp's state for that side; nonzero where it is active."
         }
       ],
       "note": "The header names no object: it carries zero."
@@ -1358,7 +1358,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which of the client's neutral timers to set, named by a value that is not a small number."
+          "note": "Which of the client's neutral timers to set; which value names which timer is not recorded."
         },
         {
           "name": "returnsAt",
@@ -1410,7 +1410,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which of the client's neutral timers to set, named by a value that is not a small number."
+          "note": "Which of the client's neutral timers to set; which value names which timer is not recorded."
         },
         {
           "name": "returnsAt",
@@ -1463,7 +1463,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which of the client's neutral timers to set, named by a value that is not a small number. Zero touches no timer."
+          "note": "Which of the client's neutral timers to set; which value names which timer is not recorded. Zero touches no timer."
         },
         {
           "name": "returnsAt",
@@ -1538,7 +1538,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which of the client's neutral timers to set, named by a value that is not a small number. Zero touches no timer."
+          "note": "Which of the client's neutral timers to set; which value names which timer is not recorded. Zero touches no timer."
         },
         {
           "name": "returnsAt",
@@ -1553,7 +1553,7 @@
             {
               "name": "speak",
               "width": 1,
-              "note": "Set where the client says something about it. A server sets it where killer names nobody."
+              "note": "Set to have the client announce that the camp is cleared. A server sets it where killer names nobody."
             },
             {
               "name": "unused",

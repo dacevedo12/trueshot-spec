@@ -555,7 +555,7 @@
         {
           "name": "netId",
           "type": "u32",
-          "note": "The player's champion a client attributes the text to, wherever it is not 4294967295."
+          "note": "The champion a client attributes the text to, unless this is 4294967295."
         },
         {
           "name": "localized",
@@ -612,7 +612,7 @@
         {
           "name": "netId",
           "type": "u32",
-          "note": "The player's champion a client attributes the text to, wherever it is not 4294967295."
+          "note": "The champion a client attributes the text to, unless this is 4294967295."
         },
         {
           "name": "localized",
@@ -680,7 +680,7 @@
         {
           "name": "netId",
           "type": "u32",
-          "note": "The player's champion a client attributes the text to, wherever it is not 4294967295; there a client attributes the text to the sender's seat instead."
+          "note": "The champion a client attributes the text to, unless this is 4294967295; then a client attributes the text to the sender's seat."
         },
         {
           "name": "localized",
@@ -1045,7 +1045,7 @@
         {
           "name": "textLength",
           "type": "u32",
-          "note": "The length of the text, counted in bytes and excluding the byte that ends it. A 4.17 client sends at most 255 bytes of text. A client shows the text up to its first zero byte, whatever this says."
+          "note": "The length of the text, counted in bytes and excluding the byte that ends it. A client sends at most 255 bytes of text. A client shows the text up to its first zero byte, whatever this says."
         },
         {
           "name": "params",

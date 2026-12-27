@@ -192,7 +192,7 @@
           "note": "Always 32 slots; a client reads none past count. A slot naming a unit the client does not know is left empty."
         }
       ],
-      "note": "A missile the client holds under the header's name takes the list. Where it holds no such missile but holds caster and caster is casting, the list goes to that cast, except before the match has started; whether a later chain missile of that cast takes it is not recorded."
+      "note": "A missile the client holds under the header's name takes the list. Where it holds no such missile but holds caster and caster is casting, the list goes to that cast, except before the match has started."
     },
     {
       "from": "1.0.0.61",
@@ -371,12 +371,12 @@
           "items": {
             "name": "target",
             "type": "u32",
-            "note": "A unit, in the order struck. A client keeps a unit it does not know as no unit."
+            "note": "A unit, in the order struck. A unit the client does not know leaves its slot empty."
           },
           "note": "Always 32 slots; those past count have no effect."
         }
       ],
-      "note": "Where the client holds the caster, the caster's current cast takes the list, whether or not the client holds the missile. Whether a missile the client holds under the header's name takes the list as well is not recorded. A client drops the message while the match is still loading."
+      "note": "Where the client holds the caster, the caster's current cast takes the list, whether or not the client holds the missile. A client drops the message while the match is still loading."
     },
     {
       "from": "1.0.0.87",
@@ -434,7 +434,7 @@
           "items": {
             "name": "target",
             "type": "u32",
-            "note": "A unit, in the order struck. A client keeps a unit it does not know as no unit."
+            "note": "A unit, in the order struck. A unit the client does not know leaves its slot empty."
           },
           "note": "Always 32 slots; those past count have no effect."
         }
@@ -686,7 +686,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -717,7 +717,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -748,7 +748,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count have no effect."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise, once StartGame has arrived, the list waits for the caster's next chain missile, and before then it is dropped."
@@ -779,7 +779,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -810,7 +810,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Where count is above zero, a slot past it keeps the target it held before. A target the client does not hold leaves its slot empty. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots. Where count is above zero, a slot past it keeps the target it held before. A target the client does not hold leaves its slot empty."
         }
       ],
       "note": "A chain missile a client holds under the header's net id takes the list itself. While the match is in play, a client that holds caster, where caster is casting, also keeps the list for the caster's next chain missile."
@@ -841,7 +841,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -871,7 +871,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -902,7 +902,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count have no effect."
         }
       ],
       "note": "A client drops the message unless the match is running, it holds caster, and caster has a cast in progress. It keeps the list for the caster's next chain missile, even where it already holds the missile."
@@ -934,7 +934,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count have no effect."
         }
       ]
     },
@@ -965,7 +965,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count have no effect."
         }
       ]
     },
@@ -996,7 +996,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count have no effect."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1027,7 +1027,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -1057,7 +1057,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -1088,7 +1088,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count keep what they held. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count keep what they held."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1119,7 +1119,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -1150,7 +1150,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count have no effect."
         }
       ],
       "note": "A client drops it unless the match is in play and it holds caster. It hands the list to the cast caster is making, for the chain missile that cast makes; a missile the client already holds never takes it."
@@ -1182,7 +1182,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count have no effect."
         }
       ]
     },
@@ -1213,7 +1213,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count have no effect. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count have no effect."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1244,7 +1244,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -1275,7 +1275,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count keep what they held. A target the client does not hold leaves its slot empty. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count keep what they held. A target the client does not hold leaves its slot empty."
         }
       ],
       "note": "A client drops it unless the match is in play. Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1306,7 +1306,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count keep what they held. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count keep what they held."
         }
       ]
     },
@@ -1337,7 +1337,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count keep what they held. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count keep what they held."
         }
       ],
       "note": "Where the client already holds the missile, the missile takes the list; otherwise the list waits for the caster's next chain missile."
@@ -1369,7 +1369,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -1400,7 +1400,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },
@@ -1431,7 +1431,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Always 32 slots; those past count have no effect. A missile already in flight reads only the first count of them. Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots; those past count have no effect. A missile already in flight reads only the first count of them."
         }
       ],
       "note": "Where the caster has a cast in progress and count is above 0, the list goes to that cast, and the chain missile it throws takes it, whether or not the client already holds the missile; without one, it is dropped. A missile the client holds takes the list as well."
@@ -1463,7 +1463,7 @@
             "type": "u32",
             "note": "A unit, in the order struck."
           },
-          "note": "Riot's servers sent only the targets up to count, 13 + 4 × count bytes in all."
+          "note": "Always 32 slots."
         }
       ]
     },

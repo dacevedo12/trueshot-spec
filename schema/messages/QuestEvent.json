@@ -743,7 +743,7 @@
         {
           "name": "event",
           "type": "u8",
-          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set. Whether a click is sent at most once in three seconds is not recorded.",
+          "note": "What the player did. Pointing and leaving are sent only for a quest activated with its first flag set.",
           "values": {
             "0": {
               "name": "enter",

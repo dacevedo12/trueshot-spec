@@ -44,18 +44,19 @@ A **transport** vector carries `version`, `bytes` and `fields`. The bytes are a
 packet header as it travels. The fields are what that header means, read
 against the layout `schema/protocol.json` records for that version.
 
-A message whose layout has a field travelling enciphered carries a `key` as
-well, because the bytes cannot be read without one. That key is arbitrary, as a
-cipher vector's key is, and carries no meaning.
+A message vector whose layout has a field travelling enciphered carries a `key`
+as well, because the bytes cannot be read without one. That key is arbitrary, as
+a cipher vector's key is, and carries no meaning.
 
 An **algorithm** vector carries `algorithm`, `input` and `output` instead of
 bytes. It records what a layout cannot: the meaning fields carry once they have
 been read. Those live in `vectors/algorithm`.
 
-A **message** vector carries `message` as well, naming the message identity,
-and its bytes are one deciphered channel payload rather than a header. Those
-bytes open with the header its family carries, so `fields` records the header
-and the body together, under the names each gives them.
+A **message** vector carries `version`, `bytes` and `fields` as a transport
+vector does, and `message`, naming the message identity; its bytes are one
+deciphered channel payload rather than a header. Those bytes open with the
+header its family carries, so `fields` records the header and the body together,
+under the names each gives them.
 
 A **struct** vector carries `struct` as well, naming a struct in
 `schema/types` that travels outside any message, such as a record in a
@@ -97,8 +98,10 @@ A message payload is covered end to end, family header included, so the
 comparison starts at its first byte. A transport vector covers the packet
 header, and whatever follows it in the datagram is immaterial.
 
-For a cipher vector there are no layouts involved, so compare the two runs of
-bytes directly.
+A struct vector runs the same way, against the struct's own layout. For a cipher
+vector there are no layouts involved, so compare the two runs of bytes directly.
+For an algorithm vector, give the algorithm the `input` and compare what it
+returns to the `output`.
 
 ## What the checks already guarantee
 

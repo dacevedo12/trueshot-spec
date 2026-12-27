@@ -134,7 +134,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it only for a unit with a mind; for any other unit it reads nothing of the body.",
+          "note": "The unit's health. A client reads it only for an acting unit; for any other unit it reads nothing of the body.",
           "fields": [
             {
               "name": "maxHealth",
@@ -227,7 +227,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it only for a unit with a mind; for any other unit it reads nothing of the body.",
+          "note": "The unit's health. A client reads it only for an acting unit; for any other unit it reads nothing of the body.",
           "fields": [
             {
               "name": "maxHealth",
@@ -289,7 +289,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it only for a unit with a mind; for any other unit it reads nothing of the body.",
+          "note": "The unit's health. A client reads it only for an acting unit; for any other unit it reads nothing of the body.",
           "fields": [
             {
               "name": "maxHealth",
@@ -924,7 +924,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. Where a client already holds the unit, it reads these from body offset 2 whatever the carried size, so a server carries messages here only where they create the unit, and sends the vitals right after them.",
+          "note": "The unit's health. Where a client already holds the unit, it reads these from body offset 2, whatever the size of carried, so a server carries messages here only where they create the unit, and sends the vitals right after them.",
           "fields": [
             {
               "name": "maxHealth",
@@ -1098,7 +1098,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A server sends it for a champion, a minion, a turret, a map prop or another unit with a mind: for those, a message without it has no defined effect. For a building or a missile the message ends after the carried messages.",
+          "note": "The unit's health. A server sends it for a champion, a minion, a turret, a map prop or another acting unit: for those, a message without it has no defined effect. For a building or a missile the message ends after the carried messages.",
           "fields": [
             {
               "name": "maxHealth",
@@ -1272,7 +1272,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it for every unit with a mind, and none for a building or a missile; for a unit with a mind, a message that ends after the carried messages has no defined effect.",
+          "note": "The unit's health. A client reads it for every acting unit, and none for a building or a missile; for an acting unit, a message that ends after the carried messages has no defined effect.",
           "fields": [
             {
               "name": "maxHealth",
@@ -1388,7 +1388,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it for every unit with a mind, and none for a building; for a unit with a mind, a message that ends after the carried messages has no defined effect.",
+          "note": "The unit's health. A client reads it for every acting unit, and none for a building; for an acting unit, a message that ends after the carried messages has no defined effect.",
           "fields": [
             {
               "name": "maxHealth",
@@ -1968,7 +1968,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it for a champion, a minion, a turret, a map prop or another unit with a mind: for those, a message without it has no defined effect. For a building, a missile or a camp marker, or a unit it does not hold, it reads nothing here.",
+          "note": "The unit's health. A client reads it for a champion, a minion, a turret, a map prop or another acting unit: for those, a message without it has no defined effect. For a building, a missile or a camp marker, or a unit it does not hold, it reads nothing here.",
           "fields": [
             {
               "name": "maxHealth",
@@ -2059,7 +2059,7 @@
           "present": {
             "when": "remaining"
           },
-          "note": "The unit's health. A client reads it for a champion, a minion, a turret, a map prop or another unit with a mind: for those, a message without it has no defined effect. For a building or a missile, or a unit it does not hold, it reads nothing here.",
+          "note": "The unit's health. A client reads it for a champion, a minion, a turret, a map prop or another acting unit: for those, a message without it has no defined effect. For a building or a missile, or a unit it does not hold, it reads nothing here.",
           "fields": [
             {
               "name": "maxHealth",

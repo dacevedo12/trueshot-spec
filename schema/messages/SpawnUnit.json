@@ -758,7 +758,7 @@
           ]
         }
       ],
-      "note": "A client deletes no object holding the new unit's id: both stay, and which one later messages reach is not recorded. It does nothing more where it cannot make the unit. clone, where nonzero, has the new unit copy that unit's health, resource, their maxima and its other stats. The header names the unit that put it there."
+      "note": "A client deletes no object holding the new unit's id: both stay. It does nothing more where it cannot make the unit. clone, where nonzero, has the new unit copy that unit's health, resource, their maxima and its other stats. The header names the unit that put it there."
     },
     {
       "from": "1.0.0.75",
@@ -1020,7 +1020,7 @@
           ]
         }
       ],
-      "note": "A client deletes no object holding the new unit's id: both stay, and the new unit takes the id, so later messages naming it reach the new unit alone, and removing either leaves the id naming neither. It does nothing more where it cannot make the unit. What clone, where nonzero, has the new unit copy is not recorded. A client ignores the header."
+      "note": "A client deletes no object holding the new unit's id: both stay, and the new unit takes the id, so later messages naming it reach the new unit alone, and removing either leaves the id naming neither. It does nothing more where it cannot make the unit. clone, where nonzero, names the unit the new unit copies. A client ignores the header."
     },
     {
       "from": "1.0.0.87",
@@ -3176,7 +3176,7 @@
           "note": "The name the client loads its art under, padded with zero bytes."
         }
       ],
-      "note": "A client deletes no object first: where one already holds the new unit's id, both answer to it. It does nothing more where it cannot make the unit. clone, where nonzero, has its state copied, not its items. The header names no object a client reads: a server names the unit that put it there."
+      "note": "A client deletes no object first: where one already holds the new unit's id, both answer to it. It does nothing more where it cannot make the unit. clone, where nonzero, has its state copied, not its items. A client ignores the header; a server names in it the unit that put it there."
     },
     {
       "from": "1.0.0.141",

@@ -485,7 +485,7 @@
         {
           "name": "camera",
           "type": "u8",
-          "note": "A client takes any bit set here as camera set; a server writes zero."
+          "note": "A client takes any nonzero value as set; a server writes zero."
         }
       ],
       "note": "A client pulls an order to a point outside onto the circle's edge before sending it, and drops an order at an object outside."

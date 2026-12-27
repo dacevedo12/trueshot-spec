@@ -78,7 +78,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. Where the unit has an idle and the animation played is not it, a client also freezes the unit's oldest playing animation, fades it out over the unit's idle blend time and removes it, whatever the flags. No start point is carried. The animation starts from its beginning, except that with fadeOthers or freezeOthers set, where the same animation already plays, the new play goes on from where that one stands."
+      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. Where the unit has an idle and the animation played is not it, a client also freezes the unit's oldest playing animation, fades it out over the unit's idle blend time and removes it, whatever the flags. The animation starts from its beginning, except that with fadeOthers or freezeOthers set, where the same animation already plays, the new play goes on from where that one stands."
     },
     {
       "from": "0.9.22.14",
@@ -227,7 +227,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning, except that with loop and fadeOthers both set, where the same animation already plays, the new play goes on from where that one stands. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. The animation starts from its beginning, except that with loop and fadeOthers both set, where the same animation already plays, the new play goes on from where that one stands. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "0.9.25.36",
@@ -379,7 +379,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.58",
@@ -455,7 +455,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed; once the unit has no animation left, a client starts its idle, where it has one, looping at full weight at once. No start point is carried. The animation starts from its beginning, except as loop says. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed; once the unit has no animation left, a client starts its idle, where it has one, looping at full weight at once. The animation starts from its beginning, except as loop says. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.61",
@@ -589,7 +589,7 @@
             {
               "name": "locked",
               "width": 1,
-              "note": "Set to lock the unit's animation: once the animation plays, a client refuses every later animation played on the unit. Whether the unit's own character data can opt out is not recorded. A client applies the lock only where one of its own settings is on."
+              "note": "Set to lock the unit's animation: once the animation plays, a client refuses every later animation played on the unit. A client applies the lock only where one of its own settings is on."
             },
             {
               "name": "fadeAtEnd",
@@ -627,7 +627,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning, except as syncPhase says. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. The animation starts from its beginning, except as syncPhase says. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.75",
@@ -675,7 +675,7 @@
             {
               "name": "locked",
               "width": 1,
-              "note": "Set to lock the unit's animation. Whether the unit's own character data can opt out is not recorded."
+              "note": "Set to lock the unit's animation."
             },
             {
               "name": "fadeAtEnd",
@@ -758,7 +758,7 @@
             {
               "name": "locked",
               "width": 1,
-              "note": "Set to lock the unit's animation: once the animation plays, a client refuses every later animation played on the unit. Whether the unit's own character data can opt out is not recorded. A client applies the lock only where one of its own settings is on."
+              "note": "Set to lock the unit's animation: once the animation plays, a client refuses every later animation played on the unit. A client applies the lock only where one of its own settings is on."
             },
             {
               "name": "fadeAtEnd",
@@ -796,7 +796,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.87",
@@ -881,7 +881,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.96",
@@ -929,7 +929,7 @@
             {
               "name": "locked",
               "width": 1,
-              "note": "Set to lock the unit's animation: once the animation plays, a client refuses later PlayAnimation messages for the unit until the lock is lifted, by another message or as the unit's animations end or reset. Whether the unit's own character data can opt out is not recorded. A client applies the lock only where one of its own settings is on."
+              "note": "Set to lock the unit's animation: once the animation plays, a client refuses later PlayAnimation messages for the unit until the lock is lifted, by another message or as the unit's animations end or reset. A client applies the lock only where one of its own settings is on."
             },
             {
               "name": "fadeAtEnd",
@@ -967,7 +967,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.97",
@@ -1053,7 +1053,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.110",
@@ -1139,7 +1139,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.111",
@@ -1225,7 +1225,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.117",
@@ -1311,7 +1311,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.119",
@@ -1397,7 +1397,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.124",
@@ -1483,7 +1483,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.125",
@@ -1569,7 +1569,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. No start point is carried. The animation starts from its beginning."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. The animation starts from its beginning."
     },
     {
       "from": "1.0.0.126",
@@ -1617,7 +1617,7 @@
             {
               "name": "locked",
               "width": 1,
-              "note": "Set to lock the unit's animation: once the animation plays, a client refuses every later animation played on the unit. Whether the unit's own character data can opt out is not recorded. A client applies the lock only where one of its own settings is on."
+              "note": "Set to lock the unit's animation: once the animation plays, a client refuses every later animation played on the unit. A client applies the lock only where one of its own settings is on."
             },
             {
               "name": "fadeAtEnd",
@@ -1655,7 +1655,7 @@
           "note": "The animation's name, ended by a zero byte. Nothing plays for a name the unit does not have."
         }
       ],
-      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. No start point is carried. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
+      "note": "Every play blends in over a blend time of 0.2 seconds unless noFadeIn is set. Without loop or holdLastFrame, an animation that ends is removed, except that where it was the unit's only animation and the unit has an idle, a client fades back to the idle, looping. The animation starts from its beginning. A unit whose animation has been locked ignores the message."
     },
     {
       "from": "1.0.0.127",

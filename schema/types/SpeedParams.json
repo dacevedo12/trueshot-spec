@@ -25,7 +25,7 @@
         {
           "name": "fromZ",
           "type": "f32",
-          "note": "Where it starts, along the other ground axis."
+          "note": "Where it starts, along the other ground axis, in world units."
         }
       ]
     },
@@ -51,7 +51,7 @@
         {
           "name": "fromZ",
           "type": "f32",
-          "note": "Where it starts, along the other ground axis."
+          "note": "Where it starts, along the other ground axis, in world units."
         },
         {
           "name": "keepFacing",
@@ -90,7 +90,7 @@
         {
           "name": "fromZ",
           "type": "f32",
-          "note": "Where it starts, along the other ground axis."
+          "note": "Where it starts, along the other ground axis, in world units."
         },
         {
           "name": "follows",
@@ -144,7 +144,7 @@
         {
           "name": "fromZ",
           "type": "f32",
-          "note": "Where it starts, along the other ground axis."
+          "note": "Where it starts, along the other ground axis, in world units."
         },
         {
           "name": "keepFacing",
@@ -203,7 +203,7 @@
         {
           "name": "fromZ",
           "type": "f32",
-          "note": "Where it starts, along the other ground axis."
+          "note": "Where it starts, along the other ground axis, in world units."
         },
         {
           "name": "keepFacing",

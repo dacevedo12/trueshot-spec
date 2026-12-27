@@ -152,7 +152,7 @@
       "command": 221,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this whenever its match interface exists, which it builds while loading, before StartGame. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client takes this whenever its match interface exists, which it builds while loading, before StartGame. It draws nothing from this message alone: the score shows on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -193,7 +193,7 @@
       "command": 222,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its game screen is up, which it builds while the match loads, after VersionSync; one that arrives before is dropped. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client takes this once its game screen is up, which it builds while the match loads, after VersionSync; one that arrives before is dropped. It draws nothing from this message alone: the score shows on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -314,7 +314,7 @@
       "command": 223,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its interface for the match exists, which it builds while loading, after accepting VersionSync; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client takes this once its interface for the match exists, which it builds while loading, after accepting VersionSync; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -416,7 +416,7 @@
       "command": 209,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its game screen is up, which it builds while the match loads, after a VersionSync with agreement 1; one that arrives before is dropped. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client takes this once its game screen is up, which it builds while the match loads, after a VersionSync with agreement 1; one that arrives before is dropped. It draws nothing from this message alone: the score shows on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -477,7 +477,7 @@
       "command": 212,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its interface for the match exists, which it builds while loading, after accepting VersionSync; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client takes this once its interface for the match exists, which it builds while loading, after accepting VersionSync; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -498,7 +498,7 @@
       "command": 212,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client draws nothing from this message alone: the score shows on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -519,7 +519,7 @@
       "command": 212,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its interface for the match exists, which it builds while loading, after accepting VersionSync; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client takes this once its interface for the match exists, which it builds while loading, after accepting VersionSync; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -560,7 +560,7 @@
       "command": 212,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this only once it has sent CharacterSelected; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client takes this only once it has sent CharacterSelected; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -601,7 +601,7 @@
       "command": 212,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this once its interface for the match exists, which it builds while loading, after accepting VersionSync; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client takes this once its interface for the match exists, which it builds while loading, after accepting VersionSync; it drops a score arriving before then. It draws nothing from this message alone: the score shows on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -662,7 +662,7 @@
       "command": 211,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes this only once the match has started. It draws nothing from this message alone: the score shows on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client takes this only once the match has started. It draws nothing from this message alone: the score shows on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",
@@ -723,7 +723,7 @@
       "command": 212,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client drops one that arrives before it has finished loading. The score shows on the scoreboard, and on the panel that a client shows only where the version answer named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
+      "note": "A client drops one that arrives before it has finished loading. The score shows on the scoreboard, and on the panel that a client shows only where VersionSync named the mode ODIN and a point is known (CapturePointChanged). The panel counts five points, and a score of 500 at most. A score that arrives before the panel shows is shown when it does. Reaching a score ends nothing in a client: a match ends through the messages that end any match.",
       "fields": [
         {
           "name": "side",

@@ -67,7 +67,7 @@
       "command": 237,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Whichever champion the header names, a client changes the notice on its own shop that the shop cannot be used where bit 0 of flags changes.",
+      "note": "Whichever champion the header names, a client shows or takes away the notice on its own shop that the shop cannot be used, as bit 0 of flags changes.",
       "fields": [
         {
           "name": "flags",
@@ -250,7 +250,7 @@
             {
               "name": "force",
               "width": 1,
-              "note": "Whether, where it is set, the shop can be used wherever the champion stands is not recorded."
+              "note": "What it means is not recorded."
             },
             {
               "name": "unused",

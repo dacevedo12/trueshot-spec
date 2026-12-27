@@ -15,12 +15,12 @@
         {
           "name": "keepAnimating",
           "type": "u8",
-          "note": "Nonzero: set to let the attack's animation play on after the stop."
+          "note": "Nonzero to let the attack's animation play on after the stop."
         },
         {
           "name": "forceCast",
           "type": "u8",
-          "note": "Nonzero: set to make the attack land first where it has not already."
+          "note": "Nonzero to make the attack land first where it has not already."
         }
       ],
       "note": "Whatever the flags, a client stops whatever the unit is casting or attacking, the flags changing only how; where nothing is under way, nothing happens."

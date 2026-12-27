@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "SpellRankLimits",
   "system": "spells",
-  "note": "What a server sends its player's champion to set how far each spell can be raised, and at which levels. The header names the champion. In the tutorial they have no effect.",
+  "note": "What a server sends to set how far each of a champion's spells can be raised, and at which levels. The header names the champion. It has no effect in the tutorial.",
   "revisions": [
     {
       "from": "3.10.0.237",

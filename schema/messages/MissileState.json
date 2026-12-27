@@ -345,7 +345,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads neither a speed nor a part of the missile's life spent. Whether a client takes the ground's height for endY, or moves a trail on by an age, is not recorded. A missile that flies neither in a line nor in a chain, whose cast names units hit, becomes one missile for each. The header names the unit casting, as the casting inside does."
+      "note": "A missile that flies neither in a line nor in a chain, whose cast names units hit, becomes one missile for each. The header names the unit casting, as the casting inside does."
     },
     {
       "from": "0.9.25.36",
@@ -585,7 +585,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads neither a speed nor a part of the missile's life spent. Whether a client takes the ground's height for endY, or moves a trail on by an age, is not recorded. Where the client holds the missile and the second unit the casting names, a client aims the casting at that unit's position; it moves no unit. Only a missile that flies straight takes casterAt, end, facing and how; any other takes only its position and velocity. The header names the unit casting, as the casting inside does."
+      "note": "Where the client holds the missile and the second unit the casting names, a client aims the casting at that unit's position; it moves no unit. Only a missile that flies straight takes casterAt, end, facing and how; any other takes only its position and velocity. The header names the unit casting, as the casting inside does."
     },
     {
       "from": "1.0.0.58",
@@ -709,7 +709,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads neither a speed nor a part of the missile's life spent. Whether a client takes the ground's height for endY, or moves a trail on by an age, is not recorded. Where the casting names a second unit the client holds, a client aims the casting at that unit's position; it moves no unit. For a missile that flies straight, casterAt becomes its start point, end and facing are taken as sent, and its velocity is set to carry it from its position to its end at the spell's own missile speed; for any other missile, a client keeps the velocity as sent, and casterAt, facing, end and bounced have no effect. The header names the unit casting, as the casting inside does."
+      "note": "Where the casting names a second unit the client holds, a client aims the casting at that unit's position; it moves no unit. For a missile that flies straight, casterAt becomes its start point, end and facing are taken as sent, and its velocity is set to carry it from its position to its end at the spell's own missile speed; for any other missile, a client keeps the velocity as sent, and casterAt, facing, end and bounced have no effect. The header names the unit casting, as the casting inside does."
     },
     {
       "from": "1.0.0.61",
@@ -1079,7 +1079,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads neither a speed nor a part of the missile's life spent. Whether a client takes the ground's height for endY is not recorded. A missile that flies straight takes its velocity from its spell's own speed, so velocity matters only for other missiles. A client ignores the header; the casting inside names the unit casting."
+      "note": "A missile that flies straight takes its velocity from its spell's own speed, so velocity matters only for other missiles. A client ignores the header; the casting inside names the unit casting."
     },
     {
       "from": "1.0.0.75",
@@ -1563,7 +1563,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads no single speed and no part of the missile's life spent. Whether a client moves a trail on by an age is not recorded. A client ignores the header; the casting inside names the unit casting."
+      "note": "A client ignores the header; the casting inside names the unit casting."
     },
     {
       "from": "1.0.0.87",
@@ -1807,7 +1807,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads no single speed and no part of the missile's life spent. Whether a client takes the ground's height for endY, or moves a trail on by an age, is not recorded. A client places the casting's second unit, where it holds that unit, where the thrower stood rather than with the casting unit. The header names the unit casting, as the casting inside does."
+      "note": "A client places the casting's second unit, where it holds that unit, where the thrower stood rather than with the casting unit. The header names the unit casting, as the casting inside does."
     },
     {
       "from": "1.0.0.97",
@@ -2430,7 +2430,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads a speed but no part of the missile's life spent. Whether a client takes the ground's height for endY is not recorded. The header names the unit casting, as the casting inside does. For a missile that does not fly straight, casterAt, end, facing and how have no effect."
+      "note": "The header names the unit casting, as the casting inside does. For a missile that does not fly straight, casterAt, end, facing and how have no effect."
     },
     {
       "from": "1.0.0.111",
@@ -3159,7 +3159,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "A client reads both a speed and a part of the missile's life spent. Whether a client takes the ground's height for endY, or moves a trail on by an age, is not recorded. The header names the missile, by the id the casting inside gives it."
+      "note": "The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.127",
@@ -3910,7 +3910,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, a client moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "1.0.0.141",
@@ -4834,7 +4834,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, a client moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.04.0.78",
@@ -4988,7 +4988,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, a client moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.7.0.328",
@@ -5624,7 +5624,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, a client moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.11.0.306",
@@ -5788,7 +5788,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, a client moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "3.13.0.399",
@@ -5952,7 +5952,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, it moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
+      "note": "Where the end lies within the bounds of the map's ground grid, a client takes the ground's height there for endY. Where age is not zero, a client moves the missile's trail on by age seconds. The header names the missile, by the id the casting inside gives it."
     },
     {
       "from": "4.5.0.260",
@@ -6442,7 +6442,7 @@
           "note": "The casting that threw it."
         }
       ],
-      "note": "Where age is not zero, it moves the missile's trail on by age seconds. Where the header names a missile the client holds, the message updates that missile, taking the ground's height at the end for endY where the end lies within the map; any other header has the client create a new missile."
+      "note": "Where age is not zero, a client moves the missile's trail on by age seconds. Where the header names a missile the client holds, the message updates that missile, taking the ground's height at the end for endY where the end lies within the map; any other header has the client create a new missile."
     },
     {
       "from": "4.18.0.271",

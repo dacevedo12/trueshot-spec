@@ -1384,7 +1384,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "The height of the place aimed at."
+          "note": "The height of the place aimed at, in world units."
         },
         {
           "name": "z",
@@ -1399,7 +1399,7 @@
         {
           "name": "endY",
           "type": "f32",
-          "note": "The height of where the cast ends."
+          "note": "The height of where the cast ends, in world units."
         },
         {
           "name": "endZ",
@@ -1446,7 +1446,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "The height of the place aimed at."
+          "note": "The height of the place aimed at, in world units."
         },
         {
           "name": "z",
@@ -1461,7 +1461,7 @@
         {
           "name": "endY",
           "type": "f32",
-          "note": "The height of where the cast ends."
+          "note": "The height of where the cast ends, in world units."
         },
         {
           "name": "endZ",
@@ -1508,7 +1508,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "The height of the place aimed at."
+          "note": "The height of the place aimed at, in world units."
         },
         {
           "name": "z",
@@ -1523,7 +1523,7 @@
         {
           "name": "endY",
           "type": "f32",
-          "note": "The height of where the cast ends."
+          "note": "The height of where the cast ends, in world units."
         },
         {
           "name": "endZ",
@@ -1570,7 +1570,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "The height of the place aimed at."
+          "note": "The height of the place aimed at, in world units."
         },
         {
           "name": "z",
@@ -1585,7 +1585,7 @@
         {
           "name": "endY",
           "type": "f32",
-          "note": "The height of where the cast ends."
+          "note": "The height of where the cast ends, in world units."
         },
         {
           "name": "endZ",
@@ -1632,7 +1632,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "The height of the place aimed at."
+          "note": "The height of the place aimed at, in world units."
         },
         {
           "name": "z",
@@ -1647,7 +1647,7 @@
         {
           "name": "endY",
           "type": "f32",
-          "note": "The height of where the cast ends."
+          "note": "The height of where the cast ends, in world units."
         },
         {
           "name": "endZ",
@@ -1682,7 +1682,7 @@
             {
               "name": "slot",
               "width": 7,
-              "note": "Which slot is being cast from. Whichever slot is being aimed, 0 to 51, the champion's fourth spell included."
+              "note": "Which slot is being cast from. It is whichever slot is being aimed, 0 to 51, the champion's fourth spell included."
             }
           ]
         },
@@ -1694,7 +1694,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "The height of the place aimed at."
+          "note": "The height of the place aimed at, in world units."
         },
         {
           "name": "z",
@@ -1709,7 +1709,7 @@
         {
           "name": "endY",
           "type": "f32",
-          "note": "The height of where the cast ends."
+          "note": "The height of where the cast ends, in world units."
         },
         {
           "name": "endZ",
@@ -1756,7 +1756,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "The height of the place aimed at."
+          "note": "The height of the place aimed at, in world units."
         },
         {
           "name": "z",
@@ -1769,7 +1769,7 @@
         {
           "name": "endY",
           "type": "f32",
-          "note": "The height of where the cast ends."
+          "note": "The height of where the cast ends, in world units."
         },
         {
           "name": "endZ",
@@ -1815,7 +1815,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "The height of the place aimed at."
+          "note": "The height of the place aimed at, in world units."
         },
         {
           "name": "z",
@@ -1828,7 +1828,7 @@
         {
           "name": "endY",
           "type": "f32",
-          "note": "The height of where the cast ends."
+          "note": "The height of where the cast ends, in world units."
         },
         {
           "name": "endZ",
@@ -1878,7 +1878,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "The height of the place aimed at."
+          "note": "The height of the place aimed at, in world units."
         },
         {
           "name": "z",
@@ -1891,7 +1891,7 @@
         {
           "name": "endY",
           "type": "f32",
-          "note": "The height of where the cast ends."
+          "note": "The height of where the cast ends, in world units."
         },
         {
           "name": "endZ",
@@ -2372,7 +2372,7 @@
             {
               "name": "slot",
               "width": 6,
-              "note": "Which slot is being cast from. Whichever slot its player is aiming, 0 to 59."
+              "note": "Which slot is being cast from. It is whichever slot its player is aiming, 0 to 59."
             },
             {
               "name": "summonerSpell",
@@ -2655,7 +2655,7 @@
             {
               "name": "slot",
               "width": 6,
-              "note": "Which slot is being cast from, 0 to 60. Which slots a player's controls send is not recorded."
+              "note": "Which slot is being cast from, 0 to 60."
             },
             {
               "name": "summonerSpell",
@@ -2824,7 +2824,7 @@
             {
               "name": "slot",
               "width": 6,
-              "note": "Which slot is being cast from, 0 to 62; a client sends nothing for a higher slot. Which slots a player's controls send is not recorded."
+              "note": "Which slot is being cast from, 0 to 62; a client sends nothing for a higher slot."
             },
             {
               "name": "summonerSpell",

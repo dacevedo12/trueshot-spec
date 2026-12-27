@@ -6,23 +6,6 @@
   "revisions": [
     {
       "from": "0.8.13.26",
-      "until": "1.0.0.58",
-      "channel": "events",
-      "command": 36,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "cast",
-          "type": "struct",
-          "struct": "SpellCast",
-          "note": "The casting."
-        }
-      ],
-      "note": "There is no byte for ending a charge and no sync id: the casting follows the header at once."
-    },
-    {
-      "from": "1.0.0.58",
       "until": "1.0.0.61",
       "channel": "events",
       "command": 36,
@@ -35,8 +18,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge and no sync id: the casting is the whole body."
+      ]
     },
     {
       "from": "1.0.0.61",
@@ -52,8 +34,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge and no sync id: the casting is the whole body."
+      ]
     },
     {
       "from": "1.0.0.72",
@@ -69,8 +50,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge and no sync id: the casting is the whole body."
+      ]
     },
     {
       "from": "1.0.0.74",
@@ -87,7 +67,7 @@
           "note": "The casting."
         }
       ],
-      "note": "There is no byte for ending a charge and no sync id: the casting is the whole body. Where the casting's size is wrong, a client keeps the cast with no spell; what it does then is not recorded."
+      "note": "Where the casting's size is wrong, a client gives the cast no spell."
     },
     {
       "from": "1.0.0.75",
@@ -162,7 +142,7 @@
           "note": "The casting."
         }
       ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id. Where the casting's size is wrong, a client keeps the cast with no spell; what it does then is not recorded."
+      "note": "Where the casting's size is wrong, a client gives the cast no spell."
     },
     {
       "from": "1.0.0.87",
@@ -183,8 +163,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
+      ]
     },
     {
       "from": "1.0.0.96",
@@ -206,7 +185,7 @@
           "note": "The casting."
         }
       ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id. A client fails where the casting's size is wrong."
+      "note": "A client fails where the casting's size is wrong."
     },
     {
       "from": "1.0.0.97",
@@ -227,8 +206,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
+      ]
     },
     {
       "from": "1.0.0.103",
@@ -249,8 +227,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
+      ]
     },
     {
       "from": "1.0.0.107",
@@ -271,8 +248,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -293,8 +269,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
+      ]
     },
     {
       "from": "1.0.0.111",
@@ -315,8 +290,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -337,8 +311,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -359,8 +332,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -381,8 +353,7 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
+      ]
     },
     {
       "from": "1.0.0.125",
@@ -403,33 +374,10 @@
           "struct": "SpellCast",
           "note": "The casting."
         }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
+      ]
     },
     {
       "from": "1.0.0.126",
-      "until": "1.0.0.127",
-      "channel": "events",
-      "command": 189,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "u32",
-          "note": "It settles whether a client brings the caster's position in line for this cast."
-        },
-        {
-          "name": "cast",
-          "type": "struct",
-          "struct": "SpellCast",
-          "note": "The casting."
-        }
-      ],
-      "note": "There is no byte for ending a charge: the casting follows the sync id."
-    },
-    {
-      "from": "1.0.0.127",
       "until": "1.0.0.132",
       "channel": "events",
       "command": 189,
@@ -1024,44 +972,6 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.17.0.233",
-      "channel": "events",
-      "command": 181,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "syncId",
-          "type": "u32",
-          "note": "It settles whether a client brings the caster's position in line for this cast."
-        },
-        {
-          "name": "how",
-          "type": "bits",
-          "size": 1,
-          "bits": [
-            {
-              "name": "endCharge",
-              "width": 1,
-              "note": "Set where the cast ends a charge: a client drops the message unless the caster is charging that same spell. Clear lets a client charge a spell that charges, sending SpellCharge as it does."
-            },
-            {
-              "name": "unused",
-              "width": 7,
-              "note": "Unused; a server writes zero."
-            }
-          ]
-        },
-        {
-          "name": "cast",
-          "type": "struct",
-          "struct": "SpellCast",
-          "note": "The casting."
-        }
-      ]
-    },
-    {
-      "from": "4.17.0.233",
       "until": "4.18.0.271",
       "channel": "events",
       "command": 181,

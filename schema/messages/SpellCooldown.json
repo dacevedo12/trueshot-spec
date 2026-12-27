@@ -40,8 +40,7 @@
           "type": "f32",
           "note": "How long is left, in seconds."
         }
-      ],
-      "note": "It carries no whole cooldown to show the time left against."
+      ]
     },
     {
       "from": "0.9.22.14",
@@ -73,8 +72,7 @@
           "type": "f32",
           "note": "How long is left, in seconds."
         }
-      ],
-      "note": "It carries no whole cooldown to show the time left against."
+      ]
     },
     {
       "from": "0.9.25.24",
@@ -106,8 +104,7 @@
           "type": "f32",
           "note": "How long is left, in seconds."
         }
-      ],
-      "note": "It carries no whole cooldown to show the time left against."
+      ]
     },
     {
       "from": "1.0.0.97",
@@ -139,8 +136,7 @@
           "type": "f32",
           "note": "How long is left, in seconds."
         }
-      ],
-      "note": "It carries no whole cooldown to show the time left against."
+      ]
     },
     {
       "from": "1.0.0.110",
@@ -172,8 +168,7 @@
           "type": "f32",
           "note": "How long is left, in seconds."
         }
-      ],
-      "note": "It carries no whole cooldown to show the time left against."
+      ]
     },
     {
       "from": "1.0.0.111",
@@ -205,8 +200,7 @@
           "type": "f32",
           "note": "How long is left, in seconds."
         }
-      ],
-      "note": "It carries no whole cooldown to show the time left against."
+      ]
     },
     {
       "from": "1.0.0.117",
@@ -238,8 +232,7 @@
           "type": "f32",
           "note": "How long is left, in seconds."
         }
-      ],
-      "note": "It carries no whole cooldown to show the time left against."
+      ]
     },
     {
       "from": "1.0.0.119",
@@ -271,8 +264,7 @@
           "type": "f32",
           "note": "How long is left, in seconds."
         }
-      ],
-      "note": "It carries no whole cooldown to show the time left against."
+      ]
     },
     {
       "from": "1.0.0.124",
@@ -304,8 +296,7 @@
           "type": "f32",
           "note": "How long is left, in seconds."
         }
-      ],
-      "note": "It carries no whole cooldown to show the time left against."
+      ]
     },
     {
       "from": "1.0.0.126",
@@ -337,8 +328,7 @@
           "type": "f32",
           "note": "How long is left, in seconds."
         }
-      ],
-      "note": "It carries no whole cooldown to show the time left against."
+      ]
     },
     {
       "from": "1.0.0.127",
@@ -763,7 +753,7 @@
             {
               "name": "speakWhenReady",
               "width": 1,
-              "note": "Meant to have the champion say something once the wait is over, but a client plays nothing for it. A client keeps it with the spell, and a SpellCharges for the spell clears it."
+              "note": "It has no effect: a client plays nothing for it."
             }
           ]
         },
@@ -893,7 +883,7 @@
         {
           "name": "outOf",
           "type": "f32",
-          "note": "The whole cooldown the time left is shown against, taken only where above zero and above timeLeft; otherwise, as for -1, a client keeps its own, replacing it with timeLeft only where that is larger or the spell was not cooling down."
+          "note": "The whole cooldown the time left is shown against, in seconds, taken only where above zero and above timeLeft; otherwise, as for -1, a client keeps its own, replacing it with timeLeft only where that is larger or the spell was not cooling down."
         }
       ]
     },
@@ -935,7 +925,7 @@
         {
           "name": "outOf",
           "type": "f32",
-          "note": "The whole cooldown the time left is shown against, taken only where above zero and above timeLeft; otherwise, as for -1, a client keeps its own, replacing it with timeLeft only where that is larger or the spell was not cooling down."
+          "note": "The whole cooldown the time left is shown against, in seconds, taken only where above zero and above timeLeft; otherwise, as for -1, a client keeps its own, replacing it with timeLeft only where that is larger or the spell was not cooling down."
         }
       ]
     },
@@ -1028,7 +1018,7 @@
         {
           "name": "outOf",
           "type": "f32",
-          "note": "The whole cooldown the time left is shown against, taken only where above zero and above timeLeft; otherwise, as for -1, a client keeps its own, replacing it with timeLeft only where that is larger or the spell was not cooling down."
+          "note": "The whole cooldown the time left is shown against, in seconds, taken only where above zero and above timeLeft; otherwise, as for -1, a client keeps its own, replacing it with timeLeft only where that is larger or the spell was not cooling down."
         }
       ]
     }

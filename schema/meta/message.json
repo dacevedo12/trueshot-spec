@@ -50,7 +50,7 @@
   },
   "$defs": {
     "note": {
-      "description": "Prose carried as data, so it reaches generated output.",
+      "description": "Prose about what this describes.",
       "type": "string"
     },
     "version": {
@@ -152,7 +152,7 @@
           "$ref": "#/$defs/version"
         },
         "until": {
-          "description": "Client version it stops applying to. Exclusive. Every revision names one, so nothing is claimed of a build no one has studied.",
+          "description": "Client version it stops applying to. Exclusive. Every revision names one, and says nothing of a build outside its range.",
           "$ref": "#/$defs/version"
         },
         "note": {
@@ -173,7 +173,7 @@
           "enum": ["clientToServer", "serverToClient", "bidirectional"]
         },
         "reliability": {
-          "description": "How the transport delivers this message: what the message needs of the transport. It is the one part of a revision no vector settles, and spec/messages.md says so.",
+          "description": "How the transport delivers this message: what the message needs of the transport. No vector checks it.",
           "type": "string",
           "enum": ["reliable", "unreliable", "unsequenced"]
         },

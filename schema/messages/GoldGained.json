@@ -256,7 +256,7 @@
           "note": "How much."
         }
       ],
-      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source. Otherwise, where it holds the unit and that unit has a mind, as a champion, a minion or a turret does, it floats the amount over the unit as a gain or a loss, and nothing for zero; for any other unit it holds, such as a building, the message has no defined effect."
+      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source. Otherwise, where it holds the unit and that is an acting unit, it floats the amount over the unit as a gain or a loss, and nothing for zero; for any other unit it holds, such as a building, the message has no defined effect."
     },
     {
       "from": "1.0.0.87",
@@ -358,7 +358,7 @@
           "note": "How much."
         }
       ],
-      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source. Otherwise, where it holds the unit, it shows the amount on the unit as a gain or a loss, and nothing for zero; where that appears is not recorded."
+      "note": "Where amount is above 0.5, unit is the client's own champion and source names a unit it holds, a client floats the gold over the source. Otherwise, where it holds the unit, it shows the amount on the unit as a gain or a loss, and nothing for zero."
     },
     {
       "from": "1.0.0.111",
@@ -522,7 +522,7 @@
         {
           "name": "unit",
           "type": "u32",
-          "note": " A server names a champion: any other unit the client holds has no defined effect."
+          "note": "The unit the gold is shown for. A server names a champion: the message has no defined effect for any other unit the client holds."
         },
         {
           "name": "source",

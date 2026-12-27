@@ -128,7 +128,7 @@
         {
           "name": "targeting",
           "type": "u8",
-          "note": "How the spell is aimed, 0 to 6. A larger value has no defined effect, there and at any later rebuilding of that slot's aiming; no value asks for the spell's own default."
+          "note": "How the spell is aimed, 0 to 6. A larger value has no defined effect, then or later; no value asks for the spell's own default."
         }
       ]
     },

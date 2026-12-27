@@ -15,7 +15,7 @@
         {
           "name": "kind",
           "type": "u16",
-          "note": "999 where the client passed the data through its own transform, 2 where it did not."
+          "note": "Under 238, 999 where the client passed the data through its own transform, 2 where it did not."
         },
         {
           "name": "length",
@@ -41,7 +41,7 @@
         {
           "name": "kind",
           "type": "u16",
-          "note": "999 where the client passed the data through its own transform, 2 where it did not."
+          "note": "Under 238, 999 where the client passed the data through its own transform, 2 where it did not."
         },
         {
           "name": "length",
@@ -67,7 +67,7 @@
         {
           "name": "kind",
           "type": "u16",
-          "note": "999 where the client passed the data through its own transform, 2 where it did not."
+          "note": "Under 238, 999 where the client passed the data through its own transform, 2 where it did not."
         },
         {
           "name": "length",
@@ -93,7 +93,7 @@
         {
           "name": "kind",
           "type": "u16",
-          "note": "999 where the client passed the data through its own transform, 2 where it did not."
+          "note": "Under 238, 999 where the client passed the data through its own transform, 2 where it did not."
         },
         {
           "name": "length",
@@ -119,7 +119,7 @@
         {
           "name": "kind",
           "type": "u16",
-          "note": "999 where the client passed the data through its own transform, 2 where it did not."
+          "note": "Under 238, 999 where the client passed the data through its own transform, 2 where it did not."
         },
         {
           "name": "length",
@@ -145,7 +145,7 @@
         {
           "name": "kind",
           "type": "u16",
-          "note": "999 where the client passed the data through its own transform, 2 where it did not."
+          "note": "Under 238, 999 where the client passed the data through its own transform, 2 where it did not."
         },
         {
           "name": "length",
@@ -171,7 +171,7 @@
         {
           "name": "kind",
           "type": "u16",
-          "note": "999 where the client passed the data through its own transform, 2 where it did not. A client sends both under command 237; a second sender sends 999 under 236. Nothing is sent under 238."
+          "note": "999 where the client passed the data through its own transform, 2 where it did not. A client sends both under command 237, and 999 under 236 too. It sends nothing under 238."
         },
         {
           "name": "length",
@@ -223,7 +223,7 @@
         {
           "name": "kind",
           "type": "u16",
-          "note": "Under 238, 2 where the client did not pass the data through its own transform and 999 where it did."
+          "note": "Under 238, 999 where the client passed the data through its own transform, 2 where it did not."
         },
         {
           "name": "length",
@@ -370,7 +370,7 @@
         {
           "name": "extra",
           "type": "u8",
-          "note": "The first byte of the module's data from one sender, the command itself from the others; nothing a server needs."
+          "note": "Either the first byte of the module's data or the command itself; a server needs nothing from it."
         },
         {
           "name": "length",

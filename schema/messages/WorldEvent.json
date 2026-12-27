@@ -467,7 +467,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             }
           ]
         }
@@ -936,7 +936,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             }
           ]
         }
@@ -1892,7 +1892,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             }
           ]
         }
@@ -3327,7 +3327,7 @@
             {
               "name": "unused",
               "type": "f32",
-              "note": "A client reads nothing here, and writes zero where it raises the event itself. A server writes zero."
+              "note": "A client reads nothing here. A server writes zero."
             }
           ]
         }

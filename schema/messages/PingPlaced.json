@@ -105,7 +105,7 @@
           "note": "The unit that placed it."
         }
       ],
-      "note": "Where target is a unit it holds, of a kind that takes notices, a client shows a notice for it, but not again for the next ping on the same target; it keeps the last target of each side apart. The header names the champion that placed the ping, as source does."
+      "note": "Where target is a unit it holds that can show a notice, a client shows one for it, but not again where the last ping of the same side was on the same target. The header names the champion that placed the ping, as source does."
     },
     {
       "from": "1.0.0.61",
@@ -175,7 +175,7 @@
           "note": "The unit that placed it."
         }
       ],
-      "note": "Where target is a unit it holds, of a kind that takes notices, a client shows a notice for it, but not again for the next ping on the same target; it keeps the last target of each side apart. A client ignores the header; source names who placed the ping."
+      "note": "Where target is a unit it holds that can show a notice, a client shows one for it, but not again where the last ping of the same side was on the same target. A client ignores the header; source names who placed the ping."
     },
     {
       "from": "1.0.0.75",
@@ -246,7 +246,7 @@
           "note": "The unit that placed it."
         }
       ],
-      "note": "Where target is a unit it holds, of a kind that takes notices, a client shows a notice for it, but not again for the next ping on the same target; it keeps the last target of each side apart. A client ignores the header; source names who placed the ping."
+      "note": "Where target is a unit it holds that can show a notice, a client shows one for it, but not again where the last ping of the same side was on the same target. A client ignores the header; source names who placed the ping."
     },
     {
       "from": "1.0.0.87",
@@ -316,7 +316,7 @@
           "note": "The unit that placed it."
         }
       ],
-      "note": "A client shows nothing before its interface exists. Where target is a unit it holds, of a kind that takes notices, and source is a unit it holds, a client shows a notice for it, but not again for the next ping on the same target; it keeps the last target of each side apart. The header names the champion that placed the ping, as source does."
+      "note": "A client shows nothing before its interface exists. Where target is a unit it holds that can show a notice, and source is a unit it holds, a client shows one for it, but not again where the last ping of the same side was on the same target. The header names the champion that placed the ping, as source does."
     },
     {
       "from": "1.0.0.97",
@@ -928,7 +928,7 @@
         {
           "name": "atY",
           "type": "f32",
-          "note": "The height of the place, as a client shows it."
+          "note": "The height of the place, in world units, as a client shows it."
         },
         {
           "name": "atZ",
@@ -996,7 +996,7 @@
         {
           "name": "atY",
           "type": "f32",
-          "note": "The height of the place, as a client shows it."
+          "note": "The height of the place, in world units, as a client shows it."
         },
         {
           "name": "atZ",
@@ -1064,7 +1064,7 @@
         {
           "name": "atY",
           "type": "f32",
-          "note": "The height of the place, as a client shows it."
+          "note": "The height of the place, in world units, as a client shows it."
         },
         {
           "name": "atZ",
@@ -1132,7 +1132,7 @@
         {
           "name": "atY",
           "type": "f32",
-          "note": "The height of the place, as a client shows it."
+          "note": "The height of the place, in world units, as a client shows it."
         },
         {
           "name": "atZ",
@@ -1200,7 +1200,7 @@
         {
           "name": "atY",
           "type": "f32",
-          "note": "The height of the place, as a client shows it."
+          "note": "The height of the place, in world units, as a client shows it."
         },
         {
           "name": "atZ",
@@ -1267,7 +1267,7 @@
         {
           "name": "atY",
           "type": "f32",
-          "note": "The height of the place, as a client shows it."
+          "note": "The height of the place, in world units, as a client shows it."
         },
         {
           "name": "atZ",

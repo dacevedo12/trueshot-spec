@@ -232,7 +232,7 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. For a higher one a client does nothing at all; for 0 to 37 it updates the slot and tells its screens the inventory changed, whatever left is."
+          "note": "Which slot, 0 to 37. For a higher one a client does nothing at all; for 0 to 37 it updates the slot and shows the change, whatever left is."
         },
         {
           "name": "left",
@@ -272,12 +272,12 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. For a higher one a client does nothing at all; for 0 to 37 it updates the slot and tells its screens the inventory changed, whatever left is."
+          "note": "Which slot, 0 to 37. For a higher one a client does nothing at all; for 0 to 37 it updates the slot and shows the change, whatever left is."
         },
         {
           "name": "left",
           "type": "u8",
-          "note": "How many are left in the slot; zero empties it, item and charges cleared. Whether a client cancels any spell or action its player had picked is not recorded."
+          "note": "How many are left in the slot; zero empties it, item and charges cleared."
         }
       ]
     },
@@ -297,7 +297,7 @@
         {
           "name": "left",
           "type": "u8",
-          "note": "How many are left in the slot; zero empties it, item and charges cleared. Whether a client cancels any spell or action its player had picked is not recorded."
+          "note": "How many are left in the slot; zero empties it, item and charges cleared."
         }
       ]
     },
@@ -312,12 +312,12 @@
         {
           "name": "slot",
           "type": "u8",
-          "note": "Which slot, 0 to 37. For a higher one a client does nothing at all; for 0 to 37 it updates the slot and tells its screens the inventory changed, whatever left is."
+          "note": "Which slot, 0 to 37. For a higher one a client does nothing at all; for 0 to 37 it updates the slot and shows the change, whatever left is."
         },
         {
           "name": "left",
           "type": "u8",
-          "note": "How many are left in the slot; zero empties it, item and charges cleared. Whether a client cancels any spell or action its player had picked is not recorded."
+          "note": "How many are left in the slot; zero empties it, item and charges cleared."
         }
       ]
     },
@@ -393,7 +393,7 @@
             {
               "name": "notify",
               "width": 1,
-              "note": "Set to have a client tell its screens the inventory changed; clear still updates the slot, quietly."
+              "note": "Set to have a client show the change; clear still updates the slot, without showing it."
             }
           ]
         },
@@ -456,14 +456,14 @@
             {
               "name": "notify",
               "width": 1,
-              "note": "Set to have a client tell its screens the inventory changed; clear still updates the slot, quietly."
+              "note": "Set to have a client show the change; clear still updates the slot, without showing it."
             }
           ]
         },
         {
           "name": "left",
           "type": "u8",
-          "note": "How many are left in the slot; zero empties it, item and charges cleared. Whether a client cancels any spell or action its player had picked is not recorded."
+          "note": "How many are left in the slot; zero empties it, item and charges cleared."
         }
       ]
     },
@@ -519,7 +519,7 @@
             {
               "name": "notify",
               "width": 1,
-              "note": "Set to have a client tell its screens the inventory changed; clear still updates the slot, quietly."
+              "note": "Set to have a client show the change; clear still updates the slot, without showing it."
             }
           ]
         },
@@ -582,7 +582,7 @@
             {
               "name": "notify",
               "width": 1,
-              "note": "Set to have a client tell its screens the inventory changed; clear still updates the slot, quietly."
+              "note": "Set to have a client show the change; clear still updates the slot, without showing it."
             }
           ]
         },

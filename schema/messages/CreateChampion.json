@@ -25,7 +25,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client id of the player the champion belongs to, kept on the champion as given. A client takes the champion carrying its own client id as its own."
+          "note": "The client id of the player the champion belongs to. A client takes the champion carrying its own client id as its own."
         },
         {
           "name": "side",
@@ -35,7 +35,7 @@
         {
           "name": "flag",
           "type": "u8",
-          "note": "Passed to the champion as it is made; what it changes is not recorded."
+          "note": "What it changes is not recorded."
         },
         {
           "name": "name",
@@ -211,7 +211,7 @@
         {
           "name": "bot",
           "type": "u8",
-          "note": "Nonzero where a bot plays the seat and nobody holds it. A client only keeps it; the shown name is name as sent."
+          "note": "Nonzero where a bot plays the seat and nobody holds it. It has no effect: the shown name is name as sent."
         },
         {
           "name": "spawnIndex",
@@ -238,7 +238,7 @@
           "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id is not removed. For the client's own seat, a client takes the champion as its own and copies name nowhere."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id is not removed. For the client's own seat, a client takes the champion as its own; name does not become its own player's name."
     },
     {
       "from": "0.9.25.36",
@@ -341,7 +341,7 @@
         {
           "name": "bot",
           "type": "u8",
-          "note": "Nonzero where a bot plays the seat and nobody holds it. A client only keeps it; the shown name is name as sent."
+          "note": "Nonzero where a bot plays the seat and nobody holds it. It has no effect: the shown name is name as sent."
         },
         {
           "name": "spawnIndex",
@@ -368,7 +368,7 @@
           "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. What a client does with an object already holding that id is not recorded. For the client's own seat, name also becomes its own player's name."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. For the client's own seat, name also becomes its own player's name."
     },
     {
       "from": "1.0.0.58",
@@ -406,7 +406,7 @@
         {
           "name": "bot",
           "type": "u8",
-          "note": "Nonzero where a bot plays the seat and nobody holds it. A client only keeps it; the shown name is name as sent."
+          "note": "Nonzero where a bot plays the seat and nobody holds it. It has no effect: the shown name is name as sent."
         },
         {
           "name": "spawnIndex",
@@ -563,7 +563,7 @@
           "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id stays, and which of the two later messages reach is not recorded. Whether name also becomes its own player's name for the client's own seat is not recorded. A client drops the message while its map's navigation data is unloaded."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id stays. A client drops the message while its map's navigation data is unloaded."
     },
     {
       "from": "1.0.0.75",
@@ -693,7 +693,7 @@
           "note": "The champion it is: the name the client loads its art and sound under."
         }
       ],
-      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id stays, and which of the two later messages reach is not recorded. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded."
+      "note": "The header carries zero or names the object this is about; a client accepts either. The champion takes the id in champion, not the header's. An object already holding that id stays. For the client's own seat, name also becomes its own player's name. A client drops the message while its map's navigation data is unloaded."
     },
     {
       "from": "1.0.0.87",
@@ -3872,7 +3872,7 @@
             {
               "name": "swap",
               "width": 1,
-              "note": "Set where the champion replaces another. A client whose champion it is resets every script's state."
+              "note": "Set where the champion replaces another."
             },
             {
               "name": "hidden",

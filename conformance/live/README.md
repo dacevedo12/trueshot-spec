@@ -67,11 +67,11 @@ error it shows or its crash report. Where `TRUESHOT_WINDOWS` lists windows, the
 harness captures any such window, notes its title, and ends the match there,
 so a run stops at the error rather than at its timeouts.
 
-That writes a results file named for the build, with its dots as hyphens
-(`results/4-20-0-315.json`): the commit it ran at, each check's outcome,
-and each screenshot a person has to judge, with the sentence it should bear
-out. A results file is what a version range's coverage rests on, and anyone
-holding the same build can run the same commit and compare.
+`live:conform` writes a results file named for the build, with its dots as
+hyphens (`results/4-20-0-315.json`): the commit it ran at, each check's outcome,
+and each screenshot a person has to judge, with the sentence it should bear out.
+A results file is what a version range's coverage rests on, and anyone holding
+the same build can run the same commit and compare.
 
 `bun --env-file=<that file> run live:checks` runs the same checks without writing
 results.
@@ -79,7 +79,8 @@ results.
 A build the specification does not cover yet can be tried against a range it
 might belong to: `TRUESHOT_LAYOUTS` names the build whose layouts the harness
 serves, and the client stays the one `TRUESHOT_BUILD` names. Such a run is a
-trial, so `conform` writes it beside the captures rather than into `results/`.
+trial, so `live:conform` writes it beside the captures rather than into
+`results/`.
 
 The sweep check sends one payload of every message a server sends, from the
 vectors, and asks that the client stays in play and gives the answers a client
@@ -100,7 +101,8 @@ address, port, key in base64, and player id, separated by spaces:
 
     "League of Legends.exe" "" "" "" "127.0.0.1 5000 <key> 1"
 
-The key is arbitrary.
+The key is any the harness chooses; `live:serve` prints the line that holds its
+own.
 
 ## Serving a client started elsewhere
 
@@ -145,5 +147,6 @@ specification lacks, the specification is what changes.
 - `src/enet.ts` is the transport, with a relay that records every datagram.
 - `native/` builds ENet with the client's changes.
 - `src/session.ts`, `src/match.ts` and `src/client.ts` run a match.
-- `src/conform.ts` and `src/replay.ts` are the two commands above.
+- `src/conform.ts`, `src/replay.ts` and `src/serve.ts` are `live:conform`,
+  `live:replay` and `live:serve`.
 - `checks/` holds the checks.
