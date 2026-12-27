@@ -1151,7 +1151,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot: 0 to 59 name the unit's effect in that slot, the set skipped where it holds none; 60 to 119 the unit's own spell slot, less 60; and 120 and up a summoner slot, less 120, the set skipped for a unit that has none."
+                "note": "Which slot: 0 to 59 name the unit's effect in that slot, whose description shows the numbers; 60 to 119 the unit's own spell slot, less 60; and 120 and up a summoner slot, less 120, the set skipped for a unit that has none."
               },
               {
                 "name": "values",
@@ -1200,7 +1200,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot."
+                "note": "Which slot: 0 to 59 name the unit's effect in that slot, whose description shows the numbers; 60 to 119 the unit's own spell slot, less 60; and 120 and up a summoner slot, less 120, the set skipped for a unit that has none."
               },
               {
                 "name": "values",
@@ -1249,7 +1249,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot. From 60 to 119 the unit's own spell slot, less 60; from 120 up a summoner slot, less 120, which a client skips for a unit with no summoner slots. What 0 to 59 name is not recorded."
+                "note": "Which slot: 0 to 59 name the unit's effect in that slot, whose description shows the numbers; 60 to 119 the unit's own spell slot, less 60; and 120 and up a summoner slot, less 120, the set skipped for a unit that has none."
               },
               {
                 "name": "values",
@@ -1298,7 +1298,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot."
+                "note": "Which slot: 0 to 59 name the unit's effect in that slot, whose description shows the numbers; 60 to 119 the unit's own spell slot, less 60; and 120 and up a summoner slot, less 120, the set skipped for a unit that has none."
               },
               {
                 "name": "values",
@@ -1346,7 +1346,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot."
+                "note": "Which slot: 0 to 59 name the unit's effect in that slot, whose description shows the numbers; 60 to 119 the unit's own spell slot, less 60; and 120 and up a summoner slot, less 120, the set skipped for a unit that has none."
               },
               {
                 "name": "values",
@@ -1394,7 +1394,7 @@
               {
                 "name": "slot",
                 "type": "u8",
-                "note": "Which slot: 0 to 59 a spell from a separate table of the unit's other spells; 60 to 119 the unit's own slot, less 60; 120 and up a summoner slot, less 120. A client skips the entry where the unit has no summoner slots."
+                "note": "Which slot: 0 to 59 name the unit's effect in that slot, whose description shows the numbers; 60 to 119 the unit's own spell slot, less 60; and 120 and up a summoner slot, less 120, the set skipped for a unit that has none."
               },
               {
                 "name": "values",
