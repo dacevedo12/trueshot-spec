@@ -3439,7 +3439,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. A client moves the missile to its position and places it again from the caster's position, the end and the facing."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect."
             },
             {
               "name": "unused",
@@ -3588,7 +3588,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect."
             },
             {
               "name": "unused",
@@ -3741,7 +3741,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect."
             },
             {
               "name": "unused",
@@ -3894,7 +3894,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -4048,7 +4048,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -4202,7 +4202,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -4361,7 +4361,8 @@
           "bits": [
             {
               "name": "bounced",
-              "width": 1
+              "width": 1,
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -4510,7 +4511,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -4664,7 +4665,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -4818,7 +4819,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -4972,7 +4973,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -5126,7 +5127,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -5290,7 +5291,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -5454,7 +5455,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing. Only a missile that flies straight takes it, and then flies to where casterAt is."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -5618,7 +5619,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -5782,7 +5783,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -5946,7 +5947,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -6109,7 +6110,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
@@ -6272,7 +6273,7 @@
             {
               "name": "bounced",
               "width": 1,
-              "note": "Set where the missile has bounced. It applies only where age is above zero: a client then moves the missile to its position and places it again from the caster's position, the end and the facing."
+              "note": "Set where the missile has bounced. Only a missile that flies straight takes it: it flies to casterAt, or to its caster while the client sees the caster, and end and facing have no effect. It applies only where age is above zero."
             },
             {
               "name": "unused",
