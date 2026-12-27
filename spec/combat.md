@@ -32,7 +32,7 @@ A server says a unit is swinging at another with `Attack`, or with `AttackFrom`,
 
 > **In 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140–3.10, 4.17**
 >
-> A client takes the place `AttackFrom` gives as where the attacker stands, however far off, and draws it there at once only where it was drawn more than 400 units away.
+> Where the place `AttackFrom` gives is on the map, a client takes it as where the attacker stands, however far off, and draws the attacker there at once only where it was drawn more than 400 units away.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
      from 1.0.0.150 up to 4.21.0.0 -->
