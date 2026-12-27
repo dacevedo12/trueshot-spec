@@ -7,8 +7,8 @@
 // A book takes the chapters in the order spec/README.md reads them, a page
 // each, keeping each passage that holds for some of the season's ranges,
 // headed with those ranges, and leaving out the rest (see scripts/passages.ts).
-// At each system's `<!-- messages -->` line it sets the system's messages with
-// every layout they have in the season, and at the `<!-- channels -->` and
+// At each system's `<!-- messages -->` line it lists the system's messages,
+// whose layouts follow the chapter on a page of their own, and at the `<!-- channels -->` and
 // `<!-- families -->` lines the channels and family headers. It ends with the
 // appendices. scripts/parts.ts writes these parts first, under
 // dist/parts/<season>/, and scripts/pages.ts builds the books.
@@ -24,7 +24,14 @@ import { chapters, holdsFor, passagesOf } from "./passages.ts";
 import { compare, covers, ranges as coveredRanges } from "./schema.ts";
 import type { Ranged } from "./schema.ts";
 import { seasonOf, seasons } from "./seasons.ts";
-import { anchorOf, messages, spanName } from "./tables.ts";
+import {
+  OWN_PAGE,
+  anchorOf,
+  messages,
+  messagesPage,
+  ownPage,
+  spanName,
+} from "./tables.ts";
 
 type Range = Ranged;
 
@@ -114,7 +121,12 @@ function relink(text: string, base: string): string {
     const [path = "", fragment] = target.split("#");
     const resolved = join(base, path).replace(/\\/g, "/");
     const chapter = /^spec\/([a-z-]+)\.md$/.exec(resolved)?.[1];
-    if (chapter !== undefined && chapters.includes(chapter))
+    // A page the books alone have, as a system's messages, is no file of the
+    // repository.
+    if (
+      chapter !== undefined &&
+      (chapters.includes(chapter) || !existsSync(join(ROOT, resolved)))
+    )
       return `](${chapter}.md${fragment === undefined ? "" : `#${fragment}`})`;
     return `](${REPOSITORY}/${resolved}${fragment === undefined ? "" : `#${fragment}`})`;
   });
@@ -295,7 +307,7 @@ function chapterFor(
     ),
   );
   const marks: [RegExp, string, string][] = [
-    [MESSAGES, "Messages", `messages/${chapter}`],
+    [MESSAGES, "Messages", `lists/${chapter}`],
     [/^<!-- protocol -->$/m, "Packet headers and constants", "protocol"],
     [/^<!-- channels -->$/m, "Channels", "channels"],
     [/^<!-- families -->$/m, "Family headers", "families"],
@@ -304,23 +316,20 @@ function chapterFor(
     text = text.replace(mark, () => {
       const body = part(season, name).trim();
       if (body === "") return "";
-      if (name !== `messages/${chapter}` || withMessages.length === own.length)
-        return `## ${title}\n\n${body}`;
-      // The heading and the sentence that opens the messages hold only where
-      // the system has a message; each message carries its own ranges.
-      const [lead = "", ...rest] = body.split(/\n\n(?=<div class="build")/);
-      return [
-        `<div class="build" data-ranges="${tagOf(withMessages)}">`,
-        "",
-        `## ${title}`,
-        "",
-        lead,
-        "",
-        "</div>",
-        "",
-        rest.join("\n\n"),
-      ].join("\n");
+      const section = `## ${title}\n\n${body}`;
+      // A system's list holds only where the system has a message.
+      return mark !== MESSAGES || withMessages.length === own.length
+        ? section
+        : [
+            `<div class="build" data-ranges="${tagOf(withMessages)}">`,
+            "",
+            section,
+            "",
+            "</div>",
+          ].join("\n");
     });
+  // A cell that is a run of bits, as "11 to 12", stays on one line.
+  text = text.replace(/(?<=\| )(\d+) to (\d+)(?= +\|)/g, "$1\u00a0to\u00a0$2");
   return relink(text.replace(/\n{3,}/g, "\n\n"), "spec");
 }
 
@@ -370,19 +379,43 @@ for (const season of seasons) {
   // A chapter stays out of a book where nothing in it holds for any of the
   // book's ranges: neither its text nor, for a system, its messages.
   const shown = chapters.filter((c) => own.some((r) => saysAt(c, r)));
-  for (const c of shown)
+  // The pages of a system's messages follow its chapter, and a message with a
+  // page to itself follows those.
+  const under = new Map<string, string[]>();
+  for (const c of shown) {
     pages.set(`${c}.md`, chapterFor(c, season.folder, own));
+    if (!systems.includes(c)) continue;
+    const held = [
+      messagesPage(c),
+      ...messages
+        .filter((m) => m.system === c && OWN_PAGE.includes(m.message))
+        .map((m) => ownPage(m.message)),
+    ].filter((x) =>
+      existsSync(
+        join(ROOT, "dist", "parts", season.folder, "messages", `${x}.md`),
+      ),
+    );
+    for (const x of held)
+      pages.set(`${x}.md`, part(season.folder, `messages/${x}`));
+    under.set(c, held);
+  }
   pages.set("structs.md", part(season.folder, "structs"));
   pages.set("patches.md", part(season.folder, "patches"));
   pages.set("message-index.md", part(season.folder, "index"));
   const title = (page: string): string =>
     /^# (.+?)(?: \{#.*\})?$/m.exec(pages.get(page) ?? "")?.[1] ?? page;
+  // Beneath its chapter, a system's messages are named without it.
+  const beneath = (c: string, x: string): string =>
+    x === messagesPage(c) ? "Message layouts" : title(`${x}.md`);
   const summary = [
     "# Summary",
     "",
     `[${title("about.md")}](about.md)`,
     "",
-    ...shown.map((c) => `1. [${title(`${c}.md`)}](${c}.md)`),
+    ...shown.flatMap((c) => [
+      `1. [${title(`${c}.md`)}](${c}.md)`,
+      ...(under.get(c) ?? []).map((x) => `   1. [${beneath(c, x)}](${x}.md)`),
+    ]),
     "",
     "# Appendices",
     "",
@@ -459,9 +492,11 @@ for (const season of seasons) {
       "",
     ].join("\n"),
   );
-  // A picker in the bar narrows the book to one range: every part tagged
-  // with ranges that do not hold it is hidden. Without scripts, and in print,
-  // the whole book shows, each part under the heading naming its ranges.
+  // A picker in the bar narrows the book to one range, at first its last:
+  // every part tagged with ranges that do not hold it is hidden. Without
+  // scripts the whole book shows, as it does where every build is picked, each
+  // part under the heading naming its ranges. A link into a part the pick
+  // hides shows the last range that has it.
   const picks = own.map((r) => ({
     name: spanName([r], ranges),
     from: r.from,
@@ -488,6 +523,11 @@ for (const season of seasons) {
       "function apply(build) {",
       "  for (const el of document.querySelectorAll('.build[data-ranges]'))",
       "    el.hidden = build !== '' && !holds(el.dataset.ranges, build);",
+      "  // The page's own headings in the sidebar show where what they name does.",
+      "  for (const a of document.querySelectorAll('.header-in-summary')) {",
+      "    const at = document.getElementById(decodeURIComponent(a.hash.slice(1)));",
+      "    a.closest('li').hidden = at?.closest('.build[hidden]') != null;",
+      "  }",
       "}",
       "document.addEventListener('DOMContentLoaded', () => {",
       "  const bar = document.querySelector('.right-buttons');",
@@ -498,16 +538,31 @@ for (const season of seasons) {
       "  const pick = document.createElement('select');",
       "  pick.add(new Option('Every build', ''));",
       "  for (const r of RANGES) pick.add(new Option(r.name, r.from));",
-      "  let saved = '';",
-      "  try { saved = localStorage.getItem(STORE) ?? ''; } catch {}",
-      "  if (RANGES.some((r) => r.from === saved)) pick.value = saved;",
+      "  let saved = null;",
+      "  try { saved = localStorage.getItem(STORE); } catch {}",
+      "  const known = saved === '' || RANGES.some((r) => r.from === saved);",
+      "  pick.value = known ? saved : RANGES[RANGES.length - 1].from;",
       "  pick.addEventListener('change', () => {",
       "    try { localStorage.setItem(STORE, pick.value); } catch {}",
       "    apply(pick.value);",
       "  });",
       "  label.appendChild(pick);",
       "  bar.prepend(label);",
+      "  const reveal = () => {",
+      "    const at = document.getElementById(decodeURIComponent(location.hash.slice(1)));",
+      "    const tags = [];",
+      "    for (let el = at; el; el = el.parentElement)",
+      "      if (el.matches('.build[data-ranges]')) tags.push(el.dataset.ranges);",
+      "    if (pick.value === '' || tags.every((t) => holds(t, pick.value))) return;",
+      "    const last = RANGES.findLast((r) => tags.every((t) => holds(t, r.from)));",
+      "    if (last === undefined) return;",
+      "    pick.value = last.from;",
+      "    apply(pick.value);",
+      "    at.scrollIntoView();",
+      "  };",
       "  apply(pick.value);",
+      "  reveal();",
+      "  window.addEventListener('hashchange', reveal);",
       "});",
       "",
     ].join("\n"),

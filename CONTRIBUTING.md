@@ -285,8 +285,9 @@ its patches.
 
 Nothing committed is generated from the definitions, so nothing can fall behind
 what it is drawn from. A book sets what the definitions give at marks in the
-chapters: each system's messages, with every layout each has in the season, at
-its chapter's `<!-- messages -->` line, the channels at Transport's
+chapters: links to each system's messages at its chapter's
+`<!-- messages -->` line, with every layout each has in the season on a page
+that follows the chapter, the channels at Transport's
 `<!-- channels -->` and the family headers at Messages' `<!-- families -->`.
 Its appendices give the structs, each patch's builds, notes and live checks and
 how it differs from the patch before it, and an index of messages. A book

@@ -90,8 +90,6 @@ function rangeName(r: Ranged): string {
 const revisionAt = (m: MessageFile, build: string): Revision | undefined =>
   m.revisions.find((r) => covers(r, build));
 
-// A note's first sentence; "What a server sends to do something" becomes
-// "Do something", and any other opening is kept whole.
 // A note's first sentence, whole: cut down to its verb, a "What a server
 // sends to …" sentence leaves "or to" and "it" with nothing to lean on.
 const firstSentence = (note = ""): string => {
@@ -152,12 +150,29 @@ function spanName(some: readonly Ranged[], all: readonly Ranged[]): string {
 const anchorOf = (message: string): string =>
   `message-${message.toLowerCase()}`;
 
+// The messages whose layouts run so long that each has a page of its own in a
+// book, rather than a section among its system's messages.
+const OWN_PAGE: readonly string[] = [
+  "ClientEvent",
+  "DeathHistory",
+  "VersionSync",
+  "WorldEvent",
+];
+// The page a system's messages are on, and the page of a message that has one
+// to itself, each without its extension.
+const messagesPage = (system: string): string => `${system}-messages`;
+const ownPage = (message: string): string =>
+  message.replace(/(?<!^)([A-Z])/g, "-$1").toLowerCase();
+
 export {
   by,
   checked,
   firstSentence,
   messages,
+  OWN_PAGE,
   anchorOf,
+  messagesPage,
+  ownPage,
   rangeName,
   revisionAt,
   spanName,

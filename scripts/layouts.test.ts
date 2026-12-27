@@ -333,15 +333,15 @@ describe("layouts the books show", () => {
         let message: (typeof messages)[number] | undefined;
         for (let i = 0; i < ls.length; i++) {
           const t = ls[i]?.text ?? "";
-          const m = /^### `([A-Za-z0-9]+)` \{#message-/.exec(t);
+          const m = /^#{1,2} `([A-Za-z0-9]+)` \{#message-/.exec(t);
           if (m) message = messages.find((x) => x.message === m[1]);
-          if (!t.startsWith("#### In ") || message === undefined) continue;
+          if (!/^#{2,3} In /.test(t) || message === undefined) continue;
           const depth = ls[i]?.tags.length ?? 0;
           let j = i + 1;
           while (
             j < ls.length &&
             (ls[j]?.tags.length ?? 0) >= depth &&
-            !/^#{3,4} /.test(ls[j]?.text ?? "")
+            !/^#{1,3} /.test(ls[j]?.text ?? "")
           )
             j++;
           const msg = message;
@@ -463,7 +463,7 @@ describe("the structs appendix", () => {
   }, 300_000);
 });
 
-// Review 28: generated parts show a value a note names by its name, list no
+// Generated parts show a value a note names by its name, list no
 // passage on the patches page whose twin with the same text holds on the other
 // side of the edge, quote no bare list number as a passage's opening, and lead
 // the family headers with the `remaining` rule only where a header uses it.
@@ -511,7 +511,7 @@ describe("generated parts read as text", () => {
   }, 300_000);
 });
 
-// Review 29 (D11, D14): a patches line names what the other side of the edge
+// A patches line names what the other side of the edge
 // does not hold, in words: no quoted heading or table source, no dash runs.
 describe("the patches page names passages in words", () => {
   test("no quote the other side holds, and no raw Markdown", () => {
@@ -545,7 +545,7 @@ describe("the patches page names passages in words", () => {
         const units = heldUnits(chapter, other);
         const ours = heldUnits(chapter, here);
         const heading = /^the section “(.*)”$/.exec(named);
-        // Review 30 (R30-4): a named row stands on the side that holds it,
+        // A named row stands on the side that holds it,
         // not on the other, and is never a table's head.
         const row =
           /^the row for “(.*?)” in the table under “.*?”, reading (“.*”)$/.exec(
@@ -595,7 +595,7 @@ describe("the patches page names passages in words", () => {
   }, 300_000);
 });
 
-// Review 30 (R30-5): a note or layout line for a message names a range that
+// A note or layout line for a message names a range that
 // holds the message: for one recorded again, the last range before that holds
 // it, not the range just before.
 describe("the patches page compares a message with a range that holds it", () => {

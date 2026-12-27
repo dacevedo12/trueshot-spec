@@ -7,9 +7,12 @@
 // This writes, for each season, the parts of its book drawn from the
 // definitions, under dist/parts/<season>/:
 //   about.md     the season's patches and their builds
-//   channels.md, families.md, messages/<system>.md and structs.md
-//                every channel, family header, message and struct, with each
-//                layout it has, for the chapters that use them
+//   channels.md, families.md and structs.md
+//                every channel, family header and struct, with each layout it
+//                has
+//   messages/    each system's messages, with each layout they have, and a
+//                page for each message too long to sit among them
+//   lists/       each system's messages by name, for the end of its chapter
 //   patches.md   each patch: its checks, and how it differs from the one before
 //   index.md     every message by name
 // scripts/book.ts then puts each season's book together as an mdBook under
@@ -49,6 +52,9 @@ import {
   rangeName,
   revisionAt,
   spanName,
+  OWN_PAGE,
+  messagesPage,
+  ownPage,
 } from "./tables.ts";
 
 const ROOT = join(import.meta.dir, "..");
@@ -417,14 +423,18 @@ function carriage(
 }
 
 // The parts of a book drawn from the definitions: the channels, for the
-// Transport chapter; the family headers, for the Messages chapter; each
-// system's messages, for the system's chapter; and the structs they hold, for
-// an appendix of their own.
+// Transport chapter; the family headers, for the Messages chapter; the pages
+// of each system's messages, which follow its chapter; and the structs they
+// hold, for an appendix of their own.
 interface Layouts {
   readonly channels: string[];
   readonly protocol: string[];
   readonly families: string[];
-  readonly systems: ReadonlyMap<string, string[]>;
+  // Each page of messages, by name: a system's, and that of a message with a
+  // page to itself.
+  readonly pages: ReadonlyMap<string, string[]>;
+  // Each system's messages by name, for the end of its chapter.
+  readonly lists: ReadonlyMap<string, string[]>;
   readonly structs: string[];
 }
 const protocolRevisions = json<{
@@ -486,6 +496,28 @@ const tagOf = (here: readonly Ranged[]): string => {
 };
 const opened = (here: readonly Ranged[]): string =>
   `<div class="build" data-ranges="${tagOf(here)}">`;
+
+// What a page says at the ranges where nothing on it holds.
+const absent = (none: readonly Range[], text: string): string[] =>
+  none.length === 0
+    ? []
+    : [
+        "",
+        opened(none),
+        "",
+        `> **In ${spanName(none, ranges)}**`,
+        ">",
+        `> ${text}`,
+        "",
+        "</div>",
+      ];
+// What a message is for, in the first sentence of its note, as HTML.
+const purposeOf = (m: (typeof messages)[number]): string =>
+  `${firstSentence(noted(m))}.`
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/`([^`]+)`/g, "<code>$1</code>");
 
 // Where each message's layout for a range sits in its book, for the map of
 // each range.
@@ -583,7 +615,8 @@ function layoutsParts(season: readonly Range[]): Layouts {
       if (f.type === "array") hold([f.items]);
     }
   };
-  const bySystem = new Map<string, string[]>();
+  const messagePages = new Map<string, string[]>();
+  const lists = new Map<string, string[]>();
   for (const system of systems) {
     // In the order the chapter first names them, then the rest by name.
     const prose = readFileSync(join(ROOT, "spec", `${system}.md`), "utf8");
@@ -599,16 +632,56 @@ function layoutsParts(season: readonly Range[]): Layouts {
         (a, b) =>
           at(a.message) - at(b.message) || a.message.localeCompare(b.message),
       );
-    const lines: string[] = [
+    if (own.length === 0) {
+      lists.set(system, []);
+      continue;
+    }
+    const title = titles.get(system) ?? system;
+    const shared: string[] = [
+      `# ${title}: message layouts`,
       "",
-      "Each message of this system in this book, with each layout it has across the book's patches and every note its definition carries. A layout is the message's body, after the header its channel's family puts in front (see [Messages](messages.md)).",
+      `Each message of [${title}](${system}.md), with each layout it has across the book's patches. A layout is the message's body, after the header its channel's family puts in front (see [Messages](messages.md)).`,
+      ...absent(
+        season.filter((r) =>
+          own.every((m) => revisionAt(m, r.from) === undefined),
+        ),
+        "Other ranges of this book have messages of this system, and this one has none.",
+      ),
+    ];
+    const list: string[] = [
+      "",
+      `Each message below links to its layouts, on [the page of this chapter's layouts](${messagesPage(system)}.md) or a page of its own.`,
+      "",
+      "<ul>",
     ];
     for (const m of own) {
+      const alone = OWN_PAGE.includes(m.message);
+      const here = within(m.revisions, season).flatMap((x) => x.here);
+      const page = alone ? ownPage(m.message) : messagesPage(system);
+      list.push(
+        `<li class="build" data-ranges="${tagOf(here)}"><a href="${page}.md#${anchorOf(m.message)}"><code>${m.message}</code></a>: ${purposeOf(m)}</li>`,
+      );
+      const depth = alone ? "#" : "##";
+      const lines: string[] = alone ? [] : shared;
+      if (alone) {
+        messagePages.set(page, lines);
+        shared.push(
+          "",
+          opened(here),
+          "",
+          `\`${m.message}\` has [a page of its own](#${anchorOf(m.message)}).`,
+          "",
+          "</div>",
+        );
+      } else lines.push("", opened(here), "");
       lines.push(
-        "",
-        opened(within(m.revisions, season).flatMap((x) => x.here)),
-        "",
-        `### \`${m.message}\` {#${anchorOf(m.message)}}`,
+        `${depth} \`${m.message}\` {#${anchorOf(m.message)}}`,
+        ...(alone
+          ? absent(
+              season.filter((r) => !here.includes(r)),
+              "Other ranges of this book have this message, and this one does not.",
+            )
+          : []),
         ...[noted(m)].filter((n) => n !== "").flatMap((n) => ["", n]),
         "",
         `[Definition](${repo}schema/messages/${m.file}).`,
@@ -636,7 +709,7 @@ function layoutsParts(season: readonly Range[]): Layouts {
           "",
           opened(here),
           "",
-          `#### ${inRanges(here, season)} {#${anchor}}`,
+          `${depth}# ${inRanges(here, season)} {#${anchor}}`,
           "",
           ...carriage(rs, season),
           ...[noted(r)].filter((n) => n !== "").flatMap((n) => ["", n]),
@@ -660,9 +733,11 @@ function layoutsParts(season: readonly Range[]): Layouts {
           "</div>",
         );
       }
-      lines.push("", "</div>");
+      if (!alone) lines.push("", "</div>");
     }
-    bySystem.set(system, own.length === 0 ? [] : lines);
+    list.push("</ul>");
+    messagePages.set(messagesPage(system), shared);
+    lists.set(system, list);
   }
   const structLines: string[] = [
     "# Structs {#appendix-structs}",
@@ -772,7 +847,8 @@ function layoutsParts(season: readonly Range[]): Layouts {
     channels,
     protocol,
     families,
-    systems: bySystem,
+    pages: messagePages,
+    lists,
     structs: structLines,
   };
 }
@@ -1511,6 +1587,8 @@ function aboutPart(season: readonly Range[]): string[] {
   const first = season[0];
   const last = season[season.length - 1];
   return [
+    "The pages open on the last patch of the book. The picker in the bar shows another one, or every build at once.",
+    "",
     `This book covers client builds from ${first?.from ?? ""} up to, not including, ${last?.until ?? "the end"}, in ${season.length === 1 ? "one range" : `${season.length} ranges`}. Every build in a range is held to the same facts.`,
     "",
     ...patchRows(season),
@@ -1528,8 +1606,10 @@ for (const s of held) {
   put(`${s.folder}/protocol.md`, layouts.protocol);
   put(`${s.folder}/families.md`, layouts.families);
   put(`${s.folder}/structs.md`, layouts.structs);
-  for (const [system, lines] of layouts.systems)
-    put(`${s.folder}/messages/${system}.md`, lines);
+  for (const [page, lines] of layouts.pages)
+    put(`${s.folder}/messages/${page}.md`, lines);
+  for (const [system, lines] of layouts.lists)
+    put(`${s.folder}/lists/${system}.md`, lines);
   put(`${s.folder}/patches.md`, patchesPart(own));
   put(`${s.folder}/index.md`, indexPart(own));
 }
