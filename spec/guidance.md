@@ -131,8 +131,8 @@
 > **In 4.4–4.20**
 >
 > A client is in the tutorial where `VersionSync` names the mode TUTORIAL, in
-> any case, and the data the client installs for the map turns the tutorial
-> on. Of the maps, only map 12's data does.
+> any letter case, and the data the client installs for the map turns the
+> tutorial on. Of the maps, only map 12's data does.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.21 -->
 

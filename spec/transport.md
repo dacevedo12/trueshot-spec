@@ -49,9 +49,6 @@ Each range has its own header, below with the constants it is read under. A
 server MUST use the layout of the version it serves, because a client
 establishes no connection under any other layout.
 
-A header built from the schema is necessary to reach a client, and not
-sufficient on its own.
-
 `conformance/vectors/transport` holds a header with a sent time and one
 without.
 
@@ -62,11 +59,7 @@ its range. A server MUST NOT send a shorter datagram.
 
 ## The connect command
 
-<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–4.20**
->
-> A server's verify connect MUST state the channel count, and the throttle interval, acceleration and deceleration that the connect command carried: a client abandons a connection whose verify connect states anything else.
+A server's verify connect MUST state the channel count, and the throttle interval, acceleration and deceleration that the connect command carried: a client abandons a connection whose verify connect states anything else.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.151, from 3.03.0.198 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306 -->
@@ -176,14 +169,17 @@ argument.
 > **In 0.8.13.26–0.9.22.13**
 >
 > Where the argument is shorter than sixteen characters, the rest of the key is
-> undefined, and no server can know it: the key MUST be sixteen characters or
-> more.
+> undefined, and no server can know it: whoever starts a client MUST give it a
+> key of sixteen characters or more.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
 > **In 1.0.0.126**
 >
-> An argument longer than sixteen characters holds the key in base64, and the key is the first sixteen bytes it decodes to. In a player's launch, such an argument MUST decode to at least 15 bytes: on a shorter decoding a client fails as it starts.
+> An argument longer than sixteen characters holds the key in base64, and the
+> key is the first sixteen bytes it decodes to. Such an argument, given to join
+> a match as a player, MUST decode to at least 15 bytes: on a shorter decoding
+> the client fails as it starts.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.132, from 1.0.0.133 up to 1.0.0.140,
      from 1.0.0.141 up to 3.11.0.306, from 4.4.0.1858 up to 4.21.0.0 -->
@@ -196,7 +192,9 @@ argument.
 
 > **In 1.0.0.132, 1.0.0.140**
 >
-> An argument longer than sixteen characters holds the key in base64, and the key is the first sixteen bytes it decodes to. Such an argument MUST decode to at least 15 bytes: on a shorter decoding a client fails as it starts.
+> An argument longer than sixteen characters holds the key in base64, and the
+> key is the first sixteen bytes it decodes to. Such an argument MUST decode to
+> at least 15 bytes: on a shorter decoding the client fails as it starts.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.133, from 1.0.0.150 up to 3.04.0.78,
      from 4.17.0.233 up to 4.21.0.0 -->

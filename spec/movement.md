@@ -5,8 +5,8 @@ which is where the unit is and the last where it is going.
 
 ## Coordinates
 
-A path names one axis of the ground plane and then the other, and carries no
-height (see [Space](space.md)).
+A path gives each point as x and then z, and carries no height (see
+[Space](space.md)).
 
 <!-- holds from 0.8.13.26 up to 1.0.0.75 -->
 
@@ -220,6 +220,13 @@ height (see [Space](space.md)).
 >
 > [Vision](vision.md) says when `EnterSight` states a unit's path, or its place and facing while it stands.
 
+<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+
+> **In 4.20**
+>
+> The `gravity` of a [`SpeedParams`](../schema/types/SpeedParams.json) is in
+> units of 150 world units a second squared, as that of `PathWithSpeed` is.
+
 <!-- holds from 1.0.0.83 up to 4.21.0.0 -->
 
 > **In 1.0.0.83–4.20**
@@ -230,10 +237,11 @@ height (see [Space](space.md)).
 
 > **In 1.0.0.86–4.20**
 >
-> A path is read into points by taking the first as it stands and then, for
-> each point after it, taking each coordinate either as it stands or by adding
-> the step to the coordinate of the point before. The point before means as
-> that point resolved, not what the wire carried for it.
+> A path is read into points by taking the first as it stands and then, for each
+> point after it, taking each coordinate either as it stands or as a difference
+> the path carries, added to the same coordinate of the point before. The
+> coordinate added to is the one the point before resolved to, not what the wire
+> carried for that point.
 
 <!-- holds from 1.0.0.83 up to 4.21.0.0 -->
 
@@ -246,8 +254,6 @@ height (see [Space](space.md)).
 > **In 0.9.25.24–3.10, 3.13–4.20**
 >
 > ## What a group can carry
->
-> What the movements of a group can carry.
 
 <!-- holds from 0.9.25.24 up to 3.11.0.306, from 3.13.0.399 up to 4.5.0.260,
      from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
@@ -282,7 +288,8 @@ height (see [Space](space.md)).
 
 > **In 3.10**
 >
-> A client also sends `MoveOrder` of kinds 13 and 14, for clicks made while its champion is under a special kind of control. What starts that is not recorded.
+> A client also sends `MoveOrder` of kinds 13 and 14, for clicks made while its
+> champion is under a special kind of control.
 
 <!-- holds from 1.0.0.86 up to 4.21.0.0 -->
 
@@ -350,18 +357,12 @@ height (see [Space](space.md)).
 >
 > A receiving end remembers one token for each unit. A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141 -->
-
-> **In 1.0.0.126, 1.0.0.140**
->
-> Whether the token a receiving end remembers for a unit begins at zero is not
-> recorded.
-
 <!-- holds from 1.0.0.96 up to 1.0.0.111, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.150 up to 4.21.0.0 -->
 
 > **In 1.0.0.96–1.0.0.110, 1.0.0.132, 1.0.0.150–4.20**
 >
-> The token a receiving end remembers for a unit begins at zero.
+> A movement can carry a token beside the unit, and the one a receiving end
+> remembers for a unit begins at zero.
 
 <!-- holds from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
@@ -551,25 +552,17 @@ sends back.
 >
 > ## Marking the ground
 >
-> How the ground is marked.
->
 > `NavigationFlags` marks the ground within circles.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.111, from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111,
+     from 1.0.0.126 up to 1.0.0.127,
+     from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 1.0.0.110, 3.10**
+> **In 1.0.0.110, 1.0.0.126, 3.10**
 >
 > A server MAY send `NavigationFlags`. Once the map's ground grid is loaded, a
 > client replaces the circles it holds with those it carries, and answers with
 > its `syncId`; before then it takes nothing and does not answer.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> A server MAY send `NavigationFlags`. Once its navigation grid exists, a client
-> replaces the circles it holds with those it carries, and answers with its
-> `syncId`; before then it takes nothing and does not answer.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -577,8 +570,8 @@ sends back.
 >
 > A server MAY send `NavigationFlags`. Once the map's ground grid is loaded, a
 > client replaces the circles it holds with those it carries, skipping any whose
-> radius is 1000 or more, and answers with its `syncId`; before then it takes
-> nothing and does not answer.
+> radius is 1000 world units or more, and answers with its `syncId`; before then
+> it takes nothing and does not answer.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -602,11 +595,5 @@ sends back.
 >
 > A server MUST NOT send `NavigationFlags`: a client whose map's ground data is
 > loaded fails on the first one a match brings.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> The `gravity` of a [`SpeedParams`](../schema/types/SpeedParams.json) is in the unit `PathWithSpeed` states its own in: 150 world units a second squared.
 
 <!-- messages -->

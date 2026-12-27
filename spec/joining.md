@@ -103,7 +103,13 @@ proof under that key.
 >
 > A client given one argument holding `.rofl` plays that replay; given fewer than four otherwise, it shows an error naming how many it was given. One whose fourth argument holds `.rofl` plays that replay, and one whose command line holds `.rep` anywhere plays a replay rather than connecting.
 >
-> Playing a replay, in this book, is any of five start-ups: a command line holding `.rep` anywhere, which a client checks first and which also ends it when the match ends; exactly one argument holding `.rofl`; a fourth argument holding `.rofl`; a fourth argument holding the word `spectator`, which follows the match live; or a fourth argument holding the word `replay`. Each shows the match through the spectator interface, and none as its player would see it.
+> A client plays a match back, rather than playing in it, after any of five
+> start-ups: a command line holding `.rep` anywhere, which a client checks
+> first, and after which the client ends when the match does; exactly one
+> argument holding `.rofl`; a fourth argument holding `.rofl`; a fourth argument
+> holding the word `spectator`, which follows the match live; or a fourth
+> argument holding the word `replay`. Each shows the match through the spectator
+> interface, and none as its player would see it.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -154,17 +160,12 @@ A client's first payload is `Register`, on the registration channel.
 >
 > A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 4.20**
->
-> Whether a client waits 30 seconds for the `Registered` naming its own player id, then offers its player to wait another 30 seconds or to give up, and leaves on giving up, is not recorded.
-
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
 > **In 4.5–4.16**
 >
-> A client uses which client id stands for which player for names, sides and loading cards.
+> A client goes by the pairs `Registered` gives it, of a client id and a player
+> id, for names, sides and loading cards.
 
 <!-- holds from 3.10.0.237 up to 4.18.0.271 -->
 
@@ -177,7 +178,9 @@ A client's first payload is `Register`, on the registration channel.
 
 > **In 4.4, 4.17**
 >
-> A client uses which client id stands for which player for names, sides and loading cards. It takes a `Registered` whenever it arrives, while loading or in play.
+> A client goes by the pairs `Registered` gives it, of a client id and a player
+> id, for names, sides and loading cards. It takes a `Registered` whenever it
+> arrives, while loading or in play.
 
 ## Asking whether a server is ready
 
@@ -196,8 +199,8 @@ further.
 
 > **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.6, 3.10, 3.13, 4.4, 4.17–4.20**
 >
-> A client then sends `QueryStatus` over and over until a `QueryStatusAnswer`
-> says the server is ready.
+> Once registered, a client sends `QueryStatus` over and over until a
+> `QueryStatusAnswer` says the server is ready.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -263,7 +266,8 @@ further.
 
 > **In 3.10–4.20**
 >
-> A card draws a seat's `icon`, and icon 0 for a negative number.
+> A seat's card on the loading screen draws the seat's `icon`, and icon 0 for a
+> negative number.
 
 <!-- holds from 3.13.0.399 up to 4.21.0.0 -->
 
@@ -275,11 +279,12 @@ further.
 
 > **In 4.4–4.17**
 >
-> A client never compares the two otherwise: the message's
-> build text appears only in that notice. `agreement.matched` changes some of
-> what chat and the options offer, and nothing about loading. A server leaves
-> `reportsToFile` and `reportingReady` clear, since they have a client write
-> metrics to a file of its own and report to the addresses the message carries.
+> A client never compares its own build text with the one `VersionSync` carries:
+> the message's text appears only in the notice a clear `agreement.buildMatches`
+> brings. `agreement.matched` changes some of what chat and the options offer,
+> and nothing about loading. A server leaves `reportsToFile` and
+> `reportingReady` clear, since they have a client write metrics to a file of
+> its own and report to the addresses the message carries.
 >
 > No bit of `features` is needed for a match to load, and a match with every
 > bit
@@ -312,13 +317,6 @@ further.
 > **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.6, 3.10, 3.13, 4.17, 4.20**
 >
 > Straight after `VersionSync`, a client sends `JoinSide` on the roster channel.
-
-<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 3.03**
->
-> Whether a client sends `JoinSide` on the roster channel straight after
-> `VersionSync` is not recorded.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.87,
      from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
@@ -384,8 +382,7 @@ further.
 
 > **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.20**
 >
-> A client reports how far loading has got with `LoadingProgress`, repeatedly
-> through loading.
+> A client sends `LoadingProgress` repeatedly through loading.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260,
      from 4.17.0.233 up to 4.18.0.271 -->
@@ -406,7 +403,7 @@ further.
 >
 > A client goes on reporting after its progress reaches 100, until play begins.
 
-A client waits on no other seat.
+No client's loading waits on another seat's.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,
@@ -451,7 +448,9 @@ A client waits on no other seat.
 
 > **In 1.0.0.96–3.12, 3.14–4.17**
 >
-> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
+> The loading screen shows a card for each player: it takes its place on the
+> screen from the place of the player's seat in the `Roster`, and its name from
+> that player's `SeatName`.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -537,7 +536,9 @@ A client waits on no other seat.
 
 > **In 3.13**
 >
-> A player's card takes its place on the screen from that seat's place in the `Roster`, and its name from that player's `SeatName`.
+> The loading screen shows a card for each player: it takes its place on the
+> screen from the place of the player's seat in the `Roster`, and its name from
+> that player's `SeatName`.
 >
 > The registration answers (`Registered`) pair each player with a client id, and the latest `SeatLoadProgress` for that client gives the card its progress and its ping. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
@@ -583,13 +584,12 @@ A client waits on no other seat.
 >
 > Between the two rows, where both have a card, a client shows the two sides'
 > team names, each as its tag in square brackets, a space and its name, and
-> nothing for a side whose name is empty: names `Team 1` and `Team 2` under
-> tags
+> nothing for a side whose name is empty: names `Team 1` and `Team 2` under tags
 > `T1` and `T2` show as `[T1] Team 1` and `[T2] Team 2` either side of the
-> versus
-> emblem. A tip set in `VersionSync` to show on the loading screen takes their
-> place for its duration, and then they appear. The match's variants can give
-> the screen a background picture of their naming; with none, it has none.
+> versus emblem. A tip set in `VersionSync` to show on the loading screen takes
+> their place for its duration, and then they appear. A variant named in
+> `VersionSync` can give the screen a background picture named for it; with no
+> variant, the screen has none.
 >
 > A card shows one badge: the ally badge for the card's own side, otherwise
 > the enemy badge, each drawn where it is one of the badges the client's own
@@ -619,7 +619,8 @@ A client waits on no other seat.
 
 > **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.140–3.6, 3.10, 3.13, 4.17, 4.20**
 >
-> Once a character is settled, a client sends `CharacterSelected`, once.
+> A client sends `CharacterSelected` once, when the character its player plays
+> is settled.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
@@ -662,24 +663,15 @@ A client waits on no other seat.
 > Before `CharacterSelected`, a client drops only what [Units](units.md) says it
 > drops.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306,
+     from 3.13.0.399 up to 3.14.0.700 -->
 
-> **In 3.10**
+> **In 3.10, 3.13**
 >
 > Until it sends `CharacterSelected`, a client drops every message but
 > `VersionSync`, `QueryStatusAnswer`, `MatchIdentity`, `SeatLoadProgress`, `GameEnded` and `ModuleData`, apart from what arrives on the registration and roster channels,
 > and keeps nothing it drops for later. A server MUST NOT send any of the spawn
 > run before `CharacterSelected` arrives.
-
-<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
-
-> **In 3.13**
->
-> Until it sends `CharacterSelected`, a client drops every message but
-> `VersionSync`, `QueryStatusAnswer`, `MatchIdentity`, `SeatLoadProgress`,
-> `GameEnded` and `ModuleData`, apart from what arrives on the registration and
-> roster channels, and keeps nothing it drops for later. A server MUST NOT send
-> any of the spawn run before `CharacterSelected` arrives.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -808,7 +800,8 @@ A run carries:
 
 Within the run, the message that creates a unit comes before any other that names it (see [Ordering](ordering.md)).
 
-A run MUST carry at least the `CreateChampion` carrying the client's own client id, and `SpawnEnd`.
+In a run a server MUST send at least the `CreateChampion` carrying the client's
+own client id, and `SpawnEnd`.
 
 <!-- holds from 1.0.0.119 up to 4.21.0.0 -->
 
@@ -820,7 +813,9 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 1.0.0.126–4.20**
 >
-> `SpellCooldown` goes out in the run for each spell of a champion: of the clients that play, only that champion's own is sent it. `ItemAdded` goes out for each item a champion starts with, in the run or right after it.
+> In the run, a server sends a `SpellCooldown` for each spell of each champion;
+> of the clients that play, only the champion's own is sent it. `ItemAdded` goes
+> out for each item a champion starts with, in the run or right after it.
 
 <!-- holds from 4.9.0.239 up to 4.21.0.0 -->
 
@@ -846,7 +841,9 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
-> Given only those, a client still enters play, showing its champion's health and resource; [Vision](vision.md) says when it draws the champion on the field.
+> Given a run of only the `CreateChampion` carrying its own client id and
+> `SpawnEnd`, a client still enters play, showing its champion's health and
+> resource; [Vision](vision.md) says when it draws the champion on the field.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.24, from 0.9.25.36 up to 1.0.0.25,
      from 1.0.0.61 up to 1.0.0.74, from 1.0.0.75 up to 1.0.0.86,
@@ -859,13 +856,18 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 
 > **In 0.9.22.14–0.9.25.23, 0.9.25.36–1.0.0.24, 1.0.0.61–1.0.0.73, 1.0.0.75–1.0.0.85, 1.0.0.97–1.0.0.109, 1.0.0.111–1.0.0.125, 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139, 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 3.04–3.5, 3.7–3.9, 3.11–3.12, 3.14–4.3, 4.5–4.16, 4.18–4.19**
 >
-> Given only those, a client still enters play, showing its champion's health and resource.
+> Given a run of only the `CreateChampion` carrying its own client id and
+> `SpawnEnd`, a client still enters play, showing its champion's health and
+> resource.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.147 up to 1.0.0.148, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 4.11.0.386, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.147, 1.0.0.150, 3.03, 3.8, 3.10–4.10, 4.17, 4.20**
 >
-> When `SpawnEnd` arrives, a client destroys every turret of the map that no `CreateTurret` named. Before `SpawnEnd`, a server MUST send `CreateTurret` for each turret still standing, and it sends a client that starts afresh in a match under way nothing for one that fell.
+> When `SpawnEnd` arrives, a client destroys every turret of the map that no
+> `CreateTurret` named. Before `SpawnEnd`, a server MUST send `CreateTurret` for
+> each turret still standing; to a client that starts afresh in a match under
+> way, it sends nothing for a turret that has fallen.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -898,12 +900,6 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 >
 > ## Starting play
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
->
-> A client sends `ClientReady` after `SpawnEnd`.
-
 <!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.127,
      from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
@@ -915,6 +911,17 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 > **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.127,
+     from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
+     from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
+     from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
+     from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.17**
+>
+> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
@@ -952,23 +959,6 @@ A run MUST carry at least the `CreateChampion` carrying the client's own client 
 > **In 3.13**
 >
 > A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0. [Leaving and coming back](match.md#leaving-and-coming-back) says what a client whose connection drops before play begins does.
-
-<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
-
-> **In 0.8.13.26–0.9.22.13**
->
-> A client sends `ClientReady` as soon as `SpawnEnd` arrives.
-
-<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
-     from 1.0.0.86 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.127,
-     from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
-     from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
-     from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
-     from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.17**
->
-> A client sends `ClientReady` as soon as `SpawnEnd` arrives, which is after its answers to the run's batches, since it answers each batch as soon as it arrives.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 

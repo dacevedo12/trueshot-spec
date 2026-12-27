@@ -54,12 +54,12 @@
 >
 > ## What marks a watching client
 >
-> Nothing it registers with does. A watching client was started to watch, given the
-> word `spectator` where a player's client is given its server's address. Its key
-> can be given as more than 16 characters of base64: the first 24 bytes it
-> encodes, deciphered as Blowfish ECB under the match number written out, give
-> the key as their first 16 bytes. A player's key is as [Transport](transport.md)
-> says.
+> Nothing a client registers with marks it as watching. A watching client was
+> started to watch, given the word `spectator` where a player's client is given
+> its server's address. Its key can be given as more than 16 characters of
+> base64: the first 24 bytes it encodes, deciphered as Blowfish ECB under the
+> match number written out, give the key as their first 16 bytes. A player's key
+> is as [Transport](transport.md) says.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.141 -->
 
@@ -390,9 +390,9 @@
 > A message is the command, the object and the body (see
 > [Messages](messages.md)).
 
-<!-- holds from 3.11.0.306 up to 4.17.0.233, from 4.18.0.271 up to 4.20.0.315 -->
+<!-- holds from 3.11.0.306 up to 4.17.0.233 -->
 
-> **In 3.11–4.16, 4.18–4.19**
+> **In 3.11–4.16**
 >
 > Where a chunk's records are
 > [`StreamRecord`](../schema/types/StreamRecord.json)s, each is written against the
@@ -405,9 +405,9 @@
 > - its object, from an object difference, as the last record's object plus
 >   that signed difference.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17–4.20**
 >
 > Each record is a [`StreamRecord`](../schema/types/StreamRecord.json),
 > written against the one before it to save space. A reader keeps the last
@@ -419,24 +419,12 @@
 > - its object, from an object difference, as the last record's object plus
 >   that signed difference.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17–4.20**
 >
 > A message is the command, the object and the body, laid out as a game message
 > is (see [Messages](messages.md)).
->
-> Over the connection a chunk's bytes are its records as they stand: not
-> compressed, and enciphered only as every payload on the connection is (see
-> [Transport](transport.md#the-cipher)).
-
-<!-- holds from 4.18.0.271 up to 4.20.0.315 -->
-
-> **In 4.18–4.19**
->
-> Each record is a [`StreamRecord`](../schema/types/StreamRecord.json), written against the one before it to save space.
->
-> A message is the command, the object and the body, laid out as a game message is (see [Messages](messages.md)).
 >
 > Over the connection a chunk's bytes are its records as they stand: not
 > compressed, and enciphered only as every payload on the connection is (see
@@ -462,7 +450,8 @@
 > time zero at once, and the first record with a time above zero sets its clock.
 > It skips a record of command 0 on the events channel.
 >
-> The chunks of setting up carry what a player's client is sent from its version answer on: `VersionSync` first.
+> The chunks of setting up carry what a player's client is sent from
+> `VersionSync` on.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -515,13 +504,15 @@
 
 > **In 3.03**
 >
-> A client joined late goes on after it from the chunk the key frame names, or,
-> where it names none, from the chunk its number implies (see `StreamChunk`).
+> A client that joined late goes on after a key frame from the chunk the key
+> frame names, or, where it names none, from the chunk its number implies (see
+> `StreamChunk`).
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.17, 4.20**
 >
-> A client joined late goes on after it from the chunk the key frame names.
+> A client that joined late goes on after a key frame from the chunk the key
+> frame names.
 
 <!-- messages -->

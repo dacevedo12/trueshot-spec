@@ -164,7 +164,7 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 
 > **In 1.0.0.126–1.0.0.132**
 >
-> A client answers a `VoiceEvent` it cannot play at once.
+> A client answers at once a `VoiceEvent` it cannot play.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 

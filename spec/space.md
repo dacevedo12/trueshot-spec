@@ -97,7 +97,8 @@ A champion carries no facing of its own when created.
 
 > **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17**
 >
-> [The client's data](data.md#what-a-server-reads) says where it begins, and which way it faces where it sets one.
+> [The client's data](data.md#what-a-server-reads) says where a champion begins,
+> and which way it faces where that data sets a facing.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -153,7 +154,8 @@ A champion carries no facing of its own when created.
 
 > **In 1.0.0.126–4.17**
 >
-> For an active prop, the same three fields are a direction vector.
+> For an active prop, one whose `MapProp` has `kind` 0, the same three fields
+> are a direction vector.
 
 ## Maps
 

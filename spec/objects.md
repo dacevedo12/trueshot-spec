@@ -114,7 +114,7 @@ these, it carries it whole, at the width above.
 
 > **In 4.4–4.20**
 >
-> No region id stands for no region.
+> Every region id names a region, 0 included.
 
 ## How they relate
 
@@ -307,13 +307,6 @@ A player is known by a player id.
 >
 > A client finds a seat's client id through its player id.
 
-<!-- holds from 1.0.0.58 up to 1.0.0.61 -->
-
-> **In 1.0.0.58–1.0.0.60**
->
-> Whether a client finds a seat's client id through its player id is not
-> recorded.
-
 A champion carries the client id of the player it belongs to. The
 `CreateChampion` carrying a client's own client id makes that champion the
 client's own.
@@ -330,7 +323,8 @@ client's own.
 
 > **In 1.0.0.96, 1.0.0.126, 1.0.0.140, 3.10, 4.17**
 >
-> A client tells a bot's champion by a byte of its own, not by its client id.
+> A client tells a bot's champion by `CreateChampion`'s `bot`, not by its client
+> id.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -483,7 +477,7 @@ A create message carries a node beside the object's net id.
 > **In 3.03, 3.6**
 >
 > A client applies a `SpawnPet`'s effect and spell level only where the owner's
-> node is its own, and never while playing back.
+> node is its own, and never while it plays back a stream.
 
 <!-- holds from 3.13.0.399 up to 4.21.0.0 -->
 
@@ -710,11 +704,7 @@ Among the identifiers with that top byte are these:
 > | `OrderShop01`                   | 12            |
 > | `orderShop01`                   | 1, 8, 10, 11  |
 
-<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–4.20**
->
-> The `Barracks_T…` names above belong to inhibitors, whatever the name says.
+The `Barracks_T…` names above belong to inhibitors, whatever the name says.
 
 `SpawnFromBarracks` is for putting a minion on the field from a spawn point,
 not from an inhibitor such as `Barracks_T1_C1`.
@@ -748,7 +738,8 @@ A server MUST name each object a map holds by the identifier its name gives, but
 > **In 0.9.25.24–4.20**
 >
 > `CreateTurret` gives a net id to a turret the map already holds, matched by
-> name. Given to a turret that already has one, it gives it a second.
+> name. A `CreateTurret` naming a turret that already has a net id gives that
+> turret a second.
 
 <!-- holds from 1.0.0.119 up to 4.21.0.0 -->
 
@@ -830,7 +821,10 @@ A server MUST name each object a map holds by the identifier its name gives, but
 
 ## What a client holds
 
-A client holds an object from the message that creates it until the message, or the end of its life, that removes it.
+A client holds an object from the message that creates it until a message
+removes it or its life ends. An acting unit is a champion, a minion, a monster,
+a pet, a turret or a map prop: any unit but an inhibitor, a nexus or a spawn
+point.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.140 -->
 
@@ -846,11 +840,7 @@ A client holds an object from the message that creates it until the message, or 
 
 What a map holds, a client holds from the moment it loads the map.
 
-<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–4.20**
->
-> Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says what each message that takes a unit out of view does.
+Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says what each message that takes a unit out of view does.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -866,7 +856,7 @@ What a map holds, a client holds from the moment it loads the map.
 >
 > A new `SpawnPet` for an owner removes that owner's pet before it.
 >
-> An inhibitor `BuildingDied` names is held.
+> A client still holds an inhibitor that `BuildingDied` names.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 3.04.0.78,
@@ -887,7 +877,7 @@ What a map holds, a client holds from the moment it loads the map.
 
 > **In 1.0.0.126**
 >
-> A server removes no champion.
+> No message removes a champion.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -977,7 +967,11 @@ What a map holds, a client holds from the moment it loads the map.
 >
 > How a client's world is rebuilt without loading it again.
 >
-> `SoftReconnect` rebuilds the world of a client that kept it through a drop, in two halves. The first marks every unit, inhibitors aside, and most other objects a server made. The second removes every object still marked. In between, a server sends again each object the client is to keep. Each stage either marks or removes.
+> `SoftReconnect` rebuilds the world of a client that kept it through a drop, in
+> two halves. The first marks every unit, inhibitors aside, and most other
+> objects a server made. The second removes every object still marked. In
+> between, a server sends again each object the client is to keep. The message's
+> `stage` says which half it is.
 
 <!-- holds from 1.0.0.143 up to 4.17.0.233 -->
 
@@ -1070,14 +1064,13 @@ whose own definition says what it does for one.
 > A client fails on a `RegionAttached` whose unit names no unit it holds, and a
 > server MUST NOT send one.
 >
-> Where a message whose header names a net id the client does not hold is one of
-> these, that net id does not decide whether anything happens:
-> `QueryStatusAnswer`, `SpawnStart`, `CreateChampion`, `CreateNeutral`,
-> `CreateTurret`, `SpawnEnd`, `StartGame`, `GameEnded`, `ParticlesCreated`,
-> `KillParticle`, `PingPlaced`, `GoldGained`, `ExperienceGained`,
-> `MissileState`, `StatTick`, `Announcement`, `VersionSync`, `ClockSync`,
-> `ClockConvergence`, `RegionRemoved`, `RegionAttached`, `RegionAdded`,
-> `SpawnUnit`, `ChainTargets`, `CameraAck` and `MatchIdentity`.
+> A message whose header names a net id the client does not hold still acts
+> where it is one of these: `QueryStatusAnswer`, `SpawnStart`, `CreateChampion`,
+> `CreateNeutral`, `CreateTurret`, `SpawnEnd`, `StartGame`, `GameEnded`,
+> `ParticlesCreated`, `KillParticle`, `PingPlaced`, `GoldGained`,
+> `ExperienceGained`, `MissileState`, `StatTick`, `Announcement`, `VersionSync`,
+> `ClockSync`, `ClockConvergence`, `RegionRemoved`, `RegionAttached`,
+> `RegionAdded`, `SpawnUnit`, `ChainTargets`, `CameraAck` and `MatchIdentity`.
 
 <!-- holds from 1.0.0.87 up to 1.0.0.96, from 1.0.0.127 up to 1.0.0.132 -->
 
@@ -1209,7 +1202,9 @@ whose own definition says what it does for one.
 
 > **In 4.20**
 >
-> A particle bound to a unit the client does not hold is kept, and shows once the client holds that unit, unless its group's flags hold 8.
+> A particle of `ParticlesCreated` bound to a unit the client does not hold is
+> kept, and shows once the client holds that unit, unless the bit worth 8 is set
+> in its group's flags.
 
 <!-- holds from 4.4.0.1858 up to 4.17.0.233, from 4.18.0.271 up to 4.21.0.0 -->
 
@@ -1281,8 +1276,7 @@ Every step is worked in 32 bits.
 
 > **In 0.8.13.26–3.13, 4.17–4.20**
 >
-> Only `A` to `Z` change, so `SummonerFlash` and `summonerflash` give one
-> number.
+> `SummonerFlash` and `summonerflash` give one number.
 
 A particle's name includes its extension, so the number comes from
 `global_ss_flash.troy` and not from `global_ss_flash`. The nine bytes

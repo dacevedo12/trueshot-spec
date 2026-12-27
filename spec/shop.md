@@ -180,8 +180,9 @@ Closing the shop sends nothing.
 > **In 1.0.0.132**
 >
 > Opening the shop while a tournament's hold (a `Paused` with `how.tournament`)
-> has the match stopped sends nothing; any other hold, or `GameSpeed` 0 alone,
-> does not stop it.
+> has the match stopped sends nothing; during any other hold, or where
+> `GameSpeed` 0 alone stops the match, opening the shop still sends
+> `TutorialShopOpened`.
 
 <!-- holds from 3.10.0.237 up to 4.21.0.0 -->
 
@@ -210,7 +211,8 @@ sells.
 
 > **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.6, 3.10**
 >
-> A client never asks for an item a player holds only one of and holds already.
+> A client never asks for an item a player can hold only one of and holds
+> already.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.96 up to 1.0.0.97,
@@ -228,9 +230,9 @@ sells.
 
 > **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60**
 >
-> A client asks for an item a player holds only one of even where the player
-> holds it already, and an item that can be used in the shop needs a slot as
-> any other does.
+> A client asks for an item a player can hold only one of even where the player
+> holds it already, and an item that can be used in the shop needs a slot as any
+> other does.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -285,7 +287,9 @@ sells.
 
 > **In 3.03**
 >
-> A client never asks for an item not built from others that a player holds only one of and holds already, but asks for one built from others even where the player holds it already.
+> A client never asks for an item not built from others that a player can hold
+> only one of and holds already, but asks for one built from others even where
+> the player holds it already.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -310,7 +314,7 @@ sells.
 
 > **In 3.13**
 >
-> A client asks for an item built from others that a player holds only one of
+> A client asks for an item built from others that a player can hold only one of
 > even where the player holds it already.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
@@ -319,7 +323,7 @@ sells.
 >
 > A client asks to buy only where shopping is allowed (`ShopEnabled`), with the
 > champion dead or near a shop of its side or a neutral shop. It never asks for
-> an item not built from others that a player holds only one of and holds
+> an item not built from others that a player can hold only one of and holds
 > already. For an item built from others, it asks only where the champion holds
 > a free slot or a part of it, everything the item requires, and gold for what
 > remains. Outside the tutorial it asks whatever the shop lock says; in the
@@ -332,8 +336,8 @@ sells.
 >
 > A client asks to buy only where shopping is allowed (`ShopEnabled`), with the
 > champion near its side's shop, dead, or allowed to shop from anywhere. It
-> never asks for an item not built from others that a player holds only one of
-> and holds already. For an item built from others, it asks only where the
+> never asks for an item not built from others that a player can hold only one
+> of and holds already. For an item built from others, it asks only where the
 > champion holds a free slot or a part of it, everything the item requires, and
 > gold for what remains.
 
@@ -494,19 +498,25 @@ sells.
 >
 > ## Undo
 >
-> Where `VersionSync`'s features set shopUndo, the shop has an undo button, which is enabled while `ShopUndoCount` gives the champion undos to spend. Pressing it sends `ShopUndo`, whatever the count.
+> Where `VersionSync`'s features set `shopUndo`, the shop has an undo button,
+> which is enabled while `ShopUndoCount` gives the champion undos to spend.
+> Pressing it sends `ShopUndo`, whatever the count.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
 >
-> A server answers an undo with `ShopUndoCount` one lower, the champion's whole inventory in `InventorySnapshotOnMap`, and its gold by `Replication`. It sets the count to zero as the chance to undo them ends.
+> A server answers an undo with `ShopUndoCount` one lower, the champion's whole
+> inventory in `InventorySnapshotOnMap`, and its gold by `Replication`. It sets
+> the count to zero as the chance to undo ends.
 
 <!-- holds from 3.9.0.491 up to 4.20.0.315 -->
 
 > **In 3.9–4.19**
 >
-> A server answers an undo with `ShopUndoCount` one lower, the champion's whole inventory in `InventorySnapshot`, and its gold by `Replication`. It sets the count to zero as the chance to undo them ends.
+> A server answers an undo with `ShopUndoCount` one lower, the champion's whole
+> inventory in `InventorySnapshot`, and its gold by `Replication`. It sets the
+> count to zero as the chance to undo ends.
 
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 

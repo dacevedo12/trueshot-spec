@@ -124,7 +124,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 
 > **In 1.0.0.140–4.20**
 >
-> For an inhibitor, a nexus or a spawn point a server sends `EnterSight` with no message and no item in it, ending right after them: 8 bytes in all.
+> For an inhibitor, a nexus or a spawn point a server sends an `EnterSight` that
+> carries no message and no item, and ends after its count of items: 8 bytes in
+> all.
 
 <!-- holds from 1.0.0.74 up to 4.21.0.0 -->
 
@@ -308,19 +310,22 @@ A region is a patch of ground with sight of its own.
 
 > **In 0.8.13.26–3.15**
 >
-> A region granting sight has a client clear its map's cover over it.
+> A region granting sight has a client uncover its map there.
 
 <!-- holds from 4.1.0.171 up to 4.20.0.315 -->
 
 > **In 4.1–4.19**
 >
-> A region of the player's side that gives sight has a client clear its map's cover over it, whether or not `grantSight` is set. A region reveals no hidden unit.
+> A region of the player's side has a client uncover its map there, whether or
+> not `grantSight` is set. A region reveals no hidden unit.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
 >
-> A region of the player's side has a client clear its map's cover over it. One that follows a unit the client holds does so only while that unit is in sight, and never for a unit of side 300. A region reveals no hidden unit.
+> A region of the player's side has a client uncover its map there. One that
+> follows a unit the client holds does so only while that unit is in sight, and
+> never for a unit of side 300. A region reveals no hidden unit.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.18.0.271 -->
@@ -333,8 +338,9 @@ A region is a patch of ground with sight of its own.
 
 > **In 1.0.0.126**
 >
-> A region fastened to a unit with a radius of 3000 or less is blocked by walls,
-> and any other sees over them; nothing in a region chooses this.
+> A region fastened to a unit with a radius of 3000 world units or less is
+> blocked by walls, and any other sees over them; nothing in a region chooses
+> this.
 
 <!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
@@ -347,8 +353,6 @@ A region is a patch of ground with sight of its own.
 > **In 0.9.22.14–4.20**
 >
 > ## Drawing the fog
->
-> How a client's fog of war is drawn.
 
 <!-- holds from 0.9.22.14 up to 1.0.0.98 -->
 
@@ -375,47 +379,26 @@ another, so what a client knows is whatever a server sends it.
 
 > **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140**
 >
-> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist, so a server sends both audiences of `UnitDied` and `FloatingText` under the one command each.
-
-<!-- holds from 0.9.22.14 up to 0.9.25.24, from 0.9.25.36 up to 1.0.0.25,
-     from 1.0.0.61 up to 1.0.0.74, from 1.0.0.75 up to 1.0.0.86,
-     from 1.0.0.87 up to 1.0.0.96, from 1.0.0.97 up to 1.0.0.110,
-     from 1.0.0.111 up to 1.0.0.126, from 1.0.0.127 up to 1.0.0.132,
-     from 1.0.0.133 up to 1.0.0.140 -->
-
-> **In 0.9.22.14–0.9.25.23, 0.9.25.36–1.0.0.24, 1.0.0.61–1.0.0.73, 1.0.0.75–1.0.0.85, 1.0.0.87–1.0.0.95, 1.0.0.97–1.0.0.109, 1.0.0.111–1.0.0.125, 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139**
->
-> `UnitDiedOnMap` and `FloatingTextOnMap` do not exist.
+> A server sends `UnitDied` and `FloatingText` alike to every client that is to
+> know, whether or not it can see the unit.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328 -->
 
 > **In 1.0.0.150, 3.03, 3.6**
 >
-> `UnitDiedOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of `UnitDied`, `FloatingText` and `SpellSlotChanged` under the one command each.
-
-<!-- holds from 1.0.0.151 up to 3.03.0.198, from 3.04.0.78 up to 3.6.0.388 -->
-
-> **In 1.0.0.151–3.02, 3.04–3.5**
->
-> `UnitDiedOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist.
+> A server sends `UnitDied` and `FloatingText` alike to every client that is to
+> know, whether or not it can see the unit, and the one `SpellSlotChanged`
+> serves both the unit's own client and any other it tells.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 3.10, 3.13, 4.4, 4.17**
 >
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and
-> `SpellSlotChangedForOwner` do not exist, so a server sends both audiences of
-> `UnitDied`, `InventorySnapshot`, `FloatingText` and `SpellSlotChanged` under
-> the one command each.
-
-<!-- holds from 3.11.0.306 up to 3.13.0.399, from 3.14.0.700 up to 4.4.0.1858,
-     from 4.5.0.260 up to 4.17.0.233 -->
-
-> **In 3.11–3.12, 3.14–4.3, 4.5–4.16**
->
-> `UnitDiedOnMap`, `InventorySnapshotOnMap`, `FloatingTextOnMap` and `SpellSlotChangedForOwner` do not exist.
+> A server sends `UnitDied`, `InventorySnapshot` and `FloatingText` alike to
+> every client that is to know, whether or not it can see the unit, and the one
+> `SpellSlotChanged` serves both the unit's own client and any other it tells.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -431,8 +414,8 @@ another, so what a client knows is whatever a server sends it.
 > | `FloatingText`      | `FloatingTextOnMap`                   |                            |
 > | `SpellSlotChanged`  |                                       | `SpellSlotChangedForOwner` |
 >
-> A server sends the narrower audience as a message of its own, and sends the
-> wider form only where every client is to know.
+> A server sends a narrower audience the form meant for it, and sends the wider
+> form only where every client is to know.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.141 -->
 
@@ -584,7 +567,7 @@ another, so what a client knows is whatever a server sends it.
 >
 > A server SHOULD send `SpellCooldown`, `SpellCharges` and `GoldGained` about a champion only to the client whose champion it is.
 
-A client also acts on what it is told about a unit it holds but cannot see:
+What a client is told about a unit it holds but cannot see has these effects:
 
 - a particle on a hidden unit is created but not drawn until the unit comes
   into view, unless the particle is bound to a target the client can see;

@@ -58,7 +58,8 @@
 
 > **In 3.10–4.20**
 >
-> A player can call a vote by typing the command whatever `SurrenderAllowed` says, so a server MUST refuse one that comes too early.
+> A player can call a vote by typing the surrender command whatever
+> `SurrenderAllowed` says, so a server MUST refuse one that comes too early.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -77,8 +78,8 @@
 
 > **In 0.9.25.24–4.20**
 >
-> `SurrenderVoteCalled` shows the caller's vote to that side and, where it says
-> the vote opens, opens the vote's panel for that side.
+> `SurrenderVoteCalled` shows the caller's vote to the side voting and, where it
+> says the vote opens, opens the vote's panel for that side.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
@@ -146,18 +147,26 @@
 
 > **In 3.10**
 >
-> A client takes `/equalize` only where the version answer's features turn the commands on. There, outside the tutorial, it also sends `BalanceVoteRefused`, a vote against, as its player types `/noequalize`.
+> A client takes `/equalize` only where `VersionSync`'s features turn the
+> commands on. There, outside the tutorial, it also sends `BalanceVoteRefused`, a vote against, as its
+> player types `/noequalize`.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700, from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 3.13, 4.20**
 >
-> A client takes `/equalize`, as the panel's vote for, only where the version answer's features turn the commands on, and outside the tutorial. There, outside the tutorial, it also sends `BalanceVoteRefused`, a vote against, as its player types `/noequalize`.
+> A client takes `/equalize`, as the panel's vote for, only where
+> `VersionSync`'s features turn the commands on, and outside the tutorial. There
+> it also sends `BalanceVoteRefused`, a vote against, as its player types
+> `/noequalize`.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> A client takes `/equalize` only where the version answer's features turn the commands on, outside the tutorial, and while the vote's panel is up. There, outside the tutorial, it also sends `BalanceVoteRefused`, a vote against, as its player types `/noequalize`.
+> A client takes `/equalize` only where `VersionSync`'s features turn the
+> commands on, outside the tutorial, and while the vote's panel is up. There it
+> also sends `BalanceVoteRefused`, a vote against, as its player types
+> `/noequalize`.
 
 <!-- messages -->

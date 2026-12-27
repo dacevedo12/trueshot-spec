@@ -61,7 +61,7 @@ revision claims that value both ways.
 >
 > ## A container of several messages
 >
-> Payloads that gather several messages.
+> A container is one payload that gathers several messages.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.75 -->
 
@@ -265,10 +265,10 @@ size in bytes, as a literal or as the name of an earlier field. A sending end
 MUST write a struct's fields to fill that size exactly.
 
 **Bits.** A field of one or more bytes divided into named runs, whose widths
-total exactly the bits those bytes hold. No run is wider than 32 bits. The
-bytes form one little endian word whatever the range's byte order, or a big
-endian one where the field says so. Runs are listed from the least significant
-bit upward, and each reads as an unsigned integer of its own width.
+total exactly the bits those bytes hold. No run is wider than 32 bits. The bytes
+form one little endian word, or a big endian one where the field says so. Runs
+are listed from the least significant bit upward, and each reads as an unsigned
+integer of its own width.
 
 **Bit arrays.** A run of the same group of bit runs, repeated a stated number
 of times. The groups follow one another from the low bits of the first byte
@@ -314,7 +314,8 @@ where it has ended, so a message whose sender stops early reads as one whose
 later fields are absent. A sender that stops early MUST stop where a field
 under such a rule begins.
 
-A rule can mark one of its sides `unseen`; that side's layout is the one the
+A rule can carry `unseen`, naming its side, `present` or `absent`, that no
+vector shows. Where that is `present`, the field's layout is still the one the
 field states.
 
 ## A field that travels enciphered
@@ -344,9 +345,9 @@ never overlap. A version no revision of a message covers has no such message: a
 client there neither sends nor takes it, and what a chapter says of it does not
 apply.
 
-A revision covers no version that `schema/protocol.json`, `schema/channels.json`
-and `schema/families.json` do not all describe, because a range none of them
-reaches has no header, no byte order, and no channel to travel on.
+Every version a revision covers is described in `schema/protocol.json`,
+`schema/channels.json` and `schema/families.json` too, which give its header,
+its channels and its families.
 
 ## Names and notes
 
@@ -360,8 +361,8 @@ A field name is unique among the fields beside it, and an item of an array
 never takes the name of a field enclosing it.
 
 Anything in `schema/` carries a note wherever a fact needs words: a revision, a
-field, a run of bits, a value. A note states what the wire carries and what
-each end does. It carries no requirement keyword and says nothing changed.
+field, a run of bits, a value. A note states what the wire carries and what each
+end does.
 
 ## How a message is delivered
 
@@ -376,8 +377,6 @@ states.
 > **In 3.13–4.20**
 >
 > ## Quick chat
->
-> The quick chat feature.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
      from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->

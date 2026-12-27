@@ -10,8 +10,11 @@ headed with ranges, which holds for those alone. What a chapter says of a
 message holds wherever that message has a layout: a build with no layout for a
 message has no such message, and nothing said of it applies there. Where it
 says a client fails, the client stops running. Field layouts are not restated in
-prose: they live in [schema/](../schema/), machine readable, and each system's
-chapter ends with its messages and every layout each has. Where a field's meaning is not recorded, its note says so.
+prose: they live in [schema/](../schema/), machine readable, and in the books
+each system's chapter is followed by its messages with every layout each has.
+Where a field's meaning is not recorded, its note says so. Where a chapter's
+passages on a point leave out the build you serve, the specification does not
+say what that build does there.
 
 The rules of the game are out of scope: how much a spell deals, what an item
 costs, how fast a champion levels. A server decides those; the specification
@@ -56,7 +59,7 @@ Then a match from end to end, which is enough for a client to join and play:
 11. [Vision](vision.md): bringing units into a client's view.
 12. [Movement](movement.md): orders, paths and what their coordinates mean.
 13. [Replication](replication.md): the values of units a server keeps current,
-    which no layout reaches.
+    whose encoding that chapter gives, since no definition in `schema/` does.
 14. [The match](match.md): its clock, holding it, its end, and players leaving
     and coming back.
 

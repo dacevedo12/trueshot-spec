@@ -36,9 +36,9 @@ match from them, and figures from elsewhere disagree with what it shows.
 A client installs its files under one root, with the paths below; an install
 that packs them into archives keeps the same paths inside.
 
-**Buildings.** `LEVELS/Map1/Scene/room.dsc` lists a map's scene objects, one
-line each: a file name and a quality number. Each object's own file sits beside
-it and gives its name.
+**Buildings.** `room.dsc` in a map's scene folder, `LEVELS/Map1/Scene/` for map
+1, lists the map's scene objects, one line each: a file name and a quality
+number. Each object's own file sits beside it and gives its name.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.87,
      from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127,
@@ -62,27 +62,29 @@ names from the files.
 
 > **In 0.9.25.24–1.0.0.86, 1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
-> A client creates no object from a name holding `_FB` either.
+> A client creates no object from a name holding `_FB`.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
 > **In 1.0.0.110**
 >
-> A word an object's path as `room.dsc` lists it holds anywhere, matched with
-> its case, says what the object is, not the name its file gives, the first
-> match winning: a minion spawner's `Spawn_Barracks` is tested before
-> `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
-> turret. A path holding `AIPath`, `_Destroyed` or `_FB` makes no object.
+> What an object is follows from its path as `room.dsc` lists it, not from the
+> name its file gives: a client looks for certain words anywhere in the path,
+> case included, and the first to match wins. A minion spawner's
+> `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and
+> `HQ_` makes a nexus and `Turret` a turret. A path holding `AIPath`,
+> `_Destroyed` or `_FB` makes no object.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.132**
 >
-> A word an object's path as `room.dsc` lists it holds anywhere, matched with
-> its case, says what the object is, not the name its file gives, the first
-> match winning: a minion spawner's `Spawn_Barracks` is tested before
-> `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
-> turret. A path holding `_Destroyed` or `_FB` makes no object.
+> What an object is follows from its path as `room.dsc` lists it, not from the
+> name its file gives: a client looks for certain words anywhere in the path,
+> case included, and the first to match wins. A minion spawner's
+> `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and
+> `HQ_` makes a nexus and `Turret` a turret. A path holding `_Destroyed` or
+> `_FB` makes no object.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306 -->
 
@@ -95,10 +97,10 @@ names from the files.
 
 > **In 0.8.13.26–1.0.0.96, 1.0.0.126, 1.0.0.140–1.0.0.150, 3.10**
 >
-> A word a name holds anywhere says what the object is, not only its opening,
-> the first match winning: a minion spawner's `Spawn_Barracks` is tested before
-> `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a
-> turret.
+> What an object is follows from its name: a client looks for certain words
+> anywhere in the name, not only at its start, and the first to match wins. A
+> minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an
+> inhibitor, and `HQ_` makes a nexus and `Turret` a turret.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -116,7 +118,12 @@ names from the files.
 
 > **In 3.03–3.6**
 >
-> A word an object's path as `room.dsc` lists it holds anywhere, matched with its case, says what the object is, not the name its file gives, the first match winning: a minion spawner's `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and `HQ_` makes a nexus and `Turret` a turret. A path holding `AIPath` makes no object.
+> What an object is follows from its path as `room.dsc` lists it, not from the
+> name its file gives: a client looks for certain words anywhere in the path,
+> case included, and the first to match wins. A minion spawner's
+> `Spawn_Barracks` is tested before `Barracks`, which makes an inhibitor, and
+> `HQ_` makes a nexus and `Turret` a turret. A path holding `AIPath` makes no
+> object.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.97, from 1.0.0.150 up to 3.7.0.328 -->
 
@@ -242,8 +249,8 @@ names from the files.
 > position, rotation and scale (three each) and its bounding box (six); and a
 > 32-bit skin.
 
-**The ground.** A client walks units on `LEVELS/Map1/AIPath.aimesh_ngrid`, a
-binary grid.
+**The ground.** A client walks units on a map's grid, a binary file:
+`LEVELS/Map1/AIPath.aimesh_ngrid` for map 1.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.140 -->
 
@@ -261,9 +268,10 @@ binary grid.
 
 > **In 4.17**
 >
-> The grid's name is the one the mode's navigation setting gives.
+> The grid's file name is the one the match's mode sets for it.
 
-**The figures.** Each is an inibin file: a champion's base statistics in
+**The figures.** Each is an inibin file, a binary format of the client's own
+whose layout is unspecified: a champion's base statistics in
 `DATA/Characters/<Champion>/<Champion>.inibin`; an item, its price among its
 figures, in `DATA/Items/<id>.inibin`; and summoner, item and shared spells in
 `DATA/Spells/<Spell>.inibin`.

@@ -4,19 +4,30 @@
 
 > **In 0.8.13.26–1.0.0.109**
 >
-> How a server puts objects on the field and takes them away: champions, minions, neutral monsters, turrets and pets. What a unit then does is in [Movement](movement.md), [Combat](combat.md) and [Spells](spells.md), and what it is worth in [Replication](replication.md).
+> How a server puts objects on the field and takes them away: champions,
+> minions, neutral monsters, turrets and pets. What a unit then does is in
+> [Movement](movement.md), [Combat](combat.md) and [Spells](spells.md), and the
+> values it carries, its health among them, in [Replication](replication.md).
 
 <!-- holds from 1.0.0.110 up to 3.6.0.388 -->
 
 > **In 1.0.0.110–3.5**
 >
-> How a server puts objects on the field and takes them away: champions, minions, neutral monsters, turrets, pets and props. What a unit then does is in [Movement](movement.md), [Combat](combat.md) and [Spells](spells.md), and what it is worth in [Replication](replication.md).
+> How a server puts objects on the field and takes them away: champions,
+> minions, neutral monsters, turrets, pets and props. What a unit then does is
+> in [Movement](movement.md), [Combat](combat.md) and [Spells](spells.md), and
+> the values it carries, its health among them, in
+> [Replication](replication.md).
 
 <!-- holds from 3.6.0.388 up to 4.21.0.0 -->
 
 > **In 3.6–4.20**
 >
-> How a server puts objects on the field and takes them away: champions, minions, neutral monsters, turrets, pets, markers and props. What a unit then does is in [Movement](movement.md), [Combat](combat.md) and [Spells](spells.md), and what it is worth in [Replication](replication.md).
+> How a server puts objects on the field and takes them away: champions,
+> minions, neutral monsters, turrets, pets, markers and props. What a unit then
+> does is in [Movement](movement.md), [Combat](combat.md) and
+> [Spells](spells.md), and the values it carries, its health among them, in
+> [Replication](replication.md).
 
 <!-- holds from 0.8.13.26 up to 4.4.0.1858, from 4.18.0.271 up to 4.21.0.0 -->
 
@@ -168,7 +179,8 @@ Each kind of object has its own message:
 
 > **In 1.0.0.126**
 >
-> A client builds a prop from the character its `MapProp` names, loading that character from its own files when it has not already.
+> A prop takes its look from the character its `MapProp` names, as the client's
+> own files give it.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306,
      from 4.17.0.233 up to 4.18.0.271 -->
@@ -288,11 +300,5 @@ None of them changes what a player sees.
 > | 1    | Melee  |
 > | 2    | Caster |
 > | 4    | Siege  |
-
-<!-- holds from 1.0.0.119 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 1.0.0.119–4.17, 4.20**
->
-> A side sends out super minions once an inhibitor of the other side has fallen.
 
 <!-- messages -->

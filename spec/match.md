@@ -30,9 +30,8 @@ against.
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> For `StatTick`, the units a client advances gain their health and mana
-> regeneration over that span, up to their maxima; a dead unit does not
-> advance.
+> For `StatTick`, a client gives living units their health and mana regeneration
+> over that span, up to their maxima; a dead unit gains none.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.97,
@@ -47,19 +46,22 @@ against.
 >
 > A client shows the speed `GameSpeed` sets over its champion.
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.140 up to 1.0.0.141,
+<!-- holds from 0.9.25.24 up to 0.9.25.36,
+     from 1.0.0.25 up to 1.0.0.61,
+     from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.133,
+     from 1.0.0.140 up to 1.0.0.141,
      from 1.0.0.150 up to 4.18.0.271 -->
+
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.132, 1.0.0.140, 1.0.0.150–4.17**
+>
+> A client changes nothing it shows for `StatTick`.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 4.18.0.271 -->
 
 > **In 0.9.25.24–0.9.25.35, 1.0.0.140, 1.0.0.150–4.17**
 >
-> No unit advances for `StatTick`, and a client changes nothing it shows for it.
-
-<!-- holds from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
-     from 1.0.0.86 up to 1.0.0.133 -->
-
-> **In 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.132**
->
-> A client changes nothing it shows for `StatTick`.
+> No unit gains health or mana for `StatTick`.
 
 <!-- holds from 1.0.0.126 up to 4.18.0.271 -->
 
@@ -394,17 +396,16 @@ against.
 > **In 0.8.13.26–0.9.22.13**
 >
 > A client that receives `GameEnded` while still loading takes it as in play
-> once its own champion exists: it records the result and sends
-> `ClientFinished`. Before then it fails on it, recording nothing and sending
-> nothing, so a server MUST NOT send `GameEnded` before the client's own
-> champion is created.
+> once its own champion exists, and sends `ClientFinished`. Before then it fails
+> on it and sends nothing, so a server MUST NOT send `GameEnded` before the
+> client's own champion is created.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36 -->
 
 > **In 0.9.25.24–0.9.25.35**
 >
-> A client that receives `GameEnded` while still loading takes it as in play:
-> it records the result and sends `ClientFinished`.
+> A client that receives `GameEnded` while still loading takes it as in play,
+> and sends `ClientFinished`.
 
 <!-- holds from 1.0.0.58 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
@@ -462,10 +463,9 @@ against.
 >
 > A client sends no `ClientFinished` while playing a replay.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.111, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
-> **In 1.0.0.110, 4.4, 4.17**
+> **In 1.0.0.110**
 >
 > A client that receives `GameEnded` while still loading leaves.
 
@@ -476,8 +476,8 @@ against.
 >
 > A client sends `ClientFinished` every time `GameEnded` arrives in play. One
 > that receives `GameEnded` while still loading sends neither `ClientFinished`
-> nor `Exit`; where it has no champion of its own yet, it first shows an error,
-> and leaves once its player dismisses it.
+> nor `Exit`, and leaves; where it has no champion of its own yet, it first
+> shows an error, and leaves once its player dismisses it.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -517,7 +517,8 @@ against.
 
 > **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03–3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
-> A client leaving as one abandoning the match sends `Exit` as its player quits.
+> A client that leaves as one abandoning the match sends `Exit`. It does this as
+> its player quits.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
@@ -545,11 +546,21 @@ against.
 >
 > A client also sends `Exit` on a server's `Shutdown`, which has it leave at once.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
-     from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
+<!-- holds from 0.9.25.24 up to 0.9.25.36,
+     from 1.0.0.25 up to 1.0.0.61,
+     from 1.0.0.74 up to 1.0.0.75,
+     from 1.0.0.86 up to 1.0.0.87,
+     from 1.0.0.96 up to 1.0.0.97,
+     from 1.0.0.110 up to 1.0.0.111,
+     from 1.0.0.126 up to 1.0.0.127,
+     from 1.0.0.132 up to 1.0.0.133,
+     from 1.0.0.140 up to 1.0.0.141,
+     from 1.0.0.150 up to 1.0.0.151,
+     from 3.03.0.198 up to 3.04.0.78,
+     from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306 -->
 
-> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10**
 >
 > A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
@@ -566,15 +577,6 @@ against.
 >
 > A client also leaves as one abandoning the match as its player closes the
 > window, and as an attempt to connect again does not succeed.
-
-<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
-     from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,
-     from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
-     from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132**
->
-> A client also leaves as one abandoning the match as its player declines to reconnect or cancels a reconnection under way, and as its player dismisses the notice that it was dropped for being away.
 
 <!-- holds from 1.0.0.140 up to 4.18.0.271 -->
 
@@ -643,7 +645,9 @@ against.
 
 > **In 1.0.0.151–3.02, 3.13–4.3**
 >
-> A client shows that notice only in play, only where it holds the champion `PlayerDisconnected` names, other than its own, and only on the side the message's flags choose.
+> A client shows the notice for `PlayerDisconnected` only in play, only where it
+> holds the champion the message names, other than its own, and only on the side
+> the message's flags choose.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
@@ -795,13 +799,6 @@ against.
 > A client whose connection drops before play begins leaves rather than
 > connecting again.
 
-<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
-
-> **In 1.0.0.132**
->
-> Whether a client whose connection drops before play begins leaves rather
-> than connecting again is not recorded.
-
 <!-- holds from 1.0.0.140 up to 1.0.0.141, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328 -->
 
@@ -851,8 +848,8 @@ against.
 > **In 3.10, 3.13, 4.4, 4.17**
 >
 > `Reconnected` announces that another player came back. A client shows it for
-> an ally, or for anyone while it watches the match, and only notes it where it
-> names its own client.
+> an ally, or for anyone while it watches the match, but not where it names its
+> own client.
 
 <!-- holds from 3.11.0.306 up to 3.13.0.399, from 3.14.0.700 up to 4.4.0.1858,
      from 4.5.0.260 up to 4.17.0.233 -->
@@ -940,7 +937,9 @@ against.
 
 > **In 4.4, 4.17, 4.20**
 >
-> After `Registered`, such a client sends `ReconnectedInMatch`, and one started afresh sends `QueryStatus`: that tells a server which of the two it is.
+> After `Registered`, a client that connects again by itself sends
+> `ReconnectedInMatch`, and one started afresh sends `QueryStatus`: that tells a
+> server which of the two it is.
 
 <!-- holds from 4.5.0.260 up to 4.17.0.233 -->
 
@@ -1031,10 +1030,10 @@ against.
 
 > **In 4.17**
 >
-> In play a client sends nothing to show it is still there but what answers what
-> it is sent (`ClockReply`, `TransientAck`, `WaypointAck`), what follows from
-> its player, and its view reports (`Camera`), which go out again until a
-> server answers them, with no input from its player
+> In play a client sends nothing merely to show it is still there. With no input
+> from its player, it sends only its answers to what it is sent (`ClockReply`,
+> `TransientAck`, `WaypointAck`) and its view reports (`Camera`), which go out
+> again until a server answers them
 > ([Ordering](ordering.md#what-a-server-answers)).
 
 <!-- messages -->

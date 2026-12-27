@@ -5,11 +5,7 @@ another, and what a client answers with.
 
 ## Across channels
 
-<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–4.20**
->
-> The transport delivers a channel's reliable messages in the order they were sent, and drops an unreliable message that arrives after a later one on the same channel.
+The transport delivers a channel's reliable messages in the order they were sent, and drops an unreliable message that arrives after a later one on the same channel.
 
 Nothing orders one channel against another.
 
@@ -78,24 +74,24 @@ A message that arrives before the message creating what it names is lost, but fo
 ## Numbers that supersede
 
 Several messages carry a `syncId`: a number that lets a client tell a newer
-statement from an older one, or a server tell which statement an answer is
-for. Each family keeps its own numbers, and compares them in its own way.
+statement from an older one, or a server tell which statement an answer is for.
+Each kind of statement keeps its own numbers, and compares them in its own way.
 
 <!-- holds from 0.8.13.26 up to 0.9.25.24, from 1.0.0.61 up to 1.0.0.74,
      from 1.0.0.75 up to 1.0.0.86, from 4.18.0.271 up to 4.20.0.315 -->
 
 > **In 0.8.13.26–0.9.25.23, 1.0.0.61–1.0.0.73, 1.0.0.75–1.0.0.85, 4.18–4.19**
 >
-> | Family | Carried by              | Counted                                   | A client takes a statement |
-> | ------ | ----------------------- | ----------------------------------------- | -------------------------- |
-> | View   | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)    |
+> | Statement | Carried by              | Counted                                   | A client takes a statement |
+> | --------- | ----------------------- | ----------------------------------------- | -------------------------- |
+> | View      | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)    |
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–4.17, 4.20**
 >
-> | Family      | Carried by              | Counted                                   | A client takes a statement                                                                              |
+> | Statement   | Carried by              | Counted                                   | A client takes a statement                                                                              |
 > | ----------- | ----------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------- |
 > | Replication | `Replication`           | per unit and per group of values, from 0  | whose number is greater than the last taken for that unit and group, with no wrapping: 0 is never taken |
 > | View        | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)                                                                                 |

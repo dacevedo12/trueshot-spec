@@ -44,19 +44,39 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 1.0.0.140**
 >
-> A cooldown running in a slot ends where one of these reaches the slot: `ItemAdded` with a count above zero, `InventorySlot`, or `SpellNameChanged`. That is so even where the slot already holds the same spell or item. The slot is then ready, unless the client's data gives the spell put there an initial cooldown. `SpellInSlot` ends it only where the spell is another. While a champion casts, the client whose player plays it ignores a `SpellInSlot` for the slot that player last picked a spell from. A server that wants the cooldown to run on MUST send `SpellCooldown` after them.
+> A cooldown running in a slot ends where one of these reaches the slot:
+> `ItemAdded` with a count above zero, `InventorySlot`, or `SpellNameChanged`.
+> That is so even where the slot already holds the same spell or item. The slot
+> is then ready, unless the client's data gives the spell put there an initial
+> cooldown. `SpellInSlot` ends it only where the spell is another. While a
+> champion casts, the client whose player plays it ignores a `SpellInSlot` for
+> the slot that player last picked a spell from. A server that wants the
+> cooldown to run on MUST send `SpellCooldown` after any of these messages.
 
 <!-- holds from 1.0.0.147 up to 1.0.0.148 -->
 
 > **In 1.0.0.147**
 >
-> A cooldown running in a slot ends where one of these reaches the slot: `ItemAdded` with a count above zero, `InventorySlot`, or `SpellNameChanged`. `SpellInSlot` ends it only where the spell is another. While a champion casts, the client whose player plays it ignores a `SpellInSlot` for the slot that player last picked a spell from. A server that wants the cooldown to run on MUST send `SpellCooldown` after them.
+> A cooldown running in a slot ends where one of these reaches the slot:
+> `ItemAdded` with a count above zero, `InventorySlot`, or `SpellNameChanged`.
+> `SpellInSlot` ends it only where the spell is another. While a champion casts,
+> the client whose player plays it ignores a `SpellInSlot` for the slot that
+> player last picked a spell from. A server that wants the cooldown to run on
+> MUST send `SpellCooldown` after any of these messages.
 
 <!-- holds from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 3.11.0.306, from 3.12.0.251 up to 3.13.0.399, from 4.4.0.1858 up to 4.5.0.260, from 4.9.0.239 up to 4.10.0.369, from 4.17.0.233 up to 4.21.0.0 -->
 
 > **In 3.8, 3.10, 3.12, 4.4, 4.9, 4.17–4.20**
 >
-> A cooldown running in a slot ends where one of these reaches the slot: `ItemAdded` with a count above zero, `InventorySlot`, or a `SpellSlotChanged` that changes its `name`. That is so even where the slot already holds the same spell or item. The slot is then ready, unless the client's data gives the spell put there an initial cooldown. `SpellInSlot` ends it only where the spell is another. While a champion casts, the client whose player plays it ignores a `SpellInSlot` for the slot that player last picked a spell from. A server that wants the cooldown to run on MUST send `SpellCooldown` after them.
+> A cooldown running in a slot ends where one of these reaches the slot:
+> `ItemAdded` with a count above zero, `InventorySlot`, or a `SpellSlotChanged`
+> that changes its `name`. That is so even where the slot already holds the same
+> spell or item. The slot is then ready, unless the client's data gives the
+> spell put there an initial cooldown. `SpellInSlot` ends it only where the
+> spell is another. While a champion casts, the client whose player plays it
+> ignores a `SpellInSlot` for the slot that player last picked a spell from. A
+> server that wants the cooldown to run on MUST send `SpellCooldown` after any
+> of these messages.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.147 up to 1.0.0.148, from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 3.11.0.306, from 3.12.0.251 up to 3.13.0.399, from 4.4.0.1858 up to 4.5.0.260, from 4.9.0.239 up to 4.10.0.369, from 4.17.0.233 up to 4.21.0.0 -->
 
@@ -68,17 +88,8 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 3.8, 4.9, 4.17–4.19**
 >
-> `Loadout` ends the cooldowns of the summoner spells too, so their `SpellCooldown` MUST follow it.
-
-<!-- holds from 0.8.13.26 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
-     from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
-     from 1.0.0.110 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
-     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.13, 4.4–4.17, 4.20**
->
-> A client shows the cast from `SpellCastAnswer`.
+> `Loadout` ends the cooldowns of the summoner spells too, so a server MUST send
+> their `SpellCooldown` after it.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.96 up to 1.0.0.127,
@@ -87,7 +98,8 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.4–4.17, 4.20**
 >
-> Which slots a client lets its player cast from at all is a value of the champion's that [replication](replication.md) carries.
+> One of the values [replication](replication.md) carries for a champion says
+> which slots a client lets its player cast from at all.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.24, from 0.9.25.36 up to 1.0.0.25,
      from 1.0.0.61 up to 1.0.0.96, from 1.0.0.127 up to 1.0.0.140,
@@ -96,7 +108,8 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 0.9.22.14–0.9.25.23, 0.9.25.36–1.0.0.24, 1.0.0.61–1.0.0.95, 1.0.0.127–1.0.0.139, 1.0.0.141–3.9, 3.11–4.3, 4.18–4.19**
 >
-> Which slots a client lets its player cast from at all is a value of the champion's.
+> One of a champion's values says which slots a client lets its player cast from
+> at all.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 1.0.0.110 up to 1.0.0.111,
      from 1.0.0.126 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
@@ -118,7 +131,7 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 > **In 1.0.0.25–1.0.0.57**
 >
 > A client fails on a casting record whose length disagrees with its count of
-> targets, and casts nothing. A server MUST NOT send one.
+> targets. A server MUST NOT send one.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
@@ -176,13 +189,17 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 > **In 1.0.0.140, 1.0.0.150–4.17, 4.20**
 >
-> A spell held down before it is let go charges where the cast answer leaves its flags clear. While it charges, a client sends `SpellCharge` with the cursor's position, and once more as the charge ends.
+> A spell of the kind held down and then let go charges until its key is let go,
+> where the flags of its `SpellCastAnswer` are clear. While it charges, a client
+> sends `SpellCharge` with the cursor's position, and once more as the charge
+> ends.
 
 <!-- holds from 1.0.0.141 up to 1.0.0.150, from 4.18.0.271 up to 4.20.0.315 -->
 
 > **In 1.0.0.141–1.0.0.149, 4.18–4.19**
 >
-> A spell held down before it is let go charges where the cast answer leaves its flags clear.
+> A spell of the kind held down and then let go charges until its key is let go,
+> where the flags of its `SpellCastAnswer` are clear.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.126 -->
 
@@ -277,7 +294,8 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 
 > **In 0.9.25.24–1.0.0.60**
 >
-> A command its player types sends `UpgradeSpell` without checking anything.
+> A client also sends `UpgradeSpell` as its player types a command for it,
+> whatever the spell's level and the points left.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.18.0.271 -->
@@ -449,7 +467,9 @@ A missile is named by its own id.
 
 > **In 1.0.0.117–4.20**
 >
-> A casting that throws a missile gives it its id, as `missile` in the record. A server MUST give an id no object holds, and not zero. Where a `MissileState` makes a missile, its header and its record MUST carry the same id.
+> A casting that throws a missile gives it its id, as `missile` in the record. A
+> server MUST give an id no object holds, and not zero. Where a `MissileState`
+> makes a missile, a server MUST give its header and its record the same id.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
@@ -473,13 +493,18 @@ A missile is named by its own id.
 
 > **In 1.0.0.119–4.20**
 >
-> A server gives every casting such an id, whether or not it throws a missile.
+> A server gives every casting a `missile` id that no object holds and that is
+> not zero, whether or not it throws a missile.
 
 <!-- holds from 3.04.0.78 up to 4.21.0.0 -->
 
 > **In 3.04–4.20**
 >
-> `SpellCastAnswer` prepares the missile, and a server sends `MissileLaunched` as it leaves the caster. A missile that flies at a point has `MissileHits` sent for the units it strikes, alone where it flies on. One that strikes nothing ends by itself at the end of its path.
+> `SpellCastAnswer` prepares the missile, and a server sends `MissileLaunched`
+> as it leaves the caster. For a missile that flies at a point, a server sends
+> `MissileHits` for the units it strikes, and no `DestroyMissile` with it where
+> the missile flies on. One that strikes nothing ends by itself at the end of
+> its path.
 
 <!-- holds from 3.10.0.237 up to 4.21.0.0 -->
 
@@ -556,6 +581,7 @@ A missile is named by its own id.
 
 > **In 1.0.0.150, 3.03, 3.6–3.10, 3.13, 4.4**
 >
-> Only a scripted missile acts on `MissileCourse`.
+> Only a scripted missile, one its spell's own data makes so, acts on
+> `MissileCourse`.
 
 <!-- messages -->

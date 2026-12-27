@@ -50,11 +50,7 @@ A camp is a group of units that belong to no side.
 >
 > A server places a camp on the map and says how it is drawn with `CampMarker`, opens it with `CampOpened` as its monsters come, and marks it empty with `CampCleared`.
 
-<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–4.20**
->
-> The monsters themselves are units (see [Units](units.md)).
+The monsters themselves are units (see [Units](units.md)).
 
 <!-- holds from 3.11.0.306 up to 4.5.0.260 -->
 
@@ -76,24 +72,18 @@ A camp is a group of units that belong to no side.
 > A client places a camp where the first of its monsters is created
 > (`CreateNeutral`).
 
-<!-- holds from 1.0.0.96 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127,
-     from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
-     from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
-     from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.96 up to 3.11.0.306,
+     from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 1.0.0.96–3.10, 4.4**
+>
+> `CampCleared` sets no time for the camp to fill again.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 1.0.0.96–1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10**
 >
-> `CampCleared` sets no time for the camp to fill again: a client keeps the
-> state it gives for the camp.
-
-<!-- holds from 1.0.0.111 up to 1.0.0.126, from 1.0.0.127 up to 1.0.0.132,
-     from 1.0.0.133 up to 1.0.0.140, from 1.0.0.141 up to 1.0.0.150,
-     from 1.0.0.151 up to 3.03.0.198, from 3.04.0.78 up to 3.6.0.388,
-     from 3.7.0.328 up to 3.10.0.237, from 4.4.0.1858 up to 4.5.0.260 -->
-
-> **In 1.0.0.111–1.0.0.125, 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139, 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 3.04–3.5, 3.7–3.9, 4.4**
->
-> `CampCleared` sets no time for the camp to fill again.
+> A client keeps the state `CampCleared` gives for the camp.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -106,8 +96,8 @@ A camp is a group of units that belong to no side.
 > **In 3.10**
 >
 > `CampOpened` also places a camp the client does not know yet, where the
-> message says. A client announces a camp `CampCleared` empties where the
-> message's flag says to.
+> message says. Where the flag of `CampCleared` is set to announce it, a client
+> announces that the camp is empty.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
 
@@ -119,7 +109,8 @@ A camp is a group of units that belong to no side.
 
 > **In 4.17**
 >
-> `CampCleared` sets it only where it names a timer.
+> `CampCleared` sets when the camp fills again only where the message names a
+> timer.
 
 <!-- holds from 4.18.0.271 up to 4.20.0.315 -->
 
@@ -157,18 +148,15 @@ A camp is a group of units that belong to no side.
 >
 > On a map won on score, a server binds each capture point to a unit with `CapturePointChanged`, and `TeamScore` sets each side's score.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
-     from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127,
+     from 1.0.0.132 up to 1.0.0.133,
+     from 1.0.0.140 up to 1.0.0.141,
+     from 1.0.0.150 up to 1.0.0.151,
+     from 3.03.0.198 up to 3.7.0.328 -->
 
-> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150**
+> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03–3.6**
 >
 > A client acts on `TeamScore` once its game screen is up, whatever the mode.
-
-<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
-
-> **In 3.03–3.6**
->
-> A client takes `TeamScore` once its game screen is up, whatever the mode.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260,
      from 4.17.0.233 up to 4.18.0.271 -->
@@ -187,7 +175,10 @@ A camp is a group of units that belong to no side.
 
 > **In 4.4–4.17**
 >
-> A client shows the points and the score on a panel it builds only where the version answer names the mode ODIN, and only once one point is known. Reaching a score ends nothing: the match ends as any match does (see [The match](match.md)).
+> A client shows the points and the score on a panel only where `VersionSync`
+> names the mode ODIN, and only once `CapturePointChanged` has named one point.
+> Reaching a score ends nothing: the match ends as any match does (see [The
+> match](match.md)).
 
 <!-- holds from 1.0.0.110 up to 4.21.0.0 -->
 
@@ -221,19 +212,32 @@ A camp is a group of units that belong to no side.
 
 > **In 0.8.13.26–0.9.25.23**
 >
-> `ClientEvent` tells one client something happened that concerns a unit. It names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
+> `ClientEvent` tells one client something happened that concerns a unit. It
+> names a sort of event, one of those the message lists, and the sort settles
+> which fields follow and what a client shows.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.119 -->
 
 > **In 0.9.25.24–1.0.0.118**
 >
-> `WorldEvent` says something happened that the whole match is told about: the match's welcome and its first notices, minions coming out, an inhibitor or a great monster falling, a player leaving. `ClientEvent` tells one client something happened that concerns a unit. Each names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
+> `WorldEvent` says something happened that the whole match is told about: the
+> match's welcome and its first notices, minions coming out, an inhibitor or a
+> great monster falling, a player leaving. `ClientEvent` tells one client
+> something happened that concerns a unit. Each names a sort of event, one of
+> those the message lists, and the message and the sort together settle which
+> fields follow and what a client shows.
 
 <!-- holds from 1.0.0.119 up to 4.21.0.0 -->
 
 > **In 1.0.0.119–4.20**
 >
-> `WorldEvent` says something happened that concerns no unit, or that a great monster fell: the match's welcome and its first notices, minions coming out. `ClientEvent` says something happened to a unit, or that it did, and a server sends every client those that tell of a kill or an inhibitor, and of a turret where an event tells of its fall. Each names a sort, from one table of events of which each message lists those it carries, and the message and the sort together settle what follows and what a client shows.
+> `WorldEvent` says something happened that concerns no unit, or that a great
+> monster fell: the match's welcome and its first notices, minions coming out.
+> `ClientEvent` says something happened to a unit, or that a unit did something.
+> A server sends every client the events that tell of a kill, of an inhibitor,
+> or of a turret's fall where there is one for it. Each names a sort of event,
+> one of those the message lists, and the message and the sort together settle
+> which fields follow and what a client shows.
 
 <!-- holds from 1.0.0.119 up to 4.21.0.0 -->
 
@@ -285,6 +289,8 @@ A camp is a group of units that belong to no side.
 
 > **In 1.0.0.148–3.01**
 >
-> For events 116 to 121, a server MUST name as the source a unit the client holds.
+> For `dragonKilled`, `dragonKilledWatched`, `baronKilled`,
+> `baronKilledWatched`, `spiderKilled` and `spiderKilledWatched`, a server MUST
+> name as the source a unit the client holds.
 
 <!-- messages -->

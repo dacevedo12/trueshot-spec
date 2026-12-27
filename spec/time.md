@@ -13,8 +13,6 @@ when the message arrives. Every definition says which.
 
 > **In 3.03, 3.12–4.20**
 >
-> Exceptions:
->
 > A stream's chunk and key frame intervals (`StreamMetadata`) are in
 > milliseconds.
 
@@ -218,16 +216,16 @@ which the match began.
 
 > **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35**
 >
-> A client takes that moment from its own match clock, once, as its game loop
-> runs.
+> A client takes that moment from its own match clock, once, as it starts to run
+> the match.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
      from 3.03.0.198 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306 -->
 
 > **In 1.0.0.126, 1.0.0.140, 3.03–3.6, 3.10**
 >
-> `MatchStarted` gives that moment. Until it arrives, a client takes the match
-> clock's reading as its game loop runs, and a `MatchStarted` arriving later
+> `MatchStarted` gives that moment. Until it arrives, a client uses the match
+> clock's current reading for that moment, and a `MatchStarted` arriving later
 > replaces it. While the match clock is before that moment, a client shows a
 > negative time.
 
@@ -243,31 +241,33 @@ which the match began.
 
 > **In 1.0.0.132, 1.0.0.150**
 >
-> `MatchStarted` gives that moment. Until it arrives, a client takes the match
-> clock's reading once, as its game loop begins, and a `MatchStarted` arriving
-> later replaces it. While the match clock is before that moment, a client shows
-> a negative time.
+> `MatchStarted` gives that moment. Until it arrives, a client uses the match
+> clock's reading for that moment, taken once as it starts to run the match, and
+> a `MatchStarted` arriving later replaces it. While the match clock is before
+> that moment, a client shows a negative time.
 
 <!-- holds from 3.7.0.328 up to 3.10.0.237 -->
 
 > **In 3.7–3.9**
 >
-> `MatchStarted` gives that moment. Until it arrives, a client takes the match clock's reading as its game loop runs, and a `MatchStarted` arriving later replaces it.
+> `MatchStarted` gives that moment. Until it arrives, a client uses the match
+> clock's current reading for that moment, and a `MatchStarted` arriving later
+> replaces it.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
-> Until `MatchStarted` arrives, a client takes the match clock's reading once,
-> as its game loop runs. While the match clock is before that moment, a client
-> shows a negative time.
+> Until `MatchStarted` arrives, a client uses the match clock's reading for that
+> moment, taken once as it starts to run the match. While the match clock is
+> before that moment, a client shows a negative time.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.0 -->
 
 > **In 4.20**
 >
-> Until `MatchStarted` arrives, a client takes the match clock's reading as its
-> game loop runs, and a `MatchStarted` arriving later replaces it. While the
+> Until `MatchStarted` arrives, a client uses the match clock's current reading
+> for that moment, and a `MatchStarted` arriving later replaces it. While the
 > match clock is before that moment, a client shows a negative time.
 
 <!-- holds from 1.0.0.110 up to 4.21.0.0 -->
@@ -289,15 +289,18 @@ which the match began.
 > **In 3.10, 4.4–4.8, 4.18–4.20**
 >
 > - when a prop's animation starts (`MapPropChanged`, where it carries one);
-> - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
+> - when a champion's passive comes off cooldown, where a client is told it (see
+>   [Replication](replication.md)), counted as said below.
 
 <!-- holds from 4.9.0.239 up to 4.18.0.271 -->
 
 > **In 4.9–4.17**
 >
-> - when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one);
+> - when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one),
+>   counted as said below;
 > - when a prop's animation starts (`MapPropChanged`, where it carries one);
-> - when a champion's passive comes off cooldown, where a client is told it (see [Replication](replication.md)).
+> - when a champion's passive comes off cooldown, where a client is told it (see
+>   [Replication](replication.md)), counted as said below.
 
 <!-- holds from 1.0.0.110 up to 4.21.0.0 -->
 

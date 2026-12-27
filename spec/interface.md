@@ -79,22 +79,23 @@
 
 > **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140**
 >
-> A client answers `CameraLockSet` with `CameraLock` except while it holds its camera itself.
+> A client answers `CameraLockSet` with `CameraLock` except while the game holds
+> the camera itself (see `CameraLock`).
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.150**
 >
-> A client answers `CameraLockSet` with `CameraLock` except while it holds its
-> camera itself, and sends none while watching a match.
+> A client answers `CameraLockSet` with `CameraLock` except while the game holds
+> the camera itself (see `CameraLock`), and sends none while watching a match.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
 > **In 3.03**
 >
-> A client answers `CameraLockSet` with `CameraLock` except while it holds its
-> camera itself, and sends none while it plays a match back, from a replay, a
-> spectator stream or over its game connection.
+> A client answers `CameraLockSet` with `CameraLock` except while the game holds
+> the camera itself (see `CameraLock`), and sends none while it plays a match
+> back, from a replay, a spectator stream or over its game connection.
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
@@ -102,8 +103,8 @@
 
 > **In 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
-> A client answers `CameraLockSet` with `CameraLock` except while it holds its
-> camera itself, and sends none while playing a replay.
+> A client answers `CameraLockSet` with `CameraLock` except while the game holds
+> the camera itself (see `CameraLock`), and sends none while playing a replay.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -136,7 +137,7 @@
 
 > **In 1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140**
 >
-> A client keeps a `CameraLockSet` that arrives while it holds its camera
+> A client keeps a `CameraLockSet` that arrives while the game holds the camera
 > itself, and applies and answers it once the hold ends.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127 -->
@@ -168,7 +169,7 @@
 
 > **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 3.10**
 >
-> A client ignores `CameraLockSet` that arrives while it holds its camera
+> A client ignores `CameraLockSet` that arrives while the game holds the camera
 > itself, and answers nothing.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.111 -->
@@ -217,8 +218,8 @@
 > more than 200 units, at most every tenth of a second, and never while its
 > view is locked or while it watches a match.
 >
-> A client ignores a `CameraLockSet` that arrives while it holds its camera
-> itself, and does not apply it later.
+> A client ignores a `CameraLockSet` that arrives while the game holds the
+> camera itself, and does not apply it later.
 
 <!-- holds from 0.9.22.14 up to 4.21.0.0 -->
 
@@ -245,9 +246,8 @@
 > **In 0.9.25.24–0.9.25.35**
 >
 > A client locks and unlocks its own input too, and tells the server each time:
-> `InputLocksFlipped` for the locks it flipped, as when a camera move a script
-> drives starts and ends, and `InputLockChanged` for the locks it set or
-> cleared.
+> `InputLocksFlipped` for the locks it flipped, as at the start and the end of a
+> scripted camera move, and `InputLockChanged` for the locks it set or cleared.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.126 up to 1.0.0.127,
      from 3.10.0.237 up to 3.11.0.306 -->
@@ -255,15 +255,18 @@
 > **In 0.9.25.24–0.9.25.35, 1.0.0.126, 3.10**
 >
 > A client keeps every lock a message sets or clears, and later input obeys
-> them, but it acts on a lock at once only where the message's mask is exactly
-> one of 1, 4, 8, 16, 32 or 128.
+> them, but it acts on a lock at once only where the message names one alone,
+> and that one is `cameraLocking`, `abilities`, `summonerSpells`, `shop`, `chat`
+> or `cameraMovement`.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.111,
      from 1.0.0.132 up to 1.0.0.133, from 1.0.0.150 up to 1.0.0.151 -->
 
 > **In 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.110, 1.0.0.132, 1.0.0.150**
 >
-> A client keeps every lock a message sets or clears, but acts on a lock at once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128.
+> A client keeps every lock a message sets or clears, but acts on a lock at once
+> only where the message names one alone, and that one is `cameraLocking`,
+> `abilities`, `summonerSpells`, `shop`, `chat` or `cameraMovement`.
 
 <!-- holds from 1.0.0.25 up to 1.0.0.58 -->
 
@@ -295,15 +298,21 @@
 > **In 1.0.0.140**
 >
 > A client keeps every lock a message sets or clears, and later input obeys
-> them, but it acts on a lock at once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128. A `Resumed` that unlocks input clears every lock but the chat lock, so a server SHOULD send again any it means to last.
+> them, but it acts on a lock at once only where the message names one alone,
+> and that one is `cameraLocking`, `abilities`, `summonerSpells`, `shop`, `chat`
+> or `cameraMovement`. A `Resumed` that unlocks input clears every lock but the
+> chat lock, so a server SHOULD send again any it means to last.
 
 <!-- holds from 1.0.0.147 up to 1.0.0.148 -->
 
 > **In 1.0.0.147**
 >
-> A client acts on a lock at once only where the message's mask is exactly one
-> of 1, 4, 8, 16, 32 or 128, and changes the chat lock only then, so a server SHOULD send the chat lock in a message of its own. A client keeps every other lock a message sets or clears, and later input obeys them, but for the
-> shop lock only in the tutorial.
+> A client acts on a lock at once only where the message names one alone, and
+> that one is `cameraLocking`, `abilities`, `summonerSpells`, `shop`, `chat` or
+> `cameraMovement`. It changes the chat lock only then, so a server SHOULD send
+> the chat lock in a message of its own. A client keeps every other lock a
+> message sets or clears, and later input obeys them, but for the shop lock only
+> in the tutorial.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151 -->
 
@@ -315,10 +324,11 @@
 
 > **In 3.6**
 >
-> A client keeps every lock a message sets or clears, and later input obeys
-> them but the shop lock: outside the tutorial, opening the shop and buying
-> ignore it. It acts on a lock at once only where the message's mask is exactly
-> one of 1, 4, 8, 16, 32 or 128.
+> A client keeps every lock a message sets or clears, and later input obeys them
+> but the shop lock: outside the tutorial, opening the shop and buying ignore
+> it. It acts on a lock at once only where the message names one alone, and that
+> one is `cameraLocking`, `abilities`, `summonerSpells`, `shop`, `chat` or
+> `cameraMovement`.
 
 <!-- holds from 3.03.0.198 up to 3.14.0.700, from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -330,7 +340,12 @@
 
 > **In 4.20**
 >
-> A client acts on a lock at once only where the message's mask is exactly one of 1, 4, 8, 16, 32 or 128, and locks the chat only then, so a server SHOULD send the chat lock in a message of its own. A `Resumed` that ends the hold at once clears every lock but the chat lock, so a server SHOULD send again any it means to last.
+> A client acts on a lock at once only where the message names one alone, and
+> that one is `cameraLocking`, `abilities`, `summonerSpells`, `shop`, `chat` or
+> `cameraMovement`. It locks the chat only then, so a server SHOULD send the
+> chat lock in a message of its own. A `Resumed` that ends the hold at once
+> clears every lock but the chat lock, so a server SHOULD send again any it
+> means to last.
 
 <!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
 

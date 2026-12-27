@@ -83,13 +83,17 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 
 > **In 1.0.0.126, 4.17–4.20**
 >
-> The swing's slot is that of one of the attacks the unit has (see [Values](values.md)); a client takes any other as 64. `Attack` and `AttackFrom` each play one swing of a champion or a turret, and start a minion striking the same target again and again on its own.
+> The swing's slot is that of one of the attacks the unit has (see [Sides and
+> slots](values.md)); a client takes any other as 64. `Attack` and `AttackFrom`
+> each play one swing of a champion or a turret, and start a minion striking the
+> same target again and again on its own.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
 
 > **In 1.0.0.126, 4.17–4.20**
 >
-> A server sends a minion one for every swing all the same, each with a `missile` id of its own.
+> A server still sends an `Attack` or `AttackFrom` for every swing of a minion,
+> each with a `missile` id of its own.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,
@@ -119,8 +123,14 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 
 > **In 3.10–4.17**
 >
-> Each `Attack` starts its swing at once, cutting off any swing still under way.
-> `TargetUnit` and `TargetHeldChampion` are not needed for a swing to show.
+> Each `Attack` cuts off any swing still under way. `TargetUnit` and
+> `TargetHeldChampion` are not needed for a swing to show.
+
+<!-- holds from 3.11.0.306 up to 4.18.0.271 -->
+
+> **In 3.11–4.17**
+>
+> A swing starts as its `Attack` arrives.
 
 <!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
 
@@ -165,8 +175,9 @@ target and the unit's own settings allow.
 > **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03–3.6, 3.10**
 >
 > `TargetHeldChampion` marks a unit as attacking the client's own champion: a
-> client sets the mark only where the message names that champion, and clears
-> it for any other. A client takes it apart from `TargetUnit`.
+> client sets the mark only where the message names that champion, and clears it
+> for any other. The mark and the beam `TargetUnit` draws do not affect each
+> other.
 
 <!-- holds from 0.9.25.36 up to 1.0.0.25, from 1.0.0.61 up to 1.0.0.74,
      from 1.0.0.75 up to 1.0.0.86, from 1.0.0.87 up to 1.0.0.96,
@@ -216,9 +227,8 @@ target and the unit's own settings allow.
 
 > **In 4.4–4.20**
 >
-> That a unit is attacking a champion is `TargetHeldChampion`, which marks the
+> `TargetHeldChampion` says that a unit is attacking a champion: it marks the
 > unit's health bar with an indicator, and clears the mark when it names no
-> such
 > champion.
 
 <!-- holds from 1.0.0.154 up to 3.6.0.388 -->
@@ -252,12 +262,12 @@ A server reports damage with `Damage`.
 
 > **In 0.8.13.26–0.9.22.13**
 >
-> Result 0 of `Damage` is a notice a client shows for only one in every thirty
-> naming a unit it holds, counted across all units, and result 5 a miss, shown
-> over the unit hurt. Results 3, 4 and any above 5 show a figure, and for them a
-> client lowers the hurt unit's health by the amount itself, without waiting for
-> replication. Whether a notice or a figure shows also depends on the player's
-> floating-text settings.
+> For result 0 of `Damage`, a client shows a notice, but only for one in every
+> thirty such messages naming a unit it holds, counted across all units. For
+> result 5 it shows a miss over the unit hurt. Results 3, 4 and any above 5 show
+> a figure, and for them a client lowers the hurt unit's health by the amount
+> itself, without waiting for replication. Whether a notice or a figure shows
+> also depends on the player's floating-text settings.
 
 <!-- holds from 0.9.25.24 up to 4.18.0.271 -->
 
@@ -476,11 +486,7 @@ A server reports damage with `Damage`.
 >
 > What led to a death is `DeathHistory`.
 
-<!-- holds from 0.8.13.26 up to 4.21.0.0 -->
-
-> **In 0.8.13.26–4.20**
->
-> An inhibitor's state, and how long it lasts, is `InhibitorState`.
+An inhibitor's state, and how long it lasts, is `InhibitorState`.
 
 <!-- holds from 1.0.0.124 up to 4.21.0.0 -->
 
@@ -557,7 +563,9 @@ A server reports damage with `Damage`.
 
 > **In 4.17–4.20**
 >
-> `Revived` brings the champion back with full health and the resource it carries, and keeps its level, experience, spells and gold.
+> `Revived` brings the champion back with full health and the resource the
+> message carries, and the champion keeps its level, experience, spells and
+> gold.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.96 up to 1.0.0.97 -->
@@ -622,9 +630,10 @@ A server reports damage with `Damage`.
 
 > **In 1.0.0.140**
 >
-> As a champion, a minion or another unit with a mind changes side, a client
-> sends `UseObject` naming it for every unit with a mind it holds that targets
-> it, with that unit in the header. A building changing side sends none.
+> As a champion, a minion or another acting unit (see [Objects and
+> identifiers](objects.md#what-a-client-holds)) changes side, a client sends
+> `UseObject` naming it for every acting unit it holds that targets it, with
+> that unit in the header. An inhibitor or a nexus changing side sends none.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306,
      from 4.17.0.233 up to 4.18.0.271 -->
@@ -632,6 +641,7 @@ A server reports damage with `Damage`.
 > **In 3.10, 4.17**
 >
 > As a unit changes side, a client sends `UseObject` naming it for every unit it
-> holds that targets it, whether or not it can be used, and clears that target.
+> holds that targets it, whether or not that one can be used, and clears the
+> target of each.
 
 <!-- messages -->
