@@ -2587,7 +2587,7 @@
           ]
         }
       ],
-      "note": "A region matching one the client holds in marker, sightRadius, does, kind, clientId and unit only gives that one the new lifetime; position is not compared."
+      "note": "A region matching one the client holds in marker, sightRadius, does, kind and unit only gives that one the new lifetime; position is not compared."
     },
     {
       "from": "3.11.0.306",
@@ -2604,8 +2604,7 @@
         },
         {
           "name": "clientId",
-          "type": "u32",
-          "note": "The client the region belongs to where kind is 2."
+          "type": "u32"
         },
         {
           "name": "sightRadius",

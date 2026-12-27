@@ -28,9 +28,9 @@ A server says a unit is swinging at another with `Attack`, or with `AttackFrom`,
 >
 > After `StopAttack`, a client clears the unit's attack whatever the message's flags ask besides, except that with `forceStop` clear, a spell of a unit the client can see can go on where its own data forbids the stop.
 
-<!-- holds from 1.0.0.25 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 3.11.0.306, from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 1.0.0.25–4.17**
+> **In 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140–3.10, 4.17**
 >
 > A client takes the place `AttackFrom` gives as where the attacker stands, however far off, and draws it there at once only where it was drawn more than 400 units away.
 
