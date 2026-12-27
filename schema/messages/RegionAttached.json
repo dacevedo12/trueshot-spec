@@ -1289,8 +1289,7 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Kept with the region; nothing a client does reads it."
+              "width": 1
             },
             {
               "name": "second",
@@ -1361,8 +1360,7 @@
           "bits": [
             {
               "name": "flag",
-              "width": 1,
-              "note": "Kept with the region; nothing a client does reads it."
+              "width": 1
             },
             {
               "name": "second",
@@ -1687,7 +1685,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "A client takes 4294967294 as 4294967295 and uses it for nothing else."
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -1760,7 +1758,8 @@
         },
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -1831,7 +1830,8 @@
         },
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -1902,7 +1902,8 @@
         },
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -1974,7 +1975,8 @@
         },
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -2046,7 +2048,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client, whatever kind is."
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -2105,7 +2107,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2."
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -2163,7 +2165,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2."
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -2235,7 +2237,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client takes 4294967294 as 4294967295, no client."
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -2308,7 +2310,8 @@
         },
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -2454,7 +2457,8 @@
         },
         {
           "name": "clientId",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
@@ -2527,7 +2531,7 @@
         {
           "name": "clientId",
           "type": "u32",
-          "note": "The client the region belongs to where kind is 2. A client does not compare it with its own, and takes 4294967294 as 4294967295, no client."
+          "note": "It has no effect."
         },
         {
           "name": "sightRadius",
