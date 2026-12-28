@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "AnimationOverrides",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "9500 74060040 00afe032323232d90f1132323230",
+  "fields": {
+    "command": 149,
+    "netId": 1073743476,
+    "pairCount": 1,
+    "pairs": [
+      {
+        "fromLength": 3,
+        "from": "Run",
+        "toLength": 0,
+        "to": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Camera",
+  "version": "4.21.0.379",
+  "note": "Every field is written by its recipe 4 of those listed, going round where it has fewer.",
+  "bytes": "dc00 00000000 36dabad6900e4066924a4af6900b95959595351d29b775bf33fcbc",
+  "fields": {
+    "command": 220,
+    "netId": 0,
+    "position": {
+      "x": 300,
+      "y": 1911.847900390625,
+      "z": 166.2193603515625
+    },
+    "clientId": 1,
+    "direction": {
+      "x": 0,
+      "y": -0.8290375471115112,
+      "z": 0.5591928958892822
+    },
+    "syncId": 1
+  }
+}

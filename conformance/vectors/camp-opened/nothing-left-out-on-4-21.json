@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CampOpened",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "e400 00000000 0000e789889d944a4a6bce13479696e02000ff91",
+  "fields": {
+    "command": 228,
+    "netId": 0,
+    "camp": 14,
+    "at": {
+      "x": 12703.62890625,
+      "y": 60,
+      "z": 6443.98388671875
+    },
+    "spawnDuration": 3.200000047683716,
+    "timerKind": 0
+  }
+}

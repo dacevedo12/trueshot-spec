@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MoveCamera",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "7c00 d7020040 1e8d8d0d0d777c1a47773f4a7416b2ef9b070707070707070707070707",
+  "fields": {
+    "command": 124,
+    "netId": 1073742551,
+    "travelTime": 3,
+    "to": {
+      "x": 10916.880859375,
+      "y": -177.8968048095703,
+      "z": 10708.572265625
+    },
+    "from": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "unlock": 0,
+    "fromWhereItIs": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "BalanceVote",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "6900 00000000 9d0125040905050517f475c32f2f21697d9f7d1d1d",
+  "fields": {
+    "command": 105,
+    "netId": 0,
+    "against": 0,
+    "inFavour": 1,
+    "voter": 1073741825,
+    "voters": 5,
+    "experience": 300,
+    "gold": 500,
+    "side": 100,
+    "closesIn": 30,
+    "turrets": 1,
+    "votesFor": 0,
+    "first": 1
+  }
+}

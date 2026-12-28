@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MoveOrder",
+  "version": "4.21.0.379",
+  "note": "Every field is written by its recipe 1 of those listed, going round where it has fewer.",
+  "bytes": "1300 00000040 021c976d9598952a9513b5209699d7003232dabe32322ebe6f41",
+  "fields": {
+    "command": 19,
+    "netId": 1073741824,
+    "movement": {
+      "header": {
+        "hasTeleportToken": 0,
+        "pointCount": 2
+      },
+      "path": {
+        "unit": 1073741824,
+        "teleportToken": null,
+        "flags": [
+          {
+            "xIsStep": 0,
+            "zIsStep": 1
+          }
+        ],
+        "firstX": 2180,
+        "firstZ": -1259,
+        "steps": [
+          {
+            "xStep": null,
+            "xWhole": 1577,
+            "zStep": -81,
+            "zWhole": null
+          }
+        ]
+      }
+    },
+    "order": {
+      "at": {
+        "x": 117,
+        "z": 118
+      },
+      "kind": 2,
+      "target": 0
+    }
+  }
+}

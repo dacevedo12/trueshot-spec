@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpellCastAnswer",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "1701 74060040 008a53dd50af0f0f4141419c414641b141e1416941676141c9492d2205413b41a94107417041aa41c931662966ab2c024141414941ab41020241414941d2414741674102418941674141414929414141416641c941aa4170410741a929414141412d41c941414941416602c9abaa6170c9072da94141",
+  "fields": {
+    "command": 279,
+    "netId": 1073743476,
+    "syncId": 301365654,
+    "cast": {
+      "size": 111,
+      "spell": 92547323,
+      "cast": 1073746241,
+      "castId": 7,
+      "level": 0,
+      "attackSpeed": 1,
+      "caster": 1073743476,
+      "chainOwner": 1073743476,
+      "package": 101781645,
+      "missile": 1073746242,
+      "targetX": 676,
+      "targetY": 174.6027069091797,
+      "targetZ": 896,
+      "targetEndX": 676,
+      "targetEndY": 174.6027069091797,
+      "targetEndZ": 896,
+      "hitCount": 1,
+      "hits": [
+        {
+          "unit": 1073743476,
+          "result": 0
+        }
+      ],
+      "castTime": 0.5,
+      "extraCastTime": 0,
+      "totalTime": 0.5,
+      "cooldown": 0,
+      "elapsed": 0,
+      "how": {
+        "basicAttack": 0,
+        "secondBasicAttack": 0,
+        "forced": 0,
+        "overrideCastPosition": 0,
+        "clicked": 0,
+        "unused": 0
+      },
+      "slot": 6,
+      "cost": 0,
+      "launchX": 676.64794921875,
+      "launchY": 174.6027069091797,
+      "launchZ": 896.4833984375,
+      "ammoUsed": 1,
+      "ammoRecharge": 0
+    },
+    "endCharge": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ChainTargets",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "6e00 5c090040 02a5fc5bd5d59795959595959595959595959595959595959595959595959595959595959595074b4b4b12",
+  "fields": {
+    "command": 110,
+    "netId": 1073744220,
+    "targets": [
+      1073743310, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    "caster": 1073741854
+  }
+}

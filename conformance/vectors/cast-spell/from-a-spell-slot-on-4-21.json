@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CastSpell",
+  "version": "4.21.0.379",
+  "note": "A cast from the unit own slots, aimed at ground.",
+  "bytes": "de00 74060040 8300023cc0fab0e9cffac26b1d62c25fb6ab30",
+  "fields": {
+    "command": 222,
+    "netId": 1073743476,
+    "end": {
+      "x": 1213.6099853515625,
+      "z": 703.4388427734375
+    },
+    "at": {
+      "x": 1213.6099853515625,
+      "z": 703.4388427734375
+    },
+    "target": 0,
+    "slot": 3,
+    "fromSummonerSlots": 0,
+    "fromHud": 0
+  }
+}

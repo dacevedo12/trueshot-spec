@@ -1,0 +1,12 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "LeaveLocalSight",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "ef00 0b180040",
+  "fields": {
+    "command": 239,
+    "netId": 1073747979
+  }
+}

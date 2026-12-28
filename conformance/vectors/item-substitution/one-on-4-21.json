@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ItemSubstitution",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "2801 1e000040 00fa835b30",
+  "fields": {
+    "command": 296,
+    "netId": 1073741854,
+    "substitute": 2010,
+    "original": 2003
+  }
+}

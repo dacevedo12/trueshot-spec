@@ -14,6 +14,7 @@ import { ALGORITHMS } from "./algorithms.ts";
 import { BLOCK, Blowfish } from "./cipher.ts";
 import {
   CodecError,
+  concat,
   decodeFields,
   encodeFields,
   hex,
@@ -21,7 +22,15 @@ import {
 } from "./codec.ts";
 import type { Cipher, Value, Values } from "./codec.ts";
 import { ranges } from "./schema.ts";
-import type { Amount, Endian, Field, Size } from "./schema.ts";
+import type {
+  Amount,
+  Endian,
+  Field,
+  Recipes,
+  Selector,
+  Size,
+} from "./schema.ts";
+import { decodeSelected, encodeSelected } from "./selectors.ts";
 
 const SCHEMA_DIR = "schema";
 const META = join(SCHEMA_DIR, "meta");
@@ -64,6 +73,8 @@ interface FieldLike {
   readonly fields?: readonly FieldLike[] | undefined;
   readonly enciphered?: boolean | undefined;
   readonly endian?: Endian | undefined;
+  readonly selector?: Selector | undefined;
+  readonly selectors?: number | undefined;
 }
 
 interface Ranged {
@@ -117,6 +128,7 @@ interface MessageRevision extends Ranged {
   readonly channel: string;
   readonly command: number;
   readonly direction: Direction;
+  readonly selectors?: number | undefined;
   readonly fields: readonly FieldLike[];
   readonly alsoOn?: readonly { readonly channel: string }[] | undefined;
 }
@@ -695,6 +707,169 @@ function checkFields(
   return seen;
 }
 
+// Whether a decoder could give this value back for this field.
+function holds(field: FieldLike, value: unknown): boolean {
+  const type = field.type ?? "";
+  if (type === "flag") return value === 0 || value === 1;
+  if (type === "string") return typeof value === "string";
+  if (type === "bytes")
+    return typeof value === "string" && /^([0-9a-f]{2})*$/.test(value);
+  if (type === "f32" || type === "f64") return typeof value === "number";
+  const bits = SCALAR_BITS[type];
+  if (bits !== undefined) {
+    if (
+      bits === 64
+        ? typeof value !== "string" || !/^-?[0-9]+$/.test(value)
+        : !Number.isInteger(value)
+    )
+      return false;
+    const n = BigInt(value as string | number);
+    const signed = type.startsWith("i");
+    const top = 1n << BigInt(signed ? bits - 1 : bits);
+    return n < top && n >= (signed ? -top : 0n);
+  }
+  if (type === "array")
+    return (
+      Array.isArray(value) &&
+      value.every((x) => field.items !== undefined && holds(field.items, x))
+    );
+  // A run holding a layout of its own is given back as nothing where empty.
+  if (value === null) return type === "record" || type === "struct";
+  if (type !== "record" || typeof value !== "object" || Array.isArray(value))
+    return false;
+  const given = value as Readonly<Record<string, unknown>>;
+  const inner = field.fields ?? [];
+  return (
+    Object.keys(given).length === inner.length &&
+    inner.every((f) => f.name in given && holds(f, given[f.name]))
+  );
+}
+
+// Nothing of a body with selectors may stand in one without.
+function checkPlain(fields: readonly FieldLike[], at: string): void {
+  for (const field of fields) {
+    if (
+      field.selector !== undefined ||
+      field.selectors !== undefined ||
+      field.type === "flag"
+    )
+      fail(
+        at,
+        `field "${field.name}" is laid out with selectors, which nothing around it has`,
+      );
+    checkPlain(field.fields ?? [], at);
+    if (field.items !== undefined) checkPlain([field.items], at);
+  }
+}
+
+// A body with selectors: every bit is owned once at most, every value of a
+// field's bits says something, and each recipe fits the field that names it.
+function checkSelectors(
+  selectors: number,
+  fields: readonly FieldLike[],
+  recipes: Recipes | undefined,
+  at: string,
+  used: Set<string>,
+): void {
+  const owners = new Map<number, string>();
+  let opened = false;
+  for (const field of fields) {
+    const s = field.selector;
+    const deeper = (inner: FieldLike, where: string): void => {
+      if (inner.selectors === undefined)
+        fail(at, `"${where}" holds a part that states no selector bytes`);
+      else
+        checkSelectors(
+          inner.selectors,
+          inner.fields ?? [],
+          recipes,
+          `${at} > ${where}`,
+          used,
+        );
+    };
+    if (s === undefined) {
+      if (opened)
+        fail(
+          at,
+          `field "${field.name}" states no selector, so it comes before every field that does`,
+        );
+      checkPlain([field], at);
+      continue;
+    }
+    opened = true;
+    if (field.present !== undefined)
+      fail(
+        at,
+        `field "${field.name}" has both a selector and a presence rule`,
+      );
+    for (let bit = s.bit; bit < s.bit + s.width; bit += 1) {
+      const owner = owners.get(bit);
+      if (owner !== undefined)
+        fail(
+          at,
+          `"${owner}" and "${field.name}" both own selector bit ${bit}`,
+        );
+      if (bit >= 8 * selectors)
+        fail(at, `"${field.name}" owns bit ${bit} of ${8 * selectors}`);
+      owners.set(bit, field.name);
+    }
+    for (let n = 0; n < 2 ** s.width; n += 1)
+      if (!(String(n) in s.values))
+        fail(at, `"${field.name}" says nothing of selector value ${n}`);
+    for (const [key, means] of Object.entries(s.values)) {
+      if (Number(key) >= 2 ** s.width)
+        fail(
+          at,
+          `"${field.name}" gives selector value ${key}, which ${s.width} bits do not hold`,
+        );
+      if ("is" in means && !holds(field, means.is))
+        fail(
+          at,
+          `"${field.name}" is ${field.type}, which does not hold ${JSON.stringify(means.is)}`,
+        );
+      if ("part" in means) {
+        if (field.type === "record") deeper(field, field.name);
+        else fail(at, `"${field.name}" is no record, so no part follows it`);
+      }
+      if (!("recipe" in means)) continue;
+      const recipe = recipes?.recipes[means.recipe];
+      if (recipe === undefined) {
+        fail(
+          at,
+          `"${field.name}" names recipe "${means.recipe}", which is not defined`,
+        );
+        continue;
+      }
+      used.add(means.recipe);
+      const bits =
+        SCALAR_BITS[field.type ?? ""] ?? (field.type === "f32" ? 32 : 0);
+      const fits =
+        recipe.shape === "fixed"
+          ? bits === 8 * recipe.size
+          : recipe.shape === "varint"
+            ? bits > 8
+            : recipe.shape === "text"
+              ? field.type === "string"
+              : recipe.shape === "bytes"
+                ? bits === 0 &&
+                  field.type !== "string" &&
+                  field.type !== "flag"
+                : field.type === "array" || field.type === "record";
+      if (!fits)
+        fail(
+          at,
+          `"${field.name}" is ${field.type}, which the ${recipe.shape} recipe "${means.recipe}" does not carry`,
+        );
+    }
+    if (field.type === "array" && field.items?.selectors !== undefined)
+      deeper(field.items, `${field.name}[]`);
+    else if (field.items !== undefined) checkPlain([field.items], at);
+    // A run or a row holds its fields plainly.
+    if (field.type === "record" && field.selectors === undefined)
+      checkPlain(field.fields ?? [], at);
+  }
+}
+
 const index = readConfig(join(META, "index.json")) as Index | null;
 const metaFiles = Object.values(index?.schemas ?? {});
 for (const name of readdirSync(META).sort()) {
@@ -724,6 +899,10 @@ const vectorSchema = meta["urn:trueshot:schema:vector"] as MetaSchema | null;
 const familiesSchema = meta[
   "urn:trueshot:schema:families"
 ] as MetaSchema | null;
+const recipesSchema = meta["urn:trueshot:schema:recipes"] as MetaSchema | null;
+const recipesDoc = readConfig(join(SCHEMA_DIR, "recipes.json")) as Documents<
+  Ranged & Recipes
+> | null;
 const protocolDoc = readConfig(
   join(SCHEMA_DIR, "protocol.json"),
 ) as Documents<ProtocolRevision> | null;
@@ -742,6 +921,8 @@ if (
   !channelsSchema ||
   !vectorSchema ||
   !familiesSchema ||
+  !recipesSchema ||
+  !recipesDoc ||
   !protocolDoc ||
   !channelsDoc ||
   !familiesDoc
@@ -763,6 +944,10 @@ const validateProtocol = ajv.compile(protocolSchema);
 const validateChannels = ajv.compile(channelsSchema);
 const validateVector = ajv.compile(vectorSchema);
 const validateFamilies = ajv.compile(familiesSchema);
+const validateRecipes = ajv.compile(recipesSchema);
+const recipesAt = (version: string): Recipes | undefined =>
+  recipesDoc.revisions?.find((x) => covers(x, version));
+const recipesUsed = new Map<string, Set<string>>();
 
 // Key order is not part of a value, so compare with it settled.
 function canonical(value: unknown): string | undefined {
@@ -839,16 +1024,19 @@ function walkPresence(
   prefix: string,
   note: Note,
   seen: ReadonlySet<string> = new Set(),
+  // The fields around these, which a rule here can name. A struct sees none.
+  around: Readonly<Record<string, unknown>> = {},
 ): void {
   const values = asRecord(given);
+  const scope = { ...around, ...values };
   for (const field of fields ?? []) {
     if (!values || !(field.name in values)) continue;
     const value = values[field.name];
     const path = prefix ? `${prefix}.${field.name}` : field.name;
-    if (field.present) note(path, value === null, field.present, values);
+    if (field.present) note(path, value === null, field.present, scope);
     if (value === null || value === undefined) continue;
     if (field.type === "record") {
-      walkPresence(field.fields, value, structs, path, note, seen);
+      walkPresence(field.fields, value, structs, path, note, seen, scope);
     } else if (field.type === "struct" && !seen.has(field.struct ?? "")) {
       const definition = structs.get(field.struct ?? "");
       if (definition) {
@@ -873,6 +1061,7 @@ function walkPresence(
           path,
           note,
           seen,
+          scope,
         );
       }
     }
@@ -926,6 +1115,8 @@ const withoutPointer = (doc: unknown): Record<string, unknown> => {
   return copy;
 };
 
+if (!validateRecipes(withoutPointer(recipesDoc)))
+  report("schema/recipes.json", validateRecipes.errors);
 const protocolIsValid = validateProtocol(withoutPointer(protocolDoc));
 if (!protocolIsValid) {
   report("schema/protocol.json", validateProtocol.errors);
@@ -1401,6 +1592,18 @@ for (const { where, doc } of messages) {
       }
     }
     checkFields(revision.fields, new Map(), structNames, at, openStructs);
+    if (revision.selectors !== undefined) {
+      const revisions = recipesDoc.revisions ?? [];
+      const gap = uncoveredIn(revisions, reach);
+      if (gap !== null)
+        fail(at, `covers ${gap} onward, which no recipe revision describes`);
+      // Each recipe revision it reaches into has to define what it names.
+      for (const r of revisions.filter((x) => rangesOverlap(x, reach))) {
+        const used = recipesUsed.get(r.from) ?? new Set<string>();
+        recipesUsed.set(r.from, used);
+        checkSelectors(revision.selectors, revision.fields, r, at, used);
+      }
+    } else checkPlain(revision.fields, at);
 
     // A message body begins where its family's header ends, so the two cannot
     // both claim a name, and the family has to be able to carry the command.
@@ -1423,7 +1626,9 @@ for (const { where, doc } of messages) {
         );
       }
       const spec: CommandSpec = family.command ?? {};
-      const widest = spec.extendedField === undefined ? 255 : 65535;
+      const narrow =
+        family.header.find((f) => f.name === spec.field)?.type === "u8";
+      const widest = narrow && spec.extendedField === undefined ? 255 : 65535;
       if (revision.command > widest) {
         fail(
           at,
@@ -1928,7 +2133,40 @@ if (existsSync(VECTOR_DIR)) {
           endian,
           ...(cipher === undefined ? {} : { cipher }),
         };
-        const read = decodeFields(layout, payload, start, context);
+        // A body with selectors begins after the family's header, which is
+        // laid out as any other is.
+        const selected =
+          claim?.revision.selectors === undefined
+            ? undefined
+            : {
+                count: claim.revision.selectors,
+                header: claim.family.header as readonly Field[],
+                fields: claim.revision.fields as readonly Field[],
+                recipes: recipesAt(version) ?? { steps: {}, recipes: {} },
+              };
+        let picks: readonly number[] = [];
+        const readSelected = (
+          x: NonNullable<typeof selected>,
+        ): { values: Values; offset: number } => {
+          const head = decodeFields(x.header, payload, start, context);
+          const body = decodeSelected(
+            x.count,
+            x.fields,
+            payload,
+            head.offset,
+            x.recipes,
+            context,
+          );
+          picks = body.picks;
+          return {
+            values: { ...head.values, ...body.values },
+            offset: body.offset,
+          };
+        };
+        const read =
+          selected === undefined
+            ? decodeFields(layout, payload, start, context)
+            : readSelected(selected);
         // Where the sender pads to whole blocks, what follows the fields
         // short of a block is that padding.
         const block = protocolRevision.cipher?.blockSize ?? 0;
@@ -2033,7 +2271,20 @@ if (existsSync(VECTOR_DIR)) {
             `bytes decode to ${actual}, and the vector says ${expected}`,
           );
         } else {
-          const written = encodeFields(layout, fields, context);
+          const written =
+            selected === undefined
+              ? encodeFields(layout, fields, context)
+              : concat([
+                  encodeFields(selected.header, fields, context),
+                  encodeSelected(
+                    selected.count,
+                    selected.fields,
+                    fields,
+                    selected.recipes,
+                    context,
+                    picks,
+                  ),
+                ]);
           const wanted = payload.subarray(start, read.offset);
           if (!equalBytes(written, wanted)) {
             fail(
@@ -2262,6 +2513,34 @@ for (const { path: where, doc } of structFiles) {
       (path) => `#${path}`,
     );
   }
+}
+
+// A recipe no field follows, or steps no recipe names, have nothing to be
+// checked against.
+for (const r of recipesDoc.revisions ?? []) {
+  const used = recipesUsed.get(r.from) ?? new Set<string>();
+  for (const name of used) {
+    const x = r.recipes[name];
+    if (x !== undefined && "count" in x) used.add(x.count);
+    if (x !== undefined && "item" in x && x.item !== undefined)
+      used.add(x.item);
+  }
+  const steps = new Set(
+    [...used].flatMap((name) => {
+      const x = r.recipes[name];
+      return x !== undefined && "steps" in x ? [x.steps] : [];
+    }),
+  );
+  for (const name of Object.keys(r.recipes))
+    if (!used.has(name))
+      problems.push(
+        `schema/recipes.json: revision ${r.from}: no field follows recipe "${name}"`,
+      );
+  for (const name of Object.keys(r.steps))
+    if (!steps.has(name))
+      problems.push(
+        `schema/recipes.json: revision ${r.from}: no recipe takes steps "${name}"`,
+      );
 }
 
 if (problems.length > 0) {

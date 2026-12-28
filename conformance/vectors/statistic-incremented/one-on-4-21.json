@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "StatisticIncremented",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "2e01 00000000 0c174b4b4b12",
+  "fields": {
+    "command": 302,
+    "netId": 0,
+    "champion": 1073741830,
+    "statistic": 0
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Replication",
+  "version": "4.21.0.379",
+  "note": "A unit changing in groups that are not the first, which is what shows the flags select rather than count.",
+  "bytes": "2900 00000000 50cd178390afe470fc9baba8bbadabab088da9a99bababababababcb9cabab8690abab8690ababa9acabababababababababababababababab5cabababebababb198ababb198abab3790ababa9ac9fababab97a7a9a9a9eb",
+  "fields": {
+    "command": 41,
+    "netId": 0,
+    "syncId": 298627097,
+    "unitCount": 1,
+    "units": [
+      {
+        "present": {
+          "group0": 0,
+          "group1": 1,
+          "group2": 0,
+          "group3": 1,
+          "group4": 0,
+          "group5": 1,
+          "unused": 0
+        },
+        "unit": 1073742923,
+        "group0": null,
+        "group1": {
+          "which": 32764,
+          "length": 40,
+          "values": "8780800400000000000018430000c8420000c8420000803f00000000000000000000000000000000"
+        },
+        "group2": null,
+        "group3": {
+          "which": 51,
+          "length": 16,
+          "values": "00007a4400007a440000dc420000803f"
+        },
+        "group5": {
+          "which": 3,
+          "length": 5,
+          "values": "0180808010"
+        },
+        "group4": null
+      }
+    ]
+  }
+}

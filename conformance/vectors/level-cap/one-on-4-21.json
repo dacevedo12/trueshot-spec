@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "LevelCap",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "2400 01000040 0071",
+  "fields": {
+    "command": 36,
+    "netId": 1073741825,
+    "cap": 10
+  }
+}

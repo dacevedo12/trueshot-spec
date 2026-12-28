@@ -86,7 +86,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 71,
       "direction": "clientToServer",
@@ -108,6 +108,35 @@
               "note": "Unused; a client writes zero."
             }
           ]
+        }
+      ],
+      "note": "A client also sends it each time its own champion arrives in EnterSight, with the unused bits clear."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 17,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "autoAttack",
+          "type": "flag",
+          "note": "Set while the client attacks without being told to.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A client also sends it each time its own champion arrives in EnterSight, with the unused bits clear."

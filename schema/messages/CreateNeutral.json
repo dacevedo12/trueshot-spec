@@ -6463,7 +6463,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 99,
       "direction": "serverToClient",
@@ -6612,6 +6612,667 @@
           "name": "spawnAt",
           "type": "f32",
           "note": "When it arrives, in seconds of match time counted from the moment MatchStarted gives."
+        }
+      ],
+      "note": "It arrives on its own and also inside EnterSight."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 52,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 7,
+      "fields": [
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "What this unit is called, so a client can tell one from another.",
+          "selector": {
+            "bit": 7,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-76"
+              },
+              "1": {
+                "recipe": "text-77"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-78"
+              }
+            }
+          }
+        },
+        {
+          "name": "spawnDuration",
+          "type": "f32",
+          "note": "How long its arrival takes, in seconds.",
+          "selector": {
+            "bit": 37,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": -1
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "recipe": "word-42"
+              },
+              "3": {
+                "recipe": "word-43"
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "recipe": "word-44"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-45"
+              }
+            }
+          }
+        },
+        {
+          "name": "level",
+          "type": "i32",
+          "note": "The level it starts at.",
+          "selector": {
+            "bit": 34,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-158"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": -1
+              },
+              "3": {
+                "recipe": "number-159"
+              },
+              "4": {
+                "recipe": "number-160"
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "recipe": "number-161"
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "camp",
+          "type": "u32",
+          "note": "Which camp the unit belongs to. A client adds the unit to that camp where a CampMarker has placed it first, and to no camp otherwise.",
+          "selector": {
+            "bit": 25,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-162"
+              },
+              "2": {
+                "recipe": "number-163"
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": 4294967295
+              },
+              "5": {
+                "recipe": "number-164"
+              },
+              "6": {
+                "recipe": "number-165"
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 4,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-7"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where the unit stands, along one ground axis, in world units."
+            },
+            {
+              "name": "y",
+              "type": "f32",
+              "note": "Where the unit stands, in height, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where the unit stands, along the other ground axis, in world units."
+            }
+          ]
+        },
+        {
+          "name": "campSide",
+          "type": "u32",
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither. It applies to the camp this names, only where that camp already exists, and zero leaves the camp's as it was.",
+          "selector": {
+            "bit": 28,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-166"
+              },
+              "1": {
+                "recipe": "number-167"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": 4294967295
+              },
+              "4": {
+                "is": 1
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "recipe": "number-168"
+              },
+              "7": {
+                "recipe": "number-169"
+              }
+            }
+          }
+        },
+        {
+          "name": "facing",
+          "type": "record",
+          "selector": {
+            "bit": 6,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-8"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "A point the unit faces toward, along one ground axis, in world units."
+            },
+            {
+              "name": "y",
+              "type": "f32",
+              "note": "The height of that point, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "That point, along the other ground axis, in world units."
+            }
+          ]
+        },
+        {
+          "name": "campAt",
+          "type": "record",
+          "selector": {
+            "bit": 5,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-9"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where the camp it belongs to sits, along one ground axis, in world units."
+            },
+            {
+              "name": "y",
+              "type": "f32",
+              "note": "Where the camp it belongs to sits, in height, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where the camp it belongs to sits, along the other ground axis, in world units."
+            }
+          ]
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to, in a field of its own.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "byte-107"
+              },
+              "4": {
+                "recipe": "byte-105"
+              },
+              "5": {
+                "recipe": "byte-79"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The name the client loads its art and sound under, at most 63 characters.",
+          "selector": {
+            "bit": 9,
+            "width": 2,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "text-79"
+              },
+              "2": {
+                "recipe": "text-80"
+              },
+              "3": {
+                "recipe": "text-81"
+              }
+            }
+          }
+        },
+        {
+          "name": "spawnAt",
+          "type": "f32",
+          "note": "When it arrives, in seconds of match time counted from the moment MatchStarted gives.",
+          "selector": {
+            "bit": 40,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "word-46"
+              },
+              "4": {
+                "is": -1
+              },
+              "5": {
+                "recipe": "word-47"
+              },
+              "6": {
+                "recipe": "word-48"
+              },
+              "7": {
+                "recipe": "word-49"
+              }
+            }
+          }
+        },
+        {
+          "name": "spawnAnimation",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The name of what the unit does as it arrives.",
+          "selector": {
+            "bit": 13,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-82"
+              },
+              "1": {
+                "recipe": "text-83"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-84"
+              }
+            }
+          }
+        },
+        {
+          "name": "healthBonus",
+          "type": "i32",
+          "note": "What is added to the health it holds.",
+          "selector": {
+            "bit": 21,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-171"
+              },
+              "2": {
+                "is": -1
+              },
+              "3": {
+                "recipe": "number-172"
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "recipe": "number-173"
+              },
+              "6": {
+                "recipe": "number-174"
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "damageBonus",
+          "type": "i32",
+          "note": "What is added to the damage it deals.",
+          "selector": {
+            "bit": 18,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "number-175"
+              },
+              "4": {
+                "recipe": "number-143"
+              },
+              "5": {
+                "recipe": "number-134"
+              },
+              "6": {
+                "is": -1
+              },
+              "7": {
+                "recipe": "number-132"
+              }
+            }
+          }
+        },
+        {
+          "name": "uniqueName",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "A further name the unit answers to, at most 63 characters.",
+          "selector": {
+            "bit": 11,
+            "width": 2,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "text-56"
+              },
+              "2": {
+                "recipe": "text-57"
+              },
+              "3": {
+                "recipe": "text-58"
+              }
+            }
+          }
+        },
+        {
+          "name": "unusedText",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "Unused; a server leaves it empty.",
+          "selector": {
+            "bit": 46,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-85"
+              },
+              "1": {
+                "recipe": "text-86"
+              },
+              "2": {
+                "recipe": "text-87"
+              },
+              "3": {
+                "is": ""
+              }
+            }
+          }
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "The side it belongs to, or 300 for a monster of no side.",
+          "selector": {
+            "bit": 15,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-179"
+              },
+              "1": {
+                "recipe": "number-180"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": 4294967295
+              },
+              "5": {
+                "recipe": "number-181"
+              },
+              "6": {
+                "recipe": "number-182"
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "unused",
+          "type": "u8",
+          "note": "Unused; a server writes zero.",
+          "selector": {
+            "bit": 43,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 255
+              },
+              "1": {
+                "is": 0
+              },
+              "2": {
+                "recipe": "byte-146"
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "recipe": "byte-147"
+              },
+              "5": {
+                "recipe": "byte-148"
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "recipe": "byte-149"
+              }
+            }
+          }
+        },
+        {
+          "name": "clearedLine",
+          "type": "i32",
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none. It applies to the camp this names, only where that camp already exists.",
+          "selector": {
+            "bit": 31,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-183"
+              },
+              "1": {
+                "recipe": "number-184"
+              },
+              "2": {
+                "recipe": "number-185"
+              },
+              "3": {
+                "recipe": "number-186"
+              },
+              "4": {
+                "is": -1
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The name the unit answers to, so later messages can name it.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "roaming",
+          "type": "u32",
+          "note": "How it roams, which changes nothing a client shows.",
+          "values": {
+            "0": {
+              "name": "still"
+            },
+            "1": {
+              "name": "hostile"
+            },
+            "2": {
+              "name": "fleeing"
+            }
+          },
+          "selector": {
+            "bit": 24,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-187"
+              }
+            }
+          }
         }
       ],
       "note": "It arrives on its own and also inside EnterSight."

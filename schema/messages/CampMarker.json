@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "CampMarker",
   "system": "objectives",
-  "note": "What a server sends to place a camp on the map and say how it is drawn. Its identifier is wider than a byte, so it travels behind the escape. The header names no object: it carries zero.",
+  "note": "What a server sends to place a camp on the map and say how it is drawn. The header names no object: it carries zero.",
   "revisions": [
     {
       "from": "4.9.0.239",
@@ -175,7 +175,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 290,
       "direction": "serverToClient",
@@ -227,6 +227,249 @@
           "name": "expires",
           "type": "f32",
           "note": "When the camp is next due, in seconds on the match clock, or zero."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 50,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 3,
+      "fields": [
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-6"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where the camp sits, along one ground axis, in world units."
+            },
+            {
+              "name": "y",
+              "type": "f32",
+              "note": "Where it sits, in height, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where it sits, along the other ground axis, in world units."
+            }
+          ]
+        },
+        {
+          "name": "index",
+          "type": "u8",
+          "note": "Tells one camp from another.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 255
+              },
+              "1": {
+                "recipe": "byte-134"
+              },
+              "2": {
+                "recipe": "byte-135"
+              },
+              "3": {
+                "recipe": "byte-112"
+              },
+              "4": {
+                "recipe": "byte-136"
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "clearedLine",
+          "type": "u8",
+          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none.",
+          "selector": {
+            "bit": 6,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-121"
+              },
+              "1": {
+                "is": 255
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "byte-137"
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "recipe": "byte-120"
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "recipe": "byte-138"
+              }
+            }
+          }
+        },
+        {
+          "name": "icon",
+          "type": "string",
+          "encoding": "ascii",
+          "note": "Names the mark a client draws, by a name from the game's own data. A server names LesserCamp, Camp, Dragon, Baron or HealthPack.",
+          "selector": {
+            "bit": 1,
+            "width": 2,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "text-74"
+              },
+              "2": {
+                "recipe": "text-64"
+              },
+              "3": {
+                "recipe": "text-75"
+              }
+            }
+          }
+        },
+        {
+          "name": "timerKind",
+          "type": "i32",
+          "note": "Which clock the client shows for it: 0 for a lesser camp, or a name hash, that of `Baron` or `Dragon` for theirs.",
+          "selector": {
+            "bit": 12,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-154"
+              },
+              "1": {
+                "is": 0
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "number-155"
+              },
+              "4": {
+                "recipe": "number-156"
+              },
+              "5": {
+                "recipe": "number-157"
+              },
+              "6": {
+                "is": -1
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "expires",
+          "type": "f32",
+          "note": "When the camp is next due, in seconds on the match clock, or zero.",
+          "selector": {
+            "bit": 15,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-38"
+              },
+              "1": {
+                "recipe": "word-39"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "word-40"
+              },
+              "4": {
+                "is": -1
+              },
+              "5": {
+                "recipe": "word-41"
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "side",
+          "type": "u8",
+          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither.",
+          "selector": {
+            "bit": 9,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 2
+              },
+              "1": {
+                "recipe": "byte-141"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "recipe": "byte-115"
+              },
+              "4": {
+                "is": 255
+              },
+              "5": {
+                "recipe": "byte-142"
+              },
+              "6": {
+                "recipe": "byte-117"
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
         }
       ]
     }

@@ -70,7 +70,7 @@
     },
     {
       "from": "1.0.0.144",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 27,
       "direction": "serverToClient",
@@ -80,6 +80,52 @@
           "name": "duration",
           "type": "f32",
           "note": "How long it stays down, in seconds."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 158,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "duration",
+          "type": "f32",
+          "note": "How long it stays down, in seconds.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-11"
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "word-12"
+              },
+              "4": {
+                "recipe": "word-13"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-14"
+              }
+            }
+          }
         }
       ]
     }

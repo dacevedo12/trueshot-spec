@@ -54,7 +54,7 @@
     },
     {
       "from": "3.10.0.237",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 262,
       "direction": "clientToServer",
@@ -98,6 +98,116 @@
           "name": "z",
           "type": "f32",
           "note": "Where the cursor points on the ground, along the other axis, in world units."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 167,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Where in the stroke this point falls.",
+          "values": {
+            "0": {
+              "name": "start",
+              "note": "The button went down."
+            },
+            "1": {
+              "name": "update",
+              "note": "The button is held."
+            },
+            "2": {
+              "name": "end",
+              "note": "The button came up."
+            }
+          },
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "byte-107"
+              },
+              "4": {
+                "recipe": "byte-105"
+              },
+              "5": {
+                "recipe": "byte-79"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
+        },
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The sender's champion.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 4,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-7"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where the cursor points on the ground, along one axis, in world units."
+            },
+            {
+              "name": "y",
+              "type": "f32",
+              "note": "Its height, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where the cursor points on the ground, along the other axis, in world units."
+            }
+          ]
         }
       ]
     }

@@ -12,9 +12,9 @@
 >
 > Chat, pings, emotes, and the sound a server can drive.
 
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.124 up to 5.1.0.0 -->
 
-> **In 1.0.0.124–4.20**
+> **In 1.0.0.124–4.21**
 >
 > Chat, pings, emotes, and the sound and music a server can drive.
 
@@ -22,21 +22,21 @@
 
 Players chat with `Chat`, which carries a line to everyone or to a side.
 
-<!-- holds from 1.0.0.154 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.154 up to 5.1.0.0 -->
 
-> **In 1.0.0.154–4.20**
+> **In 1.0.0.154–4.21**
 >
 > A server puts a line of its own in a client's chat with `SystemMessage`.
 
-<!-- holds from 3.02.0.30 up to 4.21.0.0 -->
+<!-- holds from 3.02.0.30 up to 5.1.0.0 -->
 
-> **In 3.02–4.20**
+> **In 3.02–4.21**
 >
 > A server can limit how many more lines a player can send with `ChatAllowance`.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > A client shows its own player's line, and its own ping, only as a server sends it back, so a server sends both to the player they come from as well.
 
@@ -63,9 +63,9 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 >
 > A server can also tell clients of a voice command a champion gave (`VoiceCommand`).
 
-<!-- holds from 1.0.0.154 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.154 up to 5.1.0.0 -->
 
-> **In 1.0.0.154–4.20**
+> **In 1.0.0.154–4.21**
 >
 > A server can also tell clients of a voice command a champion gave (`VoiceCommand`) and of an emote a champion played for the moment (`ContextEmote`).
 
@@ -90,9 +90,9 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 >
 > ## Sound
 
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.124 up to 5.1.0.0 -->
 
-> **In 1.0.0.124–4.20**
+> **In 1.0.0.124–4.21**
 >
 > ## Sound and music
 
@@ -102,9 +102,9 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 >
 > The sounds a client plays in a match.
 
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.124 up to 5.1.0.0 -->
 
-> **In 1.0.0.124–4.20**
+> **In 1.0.0.124–4.21**
 >
 > The sounds and music a client plays in a match.
 
@@ -138,11 +138,17 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 >
 > A server can play a sound once (`SoundPlayed`) or a voice event (`VoiceEvent`), which a client can report done with `VoiceEventDone`. A server can also drive the music (`MusicCue`), mute or unmute a kind of sound (`VolumeMuted`) and fade sound effects out (`FadeSounds`).
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
 > **In 4.17–4.20**
 >
 > A server can play a sound once (`SoundPlayed`) or a voice event (`VoiceEvent`), which a client can report done with `VoiceEventDone`. A server can also set a champion's skin music (`ThemeMusic`), drive the music (`MusicCue`), mute or unmute a kind of sound (`VolumeMuted`) and fade sound effects out (`FadeSounds`).
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> A server can play a sound once (`SoundPlayed`) or a voice event (`VoiceEvent`), which a client can report done with `VoiceEventDone`. A server can also set a champion's skin music (`ThemeMusic`), drive the music (`MusicCue`) and mute or unmute a kind of sound (`VolumeMuted`).
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.97,

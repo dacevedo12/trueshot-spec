@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CancelTargeting",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "8c00 01000040 05",
+  "fields": {
+    "command": 140,
+    "netId": 1073741825,
+    "slot": 0,
+    "summonerSpell": 0
+  }
+}

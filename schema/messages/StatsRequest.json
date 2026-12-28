@@ -339,7 +339,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 86,
       "direction": "clientToServer",
@@ -369,6 +369,193 @@
           "name": "appearanceCheck",
           "type": "u32",
           "note": "One of several values a client works out from that skin's content, picked at random for each message; zero where it has none."
+        }
+      ],
+      "note": "The header names the sender's champion. It says what the client has detected running alongside it, and which appearance it believes it is wearing."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 277,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "moduleThree",
+          "type": "u32",
+          "note": "The third. When that software was built, sent with the first; zero otherwise.",
+          "selector": {
+            "bit": 6,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-112"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "number-110"
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "is": 4294967295
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "recipe": "number-111"
+              }
+            }
+          }
+        },
+        {
+          "name": "appearance",
+          "type": "u32",
+          "note": "The skin the client's own champion wears.",
+          "selector": {
+            "bit": 9,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-198"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "recipe": "number-199"
+              },
+              "3": {
+                "recipe": "number-189"
+              },
+              "4": {
+                "is": 4294967295
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "number-188"
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "appearanceCheck",
+          "type": "u32",
+          "note": "One of several values a client works out from that skin's content, picked at random for each message; zero where it has none.",
+          "selector": {
+            "bit": 12,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-127"
+              },
+              "1": {
+                "recipe": "number-128"
+              },
+              "2": {
+                "is": 4294967295
+              },
+              "3": {
+                "is": 0
+              },
+              "4": {
+                "recipe": "number-129"
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "recipe": "number-130"
+              }
+            }
+          }
+        },
+        {
+          "name": "moduleOne",
+          "type": "u32",
+          "note": "One of three values a client reports about software it has detected alongside itself. Once, after it first finds such software, a number that software's name gives; zero otherwise.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-107"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 4294967295
+              },
+              "3": {
+                "recipe": "number-106"
+              },
+              "4": {
+                "recipe": "number-104"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "moduleTwo",
+          "type": "u32",
+          "note": "The second: that software's size as loaded, sent with the first; zero otherwise.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-116"
+              },
+              "1": {
+                "recipe": "number-115"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": 0
+              },
+              "4": {
+                "is": 1
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "is": 4294967295
+              },
+              "7": {
+                "recipe": "number-114"
+              }
+            }
+          }
         }
       ],
       "note": "The header names the sender's champion. It says what the client has detected running alongside it, and which appearance it believes it is wearing."

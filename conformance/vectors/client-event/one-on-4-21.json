@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ClientEvent",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "0601 01000040 00aeec3232323232",
+  "fields": {
+    "command": 262,
+    "netId": 1073741825,
+    "event": 5,
+    "about": {
+      "subject": 0,
+      "point": null,
+      "stage": 0,
+      "damage": null,
+      "spent": null,
+      "value": null,
+      "critical": null,
+      "spree": null,
+      "earned": null,
+      "heal": null,
+      "effect": null,
+      "buff": null,
+      "assist": null,
+      "kill": null,
+      "monster": null,
+      "callout": null,
+      "substitution": null,
+      "undo": null
+    }
+  }
+}

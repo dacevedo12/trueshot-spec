@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SurrenderStatus",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "1f01 00000000 530057",
+  "fields": {
+    "command": 287,
+    "netId": 0,
+    "against": 0,
+    "reason": 0,
+    "inFavour": 1,
+    "side": 100
+  }
+}

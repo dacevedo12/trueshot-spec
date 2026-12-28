@@ -68,7 +68,7 @@
     },
     {
       "from": "4.17.0.233",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 274,
       "direction": "serverToClient",
@@ -78,6 +78,53 @@
           "name": "cap",
           "type": "u8",
           "note": "The highest level; zero restores the usual 18."
+        }
+      ],
+      "note": "A server sends it to its player's champion."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 36,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "cap",
+          "type": "u8",
+          "note": "The highest level; zero restores the usual 18.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "byte-77"
+              },
+              "4": {
+                "recipe": "byte-78"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-79"
+              }
+            }
+          }
         }
       ],
       "note": "A server sends it to its player's champion."

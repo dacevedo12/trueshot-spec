@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "NavigationFlags",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "0101 00000000 00c03440007aefef213f184fe5e50a158585",
+  "fields": {
+    "command": 257,
+    "netId": 0,
+    "syncId": 77,
+    "circles": [
+      {
+        "flags": 0,
+        "x": 400,
+        "radius": 300,
+        "z": 400
+      }
+    ]
+  }
+}

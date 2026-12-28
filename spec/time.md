@@ -9,23 +9,23 @@ A time is in seconds, as a 32-bit float, unless its definition says otherwise.
 A field is either a moment, read against a clock, or a duration, which starts
 when the message arrives. Every definition says which.
 
-<!-- holds from 3.03.0.198 up to 3.04.0.78, from 3.12.0.251 up to 4.21.0.0 -->
+<!-- holds from 3.03.0.198 up to 3.04.0.78, from 3.12.0.251 up to 5.1.0.0 -->
 
-> **In 3.03, 3.12–4.20**
+> **In 3.03, 3.12–4.21**
 >
 > A stream's chunk and key frame intervals (`StreamMetadata`) are in
 > milliseconds.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > The time between two of a stream's records (`StreamRecord`) is in
 > milliseconds.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > `MapPropChanged` gives when its change begins in milliseconds of match time.
 
@@ -39,9 +39,9 @@ The match runs on a server's clock, which counts seconds from 0 as play begins.
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.141,
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132–1.0.0.140, 1.0.0.150, 3.03–3.10, 3.13, 4.4–4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132–1.0.0.140, 1.0.0.150, 3.03–3.10, 3.13, 4.4–4.17, 4.20–4.21**
 >
 > `ClockSync` states where it stands, and a client sets its own clock to that, plus its allowance for how late the statement arrived.
 
@@ -53,9 +53,9 @@ The match runs on a server's clock, which counts seconds from 0 as play begins.
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03–3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03–3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A server measures the round trip from the client's answers (see [Ordering](ordering.md)).
 
@@ -115,9 +115,9 @@ A server can report the round trip it measured with `ClockConvergence`.
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.141,
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132–1.0.0.140, 1.0.0.150, 3.03–3.10, 3.13, 4.4–4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132–1.0.0.140, 1.0.0.150, 3.03–3.10, 3.13, 4.4–4.17, 4.20–4.21**
 >
 > A server sends `ClockSync` with 0 as play begins, and again whenever it means a client's clock to catch up with its own.
 
@@ -231,9 +231,9 @@ which the match began.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.132, from 1.0.0.133 up to 1.0.0.140,
      from 1.0.0.141 up to 1.0.0.150, from 1.0.0.151 up to 3.03.0.198,
-     from 4.4.0.1858 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139, 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 4.4–4.20**
+> **In 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139, 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 4.4–4.21**
 >
 > `MatchStarted` gives that moment.
 
@@ -262,17 +262,17 @@ which the match began.
 > moment, taken once as it starts to run the match. While the match clock is
 > before that moment, a client shows a negative time.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > Until `MatchStarted` arrives, a client uses the match clock's current reading
 > for that moment, and a `MatchStarted` arriving later replaces it. While the
 > match clock is before that moment, a client shows a negative time.
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.21**
 >
 > Moments on the match clock include:
 
@@ -284,9 +284,9 @@ which the match began.
 > - when a prop's animation starts (`MapPropChanged`, where it carries one).
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.9.0.239,
-     from 4.18.0.271 up to 4.21.0.0 -->
+     from 4.18.0.271 up to 5.1.0.0 -->
 
-> **In 3.10, 4.4–4.8, 4.18–4.20**
+> **In 3.10, 4.4–4.8, 4.18–4.21**
 >
 > - when a prop's animation starts (`MapPropChanged`, where it carries one);
 > - when a champion's passive comes off cooldown, where a client is told it (see
@@ -302,9 +302,9 @@ which the match began.
 > - when a champion's passive comes off cooldown, where a client is told it (see
 >   [Replication](replication.md)), counted as said below.
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.21**
 >
 > When an assisting unit last dealt damage (`ClientEvent`) is a moment on the match clock too.
 
@@ -316,15 +316,15 @@ which the match began.
 >
 > A server MUST state each of these on the clock it sends in `ClockSync`.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > A client reads when a champion's passive comes off cooldown as match time, counted from the moment `MatchStarted` gives, and a server MUST state it so.
 
-<!-- holds from 4.9.0.239 up to 4.21.0.0 -->
+<!-- holds from 4.9.0.239 up to 5.1.0.0 -->
 
-> **In 4.9–4.20**
+> **In 4.9–4.21**
 >
 > A client reads when a monster arrives as match time, counted from the moment
 > `MatchStarted` gives, and a server MUST state it so.
@@ -371,9 +371,9 @@ which the match began.
 > The limit of 0 to 10 holds in a match a client plays: while it plays back a
 > stream, it takes whatever speed `GameSpeed` gives.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > ## A stream's clock
 >

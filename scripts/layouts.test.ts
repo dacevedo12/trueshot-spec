@@ -30,10 +30,21 @@ interface Field {
   readonly bits?: readonly Field[];
   readonly fields?: readonly Field[];
   readonly items?: Field;
+  readonly selectors?: number;
+  readonly selector?: {
+    readonly bit: number;
+    readonly width: number;
+    readonly values: Record<
+      string,
+      { is?: unknown; recipe?: string; part?: boolean; unusable?: boolean }
+    >;
+  };
 }
 interface Revision extends Ranged {
   readonly fields?: readonly Field[];
   readonly command?: number;
+  readonly direction?: string;
+  readonly selectors?: number;
 }
 
 const titles = new Map(
@@ -179,6 +190,114 @@ function rowsOf(fields: readonly Field[] = [], prefix = ""): Want[] {
   });
 }
 
+// The rows of a layout with selectors: the field's bits, the values that leave
+// it out, and the recipes its data can follow, which a server's messages show
+// the first of and a client's every one.
+type Row = readonly string[];
+const said = (v: unknown): string =>
+  v === null || v === "" || (Array.isArray(v) && v.length === 0)
+    ? "empty"
+    : Array.isArray(v)
+      ? new Set(v.map((x) => JSON.stringify(x))).size === 1
+        ? `${v.length} × ${said(v[0])}`
+        : v.map(said).join(", ")
+      : typeof v === "object" && v !== null
+        ? Object.values(v).some((x) => x !== 0)
+          ? Object.entries(v)
+              .map(([k, x]) => `${k} ${said(x)}`)
+              .join(", ")
+          : "all zero"
+        : String(v);
+const plainType = (f: Field): string =>
+  f.type === "string"
+    ? "text"
+    : f.type === "array" && f.items !== undefined
+      ? `list of ${plainType(f.items)}`
+      : f.type === "record"
+        ? f.selectors !== undefined
+          ? "part"
+          : JSON.stringify(f.selector?.values).includes('"row-')
+            ? "point"
+            : "bytes, laid out below"
+        : f.type;
+function selectedRows(
+  fields: readonly Field[] = [],
+  every: boolean,
+  prefix = "",
+): Row[] {
+  return fields.flatMap((f): Row[] => {
+    const name = `${prefix}${f.name}`;
+    const at = f.selector;
+    const last = at === undefined ? 0 : at.bit + at.width - 1;
+    const means = Object.entries(at?.values ?? {});
+    const written = means.flatMap(([k, m]) =>
+      m.recipe !== undefined
+        ? [`${k}: [${m.recipe}](#recipe-${m.recipe})`]
+        : m.part === true
+          ? [`${k}: the part`]
+          : [],
+    );
+    const never = means.filter(([, m]) => m.unusable === true);
+    const values = valuesOf(f);
+    const kids = f.type === "array" ? f.items : f;
+    const under = `${name}${f.type === "array" ? "[]" : ""}`;
+    return [
+      [
+        name,
+        f.size === undefined && f.count === undefined && f.type !== "struct"
+          ? plainType(f)
+          : "",
+        at === undefined
+          ? "none"
+          : at.width === 1
+            ? String(at.bit)
+            : `${at.bit} to ${last}`,
+        means
+          .filter(([, m]) => "is" in m)
+          .map(([k, m]) => `${k}: ${said(m.is)}`)
+          .join(", "),
+        (every ? written : written.slice(0, 1)).join(", "),
+        [
+          noted(f.note),
+          values === "" ? "" : `Values: ${values}.`,
+          never.length === 0
+            ? ""
+            : `A sender MUST NOT use selector value ${never.map(([k]) => k).join(" or ")}.`,
+        ]
+          .filter((x) => x !== "")
+          .join(" "),
+      ],
+      ...Object.entries(f.values ?? {})
+        .filter(([, v]) => noted(v.note) !== "")
+        .map(([k, v]) => [
+          `${name} = ${k}`,
+          `value ${v.name}`,
+          "",
+          "",
+          "",
+          noted(v.note),
+        ]),
+      ...(f.type === "array" && noted(f.items?.note) !== ""
+        ? [[under, "", "", "", "", noted(f.items?.note)]]
+        : []),
+      ...(kids?.type === "record" && kids.selectors !== undefined
+        ? selectedRows(kids.fields, every, `${under}.`)
+        : rowsOf(kids?.type === "record" ? kids.fields : [], `${under}.`).map(
+            (w) => [
+              w.name,
+              "",
+              "",
+              "",
+              "",
+              [w.present === "" ? "" : `Present when ${w.present}.`, w.what]
+                .filter((x) => x !== "")
+                .join(" "),
+            ],
+          )),
+    ];
+  });
+}
+
 // A part file as the picker reads it: each line with the build tags of the
 // divisions around it.
 interface Line {
@@ -261,13 +380,38 @@ function checkLayout(
       wrong.push(`${owner}: a layout is shown at ${r.from}, which has none`);
       continue;
     }
-    const want = rowsOf(rev.fields);
+    if (rev.selectors !== undefined) {
+      const want = selectedRows(
+        rev.fields,
+        rev.direction !== "serverToClient",
+      );
+      const got = body
+        .filter((l) => l.text.startsWith("| ") && shownAt(l).includes(r))
+        .map((l) => cells(l.text))
+        .filter((c) => c[0] !== "Field" && !/^-+$/.test(c[0] ?? ""));
+      if (got.length !== want.length)
+        wrong.push(
+          `${owner} at ${r.from}: ${got.length} rows shown, ${want.length} in the definition`,
+        );
+      want.forEach((w, i) => {
+        count.rows += 1;
+        w.forEach((x, k) => {
+          const shown = got[i]?.[k] ?? "";
+          // A type the definition states by a size or a struct is only named.
+          if (k === 1 && x === "" ? shown === "" : shown !== cell(x).trim())
+            wrong.push(
+              `${owner} at ${r.from}: ${w[0] ?? ""} shows "${shown.slice(0, 60)}", not "${x.slice(0, 60)}"`,
+            );
+        });
+      });
+    }
+    const want = rev.selectors === undefined ? rowsOf(rev.fields) : [];
     const rows = body
       .filter((l) => l.text.startsWith("| ") && shownAt(l).includes(r))
       .map((l) => cells(l.text))
       .filter((c) => c[0] !== "Field" && !/^-+$/.test(c[0] ?? ""));
     const ruled = rows.some((c) => c.length === 4);
-    if (rows.length !== want.length)
+    if (rev.selectors === undefined && rows.length !== want.length)
       wrong.push(
         `${owner} at ${r.from}: ${rows.length} rows shown, ${want.length} in the definition`,
       );

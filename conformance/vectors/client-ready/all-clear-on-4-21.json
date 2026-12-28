@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ClientReady",
+  "version": "4.21.0.379",
+  "note": "Every setting clear.",
+  "bytes": "3800 00000000 01",
+  "fields": {
+    "command": 56,
+    "netId": 0,
+    "settings": {
+      "tipColour": 0,
+      "tipDuration": 0,
+      "tipChosen": 0,
+      "loadingTips": 0,
+      "playingTips": 0,
+      "debug": 0,
+      "reporting": 0,
+      "tips": 0
+    }
+  }
+}

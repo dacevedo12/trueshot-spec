@@ -12,9 +12,9 @@
 >
 > What a client shows its player besides the field: the view and camera, input locks, the minimap and text over the screen. Highlights and the tutorial are in [Tutorial and guidance](guidance.md).
 
-<!-- holds from 1.0.0.104 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.104 up to 5.1.0.0 -->
 
-> **In 1.0.0.104–4.20**
+> **In 1.0.0.104–4.21**
 >
 > What a client shows its player besides the field: the view and camera, input locks, the minimap and text over the screen. Tips, quests, highlights and the tutorial are in [Tutorial and guidance](guidance.md).
 
@@ -28,9 +28,9 @@
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client reports its view with `Camera`; [Ordering](ordering.md#what-a-server-answers) says when it sends a report again. A client tells a server what it has selected with `SelectObject`, and as it locks its view to its champion or releases it with `CameraLock`.
 
@@ -65,9 +65,9 @@
 >
 > A server can set a point for a player's view with `CameraBehaviour`.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–4.21**
 >
 > A server carries a client's view from one place to another with `MoveCamera`. A server can also lock or free a client's camera with `CameraLockSet`, and set a point for a player's view with `CameraBehaviour`.
 
@@ -99,9 +99,9 @@
 
 <!-- holds from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client answers `CameraLockSet` with `CameraLock` except while the game holds
 > the camera itself (see `CameraLock`), and sends none while playing a replay.
@@ -208,9 +208,9 @@
 > more than 200 units, at most every tenth of a second; a report sent again
 > until answered can come sooner.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A client reports a view drawn further out than it allows with `ZoomReport`.
 >
@@ -221,9 +221,21 @@
 > A client ignores a `CameraLockSet` that arrives while the game holds the
 > camera itself, and does not apply it later.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 4.20.0.315 -->
 
-> **In 0.9.22.14–4.20**
+> **In 1.0.0.110–4.19**
+>
+> A client reports a view drawn further out than it allows with `ZoomReport`.
+
+<!-- holds from 4.18.0.271 up to 5.1.0.0 -->
+
+> **In 4.18–4.21**
+>
+> A server can hold a client's view to its champion, at a distance it states, with `CameraFollow`.
+
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
+
+> **In 0.9.22.14–4.21**
 >
 > ## Input
 >
@@ -235,9 +247,9 @@
 >
 > A server locks or unlocks kinds of input, such as movement, spells or the shop, with `InputLockToggled`. A message that locks the shop alone closes the shop and turns off its key.
 
-<!-- holds from 0.9.22.16 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.16 up to 5.1.0.0 -->
 
-> **In 0.9.22.16–4.20**
+> **In 0.9.22.16–4.21**
 >
 > A server locks or unlocks kinds of input, such as movement, spells or the shop, with `InputLock` or `InputLockToggled`. A message that locks the shop alone closes the shop and turns off its key.
 
@@ -336,9 +348,9 @@
 >
 > A `Resumed` that ends the hold at once clears every lock but the chat lock, whether or not the match was on hold, so a server SHOULD send again any it means to last.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A client acts on a lock at once only where the message names one alone, and
 > that one is `cameraLocking`, `abilities`, `summonerSpells`, `shop`, `chat` or
@@ -347,16 +359,16 @@
 > clears every lock but the chat lock, so a server SHOULD send again any it
 > means to last.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > A message that locks other input along with the shop stops the shop opening,
 > but leaves an open shop open and its key on.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 3.10, 4.20**
+> **In 3.10, 4.20–4.21**
 >
 > A watching client ignores `InputLock`.
 
@@ -380,9 +392,9 @@
 >
 > A server can float text over a unit (`FloatingText`) and warn a player who seems to be away (`AfkWarning`).
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.21**
 >
 > `MinimapIcon` changes what a client draws for a unit on its map.
 
@@ -392,9 +404,9 @@
 >
 > A server can float text over a unit (`FloatingText`), warn a player who seems to be away (`AfkWarning`) and take the interface down (`HudDisabled`).
 
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.124 up to 5.1.0.0 -->
 
-> **In 1.0.0.124–4.20**
+> **In 1.0.0.124–4.21**
 >
 > A server can float text over a unit (`FloatingText`, `UnitText`), warn a player who seems to be away (`AfkWarning`), and take the interface down (`HudDisabled`).
 

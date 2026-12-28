@@ -347,8 +347,8 @@ const introduction = relink(
 function anchored(pages: Map<string, string>): Map<string, string> {
   const home = new Map<string, string>();
   for (const [page, text] of pages)
-    for (const m of text.matchAll(/\{#([a-z0-9-]+)\}/g))
-      home.set(m[1] ?? "", page);
+    for (const m of text.matchAll(/\{#([a-z0-9-]+)\}|<a id="([a-z0-9-]+)">/g))
+      home.set(m[1] ?? m[2] ?? "", page);
   const out = new Map<string, string>();
   for (const [page, text] of pages)
     out.set(
@@ -400,6 +400,9 @@ for (const season of seasons) {
     under.set(c, held);
   }
   pages.set("structs.md", part(season.folder, "structs"));
+  // A book with no message that has selectors has no recipes.
+  const recipes = part(season.folder, "recipes");
+  if (recipes.trim() !== "") pages.set("recipes.md", recipes);
   pages.set("patches.md", part(season.folder, "patches"));
   pages.set("message-index.md", part(season.folder, "index"));
   const title = (page: string): string =>
@@ -419,9 +422,9 @@ for (const season of seasons) {
     "",
     "# Appendices",
     "",
-    ...["structs.md", "patches.md", "message-index.md"].map(
-      (p) => `- [${title(p)}](${p})`,
-    ),
+    ...["structs.md", "recipes.md", "patches.md", "message-index.md"]
+      .filter((p) => pages.has(p))
+      .map((p) => `- [${title(p)}](${p})`),
   ].join("\n");
   const dir = join(ROOT, "dist", "books", season.folder);
   mkdirSync(join(dir, "src"), { recursive: true });

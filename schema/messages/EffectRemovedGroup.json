@@ -921,7 +921,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 148,
       "direction": "serverToClient",
@@ -963,6 +963,163 @@
             ]
           },
           "note": "The units, one place each."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 266,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "effect",
+          "type": "u32",
+          "note": "Which effect, by the number its name gives.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-104"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "number-105"
+              },
+              "4": {
+                "recipe": "number-106"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 4294967295
+              },
+              "7": {
+                "recipe": "number-107"
+              }
+            }
+          }
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "note": "The units, one place each.",
+          "items": {
+            "name": "entriesEntry",
+            "type": "record",
+            "selectors": 1,
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit carrying the effect.",
+                "selector": {
+                  "bit": 0,
+                  "width": 1,
+                  "values": {
+                    "0": {
+                      "recipe": "number-103"
+                    },
+                    "1": {
+                      "is": 0
+                    }
+                  }
+                }
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which slot it sat in.",
+                "selector": {
+                  "bit": 1,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "byte-76"
+                    },
+                    "1": {
+                      "is": 1
+                    },
+                    "2": {
+                      "is": 2
+                    },
+                    "3": {
+                      "recipe": "byte-107"
+                    },
+                    "4": {
+                      "recipe": "byte-105"
+                    },
+                    "5": {
+                      "recipe": "byte-79"
+                    },
+                    "6": {
+                      "is": 0
+                    },
+                    "7": {
+                      "is": 255
+                    }
+                  }
+                }
+              },
+              {
+                "name": "timeLeft",
+                "type": "f32",
+                "note": "How long it had left to run, in seconds.",
+                "selector": {
+                  "bit": 4,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "word-16"
+                    },
+                    "1": {
+                      "recipe": "word-4"
+                    },
+                    "2": {
+                      "is": 0
+                    },
+                    "3": {
+                      "is": 2
+                    },
+                    "4": {
+                      "is": -1
+                    },
+                    "5": {
+                      "is": 1
+                    },
+                    "6": {
+                      "recipe": "word-3"
+                    },
+                    "7": {
+                      "recipe": "word-17"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "selector": {
+            "bit": 3,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "list-3"
+              },
+              "1": {
+                "is": []
+              }
+            }
+          }
         }
       ]
     }

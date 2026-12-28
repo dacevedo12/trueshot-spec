@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "VoiceOverride",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "a300 74060040 0227b78fc0cd8ec28d",
+  "fields": {
+    "command": 163,
+    "netId": 1073743476,
+    "voice": "Example",
+    "reset": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EnterSight",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "fc00 01000040 05fa32323232323232323232323232b83532323232323232323232323232",
+  "fields": {
+    "command": 252,
+    "netId": 1073741825,
+    "carried": 0,
+    "state": {
+      "messages": "",
+      "itemCount": 0,
+      "items": [],
+      "view": {
+        "hasShields": 0,
+        "magicShield": null,
+        "physicalShield": null,
+        "shield": null,
+        "appearanceCount": 0,
+        "appearance": [],
+        "lookingAt": 0,
+        "lookKind": 0,
+        "lookX": 1,
+        "lookY": 0,
+        "lookZ": 0,
+        "effectStackCount": 0,
+        "effectStacks": [],
+        "targetsClient": 0,
+        "movementState": null
+      }
+    }
+  }
+}

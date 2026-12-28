@@ -24,9 +24,9 @@ match from them, and figures from elsewhere disagree with what it shows.
 > - **The ground**: the grid a map's units walk on, which a server needs to find paths, and from which a compact path takes its origin.
 > - **The figures**: each champion's base statistics, each item's price and what it is built from, and each spell's cooldowns, costs and ranges, which a server states through [replication](replication.md) and `SpellCast`.
 
-<!-- holds from 1.0.0.86 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.86 up to 5.1.0.0 -->
 
-> **In 1.0.0.86–4.20**
+> **In 1.0.0.86–4.21**
 >
 > - **The buildings of a map**: the names a client knows its turrets, inhibitors and nexuses by, from which [Objects and identifiers](objects.md) works out the identifier of each.
 > - **The spawn points**: where each side's champions begin.
@@ -46,9 +46,9 @@ number. Each object's own file sits beside it and gives its name.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.86, 1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.86, 1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client creates no object from a name holding `_Destroyed`.
 
@@ -58,9 +58,9 @@ for Order and 2 for Chaos and lanes `L`, `C` and `R`, with a shrine turret for
 each side; the numbers differ between the sides, and a server MUST take the
 names from the files.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.86, 1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–1.0.0.86, 1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client creates no object from a name holding `_FB`.
 
@@ -258,9 +258,9 @@ names from the files.
 >
 > Its layout is unspecified.
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 5.1.0.0 -->
 
-> **In 1.0.0.140–4.20**
+> **In 1.0.0.140–4.21**
 >
 > A grid file opens with a byte for its version. The lowest corner of the ground it covers and then the highest, which between them give the [origin of its paths](movement.md#the-origin), follow as six 32-bit floats, each corner as x, height and z: right after that byte in version 2, and after two bytes more in versions 3 and 5. The rest of its layout is unspecified.
 

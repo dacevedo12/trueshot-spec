@@ -405,7 +405,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 105,
       "direction": "serverToClient",
@@ -421,6 +421,38 @@
             "note": "A unit."
           },
           "note": "Five units."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 176,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "targets",
+          "type": "array",
+          "note": "A unit.",
+          "items": {
+            "name": "item",
+            "type": "u32"
+          },
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "list-8"
+              },
+              "1": {
+                "is": []
+              }
+            }
+          }
         }
       ]
     }

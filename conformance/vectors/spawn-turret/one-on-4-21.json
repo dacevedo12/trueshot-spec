@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpawnTurret",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "e300 00000000 008cfa00250a949f1f94871794941f978a1a941b1d9bd354f4f4169634b734f6140ff4976eb7b9b92eaab9b9b9b9b9bb4faab2eb4b4b4b12",
+  "fields": {
+    "command": 227,
+    "netId": 0,
+    "side": 0,
+    "character": "OrderTurretNormal",
+    "name": "stand-in turret",
+    "skin": 0,
+    "at": {
+      "x": 1100,
+      "y": 0,
+      "z": 900
+    },
+    "deathDelay": 0,
+    "owner": 0,
+    "node": 64,
+    "unused": 0,
+    "unit": 1073741872,
+    "invulnerable": 0,
+    "unusedFlag": 1
+  }
+}

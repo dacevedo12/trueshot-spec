@@ -20,9 +20,9 @@ enters and leaves a client's world.
 
 <!-- holds from 0.9.22.14 up to 0.9.25.36, from 1.0.0.96 up to 1.0.0.97,
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
-     from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.21.0.0 -->
+     from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–0.9.25.35, 1.0.0.96, 1.0.0.126, 1.0.0.140, 3.10, 4.4–4.20**
+> **In 0.9.22.14–0.9.25.35, 1.0.0.96, 1.0.0.126, 1.0.0.140, 3.10, 4.4–4.21**
 >
 > | Identifier | Width                  | Formed                                                                                | No one            |
 > | ---------- | ---------------------- | ------------------------------------------------------------------------------------- | ----------------- |
@@ -110,9 +110,9 @@ these, it carries it whole, at the width above.
 > gives the region an id of its own, its own node in the top byte and a count
 > below it, which no message from a server can name.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > Every region id names a region, 0 included.
 
@@ -128,9 +128,9 @@ A player is known by a player id.
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A server answers a client's `Register` with one `Registered` for every seat, and the one carrying the client's own player id gives the client its own client id.
 
@@ -178,9 +178,9 @@ A player is known by a player id.
 > player a client id in that range.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.4, 4.17, 4.20**
+> **In 4.4, 4.17, 4.20–4.21**
 >
 > Registration pairs each player id with a client id, and a client records the pair each `Registered` carries.
 
@@ -188,9 +188,9 @@ A player is known by a player id.
      from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127,
      from 1.0.0.140 up to 1.0.0.141, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.96, 1.0.0.126, 1.0.0.140, 3.6, 3.10, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.96, 1.0.0.126, 1.0.0.140, 3.6, 3.10, 4.4, 4.17, 4.20–4.21**
 >
 > A client takes a client id only from 0 to 252, and leaves on any other, so a
 > server MUST give each player a client id in that range.
@@ -295,15 +295,15 @@ A player is known by a player id.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > `Roster` lists each side's player ids in order, and a player's seat is their place in that list. `SeatName`, `SeatChampion` and the `VersionSync` seats name a player by player id; `SeatLoadProgress` names both.
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.58, from 1.0.0.74 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.58, from 1.0.0.74 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.57, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.57, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client finds a seat's client id through its player id.
 
@@ -326,9 +326,9 @@ client's own.
 > A client tells a bot's champion by `CreateChampion`'s `bot`, not by its client
 > id.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A client tells a bot's champion by `CreateChampion`'s `bot` bit, not by its
 > client id.
@@ -347,9 +347,9 @@ naming a unit, an owner or a target carry one too.
 > - A server SHOULD NOT give an object a net id whose top byte is 0xFF, which the identifiers of what a map holds use, nor one whose top byte is any client's client id plus 1, which a client uses for objects of its own making.
 > - A server MUST NOT give a new object a net id it has given another object in the same match.
 
-<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.143 up to 5.1.0.0 -->
 
-> **In 1.0.0.143–4.20**
+> **In 1.0.0.143–4.21**
 >
 > - A server MUST NOT give an object net id 0, which names nothing.
 > - A server SHOULD NOT give an object a net id whose top byte is 0xFF, which the identifiers of what a map holds use, nor one whose top byte is any client's client id plus 1, which a client uses for objects of its own making.
@@ -419,9 +419,9 @@ naming a unit, an owner or a target carry one too.
 >
 > A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, `EnterSight` and `EnterLocalSight` reach the old one, and some messages reach the new one. Outside a soft reconnect, a `CreateTurret` naming a turret that still stands makes no second one, and only gives that turret the id. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
 
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 3.13.0.399 up to 5.1.0.0 -->
 
-> **In 3.13–4.20**
+> **In 3.13–4.21**
 >
 > A create message for a net id a client holds, on an object `SoftReconnect` has not marked, removes nothing: both objects stand, `EnterSight` and `EnterLocalSight` reach the old one, and some messages reach the new one. A server MUST NOT create a unit under a net id the client holds outside a soft reconnect.
 
@@ -454,9 +454,9 @@ naming a unit, an owner or a target carry one too.
 > only where it names a spawn point and a kind of minion the client knows, and
 > `CreateFollower` only where its header names a unit the client holds; otherwise neither removes or creates anything. A create message naming a spawn point, a kind of minion or a turret the client does not know leaves no object under its net id once the second half of `SoftReconnect` is done.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > `SpawnFromBarracks`, `SpawnPet`, `CreateChampion`, `CreateNeutral`,
 > `SpawnUnit`, `CreateTurret`, `MapProp`, `SpawnMarker` and `SpawnTurret` first remove an object holding the net id that `SoftReconnect` has marked, and the new object takes it.
@@ -479,9 +479,9 @@ A create message carries a node beside the object's net id.
 > A client applies a `SpawnPet`'s effect and spell level only where the owner's
 > node is its own, and never while it plays back a stream.
 
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 3.13.0.399 up to 5.1.0.0 -->
 
-> **In 3.13–4.20**
+> **In 3.13–4.21**
 >
 > Nothing a player sees depends on it.
 
@@ -495,9 +495,9 @@ Some objects are on the field before any message puts them there, and no message
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.86, 1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.86, 1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > [The client's data](data.md) says where the names are and which give no object.
 
@@ -679,9 +679,9 @@ Among the identifiers with that top byte are these:
 > | `OrderShop01`                   | 12        |
 > | `orderShop01`                   | 1, 8      |
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > | Name                            | `map`         |
 > | ------------------------------- | ------------- |
@@ -713,9 +713,9 @@ not from an inhibitor such as `Barracks_T1_C1`.
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.87,
      from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
-     from 1.0.0.140 up to 1.0.0.141, from 4.20.0.315 up to 4.21.0.0 -->
+     from 1.0.0.140 up to 1.0.0.141, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 4.20–4.21**
 >
 > A client puts a minion on the field for a `SpawnFromBarracks` naming a spawn
 > point, and creates nothing for one naming an inhibitor such as
@@ -733,17 +733,17 @@ A server MUST name each object a map holds by the identifier its name gives, but
 > the building keeps its own identifier, and each `PlaceTurret` makes another
 > turret.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–4.21**
 >
 > `CreateTurret` gives a net id to a turret the map already holds, matched by
 > name. A `CreateTurret` naming a turret that already has a net id gives that
 > turret a second.
 
-<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.119 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.20**
+> **In 1.0.0.119–4.21**
 >
 > A server gives the turret an id of its own choosing, as it does a champion, and names the turret by it from then on. An inhibitor or a nexus is named by the identifier its name gives.
 
@@ -812,9 +812,9 @@ A server MUST name each object a map holds by the identifier its name gives, but
 > second in every message but `LevelUp`, `Path`, `PathWithSpeed`,
 > `EnterTeamSight` and `LeaveTeamSight`, which do nothing under it.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > `CreateTurret` names a turret by its own name, which is its building's with `_A` after it,
 > matched exactly, case included. One naming no turret removes an object holding its net id that `SoftReconnect` has marked, and nothing takes the id.
@@ -832,9 +832,9 @@ point.
 >
 > Creating messages are listed in [Units](units.md).
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 5.1.0.0 -->
 
-> **In 1.0.0.140–4.20**
+> **In 1.0.0.140–4.21**
 >
 > Creating messages are listed in [Units](units.md), and [Vision](vision.md) says which can arrive inside `EnterSight`.
 
@@ -959,9 +959,9 @@ Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says 
 > A new `SpawnPet` for an owner kills that owner's earlier pet where it still
 > lives.
 
-<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.143 up to 5.1.0.0 -->
 
-> **In 1.0.0.143–4.20**
+> **In 1.0.0.143–4.21**
 >
 > ### A soft reconnect
 >
@@ -992,21 +992,21 @@ Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says 
 > A client reads only the two lowest bits of the stage: a stage with both clear
 > marks, and any other removes.
 
-<!-- holds from 3.03.0.198 up to 4.21.0.0 -->
+<!-- holds from 3.03.0.198 up to 5.1.0.0 -->
 
-> **In 3.03–4.20**
+> **In 3.03–4.21**
 >
 > A create message for a marked net id replaces the marked object rather than keeping the id on it.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > A client marks champions, turrets, minions, monsters, pets and props. A nexus, an inhibitor or a shop it neither marks nor removes.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > A client marks missiles, and the particles a server made, as well. It leaves the regions a server added as they are.
 >
@@ -1020,9 +1020,9 @@ Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says 
 > keeping the id on it, `ParticlesCreated` included: a marked object holding a
 > new particle's net id is removed before the particle is created.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > The stage of `SoftReconnect` that marks is 1. It also empties the client's list of monster camps, so a server MUST send each `CampMarker` again before the `CreateNeutral` of its monsters, or they belong to no camp.
 >
@@ -1049,9 +1049,9 @@ whose own definition says what it does for one.
 > - `CreateFollower` does nothing where the unit it follows is not held.
 > - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
 
-<!-- holds from 3.01.0.1 up to 4.21.0.0 -->
+<!-- holds from 3.01.0.1 up to 5.1.0.0 -->
 
-> **In 3.01–4.20**
+> **In 3.01–4.21**
 >
 > - `CreateFollower` does nothing where the unit it follows is not held.
 > - A `Replication` batch: [Ordering](ordering.md#across-channels) says what becomes of one naming a unit the client does not hold.
@@ -1192,23 +1192,23 @@ whose own definition says what it does for one.
 >
 > A client keeps a `ParticlesCreated` whose object it does not hold for a short time, and shows it if the object arrives within that time.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is applied once an object takes that net id, and its `WaypointAck` is sent as usual. Where several wait for one net id, the unit can end on an older one, so a server SHOULD send only one before the unit exists.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A particle of `ParticlesCreated` bound to a unit the client does not hold is
 > kept, and shows once the client holds that unit, unless the bit worth 8 is set
 > in its group's flags.
 
-<!-- holds from 4.4.0.1858 up to 4.17.0.233, from 4.18.0.271 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 4.17.0.233, from 4.18.0.271 up to 5.1.0.0 -->
 
-> **In 4.4–4.16, 4.18–4.20**
+> **In 4.4–4.16, 4.18–4.21**
 >
 > `EnterSight` and `EnterLocalSight` act on the messages they carry whether or not the client holds the unit they name.
 
@@ -1231,15 +1231,15 @@ whose own definition says what it does for one.
 >
 > A `WaypointGroup` or `WaypointGroupAtSpeed` path for a unit not yet held is read through and kept rather than dropped, and its `WaypointAck` is sent as usual.
 
-<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
+<!-- holds from 4.18.0.271 up to 5.1.0.0 -->
 
-> **In 4.18–4.20**
+> **In 4.18–4.21**
 >
 > `SpawnPet` takes the net id in its header for the new pet.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A `SpawnPet` creates nothing where the owner its body names is not held.
 
@@ -1272,9 +1272,9 @@ for each byte b of the name, with A to Z made a to z:
 
 Every step is worked in 32 bits.
 
-<!-- holds from 0.8.13.26 up to 3.14.0.700, from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 0.8.13.26 up to 3.14.0.700, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–3.13, 4.17–4.20**
+> **In 0.8.13.26–3.13, 4.17–4.21**
 >
 > `SummonerFlash` and `summonerflash` give one number.
 
@@ -1282,9 +1282,9 @@ A particle's name includes its extension, so the number comes from
 `global_ss_flash.troy` and not from `global_ss_flash`. The nine bytes
 `123456789` give 0x0678AEE9.
 
-<!-- holds from 0.8.13.26 up to 3.14.0.700, from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 0.8.13.26 up to 3.14.0.700, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–3.13, 4.17–4.20**
+> **In 0.8.13.26–3.13, 4.17–4.21**
 >
 > A byte from 128 to 255 enters the hash as its value less 256, worked in 32
 > bits, rather than as itself.
@@ -1299,9 +1299,9 @@ A particle's name includes its extension, so the number comes from
 
 A server MUST name each such thing by the number its name gives.
 
-<!-- holds from 1.0.0.149 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.149 up to 5.1.0.0 -->
 
-> **In 1.0.0.149–4.20**
+> **In 1.0.0.149–4.21**
 >
 > A set of art and sound, which some messages name as `package`, goes by a number of another kind. It comes from the name of a look, which is `[character]`, then the character's name, then the look's number in two digits, all in lower case: `[character]ezreal00` for Ezreal's first look, `[character]ezreal01` for the next.
 >

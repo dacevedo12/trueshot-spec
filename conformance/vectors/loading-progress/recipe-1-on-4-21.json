@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "LoadingProgress",
+  "version": "4.21.0.379",
+  "note": "Every field is written by its recipe 1 of those listed, going round where it has fewer.",
+  "bytes": "3500 00000000 00000000496464646431545454545454545454afad36c2b54c",
+  "fields": {
+    "command": 53,
+    "netId": 0,
+    "report": {
+      "ping": 15,
+      "percent": 0,
+      "count": 0,
+      "playerId": "-1",
+      "eta": 34.823001861572266,
+      "clientId": 1,
+      "loaded": 0
+    }
+  }
+}

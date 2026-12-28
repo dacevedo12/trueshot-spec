@@ -554,7 +554,7 @@
     },
     {
       "from": "4.17.0.233",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 112,
       "direction": "serverToClient",
@@ -574,6 +574,105 @@
           "name": "slot",
           "type": "u8",
           "note": "Which slot."
+        }
+      ],
+      "note": "A server names in the header the unit this is about."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 111,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit whose slot this is.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "spell",
+          "type": "u32",
+          "note": "Which spell, by the number its name gives, as spec/objects.md works it out.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-104"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "number-142"
+              },
+              "4": {
+                "recipe": "number-135"
+              },
+              "5": {
+                "recipe": "number-107"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 4294967295
+              }
+            }
+          }
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot.",
+          "selector": {
+            "bit": 4,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-81"
+              },
+              "1": {
+                "recipe": "byte-98"
+              },
+              "2": {
+                "is": 255
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "byte-97"
+              },
+              "7": {
+                "recipe": "byte-82"
+              }
+            }
+          }
         }
       ],
       "note": "A server names in the header the unit this is about."

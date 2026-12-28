@@ -1,8 +1,8 @@
 # Watching a match
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > How a client is started to watch a match rather than play in it, and how the match reaches it.
 
@@ -41,16 +41,16 @@
 > A watching client started with an address and a port takes the match instead
 > from a server that streams it over that connection.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > A client can watch a match that a server streams to it over the same
 > connection a player uses, rather than playing in it.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > ## What marks a watching client
 >
@@ -88,16 +88,16 @@
 > further number. The match number a key is deciphered under is the low 32 bits
 > of the match number, written out as a signed decimal.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > The word is followed by the address, the port, the key, a match number and a
 > player number.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > The word `replay` serves as `spectator` does, and either counts wherever it
 > stands in the argument. Besides the form above, the word can be followed by an
@@ -116,9 +116,9 @@
 > in the path of every request to that service, just before the match number; a
 > client started so takes the match over HTTP from that service.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > In that form the address is a spectator service's and the further word a
 > platform name; a client started so takes the match over HTTP from that
@@ -126,9 +126,9 @@
 
 <!-- holds from 1.0.0.126 up to 1.0.0.133, from 1.0.0.140 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–1.0.0.132, 1.0.0.140–3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 1.0.0.126–1.0.0.132, 1.0.0.140–3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > ## The order of the stream
 >
@@ -147,9 +147,9 @@
 > `VersionSync` has played, then `CharacterSelected` and `ClientReady`, with or without a `GameOptions` before them: no
 > `ClientVersion`, no `QueryStatus` and no `LoadingProgress`.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17, 4.20–4.21**
 >
 > A watching client registers as a player's client does (see
 > [Joining a match](joining.md)), and is answered the same way, save for the
@@ -175,9 +175,9 @@
 >
 > 1. A client answered on registration sends `StreamRequest`.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17, 4.20–4.21**
 >
 > 1. A client answered on registration sends `StreamRequest`.
 > 2. A server sends `StreamMetadata`, within 30 seconds: until it arrives the
@@ -193,9 +193,9 @@
 >      connection;
 >    - then the chunks from the one that key frame leads to.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > Either way it skips none after that. A client takes a key frame only where it
 > is the first one sent and arrives before the chunk after the last chunk of
@@ -220,9 +220,9 @@
 > A server sends `StreamChunkRange`, with the match's end left at zero while it
 > runs.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A server SHOULD join a client late once a match is more than a few minutes in:
 > a client sent every chunk from 1 fails partway through a long catch-up.
@@ -356,9 +356,9 @@
 >
 > A chunk and a key frame are each compressed with gzip, to at most 1048576 bytes unpacked, and then enciphered with Blowfish ECB under the watching client's key. A last block shorter than 8 bytes is left as it is. The other answers are neither compressed nor enciphered.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > ## What a chunk holds
 >
@@ -405,9 +405,9 @@
 > - its object, from an object difference, as the last record's object plus
 >   that signed difference.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > Each record is a [`StreamRecord`](../schema/types/StreamRecord.json),
 > written against the one before it to save space. A reader keeps the last
@@ -419,9 +419,9 @@
 > - its object, from an object difference, as the last record's object plus
 >   that signed difference.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > A message is the command, the object and the body, laid out as a game message
 > is (see [Messages](messages.md)).
@@ -442,13 +442,24 @@
 >
 > For a message whose header is a command alone, as on the roster and chat channels, a record's object is the first four bytes of that message's body, and the record's body begins after them.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 4.21.0.379 -->
 
 > **In 1.0.0.126–4.20**
 >
 > A client plays records as the stream's clock reaches their time, records of
 > time zero at once, and the first record with a time above zero sets its clock.
 > It skips a record of command 0 on the events channel.
+>
+> The chunks of setting up carry what a player's client is sent from
+> `VersionSync` on.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> A client plays records as the stream's clock reaches their time, records of
+> time zero at once, and the first record with a time above zero sets its clock.
+> It skips a record of command 185 on the events channel.
 >
 > The chunks of setting up carry what a player's client is sent from
 > `VersionSync` on.
@@ -463,9 +474,9 @@
      from 1.0.0.150 up to 1.0.0.151, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client holds the stream back while it loads after `VersionSync`, and again while it builds the world after `SpawnStart`, and goes on by itself afterwards.
 
@@ -475,22 +486,28 @@
 >
 > A client holds the stream back after `VersionSync` until it has loaded the map, and goes on by itself afterwards.
 
-<!-- holds from 3.10.0.237 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.21.0.379 -->
 
 > **In 3.10–3.13, 4.4, 4.17–4.20**
 >
 > A client leaves where `VersionSync`'s `agreement.buildMatches` is clear, after showing its player the build `VersionSync` names. It does not compare that build with its own.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 4.21**
+>
+> A client leaves where `VersionSync`'s `buildMatches` is clear, after showing its player the build `VersionSync` names. It does not compare that build with its own.
+
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.21**
 >
 > A key frame is laid out as a chunk is, and holds the whole world as it stands
 > at that point.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A client that has begun to play the match removes every object it was sent, and sets the map's own back as they were, before it plays a key frame. One that joins late has not, and removes nothing.
 
@@ -508,9 +525,9 @@
 > frame names, or, where it names none, from the chunk its number implies (see
 > `StreamChunk`).
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17, 4.20–4.21**
 >
 > A client that joined late goes on after a key frame from the chunk the key
 > frame names.

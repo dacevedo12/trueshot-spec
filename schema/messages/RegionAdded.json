@@ -3965,7 +3965,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 35,
       "direction": "serverToClient",
@@ -4068,6 +4068,446 @@
           "name": "baseRadius",
           "type": "f32",
           "note": "The radius the size figures above are applied to, in world units."
+        }
+      ],
+      "note": "A region grants sight or grows cover."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 77,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "region",
+          "type": "record",
+          "selectors": 4,
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "part": true
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "marker",
+              "type": "u32",
+              "note": "The name the region answers to, which RegionRemoved names to take it away.",
+              "selector": {
+                "bit": 6,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "recipe": "number-140"
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            },
+            {
+              "name": "lifetime",
+              "type": "f32",
+              "note": "How long it lasts, in seconds. A lifetime of 0 never runs out.",
+              "selector": {
+                "bit": 9,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "is": 1
+                  },
+                  "1": {
+                    "is": 0
+                  },
+                  "2": {
+                    "is": -1
+                  },
+                  "3": {
+                    "recipe": "word-53"
+                  },
+                  "4": {
+                    "is": 2
+                  },
+                  "5": {
+                    "recipe": "word-54"
+                  },
+                  "6": {
+                    "recipe": "word-55"
+                  },
+                  "7": {
+                    "recipe": "word-51"
+                  }
+                }
+              }
+            },
+            {
+              "name": "object",
+              "type": "u32",
+              "note": "An object the region keeps hold of, or zero; it changes nothing a client shows.",
+              "selector": {
+                "bit": 4,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "recipe": "number-118"
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            },
+            {
+              "name": "side",
+              "type": "u32",
+              "note": "The side the region belongs to.",
+              "selector": {
+                "bit": 0,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "number-104"
+                  },
+                  "1": {
+                    "is": 2
+                  },
+                  "2": {
+                    "is": 1
+                  },
+                  "3": {
+                    "recipe": "number-105"
+                  },
+                  "4": {
+                    "recipe": "number-106"
+                  },
+                  "5": {
+                    "is": 0
+                  },
+                  "6": {
+                    "is": 4294967295
+                  },
+                  "7": {
+                    "recipe": "number-107"
+                  }
+                }
+              }
+            },
+            {
+              "name": "sizeAdditive",
+              "type": "f32",
+              "note": "What is added to baseRadius after scaling, in world units. Where the region follows a unit of its own side, a client takes this from that unit instead.",
+              "selector": {
+                "bit": 21,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "word-56"
+                  },
+                  "1": {
+                    "recipe": "word-57"
+                  },
+                  "2": {
+                    "is": 0
+                  },
+                  "3": {
+                    "is": 1
+                  },
+                  "4": {
+                    "is": -1
+                  },
+                  "5": {
+                    "recipe": "word-58"
+                  },
+                  "6": {
+                    "recipe": "word-59"
+                  },
+                  "7": {
+                    "is": 2
+                  }
+                }
+              }
+            },
+            {
+              "name": "kind",
+              "type": "i32",
+              "note": "Unused; a client makes a circle whatever it holds. A server writes -2.",
+              "selector": {
+                "bit": 3,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "recipe": "number-135"
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            },
+            {
+              "name": "grassRadius",
+              "type": "f32",
+              "note": "The radius, in world units, a client tests the region's centre against to tell whether it stands in cover.",
+              "selector": {
+                "bit": 15,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "word-60"
+                  },
+                  "1": {
+                    "is": 0
+                  },
+                  "2": {
+                    "is": 1
+                  },
+                  "3": {
+                    "is": -1
+                  },
+                  "4": {
+                    "recipe": "word-22"
+                  },
+                  "5": {
+                    "recipe": "word-61"
+                  },
+                  "6": {
+                    "is": 2
+                  },
+                  "7": {
+                    "recipe": "word-21"
+                  }
+                }
+              }
+            },
+            {
+              "name": "sizeMultiplier",
+              "type": "f32",
+              "note": "What its stated radius is scaled by. Where the region follows a unit of its own side, a client takes this from that unit instead.",
+              "selector": {
+                "bit": 18,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "is": -1
+                  },
+                  "1": {
+                    "is": 2
+                  },
+                  "2": {
+                    "is": 0
+                  },
+                  "3": {
+                    "recipe": "word-62"
+                  },
+                  "4": {
+                    "recipe": "word-63"
+                  },
+                  "5": {
+                    "recipe": "word-64"
+                  },
+                  "6": {
+                    "recipe": "word-65"
+                  },
+                  "7": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "unit",
+              "type": "u32",
+              "note": "The unit the region follows, or zero where it stands still.",
+              "selector": {
+                "bit": 5,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "recipe": "number-120"
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            },
+            {
+              "name": "sightFrom",
+              "type": "u32",
+              "note": "A client does nothing with it.",
+              "selector": {
+                "bit": 7,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "recipe": "number-145"
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            },
+            {
+              "name": "at",
+              "type": "record",
+              "selector": {
+                "bit": 8,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "unusable": true
+                  },
+                  "1": {
+                    "recipe": "row-18"
+                  }
+                }
+              },
+              "fields": [
+                {
+                  "name": "x",
+                  "type": "f32",
+                  "note": "Where the region sits, along one ground axis, in world units."
+                },
+                {
+                  "name": "z",
+                  "type": "f32",
+                  "note": "Where it sits, along the other, in world units."
+                }
+              ]
+            },
+            {
+              "name": "lineOfSightRadius",
+              "type": "f32",
+              "note": "How far out the region's line of sight is reckoned, in world units.",
+              "selector": {
+                "bit": 12,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "word-66"
+                  },
+                  "1": {
+                    "recipe": "word-24"
+                  },
+                  "2": {
+                    "recipe": "word-67"
+                  },
+                  "3": {
+                    "is": 2
+                  },
+                  "4": {
+                    "is": 0
+                  },
+                  "5": {
+                    "is": 1
+                  },
+                  "6": {
+                    "recipe": "word-23"
+                  },
+                  "7": {
+                    "is": -1
+                  }
+                }
+              }
+            },
+            {
+              "name": "revealHidden",
+              "type": "flag",
+              "note": "It changes nothing a client shows: a server shows each hidden unit itself.",
+              "selector": {
+                "bit": 26,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 1
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            },
+            {
+              "name": "lineOfSight",
+              "type": "flag",
+              "note": "Set where walls and terrain cut the region's sight.",
+              "selector": {
+                "bit": 24,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 1
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            },
+            {
+              "name": "grantSight",
+              "type": "flag",
+              "note": "It changes nothing a client shows: a region of the player's side uncovers the map whether or not it is set. A server sets it.",
+              "selector": {
+                "bit": 25,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 1
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "baseRadius",
+          "type": "f32",
+          "note": "The radius sizeMultiplier and sizeAdditive are applied to, in world units.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-11"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": -1
+              },
+              "3": {
+                "recipe": "word-52"
+              },
+              "4": {
+                "recipe": "word-10"
+              },
+              "5": {
+                "recipe": "word-14"
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A region grants sight or grows cover."

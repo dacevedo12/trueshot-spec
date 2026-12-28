@@ -6,7 +6,7 @@
   "revisions": [
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 303,
       "direction": "serverToClient",
@@ -18,6 +18,41 @@
           "encoding": "utf8",
           "size": "terminated",
           "note": "Which animation, by name, ended by a zero byte. An empty name does nothing."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 201,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "animation",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "Which animation, by name. An empty name does nothing.",
+          "selector": {
+            "bit": 0,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-62"
+              },
+              "1": {
+                "recipe": "text-63"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-64"
+              }
+            }
+          }
         }
       ]
     }

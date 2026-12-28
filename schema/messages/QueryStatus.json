@@ -24,11 +24,21 @@
     },
     {
       "from": "1.0.0.144",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 20,
       "direction": "clientToServer",
       "reliability": "reliable",
+      "fields": []
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 0,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 0,
       "fields": []
     }
   ]

@@ -1453,7 +1453,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 129,
       "direction": "clientToServer",
@@ -1480,6 +1480,51 @@
           "name": "clientId",
           "type": "u32",
           "note": "The client id of the client locking. Zero is a client id like any other rather than an absence."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 100,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the client locking. Zero is a client id like any other rather than an absence.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-117"
+              }
+            }
+          }
+        },
+        {
+          "name": "locked",
+          "type": "flag",
+          "note": "Set while the view follows a unit.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

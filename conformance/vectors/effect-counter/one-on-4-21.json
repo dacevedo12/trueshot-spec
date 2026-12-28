@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EffectCounter",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "3900 1c000040 008bae",
+  "fields": {
+    "command": 57,
+    "netId": 1073741852,
+    "counter": 3,
+    "slot": 5
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CampOpened",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "e400 00000000 0003276ae910964a4a6bce26df4e94e02000ff",
+  "fields": {
+    "command": 228,
+    "netId": 0,
+    "camp": 13,
+    "at": {
+      "x": 2090.62841796875,
+      "y": 60,
+      "z": 8427.984375
+    },
+    "spawnDuration": 3.200000047683716,
+    "timerKind": 0
+  }
+}

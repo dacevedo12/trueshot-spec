@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "TeamScore",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "0e01 00000000 00ae8bf6",
+  "fields": {
+    "command": 270,
+    "netId": 0,
+    "score": 500,
+    "side": 100
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "WorldEvent",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "2000 00000000 0037353535eabc424141414141414141",
+  "fields": {
+    "command": 32,
+    "netId": 0,
+    "source": 1073741825,
+    "event": 93,
+    "about": {
+      "subject": 0,
+      "stage": null,
+      "damage": null,
+      "spent": null,
+      "value": 0,
+      "critical": null,
+      "spree": null,
+      "earned": null,
+      "heal": null,
+      "effect": null,
+      "buff": null,
+      "assist": null,
+      "kill": null,
+      "monster": null,
+      "callout": null,
+      "substitution": null,
+      "undo": null,
+      "map": null,
+      "inhibitorGold": null,
+      "inhibitorAssistCount": null,
+      "inhibitorAssists": null
+    }
+  }
+}

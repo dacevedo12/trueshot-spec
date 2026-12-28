@@ -1391,7 +1391,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 121,
       "direction": "serverToClient",
@@ -1435,6 +1435,162 @@
           "name": "handle",
           "type": "u32",
           "note": "For kind 0, a number a client returns in VoiceEventDone; for kind 1, the champion."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 242,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "event",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The event's name; for kind 1, the conversation's.",
+          "selector": {
+            "bit": 2,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-65"
+              },
+              "1": {
+                "is": ""
+              },
+              "2": {
+                "recipe": "text-66"
+              },
+              "3": {
+                "recipe": "text-67"
+              }
+            }
+          }
+        },
+        {
+          "name": "folder",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The event's folder. It has no effect where kind is 1.",
+          "selector": {
+            "bit": 0,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-64"
+              },
+              "1": {
+                "recipe": "text-62"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "unusable": true
+              }
+            }
+          }
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What sort of event. A client does nothing for any other value.",
+          "values": {
+            "0": {
+              "name": "general",
+              "note": "Played with no place."
+            },
+            "1": {
+              "name": "champion",
+              "note": "A conversation played in the voice of the champion named by handle, where sound is on and the client knows the champion."
+            }
+          },
+          "selector": {
+            "bit": 7,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 255
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "byte-86"
+              },
+              "4": {
+                "is": 1
+              },
+              "5": {
+                "recipe": "byte-119"
+              },
+              "6": {
+                "recipe": "byte-85"
+              },
+              "7": {
+                "recipe": "byte-87"
+              }
+            }
+          }
+        },
+        {
+          "name": "handle",
+          "type": "u32",
+          "note": "For kind 0, a number a client returns in VoiceEventDone; for kind 1, the champion.",
+          "selector": {
+            "bit": 10,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-110"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "callback",
+          "type": "u8",
+          "note": "For kind 0, nonzero asks the client to send VoiceEventDone once the event has played. A client sends it at once where it cannot play the event, whatever this holds.",
+          "selector": {
+            "bit": 4,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-114"
+              },
+              "1": {
+                "recipe": "byte-80"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "recipe": "byte-83"
+              },
+              "5": {
+                "recipe": "byte-113"
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
         }
       ]
     }

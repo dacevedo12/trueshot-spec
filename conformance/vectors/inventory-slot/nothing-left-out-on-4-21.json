@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "InventorySlot",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "e200 01000040 0040007ad92ef585",
+  "fields": {
+    "command": 226,
+    "netId": 1073741825,
+    "entry": {
+      "charges": 0,
+      "item": 1001,
+      "count": 1,
+      "slot": 0
+    }
+  }
+}

@@ -482,7 +482,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 177,
       "direction": "serverToClient",
@@ -494,6 +494,41 @@
           "encoding": "utf8",
           "size": 128,
           "note": "A key into the client's own text, which it looks up and shows. The text ends at its first zero byte, which falls within the field."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 103,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "A key into the client's own text, which it looks up and shows.",
+          "selector": {
+            "bit": 0,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-62"
+              },
+              "1": {
+                "recipe": "text-63"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-64"
+              }
+            }
+          }
         }
       ]
     }

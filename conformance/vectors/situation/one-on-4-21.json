@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Situation",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "1800 0a000040 00a0de4fa2",
+  "fields": {
+    "command": 24,
+    "netId": 1073741834,
+    "situation": 111207118
+  }
+}

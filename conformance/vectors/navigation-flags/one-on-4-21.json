@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "NavigationFlags",
+  "version": "4.21.0.379",
+  "note": "A client of this version fails on it before it reaches a circle, as the revision's note says.",
+  "bytes": "0101 00000000 00c034400aefef213f184fe5e50a158585",
+  "fields": {
+    "command": 257,
+    "netId": 0,
+    "syncId": 77,
+    "circles": [
+      {
+        "flags": 0,
+        "x": 400,
+        "radius": 300,
+        "z": 400
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CharacterPreload",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "4a00 00000000 05e169cdee4eee",
+  "fields": {
+    "command": 74,
+    "netId": 0,
+    "skin": 0,
+    "character": "Annie"
+  }
+}

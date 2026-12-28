@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CursorRings",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "ca00 01000040 000a518585efef8a3f",
+  "fields": {
+    "command": 202,
+    "netId": 1073741825,
+    "secondRadius": 150,
+    "radius": 300
+  }
+}

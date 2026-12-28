@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "VoiceEvent",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "f200 00000000 60005c351d45658d355d27d1d589bd95baa9bd4912",
+  "fields": {
+    "command": 242,
+    "netId": 0,
+    "event": "nothing",
+    "folder": "stand-in",
+    "kind": 0,
+    "handle": 1234,
+    "callback": 1
+  }
+}

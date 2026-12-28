@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ClockSync",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "7b00 00000000 00307bad64",
+  "fields": {
+    "command": 123,
+    "netId": 0,
+    "elapsed": 0.14972709119319916
+  }
+}

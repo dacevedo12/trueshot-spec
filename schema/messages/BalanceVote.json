@@ -1027,7 +1027,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 250,
       "direction": "serverToClient",
@@ -1100,6 +1100,349 @@
           "name": "turrets",
           "type": "i32",
           "note": "Turrets it would be given."
+        }
+      ],
+      "note": "Where it says the vote opens, it opens the vote's panel for that side, and each message adds one voter. A client sends BalanceVoteAnswer as its player votes. A client with no champion of its own ignores it."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 105,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 4,
+      "fields": [
+        {
+          "name": "against",
+          "type": "u8",
+          "note": "How many voted against.",
+          "selector": {
+            "bit": 6,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-99"
+              },
+              "1": {
+                "recipe": "byte-137"
+              },
+              "2": {
+                "recipe": "byte-100"
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "recipe": "byte-138"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
+        },
+        {
+          "name": "inFavour",
+          "type": "u8",
+          "note": "How many voted for.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-135"
+              },
+              "1": {
+                "recipe": "byte-106"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 255
+              },
+              "5": {
+                "recipe": "byte-136"
+              },
+              "6": {
+                "recipe": "byte-108"
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "voter",
+          "type": "u32",
+          "note": "The voter's champion.",
+          "selector": {
+            "bit": 2,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-136"
+              }
+            }
+          }
+        },
+        {
+          "name": "voters",
+          "type": "u8",
+          "note": "How many can vote. It applies only on the first vote.",
+          "selector": {
+            "bit": 9,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-142"
+              },
+              "1": {
+                "is": 0
+              },
+              "2": {
+                "recipe": "byte-141"
+              },
+              "3": {
+                "is": 255
+              },
+              "4": {
+                "recipe": "byte-102"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "recipe": "byte-104"
+              },
+              "7": {
+                "is": 2
+              }
+            }
+          }
+        },
+        {
+          "name": "experience",
+          "type": "i32",
+          "note": "Experience it would be given.",
+          "selector": {
+            "bit": 21,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-162"
+              },
+              "2": {
+                "recipe": "number-163"
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": -1
+              },
+              "5": {
+                "recipe": "number-164"
+              },
+              "6": {
+                "recipe": "number-165"
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "gold",
+          "type": "f32",
+          "note": "Gold the losing side would be given.",
+          "selector": {
+            "bit": 18,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 2
+              },
+              "1": {
+                "recipe": "word-70"
+              },
+              "2": {
+                "recipe": "word-71"
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "recipe": "word-72"
+              },
+              "5": {
+                "is": -1
+              },
+              "6": {
+                "recipe": "word-73"
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "The voting side.",
+          "selector": {
+            "bit": 12,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-155"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "recipe": "number-181"
+              },
+              "3": {
+                "is": 0
+              },
+              "4": {
+                "is": -1
+              },
+              "5": {
+                "recipe": "number-156"
+              },
+              "6": {
+                "is": 2
+              },
+              "7": {
+                "recipe": "number-179"
+              }
+            }
+          }
+        },
+        {
+          "name": "closesIn",
+          "type": "f32",
+          "note": "Seconds until the vote closes. It applies only on the first vote.",
+          "selector": {
+            "bit": 15,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "recipe": "word-41"
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "recipe": "word-74"
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "recipe": "word-38"
+              },
+              "7": {
+                "recipe": "word-75"
+              }
+            }
+          }
+        },
+        {
+          "name": "turrets",
+          "type": "i32",
+          "note": "Turrets it would be given.",
+          "selector": {
+            "bit": 24,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-166"
+              },
+              "1": {
+                "recipe": "number-167"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": -1
+              },
+              "4": {
+                "is": 1
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "recipe": "number-168"
+              },
+              "7": {
+                "recipe": "number-169"
+              }
+            }
+          }
+        },
+        {
+          "name": "votesFor",
+          "type": "flag",
+          "note": "Set where this voter voted for.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "first",
+          "type": "flag",
+          "note": "Set where this vote opens a new vote.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "Where it says the vote opens, it opens the vote's panel for that side, and each message adds one voter. A client sends BalanceVoteAnswer as its player votes. A client with no champion of its own ignores it."

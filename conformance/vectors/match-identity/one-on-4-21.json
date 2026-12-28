@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MatchIdentity",
+  "version": "4.21.0.379",
+  "note": "Its player name and match number are stand-ins. A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "0400 00000000 009abb2cff580844fa3f129b",
+  "fields": {
+    "command": 4,
+    "netId": 0,
+    "name": "Player 1",
+    "game": "1000"
+  }
+}

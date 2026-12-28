@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "RemoveItemAnswer",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "d300 74060040 40ae87",
+  "fields": {
+    "command": 211,
+    "netId": 1073743476,
+    "slot": 5,
+    "left": 1,
+    "tellTheClient": 1
+  }
+}

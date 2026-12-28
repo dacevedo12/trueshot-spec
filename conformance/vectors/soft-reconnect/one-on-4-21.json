@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SoftReconnect",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "2b00 00000000 004c",
+  "fields": {
+    "command": 43,
+    "netId": 0,
+    "stage": 1
+  }
+}

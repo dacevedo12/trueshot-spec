@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "QuestEvent",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "0f00 01000040 0197",
+  "fields": {
+    "command": 15,
+    "netId": 1073741825,
+    "quest": 9,
+    "event": 2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "GameEnded",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "2a01 00000000 02",
+  "fields": {
+    "command": 298,
+    "netId": 0,
+    "unused": 0,
+    "side100Won": 1
+  }
+}

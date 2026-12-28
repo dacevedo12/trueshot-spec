@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CreateFollower",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "1801 01000040 0000ff4d4d4b4b123265f46d0cdc6dc40d956c46f7ab8d81b59bcfb595b764",
+  "fields": {
+    "command": 280,
+    "netId": 1073741825,
+    "node": 64,
+    "follower": 1073741953,
+    "name": "SyndraOrbs",
+    "asset": "SyndraOrbs",
+    "skin": 0
+  }
+}

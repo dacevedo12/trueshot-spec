@@ -820,7 +820,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 10,
       "direction": "serverToClient",
@@ -847,6 +847,52 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        }
+      ],
+      "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming at once, a client unlocks input. Resuming after the countdown, it keeps input the hold locked as it is, even once the countdown ends, so a server sends another, resuming at once, when it does."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 25,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the client that lifted the hold.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "afterCountdown",
+          "type": "flag",
+          "note": "Set where the match starts again after a countdown rather than at once.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "The header names the champion of the player who resumed the match, and has no effect. Resuming at once, a client unlocks input. Resuming after the countdown, it keeps input the hold locked as it is, even once the countdown ends, so a server sends another, resuming at once, when it does."

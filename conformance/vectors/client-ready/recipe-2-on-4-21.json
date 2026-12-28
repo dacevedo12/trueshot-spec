@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ClientReady",
+  "version": "4.21.0.379",
+  "note": "Every field is written by its recipe 2 of those listed, going round where it has fewer.",
+  "bytes": "3800 00000000 005306bcc13e",
+  "fields": {
+    "command": 56,
+    "netId": 0,
+    "settings": {
+      "tipColour": 0,
+      "tipDuration": 0,
+      "tipChosen": 0,
+      "loadingTips": 0,
+      "playingTips": 0,
+      "debug": 0,
+      "reporting": 1,
+      "tips": 1
+    }
+  }
+}

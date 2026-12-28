@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ItemAdded",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "2901 4b040040 0240007adc31f587",
+  "fields": {
+    "command": 297,
+    "netId": 1073742923,
+    "entry": {
+      "charges": 0,
+      "item": 1501,
+      "inSlot": 1,
+      "slot": 1
+    },
+    "tellTheClient": 0
+  }
+}

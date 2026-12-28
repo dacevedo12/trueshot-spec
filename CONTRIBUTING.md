@@ -75,7 +75,8 @@ Give the unit for every quantity, because the schema records a field's type but
 never what it measures. The byte order of a field belongs in `schema/`, not in
 prose. A rule about how the schema itself is read is different: how a run of
 bits is packed, or how a size is measured, is part of the vocabulary and
-belongs in `spec/messages.md`.
+belongs in `spec/messages.md`, or in `spec/encoding.md` for a body with
+selectors.
 
 ## What gets written down
 
@@ -96,8 +97,8 @@ qualify, however it is marked.
 
 A vector is one recorded fact and what it produces. For a vector carrying
 bytes that makes two claims: decoding them produces the fields, and encoding
-the fields reproduces the bytes the layout covers. An implementation passes
-only when both hold.
+the fields reproduces the bytes the layout covers, given the same selector values
+where the message has selectors. An implementation passes only when both hold.
 
 `schema/meta/` holds the meta-schemas saying what a definition may contain.
 Everything beside them is the definitions themselves.

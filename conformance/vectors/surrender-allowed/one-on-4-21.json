@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SurrenderAllowed",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "4200 05000040 00",
+  "fields": {
+    "command": 66,
+    "netId": 1073741829,
+    "allowed": 1
+  }
+}

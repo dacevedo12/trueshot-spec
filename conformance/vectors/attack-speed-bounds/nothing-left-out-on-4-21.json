@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "AttackSpeedBounds",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "7700 c5040040 0200abababab323235b8",
+  "fields": {
+    "command": 119,
+    "netId": 1073743045,
+    "floor": 0,
+    "ceiling": 1,
+    "changeFloor": 0,
+    "changeCeiling": 1
+  }
+}

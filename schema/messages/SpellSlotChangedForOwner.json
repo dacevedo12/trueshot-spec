@@ -5,8 +5,150 @@
   "note": "What a server sends only to the client whose unit a spell slot belongs to, to change something about the spell in it, as SpellSlotChanged does for every client. The header names the unit.",
   "revisions": [
     {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 293,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot."
+        },
+        {
+          "name": "what",
+          "type": "bits",
+          "size": 1,
+          "bits": [
+            {
+              "name": "summonerSpell",
+              "width": 1,
+              "note": "Set where the slot is a summoner slot rather than one of the unit's own."
+            },
+            {
+              "name": "unused",
+              "width": 7,
+              "note": "Unused; a server writes zero."
+            }
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "u32",
+          "values": {
+            "1": {
+              "name": "targeting"
+            },
+            "2": {
+              "name": "name"
+            },
+            "3": {
+              "name": "range"
+            },
+            "4": {
+              "name": "maxRange"
+            },
+            "5": {
+              "name": "shownRange"
+            },
+            "6": {
+              "name": "icon"
+            },
+            "7": {
+              "name": "targets"
+            }
+          }
+        },
+        {
+          "name": "targeting",
+          "type": "u8",
+          "note": "How the spell is aimed.",
+          "present": {
+            "when": "kind",
+            "equals": 1,
+            "unseen": "present"
+          }
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "size": "terminated",
+          "note": "The name the client loads the spell under, ended by a zero byte.",
+          "present": {
+            "when": "kind",
+            "equals": 2,
+            "unseen": "present"
+          }
+        },
+        {
+          "name": "range",
+          "type": "f32",
+          "note": "How far the spell is cast, in world units.",
+          "present": {
+            "when": "kind",
+            "equals": 3
+          }
+        },
+        {
+          "name": "maxRange",
+          "type": "f32",
+          "note": "The farthest the spell's cast range can grow to, in world units.",
+          "present": {
+            "when": "kind",
+            "equals": 4,
+            "unseen": "present"
+          }
+        },
+        {
+          "name": "shownRange",
+          "type": "f32",
+          "note": "The range its range indicator shows, in world units.",
+          "present": {
+            "when": "kind",
+            "equals": 5,
+            "unseen": "present"
+          }
+        },
+        {
+          "name": "icon",
+          "type": "u8",
+          "note": "Which icon the spell shows.",
+          "present": {
+            "when": "kind",
+            "equals": 6
+          }
+        },
+        {
+          "name": "targetCount",
+          "type": "u8",
+          "note": "How many units follow.",
+          "present": {
+            "when": "kind",
+            "equals": 7
+          }
+        },
+        {
+          "name": "targets",
+          "type": "array",
+          "count": "targetCount",
+          "items": {
+            "name": "target",
+            "type": "u32"
+          },
+          "note": "The units the spell is cast from.",
+          "present": {
+            "when": "kind",
+            "equals": 7
+          }
+        }
+      ]
+    },
+    {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 293,
       "direction": "serverToClient",
@@ -145,6 +287,149 @@
             "when": "kind",
             "equals": 7
           }
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 261,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "change",
+          "type": "bytes",
+          "note": "What changes, by kind: 1 targeting, one byte; 2 name, a text ending in a zero byte; 3 range, 4 maxRange and 5 shownRange, an f32 each; 6 icon, one byte; 7 a count of targets in one byte, then that many u32.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "bytes-2"
+              }
+            }
+          }
+        },
+        {
+          "name": "what",
+          "type": "record",
+          "selectors": 1,
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "part": true
+              },
+              "1": {
+                "is": {
+                  "slot": 0,
+                  "kind": 0,
+                  "summonerSpell": 0
+                }
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "slot",
+              "type": "u8",
+              "note": "Which of the unit's slots, 0 to 63. A summoner spell's is 4 or 5.",
+              "selector": {
+                "bit": 0,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-76"
+                  },
+                  "1": {
+                    "is": 2
+                  },
+                  "2": {
+                    "is": 1
+                  },
+                  "3": {
+                    "recipe": "byte-77"
+                  },
+                  "4": {
+                    "recipe": "byte-78"
+                  },
+                  "5": {
+                    "is": 0
+                  },
+                  "6": {
+                    "is": 255
+                  },
+                  "7": {
+                    "recipe": "byte-79"
+                  }
+                }
+              }
+            },
+            {
+              "name": "kind",
+              "type": "u32",
+              "note": "What changes, and so what change holds.",
+              "values": {
+                "1": {
+                  "name": "targeting"
+                },
+                "2": {
+                  "name": "name"
+                },
+                "3": {
+                  "name": "range"
+                },
+                "4": {
+                  "name": "maxRange"
+                },
+                "5": {
+                  "name": "shownRange"
+                },
+                "6": {
+                  "name": "icon"
+                },
+                "7": {
+                  "name": "targets"
+                }
+              },
+              "selector": {
+                "bit": 4,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "recipe": "number-118"
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            },
+            {
+              "name": "summonerSpell",
+              "type": "flag",
+              "note": "Set where the slot is a summoner spell's. A client reads it only for kind 2.",
+              "selector": {
+                "bit": 3,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            }
+          ]
         }
       ]
     }

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MultikillCount",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "a000 01000040 044d4b4b4b12",
+  "fields": {
+    "command": 160,
+    "netId": 1073741825,
+    "owner": 1073741825,
+    "count": 2
+  }
+}

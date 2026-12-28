@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "RegionMoved",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "9100 00000000 02382d959537f99595158b4b4b12",
+  "fields": {
+    "command": 145,
+    "netId": 0,
+    "at": {
+      "x": 2800,
+      "z": 400
+    },
+    "region": 1073754117
+  }
+}

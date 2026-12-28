@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CameraFollow",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "0700 74060040 06371795953718959537979595",
+  "fields": {
+    "command": 7,
+    "netId": 1073743476,
+    "offset": {
+      "x": 131,
+      "y": 132,
+      "z": 133
+    },
+    "turns": 0,
+    "follows": 1
+  }
+}

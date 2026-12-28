@@ -837,7 +837,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 160,
       "direction": "serverToClient",
@@ -849,6 +849,42 @@
           "encoding": "utf8",
           "size": 128,
           "note": "A key into the client's own text, which it looks up and shows. The text ends at its first zero byte, which falls within the field."
+        }
+      ],
+      "note": "The box sits at the right edge of the screen, 98.5% of the way across, and 85% of the way down less 2.6 times the height of a heads-up display element."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 58,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "A key into the client's own text, which it looks up and shows.",
+          "selector": {
+            "bit": 0,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-62"
+              },
+              "1": {
+                "recipe": "text-63"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-64"
+              }
+            }
+          }
         }
       ],
       "note": "The box sits at the right edge of the screen, 98.5% of the way across, and 85% of the way down less 2.6 times the height of a heads-up display element."

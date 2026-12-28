@@ -414,6 +414,11 @@ function decodeFields(
         offset += field.size;
         break;
       }
+      case "flag":
+        value = bail(
+          `"${field.name}" is a flag, which only a selector carries`,
+        );
+        break;
       default: {
         const little = (field.endian ?? context.endian) === "little";
         const width = WIDTH[field.type];
@@ -607,6 +612,10 @@ function encodeFields(
         parts.push(out);
         break;
       }
+      case "flag":
+        return bail(
+          `"${field.name}" is a flag, which only a selector carries`,
+        );
       default: {
         const little = (field.endian ?? context.endian) === "little";
         const raw = writeScalar(field.type, value, little);
@@ -634,10 +643,14 @@ function blank(
         return typeof field.size === "number" ? "00".repeat(field.size) : "";
       case "string":
         return "";
-      case "array":
-        return typeof field.count === "number"
-          ? Array.from({ length: field.count }, () => one(field.items))
-          : [];
+      case "array": {
+        // A row states no count; a value that leaves it out shows its length.
+        const row = Object.values(field.selector?.values ?? {})
+          .map((m) => ("is" in m && Array.isArray(m.is) ? m.is.length : 0))
+          .find((n) => n > 0);
+        const count = typeof field.count === "number" ? field.count : row;
+        return Array.from({ length: count ?? 0 }, () => one(field.items));
+      }
       case "struct":
         return blank(
           structs.get(field.struct) ??

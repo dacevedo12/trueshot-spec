@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SubstitutionCleared",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "3100 01000040 00d92e",
+  "fields": {
+    "command": 49,
+    "netId": 1073741825,
+    "item": 1001
+  }
+}

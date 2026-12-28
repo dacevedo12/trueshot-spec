@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CreateTurret",
+  "version": "4.21.0.379",
+  "note": "A carried message takes effect as though it had arrived on its own.",
+  "bytes": "e700 4b040040 80005a5a5aa6ffacca447a77fd5dfddc7277face7777ca5ca11b4b4b12",
+  "fields": {
+    "command": 231,
+    "netId": 1073742923,
+    "targetableBy": 33554432,
+    "node": 64,
+    "name": "Turret_T1_L_03_A",
+    "turret": 1073742923,
+    "targetable": 1
+  }
+}

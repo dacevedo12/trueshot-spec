@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SelectObject",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "0401 00000000 02954c",
+  "fields": {
+    "command": 260,
+    "netId": 0,
+    "selected": 0,
+    "clientId": 1
+  }
+}

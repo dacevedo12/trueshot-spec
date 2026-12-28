@@ -104,7 +104,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 264,
       "direction": "serverToClient",
@@ -119,6 +119,87 @@
           "name": "secondRadius",
           "type": "f32",
           "note": "A second ring's radius, in world units, drawn where above zero."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 202,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "secondRadius",
+          "type": "f32",
+          "note": "A second ring's radius, in world units, drawn where above zero.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-15"
+              },
+              "1": {
+                "recipe": "word-16"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "is": -1
+              },
+              "4": {
+                "is": 1
+              },
+              "5": {
+                "recipe": "word-17"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-18"
+              }
+            }
+          }
+        },
+        {
+          "name": "radius",
+          "type": "f32",
+          "note": "The ring's radius, in world units. Where it is zero or less, a client draws neither this ring nor the second.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-11"
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "word-12"
+              },
+              "4": {
+                "recipe": "word-13"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-14"
+              }
+            }
+          }
         }
       ]
     }

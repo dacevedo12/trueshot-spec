@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Damage",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "2300 0b180040 500847fbbbbba9cf9636362aee7974bab5",
+  "fields": {
+    "command": 35,
+    "netId": 1073747979,
+    "target": 1073747979,
+    "source": 1073743476,
+    "result": 4,
+    "amount": 72.57523345947266,
+    "kind": 0,
+    "unused": 0
+  }
+}

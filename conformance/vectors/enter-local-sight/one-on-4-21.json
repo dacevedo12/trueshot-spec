@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EnterLocalSight",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "6d00 b57df9ff 05e26fa372326fa37232",
+  "fields": {
+    "command": 109,
+    "netId": 4294540725,
+    "carried": 0,
+    "state": {
+      "messages": "",
+      "vitals": {
+        "maxHealth": 5500,
+        "health": 5500
+      }
+    }
+  }
+}

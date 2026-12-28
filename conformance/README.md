@@ -78,7 +78,8 @@ its last.
 | A terminated string                 | the text, with its terminator dropped           |
 | A remaining string                  | every byte of it, zeros included                |
 | An array                            | an array                                        |
-| A struct or a bit run               | an object keyed by its own field names          |
+| A struct, a record or a bit run     | an object keyed by its own field names          |
+| A flag                              | 0 or 1                                          |
 | A field left out by a presence rule | `null`                                          |
 
 A 32 bit float holds fewer digits than a JSON number does, so writing `0.1`
@@ -94,6 +95,11 @@ what you get to `fields`. Then encode `fields` back and compare to the bytes
 the layout covers. Both directions matter. An implementation that reads a
 header correctly and writes it wrong fails only in the second.
 
+A message whose revision states `selectors` can be written in more than one way,
+as [Encoding](../spec/encoding.md) says. Encode its `fields` and either decode
+the result again and compare, or take the selector values the vector's bytes
+carry and compare the bytes.
+
 A message payload is covered end to end, family header included, so the
 comparison starts at its first byte. A transport vector covers the packet
 header, and whatever follows it in the datagram is immaterial.
@@ -107,7 +113,8 @@ returns to the `output`.
 
 `bun run check` decodes every transport, message and struct vector against the layout
 it names, compares the result to its `fields`, encodes those fields back, and
-compares to the bytes the layout covers. Every cipher vector is enciphered and
+compares to the bytes the layout covers, a message with selectors being encoded
+with the selector values it carries. Every cipher vector is enciphered and
 deciphered for the same reason. A vector whose two halves disagree does not
 survive the checks.
 

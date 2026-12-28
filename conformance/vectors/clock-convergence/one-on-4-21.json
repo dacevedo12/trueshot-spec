@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ClockConvergence",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "1101 00000000 460008a7e5e523862d10",
+  "fields": {
+    "command": 273,
+    "netId": 0,
+    "clientTime": 0,
+    "unused": 39,
+    "roundTrip": 1.0016087293624878
+  }
+}

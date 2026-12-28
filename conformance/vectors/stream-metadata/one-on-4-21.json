@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "StreamMetadata",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "4100 00000000 006a8988656e856e026e8c6e0f6b81691c6582008086840b920d0f840c0c840f0d920b8486800082651c6984ed806e866e0d6e136e8a60846581",
+  "fields": {
+    "command": 65,
+    "netId": 0,
+    "text": "{\"chunkTimeInterval\":30000,\"keyFrameTimeInterval\":60000}"
+  }
+}

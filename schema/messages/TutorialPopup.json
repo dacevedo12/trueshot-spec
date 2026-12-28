@@ -653,7 +653,7 @@
     },
     {
       "from": "4.17.0.233",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 179,
       "direction": "serverToClient",
@@ -665,6 +665,42 @@
           "encoding": "utf8",
           "size": 128,
           "note": "A key into the client's own text for the popup's body. The text ends at its first zero byte, which falls within the field."
+        }
+      ],
+      "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 38,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "A key into the client's own text for the popup's body.",
+          "selector": {
+            "bit": 0,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-62"
+              },
+              "1": {
+                "recipe": "text-63"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-64"
+              }
+            }
+          }
         }
       ],
       "note": "A client answers with TutorialPopupClosed. A client has one such popup; a second message replaces its text."

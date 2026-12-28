@@ -5,8 +5,70 @@
   "note": "What a server sends to state a unit's whole inventory at once, with each slot's cooldown, to the clients that can see the unit. The header names the unit.",
   "revisions": [
     {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 295,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "items",
+          "type": "array",
+          "count": 10,
+          "items": {
+            "name": "itemsEntry",
+            "type": "record",
+            "fields": [
+              {
+                "name": "item",
+                "type": "u32"
+              },
+              {
+                "name": "slot",
+                "type": "u8"
+              },
+              {
+                "name": "inSlot",
+                "type": "u8",
+                "note": "How many are in the slot."
+              },
+              {
+                "name": "charges",
+                "type": "u8",
+                "note": "How many charges it holds."
+              }
+            ]
+          },
+          "note": "Ten places, one per slot."
+        },
+        {
+          "name": "cooldowns",
+          "type": "array",
+          "count": 10,
+          "items": {
+            "name": "cooldown",
+            "type": "f32",
+            "note": "How long until the slot's item can be used again, in seconds."
+          },
+          "note": "One per slot."
+        },
+        {
+          "name": "maxCooldowns",
+          "type": "array",
+          "count": 10,
+          "items": {
+            "name": "maxCooldown",
+            "type": "f32",
+            "note": "The slot's whole cooldown, which the time left is shown against, in seconds."
+          },
+          "note": "One per slot."
+        }
+      ]
+    },
+    {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 295,
       "direction": "serverToClient",
@@ -65,6 +127,275 @@
             "note": "The whole cooldown, in seconds."
           },
           "note": "Each slot's whole cooldown, in the same order; a client reads only the first nine."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 73,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "items",
+          "type": "array",
+          "note": "The slots given. A client first empties slots 0 to 8, then fills those listed.",
+          "items": {
+            "name": "itemsEntry",
+            "type": "record",
+            "selectors": 1,
+            "fields": [
+              {
+                "name": "held",
+                "type": "record",
+                "selectors": 2,
+                "selector": {
+                  "bit": 0,
+                  "width": 1,
+                  "values": {
+                    "0": {
+                      "part": true
+                    },
+                    "1": {
+                      "is": {
+                        "charges": 0,
+                        "item": 0,
+                        "inSlot": 0,
+                        "slot": 0
+                      }
+                    }
+                  }
+                },
+                "fields": [
+                  {
+                    "name": "charges",
+                    "type": "u8",
+                    "note": "How many charges it holds.",
+                    "selector": {
+                      "bit": 9,
+                      "width": 3,
+                      "values": {
+                        "0": {
+                          "recipe": "byte-88"
+                        },
+                        "1": {
+                          "is": 2
+                        },
+                        "2": {
+                          "recipe": "byte-89"
+                        },
+                        "3": {
+                          "recipe": "byte-90"
+                        },
+                        "4": {
+                          "is": 255
+                        },
+                        "5": {
+                          "is": 0
+                        },
+                        "6": {
+                          "recipe": "byte-91"
+                        },
+                        "7": {
+                          "is": 1
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "name": "item",
+                    "type": "u32",
+                    "note": "The item. It has no effect where inSlot is zero.",
+                    "selector": {
+                      "bit": 0,
+                      "width": 3,
+                      "values": {
+                        "0": {
+                          "recipe": "number-104"
+                        },
+                        "1": {
+                          "is": 2
+                        },
+                        "2": {
+                          "is": 1
+                        },
+                        "3": {
+                          "recipe": "number-105"
+                        },
+                        "4": {
+                          "recipe": "number-106"
+                        },
+                        "5": {
+                          "is": 0
+                        },
+                        "6": {
+                          "is": 4294967295
+                        },
+                        "7": {
+                          "recipe": "number-107"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "name": "inSlot",
+                    "type": "u8",
+                    "note": "How many are in the slot. Zero leaves the slot empty, though its cooldown still applies.",
+                    "selector": {
+                      "bit": 6,
+                      "width": 3,
+                      "values": {
+                        "0": {
+                          "is": 1
+                        },
+                        "1": {
+                          "recipe": "byte-86"
+                        },
+                        "2": {
+                          "recipe": "byte-95"
+                        },
+                        "3": {
+                          "recipe": "byte-96"
+                        },
+                        "4": {
+                          "is": 0
+                        },
+                        "5": {
+                          "is": 2
+                        },
+                        "6": {
+                          "is": 255
+                        },
+                        "7": {
+                          "recipe": "byte-85"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "name": "slot",
+                    "type": "u8",
+                    "note": "Which slot, 0 to 8.",
+                    "selector": {
+                      "bit": 3,
+                      "width": 3,
+                      "values": {
+                        "0": {
+                          "recipe": "byte-80"
+                        },
+                        "1": {
+                          "recipe": "byte-81"
+                        },
+                        "2": {
+                          "is": 1
+                        },
+                        "3": {
+                          "is": 2
+                        },
+                        "4": {
+                          "is": 0
+                        },
+                        "5": {
+                          "recipe": "byte-82"
+                        },
+                        "6": {
+                          "is": 255
+                        },
+                        "7": {
+                          "recipe": "byte-83"
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "cooldown",
+                "type": "f32",
+                "note": "Seconds left before the item can be used again, or -1 to leave the slot's as it is.",
+                "selector": {
+                  "bit": 1,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "word-11"
+                    },
+                    "1": {
+                      "is": 2
+                    },
+                    "2": {
+                      "is": -1
+                    },
+                    "3": {
+                      "recipe": "word-52"
+                    },
+                    "4": {
+                      "recipe": "word-10"
+                    },
+                    "5": {
+                      "recipe": "word-14"
+                    },
+                    "6": {
+                      "is": 1
+                    },
+                    "7": {
+                      "is": 0
+                    }
+                  }
+                }
+              },
+              {
+                "name": "maxCooldown",
+                "type": "f32",
+                "note": "The whole cooldown it is shown against, in seconds, taken only where above zero and above cooldown.",
+                "selector": {
+                  "bit": 4,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "word-16"
+                    },
+                    "1": {
+                      "recipe": "word-4"
+                    },
+                    "2": {
+                      "is": 0
+                    },
+                    "3": {
+                      "is": 2
+                    },
+                    "4": {
+                      "is": -1
+                    },
+                    "5": {
+                      "is": 1
+                    },
+                    "6": {
+                      "recipe": "word-3"
+                    },
+                    "7": {
+                      "recipe": "word-17"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "list-4"
+              },
+              "1": {
+                "is": []
+              }
+            }
+          }
         }
       ]
     }

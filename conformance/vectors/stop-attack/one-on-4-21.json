@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "StopAttack",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "5600 74060040 3700fb0e0e0e4d",
+  "fields": {
+    "command": 86,
+    "netId": 1073743476,
+    "castId": 91,
+    "missile": 100663296,
+    "finishSwing": 0,
+    "unused1": 1,
+    "forced": 0,
+    "unused2": 0,
+    "destroyMissile": 0,
+    "keepAnimating": 0
+  }
+}

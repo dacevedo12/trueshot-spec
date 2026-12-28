@@ -1,0 +1,126 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Replication",
+  "version": "4.21.0.379",
+  "note": "Units changing in the first group alone, which is nearly all of what a server sends.",
+  "bytes": "2900 00000000 40109f0590af8f80a77883aba8a7ababab9b3e47739ca75983aba8a7ababab9b3e47739ca7b683aba8a7ababab9b3e47739ca79b8faba8a7ababab9b3e47739ca7f88faba8a7ababab9b3e47739c",
+  "fields": {
+    "command": 41,
+    "netId": 0,
+    "syncId": 298721548,
+    "unitCount": 5,
+    "units": [
+      {
+        "present": {
+          "group0": 1,
+          "group1": 0,
+          "group2": 0,
+          "group3": 0,
+          "group4": 0,
+          "group5": 0,
+          "unused": 0
+        },
+        "unit": 1073743404,
+        "group0": {
+          "which": 1,
+          "length": 4,
+          "values": "9af9ed43"
+        },
+        "group1": null,
+        "group2": null,
+        "group3": null,
+        "group5": null,
+        "group4": null
+      },
+      {
+        "present": {
+          "group0": 1,
+          "group1": 0,
+          "group2": 0,
+          "group3": 0,
+          "group4": 0,
+          "group5": 0,
+          "unused": 0
+        },
+        "unit": 1073743476,
+        "group0": {
+          "which": 1,
+          "length": 4,
+          "values": "9af9ed43"
+        },
+        "group1": null,
+        "group2": null,
+        "group3": null,
+        "group5": null,
+        "group4": null
+      },
+      {
+        "present": {
+          "group0": 1,
+          "group1": 0,
+          "group2": 0,
+          "group3": 0,
+          "group4": 0,
+          "group5": 0,
+          "unused": 0
+        },
+        "unit": 1073743548,
+        "group0": {
+          "which": 1,
+          "length": 4,
+          "values": "9af9ed43"
+        },
+        "group1": null,
+        "group2": null,
+        "group3": null,
+        "group5": null,
+        "group4": null
+      },
+      {
+        "present": {
+          "group0": 1,
+          "group1": 0,
+          "group2": 0,
+          "group3": 0,
+          "group4": 0,
+          "group5": 0,
+          "unused": 0
+        },
+        "unit": 1073743620,
+        "group0": {
+          "which": 1,
+          "length": 4,
+          "values": "9af9ed43"
+        },
+        "group1": null,
+        "group2": null,
+        "group3": null,
+        "group5": null,
+        "group4": null
+      },
+      {
+        "present": {
+          "group0": 1,
+          "group1": 0,
+          "group2": 0,
+          "group3": 0,
+          "group4": 0,
+          "group5": 0,
+          "unused": 0
+        },
+        "unit": 1073743692,
+        "group0": {
+          "which": 1,
+          "length": 4,
+          "values": "9af9ed43"
+        },
+        "group1": null,
+        "group2": null,
+        "group3": null,
+        "group5": null,
+        "group4": null
+      }
+    ]
+  }
+}

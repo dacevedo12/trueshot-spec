@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EffectRemovedGroup",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "0a01 00000000 00845a6c3e20cd4b4b4b12ae20b14b4b4b12ae",
+  "fields": {
+    "command": 266,
+    "netId": 0,
+    "effect": 502718,
+    "entries": [
+      {
+        "unit": 1073741875,
+        "slot": 5,
+        "timeLeft": 0
+      },
+      {
+        "unit": 1073741889,
+        "slot": 5,
+        "timeLeft": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpawnStart",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "f600 00000000 15",
+  "fields": {
+    "command": 246,
+    "netId": 0,
+    "secondCount": 0,
+    "firstCount": 0
+  }
+}

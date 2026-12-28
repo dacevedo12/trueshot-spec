@@ -10,12 +10,15 @@ import {
 } from "./codec.ts";
 import type { Cipher, Value, Values } from "./codec.ts";
 import type { Channel, Family, Layouts, Revision } from "./schema.ts";
+import { decodeSelected, encodeSelected } from "./selectors.ts";
 
 interface Message {
   readonly name: string;
   readonly channel: string;
   // The family header's fields, then the body's, as a vector's `fields` holds them.
   readonly fields: Values;
+  // Where the body has selectors, the value each field's was read as.
+  readonly picks?: readonly number[];
 }
 
 // A family whose header carries no command numbers its one message 0.
@@ -50,6 +53,7 @@ function encodeMessage(
   name: string,
   fields: Values,
   cipher?: Cipher,
+  picks?: readonly number[],
 ): Uint8Array {
   const revision = layouts.message(name);
   const family = layouts.family(layouts.channel(revision.channel).family);
@@ -63,7 +67,17 @@ function encodeMessage(
     headerValues(family, revision, fields),
     context,
   );
-  const body = encodeFields(revision.fields, fields, context);
+  const body =
+    revision.selectors === undefined
+      ? encodeFields(revision.fields, fields, context)
+      : encodeSelected(
+          revision.selectors,
+          revision.fields,
+          fields,
+          layouts.recipes,
+          context,
+          picks,
+        );
   return concat([header, body]);
 }
 
@@ -134,7 +148,17 @@ function decodeMessage(
     endian: layouts.protocol.endian,
     ...(cipher === undefined ? {} : { cipher }),
   };
-  const body = decodeFields(revision.fields, bytes, header.offset, context);
+  const body: { values: Values; offset: number; picks?: readonly number[] } =
+    revision.selectors === undefined
+      ? decodeFields(revision.fields, bytes, header.offset, context)
+      : decodeSelected(
+          revision.selectors,
+          revision.fields,
+          bytes,
+          header.offset,
+          layouts.recipes,
+          context,
+        );
   // Where the sender pads to whole blocks, what follows the fields short of a
   // block is that padding.
   const { blockSize, padded } = layouts.protocol.cipher;
@@ -151,6 +175,7 @@ function decodeMessage(
     name,
     channel: channel.name,
     fields: { ...header.values, ...body.values },
+    ...(body.picks === undefined ? {} : { picks: body.picks }),
   };
 }
 

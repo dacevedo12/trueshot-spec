@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpawnMarker",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "b500 00000000 0000ff0d4b4b4b12a486ababc94a4141a93a414141414141",
+  "fields": {
+    "command": 181,
+    "netId": 0,
+    "node": 64,
+    "unit": 1073741857,
+    "unused": 25,
+    "at": {
+      "x": 800,
+      "y": 0,
+      "z": 400
+    }
+  }
+}

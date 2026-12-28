@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "UnitText",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "5300 00000000 0000e34b4b4b12db9b9b9ba730aafdfd15258c95fdc40dbc156dd48ccc0d153ddc05fdd48cbcf5dccc",
+  "fields": {
+    "command": 83,
+    "netId": 0,
+    "unit": 1073741868,
+    "number": -2,
+    "style": 15,
+    "text": "game_floating_friendly_kill"
+  }
+}

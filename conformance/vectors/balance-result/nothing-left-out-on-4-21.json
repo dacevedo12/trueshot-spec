@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "BalanceResult",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "be00 00000000 400001e5b38c1b1b1b1bef2f87",
+  "fields": {
+    "command": 190,
+    "netId": 0,
+    "against": 0,
+    "side": 100,
+    "experience": 0,
+    "gold": 0,
+    "result": 0,
+    "turrets": 0,
+    "inFavour": 1
+  }
+}

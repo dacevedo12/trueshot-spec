@@ -6,9 +6,9 @@ Attacks, damage, death and coming back. Spells are in [Spells](spells.md).
 
 A server says a unit is swinging at another with `Attack`, or with `AttackFrom`, which also says where the swinging unit stands. `StopAttack` breaks an attack off.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > `AttackSpeedBounds` puts a ceiling or a floor on how fast a unit attacks.
 
@@ -35,9 +35,9 @@ A server says a unit is swinging at another with `Attack`, or with `AttackFrom`,
 > Where the place `AttackFrom` gives is on the map, a client takes it as where the attacker stands, however far off, and draws the attacker there at once only where it was drawn more than 400 units away.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
-     from 1.0.0.150 up to 4.21.0.0 -->
+     from 1.0.0.150 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–1.0.0.132, 1.0.0.140, 1.0.0.150–4.20**
+> **In 0.8.13.26–1.0.0.132, 1.0.0.140, 1.0.0.150–4.21**
 >
 > A client asks its champion to attack with a `MoveOrder` naming the unit (see [Movement](movement.md)).
 
@@ -49,27 +49,27 @@ A server says a unit is swinging at another with `Attack`, or with `AttackFrom`,
 
 A server then plays the attack with `Attack`, and reports what each blow does with `Damage`.
 
-<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.119 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.20**
+> **In 1.0.0.119–4.21**
 >
 > A server gives every swing an id no object holds as its `missile`, whether or not it throws one.
 
-<!-- holds from 1.0.0.154 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.154 up to 5.1.0.0 -->
 
-> **In 1.0.0.154–4.20**
+> **In 1.0.0.154–4.21**
 >
 > Where the swing throws a missile, `MissileLaunched` follows as it leaves the unit, and `Damage` as it lands; where it throws none, `Damage` follows as the blow lands.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > A server sends no `UnitStopped` before a swing or a cast of a unit that walks.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.4, 4.20**
+> **In 4.4, 4.20–4.21**
 >
 > A swing or a cast ends the unit's path, and the unit stands where it is until a server sends it another. A forced move goes on, and so does the path under a spell whose own data makes it instant.
 
@@ -79,18 +79,18 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > How long a swing takes comes from the champion's data and its attack speed.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 4.17–4.20**
+> **In 1.0.0.126, 4.17–4.21**
 >
 > The swing's slot is that of one of the attacks the unit has (see [Sides and
 > slots](values.md)); a client takes any other as 64. `Attack` and `AttackFrom`
 > each play one swing of a champion or a turret, and start a minion striking the
 > same target again and again on its own.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 4.17–4.20**
+> **In 1.0.0.126, 4.17–4.21**
 >
 > A server still sends an `Attack` or `AttackFrom` for every swing of a minion,
 > each with a `missile` id of its own.
@@ -197,9 +197,9 @@ target and the unit's own settings allow.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.141, from 3.03.0.198 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 4.5.0.260,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–1.0.0.140, 3.03–3.6, 3.10, 3.13–4.4, 4.20**
+> **In 1.0.0.126–1.0.0.140, 3.03–3.6, 3.10, 3.13–4.4, 4.20–4.21**
 >
 > Any unit takes `TargetUnit`, whatever it is attacking.
 
@@ -223,9 +223,9 @@ target and the unit's own settings allow.
 > A client sets the mark of `TargetHeldChampion` only for a unit on the other
 > side.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > `TargetHeldChampion` says that a unit is attacking a champion: it marks the
 > unit's health bar with an indicator, and clears the mark when it names no
@@ -237,9 +237,9 @@ target and the unit's own settings allow.
 >
 > `HoverTarget` and `HoverIndicator` set and show the unit a unit's hover indicator points at.
 
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+<!-- holds from 3.6.0.388 up to 5.1.0.0 -->
 
-> **In 3.6–4.20**
+> **In 3.6–4.21**
 >
 > `HoverTarget` and `HoverIndicator` set and show the unit a unit's hover indicator points at, and `AttackIndicators` shows or hides a unit's attack indicators.
 >
@@ -277,9 +277,9 @@ A server reports damage with `Damage`.
 > zero is the result that shows the unit as invulnerable, not a plain hit.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141, from 3.10.0.237 up to 3.11.0.306,
-     from 4.4.0.1858 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 1.0.0.140, 3.10, 4.4–4.20**
+> **In 1.0.0.140, 3.10, 4.4–4.21**
 >
 > The health bar moves as [replication](replication.md) states the health.
 
@@ -326,9 +326,9 @@ A server reports damage with `Damage`.
 >
 > A unit's death is `UnitDied`, and a building's `BuildingDied`. `ForceDeath` puts a unit into its death.
 
-<!-- holds from 1.0.0.107 up to 3.01.0.1, from 3.04.0.78 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.107 up to 3.01.0.1, from 3.04.0.78 up to 5.1.0.0 -->
 
-> **In 1.0.0.107–1.0.0.154, 3.04–4.20**
+> **In 1.0.0.107–1.0.0.154, 3.04–4.21**
 >
 > A unit's death is `UnitDied`, a champion's `ChampionDied`, and a building's `BuildingDied`. `ForceDeath` puts a unit into its death.
 
@@ -338,9 +338,9 @@ A server reports damage with `Damage`.
 >
 > A unit's death is `UnitDied`, a champion's `ChampionDied`, a building's `BuildingDied`, and an inhibitor's `InhibitorDied`. `ForceDeath` puts a unit into its death.
 
-<!-- holds from 1.0.0.117 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.117 up to 5.1.0.0 -->
 
-> **In 1.0.0.117–4.20**
+> **In 1.0.0.117–4.21**
 >
 > A turret's death is `UnitDied`, not `BuildingDied`.
 
@@ -350,9 +350,9 @@ A server reports damage with `Damage`.
 >
 > No event tells of a turret's fall: a server sends `StopAttack` for the turret, `TargetUnit` naming no target, and then `UnitDied`.
 
-<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.119 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.20**
+> **In 1.0.0.119–4.21**
 >
 > A server sends the `Damage` that kills a unit first, then the unit's death, and the batch that states its health after that.
 
@@ -367,9 +367,9 @@ A server reports damage with `Damage`.
 > 3. `ChampionDied`;
 > 4. `DeathHistory`, to the client whose champion died, and the batch that states the champion's health.
 
-<!-- holds from 3.12.0.251 up to 4.21.0.0 -->
+<!-- holds from 3.12.0.251 up to 5.1.0.0 -->
 
-> **In 3.12–4.20**
+> **In 3.12–4.21**
 >
 > As one champion kills another, a server sends in order:
 >
@@ -394,9 +394,9 @@ A server reports damage with `Damage`.
 > A client ignores `UnitDied` or `ChampionDied` naming a unit already dead, and
 > puts a unit down only where a killer is named.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.4, 4.17, 4.20**
+> **In 4.4, 4.17, 4.20–4.21**
 >
 > For a champion's death that nobody caused, a server names as the killer the champion itself or an id the client does not hold: a client then counts the death and credits no one with the kill.
 
@@ -406,15 +406,15 @@ A server reports damage with `Damage`.
 >
 > A client counts a champion's death, and the kill where its killer is an enemy champion, from the `ChampionDied` that puts the champion down.
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.4, 4.20**
+> **In 4.4, 4.20–4.21**
 >
 > A client counts champion kills, deaths and minion kills from the deaths themselves. A `ClientEvent` `died`, `championKillCounted`, `minionKilled` or `monsterKilled` about the same death counts it again, so a server SHOULD NOT send any of them. It counts an assist only from `deathAssist`, and `MinionKillCount` adds one minion kill. `ChampionStats` replaces the counts.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17, 4.20–4.21**
 >
 > A server sends a client `MinionKillCount` only for a kill whose death it does not send that client.
 
@@ -442,9 +442,9 @@ A server reports damage with `Damage`.
 >
 > Every unit `UnitDied` puts down dies.
 
-<!-- holds from 1.0.0.58 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.58 up to 5.1.0.0 -->
 
-> **In 1.0.0.58–4.20**
+> **In 1.0.0.58–4.21**
 >
 > A death that credits no killer still stops the unit's cast and attack.
 
@@ -461,54 +461,60 @@ A server reports damage with `Damage`.
 >
 > Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk rather than dead.
 
-<!-- holds from 1.0.0.132 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.132 up to 5.1.0.0 -->
 
-> **In 1.0.0.132–4.20**
+> **In 1.0.0.132–4.21**
 >
 > Either `UnitDied` or `ChampionDied` can leave the unit standing as a husk
 > rather than dead, without its death animation or death screen.
 
-<!-- holds from 3.12.0.251 up to 4.21.0.0 -->
+<!-- holds from 3.12.0.251 up to 5.1.0.0 -->
 
-> **In 3.12–4.20**
+> **In 3.12–4.21**
 >
 > `DeathTimer` and the `ChampionDied` after it both say how long a champion stays down, and a server MUST give both the same time.
 
-<!-- holds from 0.9.25.36 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.36 up to 5.1.0.0 -->
 
-> **In 0.9.25.36–4.20**
+> **In 0.9.25.36–4.21**
 >
 > A server asks a client to draw the world without colour while its champion is down with `GreyscaleWhenDead`.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–4.21**
 >
 > What led to a death is `DeathHistory`.
 
 An inhibitor's state, and how long it lasts, is `InhibitorState`.
 
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.124 up to 5.1.0.0 -->
 
-> **In 1.0.0.124–4.20**
+> **In 1.0.0.124–4.21**
 >
 > As an inhibitor falls, a server sends `BuildingDied` and then `InhibitorState` with the time until it returns. As it returns, a server sends `InhibitorState` stating that it stands.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 4.21**
+>
+> A server SHOULD set `atOnce` in an `InhibitorState` for an inhibitor already down, as for a client that starts afresh. Without it a fallen inhibitor changes 1.2 seconds later.
+
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
+
+> **In 3.10–4.21**
 >
 > `InhibitorState` alone puts an inhibitor down for a client that starts afresh, with the time left; `BuildingDied` does not.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A minion's or a monster's death is `UnitDiedOnMap` instead, which a client takes as it takes `UnitDied`. A server sends one of the two for a death, not both.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A client ignores a death naming a unit already dead, and puts a unit down only where a killer is named.
 
@@ -529,9 +535,9 @@ An inhibitor's state, and how long it lasts, is `InhibitorState`.
 
 `Revived` puts a champion back on the field.
 
-<!-- holds from 1.0.0.117 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.117 up to 5.1.0.0 -->
 
-> **In 1.0.0.117–4.20**
+> **In 1.0.0.117–4.21**
 >
 > A server sends `Revived` as the champion's time down ends.
 
@@ -553,15 +559,15 @@ An inhibitor's state, and how long it lasts, is `InhibitorState`.
 >
 > Just before `Revived`, a server states the champion's items again with `InventorySnapshot`.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > Just before `Revived`, a server states the champion's items again with `InventorySnapshotOnMap`.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > `Revived` brings the champion back with full health and the resource the
 > message carries, and the champion keeps its level, experience, spells and
@@ -584,9 +590,9 @@ An inhibitor's state, and how long it lasts, is `InhibitorState`.
 > back at the first spawn point of its side, on the open ground nearest it.
 > `Revived` brings back a champion that is not dead too, first stopping it.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > A server can also bring a dead champion back at a place of its choosing
 > with `Respawned`, which keeps the champion's level, gold and spell ranks and
@@ -604,9 +610,9 @@ An inhibitor's state, and how long it lasts, is `InhibitorState`.
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13–4.4, 4.17, 4.20**
+> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13–4.4, 4.17, 4.20–4.21**
 >
 > ## Using a unit
 >

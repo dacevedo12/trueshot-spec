@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CameraFollow",
+  "version": "4.18.0.271",
+  "note": "Laid out as a 4.18.0.271 client takes it.",
+  "bytes": "fe740600402b010100007a43000000000000c8c301",
+  "fields": {
+    "command": 254,
+    "netId": 1073743476,
+    "extendedCommand": 299,
+    "what": {
+      "follows": 1,
+      "unused": 0
+    },
+    "offsetX": 250.0,
+    "offsetY": 0.0,
+    "offsetZ": -400.0,
+    "how": {
+      "turns": 1,
+      "unused": 0
+    }
+  }
+}

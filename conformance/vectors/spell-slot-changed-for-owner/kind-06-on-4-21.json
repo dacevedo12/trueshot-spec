@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpellSlotChangedForOwner",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "0501 05000040 02961696002f02",
+  "fields": {
+    "command": 261,
+    "netId": 1073741829,
+    "change": "0102",
+    "what": {
+      "slot": 3,
+      "kind": 6,
+      "summonerSpell": 0
+    }
+  }
+}

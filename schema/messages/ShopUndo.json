@@ -2,17 +2,28 @@
   "$schema": "../meta/message.json",
   "message": "ShopUndo",
   "system": "shop",
-  "note": "What a client sends as its player presses the shop's undo button. It carries nothing of its own. Its identifier is wider than a byte, so it travels behind the escape. The header names the sender's champion.",
+  "note": "What a client sends as its player presses the shop's undo button. It carries nothing of its own. The header names the sender's champion.",
   "revisions": [
     {
       "from": "3.9.0.491",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 266,
       "direction": "clientToServer",
       "reliability": "reliable",
       "fields": [],
       "note": "The button is there only where VersionSync's features have shopUndo set, and is enabled only while ShopUndoCount has given the champion undos to spend."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 84,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 0,
+      "fields": [],
+      "note": "The button is there only where VersionSync's features have bit 6 set, and is enabled only while ShopUndoCount has given the champion undos to spend."
     }
   ]
 }

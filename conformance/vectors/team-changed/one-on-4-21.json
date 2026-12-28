@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "TeamChanged",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "ee00 01000040 00e34b4b4b12f6",
+  "fields": {
+    "command": 238,
+    "netId": 1073741825,
+    "unit": 1073741868,
+    "side": 100
+  }
+}

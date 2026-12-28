@@ -977,7 +977,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 133,
       "direction": "serverToClient",
@@ -1019,6 +1019,156 @@
           "name": "outOf",
           "type": "f32",
           "note": "The whole cooldown the time left is shown against, in seconds, taken only where above zero and above timeLeft; otherwise, as for -1, a client keeps its own, replacing it with timeLeft only where that is larger or the spell was not cooling down."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 13,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the unit's slots, 0 to 63. A summoner spell's is 4 or 5. A larger value acts on slot 0.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "byte-77"
+              },
+              "4": {
+                "recipe": "byte-78"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-79"
+              }
+            }
+          }
+        },
+        {
+          "name": "timeLeft",
+          "type": "f32",
+          "note": "How long is left, in seconds. A client counts down from it.",
+          "selector": {
+            "bit": 5,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-3"
+              },
+              "1": {
+                "recipe": "word-4"
+              },
+              "2": {
+                "is": -1
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "recipe": "word-5"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-6"
+              }
+            }
+          }
+        },
+        {
+          "name": "outOf",
+          "type": "f32",
+          "note": "The whole cooldown the time left is shown against, in seconds, taken only where above zero and above timeLeft; otherwise, as for -1, a client keeps its own, replacing it with timeLeft only where that is larger or the spell was not cooling down.",
+          "selector": {
+            "bit": 8,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-7"
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "word-2"
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "word-8"
+              },
+              "7": {
+                "recipe": "word-9"
+              }
+            }
+          }
+        },
+        {
+          "name": "summonerSpell",
+          "type": "flag",
+          "note": "A client does not read it.",
+          "selector": {
+            "bit": 3,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "speakWhenReady",
+          "type": "flag",
+          "note": "Set where the champion says something once the wait is over; a client does so for its own champion's fourth slot.",
+          "selector": {
+            "bit": 4,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

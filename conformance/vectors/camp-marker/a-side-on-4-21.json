@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CampMarker",
+  "version": "4.21.0.379",
+  "note": "A camp belonging to a side.",
+  "bytes": "3200 00000000 3a9203695a36944a4a6bcead386d94e4e736c28e8d53",
+  "fields": {
+    "command": 50,
+    "netId": 0,
+    "at": {
+      "x": 3871.488525390625,
+      "y": 60,
+      "z": 7901.05419921875
+    },
+    "index": 1,
+    "clearedLine": 74,
+    "icon": "Camp",
+    "timerKind": 0,
+    "expires": 0,
+    "side": 100
+  }
+}

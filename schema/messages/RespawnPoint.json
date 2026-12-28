@@ -1097,7 +1097,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 213,
       "direction": "serverToClient",
@@ -1147,6 +1147,183 @@
           "name": "z",
           "type": "f32",
           "note": "Where the point stands, in world units. It takes effect only where action is owned."
+        }
+      ],
+      "note": "A client acts on it only where its screen has a panel of such points."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 10,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "action",
+          "type": "u8",
+          "note": "What happened. A client ignores any other value.",
+          "values": {
+            "0": {
+              "name": "owned",
+              "note": "The point is now held by side, at the position given."
+            },
+            "1": {
+              "name": "chosen",
+              "note": "The player named by clientId chose the point."
+            }
+          },
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "byte-77"
+              },
+              "4": {
+                "recipe": "byte-78"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-79"
+              }
+            }
+          }
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player who chose it. It takes effect only where action is chosen.",
+          "selector": {
+            "bit": 9,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-108"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "point",
+          "type": "u8",
+          "note": "Which point.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-80"
+              },
+              "1": {
+                "recipe": "byte-81"
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "recipe": "byte-82"
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-83"
+              }
+            }
+          }
+        },
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 10,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-4"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where the point stands, in world units. It takes effect only where action is owned."
+            },
+            {
+              "name": "y",
+              "type": "f32",
+              "note": "Its height, in world units. It takes effect only where action is owned."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where the point stands, in world units. It takes effect only where action is owned."
+            }
+          ]
+        },
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "The side holding it, 100 or 200. It takes effect only where action is owned.",
+          "selector": {
+            "bit": 6,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "recipe": "number-109"
+              },
+              "2": {
+                "recipe": "number-110"
+              },
+              "3": {
+                "recipe": "number-111"
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "is": -1
+              },
+              "7": {
+                "recipe": "number-112"
+              }
+            }
+          }
         }
       ],
       "note": "A client acts on it only where its screen has a panel of such points."

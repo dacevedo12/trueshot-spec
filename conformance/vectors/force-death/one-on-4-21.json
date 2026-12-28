@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ForceDeath",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "9e00 0b000040 00efef1bbf",
+  "fields": {
+    "command": 158,
+    "netId": 1073741835,
+    "duration": 26
+  }
+}

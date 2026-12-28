@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "AttackSpeedBounds",
   "system": "combat",
-  "note": "What a server sends to put a ceiling or a floor on how fast a unit attacks. Its identifier is wider than a byte, so it travels behind the escape. The header names the unit this is about.",
+  "note": "What a server sends to put a ceiling or a floor on how fast a unit attacks. The header names the unit this is about.",
   "revisions": [
     {
       "from": "4.4.0.1858",
@@ -136,7 +136,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 288,
       "direction": "serverToClient",
@@ -173,6 +173,121 @@
           "name": "floor",
           "type": "f32",
           "note": "The slowest the unit can attack, in attacks a second, where the flag says to use it. A value of 0.00001 or less, -1 among them, sets the game's own standard bound. Where the flag is clear, the floor in force stays."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 119,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "floor",
+          "type": "f32",
+          "note": "The slowest the unit can attack, in attacks a second, where the flag says to use it. A value of 0.00001 or less, -1 among them, sets the game's own standard bound. Where the flag is clear, the floor in force stays.",
+          "selector": {
+            "bit": 5,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-3"
+              },
+              "1": {
+                "recipe": "word-4"
+              },
+              "2": {
+                "is": -1
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "recipe": "word-5"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-6"
+              }
+            }
+          }
+        },
+        {
+          "name": "ceiling",
+          "type": "f32",
+          "note": "The fastest the unit can attack, in attacks a second, where the flag says to use it. A value of 0.00001 or less, -1 among them, sets the game's own standard bound. Where the flag is clear, the ceiling in force stays.",
+          "selector": {
+            "bit": 2,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-10"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "word-34"
+              },
+              "4": {
+                "recipe": "word-52"
+              },
+              "5": {
+                "recipe": "word-35"
+              },
+              "6": {
+                "is": -1
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "changeFloor",
+          "type": "flag",
+          "note": "Set where floor is to be used.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "changeCeiling",
+          "type": "flag",
+          "note": "Set where ceiling is to be used.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

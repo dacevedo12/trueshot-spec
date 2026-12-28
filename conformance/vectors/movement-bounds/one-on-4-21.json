@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MovementBounds",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "d100 05000040 10efef213fbb2f4b94e6ebdacf6ec72a92",
+  "fields": {
+    "command": 209,
+    "netId": 1073741829,
+    "radius": 400,
+    "at": {
+      "x": 578.9835205078125,
+      "y": -42.17205047607422,
+      "z": 4114.33984375
+    },
+    "camera": 0
+  }
+}

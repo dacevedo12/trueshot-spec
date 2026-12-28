@@ -42,6 +42,8 @@ import type {
   Field,
   Presence,
   Ranged,
+  Recipes,
+  Step,
 } from "./schema.ts";
 import { patchesOf, seasonOf, seasons } from "./seasons.ts";
 import {
@@ -174,7 +176,26 @@ const named = (a: Amount | "remaining" | "terminated"): string =>
       : "bitsSet" in a
         ? `the bits set in ${a.field}`
         : `${a.field} minus ${a.minus}`;
+const recipeSized = (f: Field): boolean =>
+  f.type === "record" && f.selectors !== undefined;
+// A row's fields are numbers of one type; anything else is a run of bytes.
+const isRun = (f: Field): boolean =>
+  f.type === "record" &&
+  f.fields.some((x) => x.type !== "f32" || x.present !== undefined);
 const typeOf = (f: Field, link: (struct: string) => string): string => {
+  // A selector's recipe says how much there is, so no field does.
+  if (f.selector !== undefined || recipeSized(f)) {
+    if (f.type === "string") return "text";
+    if (f.type === "bytes") return "bytes";
+    if (f.type === "array" && f.size === undefined && f.count === undefined)
+      return `list of ${typeOf(f.items, link)}`;
+    if (f.type === "record")
+      return f.selectors !== undefined
+        ? "part"
+        : isRun(f)
+          ? "bytes, laid out below"
+          : "point";
+  }
   switch (f.type) {
     case "string":
       return `text, ${typeof f.size === "number" ? `${f.size} bytes` : f.size === "terminated" ? "ended by a zero byte" : `sized by ${named(f.size)}`}`;
@@ -340,6 +361,144 @@ const table = (fields: readonly Field[]): string[] => {
         ),
       ];
 };
+// The layout of a body with selectors: where each field's bits are, what they
+// leave out, and the recipes its data can follow. A server picks what it
+// writes, so its messages name one recipe; it reads what a client picks, so a
+// client's messages name every one.
+const recipeLink = (name: string): string => `[${name}](#recipe-${name})`;
+const shownValue = (v: unknown): string => {
+  if (v === null || v === "" || (Array.isArray(v) && v.length === 0))
+    return "empty";
+  if (Array.isArray(v))
+    return v.every((x) => JSON.stringify(x) === JSON.stringify(v[0]))
+      ? `${v.length} × ${shownValue(v[0])}`
+      : v.map(shownValue).join(", ");
+  if (v !== null && typeof v === "object")
+    return Object.values(v).every((x) => x === 0)
+      ? "all zero"
+      : Object.entries(v)
+          .map(([k, x]) => `${k} ${shownValue(x)}`)
+          .join(", ");
+  return String(v);
+};
+const selectorRows = (
+  fields: readonly Field[],
+  every: boolean,
+  prefix = "",
+): string[] =>
+  fields.flatMap((f) => {
+    const name = `${prefix}${f.name}`;
+    const s = f.selector;
+    const all = Object.entries(s?.values ?? {});
+    const out = all.flatMap(([k, m]) =>
+      "is" in m ? [`${k}: ${shownValue(m.is)}`] : [],
+    );
+    const never = all.flatMap(([k, m]) => ("unusable" in m ? [k] : []));
+    const recipes = all.flatMap(([k, m]) =>
+      "recipe" in m
+        ? [`${k}: ${recipeLink(m.recipe)}`]
+        : "part" in m
+          ? [`${k}: the part`]
+          : [],
+    );
+    const values = valuesOf(f);
+    const what = [
+      noted(f),
+      values === "" ? "" : `Values: ${values}.`,
+      never.length === 0
+        ? ""
+        : `A sender MUST NOT use selector value ${never.join(" or ")}.`,
+    ]
+      .filter((x) => x !== "")
+      .join(" ");
+    const bits =
+      s === undefined
+        ? "none"
+        : s.width === 1
+          ? `${s.bit}`
+          : `${s.bit} to ${s.bit + s.width - 1}`;
+    const inner =
+      f.type === "record" && f.selectors !== undefined
+        ? selectorRows(f.fields, every, `${name}.`)
+        : f.type === "array" &&
+            f.items.type === "record" &&
+            f.items.selectors !== undefined
+          ? selectorRows(f.items.fields, every, `${name}[].`)
+          : // A point, or a run holding a layout of its own.
+            rows(children(f), `${name}${f.type === "array" ? "[]" : ""}.`).map(
+              (r) =>
+                `| ${cell(r.name)} | ${cell(r.type)} | | | | ${cell([r.present === "" ? "" : `Present when ${r.present}.`, r.what].filter((x) => x !== "").join(" "))} |`,
+            );
+    return [
+      `| ${cell(name)} | ${cell(typeOf(f, structLink))} | ${bits} | ${cell(out.join(", "))} | ${(every ? recipes : recipes.slice(0, 1)).join(", ")} | ${cell(what)} |`,
+      ...valueRows(name, f).map(
+        (r) => `| ${cell(r.name)} | ${cell(r.type)} | | | | ${cell(r.what)} |`,
+      ),
+      ...(f.type === "array" && noted(f.items) !== ""
+        ? [
+            `| ${cell(`${name}[]`)} | ${cell(typeOf(f.items, structLink))} | | | | ${cell(noted(f.items))} |`,
+          ]
+        : []),
+      ...inner,
+    ];
+  });
+const layoutTable = (r: MessageRevision): string[] =>
+  r.selectors === undefined
+    ? table(r.fields)
+    : r.fields.length === 0
+      ? ["No body."]
+      : [
+          `${r.selectors} selector ${r.selectors === 1 ? "byte" : "bytes"}.`,
+          "",
+          `| Field | Type | Selector bits | Left out | ${r.direction === "serverToClient" ? "Written" : "Written as any of"} | What it is |`,
+          "| --- | --- | --- | --- | --- | --- |",
+          ...selectorRows(r.fields, r.direction !== "serverToClient"),
+        ];
+
+// The recipes of a season's ranges, for an appendix.
+const recipeRevisions = json<{ revisions: (Ranged & Recipes)[] }>(
+  "schema/recipes.json",
+).revisions;
+const stepText = (steps: readonly Step[]): string =>
+  steps.length === 0
+    ? "none"
+    : steps.map(([op, n]) => (n === undefined ? op : `${op} ${n}`)).join(", ");
+const ORDERS = {
+  forward: "first to last",
+  backward: "last to first",
+  ends: "from both ends inward",
+} as const;
+function recipesPart(season: readonly Range[]): string[] {
+  const own = within(recipeRevisions, season);
+  if (own.length === 0) return [];
+  return [
+    "# Recipes {#appendix-recipes}",
+    "",
+    "How the data of each field travels in a message that has selectors. [Encoding](encoding.md) says how a recipe is applied. The steps are those of a reading end, in order.",
+    `[Definition](${repo}schema/recipes.json).`,
+    ...own.flatMap(({ revision, here }) => [
+      "",
+      opened(here),
+      "",
+      `## ${inRanges(here, season)}`,
+      "",
+      "| Recipe | What it carries | Steps for each byte |",
+      "| --- | --- | --- |",
+      ...Object.entries(revision.recipes).map(([name, x]) => {
+        const id = `<a id="recipe-${name}"></a>${name}`;
+        if (x.shape === "fixed" || x.shape === "varint")
+          return `| ${id} | ${x.shape === "varint" ? "a number of variable length" : x.size === 1 ? "one byte" : `${x.size} bytes, ${x.endian}-endian`} | ${stepText(revision.steps[x.steps] ?? [])} |`;
+        const what =
+          x.shape === "row"
+            ? `${x.length} items`
+            : `a count by ${recipeLink(x.count)}, then ${x.shape === "text" ? "characters" : x.shape === "bytes" ? "bytes" : "items"}`;
+        return `| ${id} | ${what}, ${ORDERS[x.order]}${x.item === undefined ? ", each a part" : `, each by ${recipeLink(x.item)}`} | |`;
+      }),
+      "",
+      "</div>",
+    ]),
+  ];
+}
 // Each vector is shown at the range its build is in, so the picker narrows
 // the list to that range's own.
 const vectorLinks = (
@@ -692,7 +851,7 @@ function layoutsParts(season: readonly Range[]): Layouts {
       let last = "";
       for (const { revision: r, here: rs } of within(m.revisions, season)) {
         hold(r.fields);
-        const body = JSON.stringify([noted(r), table(r.fields)]);
+        const body = JSON.stringify([noted(r), layoutTable(r)]);
         const open = groups[groups.length - 1];
         if (open !== undefined && body === last) {
           open.revisions.push(r);
@@ -714,7 +873,7 @@ function layoutsParts(season: readonly Range[]): Layouts {
           ...carriage(rs, season),
           ...[noted(r)].filter((n) => n !== "").flatMap((n) => ["", n]),
           "",
-          ...table(r.fields),
+          ...layoutTable(r),
           ...vectorLinks(
             vectors
               .filter(
@@ -1216,7 +1375,12 @@ function changesPart(prev: Range, range: Range): string[] {
       );
     if (!same(a.alsoOn ?? [], b.alsoOn ?? []))
       out.push("The other channels it may come on change.");
-    out.push(...fieldChanges(a.fields, b.fields, PA, C));
+    // A body that gains or loses selectors is another layout throughout.
+    if ((a.selectors === undefined) !== (b.selectors === undefined))
+      out.push(
+        `Its body has selectors in ${b.selectors === undefined ? PA : C} and none in ${b.selectors === undefined ? C : PA}: every field is laid out anew.`,
+      );
+    else out.push(...fieldChanges(a.fields, b.fields, PA, C));
     if (out.length === 0) out.push("Its layout changes in a detail.");
     const backing = vectorsIn(range).filter((v) => v.message === m.message);
     changed.push({
@@ -1606,6 +1770,7 @@ for (const s of held) {
   put(`${s.folder}/protocol.md`, layouts.protocol);
   put(`${s.folder}/families.md`, layouts.families);
   put(`${s.folder}/structs.md`, layouts.structs);
+  put(`${s.folder}/recipes.md`, recipesPart(own));
   for (const [page, lines] of layouts.pages)
     put(`${s.folder}/messages/${page}.md`, lines);
   for (const [system, lines] of layouts.lists)

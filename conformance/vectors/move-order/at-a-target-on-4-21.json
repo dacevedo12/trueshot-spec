@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MoveOrder",
+  "version": "4.21.0.379",
+  "note": "An order aimed at a unit rather than at open ground.",
+  "bytes": "1300 74060040 029b97abcf4098149537b591175000323202be323216be2f92333131c1",
+  "fields": {
+    "command": 19,
+    "netId": 1073743476,
+    "movement": {
+      "header": {
+        "hasTeleportToken": 0,
+        "pointCount": 2
+      },
+      "path": {
+        "unit": 1073743476,
+        "teleportToken": null,
+        "flags": [
+          {
+            "xIsStep": 1,
+            "zIsStep": 1
+          }
+        ],
+        "firstX": -1931,
+        "firstZ": -701,
+        "steps": [
+          {
+            "xStep": 85,
+            "xWhole": null,
+            "zStep": 44,
+            "zWhole": null
+          }
+        ]
+      }
+    },
+    "order": {
+      "at": {
+        "x": 123,
+        "z": 124
+      },
+      "kind": 3,
+      "target": 1073747979
+    }
+  }
+}

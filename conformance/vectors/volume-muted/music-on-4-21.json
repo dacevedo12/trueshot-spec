@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "VolumeMuted",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "a500 00000000 0a",
+  "fields": {
+    "command": 165,
+    "netId": 0,
+    "category": 1,
+    "muted": 1
+  }
+}

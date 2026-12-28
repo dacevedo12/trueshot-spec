@@ -680,7 +680,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 98,
       "direction": "serverToClient",
@@ -695,6 +695,87 @@
           "name": "secondCount",
           "type": "u8",
           "note": "How many bots play on side 200, used the same way for that side."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 246,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "secondCount",
+          "type": "u8",
+          "note": "How many bots play on side 200, used the same way for that side.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-83"
+              },
+              "1": {
+                "recipe": "byte-82"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": 0
+              },
+              "4": {
+                "is": 1
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-81"
+              }
+            }
+          }
+        },
+        {
+          "name": "firstCount",
+          "type": "u8",
+          "note": "How many bots play on side 100. Added to the count Roster gives as taken on side 100, it chooses the layout of the side's starting places. A client does not tell a bot's seat from one nobody holds.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-79"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 255
+              },
+              "3": {
+                "recipe": "byte-78"
+              },
+              "4": {
+                "recipe": "byte-76"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
         }
       ]
     }

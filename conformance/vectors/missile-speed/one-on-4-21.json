@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MissileSpeed",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "6800 12060040 30efef6afe",
+  "fields": {
+    "command": 104,
+    "netId": 1073743378,
+    "delay": 0,
+    "speed": 600
+  }
+}

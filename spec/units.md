@@ -19,9 +19,9 @@
 > the values it carries, its health among them, in
 > [Replication](replication.md).
 
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+<!-- holds from 3.6.0.388 up to 5.1.0.0 -->
 
-> **In 3.6–4.20**
+> **In 3.6–4.21**
 >
 > How a server puts objects on the field and takes them away: champions,
 > minions, neutral monsters, turrets, pets, markers and props. What a unit then
@@ -29,9 +29,9 @@
 > [Spells](spells.md), and the values it carries, its health among them, in
 > [Replication](replication.md).
 
-<!-- holds from 0.8.13.26 up to 4.4.0.1858, from 4.18.0.271 up to 4.21.0.0 -->
+<!-- holds from 0.8.13.26 up to 4.4.0.1858, from 4.18.0.271 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–4.3, 4.18–4.20**
+> **In 0.8.13.26–4.3, 4.18–4.21**
 >
 > Every object is named by a net id.
 
@@ -131,9 +131,9 @@ Each kind of object has its own message:
 > - an unseen marker, `SpawnMarker`, which other messages can name and `MarkerMoved` moves;
 > - a prop, a thing that stands on the map and is looked at, `MapProp`, and a change to one, `MapPropChanged`.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > - a champion, `CreateChampion` ([Objects and identifiers](objects.md#how-they-relate) says which is the client's own); a bot's champion, the same `CreateChampion` naming no client;
 > - a minion sent out from a side's barracks, `SpawnFromBarracks`, and a unit like one, such as a ward, `SpawnUnit`;
@@ -162,9 +162,9 @@ Each kind of object has its own message:
 >
 > [Leaving and coming back](match.md#leaving-and-coming-back) says which of them a client ignores while it resynchronises.
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 5.1.0.0 -->
 
-> **In 1.0.0.140–4.20**
+> **In 1.0.0.140–4.21**
 >
 > [Vision](vision.md) says which of these can arrive inside an `EnterSight`.
 
@@ -190,15 +190,15 @@ Each kind of object has its own message:
 > A client drops a `CreateChampion` or a `CreateNeutral` that arrives before it
 > has loaded the map's ground grid.
 
-<!-- holds from 4.6.0.193 up to 4.21.0.0 -->
+<!-- holds from 4.6.0.193 up to 5.1.0.0 -->
 
-> **In 4.6–4.20**
+> **In 4.6–4.21**
 >
 > `CharacterPreload` has a client load a character's art ahead of need.
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.21**
 >
 > ## Changing and removing
 
@@ -208,15 +208,15 @@ Each kind of object has its own message:
 >
 > `TeamChanged` moves a unit to another side.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > `TeamChanged` moves a unit to another side, and `ChampionRemoved` takes a champion out of the world.
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.21**
 >
 > A unit's death is in [Combat](combat.md).
 
@@ -227,6 +227,12 @@ Each kind of object has its own message:
 > `ChampionRemoved` naming a client's own champion removes it as any other, and
 > the client is left with no champion of its own; it stays in the match.
 
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> A character's data can give `UntargetableSpawnTime`, a number of seconds, in its `Data` section. For that long after `SpawnUnit`, `SpawnFromBarracks`, `CreateNeutral` or `SpawnPet` makes the unit, a client treats it as one nothing can aim at. Where `CreateNeutral` names a spawn animation still playing, the time that animation has left stands in its place.
+
 ## Bots
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
@@ -235,17 +241,17 @@ Each kind of object has its own message:
 >
 > A server can tell a client what a bot is weighing (`BotTargets`) or doing (`BotState`).
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–4.21**
 >
 > A server can tell a client what a bot is thinking (`BotDebug`), weighing (`BotTargets`) or doing (`BotState`).
 
 None of them changes what a player sees.
 
-<!-- holds from 1.0.0.119 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.119 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.17, 4.20**
+> **In 1.0.0.119–4.17, 4.20–4.21**
 >
 > ## Kinds of minion
 
@@ -288,9 +294,9 @@ None of them changes what a player sees.
 > | 2    | Siege  |
 > | 3    | Caster |
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A minion's `kind`:
 >

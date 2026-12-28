@@ -552,7 +552,7 @@
     },
     {
       "from": "4.18.0.271",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 150,
       "direction": "serverToClient",
@@ -586,6 +586,58 @@
             "when": "flags.reset",
             "equals": 0,
             "unseen": "absent"
+          }
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 163,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "voice",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The voice's name.",
+          "selector": {
+            "bit": 1,
+            "width": 2,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "text-74"
+              },
+              "2": {
+                "recipe": "text-64"
+              },
+              "3": {
+                "recipe": "text-75"
+              }
+            }
+          }
+        },
+        {
+          "name": "reset",
+          "type": "flag",
+          "note": "Set where the unit returns to its own voice; voice is then empty.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
           }
         }
       ]

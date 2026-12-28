@@ -485,7 +485,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 102,
       "direction": "serverToClient",
@@ -523,6 +523,104 @@
           "name": "amount",
           "type": "f32",
           "note": "How much is added."
+        }
+      ],
+      "note": "Both physical and magical set adds amount to the shield that takes either kind of damage; one of them, to that kind's shield; neither, to nothing. A negative amount lowers it, and any shield left below 0.001 becomes zero. noFade clear does not restart a fade already stopped."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 248,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much is added.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-28"
+              },
+              "1": {
+                "recipe": "word-34"
+              },
+              "2": {
+                "is": -1
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "recipe": "word-30"
+              },
+              "6": {
+                "recipe": "word-35"
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "physical",
+          "type": "flag",
+          "note": "Set where the shield turns aside physical damage.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "noFade",
+          "type": "flag",
+          "note": "Set where the shield does not fade.",
+          "selector": {
+            "bit": 2,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "magical",
+          "type": "flag",
+          "note": "Set where it turns aside magical damage. Both set means it turns aside either.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "Both physical and magical set adds amount to the shield that takes either kind of damage; one of them, to that kind's shield; neither, to nothing. A negative amount lowers it, and any shield left below 0.001 becomes zero. noFade clear does not restart a fade already stopped."

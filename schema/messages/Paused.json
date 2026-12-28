@@ -752,7 +752,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 161,
       "direction": "serverToClient",
@@ -784,6 +784,86 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 256,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "timeLeft",
+          "type": "i32",
+          "note": "The hold time left, in seconds, for any hold. A hold begins only where it is above zero and the match is not already held.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-104"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "number-142"
+              },
+              "4": {
+                "recipe": "number-135"
+              },
+              "5": {
+                "recipe": "number-107"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": -1
+              }
+            }
+          }
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the client that called the hold.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "unlimited",
+          "type": "flag",
+          "note": "Whether a client announces the hold, as spec/match.md says.",
+          "selector": {
+            "bit": 4,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

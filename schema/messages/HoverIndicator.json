@@ -80,7 +80,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 246,
       "direction": "serverToClient",
@@ -90,6 +90,34 @@
           "name": "enabled",
           "type": "u8",
           "note": "Bit 0 set turns it on, and clear turns it off; the other bits count for nothing."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 184,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "enabled",
+          "type": "flag",
+          "note": "Set turns it on, and clear turns it off.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

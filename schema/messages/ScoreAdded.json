@@ -1421,7 +1421,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 217,
       "direction": "serverToClient",
@@ -1659,6 +1659,386 @@
           "name": "points",
           "type": "f32",
           "note": "How much is added."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 235,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "event",
+          "type": "u8",
+          "note": "What earned it. It picks the words of the callout.",
+          "values": {
+            "0": {
+              "name": "championKill"
+            },
+            "1": {
+              "name": "championAssist"
+            },
+            "2": {
+              "name": "pointCaptured"
+            },
+            "3": {
+              "name": "pointNeutralized"
+            },
+            "4": {
+              "name": "killAttackingPoint"
+            },
+            "5": {
+              "name": "teamObjective"
+            },
+            "6": {
+              "name": "neutralizeStopped"
+            },
+            "7": {
+              "name": "killDefendingPoint"
+            },
+            "8": {
+              "name": "timeDefending"
+            },
+            "9": {
+              "name": "lastStand"
+            },
+            "10": {
+              "name": "defensiveAssist"
+            },
+            "11": {
+              "name": "defensiveKill"
+            },
+            "12": {
+              "name": "offensiveAssist"
+            },
+            "13": {
+              "name": "offensiveKill"
+            },
+            "14": {
+              "name": "kill"
+            },
+            "15": {
+              "name": "assist"
+            },
+            "16": {
+              "name": "ace"
+            },
+            "17": {
+              "name": "questComplete"
+            },
+            "18": {
+              "name": "sentinel"
+            },
+            "19": {
+              "name": "duelist"
+            },
+            "20": {
+              "name": "guardian"
+            },
+            "21": {
+              "name": "doubleKill"
+            },
+            "22": {
+              "name": "tripleKill"
+            },
+            "23": {
+              "name": "quadraKill"
+            },
+            "24": {
+              "name": "pentaKill"
+            },
+            "25": {
+              "name": "killingSpree"
+            },
+            "26": {
+              "name": "rampage"
+            },
+            "27": {
+              "name": "unstoppable"
+            },
+            "28": {
+              "name": "dominating"
+            },
+            "29": {
+              "name": "godlike"
+            },
+            "30": {
+              "name": "legendary"
+            },
+            "31": {
+              "name": "minionKill"
+            },
+            "32": {
+              "name": "superMinionKill"
+            },
+            "33": {
+              "name": "avenger"
+            },
+            "34": {
+              "name": "bountyHunter2"
+            },
+            "35": {
+              "name": "bountyHunter3"
+            },
+            "36": {
+              "name": "bountyHunter4"
+            },
+            "37": {
+              "name": "bountyHunter5"
+            },
+            "38": {
+              "name": "bountyHunter6"
+            },
+            "39": {
+              "name": "bountyHunter7"
+            },
+            "40": {
+              "name": "bountyHunter8"
+            },
+            "41": {
+              "name": "payback"
+            },
+            "42": {
+              "name": "angel"
+            },
+            "43": {
+              "name": "archangel"
+            },
+            "44": {
+              "name": "scavengerHunt"
+            },
+            "45": {
+              "name": "zoneCaptured"
+            },
+            "46": {
+              "name": "zoneNeutralized"
+            },
+            "47": {
+              "name": "survivor"
+            },
+            "48": {
+              "name": "defender"
+            },
+            "49": {
+              "name": "counter"
+            },
+            "50": {
+              "name": "opportunist"
+            },
+            "51": {
+              "name": "strategist"
+            },
+            "52": {
+              "name": "firstBlood"
+            },
+            "53": {
+              "name": "vanguard"
+            },
+            "54": {
+              "name": "majorRelic"
+            },
+            "55": {
+              "name": "captureAssist"
+            },
+            "56": {
+              "name": "neutralizeAssist"
+            },
+            "57": {
+              "name": "none",
+              "note": "It names nothing; a server sends it with callout clear."
+            }
+          },
+          "selector": {
+            "bit": 4,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-81"
+              },
+              "1": {
+                "recipe": "byte-98"
+              },
+              "2": {
+                "is": 255
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "byte-97"
+              },
+              "7": {
+                "recipe": "byte-82"
+              }
+            }
+          }
+        },
+        {
+          "name": "points",
+          "type": "f32",
+          "note": "How much is added.",
+          "selector": {
+            "bit": 8,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-7"
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "word-2"
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "word-8"
+              },
+              "7": {
+                "recipe": "word-9"
+              }
+            }
+          }
+        },
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The champion whose score it is.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "unused",
+          "type": "f32",
+          "note": "Unused; a server writes zero.",
+          "selector": {
+            "bit": 11,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-82"
+              },
+              "1": {
+                "recipe": "word-83"
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "is": -1
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "recipe": "word-84"
+              },
+              "6": {
+                "recipe": "word-85"
+              },
+              "7": {
+                "is": 2
+              }
+            }
+          }
+        },
+        {
+          "name": "category",
+          "type": "u8",
+          "note": "Which part of the score.",
+          "values": {
+            "0": {
+              "name": "offense"
+            },
+            "1": {
+              "name": "defense"
+            },
+            "2": {
+              "name": "combat"
+            },
+            "3": {
+              "name": "objective"
+            },
+            "5": {
+              "name": "total",
+              "note": "It counts toward no part, and has no callout."
+            }
+          },
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "byte-107"
+              },
+              "4": {
+                "recipe": "byte-105"
+              },
+              "5": {
+                "recipe": "byte-79"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
+        },
+        {
+          "name": "callout",
+          "type": "flag",
+          "note": "Set where the client announces it.",
+          "selector": {
+            "bit": 7,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

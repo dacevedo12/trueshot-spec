@@ -18,9 +18,9 @@ A position travels as a 32-bit float on each axis unless its definition says oth
 >
 > Where the paths of `Movement` and `MovementAtSpeed` are compact, they carry their points as integers measured from the map's origin.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 5.1.0.0 -->
 
-> **In 1.0.0.86, 1.0.0.96–4.20**
+> **In 1.0.0.86, 1.0.0.96–4.21**
 >
 > Where the paths of `Movement` and `MovementAtSpeed` are compact, they carry their points as integers measured from the map's origin, and [Movement](movement.md) says how those points are worked out.
 
@@ -36,9 +36,9 @@ A direction is carried as a vector, not as an angle:
 > - Where `UnitStopped` or a view report in `Camera` carries a direction, it carries x, y and z.
 > - `FaceDirection` carries x, y and z.
 
-<!-- holds from 0.9.22.14 up to 0.9.25.24, from 1.0.0.120 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 0.9.25.24, from 1.0.0.120 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–0.9.25.23, 1.0.0.120–4.20**
+> **In 0.9.22.14–0.9.25.23, 1.0.0.120–4.21**
 >
 > - A unit's facing in the movement state `EnterSight` carries is a pair along the ground, x and z.
 > - Where `UnitStopped`, `MissileState`, a particle or a view report in `Camera` carries a direction, it carries x, y and z.
@@ -58,11 +58,17 @@ A direction is carried as a vector, not as an angle:
 >
 > `FaceDirection` turns the unit along x and z alone, and does not turn it at once where both are 0.
 
-<!-- holds from 4.1.0.171 up to 4.21.0.0 -->
+<!-- holds from 4.1.0.171 up to 4.21.0.379 -->
 
 > **In 4.1–4.20**
 >
 > `FaceDirection` turns the unit gradually where its flags say so, and at once otherwise. The time it gives is how long a follower takes; for any other unit that turns, it only sets how fast the turn goes.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> `FaceDirection` turns the unit gradually where `turnOverTime` is set, and at once otherwise. The time it gives is how long a follower takes; for any other unit that turns, it only sets how fast the turn goes.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.87, from 1.0.0.110 up to 3.11.0.306,
      from 4.17.0.233 up to 4.18.0.271 -->
@@ -84,9 +90,9 @@ A champion carries no facing of its own when created.
      from 1.0.0.151 up to 3.03.0.198, from 3.04.0.78 up to 3.6.0.388,
      from 3.7.0.328 up to 3.10.0.237, from 3.11.0.306 up to 3.13.0.399,
      from 3.14.0.700 up to 4.4.0.1858, from 4.5.0.260 up to 4.17.0.233,
-     from 4.18.0.271 up to 4.21.0.0 -->
+     from 4.18.0.271 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–1.0.0.139, 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 3.04–3.5, 3.7–3.9, 3.11–3.12, 3.14–4.3, 4.5–4.16, 4.18–4.20**
+> **In 0.8.13.26–1.0.0.139, 1.0.0.141–1.0.0.149, 1.0.0.151–3.02, 3.04–3.5, 3.7–3.9, 3.11–3.12, 3.14–4.3, 4.5–4.16, 4.18–4.21**
 >
 > [The client's data](data.md#what-a-server-reads) says where it begins.
 
@@ -112,9 +118,9 @@ A champion carries no facing of its own when created.
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > `CreateNeutral` carries a point to face rather than a direction: the monster
 > faces from where it stands toward that point, or along +z where the two are
@@ -144,9 +150,9 @@ A champion carries no facing of its own when created.
 >
 > A prop of scenery carries angles instead: `MapProp` gives its turn as yaw, pitch and roll, in that order and in degrees, where yaw 0 faces +z and yaw 90 faces +x.
 
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 3.13.0.399 up to 5.1.0.0 -->
 
-> **In 3.13–4.20**
+> **In 3.13–4.21**
 >
 > A prop of scenery carries angles instead: `MapProp` gives its turn as pitch, yaw and roll, in that order and in degrees, where yaw 0 faces +z and yaw 90 faces +x.
 
@@ -167,15 +173,15 @@ A client takes a map's buildings (see [Objects and identifiers](objects.md)) and
 >
 > A compact path takes its origin from the same data.
 
-<!-- holds from 1.0.0.86 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.86 up to 5.1.0.0 -->
 
-> **In 1.0.0.86–4.20**
+> **In 1.0.0.86–4.21**
 >
 > A compact path takes its origin from the same data (see [Movement](movement.md)).
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–4.21**
 >
 > `VersionSync`'s `map` names the map to load by number.
 
@@ -262,9 +268,9 @@ A client takes a map's buildings (see [Objects and identifiers](objects.md)) and
 > | 3     | 7479, 7147          |
 > | 4     | 6710, 6696          |
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > The maps a client has data for include these:
 >
@@ -282,9 +288,9 @@ A client takes a map's buildings (see [Objects and identifiers](objects.md)) and
 >
 > A client has no data for map 11.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A client also has data for map 11, a second Summoner's Rift, whose paths
 > have their origin at 7358, 7412.

@@ -1046,7 +1046,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 181,
       "direction": "serverToClient",
@@ -1079,6 +1079,87 @@
           "type": "struct",
           "struct": "SpellCast",
           "note": "The casting."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 279,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "u32",
+          "note": "The movement sync id the cast was made against. Where it is the unit's latest or newer, or more than 1073741823 behind it, a client takes it as the unit's latest and moves the caster to the cast's launch point, unless the cast sets overrideCastPosition; a move of more than 400 units across the ground places the caster there at once. The cast goes ahead either way.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-104"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "number-105"
+              },
+              "4": {
+                "recipe": "number-106"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 4294967295
+              },
+              "7": {
+                "recipe": "number-107"
+              }
+            }
+          }
+        },
+        {
+          "name": "cast",
+          "type": "struct",
+          "struct": "SpellCast",
+          "note": "The casting.",
+          "selector": {
+            "bit": 4,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "bytes-3"
+              },
+              "1": {
+                "is": null
+              }
+            }
+          }
+        },
+        {
+          "name": "endCharge",
+          "type": "flag",
+          "note": "Set where it ends a charged cast; a client acts on it only while that spell is charging. Clear, a charged cast by the client's own champion starts the charge display.",
+          "selector": {
+            "bit": 3,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
         }
       ]
     }

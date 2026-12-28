@@ -117,9 +117,9 @@ A path gives each point as x and then z, and carries no height (see
 >
 > A path resolves a position to two world units, rounded toward the origin.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141, from 3.6.0.388 up to 3.14.0.700, from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141, from 3.6.0.388 up to 3.14.0.700, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 1.0.0.140, 3.6–3.13, 4.17–4.20**
+> **In 1.0.0.126, 1.0.0.140, 3.6–3.13, 4.17–4.21**
 >
 > `Movement` and `MovementAtSpeed` are compact: a path is a run of integer
 > points, while positions elsewhere are world floats covering a far larger
@@ -175,9 +175,9 @@ A path gives each point as x and then z, and carries no height (see
 > A path that arrives before a client has loaded the map's ground grid is read
 > with a step of 1 in place of 2.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–4.21**
 >
 > ## Other shapes
 >
@@ -203,9 +203,9 @@ A path gives each point as x and then z, and carries no height (see
 > compact form `Movement` takes. Other messages carry their points as world
 > floats.
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.21**
 >
 > `MoveOrder` carries its destination in world floats and then a path in the
 > compact form `Movement` takes, and a particle carries its points on the
@@ -220,22 +220,22 @@ A path gives each point as x and then z, and carries no height (see
 >
 > [Vision](vision.md) says when `EnterSight` states a unit's path, or its place and facing while it stands.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > The `gravity` of a [`SpeedParams`](../schema/types/SpeedParams.json) is in
 > units of 150 world units a second squared, as that of `PathWithSpeed` is.
 
-<!-- holds from 1.0.0.83 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.83 up to 5.1.0.0 -->
 
-> **In 1.0.0.83–4.20**
+> **In 1.0.0.83–4.21**
 >
 > ## Resolving a path
 
-<!-- holds from 1.0.0.86 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.86 up to 5.1.0.0 -->
 
-> **In 1.0.0.86–4.20**
+> **In 1.0.0.86–4.21**
 >
 > A path is read into points by taking the first as it stands and then, for each
 > point after it, taking each coordinate either as it stands or as a difference
@@ -243,28 +243,28 @@ A path gives each point as x and then z, and carries no height (see
 > coordinate added to is the one the point before resolved to, not what the wire
 > carried for that point.
 
-<!-- holds from 1.0.0.83 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.83 up to 5.1.0.0 -->
 
-> **In 1.0.0.83–4.20**
+> **In 1.0.0.83–4.21**
 >
 > `conformance/vectors/algorithm` records paths and the points they resolve to.
 
-<!-- holds from 0.9.25.24 up to 3.11.0.306, from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 3.11.0.306, from 3.13.0.399 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–3.10, 3.13–4.20**
+> **In 0.9.25.24–3.10, 3.13–4.21**
 >
 > ## What a group can carry
 
 <!-- holds from 0.9.25.24 up to 3.11.0.306, from 3.13.0.399 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–3.10, 3.13–4.4, 4.17, 4.20**
+> **In 0.9.25.24–3.10, 3.13–4.4, 4.17, 4.20–4.21**
 >
 > A server MUST NOT send a movement with no points; a client refuses it.
 
-<!-- holds from 0.9.25.24 up to 3.11.0.306, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 3.11.0.306, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–3.10, 4.20**
+> **In 0.9.25.24–3.10, 4.20–4.21**
 >
 > A client reads nothing after a refused movement in its group, and still
 > answers the group.
@@ -278,9 +278,9 @@ A path gives each point as x and then z, and carries no height (see
 
 <!-- holds from 0.9.25.24 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.141,
      from 1.0.0.150 up to 1.0.0.151, from 3.10.0.237 up to 3.11.0.306,
-     from 4.4.0.1858 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.74, 1.0.0.86–1.0.0.140, 1.0.0.150, 3.10, 4.4–4.20**
+> **In 0.9.25.24–1.0.0.74, 1.0.0.86–1.0.0.140, 1.0.0.150, 3.10, 4.4–4.21**
 >
 > [Objects and identifiers](objects.md#messages-about-objects-a-client-does-not-hold) says what a client does with a movement whose unit it does not hold.
 
@@ -291,9 +291,9 @@ A path gives each point as x and then z, and carries no height (see
 > A client also sends `MoveOrder` of kinds 13 and 14, for clicks made while its
 > champion is under a special kind of control.
 
-<!-- holds from 1.0.0.86 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.86 up to 5.1.0.0 -->
 
-> **In 1.0.0.86–4.20**
+> **In 1.0.0.86–4.21**
 >
 > ## The origin
 >
@@ -304,9 +304,9 @@ A path gives each point as x and then z, and carries no height (see
 > Both ends hold it before a match begins, and an end holding a different one
 > misplaces every position it reads.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.96, 1.0.0.126–4.20**
+> **In 1.0.0.96, 1.0.0.126–4.21**
 >
 > A server MUST take the origin from the map it is hosting. [Space](space.md) gives the origin of each map, keyed by the map number a server sends in `VersionSync`. A server hosting a map the table leaves out takes its origin from that map's navigation data.
 
@@ -317,9 +317,9 @@ A path gives each point as x and then z, and carries no height (see
 > A server MUST take the origin from the map it is hosting.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.61, from 1.0.0.86 up to 1.0.0.87,
-     from 1.0.0.96 up to 4.21.0.0 -->
+     from 1.0.0.96 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–1.0.0.60, 1.0.0.86, 1.0.0.96–4.20**
+> **In 0.8.13.26–1.0.0.60, 1.0.0.86, 1.0.0.96–4.21**
 >
 > ## Relocating rather than walking
 >
@@ -357,9 +357,9 @@ A path gives each point as x and then z, and carries no height (see
 >
 > A receiving end remembers one token for each unit. A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.111, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.150 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.111, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.150 up to 5.1.0.0 -->
 
-> **In 1.0.0.96–1.0.0.110, 1.0.0.132, 1.0.0.150–4.20**
+> **In 1.0.0.96–1.0.0.110, 1.0.0.132, 1.0.0.150–4.21**
 >
 > A movement can carry a token beside the unit, and the one a receiving end
 > remembers for a unit begins at zero.
@@ -378,17 +378,17 @@ A path gives each point as x and then z, and carries no height (see
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
      from 1.0.0.132 up to 1.0.0.133, from 1.0.0.150 up to 3.7.0.328,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.96, 1.0.0.110, 1.0.0.132, 1.0.0.150–3.6, 4.17, 4.20**
+> **In 1.0.0.96, 1.0.0.110, 1.0.0.132, 1.0.0.150–3.6, 4.17, 4.20–4.21**
 >
 > A movement whose flag says so carries a token beside the unit (see `Movement`).
 >
 > A receiving end remembers one token for each unit. A token unlike the remembered one puts the unit where the path begins rather than walking it there, where either ground axis differs by more than fifty world units, taken on its own. Fifty exactly does not, and height is not weighed. A token the receiving end already holds changes nothing, and neither does an unfamiliar one arriving while the unit is near enough. In both the path is followed and the remembered token kept, so a token is taken up only once it has moved something.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17, 4.20–4.21**
 >
 > A client answers each group with one `WaypointAck`, listing every unit in it
 > that carried a token, with an empty list where none did. A server MAY ignore
@@ -427,12 +427,23 @@ A path gives each point as x and then z, and carries no height (see
 > them, whether or not the client holds the unit, and none from a movement with
 > no points on.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
 
 > **In 4.20**
 >
 > The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
 > units and carries a count of 0.
+>
+> A group's `WaypointAck` lists each unit whose movement carried a token, in
+> the order the group gives them, whether or not the client holds the unit,
+> and none whose movement follows a refused one.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> The `WaypointAck` a client sends for a `Path` or `PathWithSpeed` lists no
+> units.
 >
 > A group's `WaypointAck` lists each unit whose movement carried a token, in
 > the order the group gives them, whether or not the client holds the unit,
@@ -463,9 +474,9 @@ sends back.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A server moves the champion by answering the `MoveOrder` with a `WaypointGroup`, and the client returns that group's `syncId` in a `WaypointAck` (see [Ordering](ordering.md)).
 
@@ -507,9 +518,9 @@ sends back.
 <!-- holds from 1.0.0.74 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.127,
      from 1.0.0.132 up to 3.7.0.328, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.74–1.0.0.86, 1.0.0.96–1.0.0.126, 1.0.0.132–3.6, 3.13, 4.4, 4.17, 4.20**
+> **In 1.0.0.74–1.0.0.86, 1.0.0.96–1.0.0.126, 1.0.0.132–3.6, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > Unless its player has movement prediction on, a client does not move its own
 > champion on a right click by itself: the champion moves only along a path a
@@ -517,9 +528,9 @@ sends back.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.127, from 1.0.0.132 up to 3.7.0.328,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.96–1.0.0.126, 1.0.0.132–3.6, 3.13, 4.4, 4.17, 4.20**
+> **In 1.0.0.96–1.0.0.126, 1.0.0.132–3.6, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client sends the path it would take, with its destination beside it in
 > world floats. A `WaypointGroup` carrying that path back unchanged moves the
@@ -546,9 +557,9 @@ sends back.
 > Where its player has movement prediction on, a client starts its champion
 > toward the point it asked for. Where no path arrives, the champion stops about 125 units ahead of where the server last placed it, or at the point where that is nearer, and stays there.
 
-<!-- holds from 1.0.0.108 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.108 up to 5.1.0.0 -->
 
-> **In 1.0.0.108–4.20**
+> **In 1.0.0.108–4.21**
 >
 > ## Marking the ground
 >
@@ -562,7 +573,7 @@ sends back.
 >
 > A server MAY send `NavigationFlags`. Once the map's ground grid is loaded, a
 > client replaces the circles it holds with those it carries, and answers with
-> its `syncId`; before then it takes nothing and does not answer.
+> `NavigationFlagsAck`; before then it takes nothing and does not answer.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -570,7 +581,7 @@ sends back.
 >
 > A server MAY send `NavigationFlags`. Once the map's ground grid is loaded, a
 > client replaces the circles it holds with those it carries, skipping any whose
-> radius is 1000 world units or more, and answers with its `syncId`; before then
+> radius is 1000 world units or more, and answers with `NavigationFlagsAck`; before then
 > it takes nothing and does not answer.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
@@ -589,9 +600,9 @@ sends back.
 > loaded fails on the first one a match brings. Before that data is loaded, it
 > takes nothing and does not answer.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A server MUST NOT send `NavigationFlags`: a client whose map's ground data is
 > loaded fails on the first one a match brings.

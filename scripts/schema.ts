@@ -28,10 +28,52 @@ interface BitRun {
   readonly width: number;
 }
 
+// What one value of a field's selector bits means.
+type Meaning =
+  | { readonly is: Value }
+  | { readonly recipe: string }
+  | { readonly part: true }
+  | { readonly unusable: true };
+type Value =
+  number | string | readonly Value[] | { readonly [name: string]: Value };
+interface Selector {
+  readonly bit: number;
+  readonly width: number;
+  readonly values: Readonly<Record<string, Meaning>>;
+}
+type Step =
+  readonly ["add" | "sub" | "xor" | "rol" | "ror", number] | readonly ["not"];
+type Order = "forward" | "backward" | "ends";
+type Recipe =
+  | {
+      readonly shape: "fixed";
+      readonly size: number;
+      readonly endian?: Endian;
+      readonly steps: string;
+    }
+  | { readonly shape: "varint"; readonly steps: string }
+  | {
+      readonly shape: "text" | "bytes" | "list";
+      readonly count: string;
+      readonly order: Order;
+      readonly item?: string;
+    }
+  | {
+      readonly shape: "row";
+      readonly length: number;
+      readonly order: Order;
+      readonly item?: string;
+    };
+interface Recipes {
+  readonly steps: Readonly<Record<string, readonly Step[]>>;
+  readonly recipes: Readonly<Record<string, Recipe>>;
+}
+
 interface Common {
   readonly name: string;
   readonly note?: string;
   readonly present?: Presence;
+  readonly selector?: Selector;
   readonly values?: Readonly<Record<string, { readonly name: string }>>;
 }
 
@@ -73,7 +115,12 @@ type Field =
       readonly count: Amount | "remaining";
       readonly bits: readonly BitRun[];
     })
-  | (Common & { readonly type: "record"; readonly fields: readonly Field[] });
+  | (Common & {
+      readonly type: "record";
+      readonly fields: readonly Field[];
+      readonly selectors?: number;
+    })
+  | (Common & { readonly type: "flag" });
 
 type Direction = "clientToServer" | "serverToClient" | "bidirectional";
 type Reliability = "reliable" | "unreliable" | "unsequenced";
@@ -88,6 +135,7 @@ interface Revision extends Ranged {
   readonly command: number;
   readonly direction: Direction;
   readonly reliability: Reliability;
+  readonly selectors?: number;
   readonly fields: readonly Field[];
   readonly alsoOn?: readonly {
     readonly channel: string;
@@ -182,6 +230,7 @@ class Layouts {
   readonly families: ReadonlyMap<string, Family>;
   readonly structs: ReadonlyMap<string, readonly Field[]>;
   readonly messages: ReadonlyMap<string, Revision>;
+  readonly recipes: Recipes;
 
   // `transport` takes the header, channels and families from another build,
   // and `messages` the revision of each message it names from the build it
@@ -229,6 +278,12 @@ class Layouts {
       if (fields !== undefined) structs.set(struct.struct, fields);
     }
     this.structs = structs;
+
+    this.recipes = pick(
+      read<{ revisions: (Ranged & Recipes)[] }>(join(ROOT, "recipes.json"))
+        .revisions,
+      build,
+    ) ?? { steps: {}, recipes: {} };
 
     const messages = new Map<string, Revision>();
     for (const file of readdirSync(join(ROOT, "messages"))) {
@@ -347,8 +402,12 @@ export type {
   Family,
   Field,
   Presence,
+  Recipe,
+  Recipes,
   Reliability,
   Revision,
   Scalar,
+  Selector,
   Size,
+  Step,
 };

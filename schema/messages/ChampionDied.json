@@ -2579,7 +2579,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 94,
       "direction": "serverToClient",
@@ -2590,6 +2590,196 @@
           "type": "struct",
           "struct": "Death",
           "note": "How it died."
+        }
+      ],
+      "note": "It has no effect where the header names a building or a unit the client does not hold."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 125,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long the unit stays down, in seconds; zero for one that does not come back.",
+          "selector": {
+            "bit": 4,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "word-27"
+              },
+              "2": {
+                "recipe": "word-28"
+              },
+              "3": {
+                "recipe": "word-29"
+              },
+              "4": {
+                "recipe": "word-30"
+              },
+              "5": {
+                "is": -1
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "is": 2
+              }
+            }
+          }
+        },
+        {
+          "name": "kind",
+          "type": "u32",
+          "note": "What sort of death this is. A server writes 0. In a UnitDied naming a unit a client does not hold, where it holds killer, 1 is a minion killed, any other value a monster.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-117"
+              }
+            }
+          }
+        },
+        {
+          "name": "damage",
+          "type": "record",
+          "selectors": 1,
+          "selector": {
+            "bit": 3,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": {
+                  "damageSource": 0,
+                  "damageType": 0
+                }
+              },
+              "1": {
+                "part": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "damageSource",
+              "type": "u8",
+              "note": "Where that damage came from. It has no effect in UnitDied or ChampionDied.",
+              "selector": {
+                "bit": 3,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-80"
+                  },
+                  "1": {
+                    "recipe": "byte-81"
+                  },
+                  "2": {
+                    "is": 1
+                  },
+                  "3": {
+                    "is": 2
+                  },
+                  "4": {
+                    "is": 0
+                  },
+                  "5": {
+                    "recipe": "byte-82"
+                  },
+                  "6": {
+                    "is": 255
+                  },
+                  "7": {
+                    "recipe": "byte-83"
+                  }
+                }
+              }
+            },
+            {
+              "name": "damageType",
+              "type": "u8",
+              "note": "The sort of damage that finished it. It has no effect in UnitDied or ChampionDied.",
+              "selector": {
+                "bit": 0,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-76"
+                  },
+                  "1": {
+                    "is": 2
+                  },
+                  "2": {
+                    "is": 1
+                  },
+                  "3": {
+                    "recipe": "byte-77"
+                  },
+                  "4": {
+                    "recipe": "byte-78"
+                  },
+                  "5": {
+                    "is": 0
+                  },
+                  "6": {
+                    "is": 255
+                  },
+                  "7": {
+                    "recipe": "byte-79"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "killer",
+          "type": "u32",
+          "note": "The unit credited with it. A client ignores the message where the unit is down already. Where this is zero, it breaks off the unit's cast and attack and applies no death, zombie or stay; where it names a unit the client does not hold, the death is applied and credited to no one.",
+          "selector": {
+            "bit": 2,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-136"
+              }
+            }
+          }
+        },
+        {
+          "name": "zombie",
+          "type": "flag",
+          "note": "Set to leave the champion standing in a zombie state rather than dead: no death animation and no death screen.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "It has no effect where the header names a building or a unit the client does not hold."

@@ -1407,7 +1407,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 164,
       "direction": "clientToServer",
@@ -1429,6 +1429,35 @@
               "note": "Unused; a client may leave any value here, and a server ignores it."
             }
           ]
+        }
+      ],
+      "note": "A client sends it as its player answers a vote, and with no vote open too: in favour from a menu or the typed command /surrender, against from /nosurrender."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 162,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "inFavour",
+          "type": "flag",
+          "note": "Set where the answer is yes.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A client sends it as its player answers a vote, and with no vote open too: in favour from a menu or the typed command /surrender, against from /nosurrender."

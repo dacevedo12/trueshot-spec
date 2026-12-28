@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MoveOrder",
+  "version": "4.21.0.379",
+  "note": "A move whose second point states both coordinates afresh, which is what a flag pair of zero means.",
+  "bytes": "1300 00000040 029c9714956a959b957cb5949576531c1132323eb0323234b0",
+  "fields": {
+    "command": 19,
+    "netId": 1073741824,
+    "movement": {
+      "header": {
+        "hasTeleportToken": 0,
+        "pointCount": 2
+      },
+      "path": {
+        "unit": 1073741824,
+        "teleportToken": null,
+        "flags": [
+          {
+            "xIsStep": 0,
+            "zIsStep": 0
+          }
+        ],
+        "firstX": 3451,
+        "firstZ": -319,
+        "steps": [
+          {
+            "xStep": null,
+            "xWhole": 3277,
+            "zStep": null,
+            "zWhole": -599
+          }
+        ]
+      }
+    },
+    "order": {
+      "at": {
+        "x": 129,
+        "z": 130
+      },
+      "kind": 2,
+      "target": 0
+    }
+  }
+}

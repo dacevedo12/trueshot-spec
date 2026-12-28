@@ -298,7 +298,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 56,
       "direction": "serverToClient",
@@ -308,6 +308,35 @@
           "name": "particle",
           "type": "u32",
           "note": "The particle to stop."
+        }
+      ],
+      "note": "A client does not read the header: the particle is the one named below."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 8,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "particle",
+          "type": "u32",
+          "note": "The particle to stop.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A client does not read the header: the particle is the one named below."

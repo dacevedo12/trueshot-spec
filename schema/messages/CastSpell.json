@@ -2929,7 +2929,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 154,
       "direction": "clientToServer",
@@ -2986,6 +2986,159 @@
           "name": "target",
           "type": "u32",
           "note": "The unit aimed at, or zero where the spell is aimed and not at a unit; for a spell that takes no aim, the caster itself, with its own position in both points."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 222,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "end",
+          "type": "record",
+          "selector": {
+            "bit": 6,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-29"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "The second point of what aims the spell: the same as at for a point or a unit; for a line dragged out, its far end, cut to the spell's length; for a cone, its far point."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "The second point, along the other axis, in world units."
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 5,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-30"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "A point on the ground the cast is described by, along one axis, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "The same point, along the other axis, in world units."
+            }
+          ]
+        },
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit aimed at, or zero where the spell is aimed and not at a unit; for a spell that takes no aim, the caster itself, with its own position in both points.",
+          "selector": {
+            "bit": 7,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-145"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which slot is being cast from: a unit's own spells, 4 and 5 for the summoner spells, and items alike.",
+          "selector": {
+            "bit": 2,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-105"
+              },
+              "1": {
+                "is": 0
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "byte-106"
+              },
+              "4": {
+                "recipe": "byte-107"
+              },
+              "5": {
+                "recipe": "byte-108"
+              },
+              "6": {
+                "is": 2
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
+        },
+        {
+          "name": "fromSummonerSlots",
+          "type": "flag",
+          "note": "Set where slot is 4 or 5.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "fromHud",
+          "type": "flag",
+          "note": "Set where the cast came from clicking the panel rather than the world.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

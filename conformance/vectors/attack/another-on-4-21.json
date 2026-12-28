@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Attack",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "0f01 8f180040 0000080f690a0a80240a0a90240a0a602432234b4b128f31d33131c1",
+  "fields": {
+    "command": 271,
+    "netId": 1073748111,
+    "strike": {
+      "timing": 128,
+      "slot": 64,
+      "at": {
+        "x": 101,
+        "y": 102,
+        "z": 103
+      },
+      "target": 1073743476,
+      "castId": 7,
+      "missile": 1073748608
+    }
+  }
+}

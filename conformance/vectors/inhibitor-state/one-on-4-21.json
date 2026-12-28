@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "InhibitorState",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "5200 1f8fffff 11086f",
+  "fields": {
+    "command": 82,
+    "netId": 4294938399,
+    "duration": 300,
+    "state": 0,
+    "atOnce": 0
+  }
+}

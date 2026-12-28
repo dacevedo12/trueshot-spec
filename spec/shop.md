@@ -65,9 +65,9 @@ shop by the champion's level.
 > Suggested items depend on neither the map nor the mode.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.4, 4.17, 4.20**
+> **In 4.4, 4.17, 4.20–4.21**
 >
 > A client sets its shop up from its own champion's `CreateChampion` (the one
 > carrying its own client id) and then that champion's `Loadout`. Until the
@@ -110,9 +110,9 @@ shop by the champion's level.
 >
 > A client asks to buy with `BuyItem`, and to sell or throw away an item with `RemoveItem`.
 
-<!-- holds from 1.0.0.70 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.70 up to 5.1.0.0 -->
 
-> **In 1.0.0.70–4.20**
+> **In 1.0.0.70–4.21**
 >
 > A client asks to buy with `BuyItem`, to sell or throw away an item with `RemoveItem`, and to swap two slots of its inventory with `SwapItems`.
 
@@ -184,9 +184,9 @@ Closing the shop sends nothing.
 > `GameSpeed` 0 alone stops the match, opening the shop still sends
 > `TutorialShopOpened`.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > Opening the shop sends nothing, except in the tutorial, where it sends
 > `TutorialShopOpened`.
@@ -194,9 +194,9 @@ Closing the shop sends nothing.
 A client asks for an item not built from others only where it is one the match
 sells.
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client asks for an item built from others only where it is one the match
 > sells too.
@@ -330,9 +330,9 @@ sells.
 > tutorial it does not ask while its shop is locked ([The
 > interface](interface.md)).
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17, 4.20–4.21**
 >
 > A client asks to buy only where shopping is allowed (`ShopEnabled`), with the
 > champion near its side's shop, dead, or allowed to shop from anywhere. It
@@ -357,9 +357,9 @@ sells.
 > In the tutorial, it does not ask while its shop is locked
 > ([The interface](interface.md)).
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > For an item not built from others, a client asks only where:
 >
@@ -381,9 +381,9 @@ sells.
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client never places an item itself: an item enters its inventory only as a server answers with `ItemAdded`, leaves it with `RemoveItemAnswer`, and moves with `SwapItemsAnswer`.
 
@@ -439,9 +439,9 @@ sells.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A server can also set a slot (`InventorySlot`), set the whole inventory (`InventorySnapshot`), change an item's charges (`ItemCharges`), or report an item used (`ItemUsed`).
 
@@ -454,9 +454,9 @@ sells.
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
      from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > `ItemAdded` places the item and removes nothing: a server sends a `RemoveItemAnswer` for each part an item built from others takes up.
 
@@ -492,7 +492,7 @@ sells.
 > A purchase a server never answers still lists the item among recent
 > purchases.
 
-<!-- holds from 3.9.0.491 up to 4.21.0.0 -->
+<!-- holds from 3.9.0.491 up to 4.21.0.379 -->
 
 > **In 3.9–4.20**
 >
@@ -502,9 +502,19 @@ sells.
 > which is enabled while `ShopUndoCount` gives the champion undos to spend.
 > Pressing it sends `ShopUndo`, whatever the count.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.21**
+>
+> ## Undo
+>
+> Where `VersionSync`'s features have bit 6 set, the shop has an undo button,
+> which is enabled while `ShopUndoCount` gives the champion undos to spend.
+> Pressing it sends `ShopUndo`, whatever the count.
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
 >
 > A server answers an undo with `ShopUndoCount` one lower, the champion's whole
 > inventory in `InventorySnapshotOnMap`, and its gold by `Replication`. It sets
@@ -518,9 +528,9 @@ sells.
 > inventory in `InventorySnapshot`, and its gold by `Replication`. It sets the
 > count to zero as the chance to undo ends.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–4.21**
 >
 > ## Closing
 >
@@ -538,9 +548,9 @@ sells.
 >
 > `CloseShop` closes the shop where it is open.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > `CloseShop` closes the shop where it is open. A message that locks the shop alone closes it too (see [The interface](interface.md#input)).
 

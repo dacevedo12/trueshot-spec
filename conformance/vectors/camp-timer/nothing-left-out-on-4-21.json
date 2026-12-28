@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CampTimer",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "1c00 00000000 000a528585af",
+  "fields": {
+    "command": 28,
+    "netId": 0,
+    "expires": 300,
+    "timer": 1
+  }
+}

@@ -6,9 +6,9 @@ item and effect slots are numbered.
 ## Sides
 
 <!-- holds from 0.8.13.26 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
-     from 1.0.0.74 up to 4.21.0.0 -->
+     from 1.0.0.74 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–4.20**
+> **In 0.8.13.26–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–4.21**
 >
 > A side is 100 for Order or 200 for Chaos, the two sides that play, or 300 for what belongs to neither, such as a monster of no side.
 
@@ -16,7 +16,7 @@ Where a field takes 0, it names no side; its note says what that means. A few fi
 
 ## Spell slots
 
-A champion has two books of spells. Its own book holds these slots:
+A champion's own book of spells holds these slots:
 
 | Slot        | Holds                                                       |
 | ----------- | ----------------------------------------------------------- |
@@ -30,32 +30,51 @@ A champion has two books of spells. Its own book holds these slots:
 >
 > An item's spell is in the slot four above its inventory slot, from slot 4 on.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > An item's spell is in the slot six above its inventory slot: inventory slots
 > 0 to 38 take book slots 6 to 44, and the spells a server places take slots
 > from 45 on.
 
-Its summoner book holds the two summoner spells, in slots 0 and 1.
+<!-- holds from 0.8.13.26 up to 4.21.0.379 -->
 
-A message that names a spell slot carries a flag, set for the summoner book and
-clear for the champion's own, or names the champion's own book only, except a
-cast's description (`SpellCast`): it carries no flag, and the spell's own data
-says whether it is a summoner spell.
+> **In 0.8.13.26–4.20**
+>
+> A champion has a second book, the summoner book, which holds the two summoner
+> spells, in slots 0 and 1.
+>
+> A message that names a spell slot carries a flag, set for the summoner book and
+> clear for the champion's own, or names the champion's own book only, except a
+> cast's description (`SpellCast`): it carries no flag, and the spell's own data
+> says whether it is a summoner spell.
 
-<!-- holds from 0.9.25.21 up to 4.21.0.0 -->
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 0.9.25.21–4.20**
+> **In 4.21**
+>
+> A champion has no second book: slots 4 and 5 of its own hold the two summoner spells.
+>
+> Some messages that name a spell slot also carry a flag for a summoner spell. A server MUST set it for slots 4 and 5 and leave it clear for any other, as a client does. The slot alone says which spell is meant.
+
+<!-- holds from 0.9.25.21 up to 5.1.0.0 -->
+
+> **In 0.9.25.21–4.21**
 >
 > `SpellNumbers` carries no flag either.
 
-<!-- holds from 1.0.0.58 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.58 up to 4.21.0.379 -->
 
 > **In 1.0.0.58–4.20**
 >
 > The number of a slot in `SpellNumbers` says which book it is in, if either.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> The number of a slot in `SpellNumbers` is a slot of the champion's book plus 60, so the summoner spells are 64 and 65. A number below 60 is an effect slot.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
@@ -84,9 +103,9 @@ says whether it is a summoner spell.
 > basic attack, 65 to 67 its other basic attacks, 68 its critical attack and
 > 69 a miss.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > A cast's slot also takes 64 to 72 for a basic attack and 73 to 81 for a
 > critical one.
@@ -98,9 +117,9 @@ says whether it is a summoner spell.
 > Of those, 64 is the champion's basic attack and 73 its critical attack; the
 > rest are its other basic and critical attacks.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > A cast's slot also takes 255, for a cast from no slot.
 
@@ -114,9 +133,9 @@ says whether it is a summoner spell.
      from 1.0.0.25 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127,
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.03–3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.96, 1.0.0.126, 1.0.0.140, 1.0.0.150, 3.03–3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A server MUST NOT name a champion book slot beyond the book's last slot.
 
@@ -186,9 +205,9 @@ says whether it is a summoner spell.
 > `SpellToggled` naming a slot above 60, and applies a `SpellInSlot` naming one to slot 0. It applies a `SpellCostChanged` naming a
 > slot above 60, or -1, to slot 0.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > Slot 61 is using an object on the field (see `UseObject`), and slot 62 the
 > champion's passive.
@@ -199,12 +218,18 @@ says whether it is a summoner spell.
 >
 > A champion's own book ends at slot 62.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A champion's own book ends at slot 63. A client ignores an `Autocast` or a
 > `SpellToggled` naming a slot above 63, and carries on after a `SpellInSlot` or a `SpellCostChanged` naming one.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> A `SpellCooldown` naming a slot above 63 acts on slot 0.
 
 ## Inventory slots
 
@@ -250,9 +275,9 @@ last slot.
 > lane. A server sends its `ItemAdded` in the spawn run (see [Joining a
 > match](joining.md#the-spawn-run)), to the champion's own player.
 
-<!-- holds from 3.14.0.700 up to 4.21.0.0 -->
+<!-- holds from 3.14.0.700 up to 5.1.0.0 -->
 
-> **In 3.14–4.20**
+> **In 3.14–4.21**
 >
 > Slot 7 holds the item recalling uses: number 2001, or 2007 on a map of one
 > lane. A server sends its `ItemAdded` in the spawn run (see [Joining a
@@ -272,9 +297,9 @@ last slot.
 >
 > A client ignores a `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges` naming a slot above 37.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > Slot 6 holds the trinket, and slots from 8 on hold items kept for the match's
 > own purposes, which a client never shows its player.
@@ -300,9 +325,9 @@ last slot.
 >
 > A champion's inventory ends at slot 39.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A champion's inventory ends at slot 38. A client ignores a
 > `RemoveItemAnswer`, `InventorySlot`, `ItemAdded`, `ItemUsed` or `ItemCharges`
@@ -320,9 +345,9 @@ the slot whatever its name.
 >
 > Each unit has 32 slots for the effects it carries, 0 to 31. A server MUST NOT name an effect slot above 31.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > Each unit has 64 slots for the effects it carries, 0 to 63. A slot outside
 > that range does nothing.

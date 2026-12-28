@@ -177,6 +177,12 @@
           "type": "string",
           "enum": ["reliable", "unreliable", "unsequenced"]
         },
+        "selectors": {
+          "description": "How many selector bytes stand between the family's header and the data. A revision that states it is laid out as spec/encoding.md says: every field carries a selector, and none is sized or governed by another.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+        },
         "fields": {
           "type": "array",
           "items": {
@@ -242,8 +248,12 @@
             "struct",
             "bits",
             "bitArray",
-            "record"
+            "record",
+            "flag"
           ]
+        },
+        "selector": {
+          "$ref": "#/$defs/selector"
         }
       },
       "allOf": [
@@ -291,7 +301,6 @@
             "required": ["type"]
           },
           "then": {
-            "required": ["size"],
             "properties": {
               "size": {
                 "$ref": "#/$defs/size"
@@ -307,13 +316,27 @@
           "if": {
             "properties": {
               "type": {
+                "const": "bytes"
+              },
+              "selector": false
+            },
+            "required": ["type"]
+          },
+          "then": {
+            "required": ["size"]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
                 "const": "string"
               }
             },
             "required": ["type"]
           },
           "then": {
-            "required": ["encoding", "size"],
+            "required": ["encoding"],
             "properties": {
               "encoding": {
                 "type": "string",
@@ -323,6 +346,20 @@
                 "$ref": "#/$defs/size"
               }
             }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "string"
+              },
+              "selector": false
+            },
+            "required": ["type"]
+          },
+          "then": {
+            "required": ["size"]
           }
         },
         {
@@ -364,7 +401,20 @@
                   }
                 ]
               }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "array"
+              },
+              "selector": false
             },
+            "required": ["type"]
+          },
+          "then": {
             "oneOf": [
               {
                 "required": ["count"],
@@ -502,6 +552,12 @@
                 "items": {
                   "$ref": "#/$defs/field"
                 }
+              },
+              "selectors": {
+                "description": "How many selector bytes open the record, where it is a part of a message that has selectors.",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 8
               }
             }
           }
@@ -591,6 +647,94 @@
           },
           "values": {
             "$ref": "#/$defs/values"
+          }
+        }
+      }
+    },
+    "selector": {
+      "description": "Which bits of the selector bytes a field owns, and what each value of those bits means. Bit 0 is the lowest bit of the first selector byte, and bit 8 the lowest of the second.",
+      "type": "object",
+      "required": ["bit", "width", "values"],
+      "additionalProperties": false,
+      "properties": {
+        "bit": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 63
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "values": {
+          "description": "Every value the bits can hold. `is` leaves the field out and gives its value, `recipe` names the recipe its data follows, `part` says a record follows with selector bytes of its own, and `unusable` marks a value no sender writes.",
+          "type": "object",
+          "minProperties": 2,
+          "propertyNames": {
+            "pattern": "^[0-7]$"
+          },
+          "additionalProperties": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": ["is"],
+                "additionalProperties": false,
+                "properties": {
+                  "is": {
+                    "description": "The value of a field left out: a number, a text, a list, an object naming the fields of a record, or null for a run that would hold fields and is empty.",
+                    "anyOf": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "array"
+                      },
+                      {
+                        "type": "object"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": ["recipe"],
+                "additionalProperties": false,
+                "properties": {
+                  "recipe": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": ["part"],
+                "additionalProperties": false,
+                "properties": {
+                  "part": {
+                    "const": true
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": ["unusable"],
+                "additionalProperties": false,
+                "properties": {
+                  "unusable": {
+                    "const": true
+                  }
+                }
+              }
+            ]
           }
         }
       }

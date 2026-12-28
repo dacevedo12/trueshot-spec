@@ -1461,7 +1461,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 30,
       "direction": "serverToClient",
@@ -1508,6 +1508,181 @@
             ]
           },
           "note": "The units, one place each."
+        }
+      ],
+      "note": "For each unit listed, it does what EffectReplaced does to that unit's slot."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 210,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long the effect counts as having run, in seconds.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-11"
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "word-12"
+              },
+              "4": {
+                "recipe": "word-13"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-14"
+              }
+            }
+          }
+        },
+        {
+          "name": "lasts",
+          "type": "f32",
+          "note": "How long it runs from now on, in seconds: the effect ends this long after the message arrives.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-15"
+              },
+              "1": {
+                "recipe": "word-16"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "is": -1
+              },
+              "4": {
+                "is": 1
+              },
+              "5": {
+                "recipe": "word-17"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-18"
+              }
+            }
+          }
+        },
+        {
+          "name": "entries",
+          "type": "array",
+          "note": "The units, one place each.",
+          "items": {
+            "name": "entriesEntry",
+            "type": "record",
+            "selectors": 1,
+            "fields": [
+              {
+                "name": "unit",
+                "type": "u32",
+                "note": "The unit carrying the effect.",
+                "selector": {
+                  "bit": 1,
+                  "width": 1,
+                  "values": {
+                    "0": {
+                      "is": 0
+                    },
+                    "1": {
+                      "recipe": "number-117"
+                    }
+                  }
+                }
+              },
+              {
+                "name": "caster",
+                "type": "u32",
+                "note": "The unit that put it there.",
+                "selector": {
+                  "bit": 0,
+                  "width": 1,
+                  "values": {
+                    "0": {
+                      "recipe": "number-103"
+                    },
+                    "1": {
+                      "is": 0
+                    }
+                  }
+                }
+              },
+              {
+                "name": "slot",
+                "type": "u8",
+                "note": "Which of the unit's effect slots.",
+                "selector": {
+                  "bit": 2,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "byte-105"
+                    },
+                    "1": {
+                      "is": 0
+                    },
+                    "2": {
+                      "is": 1
+                    },
+                    "3": {
+                      "recipe": "byte-106"
+                    },
+                    "4": {
+                      "recipe": "byte-107"
+                    },
+                    "5": {
+                      "recipe": "byte-108"
+                    },
+                    "6": {
+                      "is": 2
+                    },
+                    "7": {
+                      "is": 255
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "selector": {
+            "bit": 6,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": []
+              },
+              "1": {
+                "recipe": "list-5"
+              }
+            }
+          }
         }
       ],
       "note": "For each unit listed, it does what EffectReplaced does to that unit's slot."

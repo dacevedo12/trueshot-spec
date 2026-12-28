@@ -719,7 +719,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 215,
       "direction": "serverToClient",
@@ -734,6 +734,70 @@
           "name": "side",
           "type": "u32",
           "note": "Its new side."
+        }
+      ],
+      "note": "The header names the unit."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 238,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "Its new side.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-104"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "number-142"
+              },
+              "4": {
+                "recipe": "number-135"
+              },
+              "5": {
+                "recipe": "number-107"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 4294967295
+              }
+            }
+          }
         }
       ],
       "note": "The header names the unit."

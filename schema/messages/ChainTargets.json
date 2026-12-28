@@ -1469,7 +1469,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 108,
       "direction": "serverToClient",
@@ -1495,6 +1495,56 @@
             "note": "A unit, in the order struck."
           },
           "note": "Always 32 slots; those past count have no effect."
+        }
+      ],
+      "note": "The list waits for the caster's next chain missile, while the match runs, whether or not the client already holds the missile; a missile it holds takes the list as well. It waits only where the client holds the caster and it is casting."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 110,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "targets",
+          "type": "array",
+          "note": "The units, in the order struck. A client has room for 64 and does not check for more.",
+          "items": {
+            "name": "item",
+            "type": "u32"
+          },
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": []
+              },
+              "1": {
+                "recipe": "list-6"
+              }
+            }
+          }
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit casting the missile.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "The list waits for the caster's next chain missile, while the match runs, whether or not the client already holds the missile; a missile it holds takes the list as well. It waits only where the client holds the caster and it is casting."

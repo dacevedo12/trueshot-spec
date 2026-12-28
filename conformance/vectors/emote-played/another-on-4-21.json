@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EmotePlayed",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "aa00 74060040 02",
+  "fields": {
+    "command": 170,
+    "netId": 1073743476,
+    "emote": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "RespawnPoint",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "0a00 00000000 4000ef9185b9b958a6b9b9b9b9b9b958a62a",
+  "fields": {
+    "command": 10,
+    "netId": 0,
+    "action": 0,
+    "clientId": 0,
+    "point": 0,
+    "at": {
+      "x": 400,
+      "y": 0,
+      "z": 400
+    },
+    "side": 100
+  }
+}

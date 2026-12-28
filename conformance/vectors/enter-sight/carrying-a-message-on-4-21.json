@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EnterSight",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "fc00 4b040040 0027fd34323232323232323269f0ac146d0f11aa941ab1943032323232323232323232323232b8353232323232323232323232323232323254d12f2dd11b7b0d2fd1d10f4d7b15b44f11133232329032323234323232323232323232323232343232ec783234303232ec4632343e3232ec7c3234343232ec7a323432ea9e6363fcc07d6e0b0b660e0bd17a3c7c3c0b016d6e5d38a94141413235b232eae53228",
+  "fields": {
+    "command": 252,
+    "netId": 1073742923,
+    "carried": 35,
+    "state": {
+      "messages": "e7008804004080005a5a5aa6ffacca447a77fdddfddc7277face7777ca5c1b1d4b4b12",
+      "itemCount": 4,
+      "items": [
+        {
+          "slot": 0,
+          "inSlot": 1,
+          "charges": 0,
+          "item": 1500
+        },
+        {
+          "slot": 1,
+          "inSlot": 1,
+          "charges": 0,
+          "item": 1501
+        },
+        {
+          "slot": 2,
+          "inSlot": 1,
+          "charges": 0,
+          "item": 1502
+        },
+        {
+          "slot": 3,
+          "inSlot": 1,
+          "charges": 0,
+          "item": 1503
+        }
+      ],
+      "view": {
+        "hasShields": 1,
+        "magicShield": 0,
+        "physicalShield": 0,
+        "shield": 0,
+        "appearanceCount": 1,
+        "appearance": [
+          {
+            "assetSize": 19,
+            "asset": "SRUAP_Turret_Order1",
+            "skin": 0,
+            "how": {
+              "overrideSpells": 0,
+              "modelOnly": 0,
+              "unused": 0
+            },
+            "layer": 0
+          }
+        ],
+        "lookingAt": 0,
+        "lookKind": 0,
+        "lookX": 1,
+        "lookY": 0,
+        "lookZ": 0,
+        "effectStackCount": 0,
+        "effectStacks": [],
+        "targetsClient": 0,
+        "movementState": {
+          "movementKind": 3,
+          "syncId": 298631697,
+          "movement": null,
+          "movementAtSpeed": null,
+          "atX": 981.283447265625,
+          "atZ": 10441.4541015625,
+          "facingX": 0,
+          "facingZ": 0
+        }
+      }
+    }
+  }
+}

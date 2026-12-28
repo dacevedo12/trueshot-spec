@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EnterSight",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "fc00 dbc610ff 053432",
+  "fields": {
+    "command": 252,
+    "netId": 4279289563,
+    "carried": 0,
+    "state": {
+      "messages": "",
+      "itemCount": 0,
+      "items": [],
+      "view": null
+    }
+  }
+}

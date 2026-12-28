@@ -113,6 +113,7 @@ describe("message", () => {
         name,
         need(vector.fields, "fields"),
         cipher,
+        read.picks,
       );
       expect(written).toEqual(bytes.subarray(0, written.length));
     });

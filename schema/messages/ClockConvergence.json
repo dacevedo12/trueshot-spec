@@ -566,7 +566,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "clock",
       "command": 118,
       "direction": "serverToClient",
@@ -581,6 +581,122 @@
           "name": "roundTrip",
           "type": "f32",
           "note": "The round trip time the server measures, in seconds."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "clock",
+      "command": 273,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "clientTime",
+          "type": "f32",
+          "note": "The client's clock, in seconds, as the client reported it.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-11"
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "word-12"
+              },
+              "4": {
+                "recipe": "word-13"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-14"
+              }
+            }
+          }
+        },
+        {
+          "name": "unused",
+          "type": "f32",
+          "note": "Unused; a server writes zero.",
+          "selector": {
+            "bit": 6,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 2
+              },
+              "1": {
+                "recipe": "word-53"
+              },
+              "2": {
+                "recipe": "word-31"
+              },
+              "3": {
+                "recipe": "word-32"
+              },
+              "4": {
+                "is": 1
+              },
+              "5": {
+                "is": -1
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-55"
+              }
+            }
+          }
+        },
+        {
+          "name": "roundTrip",
+          "type": "f32",
+          "note": "The round trip time the server measures, in seconds.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-15"
+              },
+              "1": {
+                "recipe": "word-16"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "is": -1
+              },
+              "4": {
+                "is": 1
+              },
+              "5": {
+                "recipe": "word-17"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-18"
+              }
+            }
+          }
         }
       ]
     }

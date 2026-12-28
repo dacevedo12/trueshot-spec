@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "FloatingTextOnMap",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "1b00 22000040 268b00851bc7fdff",
+  "fields": {
+    "command": 27,
+    "netId": 1073741858,
+    "style": 27,
+    "slot": 0,
+    "colour": 0,
+    "text": "-10",
+    "delay": 0,
+    "error": 0
+  }
+}

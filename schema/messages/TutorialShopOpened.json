@@ -399,11 +399,22 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 93,
       "direction": "clientToServer",
       "reliability": "reliable",
+      "fields": [],
+      "note": "A client sends it only in the tutorial: where VersionSync names the mode TUTORIAL and the map's own data marks it as a tutorial map, as map 12's does; elsewhere it never sends this."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 94,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 0,
       "fields": [],
       "note": "A client sends it only in the tutorial: where VersionSync names the mode TUTORIAL and the map's own data marks it as a tutorial map, as map 12's does; elsewhere it never sends this."
     }

@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ConeRegionAdded",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "2001 74060040 0000efefe77f00070c018f0868e5e5a6e810100007a62121e5451717d7d55c2316632222167322225c5cb09ea5b81818a5441818f47f6464",
+  "fields": {
+    "command": 288,
+    "netId": 1073743476,
+    "baseRadius": 40,
+    "region": {
+      "marker": 41,
+      "lifetime": 42,
+      "object": 43,
+      "side": 44,
+      "sizeAdditive": 45,
+      "kind": 46,
+      "grassRadius": 47,
+      "sizeMultiplier": 48,
+      "unit": 49,
+      "sightFrom": 50,
+      "at": {
+        "x": 148,
+        "z": 149
+      },
+      "lineOfSightRadius": 53,
+      "revealHidden": 1,
+      "lineOfSight": 0,
+      "grantSight": 1
+    },
+    "direction": {
+      "x": 104,
+      "z": 105
+    },
+    "halfAngle": 59
+  }
+}

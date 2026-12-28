@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "TransientAck",
+  "version": "4.21.0.379",
+  "note": "Acknowledging a batch of changes.",
+  "bytes": "4c00 00000000 009a1f1d50af",
+  "fields": {
+    "command": 76,
+    "netId": 0,
+    "syncId": 301342806
+  }
+}

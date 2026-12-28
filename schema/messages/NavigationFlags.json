@@ -113,7 +113,7 @@
       "command": 67,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Once the map's ground grid is loaded, a client clears every circle it holds, marks these, and answers with a message to the server under command 31 whose body is this sync id alone. Before then it neither marks nor answers.",
+      "note": "Once the map's ground grid is loaded, a client clears every circle it holds, marks these, and answers with NavigationFlagsAck. Before then it neither marks nor answers.",
       "fields": [
         {
           "name": "count",
@@ -374,7 +374,7 @@
       "command": 71,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Once its navigation grid exists, a client clears every circle it holds before marking these, and answers with a message to the server under command 32 whose body is this sync id alone. Before then it neither marks nor answers.",
+      "note": "Once its navigation grid exists, a client clears every circle it holds before marking these, and answers with NavigationFlagsAck. Before then it neither marks nor answers.",
       "fields": [
         {
           "name": "count",
@@ -479,7 +479,7 @@
       "command": 72,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Once the map is loaded, a client clears every circle it holds, marks each of these whose radius is below 1000, and answers with a message to the server under command 32 whose body is this sync id alone. Before then it neither marks nor answers.",
+      "note": "Once the map is loaded, a client clears every circle it holds, marks each of these whose radius is below 1000, and answers with NavigationFlagsAck. Before then it neither marks nor answers.",
       "fields": [
         {
           "name": "count",
@@ -584,7 +584,7 @@
       "command": 72,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Once the map's ground grid is loaded, a client clears every circle it holds, marks each of these whose radius is below 1000, and answers with a message to the server under command 32 whose body is this sync id alone. Before then it neither marks nor answers.",
+      "note": "Once the map's ground grid is loaded, a client clears every circle it holds, marks each of these whose radius is below 1000, and answers with NavigationFlagsAck. Before then it neither marks nor answers.",
       "fields": [
         {
           "name": "count",
@@ -741,7 +741,7 @@
       "command": 64,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Once the map is loaded, a client clears every circle it holds, marks these, and answers with a message to the server under command 29 whose body is this sync id alone. Before then it neither marks nor answers.",
+      "note": "Once the map is loaded, a client clears every circle it holds, marks these, and answers with NavigationFlagsAck. Before then it neither marks nor answers.",
       "fields": [
         {
           "name": "count",
@@ -846,7 +846,7 @@
       "command": 64,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client does not fail on it. Until its map's ground grid has loaded it drops it, marking nothing and answering nothing; after that, it clears the circles it marked before, marks these, and answers with a message to the server under command 29 whose body is this sync id alone.",
+      "note": "A client does not fail on it. Until its map's ground grid has loaded it drops it, marking nothing and answering nothing; after that, it clears the circles it marked before, marks these, and answers with NavigationFlagsAck.",
       "fields": [
         {
           "name": "count",
@@ -951,7 +951,7 @@
       "command": 64,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client takes it without failing. With its map's navigation data loaded, it clears the circles it marked before, marks each of these, and answers with a message to the server under command 29 whose body is this sync id alone.",
+      "note": "A client takes it without failing. With its map's navigation data loaded, it clears the circles it marked before, marks each of these, and answers with NavigationFlagsAck.",
       "fields": [
         {
           "name": "count",
@@ -1056,7 +1056,7 @@
       "command": 64,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "Once the map's ground grid is loaded, a client clears every circle it holds before marking these, and answers with a message to the server under command 29 whose body is this sync id alone; before then it takes nothing and does not answer.",
+      "note": "Once the map's ground grid is loaded, a client clears every circle it holds before marking these, and answers with NavigationFlagsAck; before then it takes nothing and does not answer.",
       "fields": [
         {
           "name": "count",
@@ -1161,7 +1161,7 @@
       "command": 64,
       "direction": "serverToClient",
       "reliability": "reliable",
-      "note": "A client does not fail on it. Until its map's ground grid has loaded it drops it, marking nothing and answering nothing; after that, it clears the circles it marked before, marks these, and answers with a message whose body is this sync id alone.",
+      "note": "A client does not fail on it. Until its map's ground grid has loaded it drops it, marking nothing and answering nothing; after that, it clears the circles it marked before, marks these, and answers with NavigationFlagsAck.",
       "fields": [
         {
           "name": "count",
@@ -1523,7 +1523,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 65,
       "direction": "serverToClient",
@@ -1573,6 +1573,217 @@
           "note": "The circles."
         }
       ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 257,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "A number naming this marking.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-104"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "number-105"
+              },
+              "4": {
+                "recipe": "number-106"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": -1
+              },
+              "7": {
+                "recipe": "number-107"
+              }
+            }
+          }
+        },
+        {
+          "name": "circles",
+          "type": "array",
+          "note": "The circles.",
+          "items": {
+            "name": "circlesEntry",
+            "type": "record",
+            "selectors": 2,
+            "fields": [
+              {
+                "name": "flags",
+                "type": "u32",
+                "note": "The flags to add to each cell. Only the low 16 bits take effect.",
+                "selector": {
+                  "bit": 9,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "number-198"
+                    },
+                    "1": {
+                      "is": 2
+                    },
+                    "2": {
+                      "recipe": "number-199"
+                    },
+                    "3": {
+                      "recipe": "number-189"
+                    },
+                    "4": {
+                      "is": 4294967295
+                    },
+                    "5": {
+                      "is": 0
+                    },
+                    "6": {
+                      "recipe": "number-188"
+                    },
+                    "7": {
+                      "is": 1
+                    }
+                  }
+                }
+              },
+              {
+                "name": "x",
+                "type": "f32",
+                "note": "The circle's centre, along one ground axis, in world units.",
+                "selector": {
+                  "bit": 0,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "word-11"
+                    },
+                    "1": {
+                      "is": -1
+                    },
+                    "2": {
+                      "is": 2
+                    },
+                    "3": {
+                      "recipe": "word-12"
+                    },
+                    "4": {
+                      "recipe": "word-13"
+                    },
+                    "5": {
+                      "is": 1
+                    },
+                    "6": {
+                      "is": 0
+                    },
+                    "7": {
+                      "recipe": "word-14"
+                    }
+                  }
+                }
+              },
+              {
+                "name": "radius",
+                "type": "f32",
+                "note": "Its radius, in world units. A circle of radius 1000 or more marks nothing.",
+                "selector": {
+                  "bit": 6,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "is": 2
+                    },
+                    "1": {
+                      "recipe": "word-53"
+                    },
+                    "2": {
+                      "recipe": "word-31"
+                    },
+                    "3": {
+                      "recipe": "word-32"
+                    },
+                    "4": {
+                      "is": 1
+                    },
+                    "5": {
+                      "is": -1
+                    },
+                    "6": {
+                      "is": 0
+                    },
+                    "7": {
+                      "recipe": "word-55"
+                    }
+                  }
+                }
+              },
+              {
+                "name": "z",
+                "type": "f32",
+                "note": "The circle's centre, along the other ground axis, in world units.",
+                "selector": {
+                  "bit": 3,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "word-15"
+                    },
+                    "1": {
+                      "recipe": "word-16"
+                    },
+                    "2": {
+                      "is": 2
+                    },
+                    "3": {
+                      "is": -1
+                    },
+                    "4": {
+                      "is": 1
+                    },
+                    "5": {
+                      "recipe": "word-17"
+                    },
+                    "6": {
+                      "is": 0
+                    },
+                    "7": {
+                      "recipe": "word-18"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "selector": {
+            "bit": 3,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "list-3"
+              },
+              "1": {
+                "is": []
+              }
+            }
+          }
+        }
+      ],
+      "note": "A client whose map's ground data is loaded fails on the first of these in a match: it stops, marking no circle and sending no answer."
     }
   ]
 }

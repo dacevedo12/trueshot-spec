@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "FadeRemoved",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "7f00 05000040 002e",
+  "fields": {
+    "command": 127,
+    "netId": 1073741829,
+    "fade": 7
+  }
+}

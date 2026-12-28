@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ConeRegionAdded",
+  "version": "4.20.0.315",
+  "note": "Laid out as a 4.20.0.315 client takes it.",
+  "bytes": "fe000000002e0164000000feffffff00000000b0000040050000ff0000000000a08c4500c0c1450000404100001644000016440000803f0000000007000016440000003f000000000000803f",
+  "fields": {
+    "command": 254,
+    "netId": 0,
+    "extendedCommand": 302,
+    "side": 100,
+    "kind": -2,
+    "object": 0,
+    "unit": 1073742000,
+    "marker": 4278190085,
+    "sightFrom": 0,
+    "atX": 4500.0,
+    "atZ": 6200.0,
+    "lifetime": 12.0,
+    "lineOfSightRadius": 600.0,
+    "grassRadius": 600.0,
+    "sizeMultiplier": 1.0,
+    "sizeAdditive": 0.0,
+    "does": {
+      "lineOfSight": 1,
+      "grantSight": 1,
+      "revealHidden": 1,
+      "unused": 0
+    },
+    "baseRadius": 600.0,
+    "halfAngle": 0.5,
+    "directionX": 0.0,
+    "directionZ": 1.0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "BounceMissile",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "cf00 b80c0040 03b8ab8195b760d595b6b9ef39",
+  "fields": {
+    "command": 207,
+    "netId": 1073745080,
+    "from": {
+      "x": 11062,
+      "y": 50.17605209350586,
+      "z": 1196
+    },
+    "target": 0
+  }
+}

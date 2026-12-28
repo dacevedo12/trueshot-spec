@@ -6,9 +6,9 @@
 >
 > What a client can see, and how a server tells it. A client draws what a server says it sees and nothing else.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–4.21**
 >
 > What a client can see, and how a server tells it. A client draws what a server says it sees and nothing else: the fog of war a client draws is only a picture, and what lies inside it is whatever the server has brought into view.
 
@@ -29,21 +29,21 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > `EnterSight` states where the unit stands or which path it walks, and nothing
 > of its looks, shields, health or resource.
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.21**
 >
 > `EnterSight` states the unit's items.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > Its items change only the slots they name, champions included. None at all changes nothing; an entry whose own count is zero empties its slot.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A slot it names loses the cooldown running on it, so a server states that cooldown again.
 
@@ -56,9 +56,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > body whatever its length, so a server MUST NOT end one early. For a turret, an
 > inhibitor, a nexus or a prop it reads no body at all.
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 5.1.0.0 -->
 
-> **In 1.0.0.140–4.20**
+> **In 1.0.0.140–4.21**
 >
 > `EnterSight` and `EnterLocalSight` can carry whole messages of the game
 > family,
@@ -66,9 +66,15 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > taking
 > effect as though it had arrived on its own.
 
-<!-- holds from 3.7.0.328 up to 4.21.0.0 -->
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 3.7–4.20**
+> **In 4.21**
+>
+> Those messages follow one another with nothing between them. A server MUST NOT carry one whose command the client does not know: the client reads nothing past it.
+
+<!-- holds from 3.7.0.328 up to 5.1.0.0 -->
+
+> **In 3.7–4.21**
 >
 > To a client that plays, `EnterSight` carries a minion's `SpawnFromBarracks` and another unit's `SpawnUnit` in the same way.
 
@@ -108,19 +114,19 @@ A server brings a unit into what a client's side can see with `EnterSight`.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client does not draw a champion that no `EnterSight` has placed. One `EnterSight` after the `CreateChampion` draws it, with its name over it.
 
-<!-- holds from 0.9.25.36 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.36 up to 5.1.0.0 -->
 
-> **In 0.9.25.36–4.20**
+> **In 0.9.25.36–4.21**
 >
 > A client draws its own champion's health bar once `EnterSight` has named it. Over any other champion, a minion or a monster it draws one only where both `EnterSight` and `EnterLocalSight` have named the unit, and over a turret only where `EnterLocalSight` has. `LeaveLocalSight` takes the bar away, except the own champion's, until `EnterLocalSight` names the unit again. `LeaveSight` takes away the unit and its bar, except a turret's, and a new `EnterSight` alone brings both back.
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 4.21.0.379 -->
 
 > **In 1.0.0.140–4.20**
 >
@@ -128,9 +134,17 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > carries no message and no item, and ends after its count of items: 8 bytes in
 > all.
 
-<!-- holds from 1.0.0.74 up to 4.21.0.0 -->
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 1.0.0.74–4.20**
+> **In 4.21**
+>
+> For an inhibitor, a nexus or a spawn point a server sends an `EnterSight` that
+> carries no message and no item, and ends after its count of items: 9 bytes in
+> all.
+
+<!-- holds from 1.0.0.74 up to 5.1.0.0 -->
+
+> **In 1.0.0.74–4.21**
 >
 > The bar shows the health `EnterLocalSight` carries, until a `Replication` batch changes it. Except over a turret, a bar needs a health of at least 0.01.
 
@@ -146,35 +160,35 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > `HealthBar` does hide the bar of a minion a champion owns.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > `HealthBar` does not hide a turret's bar.
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.21**
 >
 > A client draws no bar over a minion, a monster or a turret that nothing is allowed to aim at, nor over a turret its player's side is not allowed to aim at.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A minion or a monster whose data shows its bar while nothing is allowed to aim at it keeps the bar.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > A client playing a replay or watching a match ignores `LeaveSight` and `LeaveLocalSight`.
 
 `EnterLocalSight` brings a unit into what one client alone can see.
 
-<!-- holds from 1.0.0.120 up to 4.4.0.1858, from 4.5.0.260 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.120 up to 4.4.0.1858, from 4.5.0.260 up to 5.1.0.0 -->
 
-> **In 1.0.0.120–4.3, 4.5–4.20**
+> **In 1.0.0.120–4.3, 4.5–4.21**
 >
 > `EnterTeamSight` brings an object into the view of a whole side.
 
@@ -190,9 +204,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > `EnterLocalSight` states nothing of the unit.
 
-<!-- holds from 1.0.0.96 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.96 up to 5.1.0.0 -->
 
-> **In 1.0.0.96–4.20**
+> **In 1.0.0.96–4.21**
 >
 > `EnterLocalSight` states the unit's maximum health and its health, and nothing
 > of its resource.
@@ -205,9 +219,9 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > `LeaveSight` takes a unit out of view, and leaves it held (see [Objects and identifiers](objects.md)).
 
-<!-- holds from 1.0.0.120 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.120 up to 5.1.0.0 -->
 
-> **In 1.0.0.120–4.20**
+> **In 1.0.0.120–4.21**
 >
 > `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)).
 
@@ -217,21 +231,21 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > A server sends `ParticleLeaveTeamSight` as a particle leaves a side's view.
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 5.1.0.0 -->
 
-> **In 1.0.0.140–4.20**
+> **In 1.0.0.140–4.21**
 >
 > A server sends `ParticleEnterTeamSight` as a particle comes into a side's view and `ParticleLeaveTeamSight` as one leaves it.
 
-<!-- holds from 1.0.0.140 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.140 up to 5.1.0.0 -->
 
-> **In 1.0.0.140–4.20**
+> **In 1.0.0.140–4.21**
 >
 > Neither changes what a player sees in a live match: to take a particle away, a server sends `KillParticle`.
 
-<!-- holds from 0.8.13.26 up to 0.9.25.36, from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 0.8.13.26 up to 0.9.25.36, from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.25.35, 3.10–4.20**
+> **In 0.8.13.26–0.9.25.35, 3.10–4.21**
 >
 > `LeaveLocalSight` takes a unit out of what one client alone can see, and
 > leaves it held.
@@ -300,11 +314,17 @@ A region is a patch of ground with sight of its own.
 >
 > A server places one with `RegionAdded`, moves it with `RegionMoved` and takes it away with `RegionRemoved`; [Objects and identifiers](objects.md) says how regions are named and when one ends.
 
-<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
+<!-- holds from 4.18.0.271 up to 5.1.0.0 -->
 
-> **In 4.18–4.20**
+> **In 4.18–4.21**
 >
 > A server places one with `RegionAdded`, moves it with `RegionMoved` and takes it away with `RegionRemoved`.
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
+>
+> `ConeRegionAdded` places a region cut to a cone.
 
 <!-- holds from 0.8.13.26 up to 4.1.0.171 -->
 
@@ -319,9 +339,9 @@ A region is a patch of ground with sight of its own.
 > A region of the player's side has a client uncover its map there, whether or
 > not `grantSight` is set. A region reveals no hidden unit.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A region of the player's side has a client uncover its map there. One that
 > follows a unit the client holds does so only while that unit is in sight, and
@@ -348,9 +368,9 @@ A region is a patch of ground with sight of its own.
 >
 > A client's regions see over walls or not as the region says.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–4.21**
 >
 > ## Drawing the fog
 
@@ -360,9 +380,9 @@ A region is a patch of ground with sight of its own.
 >
 > `FogToggled` changes how a client draws its fog of war.
 
-<!-- holds from 1.0.0.98 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.98 up to 5.1.0.0 -->
 
-> **In 1.0.0.98–4.20**
+> **In 1.0.0.98–4.21**
 >
 > `FogSet` and `FogToggled` change how a client draws its fog of war.
 
@@ -400,9 +420,9 @@ another, so what a client knows is whatever a server sends it.
 > every client that is to know, whether or not it can see the unit, and the one
 > `SpellSlotChanged` serves both the unit's own client and any other it tells.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.18.0.271 up to 4.21.0.379 -->
 
-> **In 4.20**
+> **In 4.18–4.20**
 >
 > Some messages exist in more than one form, each for its own audience, laid
 > out alike:
@@ -417,6 +437,25 @@ another, so what a client knows is whatever a server sends it.
 > A server sends a narrower audience the form meant for it, and sends the wider
 > form only where every client is to know.
 
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> Some messages exist in more than one form, each for its own audience, laid
+> out alike:
+>
+> | For every client    | For the clients that can see the unit | For the unit's own client  |
+> | ------------------- | ------------------------------------- | -------------------------- |
+> | `UnitDied`          | `UnitDiedOnMap`                       |                            |
+> | `InventorySnapshot` | `InventorySnapshotOnMap`              |                            |
+> | `FloatingText`      | `FloatingTextOnMap`                   |                            |
+> | `SpellSlotChanged`  |                                       | `SpellSlotChangedForOwner` |
+>
+> A server sends a narrower audience the form meant for it, and sends the wider
+> form only where every client is to know.
+>
+> `SpellCooldownAlternate` is a second form of `SpellCooldown`, with the same effect. A server sends `SpellCooldown`.
+
 <!-- holds from 0.8.13.26 up to 1.0.0.141 -->
 
 > **In 0.8.13.26–1.0.0.140**
@@ -429,9 +468,9 @@ another, so what a client knows is whatever a server sends it.
 >
 > Messages about a champion's own state, its inventory, its spells' levels and cooldowns, and whether it can shop, are applied to the champion they name on any client that receives them, but a client shows some of them only for its own champion.
 
-<!-- holds from 3.8.0.226 up to 4.21.0.0 -->
+<!-- holds from 3.8.0.226 up to 5.1.0.0 -->
 
-> **In 3.8–4.20**
+> **In 3.8–4.21**
 >
 > Messages about a champion's own state, its inventory, its spells' levels, cooldowns and charges, and whether it can shop, are applied to the champion they name on any client that receives them, but a client shows some of them only for its own champion.
 
@@ -502,9 +541,9 @@ another, so what a client knows is whatever a server sends it.
 > naming a unit the client holds shows over it the gold gained, or lost where
 > the amount is below 0, and nothing for 0.
 
-<!-- holds from 1.0.0.135 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.135 up to 5.1.0.0 -->
 
-> **In 1.0.0.135–4.20**
+> **In 1.0.0.135–4.21**
 >
 > `ItemAdded` and `InventorySlot` announce a purchase only for the client's own champion; an ally's purchase is called out where the message asks for it.
 
@@ -535,15 +574,15 @@ another, so what a client knows is whatever a server sends it.
 > over that unit the gold gained, or lost where the amount is below 0, and
 > nothing for 0.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > `GoldGained` naming the client's own champion, with an amount above 0.5 and a source in the client's view, shows the gold over the source. Any other `GoldGained` naming a unit the client holds floats over it, where the player's floating-text settings allow, the gold gained, or lost where the amount is below 0, and nothing for 0. With those settings at their defaults, a client shows only gold that involves its own champion, except in a replay, where it shows all of it.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > `LevelUp` shows its effect over any unit the client can see.
 
@@ -561,9 +600,9 @@ another, so what a client knows is whatever a server sends it.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A server SHOULD send `SpellCooldown`, `SpellCharges` and `GoldGained` about a champion only to the client whose champion it is.
 
@@ -597,9 +636,9 @@ What a client is told about a unit it holds but cannot see has these effects:
 > A client shows no new `UnitText`, `FloatingText` in slot 0 or healing numbers
 > over a unit not in its local sight, its own champion included: one no `EnterLocalSight` has brought in, or one `LeaveLocalSight` has taken out. Text already shown stays.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > A client drops `FloatingText` and `UnitText` over a unit not in its local sight, its own champion included and even one it can see: one no `EnterLocalSight` has brought in, or one `LeaveLocalSight` has taken out. Over a champion, a minion or a monster it needs `EnterSight` as well.
 

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ItemAdded",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "2901 4b040040 02100adc31",
+  "fields": {
+    "command": 297,
+    "netId": 1073742923,
+    "entry": {
+      "charges": 0,
+      "item": 1501,
+      "inSlot": 1,
+      "slot": 1
+    },
+    "tellTheClient": 0
+  }
+}

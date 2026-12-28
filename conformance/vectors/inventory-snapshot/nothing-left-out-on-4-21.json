@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "InventorySnapshot",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "7100 01000040 001e00400062efe585efef067ff4cd64640040007aefe520efef077ff4cc64640040007adb30f573efef0c7ff4c364640040007a9cedf571efef0d7ff4c2646400400038efe53cefef0a7ff4c16464004000a8efa695efef0b7ff4c0646400400011efc214efef107ff4c764640040007aef4098efef117ff4c664640040007a5b302487efef0e7ff4c564640040007ad92ef585efef0f7ff4c46464",
+  "fields": {
+    "command": 113,
+    "netId": 1073741825,
+    "items": [
+      {
+        "held": {
+          "charges": 0,
+          "item": 1001,
+          "inSlot": 1,
+          "slot": 0
+        },
+        "cooldown": 64,
+        "maxCooldown": 65
+      },
+      {
+        "held": {
+          "charges": 0,
+          "item": 2003,
+          "inSlot": 4,
+          "slot": 1
+        },
+        "cooldown": 66,
+        "maxCooldown": 67
+      },
+      {
+        "held": {
+          "charges": 0,
+          "item": 0,
+          "inSlot": 197,
+          "slot": 139
+        },
+        "cooldown": 68,
+        "maxCooldown": 69
+      },
+      {
+        "held": {
+          "charges": 149,
+          "item": 0,
+          "inSlot": 206,
+          "slot": 72
+        },
+        "cooldown": 70,
+        "maxCooldown": 71
+      },
+      {
+        "held": {
+          "charges": 217,
+          "item": 0,
+          "inSlot": 12,
+          "slot": 8
+        },
+        "cooldown": 72,
+        "maxCooldown": 73
+      },
+      {
+        "held": {
+          "charges": 33,
+          "item": 0,
+          "inSlot": 0,
+          "slot": 189
+        },
+        "cooldown": 74,
+        "maxCooldown": 75
+      },
+      {
+        "held": {
+          "charges": 0,
+          "item": 3166,
+          "inSlot": 1,
+          "slot": 6
+        },
+        "cooldown": 76,
+        "maxCooldown": 77
+      },
+      {
+        "held": {
+          "charges": 0,
+          "item": 2001,
+          "inSlot": 1,
+          "slot": 7
+        },
+        "cooldown": 78,
+        "maxCooldown": 79
+      },
+      {
+        "held": {
+          "charges": 0,
+          "item": 0,
+          "inSlot": 0,
+          "slot": 191
+        },
+        "cooldown": 80,
+        "maxCooldown": 81
+      },
+      {
+        "held": {
+          "charges": 252,
+          "item": 0,
+          "inSlot": 0,
+          "slot": 0
+        },
+        "cooldown": 82,
+        "maxCooldown": 83
+      }
+    ]
+  }
+}

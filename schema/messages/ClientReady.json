@@ -1581,7 +1581,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 82,
       "direction": "clientToServer",
@@ -1656,6 +1656,236 @@
           "note": "The third."
         }
       ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 56,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "settings",
+          "type": "record",
+          "selectors": 2,
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "part": true
+              },
+              "1": {
+                "is": {
+                  "tipColour": 0,
+                  "tipDuration": 0,
+                  "tipChosen": 0,
+                  "loadingTips": 0,
+                  "playingTips": 0,
+                  "debug": 0,
+                  "reporting": 0,
+                  "tips": 0
+                }
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "tipColour",
+              "type": "u8",
+              "note": "How it is coloured.",
+              "selector": {
+                "bit": 3,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-19"
+                  },
+                  "1": {
+                    "is": 1
+                  },
+                  "2": {
+                    "recipe": "byte-20"
+                  },
+                  "3": {
+                    "recipe": "byte-21"
+                  },
+                  "4": {
+                    "is": 0
+                  },
+                  "5": {
+                    "is": 255
+                  },
+                  "6": {
+                    "recipe": "byte-22"
+                  },
+                  "7": {
+                    "is": 2
+                  }
+                }
+              }
+            },
+            {
+              "name": "tipDuration",
+              "type": "u8",
+              "note": "How long it stays.",
+              "selector": {
+                "bit": 6,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-23"
+                  },
+                  "1": {
+                    "recipe": "byte-24"
+                  },
+                  "2": {
+                    "is": 2
+                  },
+                  "3": {
+                    "recipe": "byte-25"
+                  },
+                  "4": {
+                    "is": 0
+                  },
+                  "5": {
+                    "recipe": "byte-26"
+                  },
+                  "6": {
+                    "is": 255
+                  },
+                  "7": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "tipChosen",
+              "type": "u8",
+              "note": "Which tip the client is set to show.",
+              "selector": {
+                "bit": 0,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-27"
+                  },
+                  "1": {
+                    "is": 1
+                  },
+                  "2": {
+                    "is": 255
+                  },
+                  "3": {
+                    "recipe": "byte-1"
+                  },
+                  "4": {
+                    "recipe": "byte-2"
+                  },
+                  "5": {
+                    "is": 2
+                  },
+                  "6": {
+                    "is": 0
+                  },
+                  "7": {
+                    "recipe": "byte-3"
+                  }
+                }
+              }
+            },
+            {
+              "name": "loadingTips",
+              "type": "flag",
+              "note": "Set while tips are wanted while loading.",
+              "selector": {
+                "bit": 11,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "playingTips",
+              "type": "flag",
+              "note": "Set while tips are wanted during play.",
+              "selector": {
+                "bit": 12,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "debug",
+              "type": "flag",
+              "note": "Set while the client runs in a debugging state.",
+              "selector": {
+                "bit": 13,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "reporting",
+              "type": "flag",
+              "note": "Set while the client reports on itself.",
+              "selector": {
+                "bit": 10,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "tips",
+              "type": "flag",
+              "note": "Set while tips are wanted at all.",
+              "selector": {
+                "bit": 9,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "note": "What a client sends once it has loaded and is ready to play."
     }
   ]
 }

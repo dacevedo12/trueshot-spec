@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Autocast",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "8a00 09000040 005fa8",
+  "fields": {
+    "command": 138,
+    "netId": 1073741833,
+    "criticalSlot": 45,
+    "slot": 45
+  }
+}

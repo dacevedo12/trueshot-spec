@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "GameSpeed",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "db00 00000000 00efefefff",
+  "fields": {
+    "command": 219,
+    "netId": 0,
+    "speed": 2
+  }
+}

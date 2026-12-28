@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CapturePointChanged",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "6b00 00000000 000087313535ea91af3164",
+  "fields": {
+    "command": 107,
+    "netId": 0,
+    "unit": 1073742137,
+    "side": 0,
+    "point": 1,
+    "change": 0,
+    "resourceKind": 0
+  }
+}

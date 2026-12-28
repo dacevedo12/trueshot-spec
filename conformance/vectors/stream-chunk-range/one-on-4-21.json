@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "StreamChunkRange",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "9d00 00000000 206e",
+  "fields": {
+    "command": 157,
+    "netId": 0,
+    "endGameChunk": 0,
+    "startGameChunk": 6
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SoundPlayed",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "6100 05000040 04fb1e81008586828a0c87848d0d038f0a85878d9f87040f8287c6c6c6e7",
+  "fields": {
+    "command": 97,
+    "netId": 1073741829,
+    "sound": "Play_sfx_Odin_scoretick",
+    "owner": 1073741829
+  }
+}

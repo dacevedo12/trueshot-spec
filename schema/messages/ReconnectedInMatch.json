@@ -706,11 +706,22 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 156,
       "direction": "clientToServer",
       "reliability": "reliable",
+      "fields": [],
+      "note": "A client sends it right after the server answers its registration. A client dropped while playing reconnects by itself and sends it; one started afresh does not; one dropped while loading leaves instead. It carries nothing of its own."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 289,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 0,
       "fields": [],
       "note": "A client sends it right after the server answers its registration. A client dropped while playing reconnects by itself and sends it; one started afresh does not; one dropped while loading leaves instead. It carries nothing of its own."
     }

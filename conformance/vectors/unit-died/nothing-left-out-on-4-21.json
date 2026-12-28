@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "UnitDied",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "8d00 0b180040 1f0d0d0d0d950073efd735050517",
+  "fields": {
+    "command": 141,
+    "netId": 1073747979,
+    "stayDown": 0,
+    "kind": 0,
+    "damage": {
+      "damageSource": 7,
+      "damageType": 0
+    },
+    "killer": 1073743476,
+    "zombie": 0
+  }
+}

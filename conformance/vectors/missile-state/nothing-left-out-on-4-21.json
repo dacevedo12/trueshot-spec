@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MissileState",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "1a01 a0020040 2e0450001b1b1b1b9d9d2f2f2fd12f152fed2f352ffd2f402f2f746e2b36202f132f682f862f3d2f622f74ae326d1ccee2292f2f2f6e2fce2f296e2f3a6e2f262ff42f1a2f0e2ffe2f402f2f2f6e6cad50cbfb34ce742fb02f022f7f2f686c205028fb2ace742fad6ecb2f3435749ab02802747f2a682820e6e6e6e6e6e6e6e6e6e6e6e6284fe5e5e167965ad9ff1368e1635f4fc77c8c8cb81b0cf3b897128bb6c19cb385858585623c1296c2267acec3642096af397c760334e6d33119c576bde06813fcb01c13bb742b037a7a7a7a070707070707070707070707",
+  "fields": {
+    "command": 282,
+    "netId": 1073742496,
+    "speedChange": 0,
+    "cast": {
+      "size": 111,
+      "spell": 113239723,
+      "cast": 1073748687,
+      "castId": 7,
+      "level": 0,
+      "attackSpeed": 1,
+      "caster": 1073742496,
+      "chainOwner": 1073742496,
+      "package": 3757295351,
+      "missile": 1073748688,
+      "targetX": 8551.3740234375,
+      "targetY": 52.464393615722656,
+      "targetZ": 8384.4931640625,
+      "targetEndX": 8551.3740234375,
+      "targetEndY": 52.464393615722656,
+      "targetEndZ": 8384.4931640625,
+      "hitCount": 1,
+      "hits": [
+        {
+          "unit": 1073743476,
+          "result": 0
+        }
+      ],
+      "castTime": 0.16680002212524414,
+      "extraCastTime": 0,
+      "totalTime": 0.16680002212524414,
+      "cooldown": 0,
+      "elapsed": 0,
+      "how": {
+        "basicAttack": 1,
+        "secondBasicAttack": 1,
+        "forced": 0,
+        "overrideCastPosition": 0,
+        "clicked": 1,
+        "unused": 0
+      },
+      "slot": 64,
+      "cost": 0,
+      "launchX": 8955.43359375,
+      "launchY": 54.01390075683594,
+      "launchZ": 8510.48046875,
+      "ammoUsed": 0,
+      "ammoRecharge": 0
+    },
+    "velocity": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "speed": 1200,
+    "end": {
+      "x": 8551.3740234375,
+      "y": 52.464393615722656,
+      "z": 8384.4931640625
+    },
+    "speedChangeTime": 2139095040,
+    "casterAt": {
+      "x": 8955.43359375,
+      "y": 54.01390075683594,
+      "z": 8510.48046875
+    },
+    "age": 0,
+    "at": {
+      "x": 8955.43359375,
+      "y": 54.01390075683594,
+      "z": 8510.48046875
+    },
+    "start": {
+      "x": 8955.43359375,
+      "y": 54.01390075683594,
+      "z": 8510.48046875
+    },
+    "unitAt": {
+      "x": 8955.43359375,
+      "y": 54.01390075683594,
+      "z": 8510.48046875
+    },
+    "lifeSpent": 0,
+    "facing": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "bounced": 0
+  }
+}

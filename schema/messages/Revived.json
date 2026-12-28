@@ -761,7 +761,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 47,
       "direction": "serverToClient",
@@ -781,6 +781,80 @@
           "name": "resource",
           "type": "f32",
           "note": "What its spendable resource stands at on return."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 93,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-19"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where it returns, along one ground axis, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where it returns, along the other, in world units."
+            }
+          ]
+        },
+        {
+          "name": "resource",
+          "type": "f32",
+          "note": "What its spendable resource stands at on return.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-11"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": -1
+              },
+              "3": {
+                "recipe": "word-52"
+              },
+              "4": {
+                "recipe": "word-10"
+              },
+              "5": {
+                "recipe": "word-14"
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ClockReply",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "9700 00000000 36",
+  "fields": {
+    "command": 151,
+    "netId": 0,
+    "clientSaid": 0,
+    "serverSaid": 0
+  }
+}

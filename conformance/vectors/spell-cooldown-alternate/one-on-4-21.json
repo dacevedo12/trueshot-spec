@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpellCooldownAlternate",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "0c01 74060040 18002c90ababab6161e1a9",
+  "fields": {
+    "command": 268,
+    "netId": 1073743476,
+    "slot": 31,
+    "timeLeft": 32,
+    "outOf": 33,
+    "unused": 1,
+    "announced": 0
+  }
+}

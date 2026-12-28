@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpellInSlot",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "6f00 74060040 0032234b4b1294055a33a5",
+  "fields": {
+    "command": 111,
+    "netId": 1073743476,
+    "unit": 1073743476,
+    "spell": 242605182,
+    "slot": 7
+  }
+}

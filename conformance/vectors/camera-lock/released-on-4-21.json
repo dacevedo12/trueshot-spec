@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CameraLock",
+  "version": "4.21.0.379",
+  "note": "The view released, with bits beside the flag it does not explain.",
+  "bytes": "6400 00000000 0316",
+  "fields": {
+    "command": 100,
+    "netId": 0,
+    "clientId": 1,
+    "locked": 0
+  }
+}

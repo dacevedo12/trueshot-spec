@@ -1223,7 +1223,7 @@
     },
     {
       "from": "4.18.0.271",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 26,
       "direction": "serverToClient",
@@ -1244,6 +1244,239 @@
           "name": "fromZ",
           "type": "f32",
           "note": "Where it stands, along the other, in world units."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 142,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "from",
+          "type": "record",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": {
+                  "x": 0,
+                  "z": 0
+                }
+              },
+              "1": {
+                "recipe": "row-24"
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where the swinging unit stands, along one ground axis, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where it stands, along the other, in world units."
+            }
+          ]
+        },
+        {
+          "name": "strike",
+          "type": "record",
+          "selectors": 2,
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "part": true
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "timing",
+              "type": "u8",
+              "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing. It moves when the swing lets go and ends, and when the unit may next attack.",
+              "selector": {
+                "bit": 1,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-76"
+                  },
+                  "1": {
+                    "is": 1
+                  },
+                  "2": {
+                    "is": 2
+                  },
+                  "3": {
+                    "recipe": "byte-107"
+                  },
+                  "4": {
+                    "recipe": "byte-105"
+                  },
+                  "5": {
+                    "recipe": "byte-79"
+                  },
+                  "6": {
+                    "is": 0
+                  },
+                  "7": {
+                    "is": 255
+                  }
+                }
+              }
+            },
+            {
+              "name": "slot",
+              "type": "u8",
+              "note": "Which of the unit's attacks this is, by its slot: 64 and up for an ordinary swing, for every sort of unit.",
+              "selector": {
+                "bit": 8,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-101"
+                  },
+                  "1": {
+                    "is": 2
+                  },
+                  "2": {
+                    "is": 0
+                  },
+                  "3": {
+                    "recipe": "byte-102"
+                  },
+                  "4": {
+                    "is": 1
+                  },
+                  "5": {
+                    "is": 255
+                  },
+                  "6": {
+                    "recipe": "byte-103"
+                  },
+                  "7": {
+                    "recipe": "byte-104"
+                  }
+                }
+              }
+            },
+            {
+              "name": "at",
+              "type": "record",
+              "selector": {
+                "bit": 11,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "unusable": true
+                  },
+                  "1": {
+                    "recipe": "row-25"
+                  }
+                }
+              },
+              "fields": [
+                {
+                  "name": "x",
+                  "type": "f32",
+                  "note": "Where the unit swung at stands, along one ground axis, in world units. A client aims the swing here where it does not hold the target."
+                },
+                {
+                  "name": "y",
+                  "type": "f32",
+                  "note": "Where it stands, in height, in world units."
+                },
+                {
+                  "name": "z",
+                  "type": "f32",
+                  "note": "Where it stands, along the other ground axis, in world units."
+                }
+              ]
+            },
+            {
+              "name": "target",
+              "type": "u32",
+              "note": "The unit swung at. A server sends a nonzero unit.",
+              "selector": {
+                "bit": 0,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "recipe": "number-103"
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            },
+            {
+              "name": "castId",
+              "type": "u32",
+              "note": "A number for this cast, which StopAttack names it by. A client keeps it and does nothing more with it.",
+              "selector": {
+                "bit": 5,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "number-141"
+                  },
+                  "1": {
+                    "recipe": "number-195"
+                  },
+                  "2": {
+                    "is": 2
+                  },
+                  "3": {
+                    "is": 1
+                  },
+                  "4": {
+                    "recipe": "number-123"
+                  },
+                  "5": {
+                    "is": 0
+                  },
+                  "6": {
+                    "is": 4294967295
+                  },
+                  "7": {
+                    "recipe": "number-125"
+                  }
+                }
+              }
+            },
+            {
+              "name": "missile",
+              "type": "u32",
+              "note": "The name the missile this swing throws will answer to.",
+              "selector": {
+                "bit": 4,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "recipe": "number-118"
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            }
+          ]
         }
       ]
     }

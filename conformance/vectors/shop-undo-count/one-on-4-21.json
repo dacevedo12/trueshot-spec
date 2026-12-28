@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ShopUndoCount",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "e900 05000040 02",
+  "fields": {
+    "command": 233,
+    "netId": 1073741829,
+    "undo": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "StreamRequest",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "fb00 00000000 120e",
+  "fields": {
+    "command": 251,
+    "netId": 0,
+    "fromKeyFrame": 1,
+    "wantsMetadata": 1,
+    "fromChunk": 1,
+    "jumpToLatest": 1
+  }
+}

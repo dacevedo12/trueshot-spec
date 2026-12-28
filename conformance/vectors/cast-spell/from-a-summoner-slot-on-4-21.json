@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CastSpell",
+  "version": "4.21.0.379",
+  "note": "A cast from a summoner slot.",
+  "bytes": "de00 74060040 82004d54abfaa3b635fac28f7d41c2f9f3efec",
+  "fields": {
+    "command": 222,
+    "netId": 1073743476,
+    "end": {
+      "x": 1651.6009521484375,
+      "z": 1001.6024169921875
+    },
+    "at": {
+      "x": 1651.6009521484375,
+      "z": 1001.6024169921875
+    },
+    "target": 0,
+    "slot": 5,
+    "fromSummonerSlots": 1,
+    "fromHud": 0
+  }
+}

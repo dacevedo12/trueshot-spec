@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "FaceDirection",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "9200 74060040 0375b2d5b3752d447f9595959520a5a1bc",
+  "fields": {
+    "command": 146,
+    "netId": 1073743476,
+    "toward": {
+      "x": -0.7285192012786865,
+      "y": 0,
+      "z": -0.6850253939628601
+    },
+    "turnTime": 0.08332999795675278,
+    "turnOverTime": 0
+  }
+}

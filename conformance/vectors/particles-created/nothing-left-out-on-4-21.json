@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ParticlesCreated",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "dd00 00000000 004c87000f000000408000e73e1000110000002e01011111ecda3e2c2da33e33fa526ff4acbf861445786b5163636363636363636363636336e5c5c532234b4b12a3c5c6c6e7d26710aa6b032cd7350505171057aca511111111fae6d5d5979c440d25c6b52093ef7a",
+  "fields": {
+    "command": 221,
+    "netId": 0,
+    "groups": [
+      {
+        "command": 135,
+        "object": 15,
+        "flags": 32,
+        "particles": [
+          {
+            "innerCommand": 16,
+            "innerObject": 17,
+            "atY": 157.5638885498047,
+            "ownerY": 157.5638885498047,
+            "towardX": -3182,
+            "towardZ": -3221,
+            "atX": -3182,
+            "atZ": -3221,
+            "facing": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "scale": 1,
+            "target": 1073743476,
+            "boundTo": 1073743476,
+            "towardY": 157.5638885498047,
+            "ownerZ": -3221,
+            "caster": 1073743476,
+            "ownerX": -3182,
+            "settingsFrom": 0,
+            "runningFor": 0,
+            "particle": 1073746250
+          }
+        ],
+        "package": 101781645,
+        "particle": 116768153,
+        "targetBone": 0,
+        "bone": 0
+      }
+    ]
+  }
+}

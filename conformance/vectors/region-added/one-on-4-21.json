@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "RegionAdded",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "4d00 00000000 0090875c007d436262f24820eae5f6063838389809e0e4e4a2667507604610703f29280c9eefef01fe",
+  "fields": {
+    "command": 77,
+    "netId": 0,
+    "region": {
+      "marker": 1073743289,
+      "lifetime": 25000,
+      "object": 0,
+      "side": 100,
+      "sizeAdditive": 0,
+      "kind": -2,
+      "grassRadius": 0,
+      "sizeMultiplier": 1,
+      "unit": 1073742923,
+      "sightFrom": 0,
+      "at": {
+        "x": 981.283447265625,
+        "z": 10441.4541015625
+      },
+      "lineOfSightRadius": 88.4000015258789,
+      "revealHidden": 1,
+      "lineOfSight": 1,
+      "grantSight": 1
+    },
+    "baseRadius": 800
+  }
+}

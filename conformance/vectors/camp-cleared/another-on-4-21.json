@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CampCleared",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "9300 00000000 d10630",
+  "fields": {
+    "command": 147,
+    "netId": 0,
+    "camp": 15,
+    "killer": 0,
+    "returnsAt": 0,
+    "timerKind": 0,
+    "speak": 1,
+    "unused": 0
+  }
+}

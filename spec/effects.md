@@ -7,9 +7,9 @@ look and move on screen.
 
 A lasting effect sits in one of a unit's effect slots and shows on its icon row. A server puts one on with `EffectAdded`, updates the effect in a slot that already holds one with `EffectReplaced`, restates how many are stacked with `EffectCount`, and takes it off with `EffectRemoved`. The unit carrying an effect can differ from the unit that cast it.
 
-<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.119 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.20**
+> **In 1.0.0.119–4.21**
 >
 > An effect with no end of its own is given a time far past any match, such as 25000 seconds.
 
@@ -19,9 +19,9 @@ A lasting effect sits in one of a unit's effect slots and shows on its icon row.
 >
 > A server can do each of these for several units at once (`EffectAddedGroup`, `EffectReplacedGroup`, `EffectCountGroup`, `EffectRemovedGroup`).
 
-<!-- holds from 3.9.0.491 up to 4.21.0.0 -->
+<!-- holds from 3.9.0.491 up to 5.1.0.0 -->
 
-> **In 3.9–4.20**
+> **In 3.9–4.21**
 >
 > A server can do each of these for several units at once (`EffectAddedGroup`, `EffectReplacedGroup`, `EffectCountGroup`, `EffectRemovedGroup`), and set the number an effect shows on its icon with `EffectCounter`.
 
@@ -44,9 +44,9 @@ A lasting effect sits in one of a unit's effect slots and shows on its icon row.
 >
 > A server can also drive a value of a unit's lasting particles from something that changes, such as a capture point or the unit's resource, with `ParticleSource`.
 
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+<!-- holds from 3.6.0.388 up to 5.1.0.0 -->
 
-> **In 3.6–4.20**
+> **In 3.6–4.21**
 >
 > A server can also pause or resume a named group of emitters with `EmitterPause`, and drive a value of a unit's lasting particles from something that changes, such as a capture point or the unit's resource, with `ParticleSource`.
 
@@ -57,9 +57,9 @@ A lasting effect sits in one of a unit's effect slots and shows on its icon row.
 > `ParticlesCreated` starts one particle, named by the id its body carries rather
 > than by its header.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–4.21**
 >
 > `ParticlesCreated` starts sets of particles, each particle named by its own id.
 
@@ -80,15 +80,15 @@ A lasting effect sits in one of a unit's effect slots and shows on its icon row.
 >
 > A server lays a new look over a unit's own with `AppearancePushed`; looks stack, the newest showing, and `AppearancePopped` takes them away.
 
-<!-- holds from 1.0.0.135 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.135 up to 5.1.0.0 -->
 
-> **In 1.0.0.135–4.20**
+> **In 1.0.0.135–4.21**
 >
 > A server lays a new look over a unit's own with `AppearancePushed`; looks stack, the newest showing, and `AppearancePopped` and `AppearanceCleared` take them away.
 
-<!-- holds from 1.0.0.61 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.61 up to 5.1.0.0 -->
 
-> **In 1.0.0.61–4.20**
+> **In 1.0.0.61–4.21**
 >
 > `AnimationOverrides` has a unit play one set of movements wherever it would have played another.
 
@@ -148,14 +148,20 @@ A server can also:
 > - tint a side's screens (`ScreenTint`);
 > - change the voice a unit speaks with (`VoiceOverride`).
 
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+<!-- holds from 3.6.0.388 up to 5.1.0.0 -->
 
-> **In 3.6–4.20**
+> **In 3.6–4.21**
 >
 > - play, stop, pause and advance a unit's animations (`PlayAnimation`, `StopAnimation`, `PauseAnimation`, `AnimationAdvanced`);
 > - fade a unit or a side's minions (`FadeTo`, `FadeRemoved`, `FadeMinions`);
 > - set how each nexus looks (`NexusIdle`, `NexusSkin`);
 > - tint a side's screens (`ScreenTint`);
 > - change the voice a unit speaks with (`VoiceOverride`).
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
+>
+> `UnitFaded` fades a unit as well, and `FadeRemoved` does not undo it.
 
 <!-- messages -->

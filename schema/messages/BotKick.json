@@ -258,7 +258,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 222,
       "direction": "serverToClient",
@@ -272,6 +272,40 @@
             "5": {
               "name": "leave",
               "note": "Leave the match at once, as one abandoning it, with nothing shown, sending Exit as it goes."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 243,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "action",
+          "type": "u32",
+          "note": "What to do. A client acts on 5 only.",
+          "values": {
+            "5": {
+              "name": "leave",
+              "note": "Leave the match at once, as one abandoning it, with nothing shown, sending Exit as it goes."
+            }
+          },
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
             }
           }
         }

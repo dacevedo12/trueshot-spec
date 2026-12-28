@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CastSpell",
+  "version": "4.21.0.379",
+  "note": "A cast aimed at a unit rather than at ground.",
+  "bytes": "de00 74060040 030072728ffa727276fac250a4a4c2f4a4a41cbdededdbf6",
+  "fields": {
+    "command": 222,
+    "netId": 1073743476,
+    "end": {
+      "x": 676,
+      "z": 896
+    },
+    "at": {
+      "x": 676,
+      "z": 896
+    },
+    "target": 1073743476,
+    "slot": 6,
+    "fromSummonerSlots": 0,
+    "fromHud": 0
+  }
+}

@@ -1105,7 +1105,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 87,
       "direction": "clientToServer",
@@ -1151,6 +1151,120 @@
             },
             "6": {
               "name": "comeHere"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 285,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "A network object the mark is on, or zero where it is on open ground.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-117"
+              }
+            }
+          }
+        },
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-19"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where on the map, along one ground axis, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where on the map, along the other ground axis, in world units."
+            }
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "Which mark it is. A client sends any of the seven listed, and 1 where the mark shows a direction of attack.",
+          "values": {
+            "0": {
+              "name": "here"
+            },
+            "1": {
+              "name": "attackDirection"
+            },
+            "2": {
+              "name": "danger"
+            },
+            "3": {
+              "name": "targetUnaccountedFor"
+            },
+            "4": {
+              "name": "onMyWay"
+            },
+            "5": {
+              "name": "fallBack"
+            },
+            "6": {
+              "name": "comeHere"
+            }
+          },
+          "selector": {
+            "bit": 2,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-105"
+              },
+              "1": {
+                "is": 0
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "byte-106"
+              },
+              "4": {
+                "recipe": "byte-107"
+              },
+              "5": {
+                "recipe": "byte-108"
+              },
+              "6": {
+                "is": 2
+              },
+              "7": {
+                "is": 255
+              }
             }
           }
         }

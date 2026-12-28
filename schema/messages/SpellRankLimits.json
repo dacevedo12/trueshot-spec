@@ -71,7 +71,7 @@
     },
     {
       "from": "3.13.0.399",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 273,
       "direction": "serverToClient",
@@ -98,6 +98,92 @@
             "note": "A champion level."
           },
           "note": "Six per slot, slot 0 first: the level a champion needs to raise that spell from rank 0, 1, 2, 3, 4 and 5 in turn."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 192,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "levels",
+          "type": "array",
+          "note": "The levels of slots 0 to 3 in turn.",
+          "items": {
+            "name": "level",
+            "type": "record",
+            "selectors": 1,
+            "fields": [
+              {
+                "name": "slotLevels",
+                "type": "array",
+                "note": "The level a champion needs to raise that spell from rank 0, 1, 2, 3, 4 and 5 in turn.",
+                "items": {
+                  "name": "item",
+                  "type": "u8"
+                },
+                "selector": {
+                  "bit": 0,
+                  "width": 1,
+                  "values": {
+                    "0": {
+                      "recipe": "row-26"
+                    },
+                    "1": {
+                      "is": [0, 0, 0, 0, 0, 0]
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": [
+                  {
+                    "slotLevels": [0, 0, 0, 0, 0, 0]
+                  },
+                  {
+                    "slotLevels": [0, 0, 0, 0, 0, 0]
+                  },
+                  {
+                    "slotLevels": [0, 0, 0, 0, 0, 0]
+                  },
+                  {
+                    "slotLevels": [0, 0, 0, 0, 0, 0]
+                  }
+                ]
+              },
+              "1": {
+                "recipe": "row-27"
+              }
+            }
+          }
+        },
+        {
+          "name": "maxRanks",
+          "type": "u32",
+          "note": "The highest rank of the spells in slots 0 to 3, a byte each, slot 0 in the lowest. A client shows zero as one.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "word-92"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

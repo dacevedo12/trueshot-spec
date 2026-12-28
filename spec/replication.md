@@ -6,9 +6,9 @@
 >
 > How the values of the units a client can see reach it.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–4.21**
 >
 > With `Replication` a server states what has changed about the units a client can see: for each unit, the groups of values it carries and which values of each follow. What the values are follows from the unit.
 
@@ -71,9 +71,9 @@
 >
 > Each value is a 32-bit float or a 32-bit unsigned integer, and travels as it stands.
 
-<!-- holds from 3.04.0.78 up to 4.21.0.0 -->
+<!-- holds from 3.04.0.78 up to 5.1.0.0 -->
 
-> **In 3.04–4.20**
+> **In 3.04–4.21**
 >
 > The groups follow in the order 0, 1, 2, 3, 5 and then 4. In front of each
 > group's values stands their length together, in bytes.
@@ -109,51 +109,51 @@ unit it names answers to.
 >
 > A prop answers to no table.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > Props answer to a table of their own as well.
 
 Which table a unit answers to follows from the message that put it on the field (see [Units](units.md)).
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A pet and a unit made by `SpawnUnit`, a ward among them, answer to the table of a minion. A unit made by `CreateFollower` has no table.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.96 up to 1.0.0.127,
      from 1.0.0.140 up to 1.0.0.141, from 3.10.0.237 up to 3.11.0.306,
-     from 4.4.0.1858 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.4–4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.4–4.21**
 >
 > A building, which no message creates, answers to the building table.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
      from 1.0.0.96 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
-     from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 4.21.0.0 -->
+     from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.17–4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.96–1.0.0.126, 1.0.0.140, 3.10, 4.17–4.21**
 >
 > The building table is the same on every map.
 
-<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.119 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.20**
+> **In 1.0.0.119–4.21**
 >
 > A server states a building's health as it changes. An inhibitor's full health is 4000 and a nexus's 5500; on maps 4 and 10 they are 3000 and 5000. A spawn point's stays at 100000000.
 
-<!-- holds from 1.0.0.143 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.143 up to 5.1.0.0 -->
 
-> **In 1.0.0.143–4.20**
+> **In 1.0.0.143–4.21**
 >
 > A building starts out proof against harm, with group 5 holding 0 and 0x1800000: no one is allowed to aim at it. As an inhibitor or a nexus opens to attack, a server clears its proof and sends 1 and 0x2000000 in group 5. As it falls, `BuildingDied` goes out first, and then health 0, the proof set and group 5 as at the start.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–4.21**
 >
 > ## Which batches a client takes
 
@@ -163,9 +163,9 @@ Which table a unit answers to follows from the message that put it on the field 
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > Which batches of values a client takes, and how it answers them.
 
@@ -186,9 +186,9 @@ Which table a unit answers to follows from the message that put it on the field 
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > `TransientAck` carries a client's answer to a batch. A client sends one answer for each batch it answers, in the order the batches came, including a batch that repeats the `syncId` of the batch before it. [Ordering](ordering.md) says which batches a client takes, and what that requires of a server.
 
@@ -210,9 +210,9 @@ Which table a unit answers to follows from the message that put it on the field 
 >
 > A client answers a batch with `TransientAck` only where it holds every unit the batch names, whether or not it took the values.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.126, 4.17–4.20**
+> **In 0.9.25.24–1.0.0.126, 4.17–4.21**
 >
 > A client takes a batch on the clock, events and transient channels alike.
 
@@ -221,9 +221,9 @@ Which table a unit answers to follows from the message that put it on the field 
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.17, 4.20–4.21**
 >
 > A client answers a batch as soon as it arrives, within the spawn run or not.
 
@@ -254,9 +254,9 @@ numbered from 0.
 >
 > Each row also gives the type a value is written in.
 
-<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.119 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.20**
+> **In 1.0.0.119–4.21**
 >
 > A percent is written as a fraction: 0.1 is ten percent. Experience is all a champion has gained since the match began, and goes on growing past the last level.
 
@@ -268,17 +268,17 @@ numbered from 0.
 > The damage shown beside a champion's portrait does not follow the damage stated. A client takes the damage the champion's own data gives for its level, adds the flat modifier, and multiplies by one plus the percent modifier.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306,
-     from 4.4.0.1858 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 3.10, 4.4–4.20**
+> **In 3.10, 4.4–4.21**
 >
 > Each row also gives the shape a sending end writes the value in.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14,
      from 0.9.25.24 up to 1.0.0.61,
-     from 1.0.0.96 up to 4.21.0.0 -->
+     from 1.0.0.96 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–4.21**
 >
 > ## A champion
 
@@ -1250,7 +1250,7 @@ numbered from 0.
 > | 3     | 13       | Level                                                                                                                                    | counted  |
 > | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                                                    | counted  |
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
 
 > **In 4.20**
 >
@@ -1300,6 +1300,55 @@ numbered from 0.
 >
 > A server leaves bits 6 and 7 out for a champion that evolves no spell.
 
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> | Group | Bits     | Value                                                                                                                                    | Shape    |
+> | ----- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+> | 0     | 0        | Gold in hand                                                                                                                             | measured |
+> | 0     | 1        | Gold earned in all                                                                                                                       | measured |
+> | 0     | 2 to 3   | Which of the champion's slots can be cast from, as a set of bits over two words                                                          | counted  |
+> | 0     | 4        | Points held for evolving a spell                                                                                                         | counted  |
+> | 0     | 5        | Which spells have evolved, as a set of bits                                                                                              | counted  |
+> | 0     | 6 to 25  | What the spell in one slot costs                                                                                                         | measured |
+> | 1     | 0 to 4   | What the champion is doing, and four things it is proof against                                                                          | counted  |
+> | 1     | 5        | Damage it deals by striking                                                                                                              | measured |
+> | 1     | 6        | Damage its spells deal before modifiers                                                                                                  | measured |
+> | 1     | 7        | How often it turns a blow aside                                                                                                          | measured |
+> | 1     | 8        | How often it strikes critically                                                                                                          | measured |
+> | 1     | 9        | Armour                                                                                                                                   | measured |
+> | 1     | 10       | Spell resistance                                                                                                                         | measured |
+> | 1     | 11 to 12 | How fast health and resource return                                                                                                      | measured |
+> | 1     | 13       | How far it strikes from                                                                                                                  | measured |
+> | 1     | 14 to 16 | Flat and percent modifiers on the damage it strikes with, then the flat modifier on its spells' damage                                   | measured |
+> | 1     | 17 to 18 | Flat and percent reduction of the spell damage it takes                                                                                  | measured |
+> | 1     | 19       | A multiplier on how fast it strikes                                                                                                      | measured |
+> | 1     | 20       | A flat addition to how far from the champion an aimed spell's point is allowed to land                                                   | measured |
+> | 1     | 21       | A modifier on its cooldowns                                                                                                              | measured |
+> | 1     | 22       | When its passive's cooldown ends, as a moment on the match clock                                                                         | measured |
+> | 1     | 23       | How long its passive's cooldown lasts in all                                                                                             | measured |
+> | 1     | 24 to 25 | How much armour it cuts through, flat then as the share left standing                                                                    | measured |
+> | 1     | 26 to 27 | How much spell resistance it cuts through, flat then as the share left standing                                                          | measured |
+> | 1     | 28       | Life steal                                                                                                                               | measured |
+> | 1     | 29       | Spell vamp                                                                                                                               | measured |
+> | 1     | 30       | Crowd-control reduction                                                                                                                  | measured |
+> | 2     | 0 to 1   | How much more armour and spell resistance it cuts through, as the share left standing                                                    | measured |
+> | 3     | 0 to 1   | Health and resource as they stand                                                                                                        | measured |
+> | 3     | 2 to 3   | Health and resource at their greatest                                                                                                    | measured |
+> | 3     | 4        | Experience                                                                                                                               | measured |
+> | 3     | 5 to 9   | How long it lives, as it stands and at its greatest, and the count of that, then flat and percent additions to how far the champion sees | measured |
+> | 3     | 10       | How fast it moves                                                                                                                        | measured |
+> | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                                                   | measured |
+> | 3     | 13       | Level                                                                                                                                    | counted  |
+> | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                                                    | counted  |
+>
+> Bit n of the word at bit 2 stands for slot n, and bit n of the word at bit 3 for slot 32 + n: set where the champion can cast from the slot. A server sets slots 0 to 3 as the champion learns the spell in each, slots 4 and 5 for the summoner spells, and slots 6 to 13 while the item of each can be used. It leaves slot 14 clear and sets every slot from 15 to 60. Slot 61 it sets or leaves clear, and it leaves 62 and 63 clear. A client casts no item or summoner spell whose bit is clear. [Sides and slots](values.md) numbers the slots.
+>
+> Bits 6 to 9 carry what the spells in slots 0 to 3 cost. A server sets bits 6 to 25 together and writes zero in bits 10 to 25.
+>
+> A server leaves bits 4 and 5 out for a champion that evolves no spell.
+
 <!-- holds from 1.0.0.96 up to 1.0.0.97 -->
 
 > **In 1.0.0.96**
@@ -1344,15 +1393,15 @@ numbered from 0.
 >
 > A champion's group 2 also carries two measured values, at bits 0 and 1. A server writes 1 in both.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > A server writes 1 in both values of group 2.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > ### What a client shows of a champion
 
@@ -1373,22 +1422,22 @@ numbered from 0.
 >   as a percent whatever its sign; bits 28 and 29 as life steal and spell vamp,
 >   and bit 30 as tenacity, each a fraction shown as a percent; bits 24 and 26 as flat penetration of armour and of spell resistance; and one less bits 25 and 27 as percent penetration of the same.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > The attack damage the panel under the portrait shows is the client's own figure for the champion's level, whatever bit 5 states, with group 1 bit 14 added to it and the sum multiplied by one plus bit 15.
 
 <!-- holds from 4.4.0.1858 up to 4.17.0.233,
-     from 4.18.0.271 up to 4.21.0.0 -->
+     from 4.18.0.271 up to 5.1.0.0 -->
 
-> **In 4.4–4.16, 4.18–4.20**
+> **In 4.4–4.16, 4.18–4.21**
 >
 > Until a champion's first batch arrives, the panel shows figures the client holds for that champion. Once one arrives, it shows the values batches carry, and armour, spell resistance, ability power and movement speed read 0 where no batch has carried them.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > Each percent penetration field carries the share of armour or spell resistance left standing, 1 where nothing is cut through.
 >
@@ -1420,9 +1469,9 @@ numbered from 0.
 >
 > Until a champion's first batch arrives, the panel shows figures the client holds for that champion. Once one arrives, it shows the values batches carry, and armour, spell resistance, ability power and movement speed read 0 where no batch has carried them. A client takes the four percent penetration values as zero until a batch sets them, and its panel then shows full penetration. A server sends all four in the first batch, 1 where the champion has none.
 
-<!-- holds from 4.18.0.271 up to 4.21.0.0 -->
+<!-- holds from 4.18.0.271 up to 5.1.0.0 -->
 
-> **In 4.18–4.20**
+> **In 4.18–4.21**
 >
 > A client shows, for a champion:
 >
@@ -1440,9 +1489,9 @@ numbered from 0.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14,
      from 0.9.25.24 up to 1.0.0.61,
-     from 1.0.0.96 up to 4.21.0.0 -->
+     from 1.0.0.96 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–4.21**
 >
 > ## A turret
 
@@ -1692,9 +1741,9 @@ numbered from 0.
 > | 3     | 5        | Its size                                                      | measured |
 > | 5     | 0 to 1   | Whether anything is allowed to aim at it, and which side is   | counted  |
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > | Group | Bits   | Value                                                         | Shape    |
 > | ----- | ------ | ------------------------------------------------------------- | -------- |
@@ -1708,17 +1757,17 @@ numbered from 0.
 > | 3     | 5      | Its size                                                      | measured |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is   | counted  |
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > Where a server raises the greatest health a turret can have, it raises its present health to the same value.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14,
      from 0.9.25.24 up to 1.0.0.61,
-     from 1.0.0.96 up to 4.21.0.0 -->
+     from 1.0.0.96 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.96–4.21**
 >
 > ## A minion, and a unit belonging to no side
 
@@ -1989,9 +2038,9 @@ numbered from 0.
 > | 3     | 3        | Its size                                                                                               | measured |
 > | 3     | 4 to 5   | Whether anything is allowed to aim at it, and which side is                                            | counted  |
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > | Group | Bits    | Value                                                                      | Shape    |
 > | ----- | ------- | -------------------------------------------------------------------------- | -------- |
@@ -2042,9 +2091,9 @@ numbered from 0.
 > Group 1 bits 23 to 31 name nothing.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61,
-     from 1.0.0.96 up to 4.21.0.0 -->
+     from 1.0.0.96 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.96–4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.96–4.21**
 >
 > ## A building
 
@@ -2105,9 +2154,9 @@ numbered from 0.
 > | 1     | 1      | Whether the building is proof against harm                  | u32   |
 > | 5     | 0 to 1 | Whether anything is allowed to aim at it, and which side is | u32   |
 
-<!-- holds from 3.04.0.78 up to 4.21.0.0 -->
+<!-- holds from 3.04.0.78 up to 5.1.0.0 -->
 
-> **In 3.04–4.20**
+> **In 3.04–4.21**
 >
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
@@ -2125,9 +2174,9 @@ numbered from 0.
 >
 > Inhibitors, nexuses and the buildings minions come from share one table.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > This table holds for inhibitors, nexuses and the spawn points of minions, named as [Objects and identifiers](objects.md#net-ids-of-what-a-map-holds) gives. Where a server replicates a map's buildings, it sends these two groups and nothing else. On map 8 it replicates none.
 >
@@ -2136,9 +2185,9 @@ numbered from 0.
 <!-- holds from 1.0.0.126 up to 1.0.0.127,
      from 1.0.0.140 up to 1.0.0.141,
      from 3.10.0.237 up to 3.11.0.306,
-     from 4.4.0.1858 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 1.0.0.140, 3.10, 4.4–4.20**
+> **In 1.0.0.126, 1.0.0.140, 3.10, 4.4–4.21**
 >
 > ## A prop
 
@@ -2196,9 +2245,9 @@ numbered from 0.
 > | 3     | 3      | Its size                                                    | measured |
 > | 3     | 4 to 5 | Whether anything is allowed to aim at it, and which side is | counted  |
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > | Group | Bits   | Value                                                       | Shape    |
 > | ----- | ------ | ----------------------------------------------------------- | -------- |
@@ -2213,9 +2262,9 @@ numbered from 0.
 <!-- holds from 3.10.0.237 up to 3.11.0.306,
      from 4.4.0.1858 up to 4.5.0.260,
      from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 3.10, 4.4, 4.17, 4.20**
+> **In 3.10, 4.4, 4.17, 4.20–4.21**
 >
 > A server MAY leave a prop's values unreplicated.
 
@@ -2225,9 +2274,9 @@ numbered from 0.
 >
 > ## Values stated by messages of their own
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > ## What a unit is doing
 
@@ -2249,9 +2298,9 @@ numbered from 0.
 >
 > The set of bits saying what a champion is doing is the first value of group 1. A champion free to move, strike and cast has 0x400007.
 
-<!-- holds from 4.15.0.238 up to 4.21.0.0 -->
+<!-- holds from 4.15.0.238 up to 5.1.0.0 -->
 
-> **In 4.15–4.20**
+> **In 4.15–4.21**
 >
 > The set of bits saying what a champion is doing is the first value of group 1. A champion free to move, strike and cast has 0x800007.
 
@@ -2308,9 +2357,9 @@ numbered from 0.
 >
 > The fourth of those values is life steal.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > The four values after that set say what a unit is proof against, each 1 where
 > it is: magic damage, all damage, physical damage and life steal, in that
@@ -2343,15 +2392,15 @@ numbered from 0.
 >
 > A client casts no spell, item or summoner spell whose bit is clear.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A unit whose character's data sets `AlwaysUpdatePAR` in its `Minion` section carries its two resource values as group 3 bits 0 and 1 instead: the rest of group 1 moves down two bits and the rest of group 3 up two.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > A champion, a minion and a turret all start at 0x800007, as does a champion brought back.
 >
@@ -2397,9 +2446,9 @@ numbered from 0.
 > | 13  | is not drawn                                     |
 > | 14  | has its particles drawn even where bit 13 is set |
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 4.17–4.20**
+> **In 1.0.0.126, 4.17–4.21**
 >
 > A client sends its player's `MoveOrder`s whatever the bits say, so a server MUST judge for itself whether the unit can carry one out.
 
@@ -2409,9 +2458,9 @@ numbered from 0.
 >
 > The value for which of its slots a champion can cast from starts with slots 0 to 3 clear, and a client casts from none that is clear. A server MUST state it before a champion can cast.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > The value for which sides can aim at a unit is one of these:
 >
@@ -2422,9 +2471,9 @@ numbered from 0.
 > | 0x1000000 | The unit's own side alone     |
 > | 0x1800000 | Nobody                        |
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 4.17–4.20**
+> **In 1.0.0.126, 4.17–4.21**
 >
 > A champion, a minion and a turret start as units both sides can aim at. A client takes any other value as 0x2000000.
 
@@ -2434,9 +2483,9 @@ numbered from 0.
 >
 > A nexus and an inhibitor start as buildings nobody can aim at, and stay so until a batch states otherwise.
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–4.21**
 >
 > ## Values stated outside a batch
 >
@@ -2512,9 +2561,9 @@ numbered from 0.
 > client fails on an `ExperienceGained` naming a unit it holds that is not a
 > champion, and a server MUST NOT send one.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > `ExperienceGained` grants nothing: it shows the amount as experience over the champion it names, and a client ignores one naming a unit it does not hold. A client fails on an `ExperienceGained` naming anything else it holds, and a server MUST NOT send one.
 
@@ -2522,9 +2571,9 @@ A server can send the gold a unit earns to another with `GoldRedirect`.
 
 A level gained is `LevelUp`.
 
-<!-- holds from 1.0.0.61 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.61 up to 5.1.0.0 -->
 
-> **In 1.0.0.61–4.20**
+> **In 1.0.0.61–4.21**
 >
 > A server sets a champion's tallies with `ChampionStats`.
 
@@ -2564,9 +2613,9 @@ A level gained is `LevelUp`.
 >
 > A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), change the sort of resource it has (`ResourceKindChanged`), set the highest level a champion reaches (`LevelCap`) and count scores and deeds (`ScoreAdded`, `StatisticIncremented`).
 
-<!-- holds from 4.3.0.495 up to 4.21.0.0 -->
+<!-- holds from 4.3.0.495 up to 5.1.0.0 -->
 
-> **In 4.3–4.20**
+> **In 4.3–4.21**
 >
 > A server can also add to a unit's shield (`ShieldAdded`), change how its health bar or resource bar is shown (`HealthBar`, `ResourceDisplay`), change the sort of resource it has (`ResourceKindChanged`), set the highest level a champion reaches (`LevelCap`), and count minions killed, scores and deeds (`MinionKillCount`, `ScoreAdded`, `StatisticIncremented`).
 

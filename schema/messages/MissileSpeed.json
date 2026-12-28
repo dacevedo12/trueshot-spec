@@ -25,7 +25,7 @@
     },
     {
       "from": "3.10.0.237",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 269,
       "direction": "serverToClient",
@@ -40,6 +40,87 @@
           "name": "delay",
           "type": "f32",
           "note": "When the change applies, in seconds from when the client created the missile. Each message replaces any change still to come."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 104,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "delay",
+          "type": "f32",
+          "note": "When the change applies, in seconds from when the client created the missile. Each message replaces any change still to come.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-15"
+              },
+              "1": {
+                "recipe": "word-16"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "is": -1
+              },
+              "4": {
+                "is": 1
+              },
+              "5": {
+                "recipe": "word-17"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-18"
+              }
+            }
+          }
+        },
+        {
+          "name": "speed",
+          "type": "f32",
+          "note": "What is added to the missile's speed, once, in world units a second. It has no effect on a missile that circles or hops from target to target, nor on one aimed at a unit whose spell gives it no acceleration.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-11"
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "word-12"
+              },
+              "4": {
+                "recipe": "word-13"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-14"
+              }
+            }
+          }
         }
       ]
     }

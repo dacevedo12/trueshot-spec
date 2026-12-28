@@ -1638,7 +1638,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 157,
       "direction": "serverToClient",
@@ -1683,6 +1683,146 @@
           "name": "targetableBy",
           "type": "u32",
           "note": "Unused; a server writes zero."
+        }
+      ],
+      "note": "It arrives on its own and also inside EnterSight. A client first removes an object holding the turret's net id that SoftReconnect has marked, whether or not the name matches a turret."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 231,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "targetableBy",
+          "type": "u32",
+          "note": "Unused; a server writes zero.",
+          "selector": {
+            "bit": 7,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 2
+              },
+              "1": {
+                "recipe": "number-232"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "recipe": "number-200"
+              },
+              "5": {
+                "recipe": "number-119"
+              },
+              "6": {
+                "is": 4294967295
+              },
+              "7": {
+                "recipe": "number-148"
+              }
+            }
+          }
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to, in a field of its own.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "byte-107"
+              },
+              "4": {
+                "recipe": "byte-105"
+              },
+              "5": {
+                "recipe": "byte-79"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "Which turret of the map this is, matched byte for byte against the turrets the map places; where it matches none, a client creates nothing.",
+          "selector": {
+            "bit": 4,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-95"
+              },
+              "1": {
+                "recipe": "text-68"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-117"
+              }
+            }
+          }
+        },
+        {
+          "name": "turret",
+          "type": "u32",
+          "note": "The name the turret answers to, so later messages can name it.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "targetable",
+          "type": "flag",
+          "note": "Unused; a server writes zero.",
+          "selector": {
+            "bit": 6,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "It arrives on its own and also inside EnterSight. A client first removes an object holding the turret's net id that SoftReconnect has marked, whether or not the name matches a turret."

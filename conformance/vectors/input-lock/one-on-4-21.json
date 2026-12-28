@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "InputLock",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "2b01 00000000 08ee",
+  "fields": {
+    "command": 299,
+    "netId": 0,
+    "category": 4,
+    "locked": 1
+  }
+}

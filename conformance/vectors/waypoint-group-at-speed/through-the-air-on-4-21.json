@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "WaypointGroupAtSpeed",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "d700 00000000 504d46e05faf649b5983aba8ababb198ababa8a83ccd4098b3e6a598a7abababababababababababababababababababa7e35fe15f39655b",
+  "fields": {
+    "command": 215,
+    "netId": 0,
+    "syncId": 410211227,
+    "movementCount": 1,
+    "movements": [
+      {
+        "header": {
+          "hasTeleportToken": 0,
+          "pointCount": 2
+        },
+        "path": {
+          "unit": 1073743476,
+          "teleportToken": null,
+          "terms": {
+            "speed": 1000,
+            "gravity": 3,
+            "fromX": 730.3610229492188,
+            "fromZ": 1038.530517578125,
+            "keepFacing": 1,
+            "unused": "000000",
+            "follows": 0,
+            "followDistance": 0,
+            "followBackDistance": 0,
+            "followTime": 0
+          },
+          "flags": [
+            {
+              "xIsStep": 1,
+              "zIsStep": 0
+            }
+          ],
+          "firstX": -3314,
+          "firstZ": -3186,
+          "steps": [
+            {
+              "xStep": 92,
+              "xWhole": null,
+              "zStep": null,
+              "zWhole": -2959
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

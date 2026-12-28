@@ -359,7 +359,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 58,
       "direction": "clientToServer",
@@ -369,6 +369,35 @@
           "name": "target",
           "type": "u32",
           "note": "The unit to use."
+        }
+      ],
+      "note": "A client sends it as its player right-clicks a unit that its own character data lets that player use and that is off its use cooldown. A client also sends it as a unit changes side (TeamChanged): for each unit it holds whose target that unit is, naming it in target and the attacking unit in the header, whether usable or not, and clears that target."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 134,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit to use.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A client sends it as its player right-clicks a unit that its own character data lets that player use and that is off its use cooldown. A client also sends it as a unit changes side (TeamChanged): for each unit it holds whose target that unit is, naming it in target and the attacking unit in the header, whether usable or not, and clears that target."

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EnterLocalSight",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "6d00 dbc610ff 0532",
+  "fields": {
+    "command": 109,
+    "netId": 4279289563,
+    "carried": 0,
+    "state": {
+      "messages": "",
+      "vitals": null
+    }
+  }
+}

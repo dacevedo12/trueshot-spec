@@ -12133,7 +12133,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 84,
       "direction": "serverToClient",
@@ -12362,6 +12362,1581 @@
               },
               "1": {
                 "name": "yes"
+              }
+            }
+          }
+        }
+      ],
+      "note": "It also says which map to load, who is at the match, and everything else settled before play."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 3,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 7,
+      "fields": [
+        {
+          "name": "otherTeamName",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "What the other side is called, under the same terms.",
+          "selector": {
+            "bit": 20,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-4"
+              },
+              "1": {
+                "recipe": "text-5"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-6"
+              }
+            }
+          }
+        },
+        {
+          "name": "otherTeamTag",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The short form of that one.",
+          "selector": {
+            "bit": 22,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-7"
+              },
+              "1": {
+                "recipe": "text-8"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-9"
+              }
+            }
+          }
+        },
+        {
+          "name": "teamName",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "What one side is called where it plays as a standing team.",
+          "selector": {
+            "bit": 16,
+            "width": 2,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "text-10"
+              },
+              "2": {
+                "recipe": "text-11"
+              },
+              "3": {
+                "recipe": "text-12"
+              }
+            }
+          }
+        },
+        {
+          "name": "teamTag",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The short form of that name.",
+          "selector": {
+            "bit": 18,
+            "width": 2,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "text-13"
+              },
+              "2": {
+                "recipe": "text-14"
+              },
+              "3": {
+                "recipe": "text-15"
+              }
+            }
+          }
+        },
+        {
+          "name": "metricsPort",
+          "type": "u16",
+          "note": "Which port it reaches that at.",
+          "selector": {
+            "bit": 28,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-17"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "number-18"
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "recipe": "number-19"
+              },
+              "6": {
+                "recipe": "number-20"
+              },
+              "7": {
+                "is": 65535
+              }
+            }
+          }
+        },
+        {
+          "name": "notes",
+          "type": "record",
+          "selectors": 2,
+          "selector": {
+            "bit": 45,
+            "width": 1,
+            "values": {
+              "0": {
+                "part": true
+              },
+              "1": {
+                "is": {
+                  "tipColour": 0,
+                  "tipDuration": 0,
+                  "tip": 0,
+                  "loadingTips": 0,
+                  "playingTips": 0,
+                  "debug": 0,
+                  "reporting": 0,
+                  "tips": 0
+                }
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "tipColour",
+              "type": "i8",
+              "note": "Which colouring it shows it in, one of the colourings the client's own data defines. Any other value makes the note invalid, as for tipDuration.",
+              "selector": {
+                "bit": 3,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-19"
+                  },
+                  "1": {
+                    "is": 1
+                  },
+                  "2": {
+                    "recipe": "byte-20"
+                  },
+                  "3": {
+                    "recipe": "byte-21"
+                  },
+                  "4": {
+                    "is": 0
+                  },
+                  "5": {
+                    "is": -1
+                  },
+                  "6": {
+                    "recipe": "byte-22"
+                  },
+                  "7": {
+                    "is": 2
+                  }
+                }
+              }
+            },
+            {
+              "name": "tipDuration",
+              "type": "i8",
+              "note": "How long the note shows: 1 is 10 seconds; no other value is defined. Any other value makes the note invalid; a client then clears the tips bit and returns the value negated in ClientReady, 0 as -128.",
+              "selector": {
+                "bit": 6,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-23"
+                  },
+                  "1": {
+                    "recipe": "byte-24"
+                  },
+                  "2": {
+                    "is": 2
+                  },
+                  "3": {
+                    "recipe": "byte-25"
+                  },
+                  "4": {
+                    "is": 0
+                  },
+                  "5": {
+                    "recipe": "byte-26"
+                  },
+                  "6": {
+                    "is": -1
+                  },
+                  "7": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "tip",
+              "type": "i8",
+              "note": "Which note the client shows before play. A number past the client's notes counts round from the first.",
+              "selector": {
+                "bit": 0,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-27"
+                  },
+                  "1": {
+                    "is": 1
+                  },
+                  "2": {
+                    "is": -1
+                  },
+                  "3": {
+                    "recipe": "byte-1"
+                  },
+                  "4": {
+                    "recipe": "byte-2"
+                  },
+                  "5": {
+                    "is": 2
+                  },
+                  "6": {
+                    "is": 0
+                  },
+                  "7": {
+                    "recipe": "byte-3"
+                  }
+                }
+              }
+            },
+            {
+              "name": "loadingTips",
+              "type": "flag",
+              "note": "Set to show the note on the loading screen.",
+              "selector": {
+                "bit": 11,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "playingTips",
+              "type": "flag",
+              "note": "Set to show the note in play.",
+              "selector": {
+                "bit": 12,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "debug",
+              "type": "flag",
+              "note": "Set to cycle through every note.",
+              "selector": {
+                "bit": 13,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "reporting",
+              "type": "flag",
+              "note": "A client only returns it in ClientReady.",
+              "selector": {
+                "bit": 10,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "tips",
+              "type": "flag",
+              "note": "Set to show notes at all. A note shows only where loadingTips or playingTips is set too.",
+              "selector": {
+                "bit": 9,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "is": 0
+                  },
+                  "1": {
+                    "is": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "altReportingPort",
+          "type": "u16",
+          "note": "Which port it reaches that at.",
+          "selector": {
+            "bit": 42,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 2
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "recipe": "number-21"
+              },
+              "3": {
+                "is": 0
+              },
+              "4": {
+                "recipe": "number-22"
+              },
+              "5": {
+                "recipe": "number-23"
+              },
+              "6": {
+                "is": 65535
+              },
+              "7": {
+                "recipe": "number-24"
+              }
+            }
+          }
+        },
+        {
+          "name": "disabledItems",
+          "type": "array",
+          "note": "One item, by the number the client knows it as.",
+          "items": {
+            "name": "item",
+            "type": "u32"
+          },
+          "selector": {
+            "bit": 49,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": [
+                  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+                  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+                  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+                ]
+              },
+              "1": {
+                "recipe": "row-1"
+              }
+            }
+          }
+        },
+        {
+          "name": "features",
+          "type": "u64",
+          "note": "Which parts of the match are turned on, one bit each from the lowest: 0 balancing votes, 1 the new options menu, 2 the old options menu, 3 quick chat, 4 warning of missiles from unseen ground, 5 animated cursors, 6 shop undo, 8 marking the targets of line missiles, 9 marking a champion under another's control, 10 the alternative bounty rules, 12 turret range indicators, 14 particles named per look, 15 network figures, 16 hardware figures, 17 lag figures, 18 a newer reporting library, 19 logging the server's address, 20 jungle timers, 21 route figures, 24 keeping a recorded match's clock in step, 26 the active-item display, 27 the minion farming bounty, 28 teleporting to fallen turrets, 29 unshared character states, 30 sight between any units, 31 the old outline under the pointer, 32 the new inventory display. Bits 7, 11, 13, 22, 23, 25 and 33 to 63 change nothing.",
+          "selector": {
+            "bit": 46,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": "1"
+              },
+              "1": {
+                "recipe": "number-26"
+              },
+              "2": {
+                "recipe": "number-27"
+              },
+              "3": {
+                "is": "2"
+              },
+              "4": {
+                "recipe": "number-28"
+              },
+              "5": {
+                "is": "18446744073709551615"
+              },
+              "6": {
+                "is": "0"
+              },
+              "7": {
+                "recipe": "number-29"
+              }
+            }
+          }
+        },
+        {
+          "name": "reportingHost",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "Where a client reports how the match went.",
+          "selector": {
+            "bit": 31,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-16"
+              },
+              "1": {
+                "recipe": "text-17"
+              },
+              "2": {
+                "recipe": "text-18"
+              },
+              "3": {
+                "is": ""
+              }
+            }
+          }
+        },
+        {
+          "name": "reportingMessages",
+          "type": "bytes",
+          "note": "The reports a client sends that are wanted, a byte each, by number from 0 to 17. A larger number has no defined effect.",
+          "selector": {
+            "bit": 50,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "bytes-1"
+              },
+              "1": {
+                "is": ""
+              }
+            }
+          }
+        },
+        {
+          "name": "platform",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "Which platform the match belongs to.",
+          "selector": {
+            "bit": 13,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-19"
+              },
+              "1": {
+                "recipe": "text-20"
+              },
+              "2": {
+                "recipe": "text-21"
+              },
+              "3": {
+                "is": ""
+              }
+            }
+          }
+        },
+        {
+          "name": "variants",
+          "type": "array",
+          "items": {
+            "name": "entry",
+            "type": "record",
+            "selectors": 1,
+            "fields": [
+              {
+                "name": "variant",
+                "type": "string",
+                "encoding": "utf8",
+                "note": "One variation.",
+                "selector": {
+                  "bit": 0,
+                  "width": 2,
+                  "values": {
+                    "0": {
+                      "recipe": "text-22"
+                    },
+                    "1": {
+                      "recipe": "text-23"
+                    },
+                    "2": {
+                      "recipe": "text-2"
+                    },
+                    "3": {
+                      "is": ""
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "selector": {
+            "bit": 15,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": []
+              },
+              "1": {
+                "recipe": "list-1"
+              }
+            }
+          }
+        },
+        {
+          "name": "metricsPath",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "What it asks for there.",
+          "selector": {
+            "bit": 26,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-24"
+              },
+              "1": {
+                "recipe": "text-25"
+              },
+              "2": {
+                "recipe": "text-26"
+              },
+              "3": {
+                "is": ""
+              }
+            }
+          }
+        },
+        {
+          "name": "altReportingPath",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "What it asks for there.",
+          "selector": {
+            "bit": 40,
+            "width": 2,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "text-27"
+              },
+              "2": {
+                "recipe": "text-28"
+              },
+              "3": {
+                "recipe": "text-29"
+              }
+            }
+          }
+        },
+        {
+          "name": "altReportingHost",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "A second such place.",
+          "selector": {
+            "bit": 38,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-30"
+              },
+              "1": {
+                "is": ""
+              },
+              "2": {
+                "recipe": "text-31"
+              },
+              "3": {
+                "recipe": "text-32"
+              }
+            }
+          }
+        },
+        {
+          "name": "build",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "Which build the server serves, as in \"Version 1.2.3.4 [PUBLIC]\", at most 511 characters.",
+          "selector": {
+            "bit": 9,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-33"
+              },
+              "1": {
+                "is": ""
+              },
+              "2": {
+                "recipe": "text-34"
+              },
+              "3": {
+                "recipe": "text-35"
+              }
+            }
+          }
+        },
+        {
+          "name": "reportingPort",
+          "type": "u16",
+          "note": "Which port it reaches that at.",
+          "selector": {
+            "bit": 35,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-52"
+              },
+              "2": {
+                "recipe": "number-53"
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "recipe": "number-54"
+              },
+              "5": {
+                "recipe": "number-55"
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "is": 65535
+              }
+            }
+          }
+        },
+        {
+          "name": "map",
+          "type": "i32",
+          "note": "Which map to load. spec/space.md keys the path origins by the same maps.",
+          "selector": {
+            "bit": 5,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-56"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "recipe": "number-57"
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "recipe": "number-58"
+              },
+              "5": {
+                "recipe": "number-59"
+              },
+              "6": {
+                "is": -1
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "seats",
+          "type": "array",
+          "items": {
+            "name": "entry",
+            "type": "record",
+            "selectors": 5,
+            "fields": [
+              {
+                "name": "side",
+                "type": "u32",
+                "note": "The side the seat is on, or zero where it stands empty.",
+                "selector": {
+                  "bit": 14,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "number-60"
+                    },
+                    "1": {
+                      "recipe": "number-61"
+                    },
+                    "2": {
+                      "recipe": "number-62"
+                    },
+                    "3": {
+                      "is": 0
+                    },
+                    "4": {
+                      "recipe": "number-63"
+                    },
+                    "5": {
+                      "is": 4294967295
+                    },
+                    "6": {
+                      "is": 2
+                    },
+                    "7": {
+                      "is": 1
+                    }
+                  }
+                }
+              },
+              {
+                "name": "otherSummoner",
+                "type": "u32",
+                "note": "The spell in the other.",
+                "selector": {
+                  "bit": 9,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "number-15"
+                    },
+                    "1": {
+                      "is": 0
+                    },
+                    "2": {
+                      "recipe": "number-64"
+                    },
+                    "3": {
+                      "recipe": "number-65"
+                    },
+                    "4": {
+                      "is": 4294967295
+                    },
+                    "5": {
+                      "recipe": "number-66"
+                    },
+                    "6": {
+                      "is": 1
+                    },
+                    "7": {
+                      "is": 2
+                    }
+                  }
+                }
+              },
+              {
+                "name": "botDifficulty",
+                "type": "i32",
+                "note": "How well it plays where nobody holds it: 0 beginner, 1 intermediate, 2 advanced, 3 top, 4 tutorial, 5 intro. A client picks a bot's two summoner spells by it and the match's mode.",
+                "selector": {
+                  "bit": 26,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "is": 2
+                    },
+                    "1": {
+                      "recipe": "number-67"
+                    },
+                    "2": {
+                      "is": 1
+                    },
+                    "3": {
+                      "recipe": "number-68"
+                    },
+                    "4": {
+                      "is": -1
+                    },
+                    "5": {
+                      "recipe": "number-53"
+                    },
+                    "6": {
+                      "is": 0
+                    },
+                    "7": {
+                      "recipe": "number-54"
+                    }
+                  }
+                }
+              },
+              {
+                "name": "level",
+                "type": "u16",
+                "note": "The level the seat holder has reached across matches.",
+                "selector": {
+                  "bit": 3,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "number-69"
+                    },
+                    "1": {
+                      "is": 1
+                    },
+                    "2": {
+                      "recipe": "number-70"
+                    },
+                    "3": {
+                      "recipe": "number-71"
+                    },
+                    "4": {
+                      "is": 0
+                    },
+                    "5": {
+                      "is": 65535
+                    },
+                    "6": {
+                      "recipe": "number-72"
+                    },
+                    "7": {
+                      "is": 2
+                    }
+                  }
+                }
+              },
+              {
+                "name": "allyBadge",
+                "type": "u8",
+                "note": "The badge a card shows where this is nonzero and the viewing client is on the seat's side or on neither side, and only where it is one of the badges the client knows; otherwise that card shows no badge.",
+                "selector": {
+                  "bit": 32,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "is": 2
+                    },
+                    "1": {
+                      "is": 1
+                    },
+                    "2": {
+                      "recipe": "byte-48"
+                    },
+                    "3": {
+                      "is": 0
+                    },
+                    "4": {
+                      "recipe": "byte-49"
+                    },
+                    "5": {
+                      "recipe": "byte-50"
+                    },
+                    "6": {
+                      "is": 255
+                    },
+                    "7": {
+                      "recipe": "byte-51"
+                    }
+                  }
+                }
+              },
+              {
+                "name": "botSkin",
+                "type": "i32",
+                "note": "Which look it wears where nobody holds it.",
+                "selector": {
+                  "bit": 23,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "number-73"
+                    },
+                    "1": {
+                      "recipe": "number-74"
+                    },
+                    "2": {
+                      "recipe": "number-75"
+                    },
+                    "3": {
+                      "is": 0
+                    },
+                    "4": {
+                      "is": 2
+                    },
+                    "5": {
+                      "is": -1
+                    },
+                    "6": {
+                      "is": 1
+                    },
+                    "7": {
+                      "recipe": "number-76"
+                    }
+                  }
+                }
+              },
+              {
+                "name": "enemyBadge",
+                "type": "u8",
+                "note": "The badge a card shows in every other case, an ally badge of zero among them, where this is nonzero and one of those badges.",
+                "selector": {
+                  "bit": 35,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "byte-52"
+                    },
+                    "1": {
+                      "is": 255
+                    },
+                    "2": {
+                      "recipe": "byte-53"
+                    },
+                    "3": {
+                      "recipe": "byte-54"
+                    },
+                    "4": {
+                      "is": 0
+                    },
+                    "5": {
+                      "is": 1
+                    },
+                    "6": {
+                      "recipe": "byte-55"
+                    },
+                    "7": {
+                      "is": 2
+                    }
+                  }
+                }
+              },
+              {
+                "name": "player",
+                "type": "i64",
+                "note": "Which player holds the place, or -1 where no player does: a bot's seat, or an empty one. It has a player identifier's width.",
+                "selector": {
+                  "bit": 0,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "number-77"
+                    },
+                    "1": {
+                      "is": "1"
+                    },
+                    "2": {
+                      "is": "-1"
+                    },
+                    "3": {
+                      "recipe": "number-78"
+                    },
+                    "4": {
+                      "recipe": "number-79"
+                    },
+                    "5": {
+                      "is": "2"
+                    },
+                    "6": {
+                      "is": "0"
+                    },
+                    "7": {
+                      "recipe": "number-80"
+                    }
+                  }
+                }
+              },
+              {
+                "name": "summoner",
+                "type": "u32",
+                "note": "The spell in one of the seat's summoner slots, as the name hash of the spell; drawn as its icon on the loading screen. It has no effect on a bot's seat.",
+                "selector": {
+                  "bit": 6,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "number-81"
+                    },
+                    "1": {
+                      "recipe": "number-35"
+                    },
+                    "2": {
+                      "is": 2
+                    },
+                    "3": {
+                      "recipe": "number-82"
+                    },
+                    "4": {
+                      "is": 0
+                    },
+                    "5": {
+                      "recipe": "number-83"
+                    },
+                    "6": {
+                      "is": 4294967295
+                    },
+                    "7": {
+                      "is": 1
+                    }
+                  }
+                }
+              },
+              {
+                "name": "standing",
+                "type": "string",
+                "encoding": "utf8",
+                "note": "What the seat's standing across matches is called. UNRANKED and BRONZE, in any letter case, give the card no frame.",
+                "selector": {
+                  "bit": 21,
+                  "width": 2,
+                  "values": {
+                    "0": {
+                      "recipe": "text-36"
+                    },
+                    "1": {
+                      "recipe": "text-37"
+                    },
+                    "2": {
+                      "recipe": "text-38"
+                    },
+                    "3": {
+                      "is": ""
+                    }
+                  }
+                }
+              },
+              {
+                "name": "icon",
+                "type": "i32",
+                "note": "Which profile icon the client shows on the seat's loading-screen card; one with no art shows icon 0's. A bot's card shows a fixed icon of the client's own instead.",
+                "selector": {
+                  "bit": 29,
+                  "width": 3,
+                  "values": {
+                    "0": {
+                      "recipe": "number-45"
+                    },
+                    "1": {
+                      "recipe": "number-44"
+                    },
+                    "2": {
+                      "is": 2
+                    },
+                    "3": {
+                      "recipe": "number-43"
+                    },
+                    "4": {
+                      "is": 1
+                    },
+                    "5": {
+                      "recipe": "number-87"
+                    },
+                    "6": {
+                      "is": -1
+                    },
+                    "7": {
+                      "is": 0
+                    }
+                  }
+                }
+              },
+              {
+                "name": "botName",
+                "type": "string",
+                "encoding": "utf8",
+                "note": "What the seat is called where nobody holds it. A client shows its own name for a bot of the champion instead.",
+                "selector": {
+                  "bit": 17,
+                  "width": 2,
+                  "values": {
+                    "0": {
+                      "recipe": "text-24"
+                    },
+                    "1": {
+                      "is": ""
+                    },
+                    "2": {
+                      "recipe": "text-39"
+                    },
+                    "3": {
+                      "recipe": "text-40"
+                    }
+                  }
+                }
+              },
+              {
+                "name": "botAsset",
+                "type": "string",
+                "encoding": "utf8",
+                "note": "The name the client loads art for it under where nobody holds it.",
+                "selector": {
+                  "bit": 19,
+                  "width": 2,
+                  "values": {
+                    "0": {
+                      "recipe": "text-41"
+                    },
+                    "1": {
+                      "recipe": "text-42"
+                    },
+                    "2": {
+                      "recipe": "text-43"
+                    },
+                    "3": {
+                      "is": ""
+                    }
+                  }
+                }
+              },
+              {
+                "name": "olderArt",
+                "type": "flag",
+                "note": "Set to ask for the champion in its skin's older art; where the skin has none, the card shows the skin's own art, then the champion's base art, then a portrait for an unknown champion. Skin 0 always shows the base art.",
+                "selector": {
+                  "bit": 13,
+                  "width": 1,
+                  "values": {
+                    "0": {
+                      "is": 1
+                    },
+                    "1": {
+                      "is": 0
+                    }
+                  }
+                }
+              },
+              {
+                "name": "bot",
+                "type": "flag",
+                "note": "Set where a bot holds the seat, which the loading screen then shows from the bot fields as already loaded.",
+                "selector": {
+                  "bit": 12,
+                  "width": 1,
+                  "values": {
+                    "0": {
+                      "is": 0
+                    },
+                    "1": {
+                      "is": 1
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "selector": {
+            "bit": 8,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": [
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  },
+                  {
+                    "side": 0,
+                    "otherSummoner": 0,
+                    "botDifficulty": 0,
+                    "level": 0,
+                    "allyBadge": 0,
+                    "botSkin": 0,
+                    "enemyBadge": 0,
+                    "player": "0",
+                    "summoner": 0,
+                    "standing": "",
+                    "icon": 0,
+                    "botName": "",
+                    "botAsset": "",
+                    "olderArt": 0,
+                    "bot": 0
+                  }
+                ]
+              },
+              "1": {
+                "recipe": "row-2"
+              }
+            }
+          }
+        },
+        {
+          "name": "mode",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "Which way the match is played: ODIN on map 8, ARAM on the maps of one lane, CLASSIC on the others.",
+          "selector": {
+            "bit": 11,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-44"
+              },
+              "1": {
+                "is": ""
+              },
+              "2": {
+                "recipe": "text-45"
+              },
+              "3": {
+                "recipe": "text-46"
+              }
+            }
+          }
+        },
+        {
+          "name": "reportingPath",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "What it asks for there.",
+          "selector": {
+            "bit": 33,
+            "width": 2,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "text-47"
+              },
+              "2": {
+                "recipe": "text-48"
+              },
+              "3": {
+                "recipe": "text-49"
+              }
+            }
+          }
+        },
+        {
+          "name": "metricsHost",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "Where a client reports figures about the match.",
+          "selector": {
+            "bit": 24,
+            "width": 2,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "text-50"
+              },
+              "2": {
+                "recipe": "text-51"
+              },
+              "3": {
+                "recipe": "text-52"
+              }
+            }
+          }
+        },
+        {
+          "name": "reportingReady",
+          "type": "flag",
+          "note": "Set where the reporting settings are to be used.",
+          "selector": {
+            "bit": 3,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "matched",
+          "type": "flag",
+          "note": "Set where the match was put together rather than made by hand.",
+          "selector": {
+            "bit": 2,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "unused",
+          "type": "flag",
+          "note": "Unused; a server leaves it clear.",
+          "selector": {
+            "bit": 4,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "logMetrics",
+          "type": "flag",
+          "note": "Set to have the client also write its figures about the match to a file of its own.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "buildMatches",
+          "type": "flag",
+          "note": "Set where the client's build is one the server serves.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
               }
             }
           }

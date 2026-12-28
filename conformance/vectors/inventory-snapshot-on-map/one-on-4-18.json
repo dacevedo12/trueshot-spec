@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "InventorySnapshotOnMap",
+  "version": "4.18.0.271",
+  "note": "Laid out as a 4.18.0.271 client takes it. A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "fe 070000402701 26040000000100e903000001010000000000000000000000000000000000000000000000000000000000110d0000060101d50700000701000000000000000000000000000000000080bf000080bf000080bf000080bf000080bf000080bf000080bf000080bf000080bf0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "fields": {
+    "command": 254,
+    "netId": 1073741831,
+    "extendedCommand": 295,
+    "items": [
+      {
+        "item": 1062,
+        "slot": 0,
+        "inSlot": 1,
+        "charges": 0
+      },
+      {
+        "item": 1001,
+        "slot": 1,
+        "inSlot": 1,
+        "charges": 0
+      },
+      {
+        "item": 0,
+        "slot": 0,
+        "inSlot": 0,
+        "charges": 0
+      },
+      {
+        "item": 0,
+        "slot": 0,
+        "inSlot": 0,
+        "charges": 0
+      },
+      {
+        "item": 0,
+        "slot": 0,
+        "inSlot": 0,
+        "charges": 0
+      },
+      {
+        "item": 0,
+        "slot": 0,
+        "inSlot": 0,
+        "charges": 0
+      },
+      {
+        "item": 3345,
+        "slot": 6,
+        "inSlot": 1,
+        "charges": 1
+      },
+      {
+        "item": 2005,
+        "slot": 7,
+        "inSlot": 1,
+        "charges": 0
+      },
+      {
+        "item": 0,
+        "slot": 0,
+        "inSlot": 0,
+        "charges": 0
+      },
+      {
+        "item": 0,
+        "slot": 0,
+        "inSlot": 0,
+        "charges": 0
+      }
+    ],
+    "cooldowns": [-1, -1, -1, -1, -1, -1, -1, -1, -1, 0],
+    "maxCooldowns": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  }
+}

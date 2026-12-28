@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "PingPlaced",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "6000 74060040 460195a4d735050517a200f094ba97ff96",
+  "fields": {
+    "command": 96,
+    "netId": 1073743476,
+    "target": 0,
+    "category": 0,
+    "source": 1073743476,
+    "at": {
+      "x": 9905.5546875,
+      "z": 4707.412109375
+    },
+    "wasThrottled": 0,
+    "showInChat": 1,
+    "speak": 1,
+    "playSound": 1
+  }
+}

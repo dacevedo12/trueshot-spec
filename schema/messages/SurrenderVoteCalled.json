@@ -2441,7 +2441,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 201,
       "direction": "serverToClient",
@@ -2498,6 +2498,244 @@
           "name": "closesIn",
           "type": "f32",
           "note": "How long the vote stays open, in seconds."
+        }
+      ],
+      "note": "A client ignores it where it has no champion of its own."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 281,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 3,
+      "fields": [
+        {
+          "name": "caller",
+          "type": "u32",
+          "note": "The unit whose vote this tells of.",
+          "selector": {
+            "bit": 2,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-136"
+              }
+            }
+          }
+        },
+        {
+          "name": "side",
+          "type": "u32",
+          "note": "Which side is voting.",
+          "selector": {
+            "bit": 12,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-155"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "recipe": "number-181"
+              },
+              "3": {
+                "is": 0
+              },
+              "4": {
+                "is": 4294967295
+              },
+              "5": {
+                "recipe": "number-156"
+              },
+              "6": {
+                "is": 2
+              },
+              "7": {
+                "recipe": "number-179"
+              }
+            }
+          }
+        },
+        {
+          "name": "against",
+          "type": "u8",
+          "note": "How many have voted against, this vote counted.",
+          "selector": {
+            "bit": 6,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-99"
+              },
+              "1": {
+                "recipe": "byte-137"
+              },
+              "2": {
+                "recipe": "byte-100"
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "recipe": "byte-138"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
+        },
+        {
+          "name": "seats",
+          "type": "u8",
+          "note": "How many seats can vote.",
+          "selector": {
+            "bit": 9,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-142"
+              },
+              "1": {
+                "is": 0
+              },
+              "2": {
+                "recipe": "byte-141"
+              },
+              "3": {
+                "is": 255
+              },
+              "4": {
+                "recipe": "byte-102"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "recipe": "byte-104"
+              },
+              "7": {
+                "is": 2
+              }
+            }
+          }
+        },
+        {
+          "name": "closesIn",
+          "type": "f32",
+          "note": "How long the vote stays open, in seconds.",
+          "selector": {
+            "bit": 15,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "recipe": "word-41"
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "recipe": "word-74"
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "recipe": "word-38"
+              },
+              "7": {
+                "recipe": "word-75"
+              }
+            }
+          }
+        },
+        {
+          "name": "inFavour",
+          "type": "u8",
+          "note": "How many have voted for, this vote counted.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-135"
+              },
+              "1": {
+                "recipe": "byte-106"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 255
+              },
+              "5": {
+                "recipe": "byte-136"
+              },
+              "6": {
+                "recipe": "byte-108"
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "openTheMenu",
+          "type": "flag",
+          "note": "Set to have a client announce the call in chat, credited to caller, whatever the side, and, where side is its own, show the vote with seats and closesIn. Clear, it announces nothing.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "countAsYes",
+          "type": "flag",
+          "note": "Set where caller voted for, clear where against. A client records that vote only where side is its own and caller has not voted already; where caller is its own champion, it takes it as its own answer too.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A client ignores it where it has no champion of its own."

@@ -449,11 +449,22 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 141,
       "direction": "clientToServer",
       "reliability": "reliable",
+      "fields": [],
+      "note": "A client sends it each time GameEnded arrives in play, and not while playing a replay; for one arriving while the match still loads, it leaves without sending it. The header names no object: it carries zero."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 30,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 0,
       "fields": [],
       "note": "A client sends it each time GameEnded arrives in play, and not while playing a replay; for one arriving while the match still loads, it leaves without sending it. The header names no object: it carries zero."
     }

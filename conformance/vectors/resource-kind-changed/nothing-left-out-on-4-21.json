@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ResourceKindChanged",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "9c00 01000040 00af",
+  "fields": {
+    "command": 156,
+    "netId": 1073741825,
+    "kind": 1
+  }
+}

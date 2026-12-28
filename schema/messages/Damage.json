@@ -2643,7 +2643,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 101,
       "direction": "serverToClient",
@@ -2721,6 +2721,217 @@
           "name": "source",
           "type": "u32",
           "note": "The unit dealing it. A client shows nothing, notices included, unless it holds both target and source; the figure drifts from source toward target, and a champion source has the amount added to its damage dealt where result is 3, 4, 6 or 7."
+        }
+      ],
+      "note": "A client shows the figure: the health it shows for the unit is what replication carries, and this message leaves it as it was. It acts only where it holds both units. Where the unit hurt is its own champion and the amount is above 0, it also flashes the screen while that champion's health is at or below 0.6 of its greatest."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 35,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit hurt.",
+          "selector": {
+            "bit": 10,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-137"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "source",
+          "type": "u32",
+          "note": "The unit dealing it. A client shows nothing, notices included, unless it holds both target and source; the figure drifts from source toward target, and a champion source has the amount added to its damage dealt where result is 3, 4, 6 or 7.",
+          "selector": {
+            "bit": 11,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-138"
+              }
+            }
+          }
+        },
+        {
+          "name": "result",
+          "type": "u8",
+          "note": "How the damage landed, and so what a client shows over the unit hurt. A value of 6 or more shows the amount as normal does.",
+          "values": {
+            "0": {
+              "name": "invulnerable",
+              "note": "Shows that the unit could not be hurt."
+            },
+            "1": {
+              "name": "unseen",
+              "note": "Shows nothing."
+            },
+            "2": {
+              "name": "dodged",
+              "note": "Shows that the blow was dodged."
+            },
+            "3": {
+              "name": "critical",
+              "note": "Shows the amount as a critical strike."
+            },
+            "4": {
+              "name": "normal",
+              "note": "Shows the amount."
+            },
+            "5": {
+              "name": "missed",
+              "note": "Shows that the blow missed."
+            }
+          },
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "byte-77"
+              },
+              "4": {
+                "recipe": "byte-78"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-79"
+              }
+            }
+          }
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much.",
+          "selector": {
+            "bit": 7,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-8"
+              },
+              "1": {
+                "recipe": "word-7"
+              },
+              "2": {
+                "recipe": "word-31"
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": -1
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "recipe": "word-32"
+              }
+            }
+          }
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What sort of damage it is, which sets how a client colours the figure.",
+          "values": {
+            "0": {
+              "name": "physical"
+            },
+            "1": {
+              "name": "magical",
+              "note": "Shown in its own colour, purple where critical."
+            },
+            "2": {
+              "name": "true",
+              "note": "Shown in its own colour, white where critical."
+            },
+            "3": {
+              "name": "mixed",
+              "note": "Shown as physical damage is, critical or not."
+            }
+          },
+          "selector": {
+            "bit": 4,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-81"
+              },
+              "1": {
+                "recipe": "byte-98"
+              },
+              "2": {
+                "is": 255
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "byte-97"
+              },
+              "7": {
+                "recipe": "byte-82"
+              }
+            }
+          }
+        },
+        {
+          "name": "unused",
+          "type": "flag",
+          "note": "Unused; a server writes zero.",
+          "selector": {
+            "bit": 3,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
         }
       ],
       "note": "A client shows the figure: the health it shows for the unit is what replication carries, and this message leaves it as it was. It acts only where it holds both units. Where the unit hurt is its own champion and the amount is above 0, it also flashes the screen while that champion's health is at or below 0.6 of its greatest."

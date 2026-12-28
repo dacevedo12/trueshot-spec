@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EffectCountGroup",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "5f00 00000000 70efefef2497620058d5d5d5971b4b4b4b12ec6200d8d5d5d5971b4b4b4b12ea620059d5d5d5971b4b4b4b12ea62005ad5d5d5971b4b4b4b12ec6200d9d5d5d5971b4b4b4b1230",
+  "fields": {
+    "command": 95,
+    "netId": 0,
+    "lasts": 0.5,
+    "runningFor": 0,
+    "entries": [
+      {
+        "unit": 1073741829,
+        "caster": 1073741832,
+        "stacks": 1,
+        "slot": 5
+      },
+      {
+        "unit": 1073741830,
+        "caster": 1073741832,
+        "stacks": 1,
+        "slot": 4
+      },
+      {
+        "unit": 1073741831,
+        "caster": 1073741832,
+        "stacks": 1,
+        "slot": 4
+      },
+      {
+        "unit": 1073741833,
+        "caster": 1073741832,
+        "stacks": 1,
+        "slot": 5
+      },
+      {
+        "unit": 1073741832,
+        "caster": 1073741832,
+        "stacks": 1,
+        "slot": 3
+      }
+    ]
+  }
+}

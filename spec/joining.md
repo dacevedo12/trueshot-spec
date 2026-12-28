@@ -16,9 +16,9 @@ in order.
 > 5. `StartGame`, once the client is ready;
 > 6. `ClockSync`, which starts the match clock.
 
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.124 up to 5.1.0.0 -->
 
-> **In 1.0.0.124–4.20**
+> **In 1.0.0.124–4.21**
 >
 > A server's messages come in this order:
 >
@@ -91,9 +91,9 @@ proof under that key.
 > earlier run instead, and one given one to three ends, unless its one argument
 > names a replay.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > Whitespace separates a client's arguments, and double quotes group words into one; any whitespace separates the words of the fourth argument.
 
@@ -111,9 +111,9 @@ proof under that key.
 > argument holding the word `replay`. Each shows the match through the spectator
 > interface, and none as its player would see it.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A client given one argument holding `.rofl`, or a command line holding `.rep` anywhere, plays a replay rather than connecting; given fewer than four arguments otherwise, it shows a notice and ends. One whose fourth argument holds `spectator`, `replay` or `.rofl` anywhere does not connect as a player (see [Watching a match](spectating.md)).
 
@@ -135,9 +135,9 @@ A client's first payload is `Register`, on the registration channel.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > [Objects and identifiers](objects.md#how-they-relate) says how a server answers it and what a client takes from the answers. [Leaving and coming back](match.md#leaving-and-coming-back) says when a client sends `ReconnectedInMatch`.
 
@@ -195,9 +195,9 @@ further.
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.6, 3.10, 3.13, 4.4, 4.17–4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.6, 3.10, 3.13, 4.4, 4.17–4.21**
 >
 > Once registered, a client sends `QueryStatus` over and over until a
 > `QueryStatusAnswer` says the server is ready.
@@ -226,17 +226,23 @@ further.
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
 
 > **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > A server answers with `VersionSync`, and a client loads only where its `agreement` says the builds agree.
 
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> A server answers with `VersionSync`, and a client loads only where its `buildMatches` is set.
+
 <!-- holds from 0.8.13.26 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.13, 4.4–4.20**
+> **In 0.8.13.26–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.13, 4.4–4.21**
 >
 > Once an answer says the server is ready, a client sends `ClientVersion`
 > once.
@@ -248,9 +254,9 @@ further.
 > `VersionSync` names neither the map nor anyone at the match.
 > [Space](space.md#maps) says which map a client loads.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–4.21**
 >
 > `VersionSync` names the map to load and everyone at the match.
 
@@ -262,16 +268,16 @@ further.
 > With `agreement.buildMatches` clear, the client shows its player its own
 > version text beside the one the message carries, and ends.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > A seat's card on the loading screen draws the seat's `icon`, and icon 0 for a
 > negative number.
 
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 3.13.0.399 up to 5.1.0.0 -->
 
-> **In 3.13–4.20**
+> **In 3.13–4.21**
 >
 > A card draws icon 0 for a number with no art too.
 
@@ -297,9 +303,9 @@ further.
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4–4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4–4.17, 4.20–4.21**
 >
 > ## Taking a seat
 >
@@ -312,9 +318,9 @@ further.
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.6, 3.10, 3.13, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.6, 3.10, 3.13, 4.17, 4.20–4.21**
 >
 > Straight after `VersionSync`, a client sends `JoinSide` on the roster channel.
 
@@ -325,9 +331,9 @@ further.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A server answers `JoinSide` with one `Roster`, then a `SeatName` and a `SeatChampion` for each seat a player holds.
 
@@ -353,9 +359,9 @@ further.
 
 ## Loading
 
-<!-- holds from 0.9.22.14 up to 4.21.0.0 -->
+<!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
-> **In 0.9.22.14–4.20**
+> **In 0.9.22.14–4.21**
 >
 > `LoadingProgress` carries a client's report of how far loading has got.
 
@@ -367,9 +373,9 @@ further.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A server answers each report with `SeatLoadProgress`, carrying the report's figures under the seat that reported.
 
@@ -378,9 +384,9 @@ further.
      from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
-     from 3.13.0.399 up to 3.14.0.700, from 4.20.0.315 up to 4.21.0.0 -->
+     from 3.13.0.399 up to 3.14.0.700, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.20–4.21**
 >
 > A client sends `LoadingProgress` repeatedly through loading.
 
@@ -397,9 +403,9 @@ further.
      from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
      from 1.0.0.150 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.03, 3.6, 3.10, 3.13, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.03, 3.6, 3.10, 3.13, 4.17, 4.20–4.21**
 >
 > A client goes on reporting after its progress reaches 100, until play begins.
 
@@ -413,9 +419,9 @@ No client's loading waits on another seat's.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > `SpawnStart`, `SpawnEnd` and `StartGame` are what move a client on, and of the three only `StartGame` ends its loading. A server that means its players to begin together holds back its answer, `StartGame`, from each of them until every client has sent `ClientReady`.
 
@@ -438,9 +444,9 @@ No client's loading waits on another seat's.
 >
 > A client writes zero where its player id goes in `LoadingProgress`.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > A client writes all ones where its player id goes in `LoadingProgress`.
 
@@ -504,9 +510,9 @@ No client's loading waits on another seat's.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 1.0.0.140, 4.4, 4.17, 4.20**
+> **In 1.0.0.126, 1.0.0.140, 4.4, 4.17, 4.20–4.21**
 >
 > A server MUST put the seat's player id in `SeatLoadProgress`: the loading
 > screen shows a seat's card from the `VersionSync` seat with that id.
@@ -615,9 +621,9 @@ No client's loading waits on another seat's.
      from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.140–3.6, 3.10, 3.13, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.140–3.6, 3.10, 3.13, 4.17, 4.20–4.21**
 >
 > A client sends `CharacterSelected` once, when the character its player plays
 > is settled.
@@ -684,9 +690,9 @@ No client's loading waits on another seat's.
 > `GameEnded` and `ModuleData`, and keeps nothing it drops for later. A server
 > MUST NOT send any of the spawn run before `CharacterSelected` arrives.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17, 4.20–4.21**
 >
 > Until it sends `CharacterSelected`, a client drops every game message but
 > `VersionSync`, `QueryStatusAnswer`, `MatchIdentity`, `SeatLoadProgress` and
@@ -707,9 +713,9 @@ No client's loading waits on another seat's.
      from 1.0.0.140 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140–1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140–1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A server answers `CharacterSelected` with `SpawnStart`, states everything on the field as play opens, and closes the run with `SpawnEnd`.
 
@@ -755,9 +761,9 @@ A run carries:
 > - a `RegionAdded` for each region standing by then, which is none as a match starts, and a `MapProp` for each prop;
 > - an `EnterLocalSight` for any of those units.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > - for each seat, `CreateChampion` followed by `Loadout`;
 > - for each turret, a `CreateTurret` and a `Replication` batch of its values;
@@ -765,15 +771,15 @@ A run carries:
 > - a `RegionAdded` for each region standing by then, which is none as a match starts, and a `MapProp` for each prop;
 > - an `EnterLocalSight` for any of those units.
 
-<!-- holds from 0.9.25.36 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.36 up to 5.1.0.0 -->
 
-> **In 0.9.25.36–4.20**
+> **In 0.9.25.36–4.21**
 >
 > A server SHOULD send `EnterLocalSight` for each unit, the player's own champion aside, whose health bar that player is to see.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.150 up to 1.0.0.151, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.150 up to 1.0.0.151, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 1.0.0.132, 1.0.0.150, 3.10, 3.13, 4.4–4.20**
+> **In 1.0.0.126, 1.0.0.132, 1.0.0.150, 3.10, 3.13, 4.4–4.21**
 >
 > A server SHOULD send it for the player's own champion too, or no `FloatingText` or `UnitText` shows over that champion.
 
@@ -785,9 +791,9 @@ A run carries:
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141, from 3.03.0.198 up to 3.04.0.78,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.140, 3.03, 3.13, 4.4–4.17, 4.20**
+> **In 1.0.0.140, 3.03, 3.13, 4.4–4.17, 4.20–4.21**
 >
 > [Vision](vision.md) says which of these can arrive inside an `EnterSight`, and [The shop](shop.md) what `Loadout` does for the shop.
 
@@ -803,29 +809,29 @@ Within the run, the message that creates a unit comes before any other that name
 In a run a server MUST send at least the `CreateChampion` carrying the client's
 own client id, and `SpawnEnd`.
 
-<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.119 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.20**
+> **In 1.0.0.119–4.21**
 >
 > A server sends the `EnterSight` that places each champion the client's side sees before `StartGame` or right after it, and those champions' first `Replication` batches right after it (see [Vision](vision.md) and [Replication](replication.md)).
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > In the run, a server sends a `SpellCooldown` for each spell of each champion;
 > of the clients that play, only the champion's own is sent it. `ItemAdded` goes
 > out for each item a champion starts with, in the run or right after it.
 
-<!-- holds from 4.9.0.239 up to 4.21.0.0 -->
+<!-- holds from 4.9.0.239 up to 5.1.0.0 -->
 
-> **In 4.9–4.20**
+> **In 4.9–4.21**
 >
 > The run also carries a `CampMarker` for each camp, before `SpawnEnd`.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > A client shows a bot from its seat in `VersionSync` alone, and needs no `Registered` for it.
 
@@ -837,9 +843,9 @@ own client id, and `SpawnEnd`.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > Given a run of only the `CreateChampion` carrying its own client id and
 > `SpawnEnd`, a client still enters play, showing its champion's health and
@@ -860,18 +866,18 @@ own client id, and `SpawnEnd`.
 > `SpawnEnd`, a client still enters play, showing its champion's health and
 > resource.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.147 up to 1.0.0.148, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 4.11.0.386, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.147 up to 1.0.0.148, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 4.11.0.386, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.147, 1.0.0.150, 3.03, 3.8, 3.10–4.10, 4.17, 4.20**
+> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.147, 1.0.0.150, 3.03, 3.8, 3.10–4.10, 4.17, 4.20–4.21**
 >
 > When `SpawnEnd` arrives, a client destroys every turret of the map that no
 > `CreateTurret` named. Before `SpawnEnd`, a server MUST send `CreateTurret` for
 > each turret still standing; to a client that starts afresh in a match under
 > way, it sends nothing for a turret that has fallen.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > `SpellUpgraded` gives a client that starts afresh in a match under way the rank of each spell.
 
@@ -881,9 +887,9 @@ own client id, and `SpawnEnd`.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client answers `Replication` batches with `TransientAck` as [Replication](replication.md#which-batches-a-client-takes) says.
 
@@ -894,9 +900,9 @@ own client id, and `SpawnEnd`.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > ## Starting play
 
@@ -906,9 +912,9 @@ own client id, and `SpawnEnd`.
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client sends `ClientReady` after `SpawnEnd` and after its answers to the run's batches, while it is still reporting its loading.
 
@@ -948,9 +954,9 @@ own client id, and `SpawnEnd`.
 <!-- holds from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 4.17, 4.20**
+> **In 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 4.17, 4.20–4.21**
 >
 > A server MUST answer with `StartGame`, and later sends `MatchStarted`, with other messages free to come between them; `MatchStarted` carries 0 (see [Time](time.md)).
 

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Replication",
+  "version": "4.21.0.379",
+  "note": "A unit changing in four groups at once.",
+  "bytes": "2900 00000000 504a0e4390af47a7ef7883aba8b4afafefc4aba9739ca9a8ab68abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababadaf44ad398da9a99babababab5d097d90abababababababab83a5a79065b40890fd798aac3ec5c5acababc39cb4f31ea4ababababababababababa9acabababababababababababababababababababababababababababababababababababab9fababab8babababababababab2c77a7ab1c1e913098f2f6729c1e913098f2f6729cabababababab7e9cababa9aca7aba7a9a9a9eb",
+  "fields": {
+    "command": 41,
+    "netId": 0,
+    "syncId": 298631703,
+    "unitCount": 1,
+    "units": [
+      {
+        "present": {
+          "group0": 1,
+          "group1": 1,
+          "group2": 1,
+          "group3": 1,
+          "group4": 0,
+          "group5": 0,
+          "unused": 0
+        },
+        "unit": 1073743404,
+        "group0": {
+          "which": 268435261,
+          "length": 89,
+          "values": "0080ed4380400030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "group1": {
+          "which": 2134507391,
+          "length": 92,
+          "values": "878080040000000073686b42000000000000000006810142713d28428b6cc73f9a99993f000016433d0aa24100000000000000000000803f000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "group2": {
+          "which": 3,
+          "length": 8,
+          "values": "0000000000000000"
+        },
+        "group3": {
+          "which": 125983,
+          "length": 35,
+          "values": "a2821a44cdccad43a2821a44cdccad43000000000000aa430000803f01000180808010"
+        },
+        "group5": null,
+        "group4": null
+      }
+    ]
+  }
+}

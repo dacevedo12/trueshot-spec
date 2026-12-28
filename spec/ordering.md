@@ -17,9 +17,9 @@ Nothing orders one channel against another.
 > A client acts on game messages in the order they arrive, whichever channel they arrive on.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.10.0.237 up to 3.11.0.306,
-     from 4.4.0.1858 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 1.0.0.150, 3.10, 4.4–4.20**
+> **In 1.0.0.150, 3.10, 4.4–4.21**
 >
 > A client acts on game messages in the order they arrive, whichever channel they arrive on, and holds none back for later but what [Objects and identifiers](objects.md) names.
 
@@ -59,9 +59,9 @@ A message that arrives before the message creating what it names is lost, but fo
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > The messages creating a unit travel reliably on the events channel, while `Replication` and `WaypointGroup` travel unreliably on the transient channel, so either can overtake the message creating the unit it names. A `Replication` batch skips a unit the client does not hold, and goes unanswered (see below), so a server sends a newly created unit's values again until a batch naming it is answered.
 
@@ -87,9 +87,9 @@ Each kind of statement keeps its own numbers, and compares them in its own way.
 > | View      | `Camera`, from a client | per client, counting up as the view moves | (a client's own report)    |
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
-     from 1.0.0.86 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 1.0.0.86 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–4.17, 4.20–4.21**
 >
 > | Statement   | Carried by              | Counted                                   | A client takes a statement                                                                              |
 > | ----------- | ----------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------- |
@@ -104,18 +104,18 @@ Each kind of statement keeps its own numbers, and compares them in its own way.
 > arrives, whatever `syncId` it carries.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
-     from 1.0.0.140 up to 4.21.0.0 -->
+     from 1.0.0.140 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.126, 1.0.0.132, 1.0.0.140–4.20**
+> **In 0.9.25.24–1.0.0.126, 1.0.0.132, 1.0.0.140–4.21**
 >
 > `WaypointGroup`, `WaypointGroupAtSpeed`, `Path`, `PathWithSpeed`, `EnterSight`, and `UnitStopped` and `SpellCastAnswer` where they carry one, share one count per unit, from -1.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.87,
      from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.127,
      from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140–4.4, 4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.86, 1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140–4.4, 4.17, 4.20–4.21**
 >
 > A client takes a statement whose number is equal to the unit's or ahead of it; a number 2<sup>30</sup> or more behind counts as ahead, so the count can wrap. A group of movements carries one `syncId` for every unit in it. A server MUST give each statement about a unit a number equal to or ahead of the last it gave that unit.
 
@@ -150,9 +150,9 @@ Each kind of statement keeps its own numbers, and compares them in its own way.
 A statement a client does not take changes nothing; what follows it still
 applies.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.0 -->
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–4.21**
 >
 > For replication, a server MUST give each batch carrying a unit a number greater than the last batch carrying that unit, and MUST NOT give one 0.
 
@@ -162,9 +162,9 @@ applies.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A server SHOULD give every batch a number of its own, so that a `TransientAck` names one batch.
 
@@ -172,9 +172,9 @@ applies.
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.127,
      from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
      from 1.0.0.150 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.21.0.0 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.10, 3.13, 4.4, 4.17–4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.10, 3.13, 4.4, 4.17–4.21**
 >
 > ## What a client answers
 
@@ -195,9 +195,9 @@ applies.
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
      from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271,
-     from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > | A server sends                          | A client answers                                                         |
 > | --------------------------------------- | ------------------------------------------------------------------------ |
@@ -260,9 +260,9 @@ applies.
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.10, 3.13, 4.4, 4.17–4.20**
+> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.10, 3.13, 4.4, 4.17–4.21**
 >
 > A client sends the answers above when it plays a match, not while it plays back a stream.
 
@@ -302,9 +302,9 @@ applies.
 > taken or not, with a `WaypointAck` carrying its `syncId` (see
 > [Movement](movement.md)), sent before it decides whether to take the path.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A client also answers each `Path` and `PathWithSpeed`, taken or not, with a
 > `WaypointAck` carrying its `syncId` (see [Movement](movement.md)), sent
@@ -334,9 +334,9 @@ Answers to a client's view reports.
      from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
-     from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 4.21.0.0 -->
+     from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.10, 4.17–4.20**
+> **In 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.10, 4.17–4.21**
 >
 > A client sends a view report again, twice the round trip time plus 1/30 of a
 > second apart, until a server answers it with `CameraAck`, carrying its number.

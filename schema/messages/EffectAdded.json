@@ -3189,7 +3189,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 183,
       "direction": "serverToClient",
@@ -3348,6 +3348,423 @@
           "name": "caster",
           "type": "u32",
           "note": "The unit that put it there."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 223,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 4,
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the unit's effect slots it sits in.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "byte-77"
+              },
+              "4": {
+                "recipe": "byte-78"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-79"
+              }
+            }
+          }
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "What sort of effect it is. A client frames 3, 5, 7 to 12, 18, 19, 21 to 25 and 27 to 31 as harmful and any other as helpful.",
+          "values": {
+            "0": {
+              "name": "internal",
+              "note": "It shows no icon."
+            },
+            "1": {
+              "name": "aura",
+              "note": "It shows no countdown."
+            },
+            "2": {
+              "name": "combatEnhancer"
+            },
+            "3": {
+              "name": "combatDehancer"
+            },
+            "4": {
+              "name": "spellShield"
+            },
+            "5": {
+              "name": "stun"
+            },
+            "6": {
+              "name": "invisibility"
+            },
+            "7": {
+              "name": "silence"
+            },
+            "8": {
+              "name": "taunt"
+            },
+            "9": {
+              "name": "polymorph"
+            },
+            "10": {
+              "name": "slow"
+            },
+            "11": {
+              "name": "root"
+            },
+            "12": {
+              "name": "damage"
+            },
+            "13": {
+              "name": "heal"
+            },
+            "14": {
+              "name": "haste"
+            },
+            "15": {
+              "name": "spellImmunity"
+            },
+            "16": {
+              "name": "physicalImmunity"
+            },
+            "17": {
+              "name": "invulnerability"
+            },
+            "18": {
+              "name": "sleep"
+            },
+            "19": {
+              "name": "nearSight"
+            },
+            "20": {
+              "name": "frenzy"
+            },
+            "21": {
+              "name": "fear"
+            },
+            "22": {
+              "name": "charm"
+            },
+            "23": {
+              "name": "poison"
+            },
+            "24": {
+              "name": "suppression"
+            },
+            "25": {
+              "name": "blind"
+            },
+            "26": {
+              "name": "counter",
+              "note": "Its icon shows the number EffectCounter gives."
+            },
+            "27": {
+              "name": "shred"
+            },
+            "28": {
+              "name": "flee"
+            },
+            "29": {
+              "name": "knockUp"
+            },
+            "30": {
+              "name": "knockBack"
+            },
+            "31": {
+              "name": "disarm"
+            }
+          },
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-80"
+              },
+              "1": {
+                "recipe": "byte-81"
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "recipe": "byte-82"
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-83"
+              }
+            }
+          }
+        },
+        {
+          "name": "hidden",
+          "type": "u8",
+          "note": "Whether the client keeps it off the unit's display.",
+          "values": {
+            "0": {
+              "name": "shown"
+            },
+            "1": {
+              "name": "hidden"
+            }
+          },
+          "selector": {
+            "bit": 9,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-88"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "recipe": "byte-89"
+              },
+              "3": {
+                "recipe": "byte-90"
+              },
+              "4": {
+                "is": 255
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "byte-91"
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "count",
+          "type": "u8",
+          "note": "How many of it are stacked there.",
+          "selector": {
+            "bit": 6,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "recipe": "byte-86"
+              },
+              "2": {
+                "recipe": "byte-95"
+              },
+              "3": {
+                "recipe": "byte-96"
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-85"
+              }
+            }
+          }
+        },
+        {
+          "name": "lasts",
+          "type": "f32",
+          "note": "How long it has left to run, in seconds, from when the message arrives: the whole run is runningFor and this together.",
+          "selector": {
+            "bit": 21,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": -1
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "recipe": "word-106"
+              },
+              "3": {
+                "recipe": "word-107"
+              },
+              "4": {
+                "recipe": "word-108"
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "recipe": "word-109"
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "effect",
+          "type": "u32",
+          "note": "Which effect, by the number its name gives, as spec/objects.md works it out.",
+          "selector": {
+            "bit": 12,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-127"
+              },
+              "1": {
+                "recipe": "number-128"
+              },
+              "2": {
+                "is": 4294967295
+              },
+              "3": {
+                "is": 0
+              },
+              "4": {
+                "recipe": "number-129"
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "recipe": "number-130"
+              }
+            }
+          }
+        },
+        {
+          "name": "caster",
+          "type": "u32",
+          "note": "The unit that put it there.",
+          "selector": {
+            "bit": 24,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-204"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "package",
+          "type": "u32",
+          "note": "Which set of art and sound the client draws it with, by the number spec/objects.md works out from the name of a look.",
+          "selector": {
+            "bit": 15,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 4294967295
+              },
+              "2": {
+                "recipe": "number-206"
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "recipe": "number-207"
+              },
+              "5": {
+                "recipe": "number-194"
+              },
+              "6": {
+                "recipe": "number-208"
+              },
+              "7": {
+                "is": 2
+              }
+            }
+          }
+        },
+        {
+          "name": "runningFor",
+          "type": "f32",
+          "note": "How long it has already run, in seconds.",
+          "selector": {
+            "bit": 18,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-110"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "recipe": "word-111"
+              },
+              "3": {
+                "is": 0
+              },
+              "4": {
+                "recipe": "word-58"
+              },
+              "5": {
+                "recipe": "word-57"
+              },
+              "6": {
+                "is": -1
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
         }
       ]
     }

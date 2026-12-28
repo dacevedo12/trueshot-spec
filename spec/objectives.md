@@ -12,9 +12,9 @@
 >
 > The parts of a map players compete for besides each other: neutral camps, a score, and the events a match tells its clients about.
 
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.124 up to 5.1.0.0 -->
 
-> **In 1.0.0.124–4.20**
+> **In 1.0.0.124–4.21**
 >
 > The parts of a map players compete for besides each other: neutral camps, points a side can capture and a score, and the events a match tells its clients about.
 
@@ -44,9 +44,9 @@ A camp is a group of units that belong to no side.
 >
 > A server places a camp on the map and says how it is drawn with `CampMarker`.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17, 4.20–4.21**
 >
 > A server places a camp on the map and says how it is drawn with `CampMarker`, opens it with `CampOpened` as its monsters come, and marks it empty with `CampCleared`.
 
@@ -99,9 +99,9 @@ The monsters themselves are units (see [Units](units.md)).
 > message says. Where the flag of `CampCleared` is set to announce it, a client
 > announces that the camp is empty.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17, 4.20–4.21**
 >
 > `CampCleared` also sets when the camp fills again.
 
@@ -118,9 +118,9 @@ The monsters themselves are units (see [Units](units.md)).
 >
 > `CampCleared` sets when the camp fills again.
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.21**
 >
 > ## Capture points and score
 
@@ -130,9 +130,9 @@ The monsters themselves are units (see [Units](units.md)).
 >
 > How a map won on score keeps its score.
 
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.124 up to 5.1.0.0 -->
 
-> **In 1.0.0.124–4.20**
+> **In 1.0.0.124–4.21**
 >
 > How a map won on score keeps its capture points and score.
 
@@ -142,9 +142,9 @@ The monsters themselves are units (see [Units](units.md)).
 >
 > On a map won on score, `TeamScore` sets each side's score.
 
-<!-- holds from 1.0.0.124 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.124 up to 5.1.0.0 -->
 
-> **In 1.0.0.124–4.20**
+> **In 1.0.0.124–4.21**
 >
 > On a map won on score, a server binds each capture point to a unit with `CapturePointChanged`, and `TeamScore` sets each side's score.
 
@@ -180,9 +180,9 @@ The monsters themselves are units (see [Units](units.md)).
 > Reaching a score ends nothing: the match ends as any match does (see [The
 > match](match.md)).
 
-<!-- holds from 1.0.0.110 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.20**
+> **In 1.0.0.110–4.21**
 >
 > ## Other map objectives
 >
@@ -194,11 +194,17 @@ The monsters themselves are units (see [Units](units.md)).
 >
 > A server can send `RespawnPoint` about points a champion returns to life at.
 
-<!-- holds from 4.15.0.238 up to 4.21.0.0 -->
+<!-- holds from 4.15.0.238 up to 5.1.0.0 -->
 
-> **In 4.15–4.20**
+> **In 4.15–4.21**
 >
 > A server can name the unit holding the Ascension with `AscendedUnit`, and send `RespawnPoint` about points a champion returns to life at.
+
+<!-- holds from 1.0.0.126 up to 4.17.0.233, from 4.18.0.271 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.16, 4.18–4.21**
+>
+> A client whose player, dead, picks one of those points sends `RespawnPointChosen`.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -227,9 +233,9 @@ The monsters themselves are units (see [Units](units.md)).
 > those the message lists, and the message and the sort together settle which
 > fields follow and what a client shows.
 
-<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.119 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.20**
+> **In 1.0.0.119–4.21**
 >
 > `WorldEvent` says something happened that concerns no unit, or that a great
 > monster fell: the match's welcome and its first notices, minions coming out.
@@ -239,9 +245,9 @@ The monsters themselves are units (see [Units](units.md)).
 > one of those the message lists, and the message and the sort together settle
 > which fields follow and what a client shows.
 
-<!-- holds from 1.0.0.119 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.119 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.20**
+> **In 1.0.0.119–4.21**
 >
 > Outside maps 8 and 10, a server sends `WorldEvent` `welcome` 30 seconds after `StartGame`, `startNoticeTwo` at 60, and `nexusCrystalStarted` and `minionsSpawned` at 90, as the first minions come. On a map of one lane they go at 15, 30 and 60. None names a unit.
 
@@ -255,9 +261,9 @@ The monsters themselves are units (see [Units](units.md)).
 > 2. `championDied`, naming the dead champion in the header and the killer as `subject`;
 > 3. for the second to the fifth champion a killer takes in quick succession, `doubleKill`, `tripleKill`, `quadraKill` or `pentaKill`, naming the killer in the header and the dead champion as `subject`.
 
-<!-- holds from 1.0.0.135 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.135 up to 5.1.0.0 -->
 
-> **In 1.0.0.135–4.20**
+> **In 1.0.0.135–4.21**
 >
 > As one champion kills another, a server sends `ClientEvent` in this order, and then `ChampionDied`:
 >
@@ -267,9 +273,9 @@ The monsters themselves are units (see [Units](units.md)).
 >
 > Where the dead champion had killed three champions or more since its own last death, the kill's event is `killDuringSpree`, `doubleKillDuringSpree`, `tripleKillDuringSpree`, `quadraKillDuringSpree` or `pentaKillDuringSpree` instead. A server sends no `killingSpree`. A death no champion caused has no event for the kill.
 
-<!-- holds from 3.04.0.78 up to 4.21.0.0 -->
+<!-- holds from 3.04.0.78 up to 5.1.0.0 -->
 
-> **In 3.04–4.20**
+> **In 3.04–4.21**
 >
 > As a turret or an inhibitor falls, a server sends `ClientEvent` `deathAssist` for each champion that helped, then `turretDied` or `inhibitorDied`, naming the building in the header and what brought it down as `subject`, and then `UnitDied` for a turret, or `BuildingDied` and then `InhibitorState` for an inhibitor. It sends no `WorldEvent` for either.
 
@@ -279,9 +285,9 @@ The monsters themselves are units (see [Units](units.md)).
 >
 > As `InhibitorState` brings an inhibitor back, a client restores its health to the greatest it can have. Whether it is proof against harm stays as the server last stated it.
 
-<!-- holds from 1.0.0.142 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.142 up to 5.1.0.0 -->
 
-> **In 1.0.0.142–4.20**
+> **In 1.0.0.142–4.21**
 >
 > A server sends a dragon's or Baron Nashor's `WorldEvent` just before the message that puts the monster down.
 

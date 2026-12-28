@@ -37,6 +37,7 @@ const files = [
   "schema/protocol.json",
   "schema/channels.json",
   "schema/families.json",
+  "schema/recipes.json",
   ...["messages", "types"].flatMap((dir) =>
     readdirSync(join(ROOT, "schema", dir))
       .filter((f) => f.endsWith(".json"))

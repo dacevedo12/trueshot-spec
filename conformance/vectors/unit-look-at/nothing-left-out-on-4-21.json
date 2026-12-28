@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "UnitLookAt",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "8300 74060040 0064f62b6f323bbbbedf862d6f6f5e913131c1",
+  "fields": {
+    "command": 131,
+    "netId": 1073743476,
+    "at": {
+      "x": 3651.901611328125,
+      "y": 95.748046875,
+      "z": 3696.424072265625
+    },
+    "kind": 2,
+    "target": 1073742313
+  }
+}

@@ -3475,7 +3475,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 114,
       "direction": "clientToServer",
@@ -3534,6 +3534,163 @@
           "name": "movement",
           "type": "struct",
           "struct": "Movement"
+        }
+      ],
+      "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 19,
+      "direction": "clientToServer",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "movement",
+          "type": "struct",
+          "struct": "Movement",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": null
+              },
+              "1": {
+                "recipe": "bytes-2"
+              }
+            }
+          }
+        },
+        {
+          "name": "order",
+          "type": "record",
+          "selectors": 1,
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "part": true
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "at",
+              "type": "record",
+              "selector": {
+                "bit": 3,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "recipe": "row-5"
+                  },
+                  "1": {
+                    "unusable": true
+                  }
+                }
+              },
+              "fields": [
+                {
+                  "name": "x",
+                  "type": "f32",
+                  "note": "Where the order points, along one ground axis. Carried in world units rather than in the units a path uses."
+                },
+                {
+                  "name": "z",
+                  "type": "f32",
+                  "note": "Where the order points, along the other ground axis, in world units."
+                }
+              ]
+            },
+            {
+              "name": "kind",
+              "type": "u8",
+              "note": "What is being asked for.",
+              "values": {
+                "1": {
+                  "name": "hold"
+                },
+                "2": {
+                  "name": "moveToPosition"
+                },
+                "3": {
+                  "name": "attack"
+                },
+                "5": {
+                  "name": "petAttack"
+                },
+                "6": {
+                  "name": "petMove"
+                },
+                "7": {
+                  "name": "attackMove"
+                },
+                "9": {
+                  "name": "petReturn"
+                },
+                "10": {
+                  "name": "stop"
+                },
+                "11": {
+                  "name": "petStop"
+                }
+              },
+              "selector": {
+                "bit": 0,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-76"
+                  },
+                  "1": {
+                    "is": 2
+                  },
+                  "2": {
+                    "is": 1
+                  },
+                  "3": {
+                    "recipe": "byte-77"
+                  },
+                  "4": {
+                    "recipe": "byte-78"
+                  },
+                  "5": {
+                    "is": 0
+                  },
+                  "6": {
+                    "is": 255
+                  },
+                  "7": {
+                    "recipe": "byte-79"
+                  }
+                }
+              }
+            },
+            {
+              "name": "target",
+              "type": "u32",
+              "note": "The network object the order is aimed at, or zero where it is aimed at open ground.",
+              "selector": {
+                "bit": 4,
+                "width": 1,
+                "values": {
+                  "0": {
+                    "recipe": "number-118"
+                  },
+                  "1": {
+                    "is": 0
+                  }
+                }
+              }
+            }
+          ]
         }
       ],
       "note": "The header names the sender's champion. The path it carries is what the client would take; where the unit actually goes is whatever the server answers with."

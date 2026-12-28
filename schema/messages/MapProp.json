@@ -3911,7 +3911,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 208,
       "direction": "serverToClient",
@@ -4025,6 +4025,407 @@
           "encoding": "utf8",
           "size": 64,
           "note": "The name the client loads its art and sound under, padded with zero bytes to its width."
+        }
+      ],
+      "note": "The header carries zero or names the object this is about, and a client accepts either. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 60,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 4,
+      "fields": [
+        {
+          "name": "rotation",
+          "type": "record",
+          "selector": {
+            "bit": 8,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-10"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "For scenery (kind 2), the pitch in degrees: a turn about the x axis, positive turning +z toward -y. For an active prop (kind 1), the first part of the direction it faces."
+            },
+            {
+              "name": "y",
+              "type": "f32",
+              "note": "For scenery, the yaw in degrees: a turn about the up axis, positive turning +z toward +x. A client does not read it for an active prop."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "For scenery, the roll in degrees: a turn about the z axis, positive turning +x toward +y. For an active prop, the second part of the direction it faces; where both parts are within 0.000001 of zero, the prop keeps the way it faced."
+            }
+          ]
+        },
+        {
+          "name": "offset",
+          "type": "record",
+          "selector": {
+            "bit": 9,
+            "width": 1,
+            "values": {
+              "0": {
+                "unusable": true
+              },
+              "1": {
+                "recipe": "row-11"
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "For scenery, how far the box around the prop is shifted back along one ground axis, in world units. It does not move the prop."
+            },
+            {
+              "name": "y",
+              "type": "f32",
+              "note": "For scenery, how far the box around the prop is shifted back in height, in world units. It does not move the prop."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "For scenery, how far the box around the prop is shifted back along the other ground axis, in world units. It does not move the prop."
+            }
+          ]
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The name the client loads its art and sound under.",
+          "selector": {
+            "bit": 21,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-88"
+              },
+              "1": {
+                "recipe": "text-89"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-90"
+              }
+            }
+          }
+        },
+        {
+          "name": "side",
+          "type": "u16",
+          "note": "The side it belongs to, or zero where it belongs to none.",
+          "selector": {
+            "bit": 11,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-149"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "recipe": "number-147"
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 65535
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "number-151"
+              },
+              "7": {
+                "recipe": "number-190"
+              }
+            }
+          }
+        },
+        {
+          "name": "skillLevel",
+          "type": "u8",
+          "note": "The level the prop's own abilities stand at.",
+          "selector": {
+            "bit": 17,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-122"
+              },
+              "1": {
+                "is": 255
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "recipe": "byte-123"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "recipe": "byte-124"
+              },
+              "7": {
+                "recipe": "byte-125"
+              }
+            }
+          }
+        },
+        {
+          "name": "scale",
+          "type": "record",
+          "selector": {
+            "bit": 10,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-12"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "What its drawn size is scaled by, along one ground axis."
+            },
+            {
+              "name": "y",
+              "type": "f32",
+              "note": "What its drawn size is scaled by, in height."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "What its drawn size is scaled by, along the other ground axis."
+            }
+          ]
+        },
+        {
+          "name": "prop",
+          "type": "u32",
+          "note": "The name the prop answers to, so later messages can name it.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "rank",
+          "type": "u8",
+          "note": "How far it is advanced.",
+          "selector": {
+            "bit": 14,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "is": 255
+              },
+              "4": {
+                "recipe": "byte-130"
+              },
+              "5": {
+                "recipe": "byte-131"
+              },
+              "6": {
+                "recipe": "byte-132"
+              },
+              "7": {
+                "recipe": "byte-133"
+              }
+            }
+          }
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "What this prop is called, so a client can tell one from another.",
+          "selector": {
+            "bit": 23,
+            "width": 2,
+            "values": {
+              "0": {
+                "is": ""
+              },
+              "1": {
+                "recipe": "text-91"
+              },
+              "2": {
+                "recipe": "text-92"
+              },
+              "3": {
+                "recipe": "text-93"
+              }
+            }
+          }
+        },
+        {
+          "name": "kind",
+          "type": "u32",
+          "note": "What sort of prop it is: 1 an active prop, 2 scenery. A client makes nothing for any other kind.",
+          "selector": {
+            "bit": 20,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-194"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look the prop wears.",
+          "selector": {
+            "bit": 4,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-114"
+              },
+              "1": {
+                "recipe": "number-195"
+              },
+              "2": {
+                "is": -1
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "number-141"
+              },
+              "7": {
+                "recipe": "number-115"
+              }
+            }
+          }
+        },
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 7,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-13"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where the prop stands, along one ground axis, in world units."
+            },
+            {
+              "name": "y",
+              "type": "f32",
+              "note": "Where the prop stands, in height, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where the prop stands, along the other ground axis, in world units."
+            }
+          ]
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "byte-107"
+              },
+              "4": {
+                "recipe": "byte-105"
+              },
+              "5": {
+                "recipe": "byte-79"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
         }
       ],
       "note": "The header carries zero or names the object this is about, and a client accepts either. A scenery prop is turned by pitch, then yaw, then roll, each about the fixed world axes."

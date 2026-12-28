@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ClientVersion",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "0200 00000000 0161cd7dfadc0abcdb6cba0f1afd4a2c215def214eff0e3e2edf4e4e2e",
+  "fields": {
+    "command": 2,
+    "netId": 0,
+    "text": "Version 4.20.0.315 [PUBLIC]",
+    "clientId": 0
+  }
+}

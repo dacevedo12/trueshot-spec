@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ResourceDisplay",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "4f00 22000040 1003cf1eae",
+  "fields": {
+    "command": 79,
+    "netId": 1073741858,
+    "state": 1,
+    "unused": 11600048
+  }
+}

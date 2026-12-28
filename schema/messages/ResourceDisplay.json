@@ -66,7 +66,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 147,
       "direction": "serverToClient",
@@ -81,6 +81,87 @@
           "name": "state",
           "type": "i32",
           "note": "Which way the resource is shown; a client sets the unit's resource bar by it, and what each value looks like depends on the unit's own data."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 79,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "state",
+          "type": "i32",
+          "note": "Which way the resource is shown; a client sets the unit's resource bar by it, and what each value looks like depends on the unit's own data.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-113"
+              },
+              "1": {
+                "recipe": "number-114"
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "recipe": "number-115"
+              },
+              "6": {
+                "is": -1
+              },
+              "7": {
+                "recipe": "number-116"
+              }
+            }
+          }
+        },
+        {
+          "name": "unused",
+          "type": "u32",
+          "note": "Unused; its bytes carry no meaning.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-104"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "number-105"
+              },
+              "4": {
+                "recipe": "number-106"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 4294967295
+              },
+              "7": {
+                "recipe": "number-107"
+              }
+            }
+          }
         }
       ]
     }

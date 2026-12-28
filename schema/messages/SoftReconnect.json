@@ -194,7 +194,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 239,
       "direction": "serverToClient",
@@ -207,6 +207,39 @@
           "values": {
             "1": {
               "name": "mark"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 43,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "stage",
+          "type": "u32",
+          "note": "Which half of the pair: 1 to mark the units and objects a server is to send again (spec/objects.md says which), also clearing floating text, any screen tint and the state of neutral camps; any other value to delete whatever is still marked.",
+          "values": {
+            "1": {
+              "name": "mark"
+            }
+          },
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
             }
           }
         }

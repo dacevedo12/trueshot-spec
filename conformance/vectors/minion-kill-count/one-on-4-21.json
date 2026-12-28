@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "MinionKillCount",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "8100 20000040 000b4b4b4b12",
+  "fields": {
+    "command": 129,
+    "netId": 1073741856,
+    "champion": 1073741856
+  }
+}

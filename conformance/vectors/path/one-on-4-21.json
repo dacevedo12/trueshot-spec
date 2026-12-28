@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Path",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "af00 01000040 00713e004a4af7924a4a3f92004a4a9b904a4a9b90",
+  "fields": {
+    "command": 175,
+    "netId": 1073741825,
+    "syncId": 10,
+    "points": [
+      {
+        "at": {
+          "x": 400,
+          "z": 400
+        }
+      },
+      {
+        "at": {
+          "x": 1000,
+          "z": 600
+        }
+      }
+    ]
+  }
+}

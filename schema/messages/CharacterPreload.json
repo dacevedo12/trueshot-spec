@@ -50,7 +50,7 @@
     },
     {
       "from": "4.17.0.233",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 138,
       "direction": "serverToClient",
@@ -67,6 +67,76 @@
           "encoding": "utf8",
           "size": 64,
           "note": "The character's name. It ends at its first zero byte."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 74,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which skin.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-104"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "number-105"
+              },
+              "4": {
+                "recipe": "number-106"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": -1
+              },
+              "7": {
+                "recipe": "number-107"
+              }
+            }
+          }
+        },
+        {
+          "name": "character",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The character's name.",
+          "selector": {
+            "bit": 3,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-72"
+              },
+              "1": {
+                "recipe": "text-95"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-96"
+              }
+            }
+          }
         }
       ]
     }

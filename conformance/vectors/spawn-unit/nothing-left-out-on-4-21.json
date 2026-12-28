@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpawnUnit",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "5800 72000040 024050080045aba4a445f9a4a4a4a4a4a476256adf6cfcdc1cce1c6db256d5d5d5972f2f2f2f6e4b4b4b12ed3b809b4e286d907c289a7128976f69767272705a7272305a7272905a001def",
+  "fields": {
+    "command": 88,
+    "netId": 1073741938,
+    "at": {
+      "x": 150,
+      "y": 0,
+      "z": 250
+    },
+    "skin": 0,
+    "clone": 0,
+    "asset": "ShacoBox",
+    "node": 64,
+    "owner": 1073741825,
+    "visibilitySize": 0,
+    "unit": 1073741938,
+    "team": 100,
+    "name": "Jack In The Box",
+    "facing": {
+      "x": 144,
+      "y": 145,
+      "z": 146
+    },
+    "onlyVisibleTo": 0,
+    "unused": 0,
+    "level": 1,
+    "laneMinion": 0,
+    "ward": 0,
+    "ignoreCollision": 0,
+    "bot": 0,
+    "unusedFlag": 1
+  }
+}

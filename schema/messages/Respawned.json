@@ -1116,7 +1116,7 @@
     },
     {
       "from": "4.17.0.233",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 74,
       "direction": "serverToClient",
@@ -1136,6 +1136,81 @@
           "name": "resource",
           "type": "f32",
           "note": "Its resource, such as mana, once back."
+        }
+      ],
+      "note": "A client keeps the champion's level, experience, gold, maxima and spell ranks, and plays the coming back. The champion comes back with full health, and for its own champion a client moves the camera onto it where the player asked for that. A client sets the champion on the nearest open ground."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 263,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-19"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where it comes back, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where it comes back, in world units."
+            }
+          ]
+        },
+        {
+          "name": "resource",
+          "type": "f32",
+          "note": "Its resource, such as mana, once back.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-11"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": -1
+              },
+              "3": {
+                "recipe": "word-52"
+              },
+              "4": {
+                "recipe": "word-10"
+              },
+              "5": {
+                "recipe": "word-14"
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A client keeps the champion's level, experience, gold, maxima and spell ranks, and plays the coming back. The champion comes back with full health, and for its own champion a client moves the camera onto it where the player asked for that. A client sets the champion on the nearest open ground."

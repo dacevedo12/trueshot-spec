@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "FadeTo",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "8400 0b000040 82013f1d1d1f",
+  "fields": {
+    "command": 132,
+    "netId": 1073741835,
+    "fade": 1,
+    "target": 0,
+    "time": 0.10000000149011612
+  }
+}

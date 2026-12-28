@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SeatLoadProgress",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "f900 00000000 00221c0049ad36c2b54c",
+  "fields": {
+    "command": 249,
+    "netId": 0,
+    "report": {
+      "ping": 15,
+      "progress": 0,
+      "count": 0,
+      "player": "1",
+      "secondsLeft": 34.823001861572266,
+      "clientId": 1,
+      "ready": 0
+    }
+  }
+}

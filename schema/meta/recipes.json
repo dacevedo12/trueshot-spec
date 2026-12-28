@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:trueshot:schema:recipes",
+  "title": "Recipe definitions",
+  "description": "Meta-schema for schema/recipes.json. A recipe says how the data of a field travels where a message has selectors; spec/encoding.md says how one is applied.",
+  "type": "object",
+  "required": ["revisions"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "note": {
+      "$ref": "urn:trueshot:schema:message#/$defs/note"
+    },
+    "revisions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["from", "until", "steps", "recipes"],
+        "additionalProperties": false,
+        "properties": {
+          "from": {
+            "$ref": "urn:trueshot:schema:message#/$defs/version"
+          },
+          "until": {
+            "$ref": "urn:trueshot:schema:message#/$defs/version"
+          },
+          "note": {
+            "$ref": "urn:trueshot:schema:message#/$defs/note"
+          },
+          "steps": {
+            "description": "Runs of steps, by name. A reading end applies them in order to each byte alone, modulo 256; a writing end applies the opposite of each, last to first.",
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^s[1-9][0-9]*$"
+            },
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/step"
+              }
+            }
+          },
+          "recipes": {
+            "type": "object",
+            "propertyNames": {
+              "$ref": "#/$defs/name"
+            },
+            "additionalProperties": {
+              "$ref": "#/$defs/recipe"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$"
+    },
+    "stepsName": {
+      "type": "string",
+      "pattern": "^s[1-9][0-9]*$"
+    },
+    "step": {
+      "description": "One operation and its operand, or `not` alone.",
+      "oneOf": [
+        {
+          "type": "array",
+          "prefixItems": [
+            {
+              "enum": ["add", "sub", "xor"]
+            },
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 255
+            }
+          ],
+          "minItems": 2,
+          "maxItems": 2
+        },
+        {
+          "type": "array",
+          "prefixItems": [
+            {
+              "enum": ["rol", "ror"]
+            },
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 7
+            }
+          ],
+          "minItems": 2,
+          "maxItems": 2
+        },
+        {
+          "type": "array",
+          "prefixItems": [
+            {
+              "const": "not"
+            }
+          ],
+          "minItems": 1,
+          "maxItems": 1
+        }
+      ]
+    },
+    "order": {
+      "description": "The order items travel in: first to last, last to first, or `ends`, which alternates from both ends inward: first, last, second, second last.",
+      "type": "string",
+      "enum": ["forward", "backward", "ends"]
+    },
+    "recipe": {
+      "oneOf": [
+        {
+          "description": "A number of a fixed size.",
+          "type": "object",
+          "required": ["shape", "size", "steps"],
+          "additionalProperties": false,
+          "properties": {
+            "shape": {
+              "const": "fixed"
+            },
+            "size": {
+              "enum": [1, 2, 4, 8]
+            },
+            "endian": {
+              "enum": ["little", "big"]
+            },
+            "steps": {
+              "$ref": "#/$defs/stepsName"
+            }
+          }
+        },
+        {
+          "description": "A number in as many bytes as it needs, seven bits in each, lowest first.",
+          "type": "object",
+          "required": ["shape", "steps"],
+          "additionalProperties": false,
+          "properties": {
+            "shape": {
+              "const": "varint"
+            },
+            "steps": {
+              "$ref": "#/$defs/stepsName"
+            }
+          }
+        },
+        {
+          "description": "A count, then that many items: characters of a text, bytes of a run, or items of a list. A list of parts names no recipe for its items, which have selector bytes of their own.",
+          "type": "object",
+          "required": ["shape", "count", "order"],
+          "additionalProperties": false,
+          "properties": {
+            "shape": {
+              "enum": ["text", "bytes", "list"]
+            },
+            "count": {
+              "$ref": "#/$defs/name"
+            },
+            "order": {
+              "$ref": "#/$defs/order"
+            },
+            "item": {
+              "$ref": "#/$defs/name"
+            }
+          }
+        },
+        {
+          "description": "A fixed number of items, with no count.",
+          "type": "object",
+          "required": ["shape", "length", "order"],
+          "additionalProperties": false,
+          "properties": {
+            "shape": {
+              "const": "row"
+            },
+            "length": {
+              "type": "integer",
+              "minimum": 2
+            },
+            "order": {
+              "$ref": "#/$defs/order"
+            },
+            "item": {
+              "$ref": "#/$defs/name"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

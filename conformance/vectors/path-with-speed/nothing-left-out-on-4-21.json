@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "PathWithSpeed",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "7e00 01000040 0040c00286868686ededededb9efef013fabababababababab9119191919858585853181004a4af7924a4a3f92004a4a9b904a4a9b90",
+  "fields": {
+    "command": 126,
+    "netId": 1073741825,
+    "speeds": {
+      "travelTime": 0,
+      "backOff": 0,
+      "follow": 0,
+      "speed": 200,
+      "arc": {
+        "x": 0,
+        "z": 0
+      },
+      "facing": 0,
+      "followDistance": 0,
+      "gravity": 0
+    },
+    "syncId": 11,
+    "points": [
+      {
+        "point": {
+          "x": 1000,
+          "z": 600
+        }
+      },
+      {
+        "point": {
+          "x": 400,
+          "z": 400
+        }
+      }
+    ]
+  }
+}

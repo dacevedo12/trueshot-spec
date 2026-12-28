@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Register",
+  "version": "4.21.0.379",
+  "note": "Laid out as a 4.20.0.315 client sends it. The key is arbitrary and its identifiers are stand-ins, and the proof is computed under that key.",
+  "key": "000102030405060708090a0b0c0d0e0f",
+  "bytes": "00 72 d7 02 00 00 00 00 01 00 00 00 00 00 00 00 bb df 80 02 89 3f a0 c8 8c fc 47 ab 18 bd ea 04",
+  "fields": {
+    "command": 0,
+    "leading": "72d702",
+    "clientId": 0,
+    "playerId": "1",
+    "version": 42000315,
+    "proof": "1",
+    "trailing": "18bdea04"
+  }
+}

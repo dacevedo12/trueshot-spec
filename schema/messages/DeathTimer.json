@@ -99,7 +99,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 279,
       "direction": "serverToClient",
@@ -109,6 +109,53 @@
           "name": "stayDown",
           "type": "f32",
           "note": "How long it stays down, in seconds, counted from when the death began: a client shows this less the time already spent down, and no less than 0."
+        }
+      ],
+      "note": "A server sends it just before the death it times. It shows nothing until the champion is down."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 225,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long it stays down, in seconds, counted from when the death began: a client shows this less the time already spent down, and no less than 0.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-11"
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "word-12"
+              },
+              "4": {
+                "recipe": "word-13"
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "recipe": "word-14"
+              }
+            }
+          }
         }
       ],
       "note": "A server sends it just before the death it times. It shows nothing until the champion is down."

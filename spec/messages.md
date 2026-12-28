@@ -40,9 +40,9 @@ where that value sits on the wire. That value is not a field of the message: it
 belongs to the header, along with anything else the family carries before a
 body begins.
 
-A family can keep some values of the leading byte for framing rather than for messages, and `schema/families.json` lists which.
+A family can keep some values of its command for framing rather than for messages, and `schema/families.json` lists which.
 
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+<!-- holds from 3.6.0.388 up to 4.21.0.379 -->
 
 > **In 3.6–4.20**
 >
@@ -55,9 +55,9 @@ A revision states whether it travels `clientToServer`, `serverToClient`, or
 serves two messages travelling opposite ways within a family. A bidirectional
 revision claims that value both ways.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.75, from 1.0.0.81 up to 4.21.0.0 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.75, from 1.0.0.81 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–1.0.0.74, 1.0.0.81–4.20**
+> **In 0.8.13.26–1.0.0.74, 1.0.0.81–4.21**
 >
 > ## A container of several messages
 >
@@ -144,7 +144,7 @@ revision claims that value both ways.
 >
 > Where an entry's size bits read 63, its size is one byte that follows the command and object identifier, just before the body.
 
-<!-- holds from 3.6.0.388 up to 4.21.0.0 -->
+<!-- holds from 3.6.0.388 up to 4.21.0.379 -->
 
 > **In 3.6–4.20**
 >
@@ -162,13 +162,35 @@ revision claims that value both ways.
 >
 > Where an entry's size bits read 63, its size is one byte that follows the command and object identifier, just before the body.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 4.21**
+>
+> In the game family, 511 introduces a container rather than a message: a run of several messages gathered into one payload, which a reading end unwraps and reads one by one as though each had arrived on its own. A container carries no header, so nothing in `schema/messages` describes one, and a reading end MUST NOT read the value that introduces it as a command.
+>
+> A container is 511 in two bytes, then a count of entries in one byte, then the entries one after another. The first entry is a length in one byte, the command in two bytes, the object identifier in four bytes, and then a body whose size is the length less six. Every later entry opens with a byte of flags and size:
+>
+> - bit 0 clear: a command of two bytes follows, and this entry carries it; bit 0 set: this entry carries the command the entry before it carried;
+> - bit 1 clear: a four byte object identifier follows; bit 1 set: one signed byte follows, and this entry's object identifier is the one before it plus that byte;
+> - bits 2 to 7: the size of the body. Where they read 63, the size is one byte that follows the command and object identifier, just before the body.
+>
+> The body follows, encoded as [Encoding](encoding.md) says. Each entry, given the command and object identifier it carries as its header, is a message read as though it had arrived on its own.
+>
+> A server MAY send a container on the events channel. A client sends none.
+
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.21**
 >
 > A client unwraps a container on any channel.
 
 ## Reading a body
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> From here to the end of [Presence](messages.md#presence), this chapter describes the body of a revision that states no `selectors`. [Encoding](encoding.md) says how the body of one that does is read, and what of this chapter holds inside it.
 
 A body begins where its family's header ends. Fields occupy it in the order
 the revision lists them, each beginning where the one before it ended. A
@@ -212,9 +234,9 @@ A body ends where its last field ends, but for the exceptions here.
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client accepts a `Registered` carrying bytes past its record, and takes no meaning from them.
 
@@ -372,16 +394,16 @@ another supersedes can be lost, and one that carries an account of what
 happened cannot. A server MUST send a message with the delivery its revision
 states.
 
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 3.13.0.399 up to 5.1.0.0 -->
 
-> **In 3.13–4.20**
+> **In 3.13–4.21**
 >
 > ## Quick chat
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 3.13, 4.4, 4.17, 4.20**
+> **In 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > Quick chat is a feature a server leaves off. A client sends a quick chat on
 > channel 6 only where `VersionSync`'s features turn quick chat on. This

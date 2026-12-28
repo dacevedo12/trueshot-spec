@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "HealthBar",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "8f00 19000040 0700a0",
+  "fields": {
+    "command": 143,
+    "netId": 1073741849,
+    "side": 62,
+    "barType": 0,
+    "changeType": 0,
+    "show": 0
+  }
+}

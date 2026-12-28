@@ -1783,7 +1783,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 111,
       "direction": "serverToClient",
@@ -1825,6 +1825,199 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        }
+      ],
+      "note": "A client puts what follows in the slot named whether or not anything asked for it. Where inSlot is zero, it leaves the slot as it was."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 297,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "entry",
+          "type": "record",
+          "selectors": 2,
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "part": true
+              },
+              "1": {
+                "is": {
+                  "charges": 0,
+                  "item": 0,
+                  "inSlot": 0,
+                  "slot": 0
+                }
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "charges",
+              "type": "u8",
+              "note": "How many uses it carries.",
+              "selector": {
+                "bit": 9,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-88"
+                  },
+                  "1": {
+                    "is": 2
+                  },
+                  "2": {
+                    "recipe": "byte-89"
+                  },
+                  "3": {
+                    "recipe": "byte-90"
+                  },
+                  "4": {
+                    "is": 255
+                  },
+                  "5": {
+                    "is": 0
+                  },
+                  "6": {
+                    "recipe": "byte-91"
+                  },
+                  "7": {
+                    "is": 1
+                  }
+                }
+              }
+            },
+            {
+              "name": "item",
+              "type": "u32",
+              "note": "Which item, by the number the client knows it as.",
+              "selector": {
+                "bit": 0,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "number-104"
+                  },
+                  "1": {
+                    "is": 2
+                  },
+                  "2": {
+                    "is": 1
+                  },
+                  "3": {
+                    "recipe": "number-105"
+                  },
+                  "4": {
+                    "recipe": "number-106"
+                  },
+                  "5": {
+                    "is": 0
+                  },
+                  "6": {
+                    "is": 4294967295
+                  },
+                  "7": {
+                    "recipe": "number-107"
+                  }
+                }
+              }
+            },
+            {
+              "name": "inSlot",
+              "type": "u8",
+              "note": "How many of it are in that slot now.",
+              "selector": {
+                "bit": 6,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "is": 1
+                  },
+                  "1": {
+                    "recipe": "byte-86"
+                  },
+                  "2": {
+                    "recipe": "byte-95"
+                  },
+                  "3": {
+                    "recipe": "byte-96"
+                  },
+                  "4": {
+                    "is": 0
+                  },
+                  "5": {
+                    "is": 2
+                  },
+                  "6": {
+                    "is": 255
+                  },
+                  "7": {
+                    "recipe": "byte-85"
+                  }
+                }
+              }
+            },
+            {
+              "name": "slot",
+              "type": "u8",
+              "note": "The slot it went to. A client ignores a message naming a slot above 38.",
+              "selector": {
+                "bit": 3,
+                "width": 3,
+                "values": {
+                  "0": {
+                    "recipe": "byte-80"
+                  },
+                  "1": {
+                    "recipe": "byte-81"
+                  },
+                  "2": {
+                    "is": 1
+                  },
+                  "3": {
+                    "is": 2
+                  },
+                  "4": {
+                    "is": 0
+                  },
+                  "5": {
+                    "recipe": "byte-82"
+                  },
+                  "6": {
+                    "is": 255
+                  },
+                  "7": {
+                    "recipe": "byte-83"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "tellTheClient",
+          "type": "flag",
+          "note": "Set to announce the purchase to allies and those watching, for items that announce. A client announces an item on a unit again only once a wait passes with no further such message for it.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A client puts what follows in the slot named whether or not anything asked for it. Where inSlot is zero, it leaves the slot as it was."

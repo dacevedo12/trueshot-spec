@@ -635,7 +635,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 210,
       "direction": "serverToClient",
@@ -672,6 +672,136 @@
             "3": {
               "name": "resourceSmoothed",
               "note": "The unit's resource bar, smoothed over time."
+            }
+          }
+        }
+      ],
+      "note": "A client ignores it where the id names no unit it knows."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 180,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "slot",
+          "type": "u8",
+          "note": "Which of the effects' inputs to drive.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "byte-107"
+              },
+              "4": {
+                "recipe": "byte-105"
+              },
+              "5": {
+                "recipe": "byte-79"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
+        },
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit: a champion, minion, turret or other unit.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "source",
+          "type": "u32",
+          "note": "What drives it. Any other value drives it from nothing.",
+          "values": {
+            "1": {
+              "name": "capturePoint",
+              "note": "How far the point is taken (CapturePointChanged)."
+            },
+            "2": {
+              "name": "resource",
+              "note": "The unit's resource bar."
+            },
+            "3": {
+              "name": "resourceSmoothed",
+              "note": "The unit's resource bar, smoothed over time."
+            }
+          },
+          "selector": {
+            "bit": 7,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-123"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "point",
+          "type": "u8",
+          "note": "Which point, for source 1. It has no effect unless source is 1.",
+          "selector": {
+            "bit": 4,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-81"
+              },
+              "1": {
+                "recipe": "byte-98"
+              },
+              "2": {
+                "is": 255
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "byte-97"
+              },
+              "7": {
+                "recipe": "byte-82"
+              }
             }
           }
         }

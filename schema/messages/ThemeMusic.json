@@ -52,7 +52,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 96,
       "direction": "serverToClient",
@@ -72,6 +72,105 @@
           "name": "secondTrack",
           "type": "u32",
           "note": "A second track, counting from zero, or 268435455 for none. A client takes a value past the skin's tracks as none."
+        }
+      ],
+      "note": "A client plays it only for its own champion, and does nothing where the id names no champion or the track is past the skin's list."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 120,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The champion.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "track",
+          "type": "u32",
+          "note": "Which of the skin's music tracks, counting from zero.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-104"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "number-142"
+              },
+              "4": {
+                "recipe": "number-135"
+              },
+              "5": {
+                "recipe": "number-107"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 4294967295
+              }
+            }
+          }
+        },
+        {
+          "name": "secondTrack",
+          "type": "u32",
+          "note": "A second track, counting from zero, or 268435455 for none. A client takes a value past the skin's tracks as none.",
+          "selector": {
+            "bit": 4,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-114"
+              },
+              "1": {
+                "recipe": "number-195"
+              },
+              "2": {
+                "is": 4294967295
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "number-141"
+              },
+              "7": {
+                "recipe": "number-115"
+              }
+            }
+          }
         }
       ],
       "note": "A client plays it only for its own champion, and does nothing where the id names no champion or the track is past the skin's list."

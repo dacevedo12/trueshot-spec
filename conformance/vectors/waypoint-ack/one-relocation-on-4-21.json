@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "WaypointAck",
+  "version": "4.21.0.379",
+  "note": "A group that relocated one unit, naming it and the token that did it.",
+  "bytes": "3600 00000000 00cb974390af340232234b4b12",
+  "fields": {
+    "command": 54,
+    "netId": 0,
+    "syncId": 298643729,
+    "relocations": [
+      {
+        "unit": 1073743476,
+        "token": 1
+      }
+    ]
+  }
+}

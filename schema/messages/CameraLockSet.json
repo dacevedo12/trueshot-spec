@@ -979,7 +979,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 120,
       "direction": "serverToClient",
@@ -1002,6 +1002,35 @@
             }
           ],
           "note": "Whether the camera is locked."
+        }
+      ],
+      "note": "A client answers with CameraLock. A client ignores the message while something of its own holds the camera. It sends no CameraLock while playing a replay."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 89,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "locked",
+          "type": "flag",
+          "note": "Set to lock the camera, clear to free it.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A client answers with CameraLock. A client ignores the message while something of its own holds the camera. It sends no CameraLock while playing a replay."

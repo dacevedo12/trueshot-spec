@@ -1368,7 +1368,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "requests",
       "command": 46,
       "direction": "clientToServer",
@@ -1407,6 +1407,130 @@
           "name": "syncId",
           "type": "u8",
           "note": "Names this report, counting up as the view moves. A client sends the report again until a server returns the name."
+        }
+      ],
+      "note": "A client sends each report once where a server answers it, and again and again where a server does not."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "requests",
+      "command": 220,
+      "direction": "clientToServer",
+      "reliability": "unreliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "position",
+          "type": "record",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-6"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32"
+            },
+            {
+              "name": "y",
+              "type": "f32"
+            },
+            {
+              "name": "z",
+              "type": "f32"
+            }
+          ]
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the client the view belongs to.",
+          "selector": {
+            "bit": 2,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-136"
+              }
+            }
+          }
+        },
+        {
+          "name": "direction",
+          "type": "record",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "unusable": true
+              },
+              "1": {
+                "recipe": "row-3"
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32"
+            },
+            {
+              "name": "y",
+              "type": "f32"
+            },
+            {
+              "name": "z",
+              "type": "f32"
+            }
+          ]
+        },
+        {
+          "name": "syncId",
+          "type": "u8",
+          "note": "Names this report, counting up as the view moves. A client sends the report again until a server returns the name.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-135"
+              },
+              "1": {
+                "recipe": "byte-106"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 255
+              },
+              "5": {
+                "recipe": "byte-136"
+              },
+              "6": {
+                "recipe": "byte-108"
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A client sends each report once where a server answers it, and again and again where a server does not."

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "BalanceVoteRefused",
+  "version": "4.21.0.379",
+  "note": "Every field is written by its recipe 3 of those listed, going round where it has fewer.",
+  "bytes": "6900 00000000 ae58b3060d0d0711b9b5b574374a4747596fcd",
+  "fields": {
+    "command": 105,
+    "netId": 0,
+    "against": 24,
+    "inFavour": 25,
+    "voter": 0,
+    "voters": 26,
+    "experience": 27,
+    "gold": 28,
+    "side": 29,
+    "closesIn": 30,
+    "turrets": 31,
+    "votesFor": 1,
+    "first": 0
+  }
+}

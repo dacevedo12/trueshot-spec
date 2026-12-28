@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "UnitHighlightRemoved",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "0d01 00000000 004d4b4b4b12",
+  "fields": {
+    "command": 269,
+    "netId": 0,
+    "unit": 1073741825
+  }
+}

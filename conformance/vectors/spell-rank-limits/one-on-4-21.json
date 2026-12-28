@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpellRankLimits",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "c000 01000040 0200d6d4d2d00e0c00bab8b6b4b2b000e2e0dedcdad800eeeceae8e6e44a4a4a7e",
+  "fields": {
+    "command": 192,
+    "netId": 1073741825,
+    "levels": [
+      {
+        "slotLevels": [33, 34, 35, 36, 37, 38]
+      },
+      {
+        "slotLevels": [39, 40, 41, 42, 43, 44]
+      },
+      {
+        "slotLevels": [45, 46, 47, 48, 49, 50]
+      },
+      {
+        "slotLevels": [51, 52, 53, 54, 55, 56]
+      }
+    ],
+    "maxRanks": 90
+  }
+}

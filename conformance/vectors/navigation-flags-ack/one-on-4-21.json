@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "NavigationFlagsAck",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "5a00 74060040 0070",
+  "fields": {
+    "command": 90,
+    "netId": 1073743476,
+    "syncId": 14
+  }
+}

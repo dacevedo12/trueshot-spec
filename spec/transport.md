@@ -37,9 +37,9 @@ states.
 > Stock ENet 1.2.5 serves a client once its transmission unit is clamped (see
 > below). The header and the commands are the release's own.
 
-<!-- holds from 3.03.0.198 up to 4.21.0.0 -->
+<!-- holds from 3.03.0.198 up to 5.1.0.0 -->
 
-> **In 3.03–4.20**
+> **In 3.03–4.21**
 >
 > A server built on an unmodified ENet 1.2.5 never completes a connection.
 
@@ -68,31 +68,31 @@ A server's verify connect MUST state the channel count, and the throttle interva
 >
 > A client asks for 7 channels.
 
-<!-- holds from 3.03.0.198 up to 4.21.0.0 -->
+<!-- holds from 3.03.0.198 up to 5.1.0.0 -->
 
-> **In 3.03–4.20**
+> **In 3.03–4.21**
 >
 > A client's connect command takes ENet's layout, except that two of its fields carry one byte of meaning each. The peer id is the first of the two bytes ENet gives it, and the session id is the first of the four. The bytes after each carry nothing a server reads, and a client fills them with anything.
 
 <!-- holds from 3.03.0.198 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
-     from 3.13.0.399 up to 4.21.0.0 -->
+     from 3.13.0.399 up to 5.1.0.0 -->
 
-> **In 3.03–3.6, 3.10, 3.13–4.20**
+> **In 3.03–3.6, 3.10, 3.13–4.21**
 >
 > A server MUST take the peer id and the session id from those first bytes. The session id is then the byte every header carries, and a server that reads either field at ENet's width answers a client that never hears it.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 5.1.0.0 -->
 
-> **In 3.10, 3.13–4.20**
+> **In 3.10, 3.13–4.21**
 >
 > A client reads the verify connect's peer id from the first of the two bytes
 > ENet gives it, and carries that byte in every header it sends. A server MUST
 > write the peer id in that byte, because one written at ENet's width puts its
 > high byte there.
 
-<!-- holds from 3.13.0.399 up to 4.21.0.0 -->
+<!-- holds from 3.13.0.399 up to 5.1.0.0 -->
 
-> **In 3.13–4.20**
+> **In 3.13–4.21**
 >
 > A client asks for 8 channels.
 
@@ -109,9 +109,9 @@ datagram.
 >
 > That constant is above what a client asks for, so a server needs no clamp.
 
-<!-- holds from 1.0.0.132 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.132 up to 5.1.0.0 -->
 
-> **In 1.0.0.132–4.20**
+> **In 1.0.0.132–4.21**
 >
 > That constant is below what a client asks for. A server MUST accept a
 > connection at a transmission unit no greater than the constant, by clamping
@@ -142,9 +142,9 @@ travel unchanged, so a payload shorter than one block travels in the clear.
 > it. The bytes it adds follow the message's own fields to the end of the
 > payload and hold nothing in particular.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > What a client sends carries no padding either.
 
@@ -182,9 +182,9 @@ argument.
 > the client fails as it starts.
 
 <!-- holds from 1.0.0.127 up to 1.0.0.132, from 1.0.0.133 up to 1.0.0.140,
-     from 1.0.0.141 up to 3.11.0.306, from 4.4.0.1858 up to 4.21.0.0 -->
+     from 1.0.0.141 up to 3.11.0.306, from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139, 1.0.0.141–3.10, 4.4–4.20**
+> **In 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139, 1.0.0.141–3.10, 4.4–4.21**
 >
 > An argument longer than sixteen characters holds the key in base64, and the key is the first sixteen bytes it decodes to.
 
@@ -197,9 +197,9 @@ argument.
 > at least 15 bytes: on a shorter decoding the client fails as it starts.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.133, from 1.0.0.150 up to 3.04.0.78,
-     from 4.17.0.233 up to 4.21.0.0 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–1.0.0.132, 1.0.0.150–3.03, 4.17–4.20**
+> **In 1.0.0.126–1.0.0.132, 1.0.0.150–3.03, 4.17–4.21**
 >
 > An argument of sixteen characters or fewer is the key as it stands, followed by zero bytes up to sixteen.
 

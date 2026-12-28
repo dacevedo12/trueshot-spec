@@ -2520,7 +2520,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 140,
       "direction": "serverToClient",
@@ -2621,6 +2621,295 @@
           "name": "quest",
           "type": "i32",
           "note": "The quest's number, which QuestEvent returns."
+        }
+      ],
+      "note": "The header carries zero."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 46,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 3,
+      "fields": [
+        {
+          "name": "quest",
+          "type": "i32",
+          "note": "The quest's number, which QuestEvent returns.",
+          "selector": {
+            "bit": 17,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-134"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "recipe": "number-127"
+              },
+              "3": {
+                "is": 0
+              },
+              "4": {
+                "recipe": "number-128"
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "recipe": "number-143"
+              },
+              "7": {
+                "is": -1
+              }
+            }
+          }
+        },
+        {
+          "name": "icon",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The quest's icon. It applies to activate only.",
+          "selector": {
+            "bit": 2,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-65"
+              },
+              "1": {
+                "is": ""
+              },
+              "2": {
+                "recipe": "text-66"
+              },
+              "3": {
+                "recipe": "text-67"
+              }
+            }
+          }
+        },
+        {
+          "name": "reward",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "It has no effect.",
+          "selector": {
+            "bit": 6,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-68"
+              },
+              "1": {
+                "recipe": "text-69"
+              },
+              "2": {
+                "recipe": "text-70"
+              },
+              "3": {
+                "is": ""
+              }
+            }
+          }
+        },
+        {
+          "name": "action",
+          "type": "u8",
+          "note": "What to do. A client ignores any other value.",
+          "values": {
+            "0": {
+              "name": "activate",
+              "note": "Add the quest."
+            },
+            "1": {
+              "name": "complete",
+              "note": "Announce it done, or failed, and take it from the tracker five seconds later."
+            },
+            "2": {
+              "name": "remove",
+              "note": "Take it from the tracker at once; a quest held back takes its place."
+            }
+          },
+          "selector": {
+            "bit": 11,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-115"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "recipe": "byte-116"
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 255
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "byte-117"
+              },
+              "7": {
+                "recipe": "byte-118"
+              }
+            }
+          }
+        },
+        {
+          "name": "tooltip",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "A key into the client's own text for its tooltip. It applies to activate only.",
+          "selector": {
+            "bit": 4,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-71"
+              },
+              "1": {
+                "recipe": "text-72"
+              },
+              "2": {
+                "recipe": "text-73"
+              },
+              "3": {
+                "is": ""
+              }
+            }
+          }
+        },
+        {
+          "name": "kind",
+          "type": "u8",
+          "note": "Which tracker it goes in. A tracker that is full holds a new quest back until it has room.",
+          "values": {
+            "0": {
+              "name": "primary"
+            },
+            "1": {
+              "name": "secondary"
+            },
+            "2": {
+              "name": "objective"
+            }
+          },
+          "selector": {
+            "bit": 8,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 2
+              },
+              "1": {
+                "recipe": "byte-119"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "recipe": "byte-120"
+              },
+              "5": {
+                "recipe": "byte-87"
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-121"
+              }
+            }
+          }
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "A key into the client's own text for the quest. It applies to activate only.",
+          "selector": {
+            "bit": 0,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-62"
+              },
+              "1": {
+                "recipe": "text-63"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-64"
+              }
+            }
+          }
+        },
+        {
+          "name": "second",
+          "type": "flag",
+          "note": "For activate, set to show the quest arriving.",
+          "selector": {
+            "bit": 15,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "succeeded",
+          "type": "flag",
+          "note": "For complete, set where the quest succeeded, clear where it failed; only success shows floating text.",
+          "selector": {
+            "bit": 16,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "first",
+          "type": "flag",
+          "note": "For activate, set to have the client report the pointer passing over the quest (QuestEvent).",
+          "selector": {
+            "bit": 14,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "The header carries zero."

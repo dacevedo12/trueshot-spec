@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "RespawnPointChosen",
+  "version": "4.1.0.171",
+  "note": "Laid out as a 4.1.0.171 client sends it.",
+  "bytes": "d5740600400002",
+  "fields": {
+    "command": 213,
+    "netId": 1073743476,
+    "extendedCommand": null,
+    "unused": 0,
+    "point": 2
+  }
+}

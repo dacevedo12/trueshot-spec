@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "VoiceCommand",
+  "version": "4.21.0.379",
+  "note": "Every field is written, whatever its value.",
+  "bytes": "b200 05000040 002832",
+  "fields": {
+    "command": 178,
+    "netId": 1073741829,
+    "call": 47,
+    "target": 0,
+    "highlight": 1,
+    "ping": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "NavigationFlagsAck",
+  "version": "1.0.0.144",
+  "note": "Laid out as a 1.0.0.144 client sends it.",
+  "bytes": "1d0000000007000000",
+  "fields": {
+    "command": 29,
+    "netId": 0,
+    "syncId": 7
+  }
+}

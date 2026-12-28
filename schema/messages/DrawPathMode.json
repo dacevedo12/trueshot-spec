@@ -157,7 +157,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 261,
       "direction": "serverToClient",
@@ -177,6 +177,105 @@
           "name": "interval",
           "type": "f32",
           "note": "Seconds between repeats of a held right click."
+        }
+      ],
+      "note": "While on, each right click on the world also sends DrawPath. A client sets how often a held right click repeats a move to the interval, at least 0.1 seconds, whether on or off."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 51,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "It has no effect.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "mode",
+          "type": "u8",
+          "note": "Zero to turn drawing off, any other value to turn it on.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "byte-107"
+              },
+              "4": {
+                "recipe": "byte-105"
+              },
+              "5": {
+                "recipe": "byte-79"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
+        },
+        {
+          "name": "interval",
+          "type": "f32",
+          "note": "Seconds between repeats of a held right click.",
+          "selector": {
+            "bit": 4,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-16"
+              },
+              "1": {
+                "recipe": "word-4"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": -1
+              },
+              "5": {
+                "is": 1
+              },
+              "6": {
+                "recipe": "word-3"
+              },
+              "7": {
+                "recipe": "word-17"
+              }
+            }
+          }
         }
       ],
       "note": "While on, each right click on the world also sends DrawPath. A client sets how often a held right click repeats a move to the interval, at least 0.1 seconds, whether on or off."

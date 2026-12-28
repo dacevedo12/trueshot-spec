@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "BalanceResult",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "be00 00000000 15211cb3",
+  "fields": {
+    "command": 190,
+    "netId": 0,
+    "against": 0,
+    "side": 100,
+    "experience": 0,
+    "gold": 0,
+    "result": 0,
+    "turrets": 0,
+    "inFavour": 1
+  }
+}

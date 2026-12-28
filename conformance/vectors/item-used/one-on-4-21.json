@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "ItemUsed",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "c700 0a000040 10012e",
+  "fields": {
+    "command": 199,
+    "netId": 1073741834,
+    "slot": 7,
+    "charges": 0,
+    "left": 1
+  }
+}

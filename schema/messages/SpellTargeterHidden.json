@@ -5,8 +5,24 @@
   "note": "What a server sends to take a spell's targeter away. The header names the champion.",
   "revisions": [
     {
+      "from": "4.18.0.271",
+      "until": "4.20.0.315",
+      "channel": "events",
+      "command": 298,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": [
+        {
+          "name": "slot",
+          "type": "i32",
+          "note": "Which slot's spell, from 0 to 62. A client does nothing for any other value."
+        }
+      ],
+      "note": "A client acts only on its own champion, and only where the targeter showing is for this slot."
+    },
+    {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 298,
       "direction": "serverToClient",
@@ -16,6 +32,53 @@
           "name": "slot",
           "type": "i32",
           "note": "Which slot's spell, from 0 to 63. A client does nothing for any other value."
+        }
+      ],
+      "note": "A client acts only on its own champion, and only where the targeter showing is for this slot."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 92,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "slot",
+          "type": "i32",
+          "note": "Which slot's spell, from 0 to 63. A client does nothing for any other value.",
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-104"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "number-105"
+              },
+              "4": {
+                "recipe": "number-106"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": -1
+              },
+              "7": {
+                "recipe": "number-107"
+              }
+            }
+          }
         }
       ],
       "note": "A client acts only on its own champion, and only where the targeter showing is for this slot."

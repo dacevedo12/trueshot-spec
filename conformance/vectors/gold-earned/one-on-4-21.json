@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "GoldEarned",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "5000 01000040 004d4b4b4b12efef21bf",
+  "fields": {
+    "command": 80,
+    "netId": 1073741825,
+    "owner": 1073741825,
+    "amount": 25
+  }
+}

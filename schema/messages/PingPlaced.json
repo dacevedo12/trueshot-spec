@@ -1833,7 +1833,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 64,
       "direction": "serverToClient",
@@ -1918,6 +1918,206 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        }
+      ],
+      "note": "A client does not read the header."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 96,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "target",
+          "type": "u32",
+          "note": "The unit pinged, or zero where a place was pinged instead.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-117"
+              }
+            }
+          }
+        },
+        {
+          "name": "category",
+          "type": "u8",
+          "note": "Which sort of ping, under the values MapPing's kind takes. A server repeats the kind of the request it answers. A client ignores the whole message where this is 7 or more.",
+          "values": {
+            "0": {
+              "name": "here"
+            },
+            "1": {
+              "name": "attackDirection"
+            },
+            "2": {
+              "name": "danger"
+            },
+            "3": {
+              "name": "targetUnaccountedFor"
+            },
+            "4": {
+              "name": "onMyWay"
+            },
+            "5": {
+              "name": "fallBack"
+            },
+            "6": {
+              "name": "comeHere"
+            }
+          },
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-135"
+              },
+              "1": {
+                "recipe": "byte-106"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "is": 255
+              },
+              "5": {
+                "recipe": "byte-136"
+              },
+              "6": {
+                "recipe": "byte-108"
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "source",
+          "type": "u32",
+          "note": "The unit that placed it.",
+          "selector": {
+            "bit": 2,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-136"
+              }
+            }
+          }
+        },
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "row-19"
+              },
+              "1": {
+                "unusable": true
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where the ping sits, along one ground axis, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where it sits, along the other, in world units."
+            }
+          ]
+        },
+        {
+          "name": "wasThrottled",
+          "type": "flag",
+          "note": "Set where the player is pinging too often: a client places no ping and only writes a notice in its own chat.",
+          "selector": {
+            "bit": 9,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "showInChat",
+          "type": "flag",
+          "note": "Set where the client writes a line about it.",
+          "selector": {
+            "bit": 7,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "speak",
+          "type": "flag",
+          "note": "Set where the unit says something about it.",
+          "selector": {
+            "bit": 8,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "playSound",
+          "type": "flag",
+          "note": "Set where the client plays a sound for it.",
+          "selector": {
+            "bit": 6,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
         }
       ],
       "note": "A client does not read the header."

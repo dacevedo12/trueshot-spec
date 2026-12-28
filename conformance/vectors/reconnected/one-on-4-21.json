@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Reconnected",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "5700 00000000 004c",
+  "fields": {
+    "command": 87,
+    "netId": 0,
+    "client": 1
+  }
+}

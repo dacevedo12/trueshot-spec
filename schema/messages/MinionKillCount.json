@@ -83,7 +83,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 287,
       "direction": "serverToClient",
@@ -93,6 +93,35 @@
           "name": "champion",
           "type": "u32",
           "note": "The champion."
+        }
+      ],
+      "note": "The header names a champion the client holds, any one: a client ignores a message whose header carries zero. The champion credited is the one below."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 129,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The champion.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "The header names a champion the client holds, any one: a client ignores a message whose header carries zero. The champion credited is the one below."

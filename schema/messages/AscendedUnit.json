@@ -21,7 +21,7 @@
     },
     {
       "from": "4.17.0.233",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 292,
       "direction": "serverToClient",
@@ -31,6 +31,34 @@
           "name": "unit",
           "type": "u32",
           "note": "The unit, or zero for none. A champion shows as its icon in its side's colour, any other unit as a plain mark; a client not yet knowing the id keeps looking for it."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 191,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "unit",
+          "type": "u32",
+          "note": "The unit, or zero for none. A champion shows as its icon in its side's colour, any other unit as a plain mark; a client not yet knowing the id keeps looking for it.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

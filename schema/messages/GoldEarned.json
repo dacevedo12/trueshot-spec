@@ -533,7 +533,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 228,
       "direction": "serverToClient",
@@ -548,6 +548,70 @@
           "name": "amount",
           "type": "f32",
           "note": "How much gold."
+        }
+      ],
+      "note": "A client acts on it whether it watches the match or plays in it, and ignores a champion it does not hold. It adds the amount to the champion's tally of gold earned, and leaves the gold the champion holds as it was. Where that tally counts whole gold, the amount is cut to a whole number first, so 0.95 adds nothing."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 80,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "owner",
+          "type": "u32",
+          "note": "The champion credited.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "amount",
+          "type": "f32",
+          "note": "How much gold.",
+          "selector": {
+            "bit": 1,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-11"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": -1
+              },
+              "3": {
+                "recipe": "word-52"
+              },
+              "4": {
+                "recipe": "word-10"
+              },
+              "5": {
+                "recipe": "word-14"
+              },
+              "6": {
+                "is": 1
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
         }
       ],
       "note": "A client acts on it whether it watches the match or plays in it, and ignores a champion it does not hold. It adds the amount to the champion's tally of gold earned, and leaves the gold the champion holds as it was. Where that tally counts whole gold, the amount is cut to a whole number first, so 0.95 adds nothing."

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "WaypointGroup",
+  "version": "4.21.0.379",
+  "note": "A group carrying a teleport token, which is what tells one relocation from another.",
+  "bytes": "6a00 00000000 5097544bd0aff39f5983aba8a7b2639d63",
+  "fields": {
+    "command": 106,
+    "netId": 0,
+    "syncId": 296026082,
+    "movementCount": 1,
+    "movements": [
+      {
+        "header": {
+          "hasTeleportToken": 1,
+          "pointCount": 1
+        },
+        "path": {
+          "unit": 1073743476,
+          "teleportToken": 1,
+          "flags": [],
+          "firstX": -3651,
+          "firstZ": -3709,
+          "steps": []
+        }
+      }
+    ]
+  }
+}

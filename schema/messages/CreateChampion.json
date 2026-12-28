@@ -3772,7 +3772,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 76,
       "direction": "serverToClient",
@@ -3885,6 +3885,430 @@
               "note": "Unused; a server writes zero."
             }
           ]
+        }
+      ],
+      "note": "The header carries zero or names the object this is about; a client accepts either. It arrives on its own and also inside EnterSight."
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 250,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 5,
+      "fields": [
+        {
+          "name": "deathKind",
+          "type": "u32",
+          "note": "What sort of death it is already in, where it is already down.",
+          "selector": {
+            "bit": 29,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-218"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "The name the client loads its art and sound under, at most 63 characters.",
+          "selector": {
+            "bit": 21,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-89"
+              },
+              "1": {
+                "recipe": "text-118"
+              },
+              "2": {
+                "recipe": "text-119"
+              },
+              "3": {
+                "is": ""
+              }
+            }
+          }
+        },
+        {
+          "name": "downFor",
+          "type": "f32",
+          "note": "How long it has already been down, in seconds.",
+          "selector": {
+            "bit": 26,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-112"
+              },
+              "1": {
+                "recipe": "word-113"
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "is": 0
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "is": -1
+              },
+              "6": {
+                "recipe": "word-114"
+              },
+              "7": {
+                "recipe": "word-115"
+              }
+            }
+          }
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "encoding": "utf8",
+          "note": "What the seat holding it is called.",
+          "selector": {
+            "bit": 19,
+            "width": 2,
+            "values": {
+              "0": {
+                "recipe": "text-120"
+              },
+              "1": {
+                "recipe": "text-121"
+              },
+              "2": {
+                "is": ""
+              },
+              "3": {
+                "recipe": "text-122"
+              }
+            }
+          }
+        },
+        {
+          "name": "stayDown",
+          "type": "f32",
+          "note": "How long it stays down, in seconds, where it is already down.",
+          "selector": {
+            "bit": 23,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "recipe": "word-116"
+              },
+              "2": {
+                "recipe": "word-117"
+              },
+              "3": {
+                "is": -1
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "recipe": "word-118"
+              },
+              "6": {
+                "recipe": "word-119"
+              },
+              "7": {
+                "is": 2
+              }
+            }
+          }
+        },
+        {
+          "name": "skillLevel",
+          "type": "u8",
+          "note": "What level the champion's own spells stand at. A client does not read it.",
+          "selector": {
+            "bit": 5,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-97"
+              },
+              "1": {
+                "recipe": "byte-98"
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "recipe": "byte-99"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-100"
+              }
+            }
+          }
+        },
+        {
+          "name": "spawnIndex",
+          "type": "u8",
+          "note": "Where the champion first stands and faces. From 0 to 5, its side's base position plus the offset the map sets for the side's head count (players and bots) and this index plus one, facing as the map sets for them. A client works out the head count itself, counting SpawnStart's bots in it. From 6 up, the base position itself, facing along +X. Movement or sight data replaces it.",
+          "selector": {
+            "bit": 13,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-131"
+              },
+              "1": {
+                "is": 0
+              },
+              "2": {
+                "is": 2
+              },
+              "3": {
+                "recipe": "byte-176"
+              },
+              "4": {
+                "recipe": "byte-177"
+              },
+              "5": {
+                "recipe": "byte-132"
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "clientId",
+          "type": "u32",
+          "note": "The client id of the player the champion belongs to, or 4294967295 where it belongs to none, as a bot's does. A client takes the champion carrying its own client id as its own.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "recipe": "number-117"
+              }
+            }
+          }
+        },
+        {
+          "name": "node",
+          "type": "u8",
+          "note": "Which network node the object belongs to, in a field of its own.",
+          "selector": {
+            "bit": 2,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-105"
+              },
+              "1": {
+                "is": 0
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "byte-106"
+              },
+              "4": {
+                "recipe": "byte-107"
+              },
+              "5": {
+                "recipe": "byte-108"
+              },
+              "6": {
+                "is": 2
+              },
+              "7": {
+                "is": 255
+              }
+            }
+          }
+        },
+        {
+          "name": "champion",
+          "type": "u32",
+          "note": "The name the champion answers to, so later messages can name it.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "skin",
+          "type": "i32",
+          "note": "Which look it wears.",
+          "selector": {
+            "bit": 16,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-133"
+              },
+              "1": {
+                "recipe": "number-229"
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "number-230"
+              },
+              "4": {
+                "is": 2
+              },
+              "5": {
+                "recipe": "number-131"
+              },
+              "6": {
+                "is": 0
+              },
+              "7": {
+                "is": -1
+              }
+            }
+          }
+        },
+        {
+          "name": "rank",
+          "type": "u8",
+          "note": "How well it plays where nobody holds it. A client does not read it.",
+          "selector": {
+            "bit": 10,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 2
+              },
+              "1": {
+                "recipe": "byte-141"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "recipe": "byte-115"
+              },
+              "4": {
+                "is": 255
+              },
+              "5": {
+                "recipe": "byte-142"
+              },
+              "6": {
+                "recipe": "byte-117"
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "swap",
+          "type": "flag",
+          "note": "Set where the champion replaces another.",
+          "selector": {
+            "bit": 30,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "hidden",
+          "type": "flag",
+          "note": "Set to fade the champion's model out at once.",
+          "selector": {
+            "bit": 31,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "side",
+          "type": "flag",
+          "note": "Set for side 100, clear for side 200.",
+          "selector": {
+            "bit": 8,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "bot",
+          "type": "flag",
+          "note": "Set where a bot plays the seat; its shown name is then the client's own bot name for asset, and name has no effect.",
+          "selector": {
+            "bit": 9,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": 1
+              }
+            }
+          }
         }
       ],
       "note": "The header carries zero or names the object this is about; a client accepts either. It arrives on its own and also inside EnterSight."

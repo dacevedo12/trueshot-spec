@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "RemoveItem",
+  "version": "4.21.0.379",
+  "note": "Selling an item out of a slot.",
+  "bytes": "7200 74060040 0d",
+  "fields": {
+    "command": 114,
+    "netId": 1073743476,
+    "slot": 0,
+    "sell": 1
+  }
+}

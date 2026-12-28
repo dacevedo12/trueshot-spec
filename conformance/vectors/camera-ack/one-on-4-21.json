@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "CameraAck",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "9400 74060040 02",
+  "fields": {
+    "command": 148,
+    "netId": 1073743476,
+    "syncId": 1
+  }
+}

@@ -6,7 +6,7 @@
   "revisions": [
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 36,
       "direction": "serverToClient",
@@ -26,6 +26,62 @@
           "name": "z",
           "type": "f32",
           "note": "Where its centre now stands, in world units."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 145,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 1,
+      "fields": [
+        {
+          "name": "at",
+          "type": "record",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "unusable": true
+              },
+              "1": {
+                "recipe": "row-24"
+              }
+            }
+          },
+          "fields": [
+            {
+              "name": "x",
+              "type": "f32",
+              "note": "Where its centre now stands, in world units."
+            },
+            {
+              "name": "z",
+              "type": "f32",
+              "note": "Where its centre now stands, in world units."
+            }
+          ]
+        },
+        {
+          "name": "region",
+          "type": "u32",
+          "note": "The region, as RegionAdded named it.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-103"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

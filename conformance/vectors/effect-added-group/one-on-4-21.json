@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "EffectAddedGroup",
+  "version": "4.21.0.379",
+  "note": "A server's bytes after each text's zero byte carry no meaning; they are zero here.",
+  "bytes": "1d00 00000000 4288006323be9224be66024d4b4b4b1256d5d5d5976602114b4b4b1257d5d5d5970bf6eab11be2b9fb",
+  "fields": {
+    "command": 29,
+    "netId": 0,
+    "package": 1231252056,
+    "entries": [
+      {
+        "unit": 1073741825,
+        "stacks": 1,
+        "caster": 1073741825,
+        "hidden": 0,
+        "slot": 0
+      },
+      {
+        "unit": 1073741827,
+        "stacks": 1,
+        "caster": 1073741827,
+        "hidden": 0,
+        "slot": 0
+      }
+    ],
+    "effect": 215264323,
+    "lasts": 25000,
+    "kind": 1,
+    "runningFor": 0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "SpellCostChanged",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "a600 05000040 42001062e5e58b",
+  "fields": {
+    "command": 166,
+    "netId": 1073741829,
+    "costType": 1,
+    "amount": -100,
+    "slot": 3
+  }
+}

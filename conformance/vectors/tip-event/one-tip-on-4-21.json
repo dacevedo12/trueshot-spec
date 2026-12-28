@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "TipEvent",
+  "version": "4.21.0.379",
+  "note": "A tip the client showed.",
+  "bytes": "3f00 74060040 05528086868d",
+  "fields": {
+    "command": 63,
+    "netId": 1073743476,
+    "tip": 1073743766,
+    "what": 0
+  }
+}

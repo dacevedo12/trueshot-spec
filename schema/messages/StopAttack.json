@@ -1276,7 +1276,7 @@
     },
     {
       "from": "4.20.0.315",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 52,
       "direction": "serverToClient",
@@ -1323,6 +1323,171 @@
           "name": "missile",
           "type": "u32",
           "note": "The missile the attack would have thrown, where there is one."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 86,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 2,
+      "fields": [
+        {
+          "name": "castId",
+          "type": "u32",
+          "note": "The castId of the cast being stopped, as Attack gave it.",
+          "selector": {
+            "bit": 7,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-113"
+              },
+              "1": {
+                "recipe": "number-114"
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "recipe": "number-115"
+              },
+              "6": {
+                "is": 4294967295
+              },
+              "7": {
+                "recipe": "number-116"
+              }
+            }
+          }
+        },
+        {
+          "name": "missile",
+          "type": "u32",
+          "note": "The missile the attack would have thrown, where there is one.",
+          "selector": {
+            "bit": 6,
+            "width": 1,
+            "values": {
+              "0": {
+                "recipe": "number-107"
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "finishSwing",
+          "type": "flag",
+          "note": "Set where a swing not yet let go is let go before it stops.",
+          "selector": {
+            "bit": 1,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "unused1",
+          "type": "flag",
+          "note": "Unused; a server leaves it clear.",
+          "selector": {
+            "bit": 3,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "forced",
+          "type": "flag",
+          "note": "Set to stop what the unit is casting at once, whether or not it would otherwise stop.",
+          "selector": {
+            "bit": 2,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "unused2",
+          "type": "flag",
+          "note": "Unused; a server leaves it clear.",
+          "selector": {
+            "bit": 5,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "destroyMissile",
+          "type": "flag",
+          "note": "Set where the missile that missile names is to go too.",
+          "selector": {
+            "bit": 4,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "keepAnimating",
+          "type": "flag",
+          "note": "Set to let the attack's animation play on after the stop.",
+          "selector": {
+            "bit": 0,
+            "width": 1,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "is": 0
+              }
+            }
+          }
         }
       ]
     }

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "UnitStopped",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "2a00 01000040 02b72d959537929595959595954a4a3e904a4a4a4a4a4ae8929a",
+  "fields": {
+    "command": 42,
+    "netId": 1073741825,
+    "facing": {
+      "x": 700,
+      "y": 0,
+      "z": 500
+    },
+    "at": {
+      "x": 700,
+      "y": 0,
+      "z": 500
+    },
+    "syncId": 12
+  }
+}

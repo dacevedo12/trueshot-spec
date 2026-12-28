@@ -146,7 +146,7 @@
     },
     {
       "from": "4.11.0.386",
-      "until": "4.21.0.0",
+      "until": "4.21.0.379",
       "channel": "events",
       "command": 252,
       "direction": "serverToClient",
@@ -211,6 +211,287 @@
           "name": "turrets",
           "type": "i32",
           "note": "Turrets given."
+        }
+      ]
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 190,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "selectors": 3,
+      "fields": [
+        {
+          "name": "against",
+          "type": "u8",
+          "note": "How many voted against.",
+          "selector": {
+            "bit": 6,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 1
+              },
+              "1": {
+                "recipe": "byte-86"
+              },
+              "2": {
+                "recipe": "byte-95"
+              },
+              "3": {
+                "recipe": "byte-96"
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "is": 2
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-85"
+              }
+            }
+          }
+        },
+        {
+          "name": "side",
+          "type": "i32",
+          "note": "The side that voted.",
+          "selector": {
+            "bit": 9,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-198"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "recipe": "number-199"
+              },
+              "3": {
+                "recipe": "number-189"
+              },
+              "4": {
+                "is": -1
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "recipe": "number-188"
+              },
+              "7": {
+                "is": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "experience",
+          "type": "i32",
+          "note": "Experience given.",
+          "selector": {
+            "bit": 15,
+            "width": 3,
+            "values": {
+              "0": {
+                "is": 0
+              },
+              "1": {
+                "is": -1
+              },
+              "2": {
+                "recipe": "number-206"
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "recipe": "number-207"
+              },
+              "5": {
+                "recipe": "number-194"
+              },
+              "6": {
+                "recipe": "number-208"
+              },
+              "7": {
+                "is": 2
+              }
+            }
+          }
+        },
+        {
+          "name": "gold",
+          "type": "f32",
+          "note": "Gold given.",
+          "selector": {
+            "bit": 12,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "word-19"
+              },
+              "1": {
+                "recipe": "word-20"
+              },
+              "2": {
+                "is": 0
+              },
+              "3": {
+                "is": 1
+              },
+              "4": {
+                "recipe": "word-21"
+              },
+              "5": {
+                "is": -1
+              },
+              "6": {
+                "is": 2
+              },
+              "7": {
+                "recipe": "word-22"
+              }
+            }
+          }
+        },
+        {
+          "name": "result",
+          "type": "u8",
+          "note": "What came of it.",
+          "values": {
+            "0": {
+              "name": "failed"
+            },
+            "1": {
+              "name": "notYet",
+              "note": "Too early in the match."
+            },
+            "2": {
+              "name": "notAheadInGold"
+            },
+            "3": {
+              "name": "notAheadInLevels"
+            },
+            "4": {
+              "name": "tooSoon",
+              "note": "Too soon after another vote."
+            },
+            "5": {
+              "name": "alreadyVoted"
+            },
+            "6": {
+              "name": "agreed"
+            }
+          },
+          "selector": {
+            "bit": 0,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-76"
+              },
+              "1": {
+                "is": 2
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "recipe": "byte-77"
+              },
+              "4": {
+                "recipe": "byte-78"
+              },
+              "5": {
+                "is": 0
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-79"
+              }
+            }
+          }
+        },
+        {
+          "name": "turrets",
+          "type": "i32",
+          "note": "Turrets given.",
+          "selector": {
+            "bit": 18,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "number-209"
+              },
+              "1": {
+                "is": 1
+              },
+              "2": {
+                "recipe": "number-210"
+              },
+              "3": {
+                "is": -1
+              },
+              "4": {
+                "recipe": "number-203"
+              },
+              "5": {
+                "recipe": "number-202"
+              },
+              "6": {
+                "is": 2
+              },
+              "7": {
+                "is": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "inFavour",
+          "type": "u8",
+          "note": "How many voted for.",
+          "selector": {
+            "bit": 3,
+            "width": 3,
+            "values": {
+              "0": {
+                "recipe": "byte-80"
+              },
+              "1": {
+                "recipe": "byte-81"
+              },
+              "2": {
+                "is": 1
+              },
+              "3": {
+                "is": 2
+              },
+              "4": {
+                "is": 0
+              },
+              "5": {
+                "recipe": "byte-82"
+              },
+              "6": {
+                "is": 255
+              },
+              "7": {
+                "recipe": "byte-83"
+              }
+            }
+          }
         }
       ]
     }

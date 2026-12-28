@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "Paused",
+  "version": "4.21.0.379",
+  "note": "Every field whose value a selector gives is left out.",
+  "bytes": "0001 00000000 0011704c",
+  "fields": {
+    "command": 256,
+    "netId": 0,
+    "timeLeft": 1800,
+    "clientId": 1,
+    "unlimited": 1
+  }
+}
