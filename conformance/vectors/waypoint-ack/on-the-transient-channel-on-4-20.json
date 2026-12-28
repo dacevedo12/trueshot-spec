@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schema/meta/vector.json",
+  "subject": "message",
+  "message": "WaypointAck",
+  "channel": "transient",
+  "version": "4.20.0.315",
+  "note": "An answer to a Path or PathWithSpeed, on the transient channel. Laid out as a 4.20.0.315 client sends it.",
+  "bytes": "77 00000000 0e3fcd1100",
+  "fields": {
+    "command": 119,
+    "netId": 0,
+    "extendedCommand": null,
+    "syncId": 298663694,
+    "relocationCount": 0,
+    "relocations": []
+  }
+}

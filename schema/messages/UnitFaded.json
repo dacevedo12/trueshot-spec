@@ -21,7 +21,8 @@
           "type": "f32",
           "note": "The opacity it fades to, from 0 for unseen to 1 for solid."
         }
-      ]
+      ],
+      "note": "It fades a unit as FadeTo does, but leaves nothing for FadeRemoved to undo. The header names the unit; a client ignores one it does not hold."
     },
     {
       "from": "4.21.0.379",

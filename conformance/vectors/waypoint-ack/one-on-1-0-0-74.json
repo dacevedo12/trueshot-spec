@@ -2,6 +2,7 @@
   "$schema": "../../../schema/meta/vector.json",
   "subject": "message",
   "message": "WaypointAck",
+  "channel": "requests",
   "version": "1.0.0.74",
   "note": "Laid out as a 1.0.0.74 client sends it.",
   "bytes": "7c0000000000000002000000",

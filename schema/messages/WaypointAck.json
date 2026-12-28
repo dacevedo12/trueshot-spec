@@ -59,6 +59,13 @@
       "command": 120,
       "direction": "clientToServer",
       "reliability": "unsequenced",
+      "alsoOn": [
+        {
+          "channel": "transient",
+          "reliability": "unsequenced",
+          "note": "An answer to a Path or PathWithSpeed travels here, and an answer to a group on requests."
+        }
+      ],
       "fields": [
         {
           "name": "syncId",
@@ -105,6 +112,13 @@
       "command": 124,
       "direction": "clientToServer",
       "reliability": "unsequenced",
+      "alsoOn": [
+        {
+          "channel": "transient",
+          "reliability": "unsequenced",
+          "note": "An answer to a Path or PathWithSpeed travels here, and an answer to a group on requests."
+        }
+      ],
       "fields": [
         {
           "name": "syncId",
@@ -1723,6 +1737,13 @@
       "command": 119,
       "direction": "clientToServer",
       "reliability": "unsequenced",
+      "alsoOn": [
+        {
+          "channel": "transient",
+          "reliability": "unsequenced",
+          "note": "An answer to a Path or PathWithSpeed travels here, and an answer to a group on requests."
+        }
+      ],
       "fields": [
         {
           "name": "syncId",
@@ -1805,6 +1826,13 @@
       "command": 119,
       "direction": "clientToServer",
       "reliability": "unsequenced",
+      "alsoOn": [
+        {
+          "channel": "transient",
+          "reliability": "unsequenced",
+          "note": "An answer to a Path or PathWithSpeed travels here, and an answer to a group on requests."
+        }
+      ],
       "fields": [
         {
           "name": "syncId",
@@ -1847,6 +1875,13 @@
       "command": 54,
       "direction": "clientToServer",
       "reliability": "unsequenced",
+      "alsoOn": [
+        {
+          "channel": "transient",
+          "reliability": "unsequenced",
+          "note": "An answer to a Path or PathWithSpeed travels here, and an answer to a group on requests."
+        }
+      ],
       "selectors": 1,
       "fields": [
         {

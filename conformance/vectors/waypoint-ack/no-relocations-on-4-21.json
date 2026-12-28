@@ -2,6 +2,7 @@
   "$schema": "../../../schema/meta/vector.json",
   "subject": "message",
   "message": "WaypointAck",
+  "channel": "requests",
   "version": "4.21.0.379",
   "note": "A group that asked for no relocation, so the list is empty.",
   "bytes": "3600 00000000 0890940290af",

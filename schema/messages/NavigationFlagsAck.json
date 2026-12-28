@@ -35,7 +35,7 @@
     },
     {
       "from": "1.0.0.144",
-      "until": "4.21.0.379",
+      "until": "4.20.0.315",
       "channel": "requests",
       "command": 29,
       "direction": "clientToServer",
@@ -47,6 +47,22 @@
           "note": "The number the NavigationFlags gave."
         }
       ]
+    },
+    {
+      "from": "4.20.0.315",
+      "until": "4.21.0.379",
+      "channel": "requests",
+      "command": 29,
+      "direction": "clientToServer",
+      "reliability": "unreliable",
+      "fields": [
+        {
+          "name": "syncId",
+          "type": "i32",
+          "note": "The number the NavigationFlags gave."
+        }
+      ],
+      "note": "A client sends it once it has marked the circles of a NavigationFlags. The header names no object: it carries zero."
     },
     {
       "from": "4.21.0.379",

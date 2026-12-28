@@ -24,7 +24,9 @@ different families is two unrelated messages.
 >
 > A family whose header carries no command field has one message each way on each channel it rides, read from the payload's first byte; its revisions number that message 0.
 
-A revision names the channel it travels on, and names any others in `alsoOn`.
+A revision names the channel it travels on, and names any others it is sent on
+in `alsoOn`. Where a note says a client also takes a message on some other
+channel, a server has no need to use it.
 Those channels carry the same family, so the command value means the same
 message on each, and the body is byte for byte the one the revision records.
 What changes between them is delivery: each entry states how the transport
@@ -418,7 +420,8 @@ states.
 
 ## Vectors
 
-Every revision carries at least one conformance vector. A message vector opens
+Every revision of a message carries at least one conformance vector, and so
+does every layout of a struct that travels on its own. A message vector opens
 with its family's header and is read to the end.
 [conformance/](../conformance/) says how a vector is written and how to run
 one.
