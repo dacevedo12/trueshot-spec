@@ -158,9 +158,9 @@ names from the files.
 > A client creates no object the map's object list below already holds.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700,
-     from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 3.13, 4.17**
+> **In 3.13, 4.17, 4.20**
 >
 > Each object's file is `.sco` as text, giving its name on its `Name=` line, or
 > `.SCB` as binary, holding its name in its header. Where both exist, a client
@@ -171,6 +171,20 @@ names from the files.
 > **In 4.17**
 >
 > A word anywhere in the path of an object's file, case included, says what the object is, the first of these to match winning: `Spawn_Barracks`, `__Spawn_`, `__LevelSize_`, `Barracks`, `__ANIMS_`, `HQ_`, `Turret`, `Shop`, `Lake`, `__NAV_`, `Info`, `LevelProp_brush` and `LevelProp`. `Barracks` makes an inhibitor, `HQ_` a nexus and `Turret` a turret.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> A map's scene objects come from two files beside each other: `MapObjects.mob`, whose layout is given below, and then `room.dsc`. Either can hold the buildings: map 1's are all in `room.dsc`, and map 11's all in `MapObjects.mob`. A server MUST read both where a map has both.
+>
+> A client leaves out a line of `room.dsc` whose file name, without its extension, is exactly the name of an object of `MapObjects.mob`, one whose file does not exist, and one whose name holds `AIPath`.
+>
+> What an object is follows from the file name `room.dsc` lists, or from the name in its record of `MapObjects.mob`. A client looks for certain words anywhere in it, case included, the first of these to match winning: `Spawn_Barracks`, `__Spawn_`, `__LevelSize_`, `Barracks`, `__ANIMS_`, `HQ_`, `Turret`, `Shop`, `Lake`, `__NAV_`, `Info`, `LevelProp_brush` and `LevelProp`. `Barracks` makes an inhibitor, `HQ_` a nexus and `Turret` a turret. `_T1` in the name of one of these puts it on Order's side and `_T2` on Chaos's.
+>
+> An object of `room.dsc` stands at the middle of the box around its file's vertices, halfway between the lowest and the highest on each axis. The `CentralPoint=` line of a `.sco` is not that point. An object of `MapObjects.mob` stands at the position in its record.
+>
+> A `.sco` gives its vertices after its `Verts=` line, which counts them, one line of three numbers each. An `.SCB` opens with 8 bytes, `r3d2Mesh`, and two 16-bit version numbers; the name follows, 128 bytes padded with zeros, then three 32-bit numbers, the first counting the vertices, and six 32-bit floats. The vertices come next, three 32-bit floats each, with four more bytes before them where the first version number is 3.
 
 **Objects and spawn points.** A champion begins at its side's spawn point,
 `__Spawn_T1` for Order and `__Spawn_T2` for Chaos.
@@ -192,9 +206,9 @@ names from the files.
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.140 up to 1.0.0.141,
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 1.0.0.96, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.13, 4.4, 4.17**
+> **In 1.0.0.96, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.13, 4.4, 4.17, 4.20**
 >
 > A champion begins at its side's spawn point moved by an offset from
 > `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
@@ -213,9 +227,9 @@ names from the files.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.6.0.388 up to 3.7.0.328, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 1.0.0.140, 1.0.0.150, 3.6, 3.13, 4.4, 4.17**
+> **In 1.0.0.140, 1.0.0.150, 3.6, 3.13, 4.4, 4.17, 4.20**
 >
 > In the section's name, n is how many players and bots the side has.
 
@@ -228,11 +242,17 @@ names from the files.
 <!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17**
+> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
 >
 > A champion begun on the spawn point itself faces along +X.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> `Facing<i>` is in degrees from +X, turning towards -Z, so that 90 faces along -Z. A champion of a side whose map has no spawn point begins at the offset from (0, 0, 0).
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -248,6 +268,14 @@ names from the files.
 > byte that lets it be placed regardless of collision; 32-bit floats for its
 > position, rotation and scale (three each) and its bounding box (six); and a
 > 32-bit skin.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> `MapObjects.mob`, in the scene folder of maps 1 and 11, holds each side's spawn point, the minion spawners, navigation points, the marker of the level's size and the props, and on map 11 the buildings too. It opens with 16 bytes: the tag `OPAM`, a 32-bit version (2), a 32-bit count and 4 unused bytes. A record of 128 bytes follows for each object: its name, 62 bytes padded with zeros; a byte for its kind; a byte of flags, zero but for one turret; 32-bit floats for its position, rotation and scale (three each) and the lowest and the highest corner of its bounding box (three each); and a 32-bit skin for a building.
+>
+> The kinds are 0 for a minion spawner, 1 for a spawn point, 2 for the marker of the level's size, 3 for an inhibitor, 4 for a nexus, 5 for a turret, 8 for a navigation point and 10 for a prop.
 
 **The ground.** A client walks units on a map's grid, a binary file:
 `LEVELS/Map1/AIPath.aimesh_ngrid` for map 1.

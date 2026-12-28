@@ -79,6 +79,21 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > How long a swing takes comes from the champion's data and its attack speed.
 
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> How long a swing takes comes from the unit's data and its attack speed:
+>
+> - the swing takes 1.6 × (1 + d) / s seconds, no less than 0.4 and no more than 5, where s is the unit's replicated multiplier on how fast it strikes (see [Replication](replication.md));
+> - its wind-up, until the blow lands or the missile leaves, takes (0.3 + c) × (t₁ + r × (t - t₁)) seconds and never longer than the swing, where t is the swing's length and t₁ the length it would have were s 1. Where r is 1, that is (0.3 + c) × t.
+>
+> The unit's own inibin gives d as `AttackDelayOffsetPercent`, c as `AttackDelayCastOffsetPercent` and r as `AttackDelayCastOffsetPercentAttackSpeedRatio`, which is 1 where the file has none. Where it gives both `AttackTotalTime` and `AttackCastTime` above 0, those stand in their place: d is the total over 1.6, less 1; c is the cast time over the total, less 0.3; and r is 1. A unit's further attacks have figures of their own, each under the attack's name followed by the names above, and take the first attack's where they have none.
+>
+> `Constants.var` in the map's folder gives the four numbers: `gcd_AttackDelay` (1.6), `gcd_AttackDelayCastPercent` (0.3), `gcd_AttackMinDelay` (0.4) and `gcd_AttackMaxDelay` (5). `AttackSpeedBounds` replaces the last two: a swing takes no less than 1 over its ceiling, and no more than 1 over its floor.
+>
+> The swing starts as its `Attack` arrives, moved by the timing the message carries, which changes neither length.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
 
 > **In 1.0.0.126, 4.17–4.21**
@@ -552,6 +567,14 @@ An inhibitor's state, and how long it lasts, is `InhibitorState`.
 > **In 4.17**
 >
 > The champion's other values are back at their base until a batch states them, so a server states those too.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> `Revived` stands the champion where it says at once, or on the nearest open ground, and clears its path. The champion needs no movement to stand there.
+>
+> Its greatest health and resource, its level, its experience, its spells and its gold stay as they were. Its other values are back at their base until a batch states them, so a server SHOULD state those after `Revived`.
 
 <!-- holds from 4.15.0.238 up to 4.20.0.315 -->
 

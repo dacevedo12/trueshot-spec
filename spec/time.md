@@ -75,27 +75,27 @@ A server can report the round trip it measured with `ClockConvergence`.
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.127,
-     from 1.0.0.132 up to 3.11.0.306, from 3.13.0.399 up to 4.18.0.271 -->
+     from 1.0.0.132 up to 3.11.0.306, from 3.13.0.399 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96–1.0.0.126, 1.0.0.132–3.10, 3.13–4.17**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96–1.0.0.126, 1.0.0.132–3.10, 3.13–4.17, 4.20**
 >
 > A client takes the round trip `ClockConvergence` reports into its allowance
 > for lateness.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87,
-     from 1.0.0.96 up to 1.0.0.127, from 1.0.0.132 up to 3.11.0.306 -->
+     from 1.0.0.96 up to 1.0.0.127, from 1.0.0.132 up to 3.11.0.306, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96–1.0.0.126, 1.0.0.132–3.10**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96–1.0.0.126, 1.0.0.132–3.10, 4.20**
 >
 > Each `ClockConvergence` sets a client's allowance to 0.8 times what it was
 > plus 0.1 times the round trip it reports.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
      from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.141,
-     from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.11.0.306 -->
+     from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.11.0.306, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132–1.0.0.140, 1.0.0.150, 3.03–3.10**
+> **In 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132–1.0.0.140, 1.0.0.150, 3.03–3.10, 4.20**
 >
 > The allowance starts at 0, and nothing but `ClockConvergence` changes it: a
 > client that has had none takes `ClockSync` as it stands. A server SHOULD send
@@ -129,9 +129,9 @@ A server can report the round trip it measured with `ClockConvergence`.
 > on the client's own timer from then; a `ClockSync` sets it wherever it
 > stands.
 
-<!-- holds from 0.9.25.24 up to 1.0.0.141, from 3.03.0.198 up to 4.18.0.271 -->
+<!-- holds from 0.9.25.24 up to 1.0.0.141, from 3.03.0.198 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 0.9.25.24–1.0.0.140, 3.03–4.17**
+> **In 0.9.25.24–1.0.0.140, 3.03–4.17, 4.20**
 >
 > A client's match clock does not run until the first `ClockSync` arrives,
 > which

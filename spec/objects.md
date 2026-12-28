@@ -952,6 +952,21 @@ Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says 
 > | Marker               | only by a soft reconnect                                                                                                                                           |                                                                         |
 > | Region               | by `RegionRemoved`, once its lifetime runs out (a lifetime of 0 never does), or once the unit it follows is removed                                                |                                                                         |
 
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> How each kind of unit leaves a client's world once it dies:
+>
+> | Kind                       | Removed                                                                                                 |
+> | -------------------------- | ------------------------------------------------------------------------------------------------------- |
+> | Champion                   | not by its death; it is held until `ChampionRemoved`                                                    |
+> | Minion, monster, pet, ward | by the client, once it has been dead for its death time, 4 seconds unless its character says otherwise  |
+> | Turret                     | by the client, 1.2 seconds after its death unless its character gives another time or keeps it standing |
+> | Inhibitor, nexus           | never; `BuildingDied` plays its death                                                                   |
+>
+> A unit killed by `ForceDeath` does not start that wait, and is held.
+
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 1.0.0.96, 4.17**
