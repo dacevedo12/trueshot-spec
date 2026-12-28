@@ -180,7 +180,7 @@ names from the files.
 >
 > A client leaves out a line of `room.dsc` whose file name, without its extension, is exactly the name of an object of `MapObjects.mob`, one whose file does not exist, and one whose name holds `AIPath`.
 >
-> What an object is follows from the file name `room.dsc` lists, or from the name in its record of `MapObjects.mob`. A client looks for certain words anywhere in it, case included, the first of these to match winning: `Spawn_Barracks`, `__Spawn_`, `__LevelSize_`, `Barracks`, `__ANIMS_`, `HQ_`, `Turret`, `Shop`, `Lake`, `__NAV_`, `Info`, `LevelProp_brush` and `LevelProp`. `Barracks` makes an inhibitor, `HQ_` a nexus and `Turret` a turret. `_T1` in the name of one of these puts it on Order's side and `_T2` on Chaos's.
+> What an object is follows from the file name `room.dsc` lists, or from the name in its record of `MapObjects.mob`. A client looks for certain words anywhere in it, case included, the first of these to match winning: `Spawn_Barracks`, `__Spawn_`, `__LevelSize_`, `Barracks`, `__ANIMS_`, `HQ_`, `Turret`, `Shop`, `Lake`, `__NAV_`, `Info`, `LevelProp_brush` and `LevelProp`. `Barracks` makes an inhibitor, `HQ_` a nexus and `Turret` a turret. `_T1` in the name of one of these puts it on Order's side and `_T2` on Chaos's. The two shrine turrets hold neither: `Turret_OrderTurretShrine` is on Order's side and `Turret_ChaosTurretShrine` on Chaos's.
 >
 > An object of `room.dsc` stands at the middle of the box around its file's vertices, halfway between the lowest and the highest on each axis. The `CentralPoint=` line of a `.sco` is not that point. An object of `MapObjects.mob` stands at the position in its record.
 >
