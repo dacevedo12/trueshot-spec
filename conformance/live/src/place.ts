@@ -54,4 +54,8 @@ function place(layouts: Layouts, name: string, values: Values): Values {
   return overlay(blank(fields, layouts.structs), out);
 }
 
-export { place };
+// Whether a build's layout of a message has a value of this name anywhere.
+const carries = (layouts: Layouts, message: string, name: string): boolean =>
+  find(layouts.messages.get(message)?.fields ?? [], name) !== undefined;
+
+export { carries, place };

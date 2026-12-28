@@ -5,6 +5,7 @@ import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import type { Values } from "../../../scripts/codec.ts";
 import { layoutsOf, setup } from "../src/client.ts";
 import { Match } from "../src/match.ts";
+import { carries } from "../src/place.ts";
 import { show } from "../src/units.ts";
 
 const s = setup();
@@ -12,8 +13,7 @@ const layouts = s === undefined ? undefined : layoutsOf(s);
 const runs =
   layouts?.messages.has("ChampionDied") === true &&
   layouts.messages.has("ClientFinished") &&
-  layouts.messages.get("EnterSight")?.fields.some((f) => f.name === "view") ===
-    true;
+  carries(layouts, "EnterSight", "view");
 
 const ENEMY = 0x4000_0002;
 const HERE = { x: 1000, z: 1000 };

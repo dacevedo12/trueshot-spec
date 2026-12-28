@@ -6,18 +6,17 @@ import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import type { Values } from "../../../scripts/codec.ts";
 import { layoutsOf, setup } from "../src/client.ts";
 import { Match } from "../src/match.ts";
+import { carries } from "../src/place.ts";
 import type { Session } from "../src/session.ts";
 import { show as showAt } from "../src/units.ts";
 
 const s = setup();
 const layouts = s === undefined ? undefined : layoutsOf(s);
-const nested = layouts?.messages
-  .get("EnterSight")
-  ?.fields.some((f) => f.name === "view");
+const nested = layouts !== undefined && carries(layouts, "EnterSight", "view");
 const soft = layouts?.messages.has("SoftReconnect") === true;
 // Builds before SoftReconnect resynchronise between two messages instead.
 const resync = !soft && layouts?.messages.has("ResyncEnded") === true;
-const runs = nested === true && (soft || resync);
+const runs = nested && (soft || resync);
 
 const LOST = 0x4000_0077;
 const sleep = (ms: number): Promise<void> => Bun.sleep(ms);
