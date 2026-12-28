@@ -4105,10 +4105,10 @@
           ]
         },
         {
-          "name": "asset",
+          "name": "name",
           "type": "string",
           "encoding": "utf8",
-          "note": "The name the client loads its art and sound under.",
+          "note": "What this prop is called, so a client can tell one from another.",
           "selector": {
             "bit": 21,
             "width": 2,
@@ -4284,10 +4284,10 @@
           }
         },
         {
-          "name": "name",
+          "name": "asset",
           "type": "string",
           "encoding": "utf8",
-          "note": "What this prop is called, so a client can tell one from another.",
+          "note": "The name the client loads its art and sound under.",
           "selector": {
             "bit": 23,
             "width": 2,

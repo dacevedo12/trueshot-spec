@@ -2052,9 +2052,9 @@
           ]
         },
         {
-          "name": "wasThrottled",
+          "name": "speak",
           "type": "flag",
-          "note": "Set where the player is pinging too often: a client places no ping and only writes a notice in its own chat.",
+          "note": "Set where the unit says something about it.",
           "selector": {
             "bit": 9,
             "width": 1,
@@ -2086,9 +2086,9 @@
           }
         },
         {
-          "name": "speak",
+          "name": "wasThrottled",
           "type": "flag",
-          "note": "Set where the unit says something about it.",
+          "note": "Set where the player is pinging too often: a client places no ping and only writes a notice in its own chat.",
           "selector": {
             "bit": 8,
             "width": 1,

@@ -1090,9 +1090,9 @@
                 }
               },
               {
-                "name": "package",
+                "name": "particle",
                 "type": "u32",
-                "note": "Which set of art and sound the client draws them with, by the number spec/objects.md works out from the name of a look.",
+                "note": "Which particle, by the number its name gives, as spec/objects.md works it out.",
                 "selector": {
                   "bit": 3,
                   "width": 3,
@@ -1125,9 +1125,9 @@
                 }
               },
               {
-                "name": "particle",
+                "name": "bone",
                 "type": "u32",
-                "note": "Which particle, by the number its name gives, as spec/objects.md works it out.",
+                "note": "Where on the unit that made them they hang, by the same reading.",
                 "selector": {
                   "bit": 12,
                   "width": 3,
@@ -1160,9 +1160,9 @@
                 }
               },
               {
-                "name": "targetBone",
+                "name": "package",
                 "type": "u32",
-                "note": "Where on the unit aimed at they hang, by the number the name of that place gives, as spec/objects.md works it out.",
+                "note": "Which set of art and sound the client draws them with, by the number spec/objects.md works out from the name of a look.",
                 "selector": {
                   "bit": 0,
                   "width": 3,
@@ -1195,9 +1195,9 @@
                 }
               },
               {
-                "name": "bone",
+                "name": "targetBone",
                 "type": "u32",
-                "note": "Where on the unit that made them they hang, by the same reading.",
+                "note": "Where on the unit aimed at they hang, by the number the name of that place gives, as spec/objects.md works it out.",
                 "selector": {
                   "bit": 9,
                   "width": 3,

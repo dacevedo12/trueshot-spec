@@ -2016,9 +2016,9 @@
             "selectors": 2,
             "fields": [
               {
-                "name": "unit",
+                "name": "caster",
                 "type": "u32",
-                "note": "The unit carrying the effect.",
+                "note": "The unit that put it there.",
                 "selector": {
                   "bit": 1,
                   "width": 1,
@@ -2033,9 +2033,9 @@
                 }
               },
               {
-                "name": "caster",
+                "name": "unit",
                 "type": "u32",
-                "note": "The unit that put it there.",
+                "note": "The unit carrying the effect.",
                 "selector": {
                   "bit": 0,
                   "width": 1,

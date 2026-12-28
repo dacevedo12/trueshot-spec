@@ -103,7 +103,7 @@ describe.skipIf(!runs)("movement", () => {
     const ack = await answered(
       group(10, HOME, { x: 2500, z: 1500 }, undefined),
     );
-    expect(ack["relocationCount"]).toBe(0);
+    expect(ack["relocations"]).toEqual([]);
   }, 40_000);
 
   test("a champion walks the path a server sends", async () => {

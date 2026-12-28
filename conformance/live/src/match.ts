@@ -385,6 +385,15 @@ class Match {
     return f?.type === "bits" ? { [run]: 1 } : 1;
   }
 
+  // That the client's build is the match's: a field of its own, or a flag of
+  // the body's.
+  #agreement(): Values {
+    const { fields } = this.layouts.message("VersionSync");
+    return fields.some((f) => f.name === "buildMatches")
+      ? { buildMatches: 1 }
+      : { agreement: this.#flag("agreement", "VersionSync", "buildMatches") };
+  }
+
   #answer(s: Session): void {
     const walkOf = (movement: Values[string] | undefined): Values => {
       const path = isRecord(movement) ? movement : {};
@@ -410,7 +419,7 @@ class Match {
         "VersionSync",
         {
           // A run of bits in some builds, a plain value of 1 in others.
-          agreement: this.#flag("agreement", "VersionSync", "buildMatches"),
+          ...this.#agreement(),
           map: this.#options.map ?? 1,
           seats,
           build: `Version ${this.#setup.build} [PUBLIC]`,
@@ -467,22 +476,29 @@ class Match {
     // A build that reports no loading progress has nothing here to answer.
     if (this.layouts.messages.has("LoadingProgress"))
       s.on("LoadingProgress", (m: Message) => {
-        const status = m.fields["status"] as Values | null;
-        const state = m.fields["state"] as Values | null;
+        // Some builds carry the report as one record.
+        const report = isRecord(m.fields["report"]) ? m.fields["report"] : {};
+        const read = { ...m.fields, ...report };
+        const status = read["status"] as Values | null;
+        const state = read["state"] as Values | null;
+        const count = Number(status?.["count"] ?? read["count"] ?? 0);
+        const ping = Number(status?.["ping"] ?? read["ping"] ?? 0);
+        const ready = Number(state?.["loaded"] ?? read["loaded"] ?? 0);
+        const answer = {
+          clientId: seat.clientId,
+          player: seat.playerId,
+          progress: Number(read["percent"] ?? 0),
+          secondsLeft: Number(read["eta"] ?? 0),
+          count,
+          ping,
+        };
         s.send(
           "SeatLoadProgress",
           {
-            clientId: seat.clientId,
-            player: seat.playerId,
-            progress: Number(m.fields["percent"] ?? 0),
-            secondsLeft: Number(m.fields["eta"] ?? 0),
-            count: Number(status?.["count"] ?? 0),
-            ping: Number(status?.["ping"] ?? 0),
-            status: {
-              count: Number(status?.["count"] ?? 0),
-              ping: Number(status?.["ping"] ?? 0),
-            },
-            state: { ready: Number(state?.["loaded"] ?? 0) },
+            ...answer,
+            status: { count, ping },
+            state: { ready },
+            report: { ...answer, ready },
           },
           ANSWER,
         );

@@ -12,6 +12,15 @@
       "direction": "serverToClient",
       "reliability": "reliable",
       "fields": []
+    },
+    {
+      "from": "4.21.0.379",
+      "until": "5.1.0.0",
+      "channel": "events",
+      "command": 185,
+      "direction": "serverToClient",
+      "reliability": "reliable",
+      "fields": []
     }
   ]
 }

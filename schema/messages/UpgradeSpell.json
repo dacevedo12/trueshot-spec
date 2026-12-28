@@ -329,9 +329,9 @@
       "selectors": 2,
       "fields": [
         {
-          "name": "unused1",
+          "name": "moduleTwo",
           "type": "u32",
-          "note": "A client writes 0.",
+          "note": "The second of the three values `StatsRequest` reports under these names. A client fills it in the first request it sends with evolve clear; zero otherwise.",
           "selector": {
             "bit": 7,
             "width": 3,
@@ -399,9 +399,9 @@
           }
         },
         {
-          "name": "unused2",
+          "name": "moduleThree",
           "type": "u32",
-          "note": "A client writes 0.",
+          "note": "The third of the three values `StatsRequest` reports under these names. A client fills it in the first request it sends with evolve clear; zero otherwise.",
           "selector": {
             "bit": 10,
             "width": 3,
@@ -434,9 +434,9 @@
           }
         },
         {
-          "name": "unused3",
+          "name": "moduleOne",
           "type": "u32",
-          "note": "A client writes 0.",
+          "note": "The first of the three values `StatsRequest` reports under these names. A client fills it in the first request it sends with evolve clear; zero otherwise.",
           "selector": {
             "bit": 4,
             "width": 3,

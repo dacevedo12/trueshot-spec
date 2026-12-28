@@ -5,13 +5,10 @@ import { Blowfish } from "../../../scripts/cipher.ts";
 import type { Values } from "../../../scripts/codec.ts";
 import type { Capture } from "./capture.ts";
 import type { Delivery, Host, Peer } from "./enet.ts";
-import {
-  compose,
-  decodeMessage,
-  encodeMessage,
-} from "../../../scripts/message.ts";
+import { decodeMessage, encodeMessage } from "../../../scripts/message.ts";
 import type { Message } from "../../../scripts/message.ts";
 import type { Layouts } from "../../../scripts/schema.ts";
+import { place } from "./place.ts";
 
 interface Waiter {
   readonly name: string;
@@ -106,7 +103,7 @@ class Session {
         ? revision.reliability
         : (revision.alsoOn?.find((a) => a.channel === channelName)
             ?.reliability ?? revision.reliability);
-    const full = compose(this.layouts, name, fields);
+    const full = place(this.layouts, name, fields);
     const clear = encodeMessage(this.layouts, name, full);
     this.#capture.message(
       "out",
