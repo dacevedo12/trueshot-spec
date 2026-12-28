@@ -12,9 +12,10 @@
 #
 #   native/build.sh            on macOS or Linux, with a C compiler and curl
 #
-# On Windows, apply the patch to the same release and build each variant as a
-# DLL, defining ENET_ADDRESS_CHECK for the second, then point
-# TRUESHOT_ENET_PLAIN and TRUESHOT_ENET_ADDRESS_CHECK at them.
+# On Windows, build libenet-plain and libenet-address-check as DLLs from the
+# release with the patch applied, defining ENET_ADDRESS_CHECK for the second of
+# them, then point TRUESHOT_ENET_PLAIN and TRUESHOT_ENET_ADDRESS_CHECK at them.
+# The two stock libraries take no patch.
 set -eu
 
 HERE=$(cd "$(dirname "$0")" && pwd)
