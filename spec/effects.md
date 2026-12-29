@@ -50,6 +50,22 @@ A lasting effect sits in one of a unit's effect slots and shows on its icon row.
 >
 > A server can also pause or resume a named group of emitters with `EmitterPause`, and drive a value of a unit's lasting particles from something that changes, such as a capture point or the unit's resource, with `ParticleSource`.
 
+<!-- holds from 3.6.0.388 up to 4.20.0.315 -->
+
+> **In 3.6–4.19**
+>
+> The groups are the ones a map's own particles belong to: `highWinds` and
+> `snow` on map 12. A client matches the name in any letter case.
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
+>
+> The groups are the ones a map's own particles belong to, matched in any
+> letter case. Map 12 has `highWinds` and `snow`. Map 11 has `SOG_LASER`,
+> `SOG_NEXUS`, and one `SOG_` and one `RUNETIMER_` group for each side and lane,
+> as in `SOG_ORDER_TOP` and `RUNETIMER_CHAOS_MID`.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
 > **In 0.8.13.26–0.9.22.13**
