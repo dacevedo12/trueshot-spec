@@ -183,9 +183,36 @@ every map.
 >
 > What an object is follows from the file name `room.dsc` lists, or from the name in its record of `MapObjects.mob`. A client looks for certain words anywhere in it, case included, the first of these to match winning: `Spawn_Barracks`, `__Spawn_`, `__LevelSize_`, `Barracks`, `__ANIMS_`, `HQ_`, `Turret`, `Shop`, `Lake`, `__NAV_`, `Info`, `LevelProp_brush` and `LevelProp`. `Barracks` makes an inhibitor, `HQ_` a nexus and `Turret` a turret. `_T1` in the name of one of these puts it on Order's side and `_T2` on Chaos's. The two shrine turrets hold neither: `Turret_OrderTurretShrine` is on Order's side and `Turret_ChaosTurretShrine` on Chaos's.
 >
-> An object of `room.dsc` stands at the middle of the box around its file's vertices, halfway between the lowest and the highest on each axis. The `CentralPoint=` line of a `.sco` is not that point. An object of `MapObjects.mob` stands at the position in its record.
+> An object of `MapObjects.mob` stands at the position in its record.
+
+An object of `room.dsc` has a file `<name>.SCB` or `<name>.sco` beside it, the
+first where both are there. The object stands at the middle of the box around
+that file's vertices, halfway between the lowest and the highest on each axis.
+Every vertex counts, whether or not a face uses it.
+
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.9.25.24–4.21**
 >
-> A `.sco` gives its vertices after its `Verts=` line, which counts them, one line of three numbers each. An `.SCB` opens with 8 bytes, `r3d2Mesh`, and two 16-bit version numbers; the name follows, 128 bytes padded with zeros, then three 32-bit numbers, the first counting the vertices, and six 32-bit floats. The vertices come next, three 32-bit floats each, with four more bytes before them where the first version number is 3.
+> To that middle a client adds the object's offset, which the text file
+> `CFG/ObjectCFG.cfg` in the map's scene folder gives under the name the object's
+> own file holds, in any letter case:
+>
+> ```text
+> [Turret_T1_C_04]
+> Move=-15.5556 0.0000 0.0000
+> ```
+>
+> The three numbers are added along x, y and z. An object without the line has no
+> offset, and the first counts where a line is given twice. A server MUST add it
+> too, to every kind of object `room.dsc` lists.
+
+A `.sco` is text. It gives its vertices after its `Verts=` line, which counts
+them, one line of three numbers each. An `.SCB` opens with 8 bytes, `r3d2Mesh`,
+and two 16-bit version numbers. The name follows, 128 bytes padded with zeros,
+then three 32-bit numbers, the first counting the vertices, and six 32-bit
+floats. The vertices come next, three 32-bit floats each, with four more bytes
+before them where the first version number is 3.
 
 **Objects and spawn points.** A champion begins at its side's spawn point,
 `__Spawn_T1` for Order and `__Spawn_T2` for Chaos.
@@ -577,7 +604,9 @@ patch stops at it.
 >
 > A client closes the ground around each inhibitor, nexus and turret: units cannot
 > walk on the cells whose centers are near it, but sight passes over them. For an
-> inhibitor or a nexus, near is within its `PathfindingCollisionRadius`.
+> inhibitor or a nexus, near is within the `PathfindingCollisionRadius` its
+> section of the map's `CFG/ObjectCFG.cfg` gives, or 0.95 times its
+> `SelectionRadius` there where that is missing or below 0.
 
 <!-- holds from 3.10.0.237 up to 4.18.0.271 -->
 
