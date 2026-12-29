@@ -609,6 +609,29 @@ A server MUST name each object a map holds by the identifier its name gives, but
 >
 > A server gives the turret an id of its own choosing, as it does a champion, and names the turret by it from then on. An inhibitor or a nexus is named by the identifier its name gives.
 
+<!-- holds from 1.0.0.86 up to 5.1.0.0 -->
+
+> **In 1.0.0.86–4.21**
+>
+> A client makes a map's inhibitors and nexuses as it loads the map, and they
+> stand whether or not a server names them. It gives an inhibitor 7000 health and
+> a nexus the `mMaxHP` of its section in the map's `CFG/ObjectCFG.cfg`, or 3010
+> where that is missing, and shows those until a server states its own.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.141 -->
+
+> **In 1.0.0.86–1.0.0.140**
+>
+> Nobody can aim at one until a server states that it can be aimed at and by which
+> side.
+
+<!-- holds from 1.0.0.150 up to 5.1.0.0 -->
+
+> **In 1.0.0.150–4.21**
+>
+> Both sides can aim at one until a server states otherwise, so a server MUST
+> state each that is closed to attack.
+
 <!-- holds from 0.9.25.24 up to 3.14.0.700 -->
 
 > **In 0.9.25.24–3.13**

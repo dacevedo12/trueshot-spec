@@ -149,7 +149,7 @@ Which table a unit answers to follows from the message that put it on the field 
 
 > **In 1.0.0.143–4.21**
 >
-> A building starts out proof against harm, with group 5 holding 0 and 0x1800000: no one is allowed to aim at it. As an inhibitor or a nexus opens to attack, a server clears its proof and sends 1 and 0x2000000 in group 5. As it falls, `BuildingDied` goes out first, and then health 0, the proof set and group 5 as at the start.
+> A server states a building at first as proof against harm, with group 5 holding 0 and 0x1800000: no one is allowed to aim at it. As an inhibitor or a nexus opens to attack, a server clears its proof and sends 1 and 0x2000000 in group 5. As it falls, `BuildingDied` goes out first, and then health 0, the proof set and group 5 as at the start.
 
 <!-- holds from 0.9.25.24 up to 5.1.0.0 -->
 
@@ -2482,12 +2482,6 @@ numbered from 0.
 > **In 1.0.0.126, 4.17–4.21**
 >
 > A champion, a minion and a turret start as units both sides can aim at. A client takes any other value as 0x2000000.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
-
-> **In 1.0.0.126**
->
-> A nexus and an inhibitor start as buildings nobody can aim at, and stay so until a batch states otherwise.
 
 <!-- holds from 0.9.22.14 up to 5.1.0.0 -->
 
