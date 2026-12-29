@@ -310,11 +310,15 @@ before them where the first version number is 3.
 
 [The ground grid](#the-ground-grid) gives its layout.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17, 4.20**
 >
-> The grid's file name is the one the match's mode sets for it.
+> Map 8 has a second grid, `LEVELS/Map8/AIPathASCENSION.aimesh_ngrid`. A client
+> walks units on that one where the first `VersionSync` it receives has
+> `ASCENSION`, in any letter case, as its `mode` or as one of the `variants` it
+> counts. A server MUST NOT send `ASCENSION` on another map: the client then loads
+> no grid, and creates no champion and no monster.
 
 **The figures.** Each is an [inibin](#inibin-files) file: a champion's base
 statistics in `DATA/Characters/<Champion>/<Champion>.inibin`; an item, its price
@@ -786,20 +790,29 @@ patch stops at it.
 > section of the map's `CFG/ObjectCFG.cfg` gives, or 0.95 times its
 > `SelectionRadius` there where that is missing or below 0.
 
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
+
+> **In 3.10–4.21**
+>
+> For a turret, near is within 140 world units.
+
 <!-- holds from 3.10.0.237 up to 4.18.0.271 -->
 
 > **In 3.10–4.17**
 >
-> For a turret, near is within 140 world units. The grid files do not mark this ground.
+> The grid files do not mark this ground.
 
 <!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
 > **In 4.20–4.21**
 >
 > Map 11's grid file marks ground under buildings as closed already; the other maps' files do not.
+>
+> Only the turrets a map holds close ground, `CreateTurret`'s among them. One made
+> with `SpawnTurret` closes none.
 
-<!-- holds from 3.10.0.237 up to 3.14.0.700, from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 3.10.0.237 up to 3.14.0.700, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 3.10–3.13, 4.17–4.20**
+> **In 3.10–3.13, 4.17–4.21**
 >
 > A client does not open that ground again when the building falls.
