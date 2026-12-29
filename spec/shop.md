@@ -473,21 +473,21 @@ sells.
 >
 > `ItemAdded` places the item and removes nothing.
 
-<!-- holds from 0.8.13.26 up to 4.18.0.271 -->
+<!-- holds from 0.8.13.26 up to 4.21.0.379 -->
 
-> **In 0.8.13.26–4.17**
+> **In 0.8.13.26–4.20**
 >
 > Gold falls only as replication states the champion's gold, and a purchase a server never answers places nothing and spends nothing.
 
-<!-- holds from 1.0.0.25 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.25 up to 4.21.0.379 -->
 
-> **In 1.0.0.25–4.17**
+> **In 1.0.0.25–4.20**
 >
 > A purchase a server never answers still plays the sound of buying.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 4.4.0.1858 up to 4.21.0.379 -->
 
-> **In 4.4–4.17**
+> **In 4.4–4.20**
 >
 > A purchase a server never answers still lists the item among recent
 > purchases.
@@ -520,9 +520,9 @@ sells.
 > inventory in `InventorySnapshotOnMap`, and its gold by `Replication`. It sets
 > the count to zero as the chance to undo ends.
 
-<!-- holds from 3.9.0.491 up to 4.20.0.315 -->
+<!-- holds from 3.9.0.491 up to 4.21.0.379 -->
 
-> **In 3.9–4.19**
+> **In 3.9–4.20**
 >
 > A server answers an undo with `ShopUndoCount` one lower, the champion's whole
 > inventory in `InventorySnapshot`, and its gold by `Replication`. It sets the

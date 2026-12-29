@@ -41,9 +41,9 @@ Players chat with `Chat`, which carries a line to everyone or to a side.
 > A client shows its own player's line, and its own ping, only as a server sends it back, so a server sends both to the player they come from as well.
 
 <!-- holds from 3.10.0.237 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 3.10–3.13, 4.4, 4.17**
+> **In 3.10–3.13, 4.4, 4.17–4.20**
 >
 > A client shows how many lines `ChatAllowance` leaves its player.
 
@@ -76,9 +76,9 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 > A client plays the voice line `VoiceCommand` names, unless its player has
 > muted the champion's player.
 
-<!-- holds from 3.10.0.237 up to 4.18.0.271 -->
+<!-- holds from 3.10.0.237 up to 4.21.0.379 -->
 
-> **In 3.10–4.17**
+> **In 3.10–4.20**
 >
 > A client shows no ping its server marks as throttled, and notes in its own
 > chat that the player is pinging too often. `VoiceCommand` and `ContextEmote`
@@ -188,9 +188,9 @@ A client marks a point on the map with `MapPing`, and a server shows the ping to
 > answers with `VoiceEventDone` once it has played it, where it asks for an
 > answer, and at once where it cannot play it, whether it asks or not.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
 > A client answers only a `VoiceEvent` of kind 0: with `VoiceEventDone` once it
 > has played it, where it asks for an answer, and at once where it cannot play

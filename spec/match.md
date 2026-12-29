@@ -40,9 +40,9 @@ against.
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
      from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17–4.20**
 >
 > A client shows the speed `GameSpeed` sets over its champion.
 
@@ -51,21 +51,21 @@ against.
      from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.133,
      from 1.0.0.140 up to 1.0.0.141,
-     from 1.0.0.150 up to 4.18.0.271 -->
+     from 1.0.0.150 up to 4.21.0.379 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.132, 1.0.0.140, 1.0.0.150–4.17**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.132, 1.0.0.140, 1.0.0.150–4.20**
 >
 > A client changes nothing it shows for `StatTick`.
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 4.18.0.271 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 4.21.0.379 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.140, 1.0.0.150–4.17**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.140, 1.0.0.150–4.20**
 >
 > No unit gains health or mana for `StatTick`.
 
-<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.126 up to 4.21.0.379 -->
 
-> **In 1.0.0.126–4.17**
+> **In 1.0.0.126–4.20**
 >
 > Sent during a hold, `GameSpeed` takes effect as the match resumes.
 
@@ -106,9 +106,9 @@ against.
 >
 > A client asks to hold the match with `Pause`, and to resume it with `Resume`. A server MUST attribute each to the connection it arrived on (see [Objects and identifiers](objects.md)).
 
-<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.126 up to 4.21.0.379 -->
 
-> **In 1.0.0.126–4.17**
+> **In 1.0.0.126–4.20**
 >
 > A client names no one in `Pause` or `Resume`.
 
@@ -164,9 +164,9 @@ against.
 <!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17**
+> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17–4.20**
 >
 > A client shows a tournament's hold, crediting the seat that asked, where the
 > message says it is one.
@@ -291,9 +291,9 @@ against.
 > A client announces who resumed the match even where it was not held, and
 > announces nothing where `Resumed` names no one.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
 > A client shows the countdown only for a tournament's hold.
 >
@@ -511,9 +511,9 @@ against.
 >
 > A client moves no neutral unit for `VictoryDance`.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
 > A client moves no neutral unit and no dead unit for `VictoryDance`.
 
@@ -597,9 +597,9 @@ against.
 >
 > The action of `BotKick` that means leave is 4.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
 > A client also leaves as one abandoning the match as its player dismisses the
 > notice that it was dropped for being away.
@@ -641,9 +641,9 @@ against.
      from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
      from 1.0.0.150 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.03, 3.6, 3.10, 3.13–4.4, 4.17**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150–3.03, 3.6, 3.10, 3.13–4.4, 4.17–4.20**
 >
 > A client shows a notice in chat for `PlayerDisconnected`.
 
@@ -856,9 +856,9 @@ against.
 > play.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 3.10, 3.13, 4.4, 4.17**
+> **In 3.10, 3.13, 4.4, 4.17–4.20**
 >
 > `Reconnected` announces that another player came back. A client shows it for
 > an ally, or for anyone while it watches the match, but not where it names its
@@ -887,9 +887,9 @@ against.
 >
 > A client sends `ReconnectedInMatch` as the `Registered` naming its own player id arrives, not as the connection is made, and only while the match is in play. A watching client sends none.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
 > A client that loses its connection before `StartGame`, once it knows its own client id, closes without sending anything and does not connect again. One that does not know it yet connects again.
 
@@ -1048,5 +1048,11 @@ against.
 > `TransientAck`, `WaypointAck`) and its view reports (`Camera`), which go out
 > again until a server answers them
 > ([Ordering](ordering.md#what-a-server-answers)).
+
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> In play a client sends nothing merely to show it is still there.
 
 <!-- messages -->

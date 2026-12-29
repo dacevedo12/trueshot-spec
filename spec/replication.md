@@ -2078,9 +2078,9 @@ numbered from 0.
 >
 > A later unit of the other sort carries its resource values after the last row of the other group: as group 3 bits 6 and 7 where the first unit carried them in group 1, and as group 1 bits 20 and 21 the other way round.
 
-<!-- holds from 3.11.0.306 up to 4.18.0.271 -->
+<!-- holds from 3.11.0.306 up to 4.21.0.379 -->
 
-> **In 3.11–4.17**
+> **In 3.11–4.20**
 >
 > A later unit of the other sort carries its resource values after the last row of the other group: as group 3 bits 6 and 7 where the first unit carried them in group 1.
 
@@ -2458,6 +2458,12 @@ numbered from 0.
 >
 > The value for which of its slots a champion can cast from starts with slots 0 to 3 clear, and a client casts from none that is clear. A server MUST state it before a champion can cast.
 
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> The values for which slots a champion can cast from (group 0 bits 2 to 5) start with slots 0 to 3 and both summoner spells' slots clear, and a client casts from none that is clear. A server MUST state them before a champion can cast.
+
 <!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
 > **In 1.0.0.126–4.21**
@@ -2539,9 +2545,9 @@ numbered from 0.
 > `GoldGained` grants no gold.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306,
-     from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 3.10, 4.17**
+> **In 3.10, 4.17–4.20**
 >
 > `GoldGained` grants no gold: a champion's gold in hand follows its batches.
 

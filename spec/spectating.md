@@ -108,17 +108,21 @@
 > number, written out as a signed decimal. A key that encodes only 16 bytes
 > serves too: those 16 bytes, deciphered so, are the key.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
-> In that form the address is a spectator service's and the further word goes
-> in the path of every request to that service, just before the match number; a
-> client started so takes the match over HTTP from that service.
+> In that form the address is a spectator service's, and a client started so takes the match over HTTP from that service. The further word goes just before the match number in the path of every request that names the match; only the first request, for the service's version, names none.
 
-<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 4.20–4.21**
+> **In 4.20**
+>
+> The further word is a platform name.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
 >
 > In that form the address is a spectator service's and the further word a
 > platform name; a client started so takes the match over HTTP from that
@@ -430,15 +434,15 @@
 > compressed, and enciphered only as every payload on the connection is (see
 > [Transport](transport.md#the-cipher)).
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
 > A record never holds a container.
 
-<!-- holds from 4.4.0.1858 up to 4.20.0.315 -->
+<!-- holds from 4.4.0.1858 up to 4.21.0.379 -->
 
-> **In 4.4–4.19**
+> **In 4.4–4.20**
 >
 > For a message whose header is a command alone, as on the roster and chat channels, a record's object is the first four bytes of that message's body, and the record's body begins after them.
 

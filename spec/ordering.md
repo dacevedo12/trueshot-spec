@@ -141,9 +141,9 @@ Each kind of statement keeps its own numbers, and compares them in its own way.
 >
 > A client compares a `PathWithSpeed`'s number with its unit's count.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
 > A view report's number is one byte, and goes from 255 back to 0.
 

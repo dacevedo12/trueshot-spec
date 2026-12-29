@@ -269,9 +269,9 @@ A path gives each point as x and then z, and carries no height (see
 > A client reads nothing after a refused movement in its group, and still
 > answers the group.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
 > A client takes nothing from the movements after a refused one in the same
 > message.
@@ -562,16 +562,16 @@ sends back.
 > Where its player has movement prediction on, a client starts its champion
 > toward the point it asked for, and puts it back where the server last had it if no path arrives.
 
-<!-- holds from 4.4.0.1858 up to 4.18.0.271 -->
+<!-- holds from 4.4.0.1858 up to 4.21.0.379 -->
 
-> **In 4.4–4.17**
+> **In 4.4–4.20**
 >
 > A path carried by `WaypointGroupAtSpeed` cannot be overridden by the player's
 > orders.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
 > Where its player has movement prediction on, a client starts its champion
 > toward the point it asked for. Where no path arrives, the champion stops about 125 units ahead of where the server last placed it, or at the point where that is nearer, and stays there.

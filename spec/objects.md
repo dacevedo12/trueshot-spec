@@ -825,9 +825,9 @@ Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says 
 >
 > A unit killed by `ForceDeath` does not start that wait, and is held.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 1.0.0.96, 4.17**
+> **In 1.0.0.96, 4.17–4.20**
 >
 > A new `SpawnPet` for an owner kills that owner's earlier pet where it still
 > lives.
@@ -965,9 +965,9 @@ whose own definition says what it does for one.
 >
 > A server MUST NOT name, in a group, a unit the client does not yet hold.
 
-<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.126 up to 4.21.0.379 -->
 
-> **In 1.0.0.126–4.17**
+> **In 1.0.0.126–4.20**
 >
 > `RegionRemoved` for a region a client does not hold does nothing.
 
@@ -1091,6 +1091,12 @@ whose own definition says what it does for one.
 >
 > A client fails on a `RegionMoved` naming a region it does not hold, one whose
 > lifetime has run out included, and a server MUST NOT send one.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> A client ignores a `RegionMoved` naming a region it does not hold, one whose lifetime has run out included.
 
 <!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 4.18.0.271 -->
 
