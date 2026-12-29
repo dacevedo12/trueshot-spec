@@ -582,7 +582,7 @@
         {
           "name": "timing",
           "type": "u8",
-          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing."
+          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing. It moves when the swing lets go and ends, and when the unit may next attack."
         },
         {
           "name": "missile",
@@ -612,7 +612,7 @@
         {
           "name": "timing",
           "type": "u8",
-          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing. It moves only when the unit may next attack: the swing starts as the message arrives, with its usual timing."
+          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing. It moves when the swing lets go and ends, and when the unit may next attack."
         },
         {
           "name": "missile",
@@ -642,7 +642,7 @@
         {
           "name": "timing",
           "type": "u8",
-          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing."
+          "note": "A shift in time: the value less 128, in hundredths of a second, from -1.28 to 1.27; 128 shifts nothing. It moves when the swing lets go and ends, and when the unit may next attack."
         },
         {
           "name": "missile",

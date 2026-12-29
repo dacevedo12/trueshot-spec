@@ -73,24 +73,56 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > A swing or a cast ends the unit's path, and the unit stands where it is until a server sends it another. A forced move goes on, and so does the path under a spell whose own data makes it instant.
 
-<!-- holds from 0.8.13.26 up to 4.18.0.271 -->
+<!-- holds from 0.8.13.26 up to 0.9.25.24, from 3.11.0.306 up to 3.13.0.399, from 3.14.0.700 up to 4.4.0.1858 -->
 
-> **In 0.8.13.26–4.17**
+> **In 0.8.13.26–0.9.25.23, 3.11–3.12, 3.14–4.3**
 >
 > How long a swing takes comes from the champion's data and its attack speed.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 0.9.25.24 up to 3.11.0.306 -->
 
-> **In 4.20**
+> **In 0.9.25.24–3.10**
+>
+> How long a swing takes comes from the unit's data and its attack speed:
+>
+> - the swing takes 1.6 × (1 + d) / s seconds, no less than 0.4 and no more than 5, where s is the unit's replicated multiplier on how fast it strikes (see [Replication](replication.md));
+> - its wind-up, until the blow lands or the missile leaves, takes (0.3 + c) times that, where 0.3 + c is never below 0.
+>
+> The unit's own inibin gives d as `AttackDelayOffsetPercent` and c as `AttackDelayCastOffsetPercent`, each 0 where the file has none. A unit's further attacks have figures of their own, each under the attack's name followed by the names above, and take the first attack's where they have none.
+>
+> `Constants.var` in the map's folder gives the four numbers: `gcd_AttackDelay` (1.6), `gcd_AttackDelayCastPercent` (0.3), `gcd_AttackMinDelay` (0.4) and `gcd_AttackMaxDelay` (5).
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
 >
 > How long a swing takes comes from the unit's data and its attack speed:
 >
 > - the swing takes 1.6 × (1 + d) / s seconds, no less than 0.4 and no more than 5, where s is the unit's replicated multiplier on how fast it strikes (see [Replication](replication.md));
 > - its wind-up, until the blow lands or the missile leaves, takes (0.3 + c) × (t₁ + r × (t - t₁)) seconds and never longer than the swing, where t is the swing's length and t₁ the length it would have were s 1. Where r is 1, that is (0.3 + c) × t.
 >
-> The unit's own inibin gives d as `AttackDelayOffsetPercent`, c as `AttackDelayCastOffsetPercent` and r as `AttackDelayCastOffsetPercentAttackSpeedRatio`, which is 1 where the file has none. Where it gives both `AttackTotalTime` and `AttackCastTime` above 0, those stand in their place: d is the total over 1.6, less 1; c is the cast time over the total, less 0.3; and r is 1. A unit's further attacks have figures of their own, each under the attack's name followed by the names above, and take the first attack's where they have none.
+> The unit's own inibin gives d as `AttackDelayOffsetPercent`, c as `AttackDelayCastOffsetPercent` and r as `AttackDelayCastOffsetPercentAttackSpeedRatio`, which is 1 where the file has none.
+>
+> `Constants.var` in the map's folder gives the four numbers: `gcd_AttackDelay` (1.6), `gcd_AttackDelayCastPercent` (0.3), `gcd_AttackMinDelay` (0.4) and `gcd_AttackMaxDelay` (5).
+
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
+
+> **In 4.4–4.21**
+>
+> How long a swing takes comes from the unit's data and its attack speed:
+>
+> - the swing takes 1.6 × (1 + d) / s seconds, no less than 0.4 and no more than 5, where s is the unit's replicated multiplier on how fast it strikes (see [Replication](replication.md));
+> - its wind-up, until the blow lands or the missile leaves, takes (0.3 + c) × (t₁ + r × (t - t₁)) seconds and never longer than the swing, where t is the swing's length and t₁ the length it would have were s 1. Where r is 1, that is (0.3 + c) × t.
+>
+> The unit's own inibin gives d as `AttackDelayOffsetPercent`, c as `AttackDelayCastOffsetPercent` and r as `AttackDelayCastOffsetPercentAttackSpeedRatio`, which is 1 where the file has none. A unit's further attacks have figures of their own, each under the attack's name followed by the names above, and take the first attack's where they have none.
 >
 > `Constants.var` in the map's folder gives the four numbers: `gcd_AttackDelay` (1.6), `gcd_AttackDelayCastPercent` (0.3), `gcd_AttackMinDelay` (0.4) and `gcd_AttackMaxDelay` (5). `AttackSpeedBounds` replaces the last two: a swing takes no less than 1 over its ceiling, and no more than 1 over its floor.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> Where the unit's inibin gives both `AttackTotalTime` and `AttackCastTime` above 0, those stand in place of the three: d is the total over 1.6, less 1; c is the cast time over the total, less 0.3; and r is 1. A further attack has its own under its name.
 >
 > The swing starts as its `Attack` arrives, moved by the timing the message carries, which changes neither length.
 
@@ -120,19 +152,12 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > A client ignores an `Attack` whose target it does not hold.
 
-<!-- holds from 1.0.0.126 up to 3.04.0.78, from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 1.0.0.126 up to 3.11.0.306 -->
 
-> **In 1.0.0.126–3.03, 3.10**
+> **In 1.0.0.126–3.10**
 >
 > A swing starts later by the timing byte of its `Attack` less 128, in
 > hundredths of a second.
-
-<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
-
-> **In 3.6**
->
-> A swing starts as its `Attack` arrives. The timing byte less 128, in
-> hundredths of a second, moves only when the unit can next attack.
 
 <!-- holds from 3.10.0.237 up to 4.21.0.379 -->
 
