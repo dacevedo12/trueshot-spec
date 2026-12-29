@@ -536,6 +536,25 @@ sends back.
 > world floats. A `WaypointGroup` carrying that path back unchanged moves the
 > champion along it.
 
+<!-- holds from 1.0.0.74 up to 5.1.0.0 -->
+
+> **In 1.0.0.74–4.21**
+>
+> Not every order carries a new path. One of kind 2 or 7 does, and one of kind 3
+> does where its target is more than 1000 world units away along the ground and
+> the champion can attack. Any other order, and any order for a champion that
+> cannot move, repeats the last path the server gave the champion: all of it, from
+> its first point, even once the champion has walked it to the end. Where the
+> server last placed or stopped the champion instead, the order carries that one
+> place. A server MUST NOT take a repeated path as a wish to move.
+
+<!-- holds from 3.13.0.399 up to 5.1.0.0 -->
+
+> **In 3.13–4.21**
+>
+> Orders of kinds 13 and 14 follow the rule for kind 3, measured to the place the
+> order names.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
