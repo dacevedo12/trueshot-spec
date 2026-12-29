@@ -298,11 +298,10 @@ names from the files.
 >
 > The grid's file name is the one the match's mode sets for it.
 
-**The figures.** Each is an inibin file, a binary format of the client's own
-whose layout is unspecified: a champion's base statistics in
-`DATA/Characters/<Champion>/<Champion>.inibin`; an item, its price among its
-figures, in `DATA/Items/<id>.inibin`; and summoner, item and shared spells in
-`DATA/Spells/<Spell>.inibin`.
+**The figures.** Each is an [inibin](#inibin-files) file: a champion's base
+statistics in `DATA/Characters/<Champion>/<Champion>.inibin`; an item, its price
+among its figures, in `DATA/Items/<id>.inibin`; and summoner, item and shared
+spells in `DATA/Spells/<Spell>.inibin`.
 
 <!-- holds from 1.0.0.126 up to 4.18.0.271 -->
 
@@ -361,3 +360,73 @@ figures, in `DATA/Items/<id>.inibin`; and summoner, item and shared spells in
 > A client looks for a champion's spells and attacks both in
 > `DATA/Characters/<Champion>/Spells/<Spell>.inibin` and in
 > `DATA/Spells/<Spell>.inibin`.
+
+## Inibin files
+
+An inibin file gives values under 32-bit keys, each key standing for a section
+and a name. A key starts at 0 and takes the bytes of the section, an asterisk
+and the name in turn, `A` to `Z` lowered: for each, multiply by 65599, add the
+byte and keep the low 32 bits. `Price` in the section `Data` has the key 2478814953.
+
+A champion's statistics and an item's figures are in the section `Data`, and a
+spell's in `SpellData`. Every number is little-endian, and text ends in a zero
+byte.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.110 -->
+
+> **In 0.8.13.26–1.0.0.109**
+>
+> An inibin of version 1 holds every value as text, numbers in decimal. It
+> gives, in this order:
+>
+> | Part                                                                                                                | Size           |
+> | ------------------------------------------------------------------------------------------------------------------- | -------------- |
+> | Its version, 1                                                                                                      | 32 bits        |
+> | How many values it holds                                                                                            | 32 bits        |
+> | How many bytes of text it holds                                                                                     | 32 bits        |
+> | For each value, in rising order of its key: the key, then where its text starts, counted from the start of the text | two of 32 bits |
+> | The text                                                                                                            | as counted     |
+
+<!-- holds from 1.0.0.97 up to 1.0.0.110 -->
+
+> **In 1.0.0.97–1.0.0.109**
+>
+> An inibin is of version 1 or 2, and its first byte says which.
+
+<!-- holds from 1.0.0.97 up to 5.1.0.0 -->
+
+> **In 1.0.0.97–4.21**
+>
+> An inibin of version 2 holds its values in blocks, one for each kind of value.
+> It gives, in this order:
+>
+> | Part                                  | Size       |
+> | ------------------------------------- | ---------- |
+> | Its version, 2                        | 8 bits     |
+> | How many bytes of text it holds       | 16 bits    |
+> | Which blocks it holds, a bit for each | 16 bits    |
+> | Those blocks, the lowest bit's first  | as below   |
+> | The text                              | as counted |
+>
+> A block gives how many values it holds in 16 bits, then that many keys of 32
+> bits in rising order, then the values in the same order:
+>
+> | Bit | Each value                                                                   |
+> | --- | ---------------------------------------------------------------------------- |
+> | 0   | a signed 32-bit integer                                                      |
+> | 1   | a 32-bit float                                                               |
+> | 2   | a byte, in tenths                                                            |
+> | 3   | a signed 16-bit integer                                                      |
+> | 4   | a byte                                                                       |
+> | 5   | one bit, yes or no, eight to a byte from the lowest, the last byte filled up |
+> | 6   | three bytes, in tenths                                                       |
+> | 7   | three 32-bit floats                                                          |
+> | 8   | two bytes, in tenths                                                         |
+> | 9   | two 32-bit floats                                                            |
+> | 10  | four bytes, in tenths                                                        |
+> | 11  | four 32-bit floats                                                           |
+> | 12  | text: 16 bits, where it starts, counted from the start of the text           |
+>
+> A name's value is in whichever block fits it, which can differ from file to
+> file: a number can be a byte in one, a float in the next and text in another.
+> A server MUST look for a key in every block.
