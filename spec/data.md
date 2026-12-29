@@ -656,7 +656,7 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > | `PassiveSpell`                                                                                             | empty                                                          | the spell of its passive                                                                                                                             |
 > | `ExtraAttack1` to `ExtraAttack8`                                                                           | its name and `BasicAttack2` to `BasicAttack9`                  | its further attacks; the first is always its name and `BasicAttack`                                                                                  |
 > | `CritAttack`, `ExtraCritAttack1` to `ExtraCritAttack8`                                                     | its name and `CritAttack`, then `CritAttack2` to `CritAttack9` | its critical attacks                                                                                                                                 |
-> | `BaseAttack_Probability`                                                                                   | 1                                                              | the weight of its first attack; each other attack's name and `_Probability` gives that one's, 2 by default                                           |
+> | `BaseAttack_Probability`                                                                                   | 1                                                              | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default                                               |
 > | `MaxLevels`                                                                                                | `5 5 5 3`                                                      | how many levels spells 1 to 4 have                                                                                                                   |
 > | `SpellsUpLevels1` to `SpellsUpLevels3`                                                                     | `1 3 5 7 9 99`                                                 | the champion's level each level of the spell needs, read only beside `MaxLevels`                                                                     |
 > | `SpellsUpLevels4`                                                                                          | `6 11 16 99 99 99`                                             | the same for the fourth                                                                                                                              |
@@ -666,10 +666,11 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > | `ExperienceRadius`, `GoldRadius`                                                                           | 0                                                              | how near is near                                                                                                                                     |
 > | `DeathTime`                                                                                                | -1                                                             | how many seconds it stays once dead, or below 0 for the usual time                                                                                   |
 >
-> Each attack but the first also takes `_AttackDelayOffsetPercent`,
-> `_AttackDelayCastOffsetPercent`,
-> `_AttackDelayCastOffsetPercentAttackSpeedRatio`, `_AttackTotalTime` and
-> `_AttackCastTime` after its name, in place of the character's.
+> Each attack but the first also has its own `AttackDelayOffsetPercent`,
+> `AttackDelayCastOffsetPercent`,
+> `AttackDelayCastOffsetPercentAttackSpeedRatio`, `AttackTotalTime` and
+> `AttackCastTime`, in place of the character's. They stand under the name that
+> gives the attack in the table, as in `ExtraAttack1_AttackTotalTime`.
 
 ### Items
 
