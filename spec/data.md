@@ -281,17 +281,7 @@ every map.
 **The ground.** A client walks units on a map's grid, a binary file:
 `LEVELS/Map1/AIPath.aimesh_ngrid` for map 1.
 
-<!-- holds from 0.8.13.26 up to 1.0.0.140 -->
-
-> **In 0.8.13.26–1.0.0.139**
->
-> Its layout is unspecified.
-
-<!-- holds from 1.0.0.140 up to 5.1.0.0 -->
-
-> **In 1.0.0.140–4.21**
->
-> A grid file opens with a byte for its version. The lowest corner of the ground it covers and then the highest, which between them give the [origin of its paths](movement.md#the-origin), follow as six 32-bit floats, each corner as x, height and z: right after that byte in version 2, and after two bytes more in versions 3 and 5. The rest of its layout is unspecified.
+[The ground grid](#the-ground-grid) gives its layout.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -431,3 +421,178 @@ byte.
 > A name's value is in whichever block fits it, which can differ from file to
 > file: a number can be a byte in one, a float in the next and text in another.
 > A server MUST look for a key in every block.
+
+## The ground grid
+
+A grid file, `.aimesh_ngrid`, divides the ground a map covers into square cells
+and says of each whether a unit can stand on it. Every number is little-endian.
+Cells, and height samples, run along x first and then along z, from the lowest
+corner.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> | Part                                               | Size                |
+> | -------------------------------------------------- | ------------------- |
+> | The lowest corner of the ground it covers: x, y, z | three 32-bit floats |
+> | The highest corner: x, y, z                        | three 32-bit floats |
+> | The side of a cell                                 | a 32-bit float      |
+> | The cells                                          | 28 bytes each       |
+> | How many height samples along x, then along z      | two of 32 bits      |
+> | The step between samples along x, then along z     | two 32-bit floats   |
+> | The height samples                                 | a 32-bit float each |
+>
+> The file does not count the cells: along x, and along z, there are as many as the
+> length covered divided by the side of a cell, the fraction dropped, and one more.
+>
+> A cell holds its height as a 32-bit float at byte 0 and its flags in byte 21.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
+
+> **In 0.9.25.24–1.0.0.86**
+>
+> The file is of version 2:
+>
+> | Part                                               | Size                |
+> | -------------------------------------------------- | ------------------- |
+> | Its version                                        | 8 bits              |
+> | The lowest corner of the ground it covers: x, y, z | three 32-bit floats |
+> | The highest corner: x, y, z                        | three 32-bit floats |
+> | The side of a cell                                 | a 32-bit float      |
+> | The cells                                          | 56 bytes each       |
+> | How many height samples along x, then along z      | two of 32 bits      |
+> | The step between samples along x, then along z     | two 32-bit floats   |
+> | The height samples                                 | a 32-bit float each |
+> | Distances a server can ignore                      | 3243600 bytes       |
+>
+> The file does not count the cells: along x, and along z, there are as many as the
+> length covered divided by the side of a cell, the fraction dropped, and one more.
+>
+> A cell holds its height as a 32-bit float at byte 0 and its flags in byte 49.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.111 -->
+
+> **In 1.0.0.96–1.0.0.110**
+>
+> The file is of version 2:
+>
+> | Part                                               | Size                |
+> | -------------------------------------------------- | ------------------- |
+> | Its version                                        | 8 bits              |
+> | The lowest corner of the ground it covers: x, y, z | three 32-bit floats |
+> | The highest corner: x, y, z                        | three 32-bit floats |
+> | The side of a cell                                 | a 32-bit float      |
+> | How many cells along x, then along z               | two of 32 bits      |
+> | The cells                                          | 56 bytes each       |
+> | How many height samples along x, then along z      | two of 32 bits      |
+> | The step between samples along x, then along z     | two 32-bit floats   |
+> | The height samples                                 | a 32-bit float each |
+> | Distances a server can ignore                      | 3243600 bytes       |
+>
+> A cell holds its height as a 32-bit float at byte 0 and its flags in byte 49.
+
+<!-- holds from 1.0.0.126 up to 4.17.0.233 -->
+
+> **In 1.0.0.126–4.16**
+>
+> A file of version 2 or 3 gives:
+>
+> | Part                                               | Size                |
+> | -------------------------------------------------- | ------------------- |
+> | Its version                                        | 8 bits              |
+> | Marks a server can ignore, but not in version 2    | 16 bits             |
+> | The lowest corner of the ground it covers: x, y, z | three 32-bit floats |
+> | The highest corner: x, y, z                        | three 32-bit floats |
+> | The side of a cell                                 | a 32-bit float      |
+> | How many cells along x, then along z               | two of 32 bits      |
+> | The cells                                          | 56 bytes each       |
+> | How many height samples along x, then along z      | two of 32 bits      |
+> | The step between samples along x, then along z     | two 32-bit floats   |
+> | The height samples                                 | a 32-bit float each |
+> | Distances a server can ignore                      | 3243600 bytes       |
+>
+> A cell holds its height as a 32-bit float at byte 0 and its flags in 16 bits at byte 50.
+
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
+
+> **In 4.17–4.21**
+>
+> The file is of version 2, 3 or 5:
+>
+> | Part                                               | Size                                  |
+> | -------------------------------------------------- | ------------------------------------- |
+> | Its version                                        | 8 bits                                |
+> | Marks a server can ignore, but not in version 2    | 16 bits                               |
+> | The lowest corner of the ground it covers: x, y, z | three 32-bit floats                   |
+> | The highest corner: x, y, z                        | three 32-bit floats                   |
+> | The side of a cell                                 | a 32-bit float                        |
+> | How many cells along x, then along z               | two of 32 bits                        |
+> | The cells                                          | 56 bytes each                         |
+> | Values a server can ignore, in version 5 alone     | 16 bits for each cell, then 528 bytes |
+> | How many height samples along x, then along z      | two of 32 bits                        |
+> | The step between samples along x, then along z     | two 32-bit floats                     |
+> | The height samples                                 | a 32-bit float each                   |
+> | Distances a server can ignore                      | 3243600 bytes                         |
+>
+> A cell holds its height as a 32-bit float at byte 0 and its flags in 16 bits at byte 50.
+
+A cell's other bytes are the client's own working values. These are its flags:
+
+| Flag | Meaning                               |
+| ---- | ------------------------------------- |
+| 1    | brush                                 |
+| 2    | not walkable, and sight does not pass |
+
+<!-- holds from 1.0.0.86 up to 5.1.0.0 -->
+
+> **In 1.0.0.86–4.21**
+>
+> Flag 64 on a cell that is not walkable lets sight pass over it.
+
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.21**
+>
+> So does flag 256.
+
+A point is in the cell found by taking the lowest corner from it, dividing by the
+side of a cell and dropping the fraction; a point off the grid is in the nearest
+cell at its edge. The height of the ground at a point is found the same way among
+the height samples, blending the four around it by how near each is, and is 0
+off the ground the grid covers.
+
+Brush cells that touch, corners included, are one patch, and sight from outside a
+patch stops at it.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> Flags 1024 and 2048 stand in place of 2: Order alone can walk on a cell with 1024, and Chaos alone on one with 2048. No map a client ships has either.
+
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
+
+> **In 3.10–4.21**
+>
+> A client closes the ground around each inhibitor, nexus and turret: units cannot
+> walk on the cells whose centers are near it, but sight passes over them. For an
+> inhibitor or a nexus, near is within its `PathfindingCollisionRadius`.
+
+<!-- holds from 3.10.0.237 up to 4.18.0.271 -->
+
+> **In 3.10–4.17**
+>
+> For a turret, near is within 140 world units. The grid files do not mark this ground.
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
+>
+> Map 11's grid file marks ground under buildings as closed already; the other maps' files do not.
+
+<!-- holds from 3.10.0.237 up to 3.14.0.700, from 4.17.0.233 up to 4.21.0.379 -->
+
+> **In 3.10–3.13, 4.17–4.20**
+>
+> A client does not open that ground again when the building falls.
