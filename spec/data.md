@@ -598,9 +598,22 @@ byte.
 The names a server reads from the [inibin](#inibin-files) files, and what stands
 for a figure no file gives. A figure can be a number or the same number as text.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97 -->
 
-> **In 4.20**
+> **In 1.0.0.86, 1.0.0.96**
+>
+> Where a file is found beside the one a client asks for, or in the folder
+> `defaults` within its folder, a figure comes from the first of these that has
+> it:
+>
+> 1. the `.inibin` itself; where there is one, a client looks no further;
+> 2. the `.ini` beside it, a text file of the same sections and names;
+> 3. the `.ini` in `defaults`;
+> 4. the default below.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.20**
 >
 > Where a file is found beside the one a client asks for, or in the folder
 > `defaults` within its folder, a figure comes from the first of these that has
@@ -611,13 +624,590 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > 3. the `.ini` in `defaults`;
 > 4. the `.inibin` in `defaults`;
 > 5. the default below.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.10, 3.13, 4.20**
 >
-> A name given twice counts the first time.
+> A name a file gives twice counts the first time.
+
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
+
+> **In 3.10–4.21**
 >
-> A name marked \* can also stand with a map before it, as in
-> `Map8_Cooldown1`, and on that map wins over the plain one.
+> A name marked \* can also stand with a map before it, as in `Map8_Cooldown1`, and on that map wins over the plain one.
 
 ### Champions and other units
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                       | Default | What it is                                                           |
+> | ---------------------------------------------------------- | ------- | -------------------------------------------------------------------- |
+> | `BaseHP`, `HPPerLevel`                                     | 100, 10 | health                                                               |
+> | `BaseMP`, `MPPerLevel`                                     | 100, 10 | resource                                                             |
+> | `BaseStaticHPRegen`                                        | 0.3     | health returned each second                                          |
+> | `BaseFactorHPRegen`                                        | 0.0015  | the share of its greatest health returned each second besides        |
+> | `BaseStaticMPRegen`                                        | 0.3     | resource returned each second                                        |
+> | `BaseFactorMPRegen`                                        | 0.0015  | the share of its greatest resource returned each second besides      |
+> | `BaseDamage`, `DamagePerLevel`                             | 10, 10  | attack damage                                                        |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`              | 0       | ability power                                                        |
+> | `Armor`, `ArmorPerLevel`                                   | 1, 1    | armour                                                               |
+> | `SpellBlock`, `SpellBlockPerLevel`                         | 0       | spell resistance                                                     |
+> | `BaseCritChance`, `CritPerLevel`                           | 0       | chance of a critical strike                                          |
+> | `CritDamageBonus`                                          | 2       | how many times its damage a critical strike deals                    |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                | 0       | chance to dodge, and to miss                                         |
+> | `MoveSpeed`                                                | 100     | movement speed, a whole number                                       |
+> | `AttackRange`                                              | 100     | how far it attacks                                                   |
+> | `AcquisitionRange`                                         | 450     | how far off it finds a target by itself                              |
+> | `AttackSpeedPerLevel`                                      | 0       | attack speed gained, in percent                                      |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` | 0       | how long its attacks take                                            |
+> | `PerceptionBubbleRadius`                                   | 1350    | how far it sees                                                      |
+> | `PathfindingCollisionRadius`                               | -1      | the ground it closes to others                                       |
+> | `IsMelee`                                                  | `no`    | `yes` where it fights hand to hand                                   |
+> | `Spell1` to `Spell4`                                       | empty   | the spells of slots 0 to 3                                           |
+> | `ExtraSpell1` to `ExtraSpell4`                             | empty   | its further spells                                                   |
+> | `CriticalAttack`                                           | empty   | its critical attack; its attack is always its name and `BasicAttack` |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                      | 48, 25  | what its killer is given                                             |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`          | 0       | what the killer's whole side is given                                |
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                       | Default                                     | What it is                                                                                             |
+> | ---------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+> | `BaseHP`, `HPPerLevel`                                     | 100, 10                                     | health                                                                                                 |
+> | `BaseMP`, `MPPerLevel`                                     | 100, 10                                     | resource                                                                                               |
+> | `BaseStaticHPRegen`, `HPRegenPerLevel`                     | 0.3, 0                                      | health returned each second                                                                            |
+> | `BaseFactorHPRegen`                                        | 0.0015                                      | the share of its greatest health returned each second besides                                          |
+> | `BaseStaticMPRegen`, `MPRegenPerLevel`                     | 0.3, 0                                      | resource returned each second                                                                          |
+> | `BaseFactorMPRegen`                                        | 0.0015                                      | the share of its greatest resource returned each second besides                                        |
+> | `BaseDamage`, `DamagePerLevel`                             | 10, 10                                      | attack damage                                                                                          |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`              | 0                                           | ability power                                                                                          |
+> | `Armor`, `ArmorPerLevel`                                   | 1, 1                                        | armour                                                                                                 |
+> | `SpellBlock`, `SpellBlockPerLevel`                         | 0                                           | spell resistance                                                                                       |
+> | `BaseCritChance`, `CritPerLevel`                           | 0                                           | chance of a critical strike                                                                            |
+> | `CritDamageBonus`                                          | 2                                           | how many times its damage a critical strike deals                                                      |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                | 0                                           | chance to dodge, and to miss                                                                           |
+> | `MoveSpeed`                                                | 100                                         | movement speed, a whole number                                                                         |
+> | `AttackRange`                                              | 100                                         | how far it attacks                                                                                     |
+> | `AcquisitionRange`                                         | 750                                         | how far off it finds a target by itself                                                                |
+> | `AttackSpeedPerLevel`                                      | 0                                           | attack speed gained, in percent                                                                        |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` | 0                                           | how long its attacks take ([Combat](combat.md#attacking))                                              |
+> | `PerceptionBubbleRadius`                                   | 1350                                        | how far it sees                                                                                        |
+> | `PathfindingCollisionRadius`                               | -1                                          | the ground it closes to others                                                                         |
+> | `IsMelee`                                                  | `no`                                        | `yes` where it fights hand to hand                                                                     |
+> | `Spell1` to `Spell4`                                       | empty                                       | the spells of slots 0 to 3                                                                             |
+> | `ExtraSpell1` to `ExtraSpell4`                             | empty                                       | its further spells                                                                                     |
+> | `ExtraAttack1`, `ExtraAttack2`                             | its name and `BasicAttack2`, `BasicAttack3` | its further attacks; the first is always its name and `BasicAttack`                                    |
+> | `ExtraAttack3`                                             | empty                                       | one more                                                                                               |
+> | `CritAttack`                                               | empty                                       | its critical attack                                                                                    |
+> | `MissAttack`, `DodgeAttack`                                | empty                                       | its attacks that miss, and that are dodged                                                             |
+> | `BaseAttack_Probability`                                   | 1                                           | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                      | 48, 25                                      | what its killer is given                                                                               |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`          | 0                                           | what the killer's whole side is given                                                                  |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
+
+<!-- holds from 1.0.0.58 up to 1.0.0.61 -->
+
+> **In 1.0.0.58–1.0.0.60**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                       | Default                                     | What it is                                                                                             |
+> | ---------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+> | `BaseHP`, `HPPerLevel`                                     | 100, 10                                     | health                                                                                                 |
+> | `BaseMP`, `MPPerLevel`                                     | 100, 10                                     | resource                                                                                               |
+> | `BaseStaticHPRegen`, `HPRegenPerLevel`                     | 0.3, 0                                      | health returned each second                                                                            |
+> | `BaseFactorHPRegen`                                        | 0.0015                                      | the share of its greatest health returned each second besides                                          |
+> | `BaseStaticMPRegen`, `MPRegenPerLevel`                     | 0.3, 0                                      | resource returned each second                                                                          |
+> | `BaseFactorMPRegen`                                        | 0.0015                                      | the share of its greatest resource returned each second besides                                        |
+> | `BaseDamage`, `DamagePerLevel`                             | 10, 10                                      | attack damage                                                                                          |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`              | 0                                           | ability power                                                                                          |
+> | `Armor`, `ArmorPerLevel`                                   | 1, 1                                        | armour                                                                                                 |
+> | `SpellBlock`, `SpellBlockPerLevel`                         | 0                                           | spell resistance                                                                                       |
+> | `BaseCritChance`, `CritPerLevel`                           | 0                                           | chance of a critical strike                                                                            |
+> | `CritDamageBonus`                                          | 2                                           | how many times its damage a critical strike deals                                                      |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                | 0                                           | chance to dodge, and to miss                                                                           |
+> | `MoveSpeed`                                                | 100                                         | movement speed, a whole number                                                                         |
+> | `AttackRange`                                              | 100                                         | how far it attacks                                                                                     |
+> | `AcquisitionRange`                                         | 750                                         | how far off it finds a target by itself                                                                |
+> | `AttackSpeedPerLevel`                                      | 0                                           | attack speed gained, in percent                                                                        |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` | 0                                           | how long its attacks take ([Combat](combat.md#attacking))                                              |
+> | `PerceptionBubbleRadius`                                   | 1350                                        | how far it sees                                                                                        |
+> | `PathfindingCollisionRadius`                               | -1                                          | the ground it closes to others                                                                         |
+> | `IsMelee`                                                  | `no`                                        | `yes` where it fights hand to hand                                                                     |
+> | `Spell1` to `Spell4`                                       | empty                                       | the spells of slots 0 to 3                                                                             |
+> | `ExtraSpell1` to `ExtraSpell8`                             | empty                                       | its further spells                                                                                     |
+> | `ExtraAttack1`, `ExtraAttack2`                             | its name and `BasicAttack2`, `BasicAttack3` | its further attacks; the first is always its name and `BasicAttack`                                    |
+> | `ExtraAttack3`                                             | empty                                       | one more                                                                                               |
+> | `CritAttack`                                               | empty                                       | its critical attack                                                                                    |
+> | `MissAttack`, `DodgeAttack`                                | empty                                       | its attacks that miss, and that are dodged                                                             |
+> | `BaseAttack_Probability`                                   | 1                                           | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                      | 48, 25                                      | what its killer is given                                                                               |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`          | 0                                           | what the killer's whole side is given                                                                  |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                       | Default                                     | What it is                                                                                             |
+> | ---------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+> | `BaseHP`, `HPPerLevel`                                     | 100, 10                                     | health                                                                                                 |
+> | `BaseMP`, `MPPerLevel`                                     | 100, 10                                     | resource                                                                                               |
+> | `BaseStaticHPRegen`, `HPRegenPerLevel`                     | 0.3, 0                                      | health returned each second                                                                            |
+> | `BaseFactorHPRegen`                                        | 0.0015                                      | the share of its greatest health returned each second besides                                          |
+> | `BaseStaticMPRegen`, `MPRegenPerLevel`                     | 0.3, 0                                      | resource returned each second                                                                          |
+> | `BaseFactorMPRegen`                                        | 0.0015                                      | the share of its greatest resource returned each second besides                                        |
+> | `BaseDamage`, `DamagePerLevel`                             | 10, 10                                      | attack damage                                                                                          |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`              | 0                                           | ability power                                                                                          |
+> | `Armor`, `ArmorPerLevel`                                   | 1, 1                                        | armour                                                                                                 |
+> | `SpellBlock`, `SpellBlockPerLevel`                         | 0                                           | spell resistance                                                                                       |
+> | `BaseCritChance`, `CritPerLevel`                           | 0                                           | chance of a critical strike                                                                            |
+> | `CritDamageBonus`                                          | 2                                           | how many times its damage a critical strike deals                                                      |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                | 0                                           | chance to dodge, and to miss                                                                           |
+> | `MoveSpeed`                                                | 100                                         | movement speed, a whole number                                                                         |
+> | `AttackRange`                                              | 100                                         | how far it attacks                                                                                     |
+> | `AcquisitionRange`                                         | 750                                         | how far off it finds a target by itself                                                                |
+> | `AttackSpeedPerLevel`                                      | 0                                           | attack speed gained, in percent                                                                        |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` | 0                                           | how long its attacks take ([Combat](combat.md#attacking))                                              |
+> | `PerceptionBubbleRadius`                                   | 1350                                        | how far it sees                                                                                        |
+> | `PathfindingCollisionRadius`                               | -1                                          | the ground it closes to others                                                                         |
+> | `IsMelee`                                                  | `no`                                        | `yes` where it fights hand to hand                                                                     |
+> | `Spell1` to `Spell4`                                       | empty                                       | the spells of slots 0 to 3                                                                             |
+> | `ExtraSpell1` to `ExtraSpell8`                             | empty                                       | its further spells                                                                                     |
+> | `ExtraAttack1`, `ExtraAttack2`                             | its name and `BasicAttack2`, `BasicAttack3` | its further attacks; the first is always its name and `BasicAttack`                                    |
+> | `ExtraAttack3`                                             | empty                                       | one more                                                                                               |
+> | `CritAttack`                                               | empty                                       | its critical attack                                                                                    |
+> | `MissAttack`, `DodgeAttack`                                | empty                                       | its attacks that miss, and that are dodged                                                             |
+> | `BaseAttack_Probability`                                   | 1                                           | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default |
+> | `MaxLevels`                                                | empty                                       | four numbers, how many levels spells 1 to 4 have                                                       |
+> | `SpellsUpLevels1` to `SpellsUpLevels4`                     | empty                                       | six numbers each, the champion's level each level of the spell needs, read only beside `MaxLevels`     |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                      | 48, 25                                      | what its killer is given                                                                               |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`          | 0                                           | what the killer's whole side is given                                                                  |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                       | Default                                     | What it is                                                                                             |
+> | ---------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+> | `BaseHP`, `HPPerLevel`                                     | 100, 10                                     | health                                                                                                 |
+> | `BaseMP`, `MPPerLevel`                                     | 100, 10                                     | resource                                                                                               |
+> | `PARType`                                                  | `MP`                                        | which resource: `MP`, `Energy`, `Souls` or `Shield`                                                    |
+> | `BaseStaticHPRegen`, `HPRegenPerLevel`                     | 0.3, 0                                      | health returned each second                                                                            |
+> | `BaseFactorHPRegen`                                        | 0.0015                                      | the share of its greatest health returned each second besides                                          |
+> | `BaseStaticMPRegen`, `MPRegenPerLevel`                     | 0.3, 0                                      | resource returned each second                                                                          |
+> | `BaseFactorMPRegen`                                        | 0.0015                                      | the share of its greatest resource returned each second besides                                        |
+> | `BaseDamage`, `DamagePerLevel`                             | 10, 10                                      | attack damage                                                                                          |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`              | 0                                           | ability power                                                                                          |
+> | `Armor`, `ArmorPerLevel`                                   | 1, 1                                        | armour                                                                                                 |
+> | `SpellBlock`, `SpellBlockPerLevel`                         | 0                                           | spell resistance                                                                                       |
+> | `BaseCritChance`, `CritPerLevel`                           | 0                                           | chance of a critical strike                                                                            |
+> | `CritDamageBonus`                                          | 2                                           | how many times its damage a critical strike deals                                                      |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                | 0                                           | chance to dodge, and to miss                                                                           |
+> | `MoveSpeed`                                                | 100                                         | movement speed, a whole number                                                                         |
+> | `AttackRange`                                              | 100                                         | how far it attacks                                                                                     |
+> | `AcquisitionRange`                                         | 750                                         | how far off it finds a target by itself                                                                |
+> | `AttackSpeedPerLevel`                                      | 0                                           | attack speed gained, in percent                                                                        |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` | 0                                           | how long its attacks take ([Combat](combat.md#attacking))                                              |
+> | `PerceptionBubbleRadius`                                   | 1350                                        | how far it sees                                                                                        |
+> | `PathfindingCollisionRadius`                               | -1                                          | the ground it closes to others                                                                         |
+> | `IsMelee`                                                  | `no`                                        | `yes` where it fights hand to hand                                                                     |
+> | `Spell1` to `Spell4`                                       | empty                                       | the spells of slots 0 to 3                                                                             |
+> | `ExtraSpell1` to `ExtraSpell8`                             | empty                                       | its further spells                                                                                     |
+> | `ExtraAttack1`, `ExtraAttack2`                             | its name and `BasicAttack2`, `BasicAttack3` | its further attacks; the first is always its name and `BasicAttack`                                    |
+> | `ExtraAttack3`                                             | empty                                       | one more                                                                                               |
+> | `CritAttack`                                               | empty                                       | its critical attack                                                                                    |
+> | `MissAttack`, `DodgeAttack`                                | empty                                       | its attacks that miss, and that are dodged                                                             |
+> | `BaseAttack_Probability`                                   | 1                                           | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default |
+> | `MaxLevels`                                                | empty                                       | four numbers, how many levels spells 1 to 4 have                                                       |
+> | `SpellsUpLevels1` to `SpellsUpLevels4`                     | empty                                       | six numbers each, the champion's level each level of the spell needs, read only beside `MaxLevels`     |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                      | 48, 25                                      | what its killer is given                                                                               |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`          | 0                                           | what the killer's whole side is given                                                                  |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
+
+> **In 1.0.0.110–1.0.0.126**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                       | Default                                     | What it is                                                                                             |
+> | ---------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+> | `BaseHP`, `HPPerLevel`                                     | 100, 10                                     | health                                                                                                 |
+> | `BaseMP`, `MPPerLevel`                                     | 100, 10                                     | resource                                                                                               |
+> | `PARType`                                                  | `MP`                                        | which resource: `MP`, `Energy`, `Souls`, `Shield` or `Other`                                           |
+> | `BaseStaticHPRegen`, `HPRegenPerLevel`                     | 0.3, 0                                      | health returned each second                                                                            |
+> | `BaseFactorHPRegen`                                        | 0.0015                                      | the share of its greatest health returned each second besides                                          |
+> | `BaseStaticMPRegen`, `MPRegenPerLevel`                     | 0.3, 0                                      | resource returned each second                                                                          |
+> | `BaseFactorMPRegen`                                        | 0.0015                                      | the share of its greatest resource returned each second besides                                        |
+> | `BaseDamage`, `DamagePerLevel`                             | 10, 10                                      | attack damage                                                                                          |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`              | 0                                           | ability power                                                                                          |
+> | `Armor`, `ArmorPerLevel`                                   | 1, 1                                        | armour                                                                                                 |
+> | `SpellBlock`, `SpellBlockPerLevel`                         | 0                                           | spell resistance                                                                                       |
+> | `BaseCritChance`, `CritPerLevel`                           | 0                                           | chance of a critical strike                                                                            |
+> | `CritDamageBonus`                                          | 2                                           | how many times its damage a critical strike deals                                                      |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                | 0                                           | chance to dodge, and to miss                                                                           |
+> | `MoveSpeed`                                                | 100                                         | movement speed, a whole number                                                                         |
+> | `AttackRange`                                              | 100                                         | how far it attacks                                                                                     |
+> | `AcquisitionRange`                                         | 750                                         | how far off it finds a target by itself                                                                |
+> | `AttackSpeedPerLevel`                                      | 0                                           | attack speed gained, in percent                                                                        |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` | 0                                           | how long its attacks take ([Combat](combat.md#attacking))                                              |
+> | `PerceptionBubbleRadius`                                   | 1350                                        | how far it sees                                                                                        |
+> | `GameplayCollisionRadius`                                  | 65                                          | how close others come to it                                                                            |
+> | `PathfindingCollisionRadius`                               | -1                                          | the ground it closes to others                                                                         |
+> | `IsMelee`                                                  | `no`                                        | `yes` where it fights hand to hand                                                                     |
+> | `Spell1` to `Spell4`                                       | empty                                       | the spells of slots 0 to 3                                                                             |
+> | `ExtraSpell1` to `ExtraSpell8`                             | empty                                       | its further spells                                                                                     |
+> | `ExtraAttack1`, `ExtraAttack2`                             | its name and `BasicAttack2`, `BasicAttack3` | its further attacks; the first is always its name and `BasicAttack`                                    |
+> | `ExtraAttack3`                                             | empty                                       | one more                                                                                               |
+> | `CritAttack`                                               | empty                                       | its critical attack                                                                                    |
+> | `MissAttack`, `DodgeAttack`                                | empty                                       | its attacks that miss, and that are dodged                                                             |
+> | `BaseAttack_Probability`                                   | 1                                           | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default |
+> | `MaxLevels`                                                | empty                                       | four numbers, how many levels spells 1 to 4 have                                                       |
+> | `SpellsUpLevels1` to `SpellsUpLevels4`                     | empty                                       | six numbers each, the champion's level each level of the spell needs, read only beside `MaxLevels`     |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                      | 48, 25                                      | what its killer is given                                                                               |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`          | 0                                           | what the killer's whole side is given                                                                  |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                       | Default                                     | What it is                                                                                             |
+> | ---------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+> | `BaseHP`, `HPPerLevel`                                     | 100, 10                                     | health                                                                                                 |
+> | `BaseMP`, `MPPerLevel`                                     | 100, 10                                     | resource                                                                                               |
+> | `PARType`                                                  | `MP`                                        | which resource: `MP`, `Energy`, `Souls`, `Shield` or `Other`                                           |
+> | `BaseStaticHPRegen`, `HPRegenPerLevel`                     | 0.3, 0                                      | health returned each second                                                                            |
+> | `BaseFactorHPRegen`                                        | 0.0015                                      | the share of its greatest health returned each second besides                                          |
+> | `BaseStaticMPRegen`, `MPRegenPerLevel`                     | 0.3, 0                                      | resource returned each second                                                                          |
+> | `BaseFactorMPRegen`                                        | 0.0015                                      | the share of its greatest resource returned each second besides                                        |
+> | `BaseDamage`, `DamagePerLevel`                             | 10, 10                                      | attack damage                                                                                          |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`              | 0                                           | ability power                                                                                          |
+> | `Armor`, `ArmorPerLevel`                                   | 1, 1                                        | armour                                                                                                 |
+> | `SpellBlock`, `SpellBlockPerLevel`                         | 0                                           | spell resistance                                                                                       |
+> | `BaseCritChance`, `CritPerLevel`                           | 0                                           | chance of a critical strike                                                                            |
+> | `CritDamageBonus`                                          | 2                                           | how many times its damage a critical strike deals                                                      |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                | 0                                           | chance to dodge, and to miss                                                                           |
+> | `MoveSpeed`                                                | 100                                         | movement speed, a whole number                                                                         |
+> | `AttackRange`                                              | 100                                         | how far it attacks                                                                                     |
+> | `AcquisitionRange`                                         | 750                                         | how far off it finds a target by itself                                                                |
+> | `AttackSpeedPerLevel`                                      | 0                                           | attack speed gained, in percent                                                                        |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` | 0                                           | how long its attacks take ([Combat](combat.md#attacking))                                              |
+> | `PerceptionBubbleRadius`                                   | 1350                                        | how far it sees                                                                                        |
+> | `GameplayCollisionRadius`                                  | 65                                          | how close others come to it                                                                            |
+> | `PathfindingCollisionRadius`                               | -1                                          | the ground it closes to others                                                                         |
+> | `IsMelee`                                                  | `no`                                        | `yes` where it fights hand to hand                                                                     |
+> | `Spell1` to `Spell4`                                       | empty                                       | the spells of slots 0 to 3                                                                             |
+> | `ExtraSpell1` to `ExtraSpell8`                             | empty                                       | its further spells                                                                                     |
+> | `ExtraAttack1`, `ExtraAttack2`                             | its name and `BasicAttack2`, `BasicAttack3` | its further attacks; the first is always its name and `BasicAttack`                                    |
+> | `ExtraAttack3`                                             | empty                                       | one more                                                                                               |
+> | `CritAttack`                                               | empty                                       | its critical attack                                                                                    |
+> | `MissAttack`                                               | empty                                       | its attack that misses                                                                                 |
+> | `BaseAttack_Probability`                                   | 1                                           | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default |
+> | `MaxLevels`                                                | empty                                       | four numbers, how many levels spells 1 to 4 have                                                       |
+> | `SpellsUpLevels1` to `SpellsUpLevels4`                     | empty                                       | six numbers each, the champion's level each level of the spell needs, read only beside `MaxLevels`     |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                      | 48, 25                                      | what its killer is given                                                                               |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`          | 0                                           | what the killer's whole side is given                                                                  |
+> | `ExperienceRadius`                                         | 0                                           | how near is near                                                                                       |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                       | Default                                                        | What it is                                                                                             |
+> | ---------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+> | `BaseHP`, `HPPerLevel`                                     | 100, 10                                                        | health                                                                                                 |
+> | `BaseMP`, `MPPerLevel`                                     | 100, 10                                                        | resource                                                                                               |
+> | `PARType`                                                  | `MP`                                                           | which resource: `MP`, `Energy`, `Souls`, `Shield` or `Other`                                           |
+> | `BaseStaticHPRegen`, `HPRegenPerLevel`                     | 0.3, 0                                                         | health returned each second                                                                            |
+> | `BaseFactorHPRegen`                                        | 0.0015                                                         | the share of its greatest health returned each second besides                                          |
+> | `BaseStaticMPRegen`, `MPRegenPerLevel`                     | 0.3, 0                                                         | resource returned each second                                                                          |
+> | `BaseFactorMPRegen`                                        | 0.0015                                                         | the share of its greatest resource returned each second besides                                        |
+> | `BaseDamage`, `DamagePerLevel`                             | 10, 10                                                         | attack damage                                                                                          |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`              | 0                                                              | ability power                                                                                          |
+> | `Armor`, `ArmorPerLevel`                                   | 1, 1                                                           | armour                                                                                                 |
+> | `SpellBlock`, `SpellBlockPerLevel`                         | 0                                                              | spell resistance                                                                                       |
+> | `BaseCritChance`, `CritPerLevel`                           | 0                                                              | chance of a critical strike                                                                            |
+> | `CritDamageBonus`                                          | 2                                                              | how many times its damage a critical strike deals                                                      |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                | 0                                                              | chance to dodge, and to miss                                                                           |
+> | `MoveSpeed`                                                | 100                                                            | movement speed, a whole number                                                                         |
+> | `AttackRange`                                              | 100                                                            | how far it attacks                                                                                     |
+> | `AcquisitionRange`                                         | 750                                                            | how far off it finds a target by itself                                                                |
+> | `AttackSpeedPerLevel`                                      | 0                                                              | attack speed gained, in percent                                                                        |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` | 0                                                              | how long its attacks take ([Combat](combat.md#attacking))                                              |
+> | `PerceptionBubbleRadius`                                   | 1350                                                           | how far it sees                                                                                        |
+> | `GameplayCollisionRadius`                                  | 65                                                             | how close others come to it                                                                            |
+> | `PathfindingCollisionRadius`                               | -1                                                             | the ground it closes to others                                                                         |
+> | `IsMelee`                                                  | `no`                                                           | `yes` where it fights hand to hand                                                                     |
+> | `Spell1` to `Spell4`                                       | empty                                                          | the spells of slots 0 to 3                                                                             |
+> | `ExtraSpell1` to `ExtraSpell8`                             | empty                                                          | its further spells                                                                                     |
+> | `ExtraAttack1` to `ExtraAttack3`                           | its name and `BasicAttack2` to `BasicAttack4`                  | its further attacks; the first is always its name and `BasicAttack`                                    |
+> | `CritAttack`, `ExtraCritAttack1` to `ExtraCritAttack3`     | its name and `CritAttack`, then `CritAttack2` to `CritAttack4` | its critical attacks                                                                                   |
+> | `BaseAttack_Probability`                                   | 1                                                              | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default |
+> | `MaxLevels`                                                | empty                                                          | four numbers, how many levels spells 1 to 4 have                                                       |
+> | `SpellsUpLevels1` to `SpellsUpLevels4`                     | empty                                                          | six numbers each, the champion's level each level of the spell needs, read only beside `MaxLevels`     |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                      | 48, 25                                                         | what its killer is given                                                                               |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`          | 0                                                              | what the killer's whole side is given                                                                  |
+> | `ExperienceRadius`                                         | 0                                                              | how near is near                                                                                       |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
+
+<!-- holds from 3.03.0.198 up to 3.7.0.328 -->
+
+> **In 3.03–3.6**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                       | Default                                                        | What it is                                                                                                          |
+> | ---------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+> | `BaseHP`, `HPPerLevel`                                     | 100, 10                                                        | health                                                                                                              |
+> | `BaseMP`, `MPPerLevel`                                     | 100, 10                                                        | resource                                                                                                            |
+> | `PARType`                                                  | `MP`                                                           | which resource: `MP`, `Energy`, `None`, `Shield`, `Battlefury`, `Dragonfury`, `Rage`, `Heat`, `Ferocity` or `Other` |
+> | `BaseStaticHPRegen`, `HPRegenPerLevel`                     | 0.3, 0                                                         | health returned each second                                                                                         |
+> | `BaseFactorHPRegen`                                        | 0.0015                                                         | the share of its greatest health returned each second besides                                                       |
+> | `BaseStaticMPRegen`, `MPRegenPerLevel`                     | 0.3, 0                                                         | resource returned each second                                                                                       |
+> | `BaseFactorMPRegen`                                        | 0.0015                                                         | the share of its greatest resource returned each second besides                                                     |
+> | `BaseDamage`, `DamagePerLevel`                             | 10, 10                                                         | attack damage                                                                                                       |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`              | 0                                                              | ability power                                                                                                       |
+> | `Armor`, `ArmorPerLevel`                                   | 1, 1                                                           | armour                                                                                                              |
+> | `SpellBlock`, `SpellBlockPerLevel`                         | 0                                                              | spell resistance                                                                                                    |
+> | `BaseCritChance`, `CritPerLevel`                           | 0                                                              | chance of a critical strike                                                                                         |
+> | `CritDamageBonus`                                          | 2                                                              | how many times its damage a critical strike deals                                                                   |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                | 0                                                              | chance to dodge, and to miss                                                                                        |
+> | `MoveSpeed`                                                | 100                                                            | movement speed, a whole number                                                                                      |
+> | `AttackRange`                                              | 100                                                            | how far it attacks                                                                                                  |
+> | `AcquisitionRange`                                         | 750                                                            | how far off it finds a target by itself                                                                             |
+> | `AttackSpeedPerLevel`                                      | 0                                                              | attack speed gained, in percent                                                                                     |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` | 0                                                              | how long its attacks take ([Combat](combat.md#attacking))                                                           |
+> | `PerceptionBubbleRadius`                                   | 1350                                                           | how far it sees                                                                                                     |
+> | `GameplayCollisionRadius`                                  | 65                                                             | how close others come to it                                                                                         |
+> | `PathfindingCollisionRadius`                               | -1                                                             | the ground it closes to others                                                                                      |
+> | `IsMelee`                                                  | `no`                                                           | `yes` where it fights hand to hand                                                                                  |
+> | `Spell1` to `Spell4`                                       | empty                                                          | the spells of slots 0 to 3                                                                                          |
+> | `ExtraSpell1` to `ExtraSpell16`                            | empty                                                          | its further spells                                                                                                  |
+> | `ExtraAttack1` to `ExtraAttack8`                           | its name and `BasicAttack2` to `BasicAttack9`                  | its further attacks; the first is always its name and `BasicAttack`                                                 |
+> | `CritAttack`, `ExtraCritAttack1` to `ExtraCritAttack8`     | its name and `CritAttack`, then `CritAttack2` to `CritAttack9` | its critical attacks                                                                                                |
+> | `BaseAttack_Probability`                                   | 1                                                              | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default              |
+> | `MaxLevels`                                                | empty                                                          | four numbers, how many levels spells 1 to 4 have                                                                    |
+> | `SpellsUpLevels1` to `SpellsUpLevels4`                     | empty                                                          | six numbers each, the champion's level each level of the spell needs, read only beside `MaxLevels`                  |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                      | 48, 25                                                         | what its killer is given                                                                                            |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`          | 0                                                              | what the killer's whole side is given                                                                               |
+> | `ExperienceRadius`                                         | 0                                                              | how near is near                                                                                                    |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                       | Default                                                        | What it is                                                                                                                       |
+> | ---------------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+> | `BaseHP`\*, `HPPerLevel`                                   | 100, 10                                                        | health                                                                                                                           |
+> | `BaseMP`\*, `MPPerLevel`                                   | 100, 10                                                        | resource                                                                                                                         |
+> | `PARType`                                                  | `MP`                                                           | which resource: `MP`, `Energy`, `None`, `Shield`, `Battlefury`, `Dragonfury`, `Rage`, `Heat`, `Ferocity`, `BloodWell` or `Other` |
+> | `BaseStaticHPRegen`\*, `HPRegenPerLevel`                   | 0.3, 0                                                         | health returned each second                                                                                                      |
+> | `BaseFactorHPRegen`\*                                      | 0.0015                                                         | the share of its greatest health returned each second besides                                                                    |
+> | `BaseStaticMPRegen`\*, `MPRegenPerLevel`                   | 0.3, 0                                                         | resource returned each second                                                                                                    |
+> | `BaseFactorMPRegen`\*                                      | 0.0015                                                         | the share of its greatest resource returned each second besides                                                                  |
+> | `BaseDamage`, `DamagePerLevel`                             | 10, 10                                                         | attack damage                                                                                                                    |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`              | 0                                                              | ability power                                                                                                                    |
+> | `Armor`\*, `ArmorPerLevel`\*                               | 1, 1                                                           | armour                                                                                                                           |
+> | `SpellBlock`\*, `SpellBlockPerLevel`\*                     | 0                                                              | spell resistance                                                                                                                 |
+> | `BaseCritChance`, `CritPerLevel`                           | 0                                                              | chance of a critical strike                                                                                                      |
+> | `CritDamageBonus`                                          | 2                                                              | how many times its damage a critical strike deals                                                                                |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                | 0                                                              | chance to dodge, and to miss                                                                                                     |
+> | `MoveSpeed`                                                | 100                                                            | movement speed, a whole number                                                                                                   |
+> | `AttackRange`                                              | 100                                                            | how far it attacks                                                                                                               |
+> | `AcquisitionRange`                                         | 750                                                            | how far off it finds a target by itself                                                                                          |
+> | `AttackSpeedPerLevel`                                      | 0                                                              | attack speed gained, in percent                                                                                                  |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` | 0                                                              | how long its attacks take ([Combat](combat.md#attacking))                                                                        |
+> | `PerceptionBubbleRadius`                                   | 1350                                                           | how far it sees                                                                                                                  |
+> | `GameplayCollisionRadius`                                  | 65                                                             | how close others come to it                                                                                                      |
+> | `PathfindingCollisionRadius`                               | -1                                                             | the ground it closes to others                                                                                                   |
+> | `IsMelee`                                                  | `no`                                                           | `yes` where it fights hand to hand                                                                                               |
+> | `Spell1` to `Spell4`                                       | empty                                                          | the spells of slots 0 to 3                                                                                                       |
+> | `ExtraSpell1` to `ExtraSpell16`                            | empty                                                          | its further spells                                                                                                               |
+> | `ExtraAttack1` to `ExtraAttack8`                           | its name and `BasicAttack2` to `BasicAttack9`                  | its further attacks; the first is always its name and `BasicAttack`                                                              |
+> | `CritAttack`, `ExtraCritAttack1` to `ExtraCritAttack8`     | its name and `CritAttack`, then `CritAttack2` to `CritAttack9` | its critical attacks                                                                                                             |
+> | `BaseAttack_Probability`                                   | 1                                                              | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default                           |
+> | `MaxLevels`                                                | empty                                                          | four numbers, how many levels spells 1 to 4 have                                                                                 |
+> | `SpellsUpLevels1` to `SpellsUpLevels4`                     | empty                                                          | six numbers each, the champion's level each level of the spell needs, read only beside `MaxLevels`                               |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                      | 48, 25                                                         | what its killer is given                                                                                                         |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`          | 0                                                              | what the killer's whole side is given                                                                                            |
+> | `ExperienceRadius`                                         | 0                                                              | how near is near                                                                                                                 |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                                                                       | Default                                                        | What it is                                                                                                                       |
+> | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+> | `BaseHP`\*, `HPPerLevel`                                                                                   | 100, 0                                                         | health                                                                                                                           |
+> | `BaseMP`\*, `MPPerLevel`                                                                                   | 100, 0                                                         | resource                                                                                                                         |
+> | `PARType`                                                                                                  | `MP`                                                           | which resource: `MP`, `Energy`, `None`, `Shield`, `Battlefury`, `Dragonfury`, `Rage`, `Heat`, `Ferocity`, `BloodWell` or `Other` |
+> | `BaseStaticHPRegen`\*, `HPRegenPerLevel`                                                                   | 1, 0                                                           | health returned each second                                                                                                      |
+> | `BaseFactorHPRegen`\*                                                                                      | 0                                                              | the share of its greatest health returned each second besides                                                                    |
+> | `BaseStaticMPRegen`\*, `MPRegenPerLevel`                                                                   | 1, 0                                                           | resource returned each second                                                                                                    |
+> | `BaseFactorMPRegen`\*                                                                                      | 0                                                              | the share of its greatest resource returned each second besides                                                                  |
+> | `BaseDamage`, `DamagePerLevel`                                                                             | 10, 0                                                          | attack damage                                                                                                                    |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`                                                              | 0                                                              | ability power                                                                                                                    |
+> | `Armor`\*, `ArmorPerLevel`\*                                                                               | 1, 0                                                           | armour                                                                                                                           |
+> | `SpellBlock`\*, `SpellBlockPerLevel`\*                                                                     | 0                                                              | spell resistance                                                                                                                 |
+> | `BaseCritChance`, `CritPerLevel`                                                                           | 0                                                              | chance of a critical strike                                                                                                      |
+> | `CritDamageBonus`                                                                                          | 2                                                              | how many times its damage a critical strike deals                                                                                |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                                                                | 0                                                              | chance to dodge, and to miss                                                                                                     |
+> | `MoveSpeed`                                                                                                | 100                                                            | movement speed, a whole number                                                                                                   |
+> | `AttackRange`                                                                                              | 100                                                            | how far it attacks                                                                                                               |
+> | `AcquisitionRange`                                                                                         | 750                                                            | how far off it finds a target by itself                                                                                          |
+> | `AttackSpeedPerLevel`                                                                                      | 0                                                              | attack speed gained, in percent                                                                                                  |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio` | 0, 0, 1                                                        | how long its attacks take ([Combat](combat.md#attacking))                                                                        |
+> | `PerceptionBubbleRadius`                                                                                   | 1350                                                           | how far it sees                                                                                                                  |
+> | `GameplayCollisionRadius`                                                                                  | 65                                                             | how close others come to it                                                                                                      |
+> | `PathfindingCollisionRadius`                                                                               | -1                                                             | the ground it closes to others                                                                                                   |
+> | `IsMelee`                                                                                                  | `no`                                                           | `yes` where it fights hand to hand                                                                                               |
+> | `Spell1` to `Spell4`                                                                                       | empty                                                          | the spells of slots 0 to 3                                                                                                       |
+> | `ExtraSpell1` to `ExtraSpell16`                                                                            | empty                                                          | its further spells                                                                                                               |
+> | `ExtraAttack1` to `ExtraAttack8`                                                                           | its name and `BasicAttack2` to `BasicAttack9`                  | its further attacks; the first is always its name and `BasicAttack`                                                              |
+> | `CritAttack`, `ExtraCritAttack1` to `ExtraCritAttack8`                                                     | its name and `CritAttack`, then `CritAttack2` to `CritAttack9` | its critical attacks                                                                                                             |
+> | `BaseAttack_Probability`                                                                                   | 1                                                              | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default                           |
+> | `MaxLevels`                                                                                                | empty                                                          | four numbers, how many levels spells 1 to 4 have                                                                                 |
+> | `SpellsUpLevels1` to `SpellsUpLevels4`                                                                     | empty                                                          | six numbers each, the champion's level each level of the spell needs, read only beside `MaxLevels`                               |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                                                                      | 48, 25                                                         | what its killer is given                                                                                                         |
+> | `LocalExpGivenOnDeath`, `LocalGoldGivenOnDeath`                                                            | 0                                                              | what those near its death are given                                                                                              |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`                                                          | 0                                                              | what the killer's whole side is given                                                                                            |
+> | `ExperienceRadius`, `GoldRadius`                                                                           | 0                                                              | how near is near                                                                                                                 |
+> | `DeathTime`                                                                                                | -1                                                             | how many seconds it stays once dead, or below 0 for the usual time                                                               |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent` and `AttackDelayCastOffsetPercentAttackSpeedRatio`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                                                                       | Default                                                        | What it is                                                                                                                               |
+> | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+> | `BaseHP`\*, `HPPerLevel`                                                                                   | 100, 0                                                         | health                                                                                                                                   |
+> | `BaseMP`\*, `MPPerLevel`                                                                                   | 100, 0                                                         | resource                                                                                                                                 |
+> | `PARType`                                                                                                  | `MP`                                                           | which resource: `MP`, `Energy`, `None`, `Shield`, `Battlefury`, `Dragonfury`, `Rage`, `Heat`, `Ferocity`, `BloodWell`, `Wind` or `Other` |
+> | `BaseStaticHPRegen`\*, `HPRegenPerLevel`                                                                   | 1, 0                                                           | health returned each second                                                                                                              |
+> | `BaseFactorHPRegen`\*                                                                                      | 0                                                              | the share of its greatest health returned each second besides                                                                            |
+> | `BaseStaticMPRegen`\*, `MPRegenPerLevel`                                                                   | 1, 0                                                           | resource returned each second                                                                                                            |
+> | `BaseFactorMPRegen`\*                                                                                      | 0                                                              | the share of its greatest resource returned each second besides                                                                          |
+> | `BaseDamage`, `DamagePerLevel`                                                                             | 10, 0                                                          | attack damage                                                                                                                            |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`                                                              | 0                                                              | ability power                                                                                                                            |
+> | `Armor`\*, `ArmorPerLevel`\*                                                                               | 1, 0                                                           | armour                                                                                                                                   |
+> | `SpellBlock`\*, `SpellBlockPerLevel`\*                                                                     | 0                                                              | spell resistance                                                                                                                         |
+> | `BaseCritChance`, `CritPerLevel`                                                                           | 0                                                              | chance of a critical strike                                                                                                              |
+> | `CritDamageBonus`                                                                                          | 2                                                              | how many times its damage a critical strike deals                                                                                        |
+> | `BaseDodge`, `LevelDodge`, `BaseMissChance`                                                                | 0                                                              | chance to dodge, and to miss                                                                                                             |
+> | `MoveSpeed`                                                                                                | 100                                                            | movement speed, a whole number                                                                                                           |
+> | `AttackRange`                                                                                              | 100                                                            | how far it attacks                                                                                                                       |
+> | `AcquisitionRange`                                                                                         | 750                                                            | how far off it finds a target by itself                                                                                                  |
+> | `AttackSpeedPerLevel`                                                                                      | 0                                                              | attack speed gained, in percent                                                                                                          |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio` | 0, 0, 1                                                        | how long its attacks take ([Combat](combat.md#attacking))                                                                                |
+> | `AttackTotalTime`, `AttackCastTime`                                                                        | 0                                                              | the seconds of an attack and of its wind-up, in place of those three where both are above 0                                              |
+> | `PerceptionBubbleRadius`                                                                                   | 1350                                                           | how far it sees                                                                                                                          |
+> | `GameplayCollisionRadius`                                                                                  | 65                                                             | how close others come to it                                                                                                              |
+> | `PathfindingCollisionRadius`                                                                               | -1                                                             | the ground it closes to others                                                                                                           |
+> | `IsMelee`                                                                                                  | `no`                                                           | `yes` where it fights hand to hand                                                                                                       |
+> | `Spell1` to `Spell4`                                                                                       | empty                                                          | the spells of slots 0 to 3                                                                                                               |
+> | `ExtraSpell1` to `ExtraSpell16`                                                                            | empty                                                          | its further spells                                                                                                                       |
+> | `ExtraAttack1` to `ExtraAttack8`                                                                           | its name and `BasicAttack2` to `BasicAttack9`                  | its further attacks; the first is always its name and `BasicAttack`                                                                      |
+> | `CritAttack`, `ExtraCritAttack1` to `ExtraCritAttack8`                                                     | its name and `CritAttack`, then `CritAttack2` to `CritAttack9` | its critical attacks                                                                                                                     |
+> | `BaseAttack_Probability`                                                                                   | 1                                                              | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default                                   |
+> | `MaxLevels`                                                                                                | `5 5 5 3`                                                      | how many levels spells 1 to 4 have                                                                                                       |
+> | `SpellsUpLevels1` to `SpellsUpLevels3`                                                                     | `1 3 5 7 9 99`                                                 | the champion's level each level of the spell needs, read only beside `MaxLevels`                                                         |
+> | `SpellsUpLevels4`                                                                                          | `6 11 16 99 99 99`                                             | the same for the fourth                                                                                                                  |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                                                                      | 48, 25                                                         | what its killer is given                                                                                                                 |
+> | `LocalExpGivenOnDeath`, `LocalGoldGivenOnDeath`                                                            | 0                                                              | what those near its death are given                                                                                                      |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`                                                          | 0                                                              | what the killer's whole side is given                                                                                                    |
+> | `ExperienceRadius`, `GoldRadius`                                                                           | 0                                                              | how near is near                                                                                                                         |
+> | `DeathTime`                                                                                                | -1                                                             | how many seconds it stays once dead, or below 0 for the usual time                                                                       |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio`, `AttackTotalTime` and `AttackCastTime`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackTotalTime`.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                                                                       | Default                                                        | What it is                                                                                                                                           |
+> | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+> | `BaseHP`\*, `HPPerLevel`                                                                                   | 100, 0                                                         | health                                                                                                                                               |
+> | `BaseMP`\*, `MPPerLevel`                                                                                   | 100, 0                                                         | resource                                                                                                                                             |
+> | `PARType`                                                                                                  | `MP`                                                           | which resource: `MP`, `Energy`, `None`, `Shield`, `Battlefury`, `Dragonfury`, `Rage`, `Heat`, `Gnarfury`, `Ferocity`, `BloodWell`, `Wind` or `Other` |
+> | `BaseStaticHPRegen`\*, `HPRegenPerLevel`                                                                   | 1, 0                                                           | health returned each second                                                                                                                          |
+> | `BaseFactorHPRegen`\*                                                                                      | 0                                                              | the share of its greatest health returned each second besides                                                                                        |
+> | `BaseStaticMPRegen`\*, `MPRegenPerLevel`                                                                   | 1, 0                                                           | resource returned each second                                                                                                                        |
+> | `BaseFactorMPRegen`\*                                                                                      | 0                                                              | the share of its greatest resource returned each second besides                                                                                      |
+> | `BaseDamage`, `DamagePerLevel`                                                                             | 10, 0                                                          | attack damage                                                                                                                                        |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`                                                              | 0                                                              | ability power                                                                                                                                        |
+> | `Armor`\*, `ArmorPerLevel`                                                                                 | 1, 0                                                           | armour                                                                                                                                               |
+> | `SpellBlock`\*, `SpellBlockPerLevel`                                                                       | 0                                                              | spell resistance                                                                                                                                     |
+> | `BaseCritChance`, `CritPerLevel`                                                                           | 0                                                              | chance of a critical strike                                                                                                                          |
+> | `CritDamageBonus`                                                                                          | 2                                                              | how many times its damage a critical strike deals                                                                                                    |
+> | `BaseDodge`, `DodgePerLevel`, `BaseMissChance`                                                             | 0                                                              | chance to dodge, and to miss                                                                                                                         |
+> | `MoveSpeed`                                                                                                | 100                                                            | movement speed, a whole number                                                                                                                       |
+> | `AttackRange`                                                                                              | 100                                                            | how far it attacks                                                                                                                                   |
+> | `AcquisitionRange`                                                                                         | 750                                                            | how far off it finds a target by itself                                                                                                              |
+> | `AttackSpeedPerLevel`                                                                                      | 0                                                              | attack speed gained, in percent                                                                                                                      |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio` | 0, 0, 1                                                        | how long its attacks take ([Combat](combat.md#attacking))                                                                                            |
+> | `AttackTotalTime`, `AttackCastTime`                                                                        | 0                                                              | the seconds of an attack and of its wind-up, in place of those three where both are above 0                                                          |
+> | `PerceptionBubbleRadius`                                                                                   | 1350                                                           | how far it sees                                                                                                                                      |
+> | `GameplayCollisionRadius`                                                                                  | 65                                                             | how close others come to it                                                                                                                          |
+> | `PathfindingCollisionRadius`                                                                               | -1                                                             | the ground it closes to others                                                                                                                       |
+> | `IsMelee`                                                                                                  | `no`                                                           | `yes` where it fights hand to hand                                                                                                                   |
+> | `Spell1` to `Spell4`                                                                                       | `BaseSpell`                                                    | the spells of slots 0 to 3                                                                                                                           |
+> | `ExtraSpell1` to `ExtraSpell16`                                                                            | `BaseSpell`                                                    | its further spells                                                                                                                                   |
+> | `PassiveSpell`                                                                                             | empty                                                          | the spell of its passive                                                                                                                             |
+> | `ExtraAttack1` to `ExtraAttack8`                                                                           | its name and `BasicAttack2` to `BasicAttack9`                  | its further attacks; the first is always its name and `BasicAttack`                                                                                  |
+> | `CritAttack`, `ExtraCritAttack1` to `ExtraCritAttack8`                                                     | its name and `CritAttack`, then `CritAttack2` to `CritAttack9` | its critical attacks                                                                                                                                 |
+> | `BaseAttack_Probability`                                                                                   | 1                                                              | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default                                               |
+> | `MaxLevels`                                                                                                | `5 5 5 3`                                                      | how many levels spells 1 to 4 have                                                                                                                   |
+> | `SpellsUpLevels1` to `SpellsUpLevels3`                                                                     | `1 3 5 7 9 99`                                                 | the champion's level each level of the spell needs, read only beside `MaxLevels`                                                                     |
+> | `SpellsUpLevels4`                                                                                          | `6 11 16 99 99 99`                                             | the same for the fourth                                                                                                                              |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                                                                      | 48, 25                                                         | what its killer is given                                                                                                                             |
+> | `LocalExpGivenOnDeath`, `LocalGoldGivenOnDeath`                                                            | 0                                                              | what those near its death are given                                                                                                                  |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`                                                          | 0                                                              | what the killer's whole side is given                                                                                                                |
+> | `ExperienceRadius`, `GoldRadius`                                                                           | 0                                                              | how near is near                                                                                                                                     |
+> | `DeathTime`                                                                                                | -1                                                             | how many seconds it stays once dead, or below 0 for the usual time                                                                                   |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio`, `AttackTotalTime` and `AttackCastTime`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackTotalTime`.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.379 -->
 
@@ -632,7 +1222,7 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > | `PARType`                                                                                                  | `MP`                                                           | which resource: `MP`, `Energy`, `None`, `Shield`, `Battlefury`, `Dragonfury`, `Rage`, `Heat`, `Gnarfury`, `Ferocity`, `BloodWell`, `Wind` or `Other` |
 > | `BaseStaticHPRegen`\*, `HPRegenPerLevel`                                                                   | 1, 0                                                           | health returned each second                                                                                                                          |
 > | `BaseFactorHPRegen`\*                                                                                      | 0                                                              | the share of its greatest health returned each second besides                                                                                        |
-> | `BaseStaticMPRegen`\*, `MPRegenPerLevel`                                                                   | 0                                                              | resource returned each second                                                                                                                        |
+> | `BaseStaticMPRegen`\*, `MPRegenPerLevel`                                                                   | 1, 0                                                           | resource returned each second                                                                                                                        |
 > | `BaseFactorMPRegen`\*                                                                                      | 0                                                              | the share of its greatest resource returned each second besides                                                                                      |
 > | `BaseDamage`, `DamagePerLevel`                                                                             | 10, 0                                                          | attack damage                                                                                                                                        |
 > | `BaseAbilityPower`, `AbilityPowerIncPerLevel`                                                              | 0                                                              | ability power                                                                                                                                        |
@@ -666,17 +1256,533 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > | `ExperienceRadius`, `GoldRadius`                                                                           | 0                                                              | how near is near                                                                                                                                     |
 > | `DeathTime`                                                                                                | -1                                                             | how many seconds it stays once dead, or below 0 for the usual time                                                                                   |
 >
-> Each attack but the first also has its own `AttackDelayOffsetPercent`,
-> `AttackDelayCastOffsetPercent`,
-> `AttackDelayCastOffsetPercentAttackSpeedRatio`, `AttackTotalTime` and
-> `AttackCastTime`, in place of the character's. They stand under the name that
-> gives the attack in the table, as in `ExtraAttack1_AttackTotalTime`.
+> Each attack but the first also has its own `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio`, `AttackTotalTime` and `AttackCastTime`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackTotalTime`.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> In the section `Data` of a character's file:
+>
+> | Name                                                                                                       | Default                                                        | What it is                                                                                                                                           |
+> | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+> | `BaseHP`\*, `HPPerLevel`                                                                                   | 100, 0                                                         | health                                                                                                                                               |
+> | `BaseMP`\*, `MPPerLevel`                                                                                   | 100, 0                                                         | resource                                                                                                                                             |
+> | `PARType`                                                                                                  | `MP`                                                           | which resource: `MP`, `Energy`, `None`, `Shield`, `Battlefury`, `Dragonfury`, `Rage`, `Heat`, `Gnarfury`, `Ferocity`, `BloodWell`, `Wind` or `Other` |
+> | `BaseStaticHPRegen`\*, `HPRegenPerLevel`                                                                   | 1, 0                                                           | health returned each second                                                                                                                          |
+> | `BaseFactorHPRegen`\*                                                                                      | 0                                                              | the share of its greatest health returned each second besides                                                                                        |
+> | `BaseStaticMPRegen`\*, `MPRegenPerLevel`                                                                   | 1, 0                                                           | resource returned each second                                                                                                                        |
+> | `BaseFactorMPRegen`\*                                                                                      | 0                                                              | the share of its greatest resource returned each second besides                                                                                      |
+> | `BaseDamage`, `DamagePerLevel`                                                                             | 10, 0                                                          | attack damage                                                                                                                                        |
+> | `BaseAbilityPower`, `AbilityPowerIncPerLevel`                                                              | 0                                                              | ability power                                                                                                                                        |
+> | `Armor`\*, `ArmorPerLevel`                                                                                 | 1, 0                                                           | armour                                                                                                                                               |
+> | `SpellBlock`\*, `SpellBlockPerLevel`                                                                       | 0                                                              | spell resistance                                                                                                                                     |
+> | `BaseCritChance`, `CritPerLevel`                                                                           | 0                                                              | chance of a critical strike                                                                                                                          |
+> | `CritDamageBonus`                                                                                          | 2                                                              | how many times its damage a critical strike deals                                                                                                    |
+> | `BaseDodge`, `DodgePerLevel`, `BaseMissChance`                                                             | 0                                                              | chance to dodge, and to miss                                                                                                                         |
+> | `MoveSpeed`                                                                                                | 100                                                            | movement speed, a whole number                                                                                                                       |
+> | `AttackRange`                                                                                              | 100                                                            | how far it attacks                                                                                                                                   |
+> | `AcquisitionRange`                                                                                         | 750                                                            | how far off it finds a target by itself                                                                                                              |
+> | `AttackSpeedPerLevel`                                                                                      | 0                                                              | attack speed gained, in percent                                                                                                                      |
+> | `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio` | 0, 0, 1                                                        | how long its attacks take ([Combat](combat.md#attacking))                                                                                            |
+> | `AttackTotalTime`, `AttackCastTime`                                                                        | 0                                                              | the seconds of an attack and of its wind-up, in place of those three where both are above 0                                                          |
+> | `PerceptionBubbleRadius`                                                                                   | 1350                                                           | how far it sees                                                                                                                                      |
+> | `GameplayCollisionRadius`                                                                                  | 65                                                             | how close others come to it                                                                                                                          |
+> | `PathfindingCollisionRadius`                                                                               | -1                                                             | the ground it closes to others                                                                                                                       |
+> | `IsMelee`                                                                                                  | `no`                                                           | `yes` where it fights hand to hand                                                                                                                   |
+> | `Spell1` to `Spell4`                                                                                       | `BaseSpell`                                                    | the spells of slots 0 to 3                                                                                                                           |
+> | `ExtraSpell1` to `ExtraSpell16`                                                                            | `BaseSpell`                                                    | its further spells                                                                                                                                   |
+> | `PassiveSpell`                                                                                             | empty                                                          | the spell of its passive                                                                                                                             |
+> | `ExtraAttack1` to `ExtraAttack8`                                                                           | its name and `BasicAttack2` to `BasicAttack9`                  | its further attacks; the first is always its name and `BasicAttack`                                                                                  |
+> | `CritAttack`, `ExtraCritAttack1` to `ExtraCritAttack8`                                                     | its name and `CritAttack`, then `CritAttack2` to `CritAttack9` | its critical attacks                                                                                                                                 |
+> | `BaseAttack_Probability`                                                                                   | 1                                                              | the weight of its first attack; `ExtraAttack1_Probability` and the like give the others', 2 by default                                               |
+> | `MaxLevels`                                                                                                | `5 5 5 3`                                                      | how many levels spells 1 to 4 have                                                                                                                   |
+> | `SpellsUpLevels1` to `SpellsUpLevels3`                                                                     | `1 3 5 7 9 99`                                                 | the champion's level each level of the spell needs, read only beside `MaxLevels`                                                                     |
+> | `SpellsUpLevels4`                                                                                          | `6 11 16 99 99 99`                                             | the same for the fourth                                                                                                                              |
+> | `ExpGivenOnDeath`, `GoldGivenOnDeath`                                                                      | 48, 25                                                         | what its killer is given                                                                                                                             |
+> | `LocalExpGivenOnDeath`, `LocalGoldGivenOnDeath`                                                            | 0                                                              | what those near its death are given                                                                                                                  |
+> | `GlobalExpGivenOnDeath`, `GlobalGoldGivenOnDeath`                                                          | 0                                                              | what the killer's whole side is given                                                                                                                |
+> | `ExperienceRadius`, `GoldRadius`                                                                           | 0                                                              | how near is near                                                                                                                                     |
+> | `DeathTime`                                                                                                | -1                                                             | how many seconds it stays once dead, or below 0 for the usual time                                                                                   |
+>
+> Each attack but the first also has its own `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio`, `AttackTotalTime` and `AttackCastTime`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackTotalTime`.
 
 ### Items
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.75 -->
 
-> **In 4.20**
+> **In 0.8.13.26–1.0.0.74**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                           | Default | What it is                                   |
+> | ------------------------------ | ------- | -------------------------------------------- |
+> | `Price`                        | 100     | gold on top of what it is made of            |
+> | `SellBackModifier`             | 0.7     | the share of its whole price a sale returns  |
+> | `InStore`, `CanBeSold`         | 1       | whether it can be bought, and sold           |
+> | `RecipeItem1` to `RecipeItem6` | 0       | the items it is made of                      |
+> | `IsRecipe`                     | 0       | whether the prices of those count in its own |
+> | `MaxStack`                     | -1      | how many fit one slot                        |
+> | `Consumed`                     | 0       | whether it is used up                        |
+> | `SpellName`                    | empty   | the spell it casts                           |
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                               | Flat                                                        | Percent                                                            |
+> | ---------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                             | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                    | `FlatHPRegenMod`                                            | `PercentHPRegenMod`                                                |
+> | Mana                               | `FlatMPPoolMod`                                             | `PercentMPPoolMod`                                                 |
+> | Mana returned                      | `FlatMPRegenMod`                                            | `PercentMPRegenMod`                                                |
+> | Armour                             | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                   | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                      | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                      | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                       | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                   | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                     | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Penetration                        | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal                         | none                                                        | `PercentLifeStealMod`                                              |
+> | Cooldowns, below 0 to shorten them | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                              | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                         | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                           | Default | What it is                                   |
+> | ------------------------------ | ------- | -------------------------------------------- |
+> | `Price`                        | 100     | gold on top of what it is made of            |
+> | `SellBackModifier`             | 0.7     | the share of its whole price a sale returns  |
+> | `InStore`, `CanBeSold`         | 1       | whether it can be bought, and sold           |
+> | `RecipeItem1` to `RecipeItem6` | 0       | the items it is made of                      |
+> | `IsRecipe`                     | 0       | whether the prices of those count in its own |
+> | `MaxStack`                     | -1      | how many fit one slot                        |
+> | `Consumed`                     | 0       | whether it is used up                        |
+> | `SpellName`                    | empty   | the spell it casts                           |
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                                   | Flat                                                        | Percent                                                            |
+> | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                                 | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                        | `FlatHPRegenMod`                                            | `PercentHPRegenMod`                                                |
+> | Resource, `X` its kind as in `PARType` | `FlatXPoolMod`                                              | `PercentXPoolMod`                                                  |
+> | Resource returned                      | `FlatXRegenMod`                                             | `PercentXRegenMod`                                                 |
+> | Armour                                 | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                       | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                          | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                          | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                           | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                       | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                         | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Penetration                            | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal, spell vamp                 | none                                                        | `PercentLifeStealMod`, `PercentSpellVampMod`                       |
+> | Cooldowns, below 0 to shorten them     | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
+
+> **In 1.0.0.110–1.0.0.126**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                           | Default | What it is                                     |
+> | ------------------------------ | ------- | ---------------------------------------------- |
+> | `Price`                        | 100     | gold on top of what it is made of              |
+> | `SellBackModifier`             | 0.7     | the share of its whole price a sale returns    |
+> | `InStore`, `CanBeSold`         | 1       | whether it can be bought, and sold             |
+> | `RecipeItem1` to `RecipeItem6` | 0       | the items it is made of                        |
+> | `IsRecipe`                     | 0       | whether the prices of those count in its own   |
+> | `MaxStack`                     | -1      | how many fit one slot                          |
+> | `Consumed`, `UsableInStore`    | 0       | whether it is used up, and is used in the shop |
+> | `SpellName`                    | empty   | the spell it casts                             |
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                                   | Flat                                                        | Percent                                                            |
+> | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                                 | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                        | `FlatHPRegenMod`                                            | `PercentHPRegenMod`                                                |
+> | Resource, `X` its kind as in `PARType` | `FlatXPoolMod`                                              | `PercentXPoolMod`                                                  |
+> | Resource returned                      | `FlatXRegenMod`                                             | `PercentXRegenMod`                                                 |
+> | Armour                                 | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                       | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                          | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                          | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                           | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                       | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                         | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Penetration                            | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal, spell vamp                 | none                                                        | `PercentLifeStealMod`, `PercentSpellVampMod`                       |
+> | Cooldowns, below 0 to shorten them     | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                               | Default | What it is                                     |
+> | ---------------------------------- | ------- | ---------------------------------------------- |
+> | `Price`                            | 100     | gold on top of what it is made of              |
+> | `SellBackModifier`                 | 0.7     | the share of its whole price a sale returns    |
+> | `InStore`, `CanBeSold`             | 1       | whether it can be bought, and sold             |
+> | `RecipeItem1` to `RecipeItem6`     | 0       | the items it is made of                        |
+> | `IsRecipe`                         | 0       | whether the prices of those count in its own   |
+> | `RequiredItem1` to `RequiredItem6` | 0       | items its buyer needs to hold                  |
+> | `MaxStack`                         | -1      | how many fit one slot                          |
+> | `Consumed`, `UsableInStore`        | 0       | whether it is used up, and is used in the shop |
+> | `SpellName`                        | empty   | the spell it casts                             |
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                                   | Flat                                                        | Percent                                                            |
+> | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                                 | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                        | `FlatHPRegenMod`                                            | `PercentHPRegenMod`                                                |
+> | Resource, `X` its kind as in `PARType` | `FlatXPoolMod`                                              | `PercentXPoolMod`                                                  |
+> | Resource returned                      | `FlatXRegenMod`                                             | `PercentXRegenMod`                                                 |
+> | Armour                                 | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                       | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                          | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                          | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                           | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                       | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                         | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Penetration                            | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal, spell vamp                 | none                                                        | `PercentLifeStealMod`, `PercentSpellVampMod`                       |
+> | Cooldowns, below 0 to shorten them     | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                                     | Default | What it is                                                  |
+> | ---------------------------------------- | ------- | ----------------------------------------------------------- |
+> | `Price`                                  | 100     | gold on top of what it is made of                           |
+> | `SellBackModifier`                       | 0.7     | the share of its whole price a sale returns                 |
+> | `InStore`, `CanBeSold`                   | 0, 1    | whether it can be bought, and sold                          |
+> | `RecipeItem1` to `RecipeItem8`           | 0       | the items it is made of                                     |
+> | `IsRecipe`                               | 0       | whether the prices of those count in its own                |
+> | `RequiredItem1` to `RequiredItem8`       | 0       | items its buyer needs to hold                               |
+> | `RequiredChampion`                       | empty   | the champion its buyer needs to be                          |
+> | `MaxStack`                               | -1      | how many fit one slot                                       |
+> | `Clickable`, `Consumed`, `UsableInStore` | 0       | whether it can be used, is used up, and is used in the shop |
+> | `SpellName`                              | empty   | the spell it casts                                          |
+>
+> An item numbered below 1000 or above 3999 is not bought.
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                                   | Flat                                                        | Percent                                                            |
+> | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                                 | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                        | `FlatHPRegenMod`                                            | `PercentHPRegenMod`                                                |
+> | Resource, `X` its kind as in `PARType` | `FlatXPoolMod`                                              | `PercentXPoolMod`                                                  |
+> | Resource returned                      | `FlatXRegenMod`                                             | `PercentXRegenMod`                                                 |
+> | Armour                                 | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                       | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                          | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                          | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                           | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                       | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                         | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Slows                                  | none                                                        | `PercentSlowResistMod`                                             |
+> | Penetration                            | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal, spell vamp                 | none                                                        | `PercentLifeStealMod`, `PercentSpellVampMod`                       |
+> | Cooldowns, below 0 to shorten them     | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                                     | Default | What it is                                                  |
+> | ---------------------------------------- | ------- | ----------------------------------------------------------- |
+> | `Price`                                  | 100     | gold on top of what it is made of                           |
+> | `SellBackModifier`                       | 0.7     | the share of its whole price a sale returns                 |
+> | `InStore`, `CanBeSold`                   | 0, 1    | whether it can be bought, and sold                          |
+> | `RecipeItem1` to `RecipeItem8`           | 0       | the items it is made of                                     |
+> | `IsRecipe`                               | 0       | whether the prices of those count in its own                |
+> | `RequiredItem1` to `RequiredItem8`       | 0       | items its buyer needs to hold                               |
+> | `RequiredChampion`                       | empty   | the champion its buyer needs to be                          |
+> | `MaxStack`                               | -1      | how many fit one slot                                       |
+> | `Clickable`, `Consumed`, `UsableInStore` | 0       | whether it can be used, is used up, and is used in the shop |
+> | `SpellName`                              | empty   | the spell it casts                                          |
+>
+> An item numbered below 1000 or above 3999 is not bought.
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                                   | Flat                                                        | Percent                                                            |
+> | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                                 | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                        | `FlatHPRegenMod`                                            | `PercentHPRegenMod`                                                |
+> | Resource, `X` its kind as in `PARType` | `FlatXPoolMod`                                              | `PercentXPoolMod`                                                  |
+> | Resource returned                      | `FlatXRegenMod`                                             | `PercentXRegenMod`                                                 |
+> | Armour                                 | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                       | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                          | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                          | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                           | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                       | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                         | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Slows and tenacity                     | none                                                        | `PercentSlowResistMod`, `PercentTenacityItemMod`                   |
+> | Penetration                            | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal, spell vamp                 | none                                                        | `PercentLifeStealMod`, `PercentSpellVampMod`                       |
+> | Cooldowns, below 0 to shorten them     | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                                     | Default | What it is                                                  |
+> | ---------------------------------------- | ------- | ----------------------------------------------------------- |
+> | `Price`                                  | 100     | gold on top of what it is made of                           |
+> | `SellBackModifier`                       | 0.7     | the share of its whole price a sale returns                 |
+> | `InStore`, `CanBeSold`                   | 0, 1    | whether it can be bought, and sold                          |
+> | `RecipeItem1` to `RecipeItem8`           | 0       | the items it is made of                                     |
+> | `IsRecipe`                               | 0       | whether the prices of those count in its own                |
+> | `RequiredItem1` to `RequiredItem8`       | 0       | items its buyer needs to hold                               |
+> | `RequiredChampion`                       | empty   | the champion its buyer needs to be                          |
+> | `MaxStack`                               | -1      | how many fit one slot                                       |
+> | `Clickable`, `Consumed`, `UsableInStore` | 0       | whether it can be used, is used up, and is used in the shop |
+> | `SpellName`                              | empty   | the spell it casts                                          |
+> | `ItemGroup`                              | empty   | the group that limits it, a file of its own                 |
+>
+> An item numbered below 1000 or above 3999 is not bought.
+>
+> A group's file, in its section `Data`, gives how many of the group a player can own (`MaxGroupOwnable`, -1 for any number).
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                                   | Flat                                                        | Percent                                                            |
+> | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                                 | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                        | `FlatHPRegenMod`                                            | `PercentHPRegenMod`                                                |
+> | Resource, `X` its kind as in `PARType` | `FlatXPoolMod`                                              | `PercentXPoolMod`                                                  |
+> | Resource returned                      | `FlatXRegenMod`                                             | `PercentXRegenMod`                                                 |
+> | Armour                                 | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                       | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                          | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                          | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                           | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                       | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                         | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Slows and tenacity                     | none                                                        | `PercentSlowResistMod`, `PercentTenacityItemMod`                   |
+> | Penetration                            | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal, spell vamp                 | none                                                        | `PercentLifeStealMod`, `PercentSpellVampMod`                       |
+> | Cooldowns, below 0 to shorten them     | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+
+> **In 3.10**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                                     | Default | What it is                                                  |
+> | ---------------------------------------- | ------- | ----------------------------------------------------------- |
+> | `Price`                                  | 100     | gold on top of what it is made of                           |
+> | `SellBackModifier`                       | 0.7     | the share of its whole price a sale returns                 |
+> | `InStore`, `CanBeSold`                   | 0, 1    | whether it can be bought, and sold                          |
+> | `RecipeItem1` to `RecipeItem8`           | 0       | the items it is made of                                     |
+> | `IsRecipe`                               | 0       | whether the prices of those count in its own                |
+> | `RequiredItem1` to `RequiredItem8`       | 0       | items its buyer needs to hold                               |
+> | `RequiredChampion`                       | empty   | the champion its buyer needs to be                          |
+> | `MaxStack`                               | -1      | how many fit one slot                                       |
+> | `Clickable`, `Consumed`, `UsableInStore` | 0       | whether it can be used, is used up, and is used in the shop |
+> | `SpellName`                              | empty   | the spell it casts                                          |
+> | `ItemGroup`                              | empty   | the group that limits it, a file of its own                 |
+> | `ClearUndoHistoryOnActivate`             | 0       | whether using it ends the chance to undo                    |
+>
+> An item numbered below 1000 or above 3999 costs nothing and is neither bought nor sold.
+>
+> A group's file, in its section `Data`, gives how many of the group a player can own (`MaxGroupOwnable`, -1 for any number).
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                                   | Flat                                                        | Percent                                                            |
+> | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                                 | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                        | `FlatHPRegenMod`                                            | `PercentHPRegenMod`                                                |
+> | Resource, `X` its kind as in `PARType` | `FlatXPoolMod`                                              | `PercentXPoolMod`                                                  |
+> | Resource returned                      | `FlatXRegenMod`                                             | `PercentXRegenMod`                                                 |
+> | Armour                                 | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                       | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                          | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                          | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                           | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                       | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                         | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Slows and tenacity                     | none                                                        | `PercentSlowResistMod`, `PercentTenacityItemMod`                   |
+> | Penetration                            | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal, spell vamp                 | none                                                        | `PercentLifeStealMod`, `PercentSpellVampMod`                       |
+> | Cooldowns, below 0 to shorten them     | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                                     | Default | What it is                                                  |
+> | ---------------------------------------- | ------- | ----------------------------------------------------------- |
+> | `Price`                                  | 100     | gold on top of what it is made of                           |
+> | `SellBackModifier`                       | 0.7     | the share of its whole price a sale returns                 |
+> | `InStore`, `CanBeSold`                   | 0, 1    | whether it can be bought, and sold                          |
+> | `RecipeItem1` to `RecipeItem8`           | 0       | the items it is made of                                     |
+> | `RequiredItem1` to `RequiredItem8`       | 0       | items its buyer needs to hold                               |
+> | `RequiredChampion`                       | empty   | the champion its buyer needs to be                          |
+> | `MaxStack`                               | -1      | how many fit one slot                                       |
+> | `Clickable`, `Consumed`, `UsableInStore` | 0       | whether it can be used, is used up, and is used in the shop |
+> | `SpellName`                              | empty   | the spell it casts                                          |
+> | `ItemGroup`                              | empty   | the group that limits it, a file of its own                 |
+> | `ClearUndoHistoryOnActivate`             | 0       | whether using it ends the chance to undo                    |
+>
+> An item numbered below 1000 or above 3999 costs nothing and is neither bought nor sold.
+>
+> A group's file, in its section `Data`, gives how many of the group a player can own (`MaxGroupOwnable`, -1 for any number).
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                                   | Flat                                                        | Percent                                                            |
+> | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                                 | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                        | `FlatHPRegenMod`                                            | `PercentHPRegenMod`                                                |
+> | Resource, `X` its kind as in `PARType` | `FlatXPoolMod`                                              | `PercentXPoolMod`                                                  |
+> | Resource returned                      | `FlatXRegenMod`                                             | `PercentXRegenMod`                                                 |
+> | Armour                                 | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                       | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                          | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                          | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                           | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                       | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                         | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Slows and tenacity                     | none                                                        | `PercentSlowResistMod`, `PercentTenacityItemMod`                   |
+> | Penetration                            | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal, spell vamp                 | none                                                        | `PercentLifeStealMod`, `PercentSpellVampMod`                       |
+> | Cooldowns, below 0 to shorten them     | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                                     | Default  | What it is                                                  |
+> | ---------------------------------------- | -------- | ----------------------------------------------------------- |
+> | `Price`                                  | 100      | gold on top of what it is made of                           |
+> | `SellBackModifier`                       | 0.7      | the share of its whole price a sale returns                 |
+> | `InStore`, `CanBeSold`                   | 0, 1     | whether it can be bought, and sold                          |
+> | `RecipeItem1` to `RecipeItem8`           | 0        | the items it is made of                                     |
+> | `RequiredItem1` to `RequiredItem8`       | 0        | items its buyer needs to hold                               |
+> | `RequiredChampion`, `RequiredLevel`      | empty, 0 | the champion or level its buyer needs                       |
+> | `MaxStack`                               | -1       | how many fit one slot                                       |
+> | `Clickable`, `Consumed`, `UsableInStore` | 0        | whether it can be used, is used up, and is used in the shop |
+> | `SpellName`                              | empty    | the spell it casts                                          |
+> | `ItemGroup`                              | empty    | the group that limits it, a file of its own                 |
+> | `ClearUndoHistoryOnActivate`             | 0        | whether using it ends the chance to undo                    |
+>
+> An item numbered below 1000 or above 3999 costs nothing and is neither bought nor sold.
+>
+> A group's file, in its section `Data`, gives how many of the group a player can own (`MaxGroupOwnable`, -1 for any number) and the slots it can go in (`InventorySlotMin` 0 to `InventorySlotMax` 5).
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                                   | Flat                                                        | Percent                                                            |
+> | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                                 | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                        | `FlatHPRegenMod`                                            | `PercentHPRegenMod`                                                |
+> | Resource, `X` its kind as in `PARType` | `FlatXPoolMod`                                              | `PercentXPoolMod`                                                  |
+> | Resource returned                      | `FlatXRegenMod`                                             | `PercentXRegenMod`                                                 |
+> | Armour                                 | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                       | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                          | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                          | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                           | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                       | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                         | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Slows and tenacity                     | none                                                        | `PercentSlowResistMod`, `PercentTenacityItemMod`                   |
+> | Penetration                            | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal, spell vamp                 | none                                                        | `PercentLifeStealMod`, `PercentSpellVampMod`                       |
+> | Cooldowns, below 0 to shorten them     | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> In the section `Data` of an item's file:
+>
+> | Name                                     | Default     | What it is                                                  |
+> | ---------------------------------------- | ----------- | ----------------------------------------------------------- |
+> | `Price`                                  | 100         | gold on top of what it is made of                           |
+> | `SellBackModifier`                       | 0.7         | the share of its whole price a sale returns                 |
+> | `InStore`, `CanBeSold`                   | 0, 1        | whether it can be bought, and sold                          |
+> | `RecipeItem1` to `RecipeItem8`           | 0           | the items it is made of                                     |
+> | `RequiredItem1` to `RequiredItem8`       | 0           | items its buyer needs to hold                               |
+> | `RequiredChampion`, `RequiredLevel`      | empty, 0    | the champion or level its buyer needs                       |
+> | `MaxStack`                               | -1          | how many fit one slot                                       |
+> | `Clickable`, `Consumed`, `UsableInStore` | 0           | whether it can be used, is used up, and is used in the shop |
+> | `SpellName`                              | `BaseSpell` | the spell it casts                                          |
+> | `ItemGroup`                              | empty       | the group that limits it, a file of its own                 |
+> | `ClearUndoHistoryOnActivate`             | 0           | whether using it ends the chance to undo                    |
+> | `Effect1Amount` to `Effect8Amount`       | 0           | amounts its spell uses                                      |
+>
+> An item numbered below 1000 or above 3999 costs nothing and is neither bought nor sold.
+>
+> A group's file, in its section `Data`, gives how many of the group a player can own (`MaxGroupOwnable`, -1 for any number) and the slots it can go in (`InventorySlotMin` 0 to `InventorySlotMax` 5).
+>
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
+>
+> | What                                   | Flat                                                        | Percent                                                            |
+> | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+> | Health                                 | `FlatHPPoolMod`                                             | `PercentHPPoolMod`                                                 |
+> | Health returned                        | `FlatHPRegenMod`                                            | `PercentHPRegenMod`, and of the base `PercentBaseHPRegenMod`       |
+> | Resource, `X` its kind as in `PARType` | `FlatXPoolMod`                                              | `PercentXPoolMod`                                                  |
+> | Resource returned                      | `FlatXRegenMod`                                             | `PercentXRegenMod`, and of the base `PercentBaseXRegenMod`         |
+> | Armour                                 | `FlatArmorMod`                                              | `PercentArmorMod`                                                  |
+> | Spell resistance                       | `FlatSpellBlockMod`                                         | `PercentSpellBlockMod`                                             |
+> | Attack damage                          | `FlatPhysicalDamageMod`                                     | `PercentPhysicalDamageMod`                                         |
+> | Ability power                          | `FlatMagicDamageMod`                                        | `PercentMagicDamageMod`                                            |
+> | Attack speed                           | none                                                        | `PercentAttackSpeedMod`, `PercentMultiplicativeAttackSpeedMod`     |
+> | Critical strikes                       | `FlatCritChanceMod` and `FlatCritDamageMod`, both fractions | `PercentCritDamageMod`                                             |
+> | Movement speed                         | `FlatMovementSpeedMod`                                      | `PercentMovementSpeedMod`, `PercentMultiplicativeMovementSpeedMod` |
+> | Slows and tenacity                     | none                                                        | `PercentSlowResistMod`, `PercentTenacityItemMod`                   |
+> | Penetration                            | `FlatArmorPenetrationMod`, `FlatMagicPenetrationMod`        | `PercentArmorPenetrationMod`, `PercentMagicPenetrationMod`         |
+> | Life steal, spell vamp                 | none                                                        | `PercentLifeStealMod`, `PercentSpellVampMod`                       |
+> | Cooldowns, below 0 to shorten them     | none                                                        | `PercentCooldownMod`                                               |
+> | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
+> | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
 >
 > In the section `Data` of an item's file:
 >
@@ -695,16 +1801,11 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > | `ClearUndoHistoryOnActivate`                             | 0               | whether using it ends the chance to undo                    |
 > | `Effect1Amount` to `Effect8Amount`                       | 0               | amounts its spell uses                                      |
 >
-> An item numbered below 1000 or above 3999 costs nothing and is neither bought
-> nor sold.
+> An item numbered below 1000 or above 3999 costs nothing and is neither bought nor sold.
 >
-> A group's file, in its section `Data`, gives how many of the group a player can
-> own (`MaxGroupOwnable`, -1 for any number), the slots it can go in
-> (`InventorySlotMin` 0 to `InventorySlotMax` 5) and the seconds between
-> purchases (`PurchaseCooldown` 0).
+> A group's file, in its section `Data`, gives how many of the group a player can own (`MaxGroupOwnable`, -1 for any number), the slots it can go in (`InventorySlotMin` 0 to `InventorySlotMax` 5) and the seconds between purchases (`PurchaseCooldown` 0).
 >
-> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1
-> for 10 percent:
+> What an item gives its owner, each 0 by default. A percent is a fraction, 0.1 for 10 percent:
 >
 > | What                                   | Flat                                                        | Percent                                                            |
 > | -------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
@@ -728,13 +1829,323 @@ for a figure no file gives. A figure can be a number or the same number as text.
 
 ### Spells
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 4.20**
+> **In 0.8.13.26–0.9.22.13**
 >
-> In the section `SpellData` of a spell's or an attack's file. A name marked †
-> also stands with a level from 1 to 6 after it, as in `Cooldown3`, and that
-> level's figure is the plain one where no such name is given:
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 5 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default | What it is                                                                               |
+> | ------------------------------------------------- | ------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10      | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost5`                        | 0       | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`                                       | 400     | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`                                      | 0       | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45 | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0       | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450     | how far off it finds its next target                                                     |
+> | `StartCooldown`                                   | 0       | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0       | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500     | world units a second, from 0 to 5000                                                     |
+> | `Effect1Level0Amount` to `Effect3Level5Amount`    | 0       | the amounts of its effects 1 to 3 at each level                                          |
+> | `Coefficient`                                     | 0       | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0 | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `IsToggleSpell`, `ApplyAttackDamage`.
+
+<!-- holds from 0.9.25.24 up to 0.9.25.36 -->
+
+> **In 0.9.25.24–0.9.25.35**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 5 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default | What it is                                                                               |
+> | ------------------------------------------------- | ------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10      | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost5`                        | 0       | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`                                       | 400     | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`                                      | 0       | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45 | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0       | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450     | how far off it finds its next target                                                     |
+> | `StartCooldown`                                   | 0       | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0       | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500     | world units a second, from 0 to 5000                                                     |
+> | `Effect1Level0Amount` to `Effect3Level5Amount`    | 0       | the amounts of its effects 1 to 3 at each level                                          |
+> | `Coefficient`                                     | 0       | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0 | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `IsToggleSpell`, `ApplyAttackDamage`.
+
+<!-- holds from 1.0.0.58 up to 1.0.0.75 -->
+
+> **In 1.0.0.58–1.0.0.74**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 5 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default | What it is                                                                               |
+> | ------------------------------------------------- | ------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10      | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost5`                        | 0       | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`                                       | 400     | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`                                      | 0       | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45 | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0       | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450     | how far off it finds its next target                                                     |
+> | `StartCooldown`                                   | 0       | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0       | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500     | world units a second, from 0 to 5000                                                     |
+> | `Effect1Level0Amount` to `Effect3Level5Amount`    | 0       | the amounts of its effects 1 to 3 at each level                                          |
+> | `Coefficient`                                     | 0       | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0 | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `IsToggleSpell`, `ApplyAttackDamage`.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 1.0.0.86**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 5 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default | What it is                                                                               |
+> | ------------------------------------------------- | ------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10      | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost5`                        | 0       | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`†                                      | 400     | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`                                      | 0       | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45 | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0       | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450     | how far off it finds its next target                                                     |
+> | `StartCooldown`                                   | 0       | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0       | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500     | world units a second, from 0 to 5000                                                     |
+> | `Effect1Level0Amount` to `Effect3Level5Amount`    | 0       | the amounts of its effects 1 to 3 at each level                                          |
+> | `Coefficient`                                     | 0       | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0 | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `IsToggleSpell`, `ApplyAttackDamage`.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 5 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default | What it is                                                                               |
+> | ------------------------------------------------- | ------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10      | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost5`                        | 0       | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`†                                      | 400     | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`                                      | 0       | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45 | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0       | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450     | how far off it finds its next target                                                     |
+> | `StartCooldown`                                   | 0       | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0       | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500     | world units a second, from 0 to 5000                                                     |
+> | `Effect1Level0Amount` to `Effect5Level5Amount`    | 0       | the amounts of its effects 1 to 5 at each level                                          |
+> | `Coefficient`, `Coefficient2`                     | 0       | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0 | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `IsToggleSpell`, `ApplyAttackDamage`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
+
+> **In 1.0.0.110–1.0.0.126**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 6 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default        | What it is                                                                               |
+> | ------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10             | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost6`                        | 0              | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`†                                      | 400            | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`, `CastRadiusSecondary`               | 0              | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45        | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0              | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450            | how far off it finds its next target                                                     |
+> | `StartCooldown`                                   | 0              | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0              | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500            | world units a second, from 0 to 5000                                                     |
+> | `MissileAccel`                                    | 0              | how much faster it flies each second                                                     |
+> | `MissileMinSpeed`, `MissileMaxSpeed`              | `MissileSpeed` | the limits of that                                                                       |
+> | `MissileFixedTravelTime`                          | 0              | above 0, how many seconds it flies, whatever the distance                                |
+> | `Effect1Level0Amount` to `Effect5Level6Amount`    | 0              | the amounts of its effects 1 to 5 at each level                                          |
+> | `Coefficient`, `Coefficient2`                     | 0              | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0        | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `IsToggleSpell`, `ApplyAttackDamage`.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 6 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default        | What it is                                                                               |
+> | ------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10             | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost6`                        | 0              | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`†                                      | 400            | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`, `CastRadiusSecondary`               | 0              | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45        | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0              | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450            | how far off it finds its next target                                                     |
+> | `ChannelDuration`†                                | 0              | seconds it is channelled                                                                 |
+> | `StartCooldown`                                   | 0              | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0              | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500            | world units a second, from 0 to 5000                                                     |
+> | `MissileAccel`                                    | 0              | how much faster it flies each second                                                     |
+> | `MissileMinSpeed`, `MissileMaxSpeed`              | `MissileSpeed` | the limits of that                                                                       |
+> | `MissileFixedTravelTime`                          | 0              | above 0, how many seconds it flies, whatever the distance                                |
+> | `MissileLifetime`                                 | 0              | seconds it lasts                                                                         |
+> | `Effect1Level0Amount` to `Effect5Level6Amount`    | 0              | the amounts of its effects 1 to 5 at each level                                          |
+> | `Coefficient`, `Coefficient2`                     | 0              | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0        | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `CanMoveWhileChanneling`, `IsToggleSpell`, `ApplyAttackDamage`, `ApplyAttackEffect`.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 6 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default        | What it is                                                                               |
+> | ------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10             | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost6`                        | 0              | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`†                                      | 400            | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`, `CastRadiusSecondary`               | 0              | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45        | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0              | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450            | how far off it finds its next target                                                     |
+> | `ChannelDuration`†                                | 0              | seconds it is channelled                                                                 |
+> | `StartCooldown`                                   | 0              | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0              | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500            | world units a second, from 0 to 5000                                                     |
+> | `MissileAccel`                                    | 0              | how much faster it flies each second                                                     |
+> | `MissileMinSpeed`, `MissileMaxSpeed`              | `MissileSpeed` | the limits of that                                                                       |
+> | `MissileFixedTravelTime`                          | 0              | above 0, how many seconds it flies, whatever the distance                                |
+> | `MissileLifetime`                                 | 0              | seconds it lasts                                                                         |
+> | `Effect1Level0Amount` to `Effect5Level6Amount`    | 0              | the amounts of its effects 1 to 5 at each level                                          |
+> | `Coefficient`, `Coefficient2`                     | 0              | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0        | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `CanMoveWhileChanneling`, `DoesntBreakChannels`, `IsToggleSpell`, `ApplyAttackDamage`, `ApplyAttackEffect`.
+
+<!-- holds from 3.03.0.198 up to 3.04.0.78 -->
+
+> **In 3.03**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 6 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default        | What it is                                                                               |
+> | ------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10             | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost6`                        | 0              | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`†                                      | 400            | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`, `CastRadiusSecondary`               | 0              | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45        | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0              | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450            | how far off it finds its next target                                                     |
+> | `ChannelDuration`†                                | 0              | seconds it is channelled                                                                 |
+> | `StartCooldown`                                   | 0              | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0              | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500            | world units a second, from 0 to 5000                                                     |
+> | `MissileAccel`                                    | 0              | how much faster it flies each second                                                     |
+> | `MissileMinSpeed`, `MissileMaxSpeed`              | `MissileSpeed` | the limits of that                                                                       |
+> | `MissileFixedTravelTime`                          | 0              | above 0, how many seconds it flies, whatever the distance                                |
+> | `MissileLifetime`                                 | 0              | seconds it lasts                                                                         |
+> | `Effect1Level0Amount` to `Effect10Level6Amount`   | 0              | the amounts of its effects 1 to 10 at each level                                         |
+> | `Coefficient`, `Coefficient2`                     | 0              | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0        | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CanOnlyCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `CanMoveWhileChanneling`, `DoesntBreakChannels`, `IsToggleSpell`, `ApplyAttackDamage`, `ApplyAttackEffect`.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 6 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default        | What it is                                                                               |
+> | ------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10             | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost6`                        | 0              | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`†                                      | 400            | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`†, `CastRadiusSecondary`              | 0              | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45        | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0              | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450            | how far off it finds its next target                                                     |
+> | `ChannelDuration`†                                | 0              | seconds it is channelled                                                                 |
+> | `StartCooldown`                                   | 0              | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0              | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500            | world units a second, from 0 to 5000                                                     |
+> | `MissileAccel`                                    | 0              | how much faster it flies each second                                                     |
+> | `MissileMinSpeed`, `MissileMaxSpeed`              | `MissileSpeed` | the limits of that                                                                       |
+> | `MissileFixedTravelTime`                          | 0              | above 0, how many seconds it flies, whatever the distance                                |
+> | `MissileLifetime`                                 | 0              | seconds it lasts                                                                         |
+> | `Effect1Level0Amount` to `Effect10Level6Amount`   | 0              | the amounts of its effects 1 to 10 at each level                                         |
+> | `Coefficient`, `Coefficient2`                     | 0              | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0        | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CanOnlyCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `CanMoveWhileChanneling`, `DoesntBreakChannels`, `IsToggleSpell`, `ApplyAttackDamage`, `ApplyAttackEffect`.
+
+<!-- holds from 3.10.0.237 up to 3.14.0.700 -->
+
+> **In 3.10–3.13**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 6 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default        | What it is                                                                               |
+> | ------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`\*†                                     | 10             | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost6`                        | 0              | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`\*†                                    | 400            | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`\*†, `CastRadiusSecondary`\*†         | 0              | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45        | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0              | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450            | how far off it finds its next target                                                     |
+> | `MaxAmmo`†, `AmmoUsed`†, `AmmoRechargeTime`†      | 0, 1, 0        | charges it holds, charges a cast takes, and seconds to regain one                        |
+> | `ChannelDuration`†                                | 0              | seconds it is channelled                                                                 |
+> | `StartCooldown`                                   | 0              | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0              | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500            | world units a second, from 0 to 5000                                                     |
+> | `MissileAccel`                                    | 0              | how much faster it flies each second                                                     |
+> | `MissileMinSpeed`, `MissileMaxSpeed`              | `MissileSpeed` | the limits of that                                                                       |
+> | `MissileFixedTravelTime`                          | 0              | above 0, how many seconds it flies, whatever the distance                                |
+> | `MissileMinTravelTime`                            | 0              | the fewest seconds it flies                                                              |
+> | `MissileLifetime`                                 | 0              | seconds it lasts                                                                         |
+> | `Effect1Level0Amount` to `Effect10Level6Amount`\* | 0              | the amounts of its effects 1 to 10 at each level                                         |
+> | `Coefficient`, `Coefficient2`                     | 0              | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0        | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CanOnlyCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `CanMoveWhileChanneling`, `DoesntBreakChannels`, `IsToggleSpell`, `ApplyAttackDamage`, `ApplyAttackEffect`, `AmmoNotAffectedByCDR`, `MissileUnblockable`.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 4.4**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 6 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
 >
 > | Name                                              | Default        | What it is                                                                               |
 > | ------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------- |
@@ -760,17 +2171,43 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > | `Coefficient`, `Coefficient2`                     | 0              | the share of ability power, or of another figure, it adds                                |
 > | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0        | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
 >
-> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all
-> three, and one with none of 4096, 32768, 65536 and 131072 as having the last
-> three.
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
 >
-> These are 1 for yes and 0 for no, 0 by default save the first, which is 1:
-> `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`,
-> `CanOnlyCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`,
-> `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`,
-> `CanMoveWhileChanneling`, `DoesntBreakChannels`, `IsToggleSpell`,
-> `ConsideredAsAutoAttack`, `ApplyAttackDamage`, `ApplyAttackEffect`,
-> `AmmoNotAffectedByCDR`, `MissileUnblockable`.
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CanOnlyCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `CanMoveWhileChanneling`, `DoesntBreakChannels`, `IsToggleSpell`, `ApplyAttackDamage`, `ApplyAttackEffect`, `AmmoNotAffectedByCDR`, `MissileUnblockable`.
+
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
+
+> **In 4.17–4.21**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 6 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default        | What it is                                                                               |
+> | ------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`\*†                                     | 10             | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost6`                        | 0              | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`\*†                                    | 400            | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`\*†, `CastRadiusSecondary`\*†         | 0              | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45        | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0              | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450            | how far off it finds its next target                                                     |
+> | `MaxAmmo`†, `AmmoUsed`†, `AmmoRechargeTime`†      | 0, 1, 0        | charges it holds, charges a cast takes, and seconds to regain one                        |
+> | `ChannelDuration`†                                | 0              | seconds it is channelled                                                                 |
+> | `StartCooldown`                                   | 0              | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0              | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `SpellCastTime`, `SpellTotalTime`                 | 0              | the seconds of both, in place of those two where both are above 0                        |
+> | `MissileSpeed`                                    | 500            | world units a second, from 0 to 5000                                                     |
+> | `MissileAccel`                                    | 0              | how much faster it flies each second                                                     |
+> | `MissileMinSpeed`, `MissileMaxSpeed`              | `MissileSpeed` | the limits of that                                                                       |
+> | `MissileFixedTravelTime`                          | 0              | above 0, how many seconds it flies, whatever the distance                                |
+> | `MissileMinTravelTime`                            | 0              | the fewest seconds it flies                                                              |
+> | `MissileLifetime`                                 | 0              | seconds it lasts                                                                         |
+> | `Effect1Level0Amount` to `Effect10Level6Amount`\* | 0              | the amounts of its effects 1 to 10 at each level                                         |
+> | `Coefficient`, `Coefficient2`                     | 0              | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0        | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CanOnlyCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `CanMoveWhileChanneling`, `DoesntBreakChannels`, `IsToggleSpell`, `ConsideredAsAutoAttack`, `ApplyAttackDamage`, `ApplyAttackEffect`, `AmmoNotAffectedByCDR`, `MissileUnblockable`.
 
 ## The ground grid
 
