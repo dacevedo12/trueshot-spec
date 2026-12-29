@@ -123,11 +123,11 @@ A champion's own book of spells holds these slots:
 >
 > A cast's slot also takes 255, for a cast from no slot.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17–4.20**
 >
-> Such a cast spends its cost and starts no cooldown. Where the caster is already casting, it takes effect at once and the other goes on.
+> Such a cast shows its cost as spent and starts no cooldown. Where the caster is already casting, it takes effect at once and the other goes on.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127,

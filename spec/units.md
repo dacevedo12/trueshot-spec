@@ -183,9 +183,9 @@ Each kind of object has its own message:
 > own files give it.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306,
-     from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.17.0.233 up to 4.21.0.379 -->
 
-> **In 3.10, 4.17**
+> **In 3.10, 4.17–4.20**
 >
 > A client drops a `CreateChampion` or a `CreateNeutral` that arrives before it
 > has loaded the map's ground grid.
@@ -294,9 +294,23 @@ None of them changes what a player sees.
 > | 2    | Siege  |
 > | 3    | Caster |
 
-<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 4.20–4.21**
+> **In 4.20**
+>
+> A minion's `kind`:
+>
+> | Kind | Map 11        | Maps 1, 10 and 12 |
+> | ---- | ------------- | ----------------- |
+> | 0    | Super         | Melee             |
+> | 1    | Melee         | Super             |
+> | 2    | Caster        | Siege             |
+> | 3    | Map 1's melee | Caster            |
+> | 4    | Siege         | none              |
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
 >
 > A minion's `kind`:
 >

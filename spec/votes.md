@@ -100,9 +100,9 @@
 > either once the client's interface is up and before its own champion exists.
 
 <!-- holds from 1.0.0.58 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
-     from 1.0.0.86 up to 1.0.0.127, from 1.0.0.132 up to 4.18.0.271 -->
+     from 1.0.0.86 up to 1.0.0.127, from 1.0.0.132 up to 4.21.0.379 -->
 
-> **In 1.0.0.58–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132–4.17**
+> **In 1.0.0.58–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.126, 1.0.0.132–4.20**
 >
 > A client ignores `SurrenderVoteCalled` that arrives before its own champion
 > is
