@@ -548,19 +548,23 @@ Among the identifiers with that top byte are these:
 | `OrderShop01`                     | `0xFF8C490C` |
 | `orderShop01`                     | `0xFF10C6DB` |
 
-<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.86 up to 3.11.0.306 -->
+An object's name is the one its own file or record holds. The file name
+`room.dsc` lists can differ, and only says what kind of object it is.
 
-> **In 0.9.25.24–1.0.0.60, 1.0.0.86–3.10**
+Only five kinds of a map's objects carry the identifier their name gives: the
+inhibitors, the nexuses, the turret buildings, the shops and the minion spawn
+points. The champion spawn points, the navigation points, the marker of the
+level's size, the `Info_` points, the shopkeepers and other props, and the
+map's own particles have no net id, so no message can name one by it. A turret
+that fights is an object apart from its building, and has the net id a server
+gives it.
+
+<!-- holds from 1.0.0.150 up to 3.04.0.78 -->
+
+> **In 1.0.0.150–3.03**
 >
-> Every object a map places carries the identifier its name gives, turrets,
-> navigation points and props among them.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
-
-> **In 1.0.0.74**
->
-> Every object a map places carries the identifier its name gives, turrets and
-> navigation points among them.
+> On map 3 the props `LevelProp_ShopMale` and `LevelProp_ShopMale1` are shops
+> too, and carry `0xFF4C3883` and `0xFF9E7115`.
 
 The `Barracks_T…` names belong to inhibitors, whatever the name says. [Maps](maps.md#what-each-map-holds) lists the names of every map.
 

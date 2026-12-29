@@ -11,7 +11,7 @@ these objects a server can name, and how.
 
 ## What each map holds
 
-These are the names of each map's objects. `T1` in a name is Order's side and
+These are the names of each map's objects, as their own files hold them. `T1` in a name is Order's side and
 `T2` Chaos's; a shrine turret's name gives its side. The grass patches, whose
 names all begin with `LevelProp_brush`, are left out.
 
