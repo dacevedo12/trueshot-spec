@@ -449,6 +449,34 @@ A path gives each point as x and then z, and carries no height (see
 > the order the group gives them, whether or not the client holds the unit,
 > and none whose movement follows a refused one.
 
+## Ground a unit cannot stand on
+
+<!-- holds from 1.0.0.86 up to 4.21.0.379 -->
+
+> **In 1.0.0.86–4.20**
+>
+> A client takes the place a server gives, open or not, and then moves a champion
+> off ground nobody can walk on. A living champion in sight that has stopped
+> there, or off the map, goes to the nearest open ground within a step or two: one
+> given a path of a single point does, and one whose longer path ends there. A
+> server SHOULD work out the same place and hold the champion there, or the two
+> disagree on where it stands.
+>
+> The nearest open ground to a place is found on
+> [the ground grid](data.md#the-ground-grid):
+>
+> 1. A place off the map is first brought inside its edge.
+> 2. The cells around it are tried in a square spiral that grows outward, for one
+>    a unit can walk on and no unit stands in.
+> 3. The way from the place toward that cell is tried in up to 24 steps, and the
+>    first open ground on it is the answer.
+> 4. Where none of those is open, the middle of the cell is.
+>
+> A champion's own order from such a place starts where the client has it, by then
+> on open ground. An order to a closed place still names that place, and its path
+> ends at an open cell near it. One to a place off the map names the place where
+> the line from the champion meets the edge.
+
 ## What a client asks for and what a server answers
 
 An order from a client is a request: what a unit does is whatever the server

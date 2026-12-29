@@ -596,22 +596,24 @@ An inhibitor's state, and how long it lasts, is `InhibitorState`.
 > message carries, and the champion keeps its level, experience, spells and
 > gold.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
-     from 1.0.0.74 up to 1.0.0.75, from 1.0.0.96 up to 1.0.0.97 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.96**
->
-> A client reads nothing from `Revived` or `Respawned`: each brings the
-> champion
-> back where it stands.
-
-<!-- holds from 1.0.0.86 up to 1.0.0.87 -->
-
-> **In 1.0.0.86**
+> **In 0.8.13.26–0.9.22.13**
 >
 > A client reads nothing from `Revived` or `Respawned`: each brings the champion
-> back at the first spawn point of its side, on the open ground nearest it.
-> `Revived` brings back a champion that is not dead too, first stopping it.
+> back where it stands.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.97 -->
+
+> **In 0.9.25.24–1.0.0.96**
+>
+> A client reads nothing from `Revived` or `Respawned`. Each stands the champion
+> at once at the first spawn point of its side, without the offset its place in
+> the match gives it, on the open ground nearest that point. The champion has no
+> path, its health and resource are full, and it keeps its level, experience,
+> gold, items and spell ranks. Its other values are back at their base until a
+> batch states them. `Revived` brings back a champion that is not dead too, first
+> stopping it.
 
 <!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
