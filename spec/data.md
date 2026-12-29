@@ -55,8 +55,9 @@ number. Each object's own file sits beside it and gives its name.
 On map 1 the names run `Turret_T<side>_<lane>_<number>` for a lane turret,
 `Barracks_T<side>_<lane>1` for an inhibitor and `HQ_T<side>` for a nexus, side 1
 for Order and 2 for Chaos and lanes `L`, `C` and `R`, with a shrine turret for
-each side; the numbers differ between the sides, and a server MUST take the
-names from the files.
+each side; the numbers differ between the sides.
+[Objects and identifiers](objects.md#what-each-map-holds) lists the names of
+every map.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
