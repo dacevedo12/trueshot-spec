@@ -508,6 +508,21 @@ sends back.
 >
 > A server moves the champion by answering the `MoveOrder` with a `WaypointGroup`, and the client returns that group's `syncId` in a `WaypointAck` (see [Ordering](ordering.md)).
 
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> An order to stop (`MoveOrder` kind 10) or to hold (kind 1) asks for no walk.
+> Its target is where the client draws the champion, and its path is the one the
+> client last held, whole, which a server does not follow. The champion walks on
+> until an answer arrives.
+>
+> A server SHOULD answer it with a `WaypointGroup` that gives the champion a path
+> of one point, the place where the server has it. A client drops the old path
+> and slides the champion to that point. `UnitStopped` also stops it, but puts it
+> there at once, turns it the way the message says, and brings no `WaypointAck`.
+> Neither ends a swing or a cast.
+
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
 > **In 0.9.25.24–1.0.0.60**
