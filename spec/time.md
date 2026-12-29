@@ -23,12 +23,6 @@ when the message arrives. Every definition says which.
 > The time between two of a stream's records (`StreamRecord`) is in
 > milliseconds.
 
-<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
-
-> **In 4.20–4.21**
->
-> `MapPropChanged` gives when its change begins in milliseconds of match time.
-
 ## The match clock
 
 The match runs on a server's clock, which counts seconds from 0 as play begins.
@@ -270,25 +264,23 @@ which the match began.
 > for that moment, and a `MatchStarted` arriving later replaces it. While the
 > match clock is before that moment, a client shows a negative time.
 
-<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 1.0.0.110–4.21**
+> **In 3.10, 4.4–4.21**
 >
 > Moments on the match clock include:
 
-<!-- holds from 1.0.0.110 up to 3.10.0.237,
-     from 3.11.0.306 up to 4.4.0.1858 -->
+<!-- holds from 1.0.0.124 up to 1.0.0.127 -->
 
-> **In 1.0.0.110–3.9, 3.11–4.3**
+> **In 1.0.0.124–1.0.0.126**
 >
-> - when a prop's animation starts (`MapPropChanged`, where it carries one).
+> When a prop's animation starts (`MapPropChanged`) is a moment on the match clock.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.9.0.239,
      from 4.18.0.271 up to 4.20.0.315, from 4.21.0.379 up to 5.1.0.0 -->
 
 > **In 3.10, 4.4–4.8, 4.18–4.19, 4.21**
 >
-> - when a prop's animation starts (`MapPropChanged`, where it carries one);
 > - when a champion's passive comes off cooldown, where a client is told it (see
 >   [Replication](replication.md)), counted as said below.
 
@@ -298,7 +290,6 @@ which the match began.
 >
 > - when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one),
 >   counted as said below;
-> - when a prop's animation starts (`MapPropChanged`, where it carries one);
 > - when a champion's passive comes off cooldown, where a client is told it (see
 >   [Replication](replication.md)), counted as said below.
 
@@ -306,7 +297,7 @@ which the match began.
 
 > **In 1.0.0.110–4.21**
 >
-> When an assisting unit last dealt damage (`ClientEvent`) is a moment on the match clock too.
+> When an assisting unit last dealt damage (`ClientEvent`) is a moment on the match clock.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127,
      from 1.0.0.132 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,

@@ -411,12 +411,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, when the animation starts, in seconds of match time counted from the moment MatchStarted gives. One begun earlier is joined partway, or at its last frame once second has passed; one still to come starts at once. 0 plays it from its start at its own speed, whatever second holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -435,7 +435,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; one with the same name and flags as the last animate the client took for that prop starts nothing, playing or not. option, effect and point have no effect."
+              "note": "Play the animation name, with value as its flags. An active prop reads neither first, second nor value. One with the same name and flags as the last animate the client took for that prop starts nothing, playing or not. option, effect and point have no effect."
             },
             "1": {
               "name": "linkEffect",
@@ -481,12 +481,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -504,7 +504,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds."
+              "note": "Play the animation name, with value as its flags. An active prop reads neither first, second nor value."
             },
             "1": {
               "name": "linkEffect",
@@ -550,12 +550,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -574,7 +574,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -621,12 +621,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -644,7 +644,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -690,12 +690,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -713,7 +713,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -759,12 +759,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -782,7 +782,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -828,12 +828,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -851,7 +851,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -897,12 +897,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -920,7 +920,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -966,12 +966,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -990,7 +990,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1037,12 +1037,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1060,7 +1060,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1106,12 +1106,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1129,7 +1129,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1175,12 +1175,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1199,7 +1199,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds. option, effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1246,12 +1246,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1269,7 +1269,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1315,12 +1315,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1338,7 +1338,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1384,12 +1384,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1408,7 +1408,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option, effect and point have no effect. A client does nothing where the prop already plays that name with the same flags."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option, effect and point have no effect. A client does nothing where the prop already plays that name with the same flags."
             },
             "1": {
               "name": "linkEffect",
@@ -1455,12 +1455,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1479,7 +1479,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1525,12 +1525,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1549,7 +1549,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option nonzero removes the prop afterwards. effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1596,12 +1596,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1620,7 +1620,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option nonzero removes the prop afterwards. effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1667,12 +1667,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1691,7 +1691,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option nonzero removes the prop afterwards. effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1738,12 +1738,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1762,7 +1762,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option nonzero removes the prop afterwards. effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1809,12 +1809,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1833,7 +1833,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option nonzero removes the prop afterwards. effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1880,12 +1880,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1904,7 +1904,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option nonzero removes the prop afterwards. effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -1951,12 +1951,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -1975,7 +1975,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option nonzero removes the prop afterwards. effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -2022,12 +2022,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -2046,7 +2046,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option nonzero removes the prop afterwards. effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -2093,12 +2093,12 @@
         {
           "name": "first",
           "type": "f32",
-          "note": "For animate, when the animation starts, in seconds of match time."
+          "note": "For animate on a scenery prop, above 0 to have second count, and 0 where the animation is to play at its own speed. The animation starts as the message arrives, whatever this holds."
         },
         {
           "name": "second",
           "type": "f32",
-          "note": "For animate, how long the animation runs, in seconds."
+          "note": "For animate on a scenery prop, how many seconds one pass of the animation takes: it plays faster or slower to fit."
         },
         {
           "name": "prop",
@@ -2117,7 +2117,7 @@
           "values": {
             "0": {
               "name": "animate",
-              "note": "Play the animation name, with value as its flags, starting at first (match time in seconds) for second seconds; option nonzero removes the prop afterwards. effect and point have no effect."
+              "note": "Play the animation name from its start, with value as its flags. An active prop reads neither first, second nor value. option nonzero removes the prop afterwards. effect and point have no effect. A client does nothing where name and value are the last ones it was given for the prop."
             },
             "1": {
               "name": "linkEffect",
@@ -2163,12 +2163,12 @@
         {
           "name": "startsAt",
           "type": "f32",
-          "note": "When the change begins, in milliseconds of match time."
+          "note": "For kind 1 on scenery, above 0 to have lasts count, and 0 where the movements are to play at their own speed. They start as the message arrives, whatever this holds."
         },
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long the change runs, in seconds."
+          "note": "For kind 1 on scenery, how many seconds one pass of the movements takes: they play faster or slower to fit."
         },
         {
           "name": "prop",
@@ -2186,7 +2186,7 @@
           "values": {
             "1": {
               "name": "animate",
-              "note": "Plays the movements name names; startsAt and lasts are both zero or both not."
+              "note": "Plays the movements name names from their start; startsAt and lasts are both zero or both not. An active prop reads neither of those nor flags. A client does nothing where name and flags are the last ones it was given for the prop."
             },
             "2": {
               "name": "captureEffect",
@@ -2233,12 +2233,12 @@
         {
           "name": "startsAt",
           "type": "f32",
-          "note": "When the change begins, in milliseconds of match time."
+          "note": "For kind 1 on scenery, above 0 to have lasts count, and 0 where the movements are to play at their own speed. They start as the message arrives, whatever this holds."
         },
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long the change runs, in seconds."
+          "note": "For kind 1 on scenery, how many seconds one pass of the movements takes: they play faster or slower to fit."
         },
         {
           "name": "prop",
@@ -2257,7 +2257,7 @@
           "values": {
             "1": {
               "name": "animate",
-              "note": "Plays the movements name names; startsAt and lasts are both zero or both not."
+              "note": "Plays the movements name names from their start; startsAt and lasts are both zero or both not. An active prop reads neither of those nor flags. A client does nothing where name and flags are the last ones it was given for the prop."
             },
             "2": {
               "name": "captureEffect",
@@ -2302,7 +2302,7 @@
           "values": {
             "1": {
               "name": "animate",
-              "note": "Plays the movements name names; startsAt and lasts are both zero or both not."
+              "note": "Plays the movements name names from their start; startsAt and lasts are both zero or both not. An active prop reads neither of those nor flags. A client does nothing where name and flags are the last ones it was given for the prop."
             },
             "2": {
               "name": "captureEffect",
@@ -2486,7 +2486,7 @@
         {
           "name": "startsAt",
           "type": "f32",
-          "note": "When the change begins, in milliseconds of match time.",
+          "note": "For kind 1 on scenery, above 0 to have lasts count, and 0 where the movements are to play at their own speed. They start as the message arrives, whatever this holds.",
           "selector": {
             "bit": 2,
             "width": 3,
@@ -2521,7 +2521,7 @@
         {
           "name": "lasts",
           "type": "f32",
-          "note": "How long the change runs, in seconds.",
+          "note": "For kind 1 on scenery, how many seconds one pass of the movements takes: they play faster or slower to fit.",
           "selector": {
             "bit": 5,
             "width": 3,
