@@ -51,7 +51,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which clock the client shows for it."
+          "note": "Which clock the client shows for it: the name hash of `Order Blue`, `Order Red`, `Chaos Blue`, `Chaos Red`, `Dragon` or `Baron`, or zero for none."
         },
         {
           "name": "expires",
@@ -107,7 +107,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which clock the client shows for it."
+          "note": "Which clock the client shows for it: the name hash of `Order Blue`, `Order Red`, `Chaos Blue`, `Chaos Red`, `Dragon` or `Baron`, or zero for none."
         },
         {
           "name": "expires",
@@ -118,63 +118,6 @@
     },
     {
       "from": "4.17.0.233",
-      "until": "4.20.0.315",
-      "channel": "events",
-      "command": 290,
-      "direction": "serverToClient",
-      "reliability": "reliable",
-      "fields": [
-        {
-          "name": "x",
-          "type": "f32",
-          "note": "Where the camp sits, along one ground axis, in world units."
-        },
-        {
-          "name": "y",
-          "type": "f32",
-          "note": "Where it sits, in height, in world units."
-        },
-        {
-          "name": "z",
-          "type": "f32",
-          "note": "Where it sits, along the other ground axis, in world units."
-        },
-        {
-          "name": "icon",
-          "type": "string",
-          "encoding": "ascii",
-          "size": 64,
-          "note": "Names the mark a client draws, by a name from the game's own data. A server names LesserCamp, Camp, Dragon, Baron or HealthPack."
-        },
-        {
-          "name": "index",
-          "type": "u8",
-          "note": "Tells one camp from another."
-        },
-        {
-          "name": "clearedLine",
-          "type": "u8",
-          "note": "The line played as the camp is cleared: 42 for Baron Nashor's, 43 for a dragon's, and 74 for none."
-        },
-        {
-          "name": "side",
-          "type": "u8",
-          "note": "The side whose part of the map the camp stands in, 100 or 200, or zero for a camp in neither."
-        },
-        {
-          "name": "timerKind",
-          "type": "i32",
-          "note": "Which clock the client shows for it."
-        },
-        {
-          "name": "expires",
-          "type": "f32",
-          "note": "When the camp is next due, in seconds on the match clock, or zero."
-        }
-      ]
-    },
-    {
-      "from": "4.20.0.315",
       "until": "4.21.0.379",
       "channel": "events",
       "command": 290,
@@ -221,7 +164,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which clock the client shows for it: 0 for a lesser camp, or a name hash, that of `Baron` or `Dragon` for theirs."
+          "note": "Which clock the client shows for it: the name hash of `Order Blue`, `Order Red`, `Chaos Blue`, `Chaos Red`, `Dragon` or `Baron`, or zero for none."
         },
         {
           "name": "expires",
@@ -369,7 +312,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which clock the client shows for it: 0 for a lesser camp, or a name hash, that of `Baron` or `Dragon` for theirs.",
+          "note": "Which clock the client shows for it: the name hash of `Order Blue`, `Order Red`, `Chaos Blue`, `Chaos Red`, `Dragon` or `Baron`, or zero for none.",
           "selector": {
             "bit": 12,
             "width": 3,

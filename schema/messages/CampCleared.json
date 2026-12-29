@@ -1358,7 +1358,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which of the client's neutral timers to set; which value names which timer is not recorded."
+          "note": "Which of the client's neutral timers to set: the name hash of `Order Blue`, `Order Red`, `Chaos Blue`, `Chaos Red`, `Dragon` or `Baron`, or zero."
         },
         {
           "name": "returnsAt",
@@ -1410,7 +1410,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which of the client's neutral timers to set; which value names which timer is not recorded."
+          "note": "Which of the client's neutral timers to set: the name hash of `Order Blue`, `Order Red`, `Chaos Blue`, `Chaos Red`, `Dragon` or `Baron`, or zero."
         },
         {
           "name": "returnsAt",
@@ -1463,7 +1463,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which of the client's neutral timers to set; which value names which timer is not recorded. Zero touches no timer."
+          "note": "Which of the client's neutral timers to set: the name hash of `Order Blue`, `Order Red`, `Chaos Blue`, `Chaos Red`, `Dragon` or `Baron`, or zero. Zero touches no timer."
         },
         {
           "name": "returnsAt",
@@ -1538,7 +1538,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which of the client's neutral timers to set; which value names which timer is not recorded. Zero touches no timer."
+          "note": "Which of the client's neutral timers to set: the name hash of `Order Blue`, `Order Red`, `Chaos Blue`, `Chaos Red`, `Dragon` or `Baron`, or zero. Zero touches no timer."
         },
         {
           "name": "returnsAt",
@@ -1664,7 +1664,7 @@
         {
           "name": "timerKind",
           "type": "i32",
-          "note": "Which of the client's neutral timers to set; which value names which timer is not recorded. Zero touches no timer.",
+          "note": "Which of the client's neutral timers to set: the name hash of `Order Blue`, `Order Red`, `Chaos Blue`, `Chaos Red`, `Dragon` or `Baron`, or zero. Zero touches no timer.",
           "selector": {
             "bit": 4,
             "width": 3,
