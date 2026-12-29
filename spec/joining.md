@@ -117,6 +117,21 @@ proof under that key.
 >
 > A client given one argument holding `.rofl`, or a command line holding `.rep` anywhere, plays a replay rather than connecting; given fewer than four arguments otherwise, it shows a notice and ends. One whose fourth argument holds `spectator`, `replay` or `.rofl` anywhere does not connect as a player (see [Watching a match](spectating.md)).
 
+<!-- holds from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 3.13, 4.4**
+>
+> A client given one argument holding `.rofl` plays that replay, as does one whose
+> fourth argument holds it.
+
+<!-- holds from 1.0.0.86 up to 5.1.0.0 -->
+
+> **In 1.0.0.86–4.21**
+>
+> A client looks for these words in its arguments alone, not in its own path, and
+> letter case counts. One kept in a folder such as `my.replays` joins a match,
+> unless an argument names that folder.
+
 ## Registering
 
 A client's first payload is `Register`, on the registration channel.
@@ -878,9 +893,9 @@ own client id, and `SpawnEnd`.
 > `SpawnEnd`, a client still enters play, showing its champion's health and
 > resource.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.147 up to 1.0.0.148, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 4.11.0.386, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.147 up to 1.0.0.148, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.8.0.226 up to 3.9.0.491, from 3.10.0.237 up to 4.11.0.386, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.147, 1.0.0.150, 3.03, 3.8, 3.10–4.10, 4.17, 4.20–4.21**
+> **In 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.147, 1.0.0.150, 3.03, 3.8, 3.10–4.10, 4.17, 4.20–4.21**
 >
 > When `SpawnEnd` arrives, a client destroys every turret of the map that no
 > `CreateTurret` named. Before `SpawnEnd`, a server MUST send `CreateTurret` for
