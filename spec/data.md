@@ -393,7 +393,7 @@ first place that has it wins.
 > **In 1.0.0.86–1.0.0.96**
 >
 > 1. the folder of the client itself;
-> 2. its [zip archives](#zip-archives).
+> 2. its [zip archives](data.md#zip-archives).
 >
 > For an `.inibin` the two are the other way round, and an `.ini` is never in a
 > zip.
@@ -402,10 +402,10 @@ first place that has it wins.
 
 > **In 1.0.0.110–1.0.0.140**
 >
-> 1. the patcher's [archives](#the-patchers-archives), where the client was
+> 1. the patcher's [archives](data.md#the-patchers-archives), where the client was
 >    installed by it;
 > 2. the folder of the client itself;
-> 3. its [zip archives](#zip-archives).
+> 3. its [zip archives](data.md#zip-archives).
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127 -->
 
@@ -417,9 +417,9 @@ first place that has it wins.
 
 > **In 1.0.0.150–4.21**
 >
-> 1. the patcher's [archives](#the-patchers-archives), where the client was
+> 1. the patcher's [archives](data.md#the-patchers-archives), where the client was
 >    installed by it;
-> 2. its [zip archives](#zip-archives);
+> 2. its [zip archives](data.md#zip-archives);
 > 3. the folder of the client itself.
 
 ### Zip archives
