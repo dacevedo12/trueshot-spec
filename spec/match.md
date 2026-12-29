@@ -558,6 +558,11 @@ against.
 > **In 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03–3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A client also sends `Exit` on a server's `Shutdown`, which has it leave at once.
+>
+> `GameEnded` always names a winner, so a server that stops a match nobody has won
+> SHOULD send every client `Shutdown` and drop it once its `Exit` arrives. A
+> client that is only dropped, with the reason 0, takes the match as still going
+> on: it connects again, or asks its player whether to.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61,

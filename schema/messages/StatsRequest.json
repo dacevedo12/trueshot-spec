@@ -371,7 +371,7 @@
           "note": "One of several values a client works out from that skin's content, picked at random for each message; zero where it has none."
         }
       ],
-      "note": "The header names the sender's champion. It says what the client has detected running alongside it, and which appearance it believes it is wearing."
+      "note": "The header names the sender's champion. It says what the client has detected running alongside it, and which appearance it believes it is wearing. A client sends it as StartGame puts it in play, each time its player opens the scoreboard, and two seconds after a ChampionStats that arrives while the scoreboard is open. It asks for ChampionStats; a client that gets none shows the figures it holds, and asks again only at the next of those times."
     },
     {
       "from": "4.21.0.379",
