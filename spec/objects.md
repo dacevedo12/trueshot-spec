@@ -764,6 +764,62 @@ Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says 
 >
 > No message removes a champion.
 
+<!-- holds from 1.0.0.58 up to 3.04.0.78 -->
+
+> **In 1.0.0.58–3.03**
+>
+> How each kind of unit leaves a client's world once it dies:
+>
+> | Kind                       | Removed                                                        |
+> | -------------------------- | -------------------------------------------------------------- |
+> | Champion                   | not by its death; it is held                                   |
+> | Minion, monster, pet, ward | by the client, once it has been dead for more than 4 seconds   |
+> | Turret                     | by the client, 1.2 seconds after its death; its building stays |
+> | Inhibitor, nexus           | never; `BuildingDied` plays its death                          |
+>
+> These times count from the moment the client takes the death. They run at the
+> game's speed, and stand still while the match is paused.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151 -->
+
+> **In 1.0.0.150**
+>
+> `ForceDeath` starts no new wait: a minion, monster, pet, ward or turret it
+> kills counts as dead since it was created, and leaves at once where that is
+> longer ago than its wait.
+
+<!-- holds from 3.6.0.388 up to 3.11.0.306 -->
+
+> **In 3.6–3.10**
+>
+> How each kind of unit leaves a client's world once it dies:
+>
+> | Kind                       | Removed                                                                                                                                         |
+> | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+> | Champion                   | not by its death; it is held                                                                                                                    |
+> | Minion, monster, pet, ward | by the client, once it has been dead for more than 4 seconds                                                                                    |
+> | Turret                     | by the client, once dead for the `SwapModelOnDeathTime` its map's `ObjectCFG.cfg` gives it, 1.2 seconds where it gives none; its building stays |
+> | Inhibitor, nexus           | never; `BuildingDied` plays its death                                                                                                           |
+>
+> These times count from the moment the client takes the death. They run at the
+> game's speed, and stand still while the match is paused.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700 -->
+
+> **In 3.13**
+>
+> How each kind of unit leaves a client's world once it dies:
+>
+> | Kind                       | Removed                                                                                                                                          |
+> | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+> | Champion                   | not by its death; it is held                                                                                                                     |
+> | Minion, monster, pet, ward | by the client, once it has been dead for more than the `DeathTime` in its character's `Data` section, 4 seconds where that is missing or below 0 |
+> | Turret                     | by the client, once dead for the `SwapModelOnDeathTime` its map's `ObjectCFG.cfg` gives it, 1.2 seconds where it gives none; its building stays  |
+> | Inhibitor, nexus           | never; `BuildingDied` plays its death                                                                                                            |
+>
+> These times count from the moment the client takes the death. They run at the
+> game's speed, and stand still while the match is paused.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
