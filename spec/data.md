@@ -33,8 +33,8 @@ match from them, and figures from elsewhere disagree with what it shows.
 > - **The ground**: the grid a map's units walk on, which a server needs to find paths, and from which a compact path takes its origin (see [Movement](movement.md)).
 > - **The figures**: each champion's base statistics, each item's price and what it is built from, and each spell's cooldowns, costs and ranges, which a server states through [replication](replication.md) and `SpellCast`.
 
-A client installs its files under one root, with the paths below; an install
-that packs them into archives keeps the same paths inside.
+A client installs its files under one root, with the paths below. An install can
+also keep them [packed](#packed-files), under the same paths.
 
 **Buildings.** `room.dsc` in a map's scene folder, `LEVELS/Map1/Scene/` for map
 1, lists the map's scene objects, one line each: a file name and a quality
@@ -382,6 +382,146 @@ spells in `DATA/Spells/<Spell>.inibin`.
 > A client looks for a champion's spells and attacks both in
 > `DATA/Characters/<Champion>/Spells/<Spell>.inibin` and in
 > `DATA/Spells/<Spell>.inibin`.
+
+## Packed files
+
+A path is looked for in each place a client's install can keep files, and the
+first place that has it wins.
+
+<!-- holds from 1.0.0.86 up to 1.0.0.97 -->
+
+> **In 1.0.0.86–1.0.0.96**
+>
+> 1. the folder of the client itself;
+> 2. its [zip archives](#zip-archives).
+>
+> For an `.inibin` the two are the other way round, and an `.ini` is never in a
+> zip.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.141 -->
+
+> **In 1.0.0.110–1.0.0.140**
+>
+> 1. the patcher's [archives](#the-patchers-archives), where the client was
+>    installed by it;
+> 2. the folder of the client itself;
+> 3. its [zip archives](#zip-archives).
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> For an `.inibin` the last two are the other way round.
+
+<!-- holds from 1.0.0.150 up to 5.1.0.0 -->
+
+> **In 1.0.0.150–4.21**
+>
+> 1. the patcher's [archives](#the-patchers-archives), where the client was
+>    installed by it;
+> 2. its [zip archives](#zip-archives);
+> 3. the folder of the client itself.
+
+### Zip archives
+
+<!-- holds from 1.0.0.86 up to 1.0.0.141 -->
+
+> **In 1.0.0.86–1.0.0.140**
+>
+> Two ordinary zip files in the client's folder: `HeroPak_client.zip`, and one
+> named for the map, such as `Map1.zip`. Where both hold a path, the map's wins.
+
+<!-- holds from 1.0.0.150 up to 5.1.0.0 -->
+
+> **In 1.0.0.150–4.21**
+>
+> Ordinary zip files in the client's folder: those `ClientZips.txt` names, one a
+> line, or `HeroPak_client.zip` where there is no such list, and one named for the
+> map, such as `Map1.zip`. Where two hold a path, the later of these wins.
+
+<!-- holds from 1.0.0.86 up to 5.1.0.0 -->
+
+> **In 1.0.0.86–4.21**
+>
+> An entry is stored as it is or deflated, and its name counts in any letter case,
+> with either slash.
+
+### The patcher's archives
+
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
+
+> **In 1.0.0.110–4.21**
+>
+> The patcher installs a client under a folder `RADS`. A project there, such as
+> `RADS/projects/lol_game_client`, holds:
+>
+> | Path                                 | What it is                                        |
+> | ------------------------------------ | ------------------------------------------------- |
+> | `releases/<version>/releasemanifest` | every file of that release                        |
+> | `releases/<version>/deploy/`         | the files kept loose, under their whole path      |
+> | `managedfiles/<version>/`            | the managed files, under their whole path         |
+> | `filearchives/<version>/`            | archives, each an index `.raf` and its `.raf.dat` |
+>
+> A version is four numbers from 0 to 255, such as `0.0.1.68`. A client is also
+> given the project of its language. `solutionmanifest`, in
+> `RADS/solutions/<solution>/releases/<version>/`, is text, one value a line: a
+> line that marks it, the format `1.0.0.0`, the solution's name, its version, how
+> many projects it has, and for each its name, version, priority and flags. Where
+> two projects list a path, the one of higher priority wins.
+>
+> **The release manifest.** Its numbers are 32-bit unsigned and little-endian, and
+> a version is one number, its first part in the highest byte. It holds, one after
+> another:
+>
+> 1. the mark `RLSM`, the format (65537 or 65538), the project's name and its
+>    version;
+> 2. a count of folders, and for each its name, its first subfolder, how many
+>    subfolders it has, its first file and how many files it has;
+> 3. a count of files, and for each its name, its version, 16 bytes a client does
+>    not check, its flags, its size once unpacked, and 12 more bytes, or 4 in
+>    format 65538;
+> 4. a count of names, how many bytes they take, and the names, each ended by a
+>    zero byte.
+>
+> Names, folders and files are each given by their place in their list, from 0.
+> Folder 0 is the root. A path is the names of the folders below it and of the
+> file, joined with `/`.
+>
+> | Flag | Meaning                                    |
+> | ---- | ------------------------------------------ |
+> | 1    | a managed file                             |
+> | 2    | in an archive, whether or not 1 is set too |
+> | 4    | compressed with zlib, where 16 is set      |
+> | 16   | compressed                                 |
+>
+> A file with neither 1 nor 2 is loose. A file's own version, not the release's,
+> names the folder of `managedfiles` or `filearchives` it is in, and any archive
+> there can hold it. Only a file in an archive is ever compressed.
+>
+> **The index.** A `.raf` holds 32-bit unsigned little-endian numbers. It opens
+> with 0x18BE0EF0, the version 1, one number a client does not read, and where in
+> the file the entries and then the paths begin.
+>
+> - The entries are a count, and for each its path's hash, where its bytes begin in
+>   the `.raf.dat`, how many there are, and the number of its path.
+> - The paths are a number a client does not read, a count, and for each where its
+>   text begins, counted from the start of the paths, and its length. The text ends
+>   at a zero byte.
+>
+> The entries stand in the order of their hashes, and of their paths, whatever
+> their letter case, where two are equal. The hash goes over the path's bytes, its
+> letters in lower case:
+>
+> ```text
+> hash = 0
+> for each byte b:
+>   hash = (hash * 16 + b) mod 2^32
+>   high = hash >> 28
+>   hash = (hash & 0x0FFFFFFF) ^ (high * 16)
+> ```
+>
+> The hash of `abcdefgh` is 144358056. A path matches in any letter case, with
+> either slash, and has to be whole. An entry of no bytes is an empty file.
 
 ## Inibin files
 
