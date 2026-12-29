@@ -249,15 +249,27 @@ Each kind of object has its own message:
 
 None of them changes what a player sees.
 
-<!-- holds from 1.0.0.119 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.119–4.17, 4.20–4.21**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–4.17, 4.20–4.21**
 >
 > ## Kinds of minion
 
-<!-- holds from 1.0.0.119 up to 4.13.0.265 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 1.0.0.119–4.12**
+> **In 0.8.13.26–0.9.22.13**
+>
+> A minion's `kind`:
+>
+> | Kind | Minion |
+> | ---- | ------ |
+> | 0    | Melee  |
+> | 1    | Archer |
+> | 2    | Rider  |
+
+<!-- holds from 0.9.25.24 up to 4.13.0.265 -->
+
+> **In 0.9.25.24–4.12**
 >
 > A minion's `kind`:
 >

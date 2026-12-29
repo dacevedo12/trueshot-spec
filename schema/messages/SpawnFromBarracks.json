@@ -30,7 +30,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3. A value above 3 has no defined effect."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 2. A higher value has no defined effect."
         },
         {
           "name": "unread",
@@ -116,7 +116,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3; any other value has no defined effect."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3; any other value has no defined effect."
         },
         {
           "name": "damageBonus",
@@ -157,7 +157,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3; any other value has no defined effect."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3; any other value has no defined effect."
         },
         {
           "name": "damageBonus",
@@ -198,7 +198,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3; any other value has no defined effect."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3; any other value has no defined effect."
         },
         {
           "name": "damageBonus",
@@ -239,7 +239,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3; any other value has no defined effect."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3; any other value has no defined effect."
         },
         {
           "name": "damageBonus",
@@ -279,7 +279,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3; any other value has no defined effect."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3; any other value has no defined effect."
         },
         {
           "name": "damageBonus",
@@ -319,7 +319,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3; any other value has no defined effect."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3; any other value has no defined effect."
         },
         {
           "name": "damageBonus",
@@ -359,7 +359,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3."
         },
         {
           "name": "damageBonus",
@@ -399,7 +399,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3."
         },
         {
           "name": "damageBonus",
@@ -439,7 +439,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3."
         },
         {
           "name": "damageBonus",
@@ -479,7 +479,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3; a client makes no check, and any other value has no defined effect."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3; a client makes no check, and any other value has no defined effect."
         },
         {
           "name": "damageBonus",
@@ -519,7 +519,7 @@
         {
           "name": "kind",
           "type": "u8",
-          "note": "What sort of unit it is, from 0 to 3."
+          "note": "What sort of unit it is, as spec/units.md lists, from 0 to 3."
         },
         {
           "name": "damageBonus",
