@@ -271,7 +271,7 @@
         {
           "name": "bounced",
           "type": "u8",
-          "note": "Zero or one; what it means is not recorded."
+          "note": "Not zero where the missile has turned back toward the unit that threw it."
         },
         {
           "name": "cast",

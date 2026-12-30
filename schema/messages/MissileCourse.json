@@ -48,29 +48,29 @@
           "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast it moves toward that point, in world units a second."
+        },
+        {
           "name": "gravity",
           "type": "f32",
-          "note": "A value of the homing motion; what it does is not recorded."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "What it does is not recorded."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
-          "name": "motionC",
+          "name": "timeLeft",
           "type": "f32",
-          "note": "What it does is not recorded."
-        },
-        {
-          "name": "motionD",
-          "type": "f32",
-          "note": "What it does is not recorded."
+          "note": "How long it has left, in seconds; a negative value sets no limit."
         },
         {
           "name": "last",
           "type": "u32",
-          "note": "What it does is not recorded."
+          "note": "It has no effect."
         }
       ]
     },
@@ -118,26 +118,29 @@
           "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast it moves toward that point, in world units a second."
+        },
+        {
           "name": "gravity",
           "type": "f32",
-          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
-          "name": "motionC",
-          "type": "f32"
-        },
-        {
-          "name": "motionD",
-          "type": "f32"
+          "name": "timeLeft",
+          "type": "f32",
+          "note": "How long it has left, in seconds; a negative value sets no limit."
         },
         {
           "name": "last",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has no effect."
         }
       ]
     },
@@ -166,7 +169,8 @@
         },
         {
           "name": "fromZ",
-          "type": "f32"
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along the other ground axis."
         },
         {
           "name": "velocityX",
@@ -180,7 +184,8 @@
         },
         {
           "name": "velocityZ",
-          "type": "f32"
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along the other ground axis."
         },
         {
           "name": "kind",
@@ -213,26 +218,29 @@
           "note": "The point it heads for, along the other ground axis, in world units."
         },
         {
+          "name": "speed",
+          "type": "f32",
+          "note": "How fast it moves toward that point, in world units a second."
+        },
+        {
           "name": "gravity",
           "type": "f32",
-          "note": "How hard it is pulled down, which bends its way into an arc; 0 keeps it straight."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "How fast it can turn on the ground, in radians a second; 0 keeps it from turning, and a negative value has it turn at once."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
-          "name": "motionC",
-          "type": "f32"
-        },
-        {
-          "name": "motionD",
-          "type": "f32"
+          "name": "timeLeft",
+          "type": "f32",
+          "note": "How long it has left, in seconds; a negative value sets no limit."
         },
         {
           "name": "last",
-          "type": "u32"
+          "type": "u32",
+          "note": "It has no effect."
         }
       ]
     },
@@ -261,7 +269,8 @@
         },
         {
           "name": "fromZ",
-          "type": "f32"
+          "type": "f32",
+          "note": "Where the missile starts, in world units, along the other ground axis."
         },
         {
           "name": "velocityX",
@@ -275,7 +284,8 @@
         },
         {
           "name": "velocityZ",
-          "type": "f32"
+          "type": "f32",
+          "note": "How fast it travels, in world units a second, along the other ground axis."
         },
         {
           "name": "kind",
@@ -315,12 +325,12 @@
         {
           "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
           "name": "timeLeft",

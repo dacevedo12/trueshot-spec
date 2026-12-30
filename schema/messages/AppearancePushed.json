@@ -229,7 +229,7 @@
         {
           "name": "overrideSpells",
           "type": "u8",
-          "note": "Set where the unit's spells change with it. Which values count as set is not recorded."
+          "note": "Not zero where the unit's spells become those of the character it now looks like. Zero changes its look alone."
         },
         {
           "name": "asset",

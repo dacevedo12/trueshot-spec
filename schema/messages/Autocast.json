@@ -15,7 +15,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself, from -1 to 22. A client takes a value outside that range as it stands. What -1 does is not recorded."
+          "note": "The slot of the spell that takes the place of the unit's basic attack, from -1 to 22. A client takes a value outside that range as it stands. -1 leaves none."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."
@@ -46,7 +46,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself, from -1 to 44. A client takes a value outside that range as it stands. What -1 does is not recorded."
+          "note": "The slot of the spell that takes the place of the unit's basic attack, from -1 to 44. A client takes a value outside that range as it stands. -1 leaves none."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."
@@ -77,7 +77,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself, from -1 to 48. A client takes a value outside that range as it stands. What -1 does is not recorded."
+          "note": "The slot of the spell that takes the place of the unit's basic attack, from -1 to 48. A client takes a value outside that range as it stands. -1 leaves none."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."
@@ -93,7 +93,7 @@
         {
           "name": "slot",
           "type": "i8",
-          "note": "The slot cast by itself, from -1 to 48. A client takes a value outside that range as it stands. What -1 does is not recorded."
+          "note": "The slot of the spell that takes the place of the unit's basic attack, from -1 to 48. A client takes a value outside that range as it stands. -1 leaves none."
         }
       ],
       "note": "It names one slot: there is no slot for a critical strike."

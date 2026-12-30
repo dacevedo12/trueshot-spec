@@ -2,7 +2,7 @@
   "$schema": "../meta/message.json",
   "message": "GameOptions",
   "system": "joining",
-  "note": "What a client sends when a setting that a server needs to know about changes. The header names the sender's champion.",
+  "note": "What a client sends each time the setting it carries changes while it has a champion, and each time its own champion arrives in EnterSight. No message answers it, and a client waits for none. The header names the sender's champion.",
   "revisions": [
     {
       "from": "3.01.0.1",
@@ -110,7 +110,7 @@
           ]
         }
       ],
-      "note": "A client also sends it each time its own champion arrives in EnterSight, with the unused bits clear. No message answers it, and a client waits for none."
+      "note": "The unused bits are clear."
     },
     {
       "from": "4.21.0.379",
@@ -139,7 +139,7 @@
           }
         }
       ],
-      "note": "A client also sends it each time its own champion arrives in EnterSight, with the unused bits clear."
+      "note": "The unused bits are clear."
     }
   ]
 }

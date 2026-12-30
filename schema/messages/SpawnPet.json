@@ -2250,7 +2250,7 @@
         {
           "name": "minimapIcon",
           "type": "u8",
-          "note": "Not zero, where the owner is a champion, to class the pet with its owner for display. What that changes on screen is not recorded."
+          "note": "Not zero, where clone names a champion the client holds, to show the pet on the minimap by a portrait, as a champion; any other pet shows as a minion."
         }
       ]
     },
@@ -2612,7 +2612,7 @@
         {
           "name": "minimapIcon",
           "type": "u8",
-          "note": "Set where it shows on the minimap. Any nonzero value sets it."
+          "note": "Not zero, where clone names a champion the client holds, to show the pet on the minimap by a portrait, as a champion; any other pet shows as a minion."
         }
       ]
     },
@@ -2733,7 +2733,7 @@
         {
           "name": "minimapIcon",
           "type": "u8",
-          "note": "Set where it shows on the minimap. Any nonzero value sets it."
+          "note": "Not zero, where clone names a champion the client holds, to show the pet on the minimap by a portrait, as a champion; any other pet shows as a minion."
         }
       ]
     },
@@ -2854,7 +2854,7 @@
         {
           "name": "minimapIcon",
           "type": "u8",
-          "note": "Set where it shows on the minimap. Any nonzero value sets it."
+          "note": "Not zero, where clone names a champion the client holds, to show the pet on the minimap by a portrait, as a champion; any other pet shows as a minion."
         }
       ]
     },
@@ -2976,7 +2976,7 @@
         {
           "name": "minimapIcon",
           "type": "u8",
-          "note": "Set where it shows on the minimap. Any nonzero value sets it."
+          "note": "Not zero, where clone names a champion the client holds, to show the pet on the minimap by a portrait, as a champion; any other pet shows as a minion."
         }
       ]
     },

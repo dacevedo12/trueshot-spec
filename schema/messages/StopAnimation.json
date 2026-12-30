@@ -385,7 +385,7 @@
               "width": 2
             },
             {
-              "name": "blend",
+              "name": "cutNext",
               "width": 1,
               "note": "Set to put the unit's animation into a second blend state."
             },
@@ -427,9 +427,9 @@
               "note": "A client ignores these; a server sends zero."
             },
             {
-              "name": "blend",
+              "name": "cutNext",
               "width": 1,
-              "note": "Set to put the unit's animation into a second blend state, which a client applies only where one of its own settings is on. What that state changes is not recorded."
+              "note": "Set to have the unit's next animation start at once and cut off what still plays; clear to have it blend in. It counts for one animation, and leaves the fading of the stopped one as it is."
             },
             {
               "name": "unusedHigh",
@@ -471,7 +471,7 @@
               "note": "A client ignores these; a server sends zero."
             },
             {
-              "name": "blend",
+              "name": "cutNext",
               "width": 1,
               "note": "Set to put the unit's animation into a second blend state, which a client applies only where one of its own settings is on. What that state changes is not recorded."
             },
@@ -515,7 +515,7 @@
               "note": "A client ignores these; a server sends zero."
             },
             {
-              "name": "blend",
+              "name": "cutNext",
               "width": 1,
               "note": "Set to put the unit's animation into a second blend state, which a client applies only where one of its own settings is on. What that state changes is not recorded."
             },
@@ -559,7 +559,7 @@
               "note": "A client ignores these; a server sends zero."
             },
             {
-              "name": "blend",
+              "name": "cutNext",
               "width": 1,
               "note": "Set to put the unit's animation into a second blend state, which a client applies only where one of its own settings is on. What that state changes is not recorded."
             },
@@ -603,7 +603,7 @@
               "note": "A client ignores these; a server sends zero."
             },
             {
-              "name": "blend",
+              "name": "cutNext",
               "width": 1,
               "note": "Set to put the unit's animation into a second blend state, which a client applies only where one of its own settings is on. What that state changes is not recorded."
             },
@@ -647,7 +647,7 @@
               "note": "A client ignores these; a server sends zero."
             },
             {
-              "name": "blend",
+              "name": "cutNext",
               "width": 1,
               "note": "Set to put the unit's animation into a second blend state, which a client applies only where one of its own settings is on. What that state changes is not recorded."
             },
@@ -691,9 +691,9 @@
               "note": "A client ignores these; a server sends zero."
             },
             {
-              "name": "blend",
+              "name": "cutNext",
               "width": 1,
-              "note": "Set to put the unit's animation into a second blend state, which a client applies only where one of its own settings is on. What that state changes is not recorded."
+              "note": "Set to have the unit's next animation start at once and cut off what still plays; clear to have it blend in. It counts for one animation, and leaves the fading of the stopped one as it is."
             },
             {
               "name": "unusedHigh",
@@ -733,7 +733,7 @@
               "width": 2
             },
             {
-              "name": "blend",
+              "name": "cutNext",
               "width": 1,
               "note": "Set to put the unit's animation into a second blend state."
             },

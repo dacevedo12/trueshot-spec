@@ -152,7 +152,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "A text the client keeps, at most 63 characters, ended by a zero byte. What it says is not recorded; a server ignores it."
+          "note": "What the client is loading, as a name or a short English phrase of its own, at most 63 characters, ended by a zero byte. A server ignores it."
         }
       ]
     },
@@ -228,7 +228,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "A text the client keeps, at most 63 characters, ended by a zero byte. What it says is not recorded."
+          "note": "What the client is loading, as a name or a short English phrase of its own, at most 63 characters, ended by a zero byte. A server that passes the report on leaves it as it is."
         }
       ]
     },
@@ -418,7 +418,7 @@
             {
               "name": "count",
               "width": 16,
-              "note": "What it counts is not recorded."
+              "note": "How many steps of loading the client has reached. It rises with each report, not always by one."
             },
             {
               "name": "ping",
@@ -454,7 +454,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "A text the client keeps, at most 63 characters, ended by a zero byte. What it says is not recorded; a server ignores it."
+          "note": "What the client is loading, as a name or a short English phrase of its own, at most 63 characters, ended by a zero byte. A server that passes the report on leaves it as it is."
         }
       ]
     },
@@ -680,7 +680,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": "terminated",
-          "note": "A text the client keeps, at most 63 characters, ended by a zero byte. What it says is not recorded; a server ignores it."
+          "note": "What the client is loading, as a name or a short English phrase of its own, at most 63 characters, ended by a zero byte. A server ignores it."
         }
       ]
     },

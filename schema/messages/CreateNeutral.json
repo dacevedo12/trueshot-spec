@@ -2415,7 +2415,7 @@
           "type": "string",
           "encoding": "utf8",
           "size": 64,
-          "note": "A name the client gives the camp it sets up for the unit where it holds no camp of that number yet; it has no effect where the camp already exists. What the client shows by it is not recorded. A server names Camp, or Epic for a great monster."
+          "note": "The name of the icon the minimap shows at the camp, a section of the client's minimap.ini, written in full and padded with zero bytes to its width; empty shows none. A client uses it only where it creates the camp. A server names Camp, or Epic for a great monster."
         },
         {
           "name": "side",

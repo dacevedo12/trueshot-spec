@@ -23,10 +23,19 @@
           "note": "Bit 3 set hangs the particle off neither boundTo nor target. Bit 2 set, where boundTo is given, has the particle take its scale from boundTo. Bit 0 sets a further option of the particle's. A server writes the others zero."
         },
         {
-          "name": "unknown",
-          "type": "bytes",
-          "size": 12,
-          "note": "What it holds is not recorded."
+          "name": "fromX",
+          "type": "f32",
+          "note": "Where it starts, along one ground axis, in world units. Where it hangs off boundTo, the place of that unit replaces it."
+        },
+        {
+          "name": "fromY",
+          "type": "f32",
+          "note": "Its height there, in world units."
+        },
+        {
+          "name": "fromZ",
+          "type": "f32",
+          "note": "Where it starts, along the other ground axis, in world units."
         },
         {
           "name": "boundTo",
@@ -46,19 +55,19 @@
           "note": "The point on boundTo the particle hangs from."
         },
         {
-          "name": "atX",
+          "name": "towardX",
           "type": "f32",
-          "note": "Where it starts, along one ground axis, in world units; used only where target is zero."
+          "note": "The point it is aimed at, along one ground axis, in world units; used where target is zero or a unit the client does not hold."
         },
         {
-          "name": "atY",
+          "name": "towardY",
           "type": "f32",
-          "note": "Its height."
+          "note": "The height of that point, in world units."
         },
         {
-          "name": "atZ",
+          "name": "towardZ",
           "type": "f32",
-          "note": "Along the other ground axis."
+          "note": "That point, along the other ground axis, in world units."
         },
         {
           "name": "target",
