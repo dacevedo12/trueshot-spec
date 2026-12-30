@@ -419,23 +419,17 @@ further.
 > A client sends `LoadingProgress` repeatedly through loading.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.18.0.271 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 4.4, 4.17**
+> **In 4.4, 4.17, 4.20**
 >
 > A client reports how far loading has got with `LoadingProgress`, repeatedly through loading, and about every half second between `ClientReady` and `StartGame`. It waits for `StartGame` without limit while its connection lasts.
 
-<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 4.20–4.21**
+> **In 4.21**
 >
 > A client waits for `StartGame` without limit while its connection lasts.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
-
-> **In 4.20**
->
-> A client reports how far loading has got with `LoadingProgress`, repeatedly through loading and between `ClientReady` and `StartGame`.
 
 <!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
@@ -1019,15 +1013,15 @@ own client id, and `SpawnEnd`.
 > Between `ClientReady` and `StartGame` a client keeps its loading screen up with
 > its own progress full.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 4.17**
+> **In 4.17, 4.20**
 >
 > Between `ClientReady` and `StartGame` a client acts on every message as it does in play, save that it drops `Chat` and shows nothing for `PlayerDisconnected`, taking what has arrived, in order, every half a second. A `StartGame` arriving once play has begun changes nothing.
 
-<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 4.20–4.21**
+> **In 4.21**
 >
 > Between `ClientReady` and `StartGame` a client acts on every message as it does in play, in the order they arrive, save that it drops `Chat` and shows nothing for `PlayerDisconnected`. A `StartGame` arriving once play has begun changes nothing.
 

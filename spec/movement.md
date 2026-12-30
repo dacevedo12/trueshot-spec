@@ -564,31 +564,17 @@ sends back.
 > Neither ends the wind-up of a swing or a cast. A `Path` that follows a
 > `UnitStopped` ends what is left of one after its wind-up, and an emote.
 
-<!-- holds from 3.6.0.388 up to 3.11.0.306, from 4.4.0.1858 up to 4.5.0.260, from 4.20.0.315 up to 5.1.0.0 -->
+<!-- holds from 3.6.0.388 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 3.6–3.10, 4.4, 4.20–4.21**
+> **In 3.6–3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > Neither answer ends the wind-up of a swing or a cast. A path of two or more points ends what is left of one after its wind-up, unless the spell's own data forbids it or the path relocates the unit. A path of one point ends nothing, and neither does `UnitStopped`.
 
-<!-- holds from 3.13.0.399 up to 3.14.0.700, from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 1.0.0.74 up to 1.0.0.75, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78 -->
 
-> **In 3.13, 4.17**
->
-> Neither answer ends the wind-up of a swing or a cast. A path of two or more points given to a unit that stands ends what is left of one after its wind-up, unless the spell's own data forbids it or the path relocates the unit. A path of one point ends nothing, and neither does `UnitStopped`.
-
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.150 up to 1.0.0.151 -->
-
-> **In 1.0.0.126, 1.0.0.150**
+> **In 1.0.0.74, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03**
 >
 > Neither answer ends the wind-up of a swing or a cast. A path ends what is left of one after its wind-up, unless the spell's own data forbids it. `UnitStopped` does not.
-
-<!-- holds from 1.0.0.74 up to 1.0.0.75, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 3.03.0.198 up to 3.04.0.78 -->
-
-> **In 1.0.0.74, 1.0.0.96, 1.0.0.110, 1.0.0.132, 1.0.0.140, 3.03**
->
-> Neither answer ends the wind-up of a swing or a cast. A path given to a unit that
-> stands ends what is left of one after its wind-up, unless the spell's own data
-> forbids it. `UnitStopped` does not.
 
 <!-- holds from 3.03.0.198 up to 3.04.0.78 -->
 
@@ -603,6 +589,30 @@ sends back.
 > Neither answer ends the wind-up of a swing or a cast. A path ends what is left of
 > one after its wind-up, unless the spell's own data forbids it, and an emote.
 > `UnitStopped` does not.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.110, 1.0.0.126**
+>
+> What forbids it is `CantCancelWhileChanneling` in the [data](data.md#spells) of the spell.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.96, 1.0.0.132**
+>
+> What forbids it is `CantCancelWhileChanneling` in the [data](data.md#spells) of the spell, and only while the spell is channelled.
+
+<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.140**
+>
+> What forbids it is `CanMoveWhileChanneling` or `CantCancelWhileChanneling` in the [data](data.md#spells) of the spell.
+
+<!-- holds from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 1.0.0.150, 3.03, 3.6–3.10, 3.13, 4.4, 4.17, 4.20–4.21**
+>
+> What forbids it is `CanMoveWhileChanneling` in the [data](data.md#spells) of the spell, for any spell, or `CantCancelWhileChanneling`, only while the spell is channelled.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 

@@ -348,7 +348,7 @@
 > | A key frame                | `getKeyFrame/{platform}/{match}/{keyFrameId}/token`   |
 > | To stop                    | `end/{platform}/{match}/{viewer}/token`               |
 >
-> `token` is that word itself. `{viewer}` is a 64-bit number of the client's own. A service whose version is below 1.56 is asked for the metadata without it, and is not asked to stop. What `{number}` stands for is not recorded.
+> `token` is that word itself. `{viewer}` is a 64-bit number of the client's own. A service whose version is below 1.56 is asked for the metadata without it, and is not asked to stop. `{number}` is the least time a chunk has been out for the client to want it, in whole milliseconds: `clientAddedLag` of the metadata from a service of version 1.58 on, and the client's own setting from an older one. It is 0 from the first key frame the client plays on, or the first chunk at or past `startGameChunkId`.
 >
 > A chunk and a key frame are each compressed with gzip, to at most 1048576 bytes unpacked, and then enciphered with Blowfish ECB under the watching client's key. A last block shorter than 8 bytes is left as it is. The other answers are neither compressed nor enciphered.
 

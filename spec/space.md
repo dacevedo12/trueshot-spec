@@ -163,9 +163,9 @@ A champion carries no facing of its own when created.
 > For an active prop, one whose `MapProp` has `kind` 0, the same three fields
 > are a direction vector.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > For an active prop, one whose `MapProp` has `kind` 1, the same three fields are a direction vector.
 

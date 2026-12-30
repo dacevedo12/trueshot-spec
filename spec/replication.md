@@ -418,7 +418,7 @@ numbered from 0.
 > | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
 > | 3     | 4 to 5   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 6        | How fast it moves                                                                                      | float |
-> | 3     | 7        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 7        | Its size                                                                                               | float |
 > | 3     | 8        | Level                                                                                                  | u32   |
 
 <!-- holds from 1.0.0.58 up to 1.0.0.61 -->
@@ -495,10 +495,10 @@ numbered from 0.
 > | 3     | 2 to 3   | Health and resource at their greatest                                                                  | float |
 > | 3     | 4 to 5   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 6        | How fast it moves                                                                                      | float |
-> | 3     | 7        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 7        | Its size                                                                                               | float |
 > | 3     | 8        | Level                                                                                                  | u32   |
 >
-> What the second set and the eight further slots hold is not recorded, and a server writes zero in their costs. What each bit of the set saying what a champion is doing means is not recorded. The value saying which sides can aim at a unit is 33554432 where any can and 25165824 where none can.
+> The eight further slots hold `ExtraSpell1` to `ExtraSpell8` of the character's [data](data.md#champions-and-other-units), and the second set the two summoner spells. The value saying which sides can aim at a unit is 33554432 where any can and 25165824 where none can.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.129 -->
 
@@ -620,7 +620,7 @@ numbered from 0.
 > | 3     | 9        | Level                                                                                                  | u32   |
 > | 3     | 10       | Kills taken from no side                                                                               | u32   |
 >
-> What slots 42 to 49 hold is not recorded, and a server writes zero in their costs.
+> Slots 42 to 49 hold `ExtraSpell1` to `ExtraSpell8` of the character's [data](data.md#champions-and-other-units), and the second set the two summoner spells.
 
 <!-- holds from 1.0.0.142 up to 1.0.0.143 -->
 
@@ -1361,6 +1361,18 @@ numbered from 0.
 >
 > A champion's eight further slots are slots 42 to 49.
 
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 1.0.0.25 up to 1.0.0.111 -->
+
+> **In 0.8.13.26–0.9.22.13, 1.0.0.25–1.0.0.110**
+>
+> A unit's size multiplies the scale of its character's own model: 1 for an ordinary unit.
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141 -->
+
+> **In 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.140**
+>
+> A client casts no spell that costs more than its champion's resource as it stands, save one that is toggled on.
+
 <!-- holds from 1.0.0.119 up to 1.0.0.124 -->
 
 > **In 1.0.0.119–1.0.0.123**
@@ -1371,7 +1383,7 @@ numbered from 0.
 
 > **In 1.0.0.126**
 >
-> What the eight further slots hold is not recorded, and a server writes zero in their costs and in the second set's. The value saying which sides can aim at a unit is 33554432 where any can and 25165824 where none can.
+> The eight further slots hold `ExtraSpell1` to `ExtraSpell8` of the character's [data](data.md#champions-and-other-units), and the second set the two summoner spells. The value saying which sides can aim at a unit is 33554432 where any can and 25165824 where none can.
 >
 > A champion's eight further slots are slots 42 to 49, and bit n of either set of slots that can be cast from stands for slot n: in the first, 0 to 3 are the champion's spells, 4 to 9 its items and 10 recall; in the second, 0 and 1 are the summoner spells. A slot whose bit is clear cannot be cast from, and until a value arrives all of these are clear.
 
@@ -1546,7 +1558,7 @@ numbered from 0.
 > | 1     | 14       | Whether it is proof against strikes                                                                    | u32   |
 > | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 2        | How fast it moves                                                                                      | float |
-> | 3     | 3        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 3        | Its size                                                                                               | float |
 
 <!-- holds from 1.0.0.96 up to 1.0.0.126 -->
 
@@ -1566,7 +1578,7 @@ numbered from 0.
 > | 1     | 15       | Whether it is proof against strikes                                                                    | u32   |
 > | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 2        | How fast it moves                                                                                      | float |
-> | 3     | 3        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 3        | Its size                                                                                               | float |
 
 <!-- holds from 1.0.0.126 up to 1.0.0.129 -->
 
@@ -1777,12 +1789,25 @@ numbered from 0.
 >
 > This table holds for a minion.
 >
-> | Group | Bits   | Value                                                    |
-> | ----- | ------ | -------------------------------------------------------- |
-> | 0     | 0 to 1 | Health as it stands, then at its greatest                |
-> | 0     | 2 to 3 | Whether it is proof against strikes, then against spells |
+> | Group | Bits     | Value                                                                                | Type  |
+> | ----- | -------- | ------------------------------------------------------------------------------------ | ----- |
+> | 0     | 0 to 1   | Health as it stands, then at its greatest                                            | float |
+> | 0     | 2 to 3   | Whether it is proof against strikes, then against spells                             | u32   |
+> | 0     | 4        | What the unit is doing, as a set of bits                                             | u32   |
+> | 0     | 5        | Whether it is proof against spells, as bit 3                                         | u32   |
+> | 0     | 6 to 7   | Whether it is proof against all harm, and targetable                                 | u32   |
+> | 0     | 8        | Whether it is proof against strikes, as bit 2                                        | u32   |
+> | 0     | 9        | Damage it deals by striking                                                          | float |
+> | 0     | 10 to 11 | Armour and spell resistance                                                          | float |
+> | 0     | 12       | How fast it moves                                                                    | float |
+> | 0     | 13       | A multiplier on how fast it strikes                                                  | float |
+> | 0     | 14       | Its size                                                                             | float |
+> | 0     | 15 to 18 | Flat and percent modifiers on the damage it strikes with, then on its spells' damage | float |
+> | 0     | 19 to 20 | How fast health and resource return                                                  | float |
+> | 2     | 0 to 1   | A percent and a flat addition to how far it sees                                     | float |
+> | 3     | 0 to 1   | Health at its greatest, then as it stands                                            | float |
 >
-> The rest of a minion's values is not recorded.
+> Where a batch carries one value at two places, the later place counts.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.25 -->
 
@@ -1822,7 +1847,7 @@ numbered from 0.
 > | 1     | 16 to 17 | How fast health and resource return                                                                    | float |
 > | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 2        | How fast it moves                                                                                      | float |
-> | 3     | 3        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 3        | Its size                                                                                               | float |
 
 <!-- holds from 1.0.0.96 up to 1.0.0.126 -->
 
@@ -1844,7 +1869,7 @@ numbered from 0.
 > | 1     | 19 to 20 | Flat and percent reduction of the spell damage it takes                                                | float |
 > | 3     | 0 to 1   | A flat and a percent addition to how far it sees                                                       | float |
 > | 3     | 2        | How fast it moves                                                                                      | float |
-> | 3     | 3        | A value whose meaning is not recorded                                                                  | float |
+> | 3     | 3        | Its size                                                                                               | float |
 
 <!-- holds from 1.0.0.126 up to 1.0.0.129 -->
 
@@ -2274,9 +2299,9 @@ numbered from 0.
 >
 > ## Values stated by messages of their own
 
-<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+<!-- holds from 0.8.13.26 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.21**
+> **In 0.8.13.26–4.21**
 >
 > ## What a unit is doing
 
@@ -2424,11 +2449,77 @@ numbered from 0.
 > | 22  | is slowed                                        |
 > | 23  | can be picked with the cursor                    |
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.87, from 1.0.0.126 up to 1.0.0.127 -->
 
-> **In 1.0.0.126**
+> **In 0.8.13.26–1.0.0.86, 1.0.0.126**
 >
 > A champion, a minion and a turret all start at 0x7, as does a champion brought back.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.87 -->
+
+> **In 0.9.25.24–1.0.0.86**
+>
+> One whose character's data keeps it from being drawn starts at 0x807.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.87 -->
+
+> **In 0.8.13.26–1.0.0.86**
+>
+> | Bit | Set where the unit                               |
+> | --- | ------------------------------------------------ |
+> | 0   | can strike                                       |
+> | 1   | can cast                                         |
+> | 2   | can move                                         |
+> | 3   | is hidden from the other side                    |
+> | 5   | is taunted                                       |
+> | 6   | is afraid                                        |
+> | 7   | is asleep                                        |
+> | 8   | sees only what is near it                        |
+> | 9   | passes through other units                       |
+> | 10  | is charmed                                       |
+> | 11  | is not drawn                                     |
+> | 12  | has its particles drawn even where bit 11 is set |
+
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> | Bit | Set where the unit                               |
+> | --- | ------------------------------------------------ |
+> | 0   | can strike                                       |
+> | 1   | can cast                                         |
+> | 2   | can move                                         |
+> | 3   | is hidden from the other side                    |
+> | 5   | is taunted                                       |
+> | 6   | is afraid                                        |
+> | 7   | is asleep                                        |
+> | 8   | sees only what is near it                        |
+> | 9   | passes through other units                       |
+> | 11  | is charmed                                       |
+> | 12  | is not drawn                                     |
+> | 13  | has its particles drawn even where bit 12 is set |
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.86, 1.0.0.96**
+>
+> A client casts nothing while bit 1 is clear or bit 5, 6 or 7 is set, save a spell its data lets be cast while disabled.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client casts nothing while bit 1 is clear or bit 5, 6, 7 or 8 is set, save a spell its data lets be cast while disabled. It sends no `MoveOrder` while bit 2 is clear or bit 6 is set.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75 -->
+
+> **In 1.0.0.74**
+>
+> A client casts whatever the bits say, so a server MUST judge for itself whether the unit can.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.127 -->
+
+> **In 1.0.0.110–1.0.0.126**
 >
 > | Bit | Set where the unit                               |
 > | --- | ------------------------------------------------ |
@@ -2446,9 +2537,9 @@ numbered from 0.
 > | 13  | is not drawn                                     |
 > | 14  | has its particles drawn even where bit 13 is set |
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 4.17–4.21**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.126, 4.17–4.21**
 >
 > A client sends its player's `MoveOrder`s whatever the bits say, so a server MUST judge for itself whether the unit can carry one out.
 
