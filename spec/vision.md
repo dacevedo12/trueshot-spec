@@ -106,6 +106,12 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 > resource. For an inhibitor, a nexus or an active prop a client reads nothing after the
 > messages carried.
 
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> `EnterSight` states the unit's shields and looks and, for a champion, a minion, a monster or a unit `SpawnUnit` makes, where it stands or which path it walks, and nothing of its health or resource. For an inhibitor or a nexus a client reads nothing after the messages carried.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36,
      from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75,
      from 1.0.0.86 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111,
@@ -354,9 +360,9 @@ A region is a patch of ground with sight of its own.
 >
 > A client makes only circular regions.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > `RegionAdded` always places a circle, and `ConeRegionAdded` a cone.
 
@@ -368,9 +374,9 @@ A region is a patch of ground with sight of its own.
 > blocked by walls, and any other sees over them; nothing in a region chooses
 > this.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.379 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > A client's regions see over walls or not as the region says.
 
@@ -648,9 +654,9 @@ What a client is told about a unit it holds but cannot see has these effects:
 >
 > A client drops `FloatingText` and `UnitText` over a unit not in its local sight, its own champion included and even one it can see: one no `EnterLocalSight` has brought in, or one `LeaveLocalSight` has taken out. Over a champion, a minion or a monster it needs `EnterSight` as well.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > A client drops the healing numbers it would show for its own champion while that champion is out of local sight.
 

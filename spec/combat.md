@@ -15,9 +15,9 @@ A server says a unit is swinging at another with `Attack`, or with `AttackFrom`,
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.127, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.7.0.328, from 3.10.0.237 up to 3.14.0.700,
-     from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.126, 1.0.0.150, 3.03–3.6, 3.10–3.13, 4.17–4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74–1.0.0.126, 1.0.0.150, 3.03–3.6, 3.10–3.13, 4.17–4.21**
 >
 > After `StopAttack`, a client clears the unit's attack whatever the message's
 > flags ask besides.
@@ -28,9 +28,9 @@ A server says a unit is swinging at another with `Attack`, or with `AttackFrom`,
 >
 > After `StopAttack`, a client clears the unit's attack whatever the message's flags ask besides, except that with `forceStop` clear, a spell of a unit the client can see can go on where its own data forbids the stop.
 
-<!-- holds from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 3.11.0.306, from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 3.11.0.306, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140–3.10, 4.17–4.20**
+> **In 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140–3.10, 4.17–4.21**
 >
 > Where the place `AttackFrom` gives is on the map, a client takes it as where the attacker stands, however far off, and draws the attacker there at once only where it was drawn more than 400 units away.
 
@@ -163,9 +163,9 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 > A swing starts later by the timing byte of its `Attack` less 128, in
 > hundredths of a second.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.379 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > Each `Attack` cuts off any swing still under way. `TargetUnit` and
 > `TargetHeldChampion` are not needed for a swing to show.
@@ -176,9 +176,9 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > A swing starts as its `Attack` arrives.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.379 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > A swing that nothing interrupts finishes by itself.
 
@@ -194,9 +194,9 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > It launches none where it holds the attacker no more, or where the target is gone or dead; whether the attacker is in view does not matter.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > A turret out of view launches none until it is in view again; any other attacker the client holds launches it seen or not.
 
@@ -313,9 +313,9 @@ A server reports damage with `Damage`.
 > itself, without waiting for replication. Whether a notice or a figure shows
 > also depends on the player's floating-text settings.
 
-<!-- holds from 0.9.25.24 up to 4.21.0.379 -->
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–4.20**
+> **In 0.9.25.24–4.21**
 >
 > `Damage` shows a figure for the results that carry one, normal and critical;
 > zero is the result that shows the unit as invulnerable, not a plain hit.
@@ -349,9 +349,9 @@ A server reports damage with `Damage`.
 > Of the other results, 1 shows nothing, 2 a dodge and 5 a miss; 3 is critical, and 4 and 6 to 127 are normal.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 3.10, 3.13, 4.4, 4.17–4.20**
+> **In 3.10, 3.13, 4.4, 4.17–4.21**
 >
 > A client shows nothing at all for `Damage` unless it holds both the unit hurt
 > and the unit dealing it.
@@ -597,9 +597,9 @@ An inhibitor's state, and how long it lasts, is `InhibitorState`.
 >
 > The champion's other values are back at their base until a batch states them, so a server states those too.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > `Revived` stands the champion where it says at once, or on the nearest open ground, and clears its path. The champion needs no movement to stand there.
 >
@@ -696,9 +696,9 @@ An inhibitor's state, and how long it lasts, is `InhibitorState`.
 > that unit in the header. An inhibitor or a nexus changing side sends none.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306,
-     from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 3.10, 4.17–4.20**
+> **In 3.10, 4.17–4.21**
 >
 > As a unit changes side, a client sends `UseObject` naming it for every unit it
 > holds that targets it, whether or not that one can be used, and clears the

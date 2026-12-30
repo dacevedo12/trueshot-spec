@@ -195,9 +195,9 @@ A server can report the round trip it measured with `ClockConvergence`.
 > A client holds the speed `GameSpeed` gives to between 0 and 10 times normal,
 > except while it plays back a stream.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > `GameSpeed` sets the pace of the match clock. A server that runs a match at
 > other than normal speed MUST send `GameSpeed` with that speed, or a client's
@@ -334,9 +334,9 @@ which the match began.
 > server that runs a match at other than normal speed MUST send `GameSpeed`
 > with that speed, or those durations run apart from its own. It MUST NOT send a speed of 0: the clock stops, and a later `GameSpeed` does not start it again.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > ## The game clock
 >
@@ -348,6 +348,12 @@ which the match began.
 > server that runs a match at other than normal speed MUST send `GameSpeed`
 > with that speed, or those durations run apart from its own. It MUST NOT send a speed of 0: the clock stops, and neither a later `GameSpeed` nor `Resumed` alone starts it again.
 
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> `Paused` and then `Resumed` start a stopped game clock again, at the last speed `GameSpeed` gave.
+
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 
 > **In 4.4**
@@ -355,9 +361,9 @@ which the match began.
 > The limit holds only in a match a client plays: while it watches a match,
 > from a stream or a replay, it takes whatever speed `GameSpeed` gives.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > The limit of 0 to 10 holds in a match a client plays: while it plays back a
 > stream, it takes whatever speed `GameSpeed` gives.

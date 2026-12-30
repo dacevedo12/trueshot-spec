@@ -183,9 +183,9 @@ Each kind of object has its own message:
 > own files give it.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306,
-     from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 3.10, 4.17–4.20**
+> **In 3.10, 4.17–4.21**
 >
 > A client drops a `CreateChampion` or a `CreateNeutral` that arrives before it
 > has loaded the map's ground grid.

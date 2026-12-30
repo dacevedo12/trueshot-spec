@@ -269,9 +269,9 @@ A path gives each point as x and then z, and carries no height (see
 > A client reads nothing after a refused movement in its group, and still
 > answers the group.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > A client takes nothing from the movements after a refused one in the same
 > message.
@@ -451,9 +451,9 @@ A path gives each point as x and then z, and carries no height (see
 
 ## Ground a unit cannot stand on
 
-<!-- holds from 1.0.0.86 up to 4.21.0.379 -->
+<!-- holds from 1.0.0.86 up to 5.1.0.0 -->
 
-> **In 1.0.0.86–4.20**
+> **In 1.0.0.86–4.21**
 >
 > A client takes the place a server gives, open or not, and then moves a champion
 > off ground nobody can walk on. A living champion in sight that has stopped
@@ -521,7 +521,6 @@ sends back.
 > of one point, the place where the server has it. A client drops the old path
 > and slides the champion toward that point. `UnitStopped` also stops it, but puts it
 > there at once, turns it the way the message says, and brings no `WaypointAck`.
-> Neither ends a swing or a cast.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.133 -->
 
@@ -536,7 +535,56 @@ sends back.
 > of one point, the place where the server has it. A client drops the old path
 > and slides the champion toward that point. `UnitStopped` also stops it, but puts it
 > there at once, turns it the way the message says, and brings no `WaypointAck`.
-> Neither ends a swing or a cast.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61 -->
+
+> **In 0.9.25.24–1.0.0.60**
+>
+> An order to stop (`MoveOrder` kind 10) or to hold (kind 1) asks for no walk.
+> Its target is where the client draws the champion. The champion walks on until
+> an answer arrives.
+>
+> A server SHOULD answer it with a `WaypointGroup` that gives the champion a path
+> of one point, the place where the server has it. A client drops the old path
+> and slides the champion toward that point. `UnitStopped` also stops it, but puts it
+> there at once, turns it the way the message says, and brings no `WaypointAck`.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> An order to hold (`MoveOrder` kind 1) asks for no walk. Its target is where the
+> client draws the champion. The champion walks on until an answer arrives.
+>
+> A server SHOULD answer it with a `Path` of one point, the place where the server
+> has the champion. A client drops the old path and slides the champion to that
+> point. `UnitStopped` also stops it, but puts it there at once and turns it the way
+> the message says.
+>
+> Neither ends the wind-up of a swing or a cast. A `Path` that follows a
+> `UnitStopped` ends what is left of one after its wind-up, and an emote.
+
+<!-- holds from 1.0.0.132 up to 5.1.0.0 -->
+
+> **In 1.0.0.132–4.21**
+>
+> Neither answer ends a swing or a cast.
+
+<!-- holds from 1.0.0.74 up to 1.0.0.75, from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.74, 1.0.0.96, 1.0.0.110, 1.0.0.126**
+>
+> Neither answer ends the wind-up of a swing or a cast. A path given to a unit that
+> stands ends what is left of one after its wind-up, unless the spell's own data
+> forbids it. `UnitStopped` does not.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.61, from 1.0.0.86 up to 1.0.0.87 -->
+
+> **In 0.9.25.24–1.0.0.60, 1.0.0.86**
+>
+> Neither answer ends the wind-up of a swing or a cast. A path ends what is left of
+> one after its wind-up, unless the spell's own data forbids it, and an emote.
+> `UnitStopped` does not.
 
 <!-- holds from 0.9.25.24 up to 1.0.0.61 -->
 
@@ -620,16 +668,16 @@ sends back.
 > Where its player has movement prediction on, a client starts its champion
 > toward the point it asked for, and puts it back where the server last had it if no path arrives.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.379 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > A path carried by `WaypointGroupAtSpeed` cannot be overridden by the player's
 > orders.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > Where its player has movement prediction on, a client starts its champion
 > toward the point it asked for. Where no path arrives, the champion stops about 125 units ahead of where the server last placed it, or at the point where that is nearer, and stays there.

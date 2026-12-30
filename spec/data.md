@@ -152,9 +152,9 @@ every map.
 > A client leaves out a line of `room.dsc` whose file name, without its extension, is exactly the name of an object of `MapObjects.mob`, described below. An object of that file stands at the position in its record, without the offset `CFG/ObjectCFG.cfg` gives under its name.
 
 <!-- holds from 3.13.0.399 up to 3.14.0.700,
-     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 3.13, 4.17, 4.20**
+> **In 3.13, 4.17, 4.20–4.21**
 >
 > Each object's file is `.sco` as text, giving its name on its `Name=` line, or
 > `.SCB` as binary, holding its name in its header. Where both exist, a client
@@ -367,9 +367,9 @@ before them where the first version number is 3.
 
 [The ground grid](#the-ground-grid) gives its layout.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17, 4.20**
+> **In 4.17, 4.20–4.21**
 >
 > Map 8 has a second grid, `LEVELS/Map8/AIPathASCENSION.aimesh_ngrid`. A client
 > walks units on that one where the first `VersionSync` it receives has
@@ -655,9 +655,9 @@ byte.
 The names a server reads from the [inibin](#inibin-files) files, and what stands
 for a figure no file gives. A figure can be a number or the same number as text.
 
-<!-- holds from 1.0.0.86 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.97 -->
 
-> **In 1.0.0.86, 1.0.0.96**
+> **In 0.8.13.26–1.0.0.96**
 >
 > Where a file is found beside the one a client asks for, or in the folder
 > `defaults` within its folder, a figure comes from the first of these that has
@@ -668,9 +668,9 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > 3. the `.ini` in `defaults`;
 > 4. the default below.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.20**
+> **In 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.17, 4.20–4.21**
 >
 > Where a file is found beside the one a client asks for, or in the folder
 > `defaults` within its folder, a figure comes from the first of these that has
@@ -682,9 +682,9 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > 4. the `.inibin` in `defaults`;
 > 5. the default below.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.10, 3.13, 4.20**
+> **In 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.10, 3.13, 4.20–4.21**
 >
 > A name a file gives twice counts the first time.
 
@@ -772,9 +772,9 @@ for a figure no file gives. A figure can be a number or the same number as text.
 >
 > Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
 
-<!-- holds from 1.0.0.58 up to 1.0.0.61 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
 
-> **In 1.0.0.58–1.0.0.60**
+> **In 1.0.0.25–1.0.0.60**
 >
 > In the section `Data` of a character's file:
 >
@@ -945,9 +945,9 @@ for a figure no file gives. A figure can be a number or the same number as text.
 >
 > Each attack but the first also has its own `AttackDelayOffsetPercent` and `AttackDelayCastOffsetPercent`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackDelayOffsetPercent`.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
 
-> **In 1.0.0.140**
+> **In 1.0.0.132–1.0.0.140**
 >
 > In the section `Data` of a character's file:
 >
@@ -1480,9 +1480,9 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > | Dodge                                  | `FlatDodgeMod`, a fraction                                  | none                                                               |
 > | Experience                             | none                                                        | `PercentEXPBonus`                                                  |
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.141 -->
 
-> **In 1.0.0.140**
+> **In 1.0.0.132–1.0.0.140**
 >
 > In the section `Data` of an item's file:
 >
@@ -1934,9 +1934,9 @@ for a figure no file gives. A figure can be a number or the same number as text.
 >
 > These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `IsToggleSpell`, `ApplyAttackDamage`.
 
-<!-- holds from 1.0.0.58 up to 1.0.0.75 -->
+<!-- holds from 1.0.0.25 up to 1.0.0.75 -->
 
-> **In 1.0.0.58–1.0.0.74**
+> **In 1.0.0.25–1.0.0.74**
 >
 > In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 5 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
 >
@@ -2033,6 +2033,37 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > | `MissileAccel`                                    | 0              | how much faster it flies each second                                                     |
 > | `MissileMinSpeed`, `MissileMaxSpeed`              | `MissileSpeed` | the limits of that                                                                       |
 > | `MissileFixedTravelTime`                          | 0              | above 0, how many seconds it flies, whatever the distance                                |
+> | `Effect1Level0Amount` to `Effect5Level6Amount`    | 0              | the amounts of its effects 1 to 5 at each level                                          |
+> | `Coefficient`, `Coefficient2`                     | 0              | the share of ability power, or of another figure, it adds                                |
+> | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0        | how it is aimed, what kind of cast it is, and what it can be aimed at                    |
+>
+> Of `Flags`, a spell with none of 1024, 2048 and 16384 set counts as having all three, and one with none of 4096, 32768, 65536 and 131072 as having the last three.
+>
+> These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `IsToggleSpell`, `ApplyAttackDamage`.
+
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
+
+> **In 1.0.0.132**
+>
+> In the section `SpellData` of a spell's or an attack's file. A name marked † also stands with a level from 1 to 6 after it, as in `Cooldown3`, and that level's figure is the plain one where no such name is given:
+>
+> | Name                                              | Default        | What it is                                                                               |
+> | ------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------- |
+> | `Cooldown`†                                       | 10             | seconds                                                                                  |
+> | `ManaCost1` to `ManaCost6`                        | 0              | its cost at each level; there is no plain `ManaCost`                                     |
+> | `CastRange`†                                      | 400            | how far it is cast; 1 or less counts as 1                                                |
+> | `CastRadius`, `CastRadiusSecondary`               | 0              | the area it covers                                                                       |
+> | `CastConeDistance`, `CastConeAngle`               | 400, 45        | a cone's length and its angle in degrees                                                 |
+> | `LineWidth`                                       | 0              | how wide a line is                                                                       |
+> | `BounceRadius`                                    | 450            | how far off it finds its next target                                                     |
+> | `ChannelDuration`†                                | 0              | seconds it is channelled                                                                 |
+> | `StartCooldown`                                   | 0              | seconds before its first cast                                                            |
+> | `DelayCastOffsetPercent`, `DelayTotalTimePercent` | 0              | its wind-up lasts 0.5 × (1 + the first) seconds, and the whole cast 2 × (1 + the second) |
+> | `MissileSpeed`                                    | 500            | world units a second, from 0 to 5000                                                     |
+> | `MissileAccel`                                    | 0              | how much faster it flies each second                                                     |
+> | `MissileMinSpeed`, `MissileMaxSpeed`              | `MissileSpeed` | the limits of that                                                                       |
+> | `MissileFixedTravelTime`                          | 0              | above 0, how many seconds it flies, whatever the distance                                |
+> | `MissileLifetime`                                 | 0              | seconds it lasts                                                                         |
 > | `Effect1Level0Amount` to `Effect5Level6Amount`    | 0              | the amounts of its effects 1 to 5 at each level                                          |
 > | `Coefficient`, `Coefficient2`                     | 0              | the share of ability power, or of another figure, it adds                                |
 > | `TargettingType`, `CastType`, `Flags`             | 1, 0, 0        | how it is aimed, what kind of cast it is, and what it can be aimed at                    |

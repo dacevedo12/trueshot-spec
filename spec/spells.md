@@ -84,9 +84,9 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 >
 > A spell that `SpellInSlot` changes starts at level 1, so where its rank is another, a server MUST send `SpellUpgraded` after it.
 
-<!-- holds from 3.8.0.226 up to 3.9.0.491, from 4.9.0.239 up to 4.10.0.369, from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 3.8.0.226 up to 3.9.0.491, from 4.9.0.239 up to 4.10.0.369, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 3.8, 4.9, 4.17–4.20**
+> **In 3.8, 4.9, 4.17–4.21**
 >
 > `Loadout` ends the cooldowns of the summoner spells too, so a server MUST send
 > their `SpellCooldown` after it.
@@ -113,9 +113,9 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 1.0.0.110 up to 1.0.0.111,
      from 1.0.0.126 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 1.0.0.110, 1.0.0.126–3.13, 4.4, 4.17–4.20**
+> **In 0.8.13.26–0.9.22.13, 1.0.0.110, 1.0.0.126–3.13, 4.4, 4.17–4.21**
 >
 > A client casts nothing for a casting record whose `size` differs from the bytes it takes.
 
@@ -140,9 +140,9 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 > A client fails on a casting record whose `size` differs from the bytes it takes, and a server MUST NOT send one.
 
 <!-- holds from 1.0.0.126 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–3.13, 4.4, 4.17–4.20**
+> **In 1.0.0.126–3.13, 4.4, 4.17–4.21**
 >
 > The casting record names the spell by the hash of its name, and a client
 > casts
@@ -155,9 +155,9 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 >
 > The casting record names the spell by the hash of its name.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.379 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > `SpellCastAnswer` is both the answer to the client that asked and what every client sees of the cast; there is nothing else to send it.
 
@@ -173,9 +173,9 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 >
 > `ItemAdded` puts the item's spell in its slot at level 1, and `Loadout` both summoner spells at level 1. The castable bit of each starts clear, and a server sets it.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > A client applies the cost and the cooldown only where the record names the caster. As the cast lets go, a client starts the slot's cooldown from the record, where that is longer than what remains, shows the record's cost as spent, and launches the record's missile itself. It shows none for a basic attack, nor where the slot's spell is toggled on at that moment. The caster's mana changes only as replication states it. A cast the client takes also places the caster at the record's launch point, unless the record's `overrideCastPosition` is set, so a server sends where the caster stands. A client lets its player cast from a slot only where the spell in it has a level above zero, its castable bit is set, it is off cooldown, its cost is within the champion's mana, and the champion's action state allows casting.
 >
@@ -184,9 +184,9 @@ A client asks to cast from one of its champion's slots with `CastSpell`, at a po
 > to the launch point only where it stands more than 400 units from it, and
 > otherwise moves there.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A spell in slots 45 to 63 needs no level. Some spells' own data has a client start no cooldown for them.
 
@@ -319,15 +319,15 @@ A client asks to put a point into a spell with `UpgradeSpell`.
 > whatever the spell's level and the points left.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.21.0.379 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 3.10, 3.13, 4.4–4.20**
+> **In 3.10, 3.13, 4.4–4.21**
 >
 > A client asks only where the champion has a point to spend, is of the level the slot requires, and the spell is below its highest level.
 
-<!-- holds from 3.10.0.237 up to 4.21.0.379 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.20**
+> **In 3.10–4.21**
 >
 > A request a server never answers leaves the level as it was and the point spent, until the next `SpellUpgraded` or `LevelUp`.
 
@@ -556,6 +556,12 @@ A missile is named by its own id.
 > **In 4.17–4.20**
 >
 > A missile that circles ends as the lifetime in its data runs out. Where the data gives none, it ends on `DestroyMissile`, as it has hit as many units as its data allows, or as something that blocks missiles stops it.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> A missile ends as the lifetime in its data runs out. Where the data gives none, it ends on `DestroyMissile`, as it has hit as many units as its data allows at the spell's level, or as it meets terrain where its data has terrain stop it.
 
 <!-- holds from 3.14.0.700 up to 4.11.0.386 -->
 

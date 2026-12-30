@@ -1076,9 +1076,9 @@ numbered from 0.
 > | 3     | 14       | Kills taken from no side                                                                               | counted  |
 > | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | counted  |
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 4.4**
+> **In 4.4, 4.21**
 >
 > | Group | Bits     | Value                                                                                                                                    | Shape    |
 > | ----- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------- | -------- |
@@ -2078,9 +2078,9 @@ numbered from 0.
 >
 > A later unit of the other sort carries its resource values after the last row of the other group: as group 3 bits 6 and 7 where the first unit carried them in group 1, and as group 1 bits 20 and 21 the other way round.
 
-<!-- holds from 3.11.0.306 up to 4.21.0.379 -->
+<!-- holds from 3.11.0.306 up to 5.1.0.0 -->
 
-> **In 3.11–4.20**
+> **In 3.11–4.21**
 >
 > A later unit of the other sort carries its resource values after the last row of the other group: as group 3 bits 6 and 7 where the first unit carried them in group 1.
 
@@ -2464,6 +2464,12 @@ numbered from 0.
 >
 > The values for which slots a champion can cast from (group 0 bits 2 to 5) start with slots 0 to 3 and both summoner spells' slots clear, and a client casts from none that is clear. A server MUST state them before a champion can cast.
 
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> The values for which slots a champion can cast from (group 0 bit 2 for slots 0 to 31, and bit 3 for the slots from 32) start with every slot clear, and a client casts from none that is clear. A server MUST state them before a champion can cast.
+
 <!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
 > **In 1.0.0.126–4.21**
@@ -2539,9 +2545,9 @@ numbered from 0.
 > `GoldGained` grants no gold.
 
 <!-- holds from 3.10.0.237 up to 3.11.0.306,
-     from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 3.10, 4.17–4.20**
+> **In 3.10, 4.17–4.21**
 >
 > `GoldGained` grants no gold: a champion's gold in hand follows its batches.
 
@@ -2576,6 +2582,36 @@ A level gained is `LevelUp`.
 > **In 1.0.0.61–4.21**
 >
 > A server sets a champion's tallies with `ChampionStats`.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A client sends `StatsRequest` each time its player opens the scoreboard, and a server answers with `ChampionStats`. A client shows its scoreboard at once with the tallies it holds, and asks no more until its player opens it again.
+
+<!-- holds from 1.0.0.126 up to 4.5.0.260 -->
+
+> **In 1.0.0.126–4.4**
+>
+> A client with a champion sends `StatsRequest` each time its player opens the scoreboard, and again 2 seconds after the latest `ChampionStats` while the scoreboard stays open. A server answers with `ChampionStats`. A client shows its scoreboard at once with the tallies it holds, and where no `ChampionStats` comes, asks no more until its player opens it again.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A client with a champion sends `StatsRequest` as `StartGame` puts it in play, and each time its player opens the scoreboard. A server answers with `ChampionStats`. A client shows its scoreboard at once with the tallies it holds, and asks no more until its player opens it again.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> A client with a champion sends `StatsRequest` as `StartGame` puts it in play, each time its player opens the scoreboard, and again 2 seconds after the latest `ChampionStats` while the scoreboard stays open. A server answers with `ChampionStats`. A client shows its scoreboard at once with the tallies it holds, and where no `ChampionStats` comes, asks no more until its player opens it again.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> A client with a champion sends `StatsRequest` as play starts, each time its player opens the scoreboard, and again shortly after a `ChampionStats` that arrives while the scoreboard is open. A server answers with `ChampionStats`. A client shows its scoreboard at once with the tallies it holds, and where no `ChampionStats` comes, asks no more until its player opens it again.
 
 <!-- holds from 1.0.0.103 up to 1.0.0.111 -->
 

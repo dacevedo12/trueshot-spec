@@ -107,9 +107,9 @@ start.
 >
 > `CampCleared` also sets when the camp fills again.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 4.17**
+> **In 4.17, 4.21**
 >
 > `CampCleared` sets when the camp fills again only where the message names a
 > timer.
@@ -161,9 +161,9 @@ start.
 > A client acts on `TeamScore` once its game screen is up, whatever the mode.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.4, 4.17–4.20**
+> **In 4.4, 4.17–4.21**
 >
 > Everything a client shows of a capture point (who holds it, where it stands, how far it is taken) comes from the unit `CapturePointChanged` binds it to, so a server hands a point over by changing the unit's side and moves it toward capture by changing the unit's resource.
 
@@ -173,9 +173,9 @@ start.
 >
 > Everything a client shows of a capture point (who holds it, where it stands, how far it is taken) comes from the unit `CapturePointChanged` binds it to.
 
-<!-- holds from 4.4.0.1858 up to 4.21.0.379 -->
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 4.4–4.20**
+> **In 4.4–4.21**
 >
 > A client shows the points and the score on a panel only where `VersionSync`
 > names the mode ODIN, and only once `CapturePointChanged` has named one point.
@@ -208,9 +208,9 @@ start.
 >
 > A client whose player, dead, picks one of those points sends `RespawnPointChosen`.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > A client never acts on `RespawnPoint`.
 

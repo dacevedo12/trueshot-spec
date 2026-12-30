@@ -253,9 +253,9 @@ A player is known by a player id.
 > `CreateTurret` creates nothing.
 
 <!-- holds from 1.0.0.132 up to 1.0.0.133, from 3.10.0.237 up to 3.11.0.306,
-     from 3.13.0.399 up to 3.14.0.700, from 4.17.0.233 up to 4.18.0.271 -->
+     from 3.13.0.399 up to 3.14.0.700, from 4.17.0.233 up to 4.18.0.271, from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 1.0.0.132, 3.10, 3.13, 4.17**
+> **In 1.0.0.132, 3.10, 3.13, 4.17, 4.21**
 >
 > A server MUST send that `Registered` before any create message, because a client given a create message before it has its own client id stops.
 
@@ -764,9 +764,25 @@ Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says 
 >
 > No message removes a champion.
 
-<!-- holds from 1.0.0.58 up to 3.04.0.78 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
-> **In 1.0.0.58–3.03**
+> **In 0.8.13.26–0.9.22.13**
+>
+> How each kind of unit leaves a client's world once it dies:
+>
+> | Kind                       | Removed                                                        |
+> | -------------------------- | -------------------------------------------------------------- |
+> | Champion                   | not by its death; it is held                                   |
+> | Minion, monster, pet, ward | by the client, once it has been dead for more than 4 seconds   |
+> | Turret                     | by the client, 1.2 seconds after its death; its building stays |
+> | Inhibitor, nexus           | never; `BuildingDied` plays its death                          |
+>
+> These times count from the moment the client takes the death, in real seconds:
+> neither the game's speed nor a pause changes them.
+
+<!-- holds from 0.9.25.24 up to 3.04.0.78 -->
+
+> **In 0.9.25.24–3.03**
 >
 > How each kind of unit leaves a client's world once it dies:
 >
@@ -908,9 +924,9 @@ Leaving a client's sight removes nothing; [Vision](vision.md#losing-sight) says 
 >
 > A unit killed by `ForceDeath` does not start that wait, and is held.
 
-<!-- holds from 1.0.0.96 up to 1.0.0.97, from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 1.0.0.96 up to 1.0.0.97, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 1.0.0.96, 4.17–4.20**
+> **In 1.0.0.96, 4.17–4.21**
 >
 > A new `SpawnPet` for an owner kills that owner's earlier pet where it still
 > lives.
@@ -1048,9 +1064,9 @@ whose own definition says what it does for one.
 >
 > A server MUST NOT name, in a group, a unit the client does not yet hold.
 
-<!-- holds from 1.0.0.126 up to 4.21.0.379 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.126–4.20**
+> **In 1.0.0.126–4.21**
 >
 > `RegionRemoved` for a region a client does not hold does nothing.
 
@@ -1175,9 +1191,9 @@ whose own definition says what it does for one.
 > A client fails on a `RegionMoved` naming a region it does not hold, one whose
 > lifetime has run out included, and a server MUST NOT send one.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A client ignores a `RegionMoved` naming a region it does not hold, one whose lifetime has run out included.
 

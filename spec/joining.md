@@ -169,9 +169,9 @@ A client's first payload is `Register`, on the registration channel.
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17–4.20**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.96, 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17–4.21**
 >
 > A client waits 30 seconds for the `Registered` naming its own player id. Then it offers its player to wait another 30 seconds or to give up, and leaves on giving up.
 
@@ -182,9 +182,9 @@ A client's first payload is `Register`, on the registration channel.
 > A client goes by the pairs `Registered` gives it, of a client id and a player
 > id, for names, sides and loading cards.
 
-<!-- holds from 3.10.0.237 up to 4.18.0.271 -->
+<!-- holds from 3.10.0.237 up to 4.18.0.271, from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 3.10–4.17**
+> **In 3.10–4.17, 4.21**
 >
 > The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
 
@@ -195,9 +195,9 @@ A client's first payload is `Register`, on the registration channel.
 > The first `Registered` for a client id stands, and a later one for the same client id changes nothing, save that one naming the client's own player id always gives the client that client id as its own.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.4, 4.17–4.20**
+> **In 4.4, 4.17–4.21**
 >
 > A client goes by the pairs `Registered` gives it, of a client id and a player
 > id, for names, sides and loading cards. It takes a `Registered` whenever it
@@ -289,6 +289,13 @@ further.
 > With `agreement.buildMatches` clear, the client shows its player its own
 > version text beside the one the message carries, and ends.
 
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> With `buildMatches` clear, the client shows its player its own version text beside
+> the one the message carries, and ends. It never compares the two itself.
+
 <!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
 > **In 3.10–4.21**
@@ -359,9 +366,9 @@ further.
 > A server answers `JoinSide` with one `Roster`, then a `SeatName` and a `SeatChampion` for each seat a player holds.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260,
-     from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.4, 4.17–4.20**
+> **In 4.4, 4.17–4.21**
 >
 > Every seat a player holds needs its place in `Roster`, its `SeatName` and its
 > `SeatChampion`; a client shows a seat it lacks them for as an empty card. A
@@ -418,11 +425,17 @@ further.
 >
 > A client reports how far loading has got with `LoadingProgress`, repeatedly through loading, and about every half second between `ClientReady` and `StartGame`. It waits for `StartGame` without limit while its connection lasts.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > A client waits for `StartGame` without limit while its connection lasts.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> A client reports how far loading has got with `LoadingProgress`, repeatedly through loading, and about every 0.4 seconds between `ClientReady` and `StartGame`.
 
 <!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61,
      from 1.0.0.74 up to 1.0.0.87, from 1.0.0.96 up to 1.0.0.97,
@@ -477,9 +490,9 @@ No client's loading waits on another seat's.
 >
 > A client writes all ones where its player id goes in `LoadingProgress`.
 
-<!-- holds from 1.0.0.96 up to 3.13.0.399, from 3.14.0.700 up to 4.21.0.379 -->
+<!-- holds from 1.0.0.96 up to 3.13.0.399, from 3.14.0.700 up to 5.1.0.0 -->
 
-> **In 1.0.0.96–3.12, 3.14–4.20**
+> **In 1.0.0.96–3.12, 3.14–4.21**
 >
 > The loading screen shows a card for each player: it takes its place on the
 > screen from the place of the player's seat in the `Roster`, and its name from
@@ -529,9 +542,9 @@ No client's loading waits on another seat's.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141,
      from 3.03.0.198 up to 3.04.0.78, from 3.10.0.237 up to 3.11.0.306,
-     from 4.4.0.1858 up to 4.21.0.379 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 1.0.0.126, 1.0.0.140, 3.03, 3.10, 4.4–4.20**
+> **In 1.0.0.126, 1.0.0.140, 3.03, 3.10, 4.4–4.21**
 >
 > The registration answers (`Registered`) pair each player with a client id, and the latest `SeatLoadProgress` for that client gives the card its progress and, on the client's own card only, its ping. The first `SeatLoadProgress` after the player's `SeatChampion` sets the card up: its portrait and the champion's name, from that `SeatChampion`'s champion and skin, then everything else from the `VersionSync` seat whose player id the `SeatLoadProgress` names. A card with no `SeatChampion` yet shows a black portrait, and one with no registration or no `SeatLoadProgress` yet says it is not connected. A later `SeatChampion` does not change a card already set up.
 
@@ -559,9 +572,9 @@ No client's loading waits on another seat's.
 > `LoadingProgress`, in the low four bytes with zeros above.
 
 <!-- holds from 3.10.0.237 up to 3.13.0.399,
-     from 4.4.0.1858 up to 4.21.0.379 -->
+     from 4.4.0.1858 up to 5.1.0.0 -->
 
-> **In 3.10–3.12, 4.4–4.20**
+> **In 3.10–3.12, 4.4–4.21**
 >
 > The loading screen picks the card a `SeatLoadProgress` updates by the client id it carries, not by its player id.
 
@@ -628,9 +641,9 @@ No client's loading waits on another seat's.
 > the enemy badge, each drawn where it is one of the badges the client's own
 > data names.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > From the `VersionSync` seat a card takes the two summoner spells, each drawn
 > as its icon, the profile icon, and the standing, drawn as a frame over the
@@ -726,9 +739,9 @@ No client's loading waits on another seat's.
 > `GameEnded`, and keeps nothing it drops for later. A server MUST NOT send any
 > of the spawn run before `CharacterSelected` arrives.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > Just before `CharacterSelected`, a client sends a `LoadingProgress` at 100
 > with its loaded bit set.
@@ -950,9 +963,9 @@ own client id, and `SpawnEnd`.
      from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141,
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306,
-     from 4.17.0.233 up to 4.21.0.379 -->
+     from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.17–4.20**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86–1.0.0.96, 1.0.0.110–1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.17–4.21**
 >
 > A client sends `ClientReady` as soon as `SpawnEnd` arrives.
 
@@ -1011,5 +1024,11 @@ own client id, and `SpawnEnd`.
 > **In 4.20**
 >
 > Between `ClientReady` and `StartGame` a client acts on every message as it does in play, in the order they arrive, save that it shows nothing for `PlayerDisconnected`. A `StartGame` arriving once play has begun changes nothing.
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> Between `ClientReady` and `StartGame` a client acts on every message as it does in play, in the order they arrive, save that it drops `Chat` and shows nothing for `PlayerDisconnected`. A `StartGame` arriving once play has begun changes nothing.
 
 <!-- messages -->
