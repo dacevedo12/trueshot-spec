@@ -101,7 +101,7 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 
 > **In 4.17–4.20**
 >
-> `EnterSight` states the unit's shields and looks and, for any unit but a turret or a marker,
+> `EnterSight` states the unit's shields and looks and, for any unit but a turret, a follower or a marker,
 > where it stands or which path it walks, and nothing of its health or
 > resource. For an inhibitor, a nexus or an active prop a client reads nothing after the
 > messages carried.
@@ -345,12 +345,18 @@ A region is a patch of ground with sight of its own.
 > A region of the player's side has a client uncover its map there, whether or
 > not `grantSight` is set. A region reveals no hidden unit.
 
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> A region that follows a unit the client holds has it uncover the map only while that unit is in sight and alive, and never for a unit of side 300.
+
 <!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
 > **In 4.20–4.21**
 >
 > A region of the player's side has a client uncover its map there. One that
-> follows a unit the client holds does so only while that unit is in sight, and
+> follows a unit the client holds does so only while that unit is in sight and alive, and
 > never for a unit of side 300. A region reveals no hidden unit.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 3.14.0.700,

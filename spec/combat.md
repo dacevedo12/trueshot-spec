@@ -124,9 +124,9 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > Where the unit's inibin gives both `AttackTotalTime` and `AttackCastTime` above 0, those stand in place of the three: d is the total over 1.6, less 1; c is the cast time over the total, less 0.3; and r is 1. A cast time longer than the total counts as the total. A further attack has its own pair under its label, and takes what the first attack comes to where it has none.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
 > The swing starts as its `Attack` arrives, moved by the timing the message carries, which changes neither length.
 

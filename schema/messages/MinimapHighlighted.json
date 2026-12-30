@@ -255,7 +255,7 @@
         {
           "name": "element",
           "type": "u8",
-          "note": "Which part of the minimap blinks. A client acts on it only once its interface exists and it knows its own champion. What each value names is not recorded."
+          "note": "Which part of the minimap blinks; a server sends 0, its camera button. A client acts only once its interface exists and it knows its own champion. Any other value has no defined effect."
         }
       ]
     },

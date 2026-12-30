@@ -2595,21 +2595,15 @@ A level gained is `LevelUp`.
 >
 > A client with a champion sends `StatsRequest` each time its player opens the scoreboard, and again 2 seconds after the latest `ChampionStats` while the scoreboard stays open. A server answers with `ChampionStats`. A client shows its scoreboard at once with the tallies it holds, and where no `ChampionStats` comes, asks no more until its player opens it again.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
-
-> **In 4.17**
->
-> A client with a champion sends `StatsRequest` as `StartGame` puts it in play, and each time its player opens the scoreboard. A server answers with `ChampionStats`. A client shows its scoreboard at once with the tallies it holds, and asks no more until its player opens it again.
-
 <!-- holds from 4.20.0.315 up to 4.21.0.379 -->
 
 > **In 4.20**
 >
 > A client with a champion sends `StatsRequest` as `StartGame` puts it in play, each time its player opens the scoreboard, and again 2 seconds after the latest `ChampionStats` while the scoreboard stays open. A server answers with `ChampionStats`. A client shows its scoreboard at once with the tallies it holds, and where no `ChampionStats` comes, asks no more until its player opens it again.
 
-<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.21.0.379 up to 5.1.0.0 -->
 
-> **In 4.21**
+> **In 4.17, 4.21**
 >
 > A client with a champion sends `StatsRequest` as play starts, each time its player opens the scoreboard, and again shortly after a `ChampionStats` that arrives while the scoreboard is open. A server answers with `ChampionStats`. A client shows its scoreboard at once with the tallies it holds, and where no `ChampionStats` comes, asks no more until its player opens it again.
 

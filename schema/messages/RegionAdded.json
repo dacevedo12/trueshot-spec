@@ -1162,7 +1162,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "What it names is not recorded. A server sends zero."
+          "note": "The unit whose player alone the region is for, or zero for none. A client does nothing with it. A server sends a region for one player to that player only."
         }
       ],
       "note": "A region stands where the message places it; RegionAttached places one that follows a unit."
@@ -1245,7 +1245,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "What it names is not recorded. A server sends zero."
+          "note": "The unit whose player alone the region is for, or zero for none. A client does nothing with it. A server sends a region for one player to that player only."
         }
       ],
       "note": "A region stands where the message places it; RegionAttached places one that follows a unit."
@@ -1328,7 +1328,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "What it names is not recorded. A server sends zero."
+          "note": "The unit whose player alone the region is for, or zero for none. A client does nothing with it. A server sends a region for one player to that player only."
         }
       ],
       "note": "A region stands where the message places it; RegionAttached places one that follows a unit."
@@ -1411,7 +1411,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "What it names is not recorded. A server sends zero."
+          "note": "The unit whose player alone the region is for, or zero for none. A client does nothing with it. A server sends a region for one player to that player only."
         }
       ],
       "note": "A region stands where the message places it; RegionAttached places one that follows a unit."
@@ -1495,7 +1495,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "What it names is not recorded. A server sends zero."
+          "note": "The unit whose player alone the region is for, or zero for none. A client does nothing with it. A server sends a region for one player to that player only."
         }
       ],
       "note": "A region stands where the message places it; RegionAttached places one that follows a unit. Each message adds a region of its own, beside any the client already holds, even one that matches it or carries the same marker."

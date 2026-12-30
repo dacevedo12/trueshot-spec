@@ -946,7 +946,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "What it names is not recorded. A server sends zero."
+          "note": "The unit the region follows. A client does nothing with it."
         }
       ]
     },
@@ -1019,7 +1019,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "What it names is not recorded. A server sends zero."
+          "note": "The unit the region follows. A client does nothing with it."
         }
       ]
     },
@@ -1092,7 +1092,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "What it names is not recorded. A server sends zero."
+          "note": "The unit the region follows. A client does nothing with it."
         }
       ]
     },
@@ -1165,7 +1165,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "What it names is not recorded. A server sends zero."
+          "note": "The unit the region follows. A client does nothing with it."
         }
       ]
     },
@@ -1238,7 +1238,7 @@
         {
           "name": "otherExtra",
           "type": "u32",
-          "note": "What it names is not recorded. A server sends zero."
+          "note": "The unit the region follows. A client does nothing with it."
         }
       ],
       "note": "Each message adds a region of its own, beside any the client already holds, even one that matches it."

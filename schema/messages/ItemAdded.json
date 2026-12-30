@@ -472,7 +472,7 @@
         {
           "name": "activate",
           "type": "u8",
-          "note": "What this carries is not recorded. Where it is not zero, a client refreshes the slot and, where the slot holds an item, sends RemoveItem for it with sell clear; a server sends zero."
+          "note": "Nonzero has the client use the item as it arrives: it sends CastSpell for it where it can, and then RemoveItem with sell clear where the slot still holds it."
         }
       ],
       "note": "A client takes an item's charges from the item's own data. A server sends it for units no player is buying for as well."

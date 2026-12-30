@@ -654,7 +654,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height, in world units."
+          "note": "Its height, in world units. A client draws the unit at the height of the ground there, whatever this says."
         },
         {
           "name": "z",
@@ -699,7 +699,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height, in world units."
+          "note": "Its height, in world units. A client draws the unit at the height of the ground there, whatever this says."
         },
         {
           "name": "z",
@@ -744,7 +744,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height, in world units; a client keeps this height rather than the ground's."
+          "note": "Its height, in world units. A client draws the unit at the height of the ground there, whatever this says."
         },
         {
           "name": "z",
@@ -790,7 +790,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height, in world units."
+          "note": "Its height, in world units. A client draws the unit at the height of the ground there, whatever this says."
         },
         {
           "name": "z",
@@ -835,7 +835,7 @@
         {
           "name": "y",
           "type": "f32",
-          "note": "Its height, in world units; a client keeps this height rather than the ground's."
+          "note": "Its height, in world units. A client draws the unit at the height of the ground there, whatever this says."
         },
         {
           "name": "z",

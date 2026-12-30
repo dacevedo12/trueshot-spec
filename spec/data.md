@@ -291,9 +291,9 @@ before them where the first version number is 3.
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.140 up to 1.0.0.141,
      from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78,
      from 3.6.0.388 up to 3.7.0.328, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.96, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.13, 4.4, 4.17, 4.20**
+> **In 1.0.0.96, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A champion begins at its side's spawn point moved by an offset from
 > `DATA/Characters/HeroSpawnOffsets.inibin`, read from the section `Order<n>`
@@ -312,9 +312,9 @@ before them where the first version number is 3.
 
 <!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.6.0.388 up to 3.7.0.328, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.140, 1.0.0.150, 3.6, 3.13, 4.4, 4.17, 4.20**
+> **In 1.0.0.140, 1.0.0.150, 3.6, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > In the section's name, n is how many players and bots the side has.
 
@@ -327,17 +327,17 @@ before them where the first version number is 3.
 <!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,
      from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700,
-     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
+     from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20**
+> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > A champion begun on the spawn point itself faces along +X.
 
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.20**
+> **In 4.20–4.21**
 >
-> `Facing<i>` is in degrees from +X, turning towards -Z, so that 90 faces along -Z. A champion of a side whose map has no spawn point begins at the offset from (0, 0, 0).
+> `Facing<i>` is in degrees from +X, turning towards -Z, so that 90 faces along -Z. A champion of a side whose map has no spawn point has no defined place until a message gives it one.
 
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
@@ -668,9 +668,9 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > 3. the `.ini` in `defaults`;
 > 4. the default below.
 
-<!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 4.17, 4.20–4.21**
+> **In 1.0.0.110, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
 >
 > Where a file is found beside the one a client asks for, or in the folder
 > `defaults` within its folder, a figure comes from the first of these that has
@@ -681,6 +681,12 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > 3. the `.ini` in `defaults`;
 > 4. the `.inibin` in `defaults`;
 > 5. the default below.
+
+<!-- holds from 1.0.0.132 up to 5.1.0.0 -->
+
+> **In 1.0.0.132–4.21**
+>
+> Where either `.ini` is there and neither has the name of a single number with a fraction, the default below counts, not what the `.inibin` in `defaults` gives.
 
 <!-- holds from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.20.0.315 up to 5.1.0.0 -->
 

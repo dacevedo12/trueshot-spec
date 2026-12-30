@@ -551,17 +551,11 @@ A missile is named by its own id.
 >
 > A client flies a missile on its own and ends it as it reaches the unit it was sent at, or the end of its path. It ends one whose caster it does not hold. `MissileHits` plays the strike on each unit it lists, for a missile that flies straight or circles, and ends nothing; `DestroyMissile` ends the missile without a strike.
 
-<!-- holds from 4.17.0.233 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 4.17–4.20**
+> **In 4.17–4.21**
 >
 > A missile that circles ends as the lifetime in its data runs out. Where the data gives none, it ends on `DestroyMissile`, as it has hit as many units as its data allows, or as something that blocks missiles stops it.
-
-<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
-
-> **In 4.21**
->
-> A missile ends as the lifetime in its data runs out. Where the data gives none, it ends on `DestroyMissile`, as it has hit as many units as its data allows at the spell's level, or as it meets terrain where its data has terrain stop it.
 
 <!-- holds from 3.14.0.700 up to 4.11.0.386 -->
 

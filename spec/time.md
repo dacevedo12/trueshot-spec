@@ -348,11 +348,11 @@ which the match began.
 > server that runs a match at other than normal speed MUST send `GameSpeed`
 > with that speed, or those durations run apart from its own. It MUST NOT send a speed of 0: the clock stops, and neither a later `GameSpeed` nor `Resumed` alone starts it again.
 
-<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.21**
+> **In 4.17, 4.20–4.21**
 >
-> `Paused` and then `Resumed` start a stopped game clock again, at the last speed `GameSpeed` gave.
+> `Paused` and then `Resumed` start a stopped game clock again, at the last speed above 0 that `GameSpeed` gave.
 
 <!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
 

@@ -4500,7 +4500,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. It has no effect."
                 },
                 {
                   "name": "category",
@@ -4536,7 +4536,7 @@
             "when": "event",
             "equals": [20, 62]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "The item bought. A client does nothing with it."
         },
         {
           "name": "critical",
@@ -4739,17 +4739,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted. It has no effect."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much. It has no effect."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that made the kill. It has no effect."
             }
           ]
         },
@@ -4983,7 +4983,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. It has no effect."
                 },
                 {
                   "name": "category",
@@ -5019,7 +5019,7 @@
             "when": "event",
             "equals": [20, 62]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "The item bought. A client does nothing with it."
         },
         {
           "name": "critical",
@@ -5222,17 +5222,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted. It has no effect."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much. It has no effect."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that made the kill. It has no effect."
             }
           ]
         },
@@ -5466,7 +5466,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. It has no effect."
                 },
                 {
                   "name": "category",
@@ -5502,7 +5502,7 @@
             "when": "event",
             "equals": [20, 67]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "The item bought. A client does nothing with it."
         },
         {
           "name": "critical",
@@ -5705,17 +5705,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted. It has no effect."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much. It has no effect."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that made the kill. It has no effect."
             }
           ]
         },
@@ -5949,7 +5949,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. It has no effect."
                 },
                 {
                   "name": "category",
@@ -5985,7 +5985,7 @@
             "when": "event",
             "equals": [20, 67]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "The item bought. A client does nothing with it."
         },
         {
           "name": "critical",
@@ -6188,17 +6188,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted. It has no effect."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much. It has no effect."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that made the kill. It has no effect."
             }
           ]
         },
@@ -6435,7 +6435,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. It has no effect."
                 },
                 {
                   "name": "category",
@@ -6471,7 +6471,7 @@
             "when": "event",
             "equals": [20, 67]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "The item bought. A client does nothing with it."
         },
         {
           "name": "critical",
@@ -6674,17 +6674,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted. It has no effect."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much. It has no effect."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that made the kill. It has no effect."
             }
           ]
         },
@@ -6921,7 +6921,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. It has no effect."
                 },
                 {
                   "name": "category",
@@ -6957,7 +6957,7 @@
             "when": "event",
             "equals": [20, 67]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "The item bought. A client does nothing with it."
         },
         {
           "name": "critical",
@@ -7160,17 +7160,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted. It has no effect."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much. It has no effect."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that made the kill. It has no effect."
             }
           ]
         },
@@ -7407,7 +7407,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. It has no effect."
                 },
                 {
                   "name": "category",
@@ -7443,7 +7443,7 @@
             "when": "event",
             "equals": [20, 67]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "The item bought. A client does nothing with it."
         },
         {
           "name": "critical",
@@ -7646,17 +7646,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted. It has no effect."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much. It has no effect."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that made the kill. It has no effect."
             }
           ]
         },
@@ -7900,7 +7900,7 @@
                 {
                   "name": "side",
                   "width": 4,
-                  "note": "What it means is not recorded for this range; a server writes zero."
+                  "note": "The side of the unit it came from: 0 for side 100, 1 for side 200, 2 for side 300. It has no effect."
                 },
                 {
                   "name": "category",
@@ -7933,7 +7933,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "The item bought. A client does nothing with it.",
           "present": {
             "when": "event",
             "equals": [20, 67]
@@ -8140,17 +8140,17 @@
             {
               "name": "share",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The assister's part of the gold for assisting: one over how many champions assisted. It has no effect."
             },
             {
               "name": "gold",
               "type": "f32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "How much gold the kill was worth. What the assister earns is a part of it, and GoldGained tells how much. It has no effect."
             },
             {
               "name": "credited",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "The unit that made the kill. It has no effect."
             }
           ]
         },

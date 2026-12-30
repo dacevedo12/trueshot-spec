@@ -1073,20 +1073,10 @@ against.
 > that it is trying to reconnect, and clears the notice as soon as anything
 > arrives.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.17**
+> **In 4.17, 4.20–4.21**
 >
-> In play a client sends nothing merely to show it is still there. With no input
-> from its player, it sends only its answers to what it is sent (`ClockReply`,
-> `TransientAck`, `WaypointAck`) and its view reports (`Camera`), which go out
-> again until a server answers them
-> ([Ordering](ordering.md#what-a-server-answers)).
-
-<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
-
-> **In 4.20–4.21**
->
-> In play a client sends nothing merely to show it is still there.
+> In play a client sends nothing merely to show it is still there. With no input from its player it sends its answers to what it is sent, its view reports (`Camera`), which go out again until a server answers them ([Ordering](ordering.md#what-a-server-answers)), `StatsRequest` and `CameraLock` as play starts, `GameOptions` as its own champion comes into sight, and a `ZoomReport` where its view goes further out than it allows.
 
 <!-- messages -->
