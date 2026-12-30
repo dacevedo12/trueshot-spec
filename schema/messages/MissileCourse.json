@@ -415,12 +415,12 @@
         {
           "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
           "name": "timeLeft",
@@ -516,12 +516,12 @@
         {
           "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
           "name": "timeLeft",
@@ -618,12 +618,12 @@
         {
           "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
           "name": "timeLeft",
@@ -718,12 +718,12 @@
         {
           "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
           "name": "timeLeft",
@@ -819,12 +819,12 @@
         {
           "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
           "name": "timeLeft",
@@ -920,12 +920,12 @@
         {
           "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
           "name": "timeLeft",
@@ -1021,12 +1021,12 @@
         {
           "name": "gravity",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "How its height accelerates, in units a second squared: a negative value sends it up first and then down onto its target, a positive one the other way, and 0 keeps it straight."
         },
         {
           "name": "turnRate",
           "type": "f32",
-          "note": "What it carries is not recorded for this range."
+          "note": "The most it turns on the ground, in radians a second: 0 keeps it from turning, and a negative value sets no limit."
         },
         {
           "name": "timeLeft",
@@ -1303,13 +1303,13 @@
             {
               "name": "unit",
               "type": "u32",
-              "note": "A unit; what a client does with it is not recorded for this range."
+              "note": "The unit the missile homes on, or zero for none. Without one, or where a client does not hold it, the missile flies to the last point it had."
             },
             {
               "name": "values",
               "type": "array",
               "count": 8,
-              "note": "What they carry is not recorded for this range.",
+              "note": "How it moves, in this order: how far above the unit it aims; the x, y and z it flies to, which the place of the unit replaces; its speed, in units a second; how its height accelerates, in units a second squared, a negative value sending it up first and then down; the most it turns on the ground, in radians a second, 0 for never and a negative value for no limit; and how many seconds it goes on steering, a negative value for no limit.",
               "items": {
                 "name": "value",
                 "type": "f32"
@@ -1318,7 +1318,7 @@
             {
               "name": "last",
               "type": "u32",
-              "note": "What it carries is not recorded for this range."
+              "note": "A client does nothing with it; a server writes zero."
             }
           ]
         }

@@ -1433,7 +1433,7 @@
         {
           "name": "eta",
           "type": "f32",
-          "note": "What it carries is not recorded."
+          "note": "How many seconds the client still expects to load, never below zero."
         },
         {
           "name": "status",

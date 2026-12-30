@@ -1716,12 +1716,12 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "second",
               "width": 1,
-              "note": "What it does is not recorded. A client also sets it itself where kind is 2 and flag is set."
+              "note": "A client uses it only to tell regions apart, and sets it itself where kind is 2 and flag is set. A server writes zero."
             },
             {
               "name": "unused",
@@ -1733,7 +1733,7 @@
         {
           "name": "extra",
           "type": "u32",
-          "note": "What it does is not recorded. A region that differs from one already held only here is added as a new one. A server writes zero."
+          "note": "The one unit the region reveals, or zero where it reveals all. A client uses it only to tell regions apart."
         },
         {
           "name": "otherExtra",
@@ -1790,7 +1790,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "second",
@@ -1862,7 +1862,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "second",
@@ -1934,7 +1934,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "second",
@@ -2007,7 +2007,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "second",
@@ -2079,7 +2079,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "unused",
@@ -2138,7 +2138,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "unused",
@@ -2210,7 +2210,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "unused",
@@ -2283,7 +2283,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "unused",
@@ -2357,7 +2357,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "unused",
@@ -2430,7 +2430,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "unused",
@@ -2724,7 +2724,7 @@
             {
               "name": "flag",
               "width": 1,
-              "note": "What this changes on a client is not recorded."
+              "note": "Whether the region reveals hidden units. A client does not act on it, and only takes a region that differs here as another one."
             },
             {
               "name": "unused",

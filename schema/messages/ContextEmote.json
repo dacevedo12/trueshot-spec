@@ -50,7 +50,7 @@
         {
           "name": "flags",
           "type": "u8",
-          "note": "Flags; what they mean is not recorded."
+          "note": "A client does nothing with it; a server writes zero."
         }
       ]
     },
@@ -75,7 +75,7 @@
         {
           "name": "flags",
           "type": "u8",
-          "note": "Flags; what they mean is not recorded."
+          "note": "A client does nothing with it; a server writes zero."
         }
       ]
     },
@@ -100,7 +100,7 @@
         {
           "name": "flags",
           "type": "u8",
-          "note": "Flags; what they mean is not recorded."
+          "note": "A client does nothing with it; a server writes zero."
         }
       ]
     },
@@ -186,7 +186,7 @@
         {
           "name": "flags",
           "type": "u8",
-          "note": "Flags; what they mean is not recorded.",
+          "note": "A client does nothing with it; a server writes zero.",
           "selector": {
             "bit": 3,
             "width": 3,

@@ -15350,7 +15350,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "The item bought. A client does nothing with it.",
           "present": {
             "when": "event",
             "equals": [24, 76]
@@ -19777,7 +19777,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect.",
           "present": {
             "when": "event",
             "equals": [24, 76, 122, 123]
@@ -20450,7 +20450,7 @@
             "when": "event",
             "equals": [24, 76, 122, 123]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "For altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect."
         },
         {
           "name": "critical",
@@ -21117,7 +21117,7 @@
             "when": "event",
             "equals": [24, 76, 78, 122, 123]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "For altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect."
         },
         {
           "name": "critical",
@@ -21822,7 +21822,7 @@
             "when": "event",
             "equals": [24, 76, 78, 122, 123]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "For altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect."
         },
         {
           "name": "critical",
@@ -22489,7 +22489,7 @@
             "when": "event",
             "equals": [24, 76, 78, 131, 132]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "For altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect."
         },
         {
           "name": "critical",
@@ -23154,7 +23154,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect.",
           "present": {
             "when": "event",
             "equals": [24, 76, 78, 131, 132]
@@ -23836,7 +23836,7 @@
             "when": "event",
             "equals": [25, 77, 79, 132, 133]
           },
-          "note": "What it carries is not recorded for this range."
+          "note": "For altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect."
         },
         {
           "name": "critical",
@@ -24558,7 +24558,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect.",
           "present": {
             "when": "event",
             "equals": [25, 78, 79, 80, 82, 135, 136]
@@ -24599,7 +24599,7 @@
             {
               "name": "detail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "A client does nothing with it; a server writes zero."
             }
           ]
         },
@@ -24777,7 +24777,7 @@
         {
           "name": "extra",
           "type": "bytes",
-          "note": "What it carries is not recorded for this range; a server writes zero.",
+          "note": "A client does nothing with it; a server writes zero.",
           "size": 8,
           "present": {
             "when": "event",
@@ -29640,7 +29640,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For itemBought, the item bought, which picks what the shopkeeper says; for altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect.",
           "present": {
             "when": "event",
             "equals": [25, 86, 87, 88, 90, 91, 148, 149]
@@ -29861,7 +29861,7 @@
         {
           "name": "extra",
           "type": "bytes",
-          "note": "What it carries is not recorded for this range; a server writes zero.",
+          "note": "A client does nothing with it; a server writes zero.",
           "size": 8,
           "present": {
             "when": "event",
@@ -32742,7 +32742,7 @@
         {
           "name": "value",
           "type": "u32",
-          "note": "What it carries is not recorded for this range; a client does not show it.",
+          "note": "For itemBought, the item bought, which picks what the shopkeeper says; for undoChanged, 1 where the shop can undo and 0 where it cannot; for altarCaptured and altarCapturedWatched, 0 for the left altar and 1 for the right. For any other event it has no effect.",
           "present": {
             "when": "event",
             "equals": [25, 86, 87, 88, 90, 91, 151, 152]
@@ -32788,7 +32788,7 @@
             {
               "name": "subDetail",
               "type": "u32",
-              "note": "What it carries is not recorded for this range; a server writes zero."
+              "note": "A client does nothing with it; a server writes zero."
             }
           ]
         },

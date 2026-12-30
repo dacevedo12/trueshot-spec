@@ -520,7 +520,7 @@
               {
                 "name": "flags",
                 "type": "u16",
-                "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled to the bound unit's bounding box; 8 placed at the positions given rather than hung on bone and targetBone; 32, whose meaning is not recorded; 64 laid flat on the ground's slope; 256 driven by how full a bar of the bound unit is. 2 and bits 9 to 15 have no effect.",
+                "note": "How each particle of the group behaves, one bit each: 1 kept alive, not ending by itself; 4 scaled by the bound unit's own effect scale; 8 placed at the positions given rather than hung on bone and targetBone; 16 not turning with what it hangs on; 32 running on while it is out of the player's view, where it would otherwise stop; 64 laid flat on the ground's slope; 128 turned to face the target, where 8 and 16 are clear; 256 driven by how full the bound unit's mana, or what it has in its place, is. 2 and bits 9 to 15 have no effect.",
                 "selector": {
                   "bit": 6,
                   "width": 3,

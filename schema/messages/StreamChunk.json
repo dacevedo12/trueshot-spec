@@ -53,7 +53,7 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "How long the chunk runs, as a whole number; the unit is not recorded."
+          "note": "How many seconds the chunk runs, as a whole number."
         },
         {
           "name": "nextChunk",
@@ -176,7 +176,7 @@
         {
           "name": "duration",
           "type": "i32",
-          "note": "How long the chunk runs; the unit is not recorded."
+          "note": "How many seconds the chunk runs."
         },
         {
           "name": "nextChunk",

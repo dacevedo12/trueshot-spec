@@ -299,7 +299,7 @@
         {
           "name": "time",
           "type": "f32",
-          "note": "How long the sounds take to fade; the unit is not recorded."
+          "note": "How many seconds the game's sound effects take to fade to silence, above zero. They stay silent after it; music and voices do not fade."
         }
       ],
       "note": "A client watching a match ignores it."
@@ -315,7 +315,7 @@
         {
           "name": "time",
           "type": "f32",
-          "note": "How long the sounds take to fade; the unit is not recorded."
+          "note": "How many seconds the game's sound effects take to fade to silence, above zero. They stay silent after it; music and voices do not fade."
         }
       ]
     },
@@ -330,7 +330,7 @@
         {
           "name": "time",
           "type": "f32",
-          "note": "How long the sounds take to fade; the unit is not recorded."
+          "note": "How many seconds the game's sound effects take to fade to silence, above zero. They stay silent after it; music and voices do not fade."
         }
       ]
     },
@@ -345,7 +345,7 @@
         {
           "name": "time",
           "type": "f32",
-          "note": "How long the sounds take to fade; the unit is not recorded."
+          "note": "How many seconds the game's sound effects take to fade to silence, above zero. They stay silent after it; music and voices do not fade."
         }
       ]
     },
@@ -360,7 +360,7 @@
         {
           "name": "time",
           "type": "f32",
-          "note": "How long the sounds take to fade; the unit is not recorded."
+          "note": "How many seconds the game's sound effects take to fade to silence, above zero. They stay silent after it; music and voices do not fade."
         }
       ]
     },
