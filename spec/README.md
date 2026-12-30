@@ -45,7 +45,7 @@ consistent with one another:
    numbers that say one statement supersedes another, and the answers a client
    sends.
 6. [Space](space.md): positions, directions and the ground of each map.
-7. [Maps](maps.md): what stands on each map.
+7. [Maps](maps.md): what stands on each map, and when its camps start.
 8. [Time](time.md): the clocks a match runs on, and which each time on the wire
    is measured against.
 9. [Sides and slots](values.md): sides, and how spell, item and effect slots

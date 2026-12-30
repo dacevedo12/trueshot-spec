@@ -2266,6 +2266,126 @@ for a figure no file gives. A figure can be a number or the same number as text.
 >
 > These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CanOnlyCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `CanMoveWhileChanneling`, `DoesntBreakChannels`, `IsToggleSpell`, `ConsideredAsAutoAttack`, `ApplyAttackDamage`, `ApplyAttackEffect`, `AmmoNotAffectedByCDR`, `MissileUnblockable`.
 
+## Level scripts
+
+A map's camps, and what each of its turrets is, are in two compiled scripts in
+the map's `Scripts` folder, such as `LEVELS/Map1/Scripts/`. Both are Lua 5.1
+bytecode in the official format, little-endian, with 4-byte integers, 4-byte
+sizes, 4-byte instructions and 8-byte floating-point numbers. The length before
+each string is one of those 4-byte sizes.
+
+A script reads no file. It uses the standard `pairs`, and what the server gives
+it as globals, under the names below. Numbers are in world units and seconds.
+
+**Camps.** `NeutralMinionSpawn.luaobj` needs two functions as it runs:
+
+- `Make3DPoint(x, y, z)` returns one value that holds the three, y the height;
+- `PreloadCharacter(name)` returns nothing.
+
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
+
+> **In 4.4–4.21**
+>
+> Map 12's needs `GetGameMode()` too, which returns the match's mode, the `mode`
+> of `VersionSync`.
+
+A server runs the script, calls its `NeutralMinionInit()`, and then reads the
+global `NeutralMinionCamps`, a list of camps in the order of their numbers, from
+
+1. Each is a table:
+
+| Field               | What it holds                                                                     |
+| ------------------- | --------------------------------------------------------------------------------- |
+| `Groups`            | the groups of monsters the camp can hold, each a list of character names          |
+| `GroupsChance`      | the chance of each group, in percent                                              |
+| `Positions`         | where the monsters stand, the first monster of a group at the first, and so on    |
+| `GroupsRespawnTime` | how long after its last monster dies the camp fills again; `RespawnTime` on map 4 |
+
+A place past the last monster has no use, and a camp without a group of monsters
+is not on the map. The other camps keep their numbers.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> No field gives the time a camp takes to fill again, which is 60 seconds for
+> each, nor a delay before it first fills: there is none.
+
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.9.25.24–4.21**
+>
+> `GroupDelaySpawnTime` is how long after the camps start the camp first fills,
+> and none where it is absent.
+
+<!-- holds from 1.0.0.25 up to 1.0.0.61 -->
+
+> **In 1.0.0.25–1.0.0.60**
+>
+> On map 4 every camp first fills as the camps start, whatever that field says.
+
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
+
+> **In 1.0.0.110–4.21**
+>
+> `FacePositions` holds, in the same order as `Positions`, a point each monster
+> faces toward. One past the last monster has no use.
+
+<!-- holds from 1.0.0.140 up to 5.1.0.0 -->
+
+> **In 1.0.0.140–4.21**
+>
+> `GroupBuffSide` is the side whose part of the map the camp stands in, where it
+> has one.
+
+<!-- holds from 4.17.0.233 up to 5.1.0.0 -->
+
+> **In 4.17–4.21**
+>
+> `MinimapIcon` is the `icon` of the camp's `CampMarker`. `TimerType` names the
+> clock shown for it: a message gives the [name hash](objects.md#name-hashes) of
+> that name, or zero where it is empty.
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
+>
+> On map 11 each monster of a group is a list, its character name first. A server
+> has no use for the rest of it.
+> `SpawnDuration` is the `spawnDuration` of the camp's monsters: as the camp fills
+> again, they are created that long before it is due.
+
+[Maps](maps.md#the-camps) says when the camps start.
+
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.9.25.24–4.21**
+>
+> **Turrets.** `CreateLevelProps.luaobj` needs the globals `TEAM_ORDER`, 100, and
+> `TEAM_CHAOS`, 200. A server runs it and calls its `CreateLevelProps()`, which
+> calls the server's `CreateChildTurret(name, character, side, position, lane)`
+> once for each turret the map has: the name of its scene object, the character
+> whose [figures](#figures-by-name) it takes, its side, its place along the lane,
+> and its lane, 0 for the right, 1 for the center and 2 for the left. That function
+> returns nothing. A turret of
+> the scene that it does not name is not on the map. The lane it gives is the
+> turret's, whatever the turret's name says.
+
+<!-- holds from 1.0.0.150 up to 5.1.0.0 -->
+
+> **In 1.0.0.150–4.21**
+>
+> In the mode `TUTORIAL`, on maps 3 and 12, a server calls
+> `CreateLevelPropsTutorial()` in its place.
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
+>
+> Map 11's `CreateLevelProps.luaobj` needs two more functions: `DoLuaShared(name)`
+> runs `DATA/Shared/Scripts/<name>.luaobj`, and
+> `SetWorldVar(name, value)` returns nothing.
+
 ## The ground grid
 
 A grid file, `.aimesh_ngrid`, divides the ground a map covers into square cells

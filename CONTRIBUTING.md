@@ -150,6 +150,19 @@ What this repository contains is a description of a protocol, together with the
 names a client needs in order to load its own files. It contains nothing else
 from the game: no art, no audio, no models, no lore, and no links to a client.
 
+## Values from the game
+
+A value from the game belongs here only where a server cannot work it out from
+the client's own files, or needs it to read or write a message without them. The
+time a map's camps start is the first kind, and the names of a map's objects are
+the second. Statistics, prices, positions and camps are neither.
+
+For any other value, say how to get it instead: which file holds it in each
+version, how the file is laid out, under what name the value stands, what to add
+to it or which file wins, what holds where it is absent, and which message or
+rule uses it. That is enough when someone with only this text and the client's
+files gets every value right without a guess.
+
 ## Versions
 
 The protocol changes between client versions. A message has one stable identity

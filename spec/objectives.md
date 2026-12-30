@@ -51,6 +51,8 @@ A camp is a group of units that belong to no side.
 > A server places a camp on the map and says how it is drawn with `CampMarker`, opens it with `CampOpened` as its monsters come, and marks it empty with `CampCleared`.
 
 The monsters themselves are units (see [Units](units.md)).
+[Maps](maps.md#the-camps) says where the camps of a map come from, and when they
+start.
 
 <!-- holds from 3.11.0.306 up to 4.5.0.260 -->
 

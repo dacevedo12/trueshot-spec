@@ -15,6 +15,10 @@ These are the names of each map's objects, as their own files hold them. `T1` in
 `T2` Chaos's; a shrine turret's name gives its side. The grass patches, whose
 names all begin with `LevelProp_brush`, are left out.
 
+The navigation points of a lane, `L`, `C` or `R`, in the order of their numbers,
+mark the way along it from Order's base to Chaos's. Map 8's are named by route
+and then by step: `__NAV_3_000` is the first step of route 3.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
 > **In 0.8.13.26–0.9.22.13**
@@ -267,3 +271,53 @@ names all begin with `LevelProp_brush`, are left out.
 > | Points                | `Info_ChaosRandomThingy01`, `Info_HealthPack01` to `Info_HealthPack04`, `Info_OrderRandomThingy01`, `Info_OrderRandomThingy02`                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 > | Navigation points     | `__NAV_C02` to `__NAV_C09`, `__NAV_C010` to `__NAV_C016`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 > | Props                 | `LevelProp_HA_AP_BannerMidBridge`, `LevelProp_HA_AP_BridgeLaneStatue1` to `LevelProp_HA_AP_BridgeLaneStatue8`, `LevelProp_HA_AP_Chains1` to `LevelProp_HA_AP_Chains6`, `LevelProp_HA_AP_Chains_Long`, `LevelProp_HA_AP_Chains_Long1` to `LevelProp_HA_AP_Chains_Long3`, `LevelProp_HA_AP_Cutaway`, `LevelProp_HA_AP_Hermit`, `LevelProp_HA_AP_Hermit_Robot1`, `LevelProp_HA_AP_HeroTower`, `LevelProp_HA_AP_PeriphBridge`, `LevelProp_HA_AP_Poro`, `LevelProp_HA_AP_Poro1` to `LevelProp_HA_AP_Poro6`, `LevelProp_HA_AP_ShpNorth`, `LevelProp_HA_AP_ShpSouth`, `LevelProp_HA_AP_Viking` |
+
+## The camps
+
+The [level scripts](data.md#level-scripts) of a map give its camps: their
+monsters, where each stands, and how long they take to come and to come again.
+
+The camps of a map start at the match time 100, in seconds, but on map 10 at 85,
+and on maps 3 and 12 at 70, or at 55 in the mode `FIRSTBLOOD`. A server SHOULD count
+the delay before each first fills from then. A camp sits at the place of its
+first monster. One with several groups draws one of them, by their chances, each
+time it fills.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> Each time a camp fills again, the `damageBonus` of its monsters is 25 higher and
+> their `healthBonus` 50 higher, both from 0.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.127 -->
+
+> **In 0.9.25.24–1.0.0.126**
+>
+> Each time a camp's delay runs out, before its first fill or a later one, the
+> `healthBonus` of its monsters is 50 higher, from 0.
+
+<!-- holds from 1.0.0.132 up to 3.7.0.328 -->
+
+> **In 1.0.0.132–3.6**
+>
+> Each time the delay of a camp on map 4 runs out, before its first fill or a
+> later one, the `healthBonus` of its monsters is 50 higher, from 0.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.141 -->
+
+> **In 0.9.25.24–1.0.0.140**
+>
+> Map 3 has no camps, though it has a script for them.
+
+<!-- holds from 1.0.0.150 up to 5.1.0.0 -->
+
+> **In 1.0.0.150–4.21**
+>
+> In the mode `TUTORIAL`, maps 3 and 12 have no camps.
+
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.21**
+>
+> Map 8 has no camps, though it has a script for them.
