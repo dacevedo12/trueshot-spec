@@ -1361,11 +1361,17 @@ numbered from 0.
 >
 > A champion's eight further slots are slots 42 to 49.
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14, from 1.0.0.25 up to 1.0.0.111 -->
+<!-- holds from 0.8.13.26 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 1.0.0.25–1.0.0.110**
+> **In 0.8.13.26–4.21**
 >
-> A unit's size multiplies the scale of its character's own model: 1 for an ordinary unit.
+> A unit's size multiplies the scale its character's own skin gives: 1 for an ordinary unit, and 0 shrinks it to nothing.
+
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.21**
+>
+> It multiplies the radius a unit meets others by as well, and leaves the radius it is selected by.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141 -->
 
@@ -2329,9 +2335,9 @@ numbered from 0.
 >
 > The set of bits saying what a champion is doing is the first value of group 1. A champion free to move, strike and cast has 0x800007.
 
-<!-- holds from 1.0.0.127 up to 3.10.0.237 -->
+<!-- holds from 1.0.0.127 up to 1.0.0.132, from 1.0.0.133 up to 1.0.0.140 -->
 
-> **In 1.0.0.127–3.9**
+> **In 1.0.0.127–1.0.0.131, 1.0.0.133–1.0.0.139**
 >
 > Of the set of bits saying what a unit is doing, bit 0 is set where it can strike, bit 1 where it can cast and bit 2 where it can move.
 
@@ -2341,9 +2347,34 @@ numbered from 0.
 >
 > Bit n of either set of slots that can be cast from stands for slot n: in the first, 0 to 3 are the champion's spells and 4 to 9 its items; in the second, 0 and 1 are the summoner spells.
 
-<!-- holds from 3.10.0.237 up to 4.5.0.260 -->
+<!-- holds from 1.0.0.132 up to 1.0.0.133 -->
 
-> **In 3.10–4.4**
+> **In 1.0.0.132**
+>
+> A champion, a minion and a turret all start at 0x7. A server states the bits again for a champion brought back.
+>
+> | Bit | Set where the unit                               |
+> | --- | ------------------------------------------------ |
+> | 0   | can strike                                       |
+> | 1   | can cast                                         |
+> | 2   | can move                                         |
+> | 3   | is held in place, whatever bit 2 says            |
+> | 4   | is hidden from the other side                    |
+> | 6   | is taunted                                       |
+> | 7   | is afraid                                        |
+> | 8   | is kept from casting, whatever bit 1 says        |
+> | 9   | is asleep                                        |
+> | 10  | sees only what is near it                        |
+> | 11  | passes through other units                       |
+> | 13  | is charmed                                       |
+> | 14  | is not drawn                                     |
+> | 15  | has its particles drawn even where bit 14 is set |
+>
+> A client casts nothing while bit 1 is clear or any of bits 6 to 9 is set, save a spell its data lets be cast while disabled. While bit 8 is set it casts such a spell only where its data also keeps it from being suppressed.
+
+<!-- holds from 1.0.0.140 up to 4.5.0.260 -->
+
+> **In 1.0.0.140–4.4**
 >
 > | Bit | Set where the unit                               |
 > | --- | ------------------------------------------------ |
@@ -2363,9 +2394,21 @@ numbered from 0.
 > | 15  | is not drawn                                     |
 > | 16  | has its particles drawn even where bit 15 is set |
 
-<!-- holds from 4.4.0.1858 up to 4.5.0.260 -->
+<!-- holds from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328 -->
 
-> **In 4.4**
+> **In 1.0.0.140, 1.0.0.150, 3.03, 3.6**
+>
+> A client casts nothing while bit 1 is clear or any of bits 6 to 10 is set, save a spell its data lets be cast while disabled. While bit 9 is set it casts such a spell only where its data also keeps it from being suppressed.
+
+<!-- holds from 3.6.0.388 up to 3.7.0.328 -->
+
+> **In 3.6**
+>
+> A champion, a minion and a turret all start at 0x400007, as does a champion brought back. One whose character's data keeps it from being drawn starts at 0x408007.
+
+<!-- holds from 3.6.0.388 up to 4.5.0.260 -->
+
+> **In 3.6–4.4**
 >
 > Bit 22 is set where the unit can be picked with the cursor.
 
@@ -2449,9 +2492,9 @@ numbered from 0.
 > | 22  | is slowed                                        |
 > | 23  | can be picked with the cursor                    |
 
-<!-- holds from 0.8.13.26 up to 1.0.0.87, from 1.0.0.126 up to 1.0.0.127 -->
+<!-- holds from 0.8.13.26 up to 1.0.0.87, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 3.04.0.78 -->
 
-> **In 0.8.13.26–1.0.0.86, 1.0.0.126**
+> **In 0.8.13.26–1.0.0.86, 1.0.0.126, 1.0.0.140–3.03**
 >
 > A champion, a minion and a turret all start at 0x7, as does a champion brought back.
 
@@ -2460,6 +2503,12 @@ numbered from 0.
 > **In 0.9.25.24–1.0.0.86**
 >
 > One whose character's data keeps it from being drawn starts at 0x807.
+
+<!-- holds from 1.0.0.140 up to 3.04.0.78 -->
+
+> **In 1.0.0.140–3.03**
+>
+> One whose character's data keeps it from being drawn starts at 0x8007.
 
 <!-- holds from 0.8.13.26 up to 1.0.0.87 -->
 
@@ -2537,9 +2586,9 @@ numbered from 0.
 > | 13  | is not drawn                                     |
 > | 14  | has its particles drawn even where bit 13 is set |
 
-<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.75, from 1.0.0.86 up to 1.0.0.87, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133, from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151, from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328, from 4.17.0.233 up to 5.1.0.0 -->
 
-> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.126, 4.17–4.21**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–1.0.0.60, 1.0.0.74, 1.0.0.86, 1.0.0.126, 1.0.0.132, 1.0.0.140, 1.0.0.150, 3.03, 3.6, 4.17–4.21**
 >
 > A client sends its player's `MoveOrder`s whatever the bits say, so a server MUST judge for itself whether the unit can carry one out.
 

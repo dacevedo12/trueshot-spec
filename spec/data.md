@@ -682,9 +682,9 @@ for a figure no file gives. A figure can be a number or the same number as text.
 > 4. the `.inibin` in `defaults`;
 > 5. the default below.
 
-<!-- holds from 1.0.0.132 up to 5.1.0.0 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.132–4.21**
+> **In 1.0.0.126–4.21**
 >
 > Where either `.ini` is there and neither has the name of a single number with a fraction, the default below counts, not what the `.inibin` in `defaults` gives.
 
