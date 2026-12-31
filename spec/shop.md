@@ -520,9 +520,9 @@ sells.
 > inventory in `InventorySnapshotOnMap`, and its gold by `Replication`. It sets
 > the count to zero as the chance to undo ends.
 
-<!-- holds from 3.9.0.491 up to 5.1.0.0 -->
+<!-- holds from 3.9.0.491 up to 4.20.0.315 -->
 
-> **In 3.9–4.21**
+> **In 3.9–4.19**
 >
 > A server answers an undo with `ShopUndoCount` one lower, the champion's whole
 > inventory in `InventorySnapshot`, and its gold by `Replication`. It sets the

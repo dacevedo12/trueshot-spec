@@ -276,17 +276,16 @@ which the match began.
 >
 > When a prop's animation starts (`MapPropChanged`) is a moment on the match clock.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.9.0.239,
-     from 4.18.0.271 up to 4.20.0.315, from 4.21.0.379 up to 5.1.0.0 -->
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 4.4.0.1858 up to 4.9.0.239 -->
 
-> **In 3.10, 4.4–4.8, 4.18–4.19, 4.21**
+> **In 3.10, 4.4–4.8**
 >
 > - when a champion's passive comes off cooldown, where a client is told it (see
 >   [Replication](replication.md)), counted as said below.
 
-<!-- holds from 4.9.0.239 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.9.0.239 up to 5.1.0.0 -->
 
-> **In 4.9–4.17, 4.20**
+> **In 4.9–4.21**
 >
 > - when a monster arrives (`CreateNeutral`'s `spawnAt`, where it carries one),
 >   counted as said below;

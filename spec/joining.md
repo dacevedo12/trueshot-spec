@@ -182,15 +182,9 @@ A client's first payload is `Register`, on the registration channel.
 > A client goes by the pairs `Registered` gives it, of a client id and a player
 > id, for names, sides and loading cards.
 
-<!-- holds from 3.10.0.237 up to 4.18.0.271, from 4.21.0.379 up to 5.1.0.0 -->
+<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
 
-> **In 3.10–4.17, 4.21**
->
-> The first `Registered` for a client id stands, and a later one for the same client id changes nothing.
-
-<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
-
-> **In 4.20**
+> **In 3.10–4.21**
 >
 > The first `Registered` for a client id stands, and a later one for the same client id changes nothing, save that one naming the client's own player id always gives the client that client id as its own.
 
@@ -1013,15 +1007,15 @@ own client id, and `SpawnEnd`.
 > Between `ClientReady` and `StartGame` a client keeps its loading screen up with
 > its own progress full.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 4.21.0.379 -->
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
-> **In 4.17, 4.20**
+> **In 4.17**
 >
 > Between `ClientReady` and `StartGame` a client acts on every message as it does in play, save that it drops `Chat` and shows nothing for `PlayerDisconnected`, taking what has arrived, in order, every half a second. A `StartGame` arriving once play has begun changes nothing.
 
-<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 4.21**
+> **In 4.20–4.21**
 >
 > Between `ClientReady` and `StartGame` a client acts on every message as it does in play, in the order they arrive, save that it drops `Chat` and shows nothing for `PlayerDisconnected`. A `StartGame` arriving once play has begun changes nothing.
 

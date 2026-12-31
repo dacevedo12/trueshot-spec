@@ -306,9 +306,9 @@ None of them changes what a player sees.
 > | 2    | Siege  |
 > | 3    | Caster |
 
-<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
 
-> **In 4.20–4.21**
+> **In 4.20**
 >
 > A minion's `kind`:
 >
@@ -319,5 +319,18 @@ None of them changes what a player sees.
 > | 2    | Caster        | Siege             |
 > | 3    | Map 1's melee | Caster            |
 > | 4    | Siege         | none              |
+
+<!-- holds from 4.21.0.379 up to 5.1.0.0 -->
+
+> **In 4.21**
+>
+> A minion's `kind`, on every map alike:
+>
+> | Kind | Minion |
+> | ---- | ------ |
+> | 0    | Melee  |
+> | 1    | Super  |
+> | 2    | Siege  |
+> | 3    | Caster |
 
 <!-- messages -->

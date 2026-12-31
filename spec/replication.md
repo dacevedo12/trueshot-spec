@@ -2510,6 +2510,18 @@ numbered from 0.
 >
 > One whose character's data keeps it from being drawn starts at 0x8007.
 
+<!-- holds from 1.0.0.96 up to 1.0.0.97 -->
+
+> **In 1.0.0.96**
+>
+> A champion starts at 0x7, or at 0x1007 where its character's data keeps it from being drawn.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> A champion starts at 0x7, or at 0x2007 where its character's data keeps it from being drawn.
+
 <!-- holds from 0.8.13.26 up to 1.0.0.87 -->
 
 > **In 0.8.13.26–1.0.0.86**
