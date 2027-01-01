@@ -343,10 +343,22 @@ against.
 > 1. `BuildingDied` for the nexus;
 > 2. `InputLock` locking `cameraLocking`, `cameraMovement`, `abilities`, `summonerSpells`, `movement`, `shop` and `minimapMovement`, one message for each;
 > 3. `HudDisabled` and `CloseShop`;
-> 4. for each player's champion, `MoveCamera` to where the nexus stood and `GreyscaleWhenDead` with nothing set;
-> 5. `FadeSounds`, which it can leave out;
-> 6. a few seconds later, `NexusSkin` and `FadeMinions` for the side that lost;
-> 7. after a few seconds more, `InputLock` locking `chat`, and `GameEnded`.
+> 4. for each player's champion, `MoveCamera` to where the nexus stood, travelling 3 seconds, and `GreyscaleWhenDead` with nothing set;
+> 5. about a second later, `FadeSounds` over 2 seconds, which it can leave out;
+> 6. 3.5 seconds after the nexus fell, `NexusSkin`, and `FadeMinions` over 2 seconds for the side that lost;
+> 7. `InputLock` locking `chat`, and `GameEnded`.
+
+<!-- holds from 1.0.0.119 up to 1.0.0.142 -->
+
+> **In 1.0.0.119–1.0.0.141**
+>
+> A server SHOULD send `GameEnded` 8.5 seconds after the nexus fell.
+
+<!-- holds from 1.0.0.142 up to 4.18.0.271 -->
+
+> **In 1.0.0.142–4.17**
+>
+> A server SHOULD send `GameEnded` 5.5 seconds after the nexus fell.
 
 <!-- holds from 4.20.0.315 up to 4.21.0.379 -->
 
@@ -357,10 +369,10 @@ against.
 > 1. `BuildingDied` for the nexus;
 > 2. `InputLock` locking `cameraLocking`, `cameraMovement`, `abilities`, `summonerSpells`, `movement`, `shop` and `minimapMovement`, one message for each;
 > 3. `HudDisabled` and `CloseShop`;
-> 4. for each player's champion, `MoveCamera` to where the nexus stood and `GreyscaleWhenDead` with nothing set;
-> 5. `FadeSounds`, which it can leave out;
-> 6. a few seconds later, `FadeMinions` for the side that lost;
-> 7. after a few seconds more, `InputLock` locking `chat`, and `GameEnded`.
+> 4. for each player's champion, `MoveCamera` to where the nexus stood, travelling 3 seconds, and `GreyscaleWhenDead` with nothing set;
+> 5. about a second later, `FadeSounds` over 2 seconds, which it can leave out;
+> 6. 3.5 seconds after the nexus fell, `FadeMinions` over 2 seconds for the side that lost;
+> 7. 5.5 seconds after the nexus fell, `InputLock` locking `chat`, and `GameEnded`.
 
 <!-- holds from 4.21.0.379 up to 5.1.0.0 -->
 
@@ -371,9 +383,9 @@ against.
 > 1. `BuildingDied` for the nexus;
 > 2. `InputLock` locking `cameraLocking`, `cameraMovement`, `abilities`, `summonerSpells`, `movement`, `shop` and `minimapMovement`, one message for each;
 > 3. `HudDisabled` and `CloseShop`;
-> 4. for each player's champion, `MoveCamera` to where the nexus stood and `GreyscaleWhenDead` with nothing set;
-> 5. a few seconds later, `FadeMinions` for the side that lost;
-> 6. after a few seconds more, `InputLock` locking `chat`, and `GameEnded`.
+> 4. for each player's champion, `MoveCamera` to where the nexus stood, travelling 3 seconds, and `GreyscaleWhenDead` with nothing set;
+> 5. 3.5 seconds after the nexus fell, `FadeMinions` over 2 seconds for the side that lost;
+> 6. 5.5 seconds after the nexus fell, `InputLock` locking `chat`, and `GameEnded`.
 
 <!-- holds from 1.0.0.125 up to 3.12.0.251 -->
 
