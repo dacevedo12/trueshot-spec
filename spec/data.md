@@ -1370,6 +1370,18 @@ for a figure no file gives. A figure can be a number or the same number as text.
 >
 > Each attack but the first also has its own `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio`, `AttackTotalTime` and `AttackCastTime`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackTotalTime`.
 
+<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+
+> **In 4.17**
+>
+> Where `PathfindingCollisionRadius` is below 0, a unit takes a radius of ground 0.68 times its `SelectionRadius`, if that is above 0.
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
+>
+> Where `PathfindingCollisionRadius` is below 0, a unit takes a radius of ground 0.68 times its `SelectionRadius`. Where that is absent or not above 0 either, it is 0.68 times `GameplayCollisionRadius`, times the unit's size.
+
 ### Items
 
 <!-- holds from 0.8.13.26 up to 1.0.0.75 -->

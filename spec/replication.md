@@ -855,7 +855,7 @@ numbered from 0.
 > | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
 > | 3     | 10       | How fast it moves                                                                                      | float |
 > | 3     | 11       | Its size                                                                                               | float |
-> | 3     | 12       | How wide a path it needs                                                                               | float |
+> | 3     | 12       | What is added to the radius of ground it takes                                                         | float |
 > | 3     | 13       | Level                                                                                                  | u32   |
 > | 3     | 14       | Kills taken from no side                                                                               | u32   |
 > | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | u32   |
@@ -897,7 +897,7 @@ numbered from 0.
 > | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
 > | 3     | 10       | How fast it moves                                                                                      | float |
 > | 3     | 11       | Its size                                                                                               | float |
-> | 3     | 12       | How wide a path it needs                                                                               | float |
+> | 3     | 12       | What is added to the radius of ground it takes                                                         | float |
 > | 3     | 13       | Level                                                                                                  | u32   |
 > | 3     | 14       | Kills taken from no side                                                                               | u32   |
 > | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | u32   |
@@ -940,7 +940,7 @@ numbered from 0.
 > | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | float |
 > | 3     | 10       | How fast it moves                                                                                      | float |
 > | 3     | 11       | Its size                                                                                               | float |
-> | 3     | 12       | How wide a path it needs                                                                               | float |
+> | 3     | 12       | What is added to the radius of ground it takes                                                         | float |
 > | 3     | 13       | Level                                                                                                  | u32   |
 > | 3     | 14       | Kills taken from no side                                                                               | u32   |
 > | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | u32   |
@@ -984,7 +984,7 @@ numbered from 0.
 > | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | measured |
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11       | Its size                                                                                               | measured |
-> | 3     | 12       | How wide a path it needs                                                                               | measured |
+> | 3     | 12       | What is added to the radius of ground it takes                                                         | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
 > | 3     | 14       | Kills taken from no side                                                                               | counted  |
 > | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | counted  |
@@ -1027,7 +1027,7 @@ numbered from 0.
 > | 3     | 4        | Experience                                                                                                                               | measured |
 > | 3     | 5 to 9   | How long it lives, as it stands and at its greatest, and the count of that, then flat and percent additions to how far the champion sees | measured |
 > | 3     | 10       | How fast it moves                                                                                                                        | measured |
-> | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                                                   | measured |
+> | 3     | 11 to 12 | Its size, and what is added to the radius of ground it takes                                                                             | measured |
 > | 3     | 13       | Level                                                                                                                                    | counted  |
 > | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                                                    | counted  |
 
@@ -1071,7 +1071,7 @@ numbered from 0.
 > | 3     | 5 to 9   | Zero but for bit 8, a flat addition to how far the champion sees                                       | measured |
 > | 3     | 10       | How fast it moves                                                                                      | measured |
 > | 3     | 11       | Its size                                                                                               | measured |
-> | 3     | 12       | How wide a path it needs                                                                               | measured |
+> | 3     | 12       | What is added to the radius of ground it takes                                                         | measured |
 > | 3     | 13       | Level                                                                                                  | counted  |
 > | 3     | 14       | Kills taken from no side                                                                               | counted  |
 > | 3     | 15 to 16 | Whether anything is allowed to aim at it, and which side is                                            | counted  |
@@ -1116,7 +1116,7 @@ numbered from 0.
 > | 3     | 4        | Experience                                                                                                                               | measured |
 > | 3     | 5 to 9   | How long it lives, as it stands and at its greatest, and the count of that, then flat and percent additions to how far the champion sees | measured |
 > | 3     | 10       | How fast it moves                                                                                                                        | measured |
-> | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                                                   | measured |
+> | 3     | 11 to 12 | Its size, and what is added to the radius of ground it takes                                                                             | measured |
 > | 3     | 13       | Level                                                                                                                                    | counted  |
 > | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                                                    | counted  |
 >
@@ -1162,7 +1162,7 @@ numbered from 0.
 > | 3     | 4        | Experience                                                                                                                               | measured |
 > | 3     | 5 to 9   | How long it lives, as it stands and at its greatest, and the count of that, then flat and percent additions to how far the champion sees | measured |
 > | 3     | 10       | How fast it moves                                                                                                                        | measured |
-> | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                                                   | measured |
+> | 3     | 11 to 12 | Its size, and what is added to the radius of ground it takes                                                                             | measured |
 > | 3     | 13       | Level                                                                                                                                    | counted  |
 > | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                                                    | counted  |
 
@@ -1207,7 +1207,7 @@ numbered from 0.
 > | 3     | 4        | Experience                                                                                                                               | measured |
 > | 3     | 5 to 9   | How long it lives, as it stands and at its greatest, and the count of that, then flat and percent additions to how far the champion sees | measured |
 > | 3     | 10       | How fast it moves                                                                                                                        | measured |
-> | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                                                   | measured |
+> | 3     | 11 to 12 | Its size, and what is added to the radius of ground it takes                                                                             | measured |
 > | 3     | 13       | Level                                                                                                                                    | counted  |
 > | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                                                    | counted  |
 
@@ -1246,7 +1246,7 @@ numbered from 0.
 > | 3     | 4        | Experience                                                                                                                               | measured |
 > | 3     | 5 to 9   | How long it lives, as it stands and at its greatest, and the count of that, then flat and percent additions to how far the champion sees | measured |
 > | 3     | 10       | How fast it moves                                                                                                                        | measured |
-> | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                                                   | measured |
+> | 3     | 11 to 12 | Its size, and what is added to the radius of ground it takes                                                                             | measured |
 > | 3     | 13       | Level                                                                                                                                    | counted  |
 > | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                                                    | counted  |
 
@@ -1290,7 +1290,7 @@ numbered from 0.
 > | 3     | 4        | Experience                                                                                                                               | measured |
 > | 3     | 5 to 9   | How long it lives, as it stands and at its greatest, and the count of that, then flat and percent additions to how far the champion sees | measured |
 > | 3     | 10       | How fast it moves                                                                                                                        | measured |
-> | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                                                   | measured |
+> | 3     | 11 to 12 | Its size, and what is added to the radius of ground it takes                                                                             | measured |
 > | 3     | 13       | Level                                                                                                                                    | counted  |
 > | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                                                    | counted  |
 >
@@ -1339,7 +1339,7 @@ numbered from 0.
 > | 3     | 4        | Experience                                                                                                                               | measured |
 > | 3     | 5 to 9   | How long it lives, as it stands and at its greatest, and the count of that, then flat and percent additions to how far the champion sees | measured |
 > | 3     | 10       | How fast it moves                                                                                                                        | measured |
-> | 3     | 11 to 12 | Its size, and how wide a path it needs                                                                                                   | measured |
+> | 3     | 11 to 12 | Its size, and what is added to the radius of ground it takes                                                                             | measured |
 > | 3     | 13       | Level                                                                                                                                    | counted  |
 > | 3     | 14 to 16 | Kills taken from no side, whether anything is allowed to aim at it, and which side is                                                    | counted  |
 >
@@ -1372,6 +1372,18 @@ numbered from 0.
 > **In 1.0.0.126–4.21**
 >
 > It multiplies the radius a unit meets others by as well, and leaves the radius it is selected by.
+
+<!-- holds from 1.0.0.149 up to 5.1.0.0 -->
+
+> **In 1.0.0.149–4.21**
+>
+> The radius of ground a champion takes is the one its own [file](data.md#champions-and-other-units) gives, and its batches state only what is added to that, in world units. A server SHOULD write 0 there unless an effect widens the champion: writing the radius itself adds it a second time.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
+>
+> That radius does not grow with the champion's size, so a server that wants a larger champion to take more ground adds the difference.
 
 <!-- holds from 1.0.0.96 up to 1.0.0.97, from 1.0.0.110 up to 1.0.0.111, from 1.0.0.126 up to 1.0.0.127, from 1.0.0.140 up to 1.0.0.141 -->
 
