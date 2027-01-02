@@ -387,6 +387,32 @@ against.
 > 5. 3.5 seconds after the nexus fell, `FadeMinions` over 2 seconds for the side that lost;
 > 6. 5.5 seconds after the nexus fell, `InputLock` locking `chat`, and `GameEnded`.
 
+<!-- holds from 1.0.0.110 up to 4.20.0.315 -->
+
+> **In 1.0.0.110–4.19**
+>
+> A nexus that falls stays whole until `NexusSkin` gives it look 1, its ruins. Its looks are those its section of the map's `Scene/CFG/ObjectCFG.cfg` lists, and look n is its `SkinName` n + 1. A server MUST NOT send a look the list does not have. The nexus of every map has looks 0 and 1, and map 8 has no nexus.
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
+>
+> Where `Constants.var` in the map's folder sets `hq_EoGUseNexusDeathAnimation` to 1, as map 11 does, a nexus that falls collapses by itself, and a server sends neither `NexusSkin` nor `NexusIdle` after it: either cuts the collapse short.
+>
+> On any other map it stays whole until a server sends `NexusSkin` with look 1, its ruins, 3.5 seconds after it fell. Its looks are those its section of the map's `Scene/CFG/ObjectCFG.cfg` lists, and look n is its `SkinName` n + 1. A server MUST NOT send a look the list does not have. The nexus of every map has looks 0 and 1, and map 8 has no nexus.
+
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.21**
+>
+> As `BuildingDied` arrives for a nexus, a client plays its explosion by itself. A server sends no effect for it.
+
+<!-- holds from 4.20.0.315 up to 4.21.0.379 -->
+
+> **In 4.20**
+>
+> On map 11 the explosion of side 200's nexus shows no light, where that of side 100 does.
+
 <!-- holds from 1.0.0.125 up to 3.12.0.251 -->
 
 > **In 1.0.0.125–3.11**
