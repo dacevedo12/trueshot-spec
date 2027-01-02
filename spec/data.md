@@ -2589,11 +2589,17 @@ is not on the map. The other camps keep their numbers.
 >
 > Map 8's waves come from its [capture points](objectives.md#capture-points-and-score) instead.
 
+<!-- holds from 3.6.0.388 up to 5.1.0.0 -->
+
+> **In 3.6–4.21**
+>
+> Map 12's also needs `ApplyPersistentBuffToAllChampions(...)`, which it calls one second into the match to give every champion the effect `HowlingAbyssAura`. A server sends it as an `EffectAdded` of kind 1 from the champion itself, lasting 25000 seconds, with the [package](objects.md#name-hashes) `[level]12`. Each second it gives a champion 0.00313 times its most mana on top of what it recovers.
+
 <!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
 > **In 4.20–4.21**
 >
-> Map 11's also needs `DoLuaLevel(name)`, which runs a script of the map's `Scripts` folder, and the two functions its `CreateLevelProps.luaobj` needs.
+> Map 11's also needs `DoLuaLevel(name)`, which runs a script of the map's `Scripts` folder, and the two functions its `CreateLevelProps.luaobj` needs. It loads `BBLuaConversionLibrary` from `DATA/BuildingBlocks`.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 5.1.0.0 -->
 
