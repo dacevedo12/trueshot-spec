@@ -449,6 +449,49 @@ A path gives each point as x and then z, and carries no height (see
 > the order the group gives them, whether or not the client holds the unit,
 > and none whose movement follows a refused one.
 
+## Units in each other's way
+
+A client does not walk a unit blindly along the path it is sent. It turns, slows
+or holds the unit, by itself and without telling the server, where another unit
+stands, walks or strikes ahead of it, of either side. Only the walking unit gives
+way, and a client never looks for another path for it.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A walking unit gives way to one ahead of it where their centers are nearer than the greater of:
+>
+> - 0.8 times both [radii of ground](data.md#champions-and-other-units) together, and 20;
+> - 1.8 times its own radius, and the other's.
+
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.9.25.24–4.21**
+>
+> A walking unit gives way to one ahead of it where their centers are nearer than the greater of:
+>
+> - both [radii of ground](data.md#champions-and-other-units) together, and 17;
+> - twice its own radius, and the other's.
+>
+> Of a walking champion's own radius only 0.2 counts in the first and 0.3 in the second.
+
+Two units do not get in each other's way where either of them:
+
+- has the bit that says it passes through other units (see
+  [Replication](replication.md));
+- is on a path with a speed of its own, such as a dash;
+- is dead or out of the client's view.
+
+A server and a client agree on where a unit is only where the client has nothing
+to give way to. A server SHOULD therefore:
+
+- lead a path around the units that stand in its way, outside those distances;
+- send a new path, starting where the unit is by then, as soon as another unit
+  makes it change course or stop. A client puts the unit at the start of a new
+  path at once, and lets the unit it draws catch up;
+- set the bit on a unit that is to walk through others.
+
 ## Ground a unit cannot stand on
 
 <!-- holds from 1.0.0.86 up to 5.1.0.0 -->
