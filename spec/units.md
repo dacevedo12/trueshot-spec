@@ -255,6 +255,12 @@ None of them changes what a player sees.
 >
 > ## Kinds of minion
 
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–4.21**
+>
+> A map's [level script](data.md#level-scripts) gives its waves: the minions of each, when they come and how strong they are.
+
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
 > **In 0.8.13.26–0.9.22.13**

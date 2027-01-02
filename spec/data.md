@@ -2433,8 +2433,8 @@ comment. Of its names a server uses:
 
 ## Level scripts
 
-A map's camps, and what each of its turrets is, are in two compiled scripts in
-the map's `Scripts` folder, such as `LEVELS/Map1/Scripts/`. Both are Lua 5.1
+A map's camps, its turrets and its waves of minions are in compiled scripts in
+the map's `Scripts` folder, such as `LEVELS/Map1/Scripts/`. Each is Lua 5.1
 bytecode in the official format, little-endian, with 4-byte integers, 4-byte
 sizes, 4-byte instructions and 8-byte floating-point numbers. The length before
 each string is one of those 4-byte sizes.
@@ -2550,6 +2550,127 @@ is not on the map. The other camps keep their numbers.
 > Map 11's `CreateLevelProps.luaobj` needs two more functions: `DoLuaShared(name)`
 > runs `DATA/Shared/Scripts/<name>.luaobj`, and
 > `SetWorldVar(name, value)` returns nothing.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–4.21**
+>
+> **Waves.** `LevelScript.luaobj` gives the minions of every map but 8: what each wave holds, when it comes, how the minions grow, and what an inhibitor's fall changes. Besides `pairs` it uses the standard `type`, `math`, `table` and `os`. A server runs it with these functions as globals, then calls those of `OnLevelInit()`, `OnLevelInitServer()` and `OnPostLevelLoad()` that it has, in that order. It runs the scripts of the camps and the turrets too, so it needs their globals as well:
+>
+> | Function                                                                                                  | What it does                                                                                                                                                              |
+> | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+> | `LoadScriptIntoScript(name)`, `LoadLevelScriptIntoScript(name)`                                           | runs another script, of the map's `Scripts` folder or else of `DATA/Scripts`; a name with folders is a path from the client's own folder, and `.lua` stands for `.luaobj` |
+> | `InitTimer(name, seconds, repeats)`                                                                       | calls the script's function `name` once that many seconds of match time have passed, and again each time they pass where `repeats` is true                                |
+> | `GetTotalTeamMinionsSpawned()`                                                                            | returns how many minions of the waves are alive                                                                                                                           |
+> | `GetGameMode()`                                                                                           | returns the match's mode                                                                                                                                                  |
+> | `PreloadCharacter(name)`, `PreloadSpell(name)`, `luaNeutralInitTimer(...)`, `Log(...)`                    | does nothing                                                                                                                                                              |
+> | `GetTeamID(object)`, `GetLane(object)`, `GetObjectLaneId(object)`                                         | returns the object's side, and its lane                                                                                                                                   |
+> | `IsDampener(object)`, `IsTurretAI(object)`                                                                | returns whether it is an inhibitor, or a turret                                                                                                                           |
+> | `GetHQType(object)`                                                                                       | returns 1 for the nexus of side 100, 2 for that of side 200, and 0 for anything else                                                                                      |
+> | `GetDampenerType(object)`                                                                                 | returns an inhibitor's side plus its lane, and -1 for anything else                                                                                                       |
+> | `GetTurretPosition(turret)`                                                                               | returns its place along the lane                                                                                                                                          |
+> | `GetLinkedBarrack(inhibitor)`                                                                             | returns the spawn point of its side and lane                                                                                                                              |
+> | `GetHQ(side)`, `GetBarracks(side, lane)`, `GetDampener(side, lane)`, `GetTurret(side, lane, position)`    | returns that building or spawn point, or nil                                                                                                                              |
+> | `SetDisableMinionSpawn(barracks, seconds)`                                                                | says how long the inhibitor of that spawn point stays down                                                                                                                |
+> | `SetDampenerState(inhibitor, state)`                                                                      | puts an inhibitor down; `DampenerRegenerationState` is a global the server gives any value                                                                                |
+> | `SetInvulnerable(object, yes)`, `SetTargetable(object, yes)`, `SetNotTargetableToTeam(object, yes, side)` | says what can be harmed and aimed at                                                                                                                                      |
+>
+> An object is whatever value the server gives for it. A spawn point is one of the [minion spawn points](maps.md) of the map, a lane is 0 for the right, 1 for the center and 2 for the left, and the sides are 100 and 200.
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
+>
+> Map 11's also needs `DoLuaLevel(name)`, which runs a script of the map's `Scripts` folder, and the two functions its `CreateLevelProps.luaobj` needs.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–4.21**
+>
+> The first wave comes at the match time in the script's global `INITIAL_TIME_TO_SPAWN`, in seconds, and a map where that is below 0 has no waves. As a wave comes, a server calls `GetMinionSpawnInfo(lane, wave, 0, side, call)` for each spawn point: the first wave is number 1, and `call` is the same for all the spawn points of a wave and 1 more for each wave. What it returns gives the wave, and the next wave comes `WaveSpawnRate` milliseconds later. The first minion leaves at once, and each other `SingleMinionSpawnDelay` milliseconds after the one before.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 4.5.0.260 -->
+
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–4.4**
+>
+> `GetMinionSpawnInfo` returns one table, with both those times and, for each sort of minion, `NumOfMeleeMinionsPerWave` of them, each the character `MeleeMinionName`, with `MeleeHPBonus` and `MeleeDamageBonus` more health and damage than its own file gives, and worth `MeleeExpGiven` and `MeleeGoldGiven`. `ExperienceRadius` is how near is near.
+
+<!-- holds from 1.0.0.25 up to 4.5.0.260 -->
+
+> **In 1.0.0.25–4.4**
+>
+> `MeleeMinionArmor` and `MeleeMinionMagicResistance` are added to its armour and spell resistance.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> The other sorts have the same fields, with `Archer` and `Caster` in place of `Melee`. `Caster` is the rider, and there are no super minions.
+
+<!-- holds from 0.9.25.24 up to 3.11.0.306 -->
+
+> **In 0.9.25.24–3.10**
+>
+> The other sorts have the same fields, with `Archer`, `Caster` and `Super` in place of `Melee`. `Archer` is the caster, and `Caster` the siege minion.
+
+<!-- holds from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260 -->
+
+> **In 3.13, 4.4**
+>
+> The other sorts have the same fields, with `Caster`, `Cannon` and `Super` in place of `Melee`. `Cannon` is the siege minion.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.17, 4.20–4.21**
+>
+> `GetInitSpawnInfo(lane, side)` returns a table with both those times, `WaveSpawnRate` and `SingleMinionSpawnDelay`. `GetMinionSpawnInfo` returns a table whose `MinionInfoTable` has an entry for each sort of minion, `Melee`, `Caster`, `Cannon` and `Super`, where `Cannon` is the siege minion. In an entry:
+>
+> | Field                      | What it holds                                                  |
+> | -------------------------- | -------------------------------------------------------------- |
+> | `NumPerWave`               | how many the wave has                                          |
+> | `MinionName`               | their character                                                |
+> | `HPBonus`, `DamageBonus`   | the health and damage added to what the character's file gives |
+> | `Armor`, `MagicResistance` | the armour and spell resistance added to it                    |
+> | `ExpGiven`, `GoldGiven`    | what one is worth                                              |
+> | `LocalGoldGiven`           | the gold for those near its death                              |
+>
+> `ExperienceRadius` and `GoldRadius`, beside `MinionInfoTable`, are how near is near.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 3.14.0.700 -->
+
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–3.13**
+>
+> The minions of a wave leave in the order melee, caster, siege, super.
+
+<!-- holds from 3.14.0.700 up to 5.1.0.0 -->
+
+> **In 3.14–4.21**
+>
+> The minions of a wave leave in the order super, melee, siege, caster.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–4.17, 4.20–4.21**
+>
+> Each minion is a `SpawnFromBarracks` with its [kind](units.md#kinds-of-minion) and the wave's number. Its `healthBonus` and `damageBonus` are those of the script without their fraction.
+
+<!-- holds from 3.14.0.700 up to 5.1.0.0 -->
+
+> **In 3.14–4.21**
+>
+> Its `level` is the average level of the match's champions, rounded down.
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–4.21**
+>
+> As an inhibitor falls, a server calls `HandleDestroyedObject(inhibitor)`, and the script says with `SetDisableMinionSpawn` how long it stays down. As it comes back, a server calls `BarrackReactiveEvent(side, lane)` with the inhibitor's own. The waves the script gives in between are the changed ones.
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.4, 4.17, 4.20–4.21**
+>
+> Where the script has `DisableSuperMinions(side, lane)`, a server calls it two waves' time before the inhibitor comes back.
 
 ## The ground grid
 
