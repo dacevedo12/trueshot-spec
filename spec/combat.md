@@ -134,28 +134,49 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 
 > **In 0.9.25.24–4.21**
 >
-> A server draws the attack of each swing afresh, by weight, whatever the swing before it was. The unit's own inibin gives the weights: `BaseAttack_Probability` is that of slot 64, and the further attacks it gives a weight, in the order of their labels, take slots 65, 66 and so on. One it gives no weight is passed over and takes no slot. One whose weight is 0 keeps its slot and is never drawn: only the unit's own spells call for it.
+> A server draws the attack of each swing afresh, whatever the swing before it was, so the same one often comes twice in a row. The unit's own inibin gives a weight for each slot: `BaseAttack_Probability` for 64, `ExtraAttack1_Probability` for 65 and so on. The server draws a number from 0 to 1 and adds the weights up from slot 64: the swing takes the first slot at which the sum passes the number. A further attack without a weight has 2, so it takes whatever chance is left, and a unit with no weights at all keeps to slot 64. An attack of weight 0 is never drawn: only the unit's own spells call for it.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.17, 4.20–4.21**
+>
+> A unit whose inibin gives `SequentialAutoAttacks` as 1, in the section `Data`, takes its attacks in turn instead: 64, 65 and so on, then 64 again. It has as many as it has files `<Name>BasicAttack`, `<Name>BasicAttack2` and so on without a gap.
 
 <!-- holds from 0.9.25.24 up to 3.01.0.1 -->
 
 > **In 0.9.25.24–1.0.0.154**
 >
-> A critical swing takes slot 68 instead.
+> Whether a swing is critical is settled as it starts: a critical one takes slot 68, and its `Damage` is critical too.
 
 <!-- holds from 3.01.0.1 up to 5.1.0.0 -->
 
 > **In 3.01–4.21**
 >
-> A critical swing takes slot 73 instead.
+> Whether a swing is critical is settled as it starts: a critical one takes slot 73, and its `Damage` is critical too.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 1.0.0.126, 4.17, 4.20–4.21**
+>
+> The swing shows the animation that `AnimationName` names in the attack's own [file](data.md), or `Attack1` where it names none. A client swaps in no other where the unit lacks that animation.
+
+<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+
+> **In 1.0.0.126**
+>
+> A client plays the attack of any slot from 64 to 70, whatever its weight, and takes any other as 64. For a slot 68 the unit has no attack for, it plays that of 64.
+
+<!-- holds from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.17, 4.20–4.21**
+>
+> A client plays the attack of any slot from 64 to 81, whatever its weight, and takes any other as 64.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
 
 > **In 1.0.0.126, 4.17–4.21**
 >
-> The swing's slot is that of one of the attacks the unit has (see [Sides and
-> slots](values.md)); a client takes any other as 64. `Attack` and `AttackFrom`
-> each play one swing of a champion or a turret, and start a minion striking the
-> same target again and again on its own.
+> `Attack` and `AttackFrom` each play one swing of a champion or a turret, and start a minion striking the same target again and again on its own. Each swing it makes on its own draws its slot by the rule above, is never critical, and keeps the timing of slot 64.
 
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
 
