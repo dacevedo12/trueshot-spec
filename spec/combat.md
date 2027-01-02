@@ -660,6 +660,42 @@ An inhibitor's state, and how long it lasts, is `InhibitorState`.
 > its health and mana. `Respawned` also acts on a living champion, first
 > stopping its movement, cast and attack.
 
+<!-- holds from 0.8.13.26 up to 5.1.0.0 -->
+
+> **In 0.8.13.26–4.21**
+>
+> What a server gave a champion with a message of its own stays through its death and its return: the looks laid over its own, its buffs, its items, and the cooldowns of its spells and items, which run on. A server takes back itself what is not to outlast the death.
+
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.9.25.24–4.21**
+>
+> So does a fade.
+
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.21**
+>
+> So do its shields and the spells put in its slots.
+
+<!-- holds from 4.4.0.1858 up to 5.1.0.0 -->
+
+> **In 4.4–4.21**
+>
+> So do the bounds `AttackSpeedBounds` sets.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.97 -->
+
+> **In 0.8.13.26–1.0.0.96**
+>
+> Its first four spells keep their ranks, save that one above 5 comes back as 5.
+
+<!-- holds from 1.0.0.110 up to 3.14.0.700 -->
+
+> **In 1.0.0.110–3.13**
+>
+> Its first four spells keep their ranks, save that one above 6 comes back as 6.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133,
      from 1.0.0.140 up to 1.0.0.141, from 1.0.0.150 up to 1.0.0.151,
      from 3.03.0.198 up to 3.04.0.78, from 3.6.0.388 up to 3.7.0.328,

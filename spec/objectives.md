@@ -301,4 +301,50 @@ start.
 > `baronKilledWatched`, `spiderKilled` and `spiderKilledWatched`, a server MUST
 > name as the source a unit the client holds.
 
+### First blood
+
+<!-- holds from 0.8.13.26 up to 5.1.0.0 -->
+
+> **In 0.8.13.26–4.21**
+>
+> A client announces first blood by itself, at the first death message that names a champion of the other side as the killer. It needs no event for it, and a server SHOULD send none.
+>
+> A champion brought down by anything else, or by its own side, leaves first blood to be taken. A kill a client hears of before `StartGame` takes it unannounced.
+
+<!-- holds from 0.9.25.24 up to 1.0.0.87, from 1.0.0.110 up to 5.1.0.0 -->
+
+> **In 0.9.25.24–1.0.0.86, 1.0.0.110–4.21**
+>
+> A pet's kill is its owner's.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.74 -->
+
+> **In 0.8.13.26–1.0.0.73**
+>
+> A client that joins after first blood announces the next such kill as first blood.
+
+<!-- holds from 1.0.0.74 up to 5.1.0.0 -->
+
+> **In 1.0.0.74–4.21**
+>
+> Once `ChampionStats` gives any champion a kill, a client counts first blood as taken, unannounced. A server SHOULD send it to a client that joins after first blood, before the next kill: the client announces that kill as first blood otherwise.
+
+<!-- holds from 0.8.13.26 up to 5.1.0.0 -->
+
+> **In 0.8.13.26–4.21**
+>
+> The event `firstBlood` announces it each time it is sent, and leaves it to be taken.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.127 -->
+
+> **In 0.8.13.26–1.0.0.126**
+>
+> The event `championKill` counts a kill of its own, as the death message does, so a client sent both counts the kill twice.
+
+<!-- holds from 1.0.0.138 up to 5.1.0.0 -->
+
+> **In 1.0.0.138–4.21**
+>
+> The event `championKillCounted` counts a kill of its own, as the death message does, so a client sent both counts the kill twice. `championKill` counts none.
+
 <!-- messages -->
