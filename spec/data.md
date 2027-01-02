@@ -421,15 +421,9 @@ A spell or an attack takes its figures from the file of its name:
 >
 > Every spell and attack is in `DATA/Spells/<Spell>.inibin`.
 
-<!-- holds from 1.0.0.150 up to 3.10.0.237 -->
+<!-- holds from 1.0.0.150 up to 5.1.0.0 -->
 
-> **In 1.0.0.150–3.9**
->
-> A champion's spells and attacks are in `DATA/Characters/<Champion>/Spells/<Spell>.inibin`, or where that is not there, in `DATA/Spells/<Spell>.inibin`.
-
-<!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
-
-> **In 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
+> **In 1.0.0.150–4.21**
 >
 > The spells and attacks of a champion, or any other unit, are in the first of these that has the file, and that file counts whole:
 >
@@ -1376,9 +1370,9 @@ for a figure no file gives. A figure can be a number or the same number as text.
 >
 > Each attack but the first also has its own `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio`, `AttackTotalTime` and `AttackCastTime`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackTotalTime`.
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.97 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.97 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.96**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.96**
 >
 > Where `PathfindingCollisionRadius` is below 0, a unit takes a radius of ground 0.68 times its `SelectionRadius`. Where that is absent or not above 0 either, it is 0.68 times half the greater of its model's width and depth.
 
@@ -1394,9 +1388,9 @@ for a figure no file gives. A figure can be a number or the same number as text.
 >
 > Where `PathfindingCollisionRadius` is below 0, a unit takes a radius of ground 0.68 times its `SelectionRadius`, if that is above 0.
 
-<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.97, from 1.0.0.110 up to 5.1.0.0 -->
+<!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.97, from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.96, 1.0.0.110–4.21**
+> **In 0.8.13.26–0.9.22.13, 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.96, 1.0.0.110–4.21**
 >
 > A radius above 250 counts as 250.
 
