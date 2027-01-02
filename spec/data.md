@@ -2599,7 +2599,7 @@ is not on the map. The other camps keep their numbers.
 
 > **In 0.8.13.26–0.9.22.13, 0.9.25.24–4.21**
 >
-> The first wave comes at the match time in the script's global `INITIAL_TIME_TO_SPAWN`, in seconds, and a map where that is below 0 has no waves. As a wave comes, a server calls `GetMinionSpawnInfo(lane, wave, 0, side, call)` for each spawn point: the first wave is number 1, and `call` is the same for all the spawn points of a wave and 1 more for each wave. What it returns gives the wave, and the next wave comes `WaveSpawnRate` milliseconds later. The first minion leaves at once, and each other `SingleMinionSpawnDelay` milliseconds after the one before.
+> The first wave comes at the match time in the script's global `INITIAL_TIME_TO_SPAWN`, in seconds, and a map where that is below 0 has no waves. As a wave comes, a server calls `GetMinionSpawnInfo(lane, wave, 0, side, call)` for each spawn point: the first wave is number 1, and `call` is the same for all the spawn points of a wave and 1 more for each wave. A timer due at the same moment goes first. What it returns gives the wave, and the next wave comes `WaveSpawnRate` milliseconds later. The first minion leaves at once, and each other `SingleMinionSpawnDelay` milliseconds after the one before.
 
 <!-- holds from 0.8.13.26 up to 0.9.22.14, from 0.9.25.24 up to 4.5.0.260 -->
 
