@@ -182,6 +182,22 @@ start.
 > Reaching a score ends nothing: the match ends as any match does (see [The
 > match](match.md)).
 
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.21**
+>
+> In the mode ODIN, map 8's minions walk between neighbouring capture points. Each point A to E has two [spawn points](maps.md), and those of two neighbours face each other: `Info_MinionSpawnA1` and `Info_MinionSpawnB2`, `B1` and `C2`, `C1` and `D2`, `D1` and `E2`, `E1` and `A2`.
+>
+> While opposite sides hold two neighbours, each of the two sends a wave from its own spawn point to the other, for the side that holds it: the first within about a second of the change of hands, and another every 15 seconds. A point nobody holds sends none, and none goes to it.
+>
+> A wave is an `OdinBlueSuperminion` and then two `Odin_Blue_Minion_Caster`, 0.8 seconds apart, for side 100, and the same with `Red` for side 200. Each is a `SpawnUnit`. They have what their own files give and do not grow.
+
+<!-- holds from 1.0.0.140 up to 5.1.0.0 -->
+
+> **In 1.0.0.140–4.21**
+>
+> Each has `laneMinion` set.
+
 <!-- holds from 1.0.0.110 up to 5.1.0.0 -->
 
 > **In 1.0.0.110–4.21**

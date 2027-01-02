@@ -2589,6 +2589,12 @@ is not on the map. The other camps keep their numbers.
 >
 > An object is whatever value the server gives for it. A spawn point is one of the [minion spawn points](maps.md) of the map, a lane is 0 for the right, 1 for the center and 2 for the left, and the sides are 100 and 200.
 
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.21**
+>
+> Map 8's waves come from its [capture points](objectives.md#capture-points-and-score) instead.
+
 <!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
 > **In 4.20–4.21**
