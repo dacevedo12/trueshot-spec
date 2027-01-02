@@ -103,16 +103,16 @@ A champion's own book of spells holds these slots:
 > basic attack, 65 to 67 its other basic attacks, 68 its critical attack and
 > 69 a miss.
 
-<!-- holds from 3.10.0.237 up to 5.1.0.0 -->
+<!-- holds from 3.01.0.1 up to 5.1.0.0 -->
 
-> **In 3.10–4.21**
+> **In 3.01–4.21**
 >
 > A cast's slot also takes 64 to 72 for a basic attack and 73 to 81 for a
 > critical one.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 3.01.0.1 up to 5.1.0.0 -->
 
-> **In 3.10**
+> **In 3.01–4.21**
 >
 > Of those, 64 is the champion's basic attack and 73 its critical attack; the
 > rest are its other basic and critical attacks.

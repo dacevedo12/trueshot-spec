@@ -130,6 +130,24 @@ A server then plays the attack with `Attack`, and reports what each blow does wi
 >
 > The swing starts as its `Attack` arrives, moved by the timing the message carries, which changes neither length.
 
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.9.25.24–4.21**
+>
+> A server draws the attack of each swing afresh, by weight, whatever the swing before it was. The unit's own inibin gives the weights: `BaseAttack_Probability` is that of slot 64, and the further attacks it gives a weight, in the order of their labels, take slots 65, 66 and so on. One it gives no weight is passed over and takes no slot. One whose weight is 0 keeps its slot and is never drawn: only the unit's own spells call for it.
+
+<!-- holds from 0.9.25.24 up to 3.01.0.1 -->
+
+> **In 0.9.25.24–1.0.0.154**
+>
+> A critical swing takes slot 68 instead.
+
+<!-- holds from 3.01.0.1 up to 5.1.0.0 -->
+
+> **In 3.01–4.21**
+>
+> A critical swing takes slot 73 instead.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 4.17.0.233 up to 5.1.0.0 -->
 
 > **In 1.0.0.126, 4.17–4.21**
