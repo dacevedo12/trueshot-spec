@@ -2315,6 +2315,116 @@ for a figure no file gives. A figure can be a number or the same number as text.
 >
 > These are 1 for yes and 0 for no, 0 by default save the first, which is 1: `IsDisabledWhileDead`, `CanOnlyCastWhileDead`, `CanCastWhileDisabled`, `CanOnlyCastWhileDisabled`, `CantCastWhileRooted`, `CannotBeSuppressed`, `CantCancelWhileWindingUp`, `CantCancelWhileChanneling`, `CanMoveWhileChanneling`, `DoesntBreakChannels`, `IsToggleSpell`, `ConsideredAsAutoAttack`, `ApplyAttackDamage`, `ApplyAttackEffect`, `AmmoNotAffectedByCDR`, `MissileUnblockable`.
 
+## Levels and time down
+
+How long a champion stays down, what a level takes and what a kill is worth are
+in files of the map's folder, `LEVELS/<map>/`. A client works none of it out for
+the server: it shows what the messages say.
+
+`Constants.var` there is text, one `name = value` to a line, and a `;` starts a
+comment. Of its names a server uses:
+
+| Name                                             | What it is                                                    |
+| ------------------------------------------------ | ------------------------------------------------------------- |
+| `ai_StartingGold`                                | the gold a champion starts with                               |
+| `ai_AmbientGoldDelay`                            | the match time, in seconds, its gold begins to grow by itself |
+| `ai_AmbientGoldInterval`, `ai_AmbientGoldAmount` | how often in seconds it grows from then, and by how much      |
+| `ai_ExpRadius2`                                  | how near a champion shares a kill's experience                |
+| `sp_RegenRadius`, `sp_RegenTickInterval`         | how near its spawn point heals a champion, and how often      |
+| `sp_HealthRegenPercent`, `sp_ManaRegenPercent`   | the share of its greatest health and resource each time gives |
+
+<!-- holds from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.4, 4.17, 4.20–4.21**
+>
+> A file named for the match's mode as well, such as `ConstantsFIRSTBLOOD.var` or `ExpCurveASCENSION.inibin`, stands in for the plain one whole.
+
+### Time down
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> A champion is down for `ai_TimeDeadPerLevel` of `Constants.var`, 4 where it is absent, times its level, in seconds.
+
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.9.25.24–4.21**
+>
+> `DeathTimes.inibin` gives the seconds a champion is down in its section `TimeDeadPerLevel`, under `Level01`, `Level02` and so on. A level it does not give takes 4 seconds times the level.
+>
+> From the match time `StartTime` of its section `DeathTimeScaling`, where that is there and above 0, the time grows: it is multiplied by 1 and `PercentIncrease` for each whole `IncrementTime` gone by since, and by `PercentCap` at most.
+
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
+
+> **In 1.0.0.110**
+>
+> Where the section `DeathWaveRespawn` has a `WaveRespawnInterval` above 0, champions come back together, each time the match time is a whole number of those intervals.
+
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
+
+> **In 1.0.0.126–4.21**
+>
+> Where the section `DeathWaveRespawn` has a `WaveRespawnInterval` above 0, as on map 8, the champions of a side that fall close together come back together. A death more than that interval after the last death that opened a wave opens one. Any other takes off its own time the seconds since that death. With an interval of 12 and a time of 26, champions that fall at 100, 105 and 112 all come back at 126, and one that falls at 113 comes back at 139.
+
+<!-- holds from 1.0.0.110 up to 5.1.0.0 -->
+
+> **In 1.0.0.110–4.21**
+>
+> What the champion itself changes of its time down counts last, flat changes before percents, and the percents added together. It counts unless `AllowDeathTimeMods` of the section `DeathTimeSettings` is 0.
+
+### Experience
+
+<!-- holds from 0.8.13.26 up to 0.9.22.14 -->
+
+> **In 0.8.13.26–0.9.22.13**
+>
+> `ExpCurve.inibin` of map 1 gives, for every map, the experience each level takes in all, in its section `EXP` under `Level2` to `Level18`. A level L it does not give takes 60 × L × (L − 1).
+
+<!-- holds from 0.9.25.24 up to 5.1.0.0 -->
+
+> **In 0.9.25.24–4.21**
+>
+> `ExpCurve.inibin` gives the experience each level takes in all, in its section `EXP` under `Level2`, `Level3` and so on. A level L it does not give takes 60 × L × (L − 1). The last level is 18.
+
+<!-- holds from 0.8.13.26 up to 1.0.0.119 -->
+
+> **In 0.8.13.26–1.0.0.118**
+>
+> A champion's death gives experience to the champion that killed it, those that helped, dead or alive, and any other living one of their side within `ai_ExpRadius2` of it. Each gets an even share of the experience between the dead champion's level and the next, or between 17 and 18 for level 18, times 0.35 + 0.4 ÷ max(1, 2 + its own level − the dead champion's level).
+
+<!-- holds from 1.0.0.119 up to 1.0.0.138 -->
+
+> **In 1.0.0.119–1.0.0.137**
+>
+> A champion's death gives experience to the champion that killed it, those that helped, dead or alive, and any other living one of their side within `ai_ExpRadius2` of it. Each gets an even share of the experience between the dead champion's level and the next, or between 17 and 18 for level 18, times 0.35 + 0.4 ÷ max(1, 2 + its own level − the dead champion's level).
+
+<!-- holds from 1.0.0.138 up to 1.0.0.140 -->
+
+> **In 1.0.0.138–1.0.0.139**
+>
+> A champion's death gives experience to the champion that killed it, those that helped, dead or alive, and any other living one of their side within `ai_ExpRadius2` of it. Each gets an even share of the experience between the dead champion's level and the next, or between 17 and 18 for level 18, times 0.55 + 0.08 × (the dead champion's level − its own level), and 0.15 at least.
+
+<!-- holds from 1.0.0.140 up to 5.1.0.0 -->
+
+> **In 1.0.0.140–4.21**
+>
+> A champion's death gives experience to the champion that killed it, those that helped, dead or alive, and any other living one of their side within `ai_ExpRadius2` of it. Each gets an even share of the experience between the dead champion's level and the next, or between 17 and 18 for level 18, times `BaseExpMultiple` + `LevelDifferenceExpMultiple` × (the dead champion's level − its own level), and `MinimumExpMultiple` at least. Those are in the section `ExpGrantedOnDeath` of the same file, and 0.55, 0.08 and 0.15 where absent.
+
+### What a level adds
+
+<!-- holds from 0.8.13.26 up to 4.18.0.271 -->
+
+> **In 0.8.13.26–4.17**
+>
+> A figure of a champion that grows by level is the one its [file](data.md#champions-and-other-units) gives plus the amount per level times its level, so a champion of level 1 has that amount once.
+
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 4.20–4.21**
+>
+> A figure of a champion that grows by level is the one its [file](data.md#champions-and-other-units) gives plus the amount per level times the sum of the factors of every level up to its own. `StatsProgression.inibin` gives the factors, in its section `PerLevelStatsFactor` under `Level1`, `Level2` and so on. A level it does not give takes the factor of the level before, and level 1 takes 1. Without the file, each factor is 1.
+
 ## Level scripts
 
 A map's camps, and what each of its turrets is, are in two compiled scripts in

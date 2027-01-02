@@ -2739,7 +2739,8 @@ numbered from 0.
 
 A server can send the gold a unit earns to another with `GoldRedirect`.
 
-A level gained is `LevelUp`.
+A level gained is `LevelUp`. What a level takes, and what a kill gives, is in [the
+client's data](data.md#experience).
 
 <!-- holds from 1.0.0.61 up to 5.1.0.0 -->
 

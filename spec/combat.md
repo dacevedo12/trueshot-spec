@@ -583,7 +583,7 @@ An inhibitor's state, and how long it lasts, is `InhibitorState`.
 
 > **In 1.0.0.117–4.21**
 >
-> A server sends `Revived` as the champion's time down ends.
+> A server sends `Revived` as the champion's [time down](data.md#time-down) ends.
 
 <!-- holds from 1.0.0.145 up to 4.18.0.271 -->
 
