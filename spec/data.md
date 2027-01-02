@@ -382,21 +382,6 @@ statistics in `DATA/Characters/<Champion>/<Champion>.inibin`; an item, its price
 among its figures, in `DATA/Items/<id>.inibin`; and summoner, item and shared
 spells in `DATA/Spells/<Spell>.inibin`.
 
-<!-- holds from 1.0.0.126 up to 4.18.0.271 -->
-
-> **In 1.0.0.126–4.17**
->
-> Map 1 adds `LEVELS/Map1/Items.inibin` to the items, and figures for a whole
-> mode are in `DATA/Globals/`, such as `CLASSIC_Stats.inibin` and
-> `HealthGain.inibin`.
-
-<!-- holds from 0.8.13.26 up to 1.0.0.97, from 1.0.0.126 up to 1.0.0.141 -->
-
-> **In 0.8.13.26–1.0.0.96, 1.0.0.126–1.0.0.140**
->
-> A champion's spells and attacks are in `DATA/Spells/<Spell>.inibin` with all
-> other spells.
-
 <!-- holds from 0.8.13.26 up to 0.9.22.14 -->
 
 > **In 0.8.13.26–0.9.22.13**
@@ -410,35 +395,56 @@ spells in `DATA/Spells/<Spell>.inibin`.
 > Map 3 alone adds an `Items.inibin`. `DATA/Globals/` holds figures
 > for the whole game in `UnitStats`, `bounty` and `ColorSettings`.
 
-<!-- holds from 1.0.0.126 up to 1.0.0.127 -->
+<!-- holds from 1.0.0.110 up to 1.0.0.111 -->
 
-> **In 1.0.0.126**
+> **In 1.0.0.110**
 >
-> Maps 2, 3, 4 and 8 each add an `Items.inibin` of their own as well.
+> Map 3 alone adds an `Items.inibin`. `DATA/Globals/` holds figures for the whole game, such as `UnitStats.inibin`, `bounty.inibin` and `Critical.inibin`.
 
-<!-- holds from 1.0.0.140 up to 1.0.0.141 -->
+<!-- holds from 1.0.0.126 up to 5.1.0.0 -->
 
-> **In 1.0.0.140**
+> **In 1.0.0.126–4.21**
 >
-> Maps 2, 3, 4, 6 and 8 each add an `Items.inibin` of their own as well.
+> Each map adds an `Items.inibin` in its own folder. The items its section `UnpurchasableItemList` names, under `Item0`, `Item1` and so on, are not sold there. `DATA/Globals/` holds figures for the whole game, and for a whole mode, such as `CLASSIC_Stats.inibin`.
 
-<!-- holds from 3.10.0.237 up to 3.11.0.306 -->
+<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
 
-> **In 3.10**
+> **In 4.20–4.21**
 >
-> Most champions' spells and attacks are in `DATA/Spells/<Spell>.inibin` with
-> all other spells, and some champions' in
-> `DATA/Characters/<Champion>/Spells/<Spell>.inibin`.
+> Each of the match's mutators adds the items of a section named for it, as in `UnpurchasableItemList_` and the mutator's name.
 
-<!-- holds from 4.17.0.233 up to 4.18.0.271 -->
+A spell or an attack takes its figures from the file of its name:
 
-> **In 4.17**
+<!-- holds from 0.8.13.26 up to 1.0.0.141 -->
+
+> **In 0.8.13.26–1.0.0.140**
 >
-> Maps 8, 10 and 12 each add an `Items.inibin` of their own as well.
+> Every spell and attack is in `DATA/Spells/<Spell>.inibin`.
+
+<!-- holds from 1.0.0.150 up to 3.10.0.237 -->
+
+> **In 1.0.0.150–3.9**
 >
-> A client looks for a champion's spells and attacks both in
-> `DATA/Characters/<Champion>/Spells/<Spell>.inibin` and in
-> `DATA/Spells/<Spell>.inibin`.
+> A champion's spells and attacks are in `DATA/Characters/<Champion>/Spells/<Spell>.inibin`, or where that is not there, in `DATA/Spells/<Spell>.inibin`.
+
+<!-- holds from 3.10.0.237 up to 3.11.0.306, from 3.13.0.399 up to 3.14.0.700, from 4.4.0.1858 up to 4.5.0.260, from 4.17.0.233 up to 4.18.0.271, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 3.10, 3.13, 4.4, 4.17, 4.20–4.21**
+>
+> The spells and attacks of a champion, or any other unit, are in the first of these that has the file, and that file counts whole:
+>
+> 1. `DATA/Characters/<Name>/Skins/Skin<nn>/`, where the unit wears skin nn, in two digits, and nn is not 0;
+> 2. `DATA/Characters/<Name>/Spells/`;
+> 3. the same two folders of the character that `FallbackPackage`, in the section `Package` of the unit's own file, names;
+> 4. `DATA/Spells/`.
+>
+> A summoner spell is in `DATA/Spells/`.
+
+<!-- holds from 0.8.13.26 up to 5.1.0.0 -->
+
+> **In 0.8.13.26–4.21**
+>
+> An attack with no file has every figure at its default.
 
 ## Packed files
 
