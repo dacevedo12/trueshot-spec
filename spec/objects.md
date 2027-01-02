@@ -1290,3 +1290,15 @@ A server MUST name each such thing by the number its name gives.
 > ```
 >
 > Every step is worked in 32 bits. `[character]ezreal00` gives 0x9C0CB5A2, and `[character]ezreal01` gives 0x9C0CB5A3.
+
+<!-- holds from 1.0.0.149 up to 5.1.0.0 -->
+
+> **In 1.0.0.149–4.21**
+>
+> The art that no one character owns is `[shared]`.
+
+<!-- holds from 3.6.0.388 up to 5.1.0.0 -->
+
+> **In 3.6–4.21**
+>
+> A map's own is `[level]` and the map's number, as in `[level]12`.
