@@ -1376,17 +1376,29 @@ for a figure no file gives. A figure can be a number or the same number as text.
 >
 > Each attack but the first also has its own `AttackDelayOffsetPercent`, `AttackDelayCastOffsetPercent`, `AttackDelayCastOffsetPercentAttackSpeedRatio`, `AttackTotalTime` and `AttackCastTime`, in place of the character's. They stand under the name that gives the attack in the table, as in `ExtraAttack1_AttackTotalTime`.
 
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.97 -->
+
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.96**
+>
+> Where `PathfindingCollisionRadius` is below 0, a unit takes a radius of ground 0.68 times its `SelectionRadius`. Where that is absent or not above 0 either, it is 0.68 times half the greater of its model's width and depth.
+
+<!-- holds from 1.0.0.110 up to 4.5.0.260, from 4.20.0.315 up to 5.1.0.0 -->
+
+> **In 1.0.0.110–4.4, 4.20–4.21**
+>
+> Where `PathfindingCollisionRadius` is below 0, a unit takes a radius of ground 0.68 times its `SelectionRadius`. Where that is absent or not above 0 either, it is 0.68 times `GameplayCollisionRadius`, times the unit's size.
+
 <!-- holds from 4.17.0.233 up to 4.18.0.271 -->
 
 > **In 4.17**
 >
 > Where `PathfindingCollisionRadius` is below 0, a unit takes a radius of ground 0.68 times its `SelectionRadius`, if that is above 0.
 
-<!-- holds from 4.20.0.315 up to 5.1.0.0 -->
+<!-- holds from 0.9.25.24 up to 0.9.25.36, from 1.0.0.25 up to 1.0.0.61, from 1.0.0.74 up to 1.0.0.97, from 1.0.0.110 up to 5.1.0.0 -->
 
-> **In 4.20–4.21**
+> **In 0.9.25.24–0.9.25.35, 1.0.0.25–1.0.0.60, 1.0.0.74–1.0.0.96, 1.0.0.110–4.21**
 >
-> Where `PathfindingCollisionRadius` is below 0, a unit takes a radius of ground 0.68 times its `SelectionRadius`. Where that is absent or not above 0 either, it is 0.68 times `GameplayCollisionRadius`, times the unit's size.
+> A radius above 250 counts as 250.
 
 ### Items
 
