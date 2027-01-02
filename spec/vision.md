@@ -231,6 +231,14 @@ A server brings a unit into what a client's side can see with `EnterSight`.
 >
 > `LeaveSight` and `LeaveTeamSight` take a unit out of the matching view, and leave it held (see [Objects and identifiers](objects.md)).
 
+<!-- holds from 0.8.13.26 up to 5.1.0.0 -->
+
+> **In 0.8.13.26–4.21**
+>
+> A server sends it in the tick the unit goes out of view, and nothing before it to fade the unit out.
+>
+> A champion stops seeing for its side in the tick it dies, and sees again from the tick it comes back. Its killer goes out of view in that same tick where nothing else of that side sees it.
+
 <!-- holds from 1.0.0.126 up to 1.0.0.127, from 1.0.0.132 up to 1.0.0.133 -->
 
 > **In 1.0.0.126, 1.0.0.132**
